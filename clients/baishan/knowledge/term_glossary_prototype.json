@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "generated_at": "2026-07-15",
+    "method": "manual extraction from parsed sections",
+    "sources": [
+      "白山云零信任Access2.0.pdf",
+      "Web安全加速技术白皮书 v2.0 20200423.docx"
+    ]
+  },
+  "terms": [
+    {
+      "term": "零信任",
+      "plain": "一种安全理念：默认不信任任何网络内外的访问请求，每次访问都要验证身份、设备、行为，而不是只看IP是否在内网",
+      "category": "concept",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "SASE",
+      "plain": "安全访问服务边缘（Secure Access Service Edge），把网络安全功能（如WAF、零信任、DDoS防护）融合到边缘节点上统一提供，不用企业自己搭建",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "PoP / 边缘节点",
+      "plain": "Points of Presence，分布在全球各地的云服务接入点，用户就近接入获得低延迟访问",
+      "category": "jargon",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "WAF",
+      "plain": "Web应用防火墙（Web Application Firewall），检测和拦截针对Web应用的攻击流量，如SQL注入、XSS",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "DDoS / CC攻击",
+      "plain": "分布式拒绝服务攻击，通过大量僵尸网络流量耗尽目标服务器资源使其无法正常服务；CC攻击是DDoS的一种，模拟正常请求更难防御",
+      "category": "jargon",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "SSO / 单点登录",
+      "plain": "一次登录即可访问多个应用系统，不需要每个系统重复输入密码",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "AD域",
+      "plain": "Active Directory（活动目录），微软的企业级身份管理服务，管理用户账号和权限",
+      "category": "jargon",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "MFA / 多因素认证",
+      "plain": "需要两种以上验证方式才能登录（密码+短信验证码+生物识别等），比单一密码更安全",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "VPN",
+      "plain": "虚拟专用网络，传统远程办公方案，通过加密隧道访问内网，但存在安全漏洞多、性能差、维护成本高的问题",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "APT攻击",
+      "plain": "高级持续性威胁（Advanced Persistent Threat），有组织、长期潜伏的高级网络攻击，通常由国家背景的黑客团体发起",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "SIEM / UEBA / SOAR",
+      "plain": "安全信息和事件管理（日志分析）、用户和实体行为分析（异常行为检测）、安全编排自动化与响应（自动处置威胁），三者常组合使用",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "SD-WAN",
+      "plain": "软件定义广域网，用软件智能调度多条网络线路（如MPLS、宽带、4G/5G），比传统专线更灵活经济",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "BYOD",
+      "plain": "自带设备办公（Bring Your Own Device），员工用自己的手机/笔记本接入公司网络，增加了安全管控复杂度",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "连接器",
+      "plain": "白山云零信任的组件，部署在企业内网，建立出向连接到边缘节点，避免入向端口暴露，隐藏内部服务攻击面",
+      "category": "concept",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "攻击面",
+      "plain": "系统可能被攻击者利用的所有入口点的总和（开放的端口、暴露的服务、已知漏洞等），攻击面越小越安全",
+      "category": "jargon",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "CNAME",
+      "plain": "DNS的别名记录，一个域名指向另一个域名，常用于将业务域名指向云安全节点的防护IP",
+      "category": "jargon",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "策略引擎",
+      "plain": "零信任架构的核心决策模块，根据用户身份、设备状态、行为上下文等动态决定是否允许访问",
+      "category": "concept",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "威胁情报",
+      "plain": "关于已知恶意IP、域名、URL、文件哈希等威胁数据的情报库，用于实时拦截已知恶意流量",
+      "category": "concept",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "IoT / 物联网",
+      "plain": "Internet of Things，将物理设备（传感器、摄像头、工业设备）联网进行数据采集和控制",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "SQL注入",
+      "plain": "攻击者在输入框或URL中插入SQL代码，欺骗数据库执行恶意命令，是最常见的Web漏洞之一",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "XSS注入",
+      "plain": "跨站脚本攻击（Cross-Site Scripting），攻击者在网页中注入恶意脚本，当其他用户访问时执行，可窃取Cookie等信息",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "WebShell",
+      "plain": "攻击者上传到Web服务器的恶意脚本文件，获得远程命令执行权限，是常见的后门方式",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "0day漏洞",
+      "plain": "刚被发现、厂商尚未发布补丁的安全漏洞，名称来源于\"零天\"——留给防御方的反应时间为零",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "OWASP",
+      "plain": "开放Web应用安全项目（Open Web Application Security Project），发布Web安全十大风险排行榜，是行业安全标准参考",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "CNNVD / CVE",
+      "plain": "CNNVD是中国国家信息安全漏洞库，CVE是国际通用漏洞编号体系，两者都是漏洞的权威标识",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "ADS / Anti-DDoS System",
+      "plain": "抗DDoS攻击的专用系统，通过流量清洗、黑洞路由等技术防御大流量攻击",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "Web蜜罐 / 蜜网",
+      "plain": "故意部署的虚假Web系统，引诱攻击者攻击，从而捕获攻击手法和分析攻击者行为",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "SYN Flood",
+      "plain": "DDoS攻击的一种，发送大量TCP握手请求（SYN包）但不完成握手，耗尽服务器连接资源",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "BGP / OSPF",
+      "plain": "BGP是互联网核心路由协议，OSPF是内部网络路由协议。ADS系统使用它们来通告路由、牵引流量进行清洗",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "语义检测引擎",
+      "plain": "对SQL/XSS注入进行深度语义分析，剥离混淆和编码，识别注入的本质意图，抗绕过能力强，误报率低",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "自动机算法",
+      "plain": "基于有限状态机的检测驱动算法，类似epoll的事件驱动机制，对请求内容游标式扫描，发现感兴趣项立即触发检测，比遍历规则库效率高",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "无头浏览器 / Headless",
+      "plain": "没有图形界面的浏览器，用于自动化爬虫抓取JS动态渲染的页面内容，比传统HTML解析覆盖率更高",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "Bot管理",
+      "plain": "识别和管理机器人流量，区分善意机器人（搜索引擎爬虫）和恶意机器人（爬虫、刷票、撞库），可结合威胁情报精准甄别",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "Serverless",
+      "plain": "无服务器计算，开发者只需写代码上传，不需要关心服务器运维，平台自动弹性伸缩",
+      "category": "jargon",
+      "source": "白山云零信任Access2.0.pdf"
+    },
+    {
+      "term": "CDN",
+      "plain": "内容分发网络，将内容缓存到全球各地的边缘节点，用户就近获取，加速访问速度",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "僵尸网络",
+      "plain": "被黑客控制的计算机/设备集群（botnet），用于发起DDoS攻击、发送垃圾邮件等恶意活动，设备主人通常不知情",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "GEOIP",
+      "plain": "根据IP地址地理位置的数据库，用于区域屏蔽、访问控制、流量分析等安全策略",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx"
+    },
+    {
+      "term": "CPE / 客户端设备",
+      "plain": "Customer Premises Equipment，部署在企业侧的硬件设备（如网关），用于建立到边缘云的安全隧道",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0.pdf"
+    }
+  ]
+}

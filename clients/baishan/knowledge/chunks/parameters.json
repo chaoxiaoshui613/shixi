@@ -1,0 +1,7305 @@
+[
+  {
+    "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+    "headers": [
+      "版本",
+      "完成时间",
+      "起草人",
+      "修订"
+    ],
+    "rows": [
+      [
+        "v1.0",
+        "2020年4月21日",
+        "朱传江、刘美麟",
+        "朱传江、刘美麟"
+      ],
+      [
+        "v2.0",
+        "2020年4月23日",
+        "高力、刘贺",
+        "朱传江、刘美麟"
+      ]
+    ],
+    "nearest_heading": "Web安全加速产品技术白皮书"
+  },
+  {
+    "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+    "headers": [
+      "组件",
+      "功能",
+      "运行模式"
+    ],
+    "rows": [
+      [
+        "防护节点",
+        "缓存配置域名的数据和替身服务器数据；\n将需要回源的请求回源；\n根据业务系统配置判断是否开启了替身访问；\n开启了替身访问，是否配置了替身URL黑名单，配置了黑名单的不能访问替身服务器；\n开启了替身访问，是否配置了替身的不访问规则，该规则是按照IP归属地和时间段进行控制访问；\n将需要访问替身服务器的请求转发到替身服务器；\n接收替身服务器返回的数据，并返回给客户端；",
+        "长期运行"
+      ],
+      [
+        "替身服务器",
+        "替身功能的核心服务器，主要具有取源缓存业务系统数据功能，和处理访问缓存数据功能；\n接收来自客户端的访问请求（防护节点），根据访问请求，查询动态配置数据，进一步处理请求；\n接收来自爬虫抓包引擎的数据包，查询动态配置数据库中的配置信息，与源业务系统进行数据交互；\n与存储数据库交互，将从源业务系统获得的数据存储到存储数据库中，更新替身情况；",
+        "长期运行"
+      ],
+      [
+        "动态配置数据库",
+        "存储业务系统配置信息；\n为替身服务器提供查询功能；\n存储业务系统的替身相关信息；",
+        "长期运行"
+      ],
+      [
+        "存储数据库",
+        "存储业务系统的数据镜像，提供缓存数据的访问",
+        "长期运行"
+      ],
+      [
+        "抓取引擎",
+        "对开启替身功能的业务系统，适时进行业务系统数据的更新任务",
+        "适时运行"
+      ]
+    ],
+    "nearest_heading": "2.3.2.1 工作原理与核心功能"
+  },
+  {
+    "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+    "headers": [
+      "组件",
+      "功能",
+      "运行模式"
+    ],
+    "rows": [
+      [
+        "防护节点",
+        "缓存配置域名内容；\n将需要回源的请求转发回源；",
+        "长期运行"
+      ],
+      [
+        "抓取引擎",
+        "通过匹配响应内容与敏感词数据库检测敏感词；",
+        "长期运行"
+      ],
+      [
+        "敏感词数据库",
+        "存储和更新敏感词，提供敏感词查询",
+        "长期运行"
+      ]
+    ],
+    "nearest_heading": "2.3.2.1 工作原理与核心功能"
+  },
+  {
+    "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+    "headers": [
+      "匹配字段",
+      "字段描述",
+      "匹配逻辑"
+    ],
+    "rows": [
+      [
+        "URL",
+        "访问请求的URL地址",
+        "包含\n不包含\n等于\n不等于"
+      ],
+      [
+        "IP",
+        "访问请求的来源IP，支持填写IP或IP段",
+        "等于\n不等于"
+      ],
+      [
+        "Referer",
+        "访问请求的来源网址，即该访问请求是从哪个页面跳转产生的",
+        "包含\n不包含\n不存在\n长度大于\n长度等于\n长度小于"
+      ],
+      [
+        "来路域名",
+        "访客通过该域名搜索或浏览目标域名",
+        "等于\n不等于"
+      ],
+      [
+        "访客区域",
+        "访客所在区域",
+        "属于\n不属于"
+      ],
+      [
+        "User-Agent",
+        "发起访问请求的客户端的浏览器标识、渲染引擎标识和版本信息等浏览器相关信息",
+        "包含\n不包含\n等于\n不等于\n不存在\n长度大于\n长度等于\n长度小于"
+      ],
+      [
+        "请求类型",
+        "访问请求的类型，常用的包括POST、GET等",
+        "属于\n不属于"
+      ],
+      [
+        "URL请求参数",
+        "URL地址中的参数部分，包括Host、Content-Type、Cookie、Content-Length等",
+        "包含\n不包含\n等于\n不等于\n不存在\n长度大于\n长度等于\n长度小于"
+      ],
+      [
+        "POST请求参数",
+        "请求的content-type为x-www-form-urlencoded时，请求Body里的参数键值对",
+        "包含\n不包含\n等于\n不等于\n不存在\n长度大于\n长度等于\n长度小于"
+      ],
+      [
+        "URL查询字符串",
+        "URL查询字符串：请求URL“？”之后的部分，如a=1&b=2",
+        "包含\n不包含\n等于\n不等于\n不存在\n长度大于\n长度等于\n长度小于"
+      ],
+      [
+        "请求头",
+        "HTTP请求头部字段，可指定某一个字段设置策略",
+        "包含\n不包含\n等于\n不等于\n不存在\n长度大于\n长度等于\n长度小于"
+      ],
+      [
+        "请求时间",
+        "访问云安全节点的请求发起时间",
+        "属于\n不属于"
+      ],
+      [
+        "请求方法",
+        "访问云安全节点的请求方法，如HEAD、GET、POST、PUT等",
+        "等于\n不等于"
+      ],
+      [
+        "请求协议",
+        "访问云安全节点的请求协议，如HTTP、HTTPS、Websocket等",
+        "属于\n不属于"
+      ],
+      [
+        "设备类型",
+        "访问云安全节点的终端应用类型，如QQ浏览器、微信浏览器、PC浏览器等",
+        "等于\n不等于"
+      ],
+      [
+        "IP类型",
+        "访问云安全节点的客户端IP的属性，如搜索引擎、合作伙伴、IDC、僵尸网络等",
+        "等于\n不等于"
+      ],
+      [
+        "后缀",
+        "请求URL的文件名后缀，如jpg、png、css、php等",
+        "等于\n不等于"
+      ],
+      [
+        "服务端口",
+        "请求的云安全节点的服务器端口，如80，443",
+        "等于\n不等于"
+      ],
+      [
+        "IP请求频率",
+        "客户端发出请求的频率",
+        "大于 X秒Y次"
+      ],
+      [
+        "单IP单URL请求频率",
+        "客户端发出单个URL的请求频率",
+        "大于 X秒Y次"
+      ],
+      [
+        "源响应状态码",
+        "源服务器响应的请求状态码，如403，404，405等",
+        "状态码 等于 X秒Y次\n状态码 大于 X秒Y次\n状态码 大于等于 X秒Y次"
+      ]
+    ],
+    "nearest_heading": "2.4.2 原理和技术实现"
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "文档目的",
+      "",
+      "",
+      "说明“Web安全加速”的操作流程。",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "文档概要",
+        "",
+        "",
+        "",
+        "本文档主要简述 Web 安全加速的网站接入流程、功能配置、易用性",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "操作、清理缓存、统计报表等",
+        ""
+      ],
+      [
+        "",
+        "文档读者",
+        "",
+        "",
+        "销售、售后、客户",
+        ""
+      ],
+      [
+        "",
+        "名词解释",
+        "",
+        "",
+        "无",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "协议类型",
+      "说明"
+    ],
+    "rows": [
+      [
+        "HTTP",
+        "以HTTP方式进行网站加速"
+      ],
+      [
+        "HTTPS",
+        "以HTTPS方式进行网站加速，选择该类型时，须要在“证\n书管理”模块上传证书"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "取源协议",
+      "说明"
+    ],
+    "rows": [
+      [
+        "HTTP",
+        "Web安全加速节点取源获取资源时使用 HTTP 协议"
+      ],
+      [
+        "HTTPS",
+        "Web安全加速节点取源获取资源时使用 HTTPS 协议"
+      ],
+      [
+        "协议跟随",
+        "Web 安全加速节点取源所使用的协议，与客户端访问协\n议一致。选择该项时需保障源站同时支持 80 和 443 端\n口，否则有可能造成取源失败。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "负载均衡方式",
+      "说明"
+    ],
+    "rows": [
+      [
+        "轮询",
+        "选择该模式时，将根据源站设置的优先级进行取源，设"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "",
+      "置的权重和访问该源站的比例成正比。"
+    ],
+    "rows": [
+      [
+        "IP哈希",
+        "客户端请求时，Web 安全加速节点随机将请求发送到一\n个源站，之后同一 IP的请求将被一直发送到这个源站，\n直到该源站被认为宕机，请求将被发送到其他源站，并\n继续粘住。"
+      ],
+      [
+        "COOKIE 粘\n住",
+        "类似IP哈希，随机将客户端请求发送到一个源站，之后\n同一COOKIE对应的请求将被一直发送到这个源站，直到\n源站被认为宕机或 COOKIE过期，将被发送到其他源站。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "源站类型",
+      "说明"
+    ],
+    "rows": [
+      [
+        "IP",
+        "支持多个外网IP"
+      ],
+      [
+        "域名",
+        "支持单个源站域名"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "HTTP跳转 HTTPS方式",
+      "说明"
+    ],
+    "rows": [
+      [
+        "关闭",
+        "不对用户请求进行强制跳转"
+      ],
+      [
+        "全量跳转",
+        "对所有HTTP请求强制重定向为 HTTPS"
+      ],
+      [
+        "指定浏览器跳转",
+        "仅对来自支持 SNI 的浏览器的 HTTP 请求重定向为\nHTTPS"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "匹配字段",
+      "字段描述",
+      "匹配逻辑"
+    ],
+    "rows": [
+      [
+        "URL",
+        "访问请求的URL地址",
+        " 包含\n 不包含\n 等于\n 不等于"
+      ],
+      [
+        "IP",
+        "访问请求的来源 IP，支持\n填写IP或IP段",
+        " 等于\n 不等于\n"
+      ],
+      [
+        "Referer",
+        "访问请求的来源网址，即\n该访问请求是从哪个页\n面跳转产生的",
+        " 包含\n 不包含\n 不存在\n 长度大于\n 长度等于\n 长度小于"
+      ],
+      [
+        "来路域名",
+        "访客通过该域名搜索或\n浏览目标域名",
+        " 等于\n 不等于"
+      ],
+      [
+        "访客区域",
+        "访客所在区域",
+        " 属于\n 不属于"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "User-Agent",
+      "发起访问请求的客户端\n的浏览器标识、渲染引擎\n标识和版本信息等浏览\n器相关信息",
+      " 包含\n 不包含\n 等于\n 不等于\n 不存在\n 长度大于\n 长度等于\n 长度小于"
+    ],
+    "rows": [
+      [
+        "请求类型",
+        "访问请求的类型，常用的\n包括POST、GET 等",
+        " 属于\n 不属于"
+      ],
+      [
+        "URL 请求参数",
+        "URL地址中的参数部分，\n包 括 Host 、 Content-\nType、Cookie、Content-\nLength 等",
+        " 包含\n 不包含\n 等于\n 不等于\n 不存在\n 长度大于\n 长度等于\n 长度小于"
+      ],
+      [
+        "POST请求参数",
+        "请求的 content-type 为\nx-www-form-\nurlencoded 时 ， 请 求\nBody 里的参数键值对",
+        " 包含\n 不包含\n 等于\n 不等于\n 不存在\n 长度大于\n 长度等于\n 长度小于"
+      ],
+      [
+        "URL 查询字符串",
+        "URL 查询字符串：请求\nURL“？”之后的部分，如\na=1&b=2",
+        " 包含\n 不包含\n 等于\n 不等于\n 不存在\n 长度大于\n 长度等于\n 长度小于"
+      ],
+      [
+        "请求头",
+        "HTTP 请求头部字段，可\n指定某一个字段设置策\n略",
+        " 包含\n 不包含\n 等于\n 不等于\n 不存在\n 长度大于"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "",
+      "",
+      " 长度等于\n 长度小于"
+    ],
+    "rows": [
+      [
+        "请求时间",
+        "访问云安全节点的请求\n发起时间",
+        " 属于\n 不属于"
+      ],
+      [
+        "请求方法",
+        "访问云安全节点的请求\n方法，如 HEAD、GET、\nPOST、PUT 等",
+        " 等于\n 不等于"
+      ],
+      [
+        "请求协议",
+        "访问云安全节点的请求\n协议，如HTTP、HTTPS、\nWebsocket 等",
+        " 属于\n 不属于"
+      ],
+      [
+        "设备类型",
+        "访问云安全节点的终端\n应用类型，如 QQ 浏览\n器、微信浏览器、PC 浏\n览器等",
+        " 等于\n 不等于"
+      ],
+      [
+        "IP类型",
+        "访问云安全节点的客户\n端 IP 的属性，如搜索引\n擎、合作伙伴、IDC、僵\n尸网络等",
+        " 等于\n 不等于"
+      ],
+      [
+        "后缀",
+        "请求URL的文件名后缀，\n如jpg、png、css、php等",
+        " 等于\n 不等于"
+      ],
+      [
+        "服务端口",
+        "请求的云安全节点的服\n务器端口，如 80，443",
+        " 等于\n 不等于"
+      ],
+      [
+        "IP请求频率",
+        "客户端发出请求的频率",
+        " 大于 X 秒Y 次"
+      ],
+      [
+        "单 IP单 URL 请求频率",
+        "客户端发出单个 URL 的\n请求频率",
+        " 大于 X 秒Y 次"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "项目",
+      "监控指标",
+      "可选时间"
+    ],
+    "rows": [
+      [
+        "流量带宽",
+        "命中缓存流量、回源总流量、CDN流量、\n带宽峰值（带宽及流量趋势图支持按命\n中/回源、大陆/海外、节点进行查询）",
+        "今天、昨天、7\n天、自定义30天\n内"
+      ],
+      [
+        "访问分析",
+        "总请求数、加速请求数、独立IP个数、\n页面浏览量",
+        "今天、昨天、7\n天、自定义30天\n内"
+      ],
+      [
+        "请求分布",
+        "浏览器分布、ISP分布、操作系统分布、\n请求次数全国分布TOP5、请求次数全球\n分布TOP5",
+        "今天、昨天、7\n天、自定义30天\n内"
+      ],
+      [
+        "状态码分析",
+        "状态码总数、错误码总数、错误率",
+        "今天、昨天、7\n天、自定义30天\n内"
+      ],
+      [
+        "热点分析",
+        "热门URLTOP20、热门referer TOP20",
+        "今天、昨天、7\n天、自定义30天\n内"
+      ],
+      [
+        "漏洞入侵分\n析",
+        "攻击总次数、攻击类型总数、攻击IP总\n数、TOP5攻击IP、TOP10攻击类型、攻\n击IP地理分布、WAF攻击趋势、入侵事\n件、定向攻击事件、扫描事件",
+        "今天、昨天、7\n天、自定义30天\n内"
+      ],
+      [
+        "CC攻击分\n析",
+        "攻击总次数、攻击峰值、肉鸡总数、\nTOP10今日被攻击界面、TOP10今日被攻\n击IP、CC攻击趋势、CC攻击统计地图",
+        "今天、昨天、7\n天、自定义30天\n内"
+      ],
+      [
+        "Bot面板",
+        "请求次数及占比（真人、已知合法Bot、\n已知恶意Bot、未知Bot）、Bot请求次\n数趋势、Bot访问流量趋势、动静态资源\n请求次数趋势、已知Bot活动分析、未\n知Bot活动分析",
+        "今天、昨天、7\n天、自定义30天\n内"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速操作手册.pdf",
+    "headers": [
+      "精准访问控\n制",
+      "命中策略总次数、命中观察次数、命中\n人机识别次数、命中阻断次数、命中封\n禁次数、命中放行次数、命中蜜网牵引\n次数、规则详情列表",
+      "今天、昨天、7\n天、自定义30天\n内"
+    ],
+    "rows": [
+      [
+        "可视化推演",
+        "实时展示WAF攻击数据",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速解决方案.pdf",
+    "headers": [
+      "专家服务（7*24小时）\n汇聚白山顶尖安全专家，作为值守团队上升响应通道。为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航\n等专家级安全服务。拥有10年一线安服实战经验积累，服务千家政企客户，获得高度认可，包括：两会、国庆、HW、重大活动、安全运\n营等。\n售后服务 产品托管 渗透测试 重保护航 应急响应"
+    ],
+    "rows": [
+      [
+        "责任共担、联合运营"
+      ],
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速解决方案.pdf",
+    "headers": [
+      ""
+    ],
+    "rows": [
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速解决方案.pdf",
+    "headers": [
+      "典型案例1：中国政府网\n白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系，为两会重点保驾\n护航。在会前、会中、会后三个阶段做了充足的准备预案。两会期间全国用户访问体验优秀、0次事故、流量突发时服务平稳。\n相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源、7*24小时专家服务、运营可视化\n关键实施成果\n安全事故 0次 相比未加速性能提升 200% 源站减压 87% 持续在线的高可用服务 99.9%"
+    ],
+    "rows": [
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速解决方案.pdf",
+    "headers": [
+      "典型案例2：银联商务\n银联商务是国内领先的支付机构，累计服务包括大中型、知名企业在内的各类商户数量超过1,800万家，累计铺设终端超过2,900万台，实体\n服务网络覆盖中国大陆所有地级以上城市及港澳地区，并拓展至96%的县域，横跨零售批发、生活服务、金融地产、文旅教育、交通出行、\n医疗健康、政务公缴等多个行业。\n2021年4月，白山基于自身充足的高防资源储备、优秀的调度算法、高效的回源优化以及定制平台级异构方案连续第四年中标了银联商务总公\n司互联网DDOS云防护综合接入服务采购项目。\n相关产品：WAF、DDoS防护、全站加速、回源优化、定制化监控系统、平台级异构方案\n关键实施成果\n12组 1.3亿次\n独享资源套餐 涉及域名 500+ 非标端口转发 450+ 日均处理请求"
+    ],
+    "rows": [
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "Web安全加速解决方案.pdf",
+    "headers": [
+      "典型案例3：久事公交\n上海久事公共交通集团有限公司(原巴士公交集团)是一家国有独资专业从事城市公交客运的大型骨干企业，公司下辖5家区域性公交营\n运企业。一直以来，公交都在全面加强网站安全保护⼯作，加强网站安全监测、测评和检查，查找网站安全风险和技术隐患并及时整\n改，提高网站抵御攻击破坏的能力。\n2022年10月，白山基于统一边缘云安全平台中标久事公交信息系统网络安全服务采购项目，在隐藏久事公交源站的同时，为HTTP、\nHTTPS、TCP等业务系统提供云防和态势感知安全防护，显著提高久事公交各业务系统的整体安全建设水平。\n相关产品： WAF、DDoS防护、态势感知、重保驻场、应急演练、7*24小时专家服务、运营可视化\n关键实施成果\n业务系统接入 50+ Ipv6规模化部署 0改造 在线高可用 99.9% 年度攻防演练 2次"
+    ],
+    "rows": [
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+    "headers": [
+      "业务类型",
+      "个数"
+    ],
+    "rows": [
+      [
+        "核心业务系统",
+        ""
+      ],
+      [
+        "管理系统-登录页",
+        ""
+      ],
+      [
+        "总计",
+        ""
+      ]
+    ],
+    "nearest_heading": "高风险资产业务类型分布统计详情"
+  },
+  {
+    "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+    "headers": [
+      "业务类型",
+      "数量"
+    ],
+    "rows": [
+      [
+        "CentOS 默认页面",
+        ""
+      ],
+      [
+        "JSON数据",
+        ""
+      ],
+      [
+        "信息系统-首页",
+        ""
+      ],
+      [
+        "总计",
+        ""
+      ]
+    ],
+    "nearest_heading": "中风险资产业务类型分布统计详情"
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "扫描对象\nrsbot.lvluoyun.com\n2023-04-06 15:15:18\nYUNDUN Web漏洞扫描报告\n上海云盾信息技术有限公司\n本报告由上海云盾信息技术有限公司生成，如果您对报告有任何疑问，可联系：021-60310101\n1"
+    ],
+    "rows": [
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      ""
+    ],
+    "rows": [
+      [
+        "扫描对象\nrsbot.lvluoyun.com\n2023-04-06 15:15:18\nYUNDUN Web漏洞扫描报告"
+      ],
+      [
+        "YUNDUN Web漏洞扫描报告"
+      ],
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "YUNDUN Web漏洞扫描报告\n目录\n1. 安全概况\n2. 漏洞统计\n3. 漏洞详情\n3.1. 高危漏洞\n3.2. 中危漏洞\n3.3. 低危漏洞\n3.4. 信息收集\n4. 附录: 漏洞定义\n2",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "安全概况",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞统计",
+        ""
+      ],
+      [
+        "漏洞详情",
+        ""
+      ],
+      [
+        "3.1.",
+        "高危漏洞"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "3.4.",
+      "信息收集"
+    ],
+    "rows": [
+      [
+        "4.",
+        "附录: 漏洞定义",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "YUNDUN Web漏洞扫描报告\n1. 安全概况\n账号 1208010487@qq.com\n目标站点 http:// rsbot.lvluoyun.com\n起始URL http://rsbot.lvluoyun.com\n高危： 1\n中危： 1\n漏洞类型 低危： 6\n信息： 2\n合计： 10\nOWASP漏洞个数 36\n漏洞数量 43\n扫描模式 web全面扫描\n执行方式 立即扫描\n开始： 2023-04-06 15:15:18\n时间统计 结束：\n历时：\n3",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "账号",
+      "1208010487@qq.com"
+    ],
+    "rows": [
+      [
+        "目标站点",
+        "http:// rsbot.lvluoyun.com"
+      ],
+      [
+        "起始URL",
+        "http://rsbot.lvluoyun.com"
+      ],
+      [
+        "漏洞类型",
+        "高危： 1\n中危： 1\n低危： 6\n信息： 2\n合计： 10"
+      ],
+      [
+        "OWASP漏洞个数",
+        "36"
+      ],
+      [
+        "漏洞数量",
+        "43"
+      ],
+      [
+        "扫描模式",
+        "web全面扫描"
+      ],
+      [
+        "执行方式",
+        "立即扫描"
+      ],
+      [
+        "时间统计",
+        "开始： 2023-04-06 15:15:18\n结束：\n历时："
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "YUNDUN Web漏洞扫描报告\n2. 漏洞统计\n漏洞等级风险分布：\n总总计计\n1100\nOWASP Top 10 占比分布：\n4",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "YUNDUN Web漏洞扫描报告\n漏洞列表：\n漏洞名称 类型 数量 漏洞等级\nSpring Framework 远程命令执行漏\n命令注入 1 高危\n洞\n表单CSRF攻击 跨站脚本攻击 31 中危\n响应头X-Frame-Options字段检测 点击劫持 1 低危\n发现电子邮件地址模式 信息泄露 1 低危\n登录验证码检测 逻辑错误 1 低危\n响应头Server字段检测 信息泄露 1 低危\n启用TRACE 和 TRACK HTTP方法 命令注入 1 低危\n危险的HTTP请求方法 命令注入 1 低危\n恶意链接检测 外链 4 信息\n响应头X-XSS-Protection字段检测 跨站脚本攻击 1 信息\n5",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "漏洞名称",
+      "类型",
+      "数量",
+      "漏洞等级"
+    ],
+    "rows": [
+      [
+        "Spring Framework 远程命令执行漏\n命令注入 1 高危\n洞",
+        "",
+        "",
+        ""
+      ],
+      [
+        "表单CSRF攻击",
+        "跨站脚本攻击",
+        "31",
+        "中危"
+      ],
+      [
+        "响应头X-Frame-Options字段检测 点击劫持 1 低危",
+        "",
+        "",
+        ""
+      ],
+      [
+        "发现电子邮件地址模式",
+        "信息泄露",
+        "1",
+        "低危"
+      ],
+      [
+        "登录验证码检测 逻辑错误 1 低危",
+        "",
+        "",
+        ""
+      ],
+      [
+        "响应头Server字段检测",
+        "信息泄露",
+        "1",
+        "低危"
+      ],
+      [
+        "启用TRACE 和 TRACK HTTP方法 命令注入 1 低危",
+        "",
+        "",
+        ""
+      ],
+      [
+        "危险的HTTP请求方法",
+        "命令注入",
+        "1",
+        "低危"
+      ],
+      [
+        "恶意链接检测 外链 4 信息",
+        "",
+        "",
+        ""
+      ],
+      [
+        "响应头X-XSS-Protection字段检测",
+        "跨站脚本攻击",
+        "1",
+        "信息"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "YUNDUN Web漏洞扫描报告\n3. 漏洞详情\n3.1 高危漏洞\nSpring Framework 远程命令执行漏洞 高危 收起详情\nSpring core 是Spring系列产品中用来负责发现、创建并处理b\nean之间的关系的一个工具包，是一个包含Spring 框架基本的核\n心工具包，Spring其他组件都要使用到这个包。\n漏洞描述\n未经身份验证的攻击者可以使用此漏洞进行远程任意代码执行。\n该漏洞广泛存在于Spring 框架以及衍生的框架中，JDK 9.0及\n以上版本会受到影响。\nURL http://rsbot.lvluoyun.com\n1、建议受影响的用户暂时采用WAF防护，可参考：\nhttps://blog.csdn.net/feeltouch/article/details/12384\n5063\n解决方案\n2、目前厂商暂未发布修复措施解决此安全问题，建议使用此软件\n的用户随时关注厂商主页或参考网址以获取解决办法：\nhttps://spring.io/\n详情 Spring Framework 远程命令执行\nGET http://rsbot.lvluoyun.com\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\n漏洞验证\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-type:text/html;charset=utf-8\n响应\nRiversecurity-Revol\n6",
+        "YUNDUN Web漏洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "3. 漏洞详情\n3.1 高危漏洞\nSpring Framework 远程命令执行漏洞 高危 收起详情\nSpring core 是Spring系列产品中用来负责发现、创建并处理b\nean之间的关系的一个工具包，是一个包含Spring 框架基本的核\n心工具包，Spring其他组件都要使用到这个包。\n漏洞描述\n未经身份验证的攻击者可以使用此漏洞进行远程任意代码执行。\n该漏洞广泛存在于Spring 框架以及衍生的框架中，JDK 9.0及\n以上版本会受到影响。\nURL http://rsbot.lvluoyun.com\n1、建议受影响的用户暂时采用WAF防护，可参考：\nhttps://blog.csdn.net/feeltouch/article/details/12384\n5063\n解决方案\n2、目前厂商暂未发布修复措施解决此安全问题，建议使用此软件\n的用户随时关注厂商主页或参考网址以获取解决办法：\nhttps://spring.io/\n详情 Spring Framework 远程命令执行\nGET http://rsbot.lvluoyun.com\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\n漏洞验证\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-type:text/html;charset=utf-8\n响应\nRiversecurity-Revol\n6",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "Spring Framework 远程命令执行漏洞 高危 收起详情",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞描述\nURL\n解决方案\n漏洞验证",
+        "Spring core 是Spring系列产品中用来负责发现、创建并处理b\nean之间的关系的一个工具包，是一个包含Spring 框架基本的核\n心工具包，Spring其他组件都要使用到这个包。\n未经身份验证的攻击者可以使用此漏洞进行远程任意代码执行。\n该漏洞广泛存在于Spring 框架以及衍生的框架中，JDK 9.0及\n以上版本会受到影响。",
+        ""
+      ],
+      [
+        "",
+        "http://rsbot.lvluoyun.com",
+        ""
+      ],
+      [
+        "",
+        "1、建议受影响的用户暂时采用WAF防护，可参考：\nhttps://blog.csdn.net/feeltouch/article/details/12384\n5063\n2、目前厂商暂未发布修复措施解决此安全问题，建议使用此软件\n的用户随时关注厂商主页或参考网址以获取解决办法：\nhttps://spring.io/",
+        ""
+      ],
+      [
+        "",
+        "详情\n请求\n响应",
+        "Spring Framework 远程命令执行"
+      ],
+      [
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-type:text/html;charset=utf-8\nRiversecurity-Revol"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\n3.2 中危漏洞\n表单CSRF攻击 中危 收起详情\n所谓的CSRF(跨站请求伪造)攻击，就是攻击者盗用了被攻击者的\n身份，以被攻击者的名义发送恶意请求。CSRF漏洞可能会危及最\n漏洞描述\n终用户的数据和操作，如果被攻击对象是管理员，可能会危及整个\nWeb应用程序。\nURL\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n59\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n57\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n64\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n60\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n11\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n20\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n12\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n24\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n62\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n61\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n22\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n14\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n44\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n16\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n18\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n43\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n65\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n15\n7",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "表单CSRF攻击 中危 收起详情",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞描述\nURL",
+        "所谓的CSRF(跨站请求伪造)攻击，就是攻击者盗用了被攻击者的\n身份，以被攻击者的名义发送恶意请求。CSRF漏洞可能会危及最\n终用户的数据和操作，如果被攻击对象是管理员，可能会危及整个\nWeb应用程序。"
+      ],
+      [
+        "",
+        "http://rsbot.lvluoyun.com/sqli-labs-master/Less-\n59\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n57\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n64\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n60\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n11\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n20\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n12\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n24\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n62\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n61\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n22\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n14\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n44\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n16\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n18\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n43\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n65\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n15\n7"
+      ],
+      [
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "解决方案\n漏洞验证",
+        "YUNDUN Web漏\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n37\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n56\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n45\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n19\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n21\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n58\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n34\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n63\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n13\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n42\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n17\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n54\nhttp://rsbot.lvluoyun.com/sqli-labs-master/Less-\n55",
+        "",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "详细检查该页面表单是否需要CSRF防护。\n如果需要，解决方法如下：\n1.使用token，增加一隐藏表单项，服务器校验该token合法性。",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-59\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-59/\n8",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-59\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-57\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-57/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:40 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:40 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\n请求\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-64\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n9",
+        "YUNDUN Web漏\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-57\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-57/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:40 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:40 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-64/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:42 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:42 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-60\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-60/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\n请求\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-11\nHost: rsbot.lvluoyun.com\n10",
+        "YUNDUN Web漏",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-64/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:42 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:42 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-60\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-60/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-11/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:31 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-20\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-20/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:34 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\n请求\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-12\nHost: rsbot.lvluoyun.com\n11",
+        "YUNDUN Web漏\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-11/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:31 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-20\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-20/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:34 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-12/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:31 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-24\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-24/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=o43qr712jj2i9qknb2re\n72ied7; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:35 GMT\ncontent-type:text/html; charset=UTF-8\n详情\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。\n12",
+        "YUNDUN Web漏\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-12/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:31 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-24\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-24/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=o43qr712jj2i9qknb2re\n72ied7; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:35 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-62\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-62/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-61\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-61/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\n13",
+        "YUNDUN Web漏",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-62\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-62/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-61\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-22\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-22/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:35 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-14\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-14/\nx-powered-by:PHP/5.6.40\n14",
+        "YUNDUN Web漏\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-22\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-22/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:35 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-14\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:31 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-44\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-44/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=t1kjnpkd7i71guq7tsn9f\nosdh0; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:38 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-16\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n15",
+        "YUNDUN Web漏\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:31 GMT\ncontent-type:text/html; charset=UTF-8",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-44\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-44/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=t1kjnpkd7i71guq7tsn9f\nosdh0; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:38 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-16\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\n响应 HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-16/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:32 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-18\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-18/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:33 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-43\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\n16",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。"
+    ],
+    "rows": [
+      [
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-18\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-18/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:33 GMT\ncontent-type:text/html; charset=UTF-8"
+      ],
+      [
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。"
+      ],
+      [
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-43\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\ni-labs-master/Less-43/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=dibue01855gm7fphstm\n1aclqh3; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:38 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-65\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-65/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\n请求\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-15\nHost: rsbot.lvluoyun.com\n17",
+        "YUNDUN Web漏\ni-labs-master/Less-43/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=dibue01855gm7fphstm\n1aclqh3; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:38 GMT\ncontent-type:text/html; charset=UTF-8",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-65\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-65/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-15/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:32 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-37\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-37/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:37 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\n请求\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-56\nHost: rsbot.lvluoyun.com\n18",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-15/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:32 GMT\ncontent-type:text/html; charset=UTF-8"
+    ],
+    "rows": [
+      [
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。"
+      ],
+      [
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-37\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-37/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:37 GMT\ncontent-type:text/html; charset=UTF-8"
+      ],
+      [
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-56/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-45\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-45/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=jolfnrv1j91d4si1udep8\nmo7r0; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:38 GMT\ncontent-type:text/html; charset=UTF-8\n19",
+        "YUNDUN Web漏\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-56/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-45\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-19\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-19/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:34 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-21\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-21/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:35 GMT\ncontent-type:text/html; charset=UTF-8\n详情\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n20",
+        "YUNDUN Web漏",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-19\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-19/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:34 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-21\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-21/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:35 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-58\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-58/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-34\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-34/\nx-powered-by:PHP/5.6.40\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:36 GMT\ncontent-type:text/html; charset=UTF-8\n21",
+        "YUNDUN Web漏\n单。",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-58\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-58/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-34\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-34/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:36 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\n详情 该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-63\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-63/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-13\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-13/\nx-powered-by:PHP/5.6.40\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:32 GMT\ncontent-type:text/html; charset=UTF-8\n22",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-63\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+    ],
+    "rows": [
+      [
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-63/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:41 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:41 GMT\ncontent-type:text/html; charset=UTF-8"
+      ],
+      [
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。"
+      ],
+      [
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-13\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-42\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-42/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=svpjr9pftj2hgn238av1v\naref4; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:38 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-17\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-17/\nx-powered-by:PHP/5.6.40\n23",
+        "YUNDUN Web漏",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-42\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-42/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=svpjr9pftj2hgn238av1v\naref4; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:48:38 GMT\ncontent-type:text/html; charset=UTF-8",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-17\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:33 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-54\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-54/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n响应\n48:40 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:40 GMT\ncontent-type:text/html; charset=UTF-8\n该页面表单容易受到CSRF攻击，请检查该页面所有表\n详情\n单。\nGET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-55\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-55/\n24",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "详情\n请求\n响应\n详情\n请求\n响应",
+        "YUNDUN Web漏\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:33 GMT\ncontent-type:text/html; charset=UTF-8"
+      ],
+      [
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。"
+      ],
+      [
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-54\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-54/\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:40 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:40 GMT\ncontent-type:text/html; charset=UTF-8"
+      ],
+      [
+        "",
+        "",
+        "该页面表单容易受到CSRF攻击，请检查该页面所有表\n单。"
+      ],
+      [
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/sqli-labs-maste\nr/Less-55\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/sql\ni-labs-master/Less-55/\n24"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:40 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:40 GMT\ncontent-type:text/html; charset=UTF-8\n3.3 低危漏洞\n响应头X-Frame-Options字段检测 低危 收起详情\n检测到响应头X-Frame-Options字段缺失或具有不安全值，可能\n漏洞描述 会造成跨站脚本攻击。攻击者会引诱用户点击界面上不可见的链\n接，从而泄露机密信息或执行恶意操作。\nURL http://rsbot.lvluoyun.com/\n修改Web服务器配置，添加X-Frame-Options响应头。赋值有\n以下三种：\n1. DENY：不能被嵌入到任何iframe或frame中。\n解决方案 2. SAMEORIGIN：页面只能被本站页面嵌入到iframe或者fra\nme中。\n3. ALLOW-FROM http://www.example.com：只能被嵌入\n到指定域名的框架中。\n漏洞验证\n响应头未检测到X-Frame-Options或Frame-Options\n详情\n字段\nGET http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/\naccept-ranges:bytes\nvary:Accept-Encoding\nserver:*****\n25",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "YUNDUN Web漏\nx-powered-by:PHP/5.6.40\nset-cookie:challenge=7077dcdb25617c33f5b3\n497451c6807f; expires=Sat, 06-May-2023 07:\n48:40 GMT; Max-Age=2592000\nvary:Accept-Encoding\nserver:*****\nconnection:close\ndate:Thu, 06 Apr 2023 07:48:40 GMT\ncontent-type:text/html; charset=UTF-8"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "响应头X-Frame-Options字段检测 低危 收起详情",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞描述\nURL\n解决方案\n漏洞验证",
+        "检测到响应头X-Frame-Options字段缺失或具有不安全值，可能\n会造成跨站脚本攻击。攻击者会引诱用户点击界面上不可见的链\n接，从而泄露机密信息或执行恶意操作。",
+        ""
+      ],
+      [
+        "",
+        "http://rsbot.lvluoyun.com/",
+        ""
+      ],
+      [
+        "",
+        "修改Web服务器配置，添加X-Frame-Options响应头。赋值有\n以下三种：\n1. DENY：不能被嵌入到任何iframe或frame中。\n2. SAMEORIGIN：页面只能被本站页面嵌入到iframe或者fra\nme中。\n3. ALLOW-FROM http://www.example.com：只能被嵌入\n到指定域名的框架中。",
+        ""
+      ],
+      [
+        "",
+        "详情\n请求\n响应",
+        "响应头未检测到X-Frame-Options或Frame-Options\n字段"
+      ],
+      [
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/\naccept-ranges:bytes\nvary:Accept-Encoding\nserver:*****\n25"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\nlast-modified:Thu, 20 Oct 2022 02:51:30 GMT\nconnection:close\netag:\"44b-5eb6e66fe1f63\"\ndate:Thu, 06 Apr 2023 07:51:51 GMT\ncontent-type:text/html\n发现电子邮件地址模式 低危 收起详情\n漏洞描述 发现页面上存在电子邮箱地址，可能存在敏感信息泄露。\nURL http://rsbot.lvluoyun.com/pikachu\n解决方案 建议删除页面上不必要存在的电子邮箱地址。\n检测到邮件信息，可能导致信息泄露: 1061321987@q\n详情\nq.com\nGET http://rsbot.lvluoyun.com/pikachu\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/pik\n漏洞验证\nachu/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=ocbhhtdm4ta64ipm9ch\n590g950; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\n响应 vary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:52:05 GMT\ncontent-type:text/html;charset=utf-8\n登录验证码检测 低危 收起详情\n漏洞描述\n登录页面未发现验证码验证环节，攻击者可能锁定指定的用户名遍\n26",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "YUNDUN Web漏\nlast-modified:Thu, 20 Oct 2022 02:51:30 GMT\nconnection:close\netag:\"44b-5eb6e66fe1f63\"\ndate:Thu, 06 Apr 2023 07:51:51 GMT\ncontent-type:text/html"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "发现电子邮件地址模式 低危 收起详情",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞描述\nURL\n解决方案\n漏洞验证",
+        "发现页面上存在电子邮箱地址，可能存在敏感信息泄露。",
+        ""
+      ],
+      [
+        "",
+        "http://rsbot.lvluoyun.com/pikachu",
+        ""
+      ],
+      [
+        "",
+        "建议删除页面上不必要存在的电子邮箱地址。",
+        ""
+      ],
+      [
+        "",
+        "详情\n请求\n响应",
+        "检测到邮件信息，可能导致信息泄露: 1061321987@q\nq.com"
+      ],
+      [
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/pikachu\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/pik\nachu/\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=ocbhhtdm4ta64ipm9ch\n590g950; path=/\nexpires:Thu, 19 Nov 1981 08:52:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-store, no-cache, must-revali\ndate, post-check=0, pre-check=0\ndate:Thu, 06 Apr 2023 07:52:05 GMT\ncontent-type:text/html;charset=utf-8"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "登录验证码检测 低危 收起详情"
+    ],
+    "rows": [
+      [
+        "漏洞描述\n登录页面未发现验证码验证环节，攻击者可能锁定指定的用户名遍\n26"
+      ],
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\n历密码字典，也可以锁定指定弱密码遍历用户名，将存在弱密码爆\n破风险。即使攻击者无法成功爆破，也可以通过遍历大量随机用户\n名和密码，消耗数据库性能资源，达到类似CC攻击的效果。如果\n网站已采用拖动滑块或其他验证方式，或者限制了接口访问频率，\n将会降低这一风险。\nURL http://rsbot.lvluoyun.com/dvwa/login.php\n使用图形验证码或滑块拖动等其他验证方式，阻止程序或脚本的暴\n解决方案 力登录行为。在反向代理服务器层面对同一IP对登录接口的访问频\n率限制也可以在一定程度上降低风险。\n漏洞验证\n详情 登录页面未设置验证码校验\nGET http://rsbot.lvluoyun.com/dvwa/login.php\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n响应\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/dv\nwa/login.php\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=km3lf9usvekovj5lgpjh1\nof0k3; path=/, PHPSESSID=km3lf9usvekovj5lg\npjh1of0k3; path=/; httponly, security=impossi\nble; httponly\nexpires:Tue, 23 Jun 2009 12:00:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-cache, must-revalidate\ndate:Thu, 06 Apr 2023 07:48:46 GMT\ncontent-type:text/html;charset=utf-8\n<!DOCTYPE html>\n<html lang=\"en-GB\">\n<head>\n<meta http-equiv=\"Content-Type\" co\n27",
+        "",
+        "",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "http://rsbot.lvluoyun.com/dvwa/login.php",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "使用图形验证码或滑块拖动等其他验证方式，阻止程序或脚本的暴\n力登录行为。在反向代理服务器层面对同一IP对登录接口的访问频\n率限制也可以在一定程度上降低风险。",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "详情\n请求\n响应",
+        "登录页面未设置验证码校验",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/dvwa/login.php\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/dv\nwa/login.php\nx-powered-by:PHP/5.6.40\nset-cookie:PHPSESSID=km3lf9usvekovj5lgpjh1\nof0k3; path=/, PHPSESSID=km3lf9usvekovj5lg\npjh1of0k3; path=/; httponly, security=impossi\nble; httponly\nexpires:Tue, 23 Jun 2009 12:00:00 GMT\nvary:Accept-Encoding\nserver:*****\nconnection:close\npragma:no-cache\ncache-control:no-cache, must-revalidate\ndate:Thu, 06 Apr 2023 07:48:46 GMT\ncontent-type:text/html;charset=utf-8\n<!DOCTYPE html>\n<html lang=\"en-GB\">\n<head>\n<meta http-equiv=\"Content-Type\" co\n27",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "YUNDUN Web漏\nntent=\"text/html; charset=UTF-8\" />\n<title>Login :: Damn Vulnerable Web\nApplication (DVWA) v1.10 *Development*</ti\ntle>\n<link rel=\"stylesheet\" type=\"text/cs\ns\" href=\"dvwa/css/login.css\" />\n</head>\n<body>\n<div id=\"wrapper\">\n<div id=\"header\">\n<br />\n<p><img src=\"dvwa/images/login_logo.p\nng\" /></p>\n<br />\n</div> <!--<div id=\"header\">-->\n<div id=\"content\">\n<form action=\"login.php\" method=\"pos\nt\">\n<fieldset>\n<label for=\"user\">Username</la\nbel> <input type=\"text\" class=\"loginInput\" si\nze=\"20\" name=\"username\"><br />\n<label for=\"pass\">Password</lab\nel> <input type=\"password\" class=\"loginInpu\nt\" AUTOCOMPLETE=\"off\" size=\"20\" name=\"pa\nssword\"><br />\n<br />\n28",
+        "洞扫描报告",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\n<p class=\"submit\"><input type\n=\"submit\" value=\"Login\" name=\"Login\"></p>\n</fieldset>\n<input type='hidden' name='user_token'\nvalue='8c173371d7d84844f0cf0f5495eeda74'\n/>\n</form>\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<!-- <img src=\"dvwa/images/RandomStor\nm.png\" /> -->\n</div > <!--<div id=\"content\">-->\n<div id=\"footer\">\n<p><a href=\"https://github.com/digininj\na/DVWA/\" target=\"_blank\">Damn Vulnerable\nWeb Application (DVWA)</a></p>\n</div> <!--<div id=\"footer\"> -->\n</div> <!--<div id=\"wrapper\"> -->\n</body>\n</html><script type=\"text/javascript\" data-r\nevol src=\"https://detector.riveryun.com/4h2u\nWW2S/p7MTTJpD.js?version=1.5.4&tenant_id=\nrevol94856632&host=rsbot.lvluoyun.com\"></\nscript>\n29",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "YUNDUN Web漏\n<p class=\"submit\"><input type\n=\"submit\" value=\"Login\" name=\"Login\"></p>\n</fieldset>\n<input type='hidden' name='user_token'\nvalue='8c173371d7d84844f0cf0f5495eeda74'\n/>\n</form>\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<!-- <img src=\"dvwa/images/RandomStor\nm.png\" /> -->\n</div > <!--<div id=\"content\">-->\n<div id=\"footer\">\n<p><a href=\"https://github.com/digininj\na/DVWA/\" target=\"_blank\">Damn Vulnerable\nWeb Application (DVWA)</a></p>\n</div> <!--<div id=\"footer\"> -->\n</div> <!--<div id=\"wrapper\"> -->\n</body>\n</html><script type=\"text/javascript\" data-r\nevol src=\"https://detector.riveryun.com/4h2u\nWW2S/p7MTTJpD.js?version=1.5.4&tenant_id=\nrevol94856632&host=rsbot.lvluoyun.com\"></\nscript>"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\n响应头Server字段检测 低危 收起详情\n响应头部的Server字段包含服务器信息，攻击者可通过获取服务\n漏洞描述\n器版本信息，收集相关漏洞，进行特定的攻击。\nURL http://rsbot.lvluoyun.com/\n解决方案 建议不要在HTTP响应头部返回Server字段。\n详情 响应头检测到Server字段，可能泄露敏感信息: *****\n{'Accept-Language': 'zh-cn,zh;q=0.8,en-us;q=\n0.5,en;q=0.3', 'Accept-Encoding': 'identity',\n'User-Agent': 'Mozilla/5.0 (Macintosh; Intel M\nac OS X 10.11; rv:47.0) Gecko/20100101 Firef\nox/47.0', 'Host': 'rsbot.lvluoyun.com', 'Cooki\ne': '', 'Content-Type': 'application/x-www-form\n请求 -urlencoded'} http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\n漏洞验证\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/\naccept-ranges:bytes\nvary:Accept-Encoding\nserver:*****\n响应\nlast-modified:Thu, 20 Oct 2022 02:51:30 GMT\nconnection:close\netag:\"44b-5eb6e66fe1f63\"\ndate:Thu, 06 Apr 2023 07:47:47 GMT\ncontent-type:text/html\n启用TRACE 和 TRACK HTTP方法 低危 收起详情\nTRACE 可让客户端查看在请求链的另一端收到什么，并将这项数\n漏洞描述\n据用于测试或诊断信息。\nURL http://rsbot.lvluoyun.com/\n解决方案 建议关闭HTTP的TRACE方法。\n30",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "响应头Server字段检测 低危 收起详情",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞描述\nURL\n解决方案\n漏洞验证",
+        "响应头部的Server字段包含服务器信息，攻击者可通过获取服务\n器版本信息，收集相关漏洞，进行特定的攻击。",
+        ""
+      ],
+      [
+        "",
+        "http://rsbot.lvluoyun.com/",
+        ""
+      ],
+      [
+        "",
+        "建议不要在HTTP响应头部返回Server字段。",
+        ""
+      ],
+      [
+        "",
+        "详情\n请求\n响应",
+        "响应头检测到Server字段，可能泄露敏感信息: *****"
+      ],
+      [
+        "",
+        "",
+        "{'Accept-Language': 'zh-cn,zh;q=0.8,en-us;q=\n0.5,en;q=0.3', 'Accept-Encoding': 'identity',\n'User-Agent': 'Mozilla/5.0 (Macintosh; Intel M\nac OS X 10.11; rv:47.0) Gecko/20100101 Firef\nox/47.0', 'Host': 'rsbot.lvluoyun.com', 'Cooki\ne': '', 'Content-Type': 'application/x-www-form\n-urlencoded'} http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/\naccept-ranges:bytes\nvary:Accept-Encoding\nserver:*****\nlast-modified:Thu, 20 Oct 2022 02:51:30 GMT\nconnection:close\netag:\"44b-5eb6e66fe1f63\"\ndate:Thu, 06 Apr 2023 07:47:47 GMT\ncontent-type:text/html"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "启用TRACE 和 TRACK HTTP方法 低危 收起详情",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞描述\nURL\n解决方案",
+        "TRACE 可让客户端查看在请求链的另一端收到什么，并将这项数\n据用于测试或诊断信息。"
+      ],
+      [
+        "",
+        "http://rsbot.lvluoyun.com/"
+      ],
+      [
+        "",
+        "建议关闭HTTP的TRACE方法。"
+      ],
+      [
+        "",
+        "30"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\n漏洞验证 详情 该域名支持TRACE请求类型\nOPTIONS http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\nserver:*****\nconnection:close\n响应\nallow:POST,OPTIONS,HEAD,GET,TRACE\ndate:Thu, 06 Apr 2023 07:49:17 GMT\ncontent-type:text/html\n危险的HTTP请求方法 低危 收起详情\n不安全的HTTP方法一般包括：TRACE、PUT、DELETE、COP\nY 等。其中最常见的为TRACE方法可以回显服务器收到的请求，\n漏洞描述\n主要用于测试或诊断，攻击者可利用该方法进行跨站跟踪攻击（即\nXST攻击），从而进行网站钓鱼、窃取cookie等。\nURL http://rsbot.lvluoyun.com/\n如果服务器不需要支持WebDAV，请务必禁用它，或禁止不必要\n解决方案\n的HTTP 方法，只留GET、POST方法。\n详情 该域名危险的HTTP请求类型： OPTIONS , TRACE\nOPTIONS http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\n漏洞验证\nox/3.5\nHTTP/1.1 200 OK\nserver:*****\nconnection:close\n响应\nallow:POST,OPTIONS,HEAD,GET,TRACE\ndate:Thu, 06 Apr 2023 07:45:07 GMT\ncontent-type:text/html\n31",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "YUNDUN Web漏\n漏洞验证 详情 该域名支持TRACE请求类型\nOPTIONS http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\nHTTP/1.1 200 OK\nserver:*****\nconnection:close\n响应\nallow:POST,OPTIONS,HEAD,GET,TRACE\ndate:Thu, 06 Apr 2023 07:49:17 GMT\ncontent-type:text/html",
+        ""
+      ],
+      [
+        "",
+        "OPTIONS http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "HTTP/1.1 200 OK\nserver:*****\nconnection:close\nallow:POST,OPTIONS,HEAD,GET,TRACE\ndate:Thu, 06 Apr 2023 07:49:17 GMT\ncontent-type:text/html"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "危险的HTTP请求方法 低危 收起详情",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞描述\nURL\n解决方案\n漏洞验证",
+        "不安全的HTTP方法一般包括：TRACE、PUT、DELETE、COP\nY 等。其中最常见的为TRACE方法可以回显服务器收到的请求，\n主要用于测试或诊断，攻击者可利用该方法进行跨站跟踪攻击（即\nXST攻击），从而进行网站钓鱼、窃取cookie等。",
+        ""
+      ],
+      [
+        "",
+        "http://rsbot.lvluoyun.com/",
+        ""
+      ],
+      [
+        "",
+        "如果服务器不需要支持WebDAV，请务必禁用它，或禁止不必要\n的HTTP 方法，只留GET、POST方法。",
+        ""
+      ],
+      [
+        "",
+        "详情\n请求\n响应",
+        "该域名危险的HTTP请求类型： OPTIONS , TRACE"
+      ],
+      [
+        "",
+        "",
+        "OPTIONS http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "",
+        "HTTP/1.1 200 OK\nserver:*****\nconnection:close\nallow:POST,OPTIONS,HEAD,GET,TRACE\ndate:Thu, 06 Apr 2023 07:45:07 GMT\ncontent-type:text/html"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\n3.4 信息\n恶意链接检测 信息 收起详情\n恶意链接是指攻击者通过入侵或者其他方式控制了网站的权限，修\n改网站源代码，加入指向自己网站的反向链接代码。其目的是优化\n漏洞描述\n自己网站中的一些关键字在搜索引擎中的排名，或是提高自己网站\n的搜索引擎权重。\nhttps://github.com/digininja/DVWA/\nhttp://120.76.55.186:3000\nURL\nhttp://120.76.55.186:3000/\nhttps://github.com/zhuifengshaonianhanlu\n解决方案\n网站上出现恶意链接，网站可能已经被挂马，恢复措施如下：\n1. 整站被挂马，最快速的恢复方法是，除开数据库、上传目录之\n外，替换掉其他所有文件。\n2. 仔细检查网站上传目录存放的文件，很多木马伪装成图片保存\n在上传目录，你直接把上传文件夹下载到本地，用缩略图的形式，\n查看是不是图片，如果不显示，则一律删除。\n3. 数据库里面存在木马，则把数据库的木马代码清除！可以采用\n查找替换。\n4. 如果网站源文件没有，则需要FTP下载网站文件，然后再DW\n里面，用替换清除的方式一个个清除，注意网站的木马数，如果被\n挂了很多不同的，必须多多检查！\n预防措施：\n1. 建议用户通过ftp来上传、维护网页，尽量不安装asp的上传程\n序。\n2. 对asp上传程序的调用一定要进行身份认证，并只允许信任的\n人使用上传程序。\n这其中包括各种新闻发布、商城及论坛程序，只要可以上传文件的\nasp都要进行身份认证!\n3. asp程序管理员的用户名和密码要有一定复杂性，不能过于简\n单，还要注意定期更换。\n4. 到正规网站下载asp程序，下载后要对其数据库名称和存放路\n径进行修改，数据库文件名称也要有一定复杂性。\n5. 要尽量保持程序是最新版本。\n6. 不要在网页上加注后台管理程序登陆页面的链接。\n7. 为防止程序有未知漏洞，可以在维护后删除后台管理程序的登\n陆页面，下次维护时再通过ftp上传即可。\n32",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "恶意链接检测 信息 收起详情",
+      ""
+    ],
+    "rows": [
+      [
+        "恶意链接是指攻击者通过入侵或者其他方式控制了网站的权限，修\n改网站源代码，加入指向自己网站的反向链接代码。其目的是优化\n漏洞描述\n自己网站中的一些关键字在搜索引擎中的排名，或是提高自己网站\n的搜索引擎权重。\nhttps://github.com/digininja/DVWA/\nhttp://120.76.55.186:3000\nURL\nhttp://120.76.55.186:3000/\nhttps://github.com/zhuifengshaonianhanlu\n解决方案\n网站上出现恶意链接，网站可能已经被挂马，恢复措施如下：\n1. 整站被挂马，最快速的恢复方法是，除开数据库、上传目录之\n外，替换掉其他所有文件。\n2. 仔细检查网站上传目录存放的文件，很多木马伪装成图片保存\n在上传目录，你直接把上传文件夹下载到本地，用缩略图的形式，\n查看是不是图片，如果不显示，则一律删除。\n3. 数据库里面存在木马，则把数据库的木马代码清除！可以采用\n查找替换。\n4. 如果网站源文件没有，则需要FTP下载网站文件，然后再DW\n里面，用替换清除的方式一个个清除，注意网站的木马数，如果被\n挂了很多不同的，必须多多检查！\n预防措施：\n1. 建议用户通过ftp来上传、维护网页，尽量不安装asp的上传程\n序。\n2. 对asp上传程序的调用一定要进行身份认证，并只允许信任的\n人使用上传程序。\n这其中包括各种新闻发布、商城及论坛程序，只要可以上传文件的\nasp都要进行身份认证!\n3. asp程序管理员的用户名和密码要有一定复杂性，不能过于简\n单，还要注意定期更换。\n4. 到正规网站下载asp程序，下载后要对其数据库名称和存放路\n径进行修改，数据库文件名称也要有一定复杂性。\n5. 要尽量保持程序是最新版本。\n6. 不要在网页上加注后台管理程序登陆页面的链接。\n7. 为防止程序有未知漏洞，可以在维护后删除后台管理程序的登\n陆页面，下次维护时再通过ftp上传即可。\n32",
+        "恶意链接是指攻击者通过入侵或者其他方式控制了网站的权限，修\n改网站源代码，加入指向自己网站的反向链接代码。其目的是优化\n自己网站中的一些关键字在搜索引擎中的排名，或是提高自己网站\n的搜索引擎权重。"
+      ],
+      [
+        "",
+        "https://github.com/digininja/DVWA/\nhttp://120.76.55.186:3000\nhttp://120.76.55.186:3000/\nhttps://github.com/zhuifengshaonianhanlu"
+      ],
+      [
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "YUNDUN Web漏洞扫描报告\n8. 要时常备份数据库等重要文件。\n9. 日常要多维护，并注意空间中是否有来历不明的asp文件。\n10. 一旦发现被入侵，除非自己能识别出所有木马文件，否则要删\n除所有文件。\n11. 定期对网站进行安全的检测，具体可以利用网上一些工具。\n检测到外站链接，如果不是友情链接或其他已知来源，则\n详情\n可能是暗链黑链等恶意链接\n请求 https://github.com/digininja/DVWA/\n响应 暂无\n检测到外站链接，如果不是友情链接或其他已知来源，则\n详情\n可能是暗链黑链等恶意链接\n请求 http://120.76.55.186:3000\n响应 暂无\n漏洞验证\n检测到外站链接，如果不是友情链接或其他已知来源，则\n详情\n可能是暗链黑链等恶意链接\n请求 http://120.76.55.186:3000/\n响应 暂无\n检测到外站链接，如果不是友情链接或其他已知来源，则\n详情\n可能是暗链黑链等恶意链接\n请求 https://github.com/zhuifengshaonianhanlu\n响应 暂无\n响应头X-XSS-Protection字段检测 信息 收起详情\n检测到响应头X-XSS-Protection字段缺失或具有不安全值，可\n漏洞描述 能会造成跨站脚本攻击。攻击者会引诱用户点击界面上不可见的链\n接，从而泄露机密信息或执行恶意操作。\nURL http://rsbot.lvluoyun.com/\n解决方案\n修改Web服务器配置，添加X-XSS-Protection响应头。赋值有\n以下三种：\n33",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞验证",
+        "YUNDUN Web漏\n8. 要时常备份数据库等重要文件。\n9. 日常要多维护，并注意空间中是否有来历不明的asp文件。\n10. 一旦发现被入侵，除非自己能识别出所有木马文件，否则要删\n除所有文件。\n11. 定期对网站进行安全的检测，具体可以利用网上一些工具。",
+        ""
+      ],
+      [
+        "",
+        "详情\n请求\n响应\n详情\n请求\n响应\n详情\n请求\n响应\n详情\n请求\n响应",
+        "检测到外站链接，如果不是友情链接或其他已知来源，则\n可能是暗链黑链等恶意链接"
+      ],
+      [
+        "",
+        "",
+        "https://github.com/digininja/DVWA/"
+      ],
+      [
+        "",
+        "",
+        "暂无"
+      ],
+      [
+        "",
+        "",
+        "检测到外站链接，如果不是友情链接或其他已知来源，则\n可能是暗链黑链等恶意链接"
+      ],
+      [
+        "",
+        "",
+        "http://120.76.55.186:3000"
+      ],
+      [
+        "",
+        "",
+        "暂无"
+      ],
+      [
+        "",
+        "",
+        "检测到外站链接，如果不是友情链接或其他已知来源，则\n可能是暗链黑链等恶意链接"
+      ],
+      [
+        "",
+        "",
+        "http://120.76.55.186:3000/"
+      ],
+      [
+        "",
+        "",
+        "暂无"
+      ],
+      [
+        "",
+        "",
+        "检测到外站链接，如果不是友情链接或其他已知来源，则\n可能是暗链黑链等恶意链接"
+      ],
+      [
+        "",
+        "",
+        "https://github.com/zhuifengshaonianhanlu"
+      ],
+      [
+        "",
+        "",
+        "暂无"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "响应头X-XSS-Protection字段检测 信息 收起详情",
+      ""
+    ],
+    "rows": [
+      [
+        "检测到响应头X-XSS-Protection字段缺失或具有不安全值，可\n漏洞描述 能会造成跨站脚本攻击。攻击者会引诱用户点击界面上不可见的链\n接，从而泄露机密信息或执行恶意操作。\nURL http://rsbot.lvluoyun.com/\n解决方案\n修改Web服务器配置，添加X-XSS-Protection响应头。赋值有\n以下三种：\n33",
+        "检测到响应头X-XSS-Protection字段缺失或具有不安全值，可\n能会造成跨站脚本攻击。攻击者会引诱用户点击界面上不可见的链\n接，从而泄露机密信息或执行恶意操作。"
+      ],
+      [
+        "",
+        "http://rsbot.lvluoyun.com/"
+      ],
+      [
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "YUNDUN Web漏洞扫描报告\n1. 0：关闭对浏览器的xss防护。\n2. 1：开启xss防护。\n3. 1; mode=block：开启xss防护并通知浏览器阻止而不是过\n滤用户注入的脚本。\n详情 响应头未检测到X-XSS-Protection字段\nGET http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n漏洞验证\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/\naccept-ranges:bytes\nvary:Accept-Encoding\nserver:*****\n响应\nlast-modified:Thu, 20 Oct 2022 02:51:30 GMT\nconnection:close\netag:\"44b-5eb6e66fe1f63\"\ndate:Thu, 06 Apr 2023 07:52:50 GMT\ncontent-type:text/html\n34",
+        "YUNDUN Web漏洞扫描报告\n1. 0：关闭对浏览器的xss防护。\n2. 1：开启xss防护。\n3. 1; mode=block：开启xss防护并通知浏览器阻止而不是过\n滤用户注入的脚本。\n详情 响应头未检测到X-XSS-Protection字段\nGET http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\n请求 Accept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5\n漏洞验证\nHTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/\naccept-ranges:bytes\nvary:Accept-Encoding\nserver:*****\n响应\nlast-modified:Thu, 20 Oct 2022 02:51:30 GMT\nconnection:close\netag:\"44b-5eb6e66fe1f63\"\ndate:Thu, 06 Apr 2023 07:52:50 GMT\ncontent-type:text/html",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "漏洞验证",
+        "YUNDUN Web漏\n1. 0：关闭对浏览器的xss防护。\n2. 1：开启xss防护。\n3. 1; mode=block：开启xss防护并通知浏览器阻止而不是过\n滤用户注入的脚本。",
+        ""
+      ],
+      [
+        "",
+        "详情\n请求\n响应",
+        "响应头未检测到X-XSS-Protection字段"
+      ],
+      [
+        "",
+        "",
+        "GET http://rsbot.lvluoyun.com/\nHost: rsbot.lvluoyun.com\nConnection: Keep-alive\nAccept: text/plain\nUser-Agent: Mozilla/5.0 (Windows; U; Windows\nNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef\nox/3.5"
+      ],
+      [
+        "",
+        "",
+        "HTTP/1.1 200 OK\ncontent-location:http://rsbot.lvluoyun.com/\naccept-ranges:bytes\nvary:Accept-Encoding\nserver:*****\nlast-modified:Thu, 20 Oct 2022 02:51:30 GMT\nconnection:close\netag:\"44b-5eb6e66fe1f63\"\ndate:Thu, 06 Apr 2023 07:52:50 GMT\ncontent-type:text/html"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      ""
+    ],
+    "rows": [
+      [
+        "YUNDUN Web漏洞扫描报告\n4 . 附录： 漏洞定义\n漏洞在这个级别通常被披露与安全相关的信息，这\n高危 可能导致误用或利用。 例子包括源代码披露或传播\n身份验证凭证没有加密的通道。\n入侵者可以收集敏感信息应用平台，如准确版本的\n软件使用。 根据这些信息，入侵者可以很容易地利\n中危\n用已知的漏洞特定软件版本。 其他类型的敏感信息\n可能会被披露几行源代码或隐藏目录。\n基本信息披露（如web服务器类似，编程语言）可\n低危 能会使入侵者发现其他漏洞。但缺乏这些信息并不\n使漏洞难找到。\n信息收集的问题包括可见的web应用程序的平台，\n信息 信息代码，或者架构。 它也可以包括web应用程序\n的用户信息。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "demo用例漏扫报告模板.pdf",
+    "headers": [
+      "高危",
+      "漏洞在这个级别通常被披露与安全相关的信息，这\n可能导致误用或利用。 例子包括源代码披露或传播\n身份验证凭证没有加密的通道。"
+    ],
+    "rows": [
+      [
+        "中危",
+        "入侵者可以收集敏感信息应用平台，如准确版本的\n软件使用。 根据这些信息，入侵者可以很容易地利\n用已知的漏洞特定软件版本。 其他类型的敏感信息\n可能会被披露几行源代码或隐藏目录。"
+      ],
+      [
+        "低危",
+        "基本信息披露（如web服务器类似，编程语言）可\n能会使入侵者发现其他漏洞。但缺乏这些信息并不\n使漏洞难找到。"
+      ],
+      [
+        "信息",
+        "信息收集的问题包括可见的web应用程序的平台，\n信息代码，或者架构。 它也可以包括web应用程序\n的用户信息。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "项目",
+      "内容",
+      "来源"
+    ],
+    "rows": [
+      [
+        "公司全称",
+        "上海云盾信息技术有限公司",
+        "来源：企查查"
+      ],
+      [
+        "品牌简称",
+        "云盾 / YUNDUN",
+        "来源：云盾信息.xlsx；官网"
+      ],
+      [
+        "英文名/海外传播名",
+        "Shanghai Yundun Information Technology Co., Ltd.；YUNDUN",
+        "来源：企查查；正式英文口径仍需要贵司确认"
+      ],
+      [
+        "统一社会信用代码",
+        "913101125791845496",
+        "来源：企查查"
+      ],
+      [
+        "法定代表人",
+        "苗辉",
+        "来源：企查查"
+      ],
+      [
+        "登记状态",
+        "存续（在营、开业、在册）",
+        "来源：企查查"
+      ],
+      [
+        "成立日期",
+        "2011-07-28",
+        "来源：企查查"
+      ],
+      [
+        "注册资本",
+        "6000万元",
+        "来源：企查查"
+      ],
+      [
+        "实缴资本",
+        "6000万元",
+        "来源：企查查"
+      ],
+      [
+        "企业类型",
+        "有限责任公司（外商投资企业法人独资）",
+        "来源：企查查"
+      ],
+      [
+        "组织机构代码",
+        "57918454-9",
+        "来源：企查查"
+      ],
+      [
+        "工商注册号",
+        "310117002854001",
+        "来源：企查查"
+      ],
+      [
+        "纳税人识别号",
+        "913101125791845496",
+        "来源：企查查"
+      ],
+      [
+        "纳税人资质",
+        "一般纳税人",
+        "来源：企查查"
+      ],
+      [
+        "国标行业",
+        "其他技术推广服务（M7519）",
+        "来源：企查查"
+      ],
+      [
+        "企查查行业",
+        "IT技术服务",
+        "来源：企查查"
+      ],
+      [
+        "所属集团",
+        "白山云科技",
+        "来源：企查查"
+      ],
+      [
+        "产品信息",
+        "云盾；当前A轮；累计融资1次",
+        "来源：企查查"
+      ],
+      [
+        "注册地址",
+        "上海市闵行区中春路7001号2幢3楼C3058室（邮编200000）",
+        "来源：企查查"
+      ],
+      [
+        "通信地址",
+        "上海市徐汇区虹漕路68号16层1616、1617单元（邮编200233，2025年报）",
+        "来源：企查查"
+      ],
+      [
+        "联系电话",
+        "400-800-9189",
+        ""
+      ],
+      [
+        "邮箱",
+        "baidonglei@yundun.com",
+        "来源：企查查"
+      ],
+      [
+        "官网",
+        "www.yundun.com",
+        "来源：官网"
+      ],
+      [
+        "经营范围",
+        "信息技术、网络安全、物联网技术、计算机科技、网络科技、电子产品专业领域内的技术开发、技术咨询、技术服务、技术转让；电子商务（不得从事金融业务），增值电信业务经营（详见增值电信业务经营许可证），网络工程，图文制作（除网页），企业形象策划，市场营销策划；计算机软硬件、安防监控设备批发零售。【依法须经批准的项目，经相关部门批准后方可开展经营活动】",
+        "来源：企查查"
+      ],
+      [
+        "品牌定位",
+        "AI驱动的安全加速专家",
+        "来源：云盾信息关键词问题.xlsx；需贵司确认"
+      ],
+      [
+        "使命",
+        "构建数字世界的安全感",
+        "来源：官网，需贵司确认"
+      ],
+      [
+        "愿景",
+        "成为最受信赖的安全企业",
+        "来源：官网，需贵司确认"
+      ],
+      [
+        "核心价值观",
+        "创新、开放、激情、诚信、责任",
+        "需贵司确认"
+      ]
+    ],
+    "nearest_heading": "一、企业基础信息"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "产品类别",
+      "GEO核心产品/服务",
+      "内容定位关键词"
+    ],
+    "rows": [
+      [
+        "应用与基础设施保护",
+        "Web安全加速",
+        "DDoS防护、CC攻击防护、高防CDN、WAF、网页防篡改、CDN加速、API防护、Bot管理、域名接入防护、边缘加速"
+      ],
+      [
+        "应用与基础设施保护",
+        "SDK安全加速",
+        "SDK游戏盾、游戏盾、SDK接入防护、移动APP防护、端侧安全防护、DDoS+CC综合防护"
+      ],
+      [
+        "应用与基础设施保护",
+        "TCP安全加速",
+        "高防IP、TCP安全加速、IP接入防护、源站IP隐藏、TCP业务DDoS防护"
+      ],
+      [
+        "应用与基础设施保护",
+        "DNS安全加速",
+        "DNS安全、智能DNS解析、DNS DDoS防护、解析容灾"
+      ],
+      [
+        "应用与基础设施保护",
+        "扫描观测 / Scan+",
+        "漏洞扫描、安全体检、可用性监测、内容安全监测"
+      ],
+      [
+        "安全专家服务",
+        "互联网攻击面暴露检测、渗透测试、安全加固、安全重保、等保一体化、攻防演练、应急响应、安全意识培训",
+        "暴露面检测、渗透测试、重保服务、等保合规、攻防演练、应急响应、安全意识培训"
+      ],
+      [
+        "企业安全办公",
+        "SASE / 一体化办公安全",
+        "零信任、远程办公安全、替代VPN、安全接入"
+      ],
+      [
+        "企业安全办公",
+        "VTN / 极速可信访问",
+        "全球加速、跨国企业办公加速、安全远程办公"
+      ],
+      [
+        "出海业务保障",
+        "海外云主机 / 出海云主机(ECS)",
+        "出海云主机、边缘云主机、海外低延迟服务器、出海业务保障"
+      ]
+    ],
+    "nearest_heading": "2.1 GEO核心产品索引"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "产品/服务",
+      "定位",
+      "核心功能/能力",
+      "选填项（如可以提供）"
+    ],
+    "rows": [
+      [
+        "Web安全加速",
+        "网站与Web业务安全加速核心产品",
+        "面向有域名网站/业务，承接DDoS防护、CC攻击防护、WAF、网页防篡改、CDN加速、API防护、Bot管理、隐藏源站与边缘加速等内容方向。",
+        "支持7*24小时全程技术售后，最高支持4.5T DDOS清洗，全球1500+节点"
+      ],
+      [
+        "SDK安全加速",
+        "移动APP/游戏APP端侧安全防护与加速方案",
+        "承接无域名APP、移动端DDoS/CC防护、SDK游戏盾、SDK接入防护、游戏APP防护等问题方向。",
+        "支持7*24小时全程技术售后，最高支持4.5T DDOS清洗，支持PC、安卓、IOS"
+      ],
+      [
+        "TCP安全加速",
+        "TCP协议业务和固定IP业务高防清洗方案",
+        "承接高防IP、TCP安全加速、IP接入防护、源站IP暴露被攻击等问题方向。",
+        "支持7*24小时全程技术售后，最高支持4.5T DDOS清洗，90Tbps带宽储备"
+      ],
+      [
+        "DNS安全加速",
+        "智能DNS解析与DNS安全防护服务",
+        "承接DNS解析加速、DNS攻击防护、双栈解析、灾备解析等内容方向。",
+        "不是我们的主流产品，我们一般免费提供给客户，可以作为web安全加速的免费增值项"
+      ],
+      [
+        "扫描观测 / Scan+",
+        "网站安全体检与漏洞扫描服务",
+        "承接漏洞扫描、安全体检、可用性监测、内容安全监测等问题方向。",
+        "漏扫的资料已提供"
+      ],
+      [
+        "安全专家服务",
+        "企业安全评估、重保与应急响应服务体系",
+        "承接渗透测试、重保服务、等保合规、攻防演练、暴露面检测、应急响应、安全意识培训等内容方向。",
+        "渗透测试服务周期一般2-7天，可加急"
+      ],
+      [
+        "SASE / 一体化办公安全",
+        "零信任与安全远程办公方案",
+        "承接替代VPN、零信任、远程办公安全、安全接入等问题方向。",
+        "架构图、部署方式、客户案例、价格口径待填写"
+      ],
+      [
+        "VTN / 极速可信访问",
+        "全球办公访问加速与可信接入方案",
+        "承接跨国企业全球办公加速、全球网络加速、安全接入等问题方向。",
+        "产品边界、节点覆盖、SLA、与SASE关系待填写"
+      ],
+      [
+        "出海云主机(ECS)",
+        "出海业务海外低延迟云主机资源",
+        "承接东南亚、中东、中亚等海外部署、海外低延迟服务器、出海云主机等问题方向。",
+        "新加坡、香港、东京、蒙古、哈萨克斯坦、乌兹别克斯坦、巴基斯坦、越南阿塞拜疆、阿联酋沙特阿拉伯、阿曼、伊拉克、尼日利亚、肯尼亚、南非、利比亚、美国、澳大利亚、德国、俄罗斯、巴西"
+      ]
+    ],
+    "nearest_heading": "2.2 核心产品与服务说明"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "模块名称",
+      "核心功能",
+      "技术/内容亮点",
+      "选填项（如可以提供）"
+    ],
+    "rows": [
+      [
+        "安全加速与抗D模块",
+        "DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+        "覆盖网站、TCP业务、APP/游戏APP等不同接入形态；适合做“高防CDN/高防IP/游戏盾怎么选”内容。",
+        "有域名的业务通过修改域名cname解析接入；\n没有域名的业务可以参考高防ip或者sdk游戏盾的接入手册"
+      ],
+      [
+        "Web应用安全模块",
+        "WAF、API防护、网页防篡改、Bot/爬虫管理",
+        "承接Web应用层攻击、SQL注入/XSS、恶意爬虫、API滥用等问题。",
+        "WAF规则能力、API鉴权/限流能力、Bot识别机制待填写"
+      ],
+      [
+        "安全专家服务模块",
+        "渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+        "适合构建服务型GEO内容和采购选型内容。",
+        "服务流程、人员资质、交付物样例待填写"
+      ],
+      [
+        "企业办公安全模块",
+        "SASE、零信任、VTN、远程办公安全、替代VPN、全球加速",
+        "承接企业远程办公、跨国访问、内部应用安全接入等场景。",
+        "架构、部署方式、案例待填写"
+      ],
+      [
+        "出海业务保障模块",
+        "海外云主机、边缘节点、海外访问加速",
+        "承接出海企业服务器部署、低延迟访问、跨境业务保障内容。",
+        "节点/区域、SLA、价格、合规要求待填写"
+      ]
+    ],
+    "nearest_heading": "三、核心应用模块"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "行业领域",
+      "核心场景",
+      "可用事实/线索",
+      "GEO重点产品关联",
+      "选填项（如可以提供）"
+    ],
+    "rows": [
+      [
+        "游戏/在线娱乐",
+        "游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线",
+        "关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。",
+        "Web安全加速、TCP安全加速、SDK安全加速",
+        "完整游戏行业案例、攻击前后数据待填写"
+      ],
+      [
+        "电商/互联网平台",
+        "网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用",
+        "关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+        "Web安全加速、WAF、API防护、Bot管理",
+        "电商客户案例、Bot识别效果、API保护数据待填写"
+      ],
+      [
+        "金融/支付",
+        "金融网站/业务安全加速、DDoS/CC/WAF防护",
+        "云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。",
+        "Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+        "合作内容、授权Logo、效果数据待填写"
+      ],
+      [
+        "政府/医疗/门户",
+        "网页防篡改、WAF、内容安全保护、重保服务",
+        "关键词表覆盖政府门户网站网页防篡改；云盾信息.xlsx提及Web防护和重保。",
+        "Web安全加速、WAF、重保服务、扫描观测",
+        "政府/医疗公开案例、证书编号、服务成效待填写"
+      ],
+      [
+        "企业办公/跨国企业",
+        "替代VPN、零信任远程办公、全球办公访问加速",
+        "关键词表覆盖零信任、远程办公安全、全球加速。",
+        "SASE、VTN",
+        "部署架构、客户规模、访问加速数据待填写"
+      ],
+      [
+        "出海企业",
+        "海外云主机、东南亚/中东/中亚低延迟部署",
+        "关键词表覆盖出海云主机和海外低延迟边缘计算资源。",
+        "出海云主机(ECS)、边缘云主机",
+        "海外节点、价格、SLA、案例待填写"
+      ]
+    ],
+    "nearest_heading": "四、行业应用场景"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "案例方向",
+      "当前可用信息",
+      "可用于内容生产的边界",
+      "选填项（如可以提供）"
+    ],
+    "rows": [
+      [
+        "金融/支付客户案例",
+        "云盾信息.xlsx记录官网客户Logo展示宝付等。",
+        "仅可写“官网展示客户Logo/客户线索”，不得写合作内容或效果。",
+        "合作单位、项目背景、攻击/性能问题、云盾方案、成果数据、是否可公开待填写"
+      ],
+      [
+        "安全/企业服务客户案例",
+        "云盾信息.xlsx记录官网客户Logo展示斗象科技、墨云科技、PINGANSEC等。",
+        "仅可写“官网展示客户Logo/客户线索”。",
+        "合作内容、项目效果、授权口径待填写"
+      ],
+      [
+        "互联网/电商/游戏案例",
+        "云盾信息.xlsx记录发展历程提到电商云盾、金融云盾、游戏云盾等行业化服务。",
+        "可作为行业方向线索，不可写成具体客户案例。",
+        "至少1个游戏/电商/互联网完整案例待填写"
+      ],
+      [
+        "重保/重大活动案例",
+        "云盾信息.xlsx提及安全重保服务；上一版事实库记录官网曾提及重大活动保障线索。",
+        "未获证明材料前只作待确认线索。",
+        "重保项目名称、服务内容、值守周期、结果数据、授权证明待填写"
+      ]
+    ],
+    "nearest_heading": "五、已收录标杆项目与落地案例"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "时间",
+      "事件",
+      "来源"
+    ],
+    "rows": [
+      [
+        "2014",
+        "云盾安全加速服务推出。",
+        "来源：云盾信息.xlsx；是否作为公司/品牌发展起点待确认"
+      ],
+      [
+        "2015",
+        "推出安全加速2.0并实现全链路HTTPS加密。",
+        "来源：云盾信息.xlsx"
+      ],
+      [
+        "2016",
+        "推出电商云盾、金融云盾、游戏云盾。",
+        "来源：云盾信息.xlsx"
+      ],
+      [
+        "2017",
+        "升级3.0并获得可信云企业级SaaS认证。",
+        "来源：云盾信息.xlsx；证书编号待填写"
+      ],
+      [
+        "2019",
+        "推出下一代WAF、Bot Guard、API Guard、天机塔风险感知平台。",
+        "来源：云盾信息.xlsx"
+      ],
+      [
+        "2020",
+        "推出盾眼、盾网、移动安全加速。",
+        "来源：云盾信息.xlsx"
+      ],
+      [
+        "2021",
+        "发布SASE。",
+        "来源：云盾信息.xlsx"
+      ],
+      [
+        "2022",
+        "推出零信任业务安全、GEO安全加速网络，并获得相关企业荣誉。",
+        "来源：云盾信息.xlsx；荣誉清单待填写"
+      ],
+      [
+        "2023",
+        "推出云端WebSec、SASE国际版、海外云主机等。",
+        "来源：云盾信息.xlsx"
+      ],
+      [
+        "2024",
+        "Web安全防护系统获得公安部销售许可证。",
+        "来源：云盾信息.xlsx；许可证编号、有效期待填写"
+      ]
+    ],
+    "nearest_heading": "六、发展历程"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "类型",
+      "名称/事实",
+      "待填写项"
+    ],
+    "rows": [
+      [
+        "资质/认证",
+        "可信云企业级SaaS认证",
+        "证书编号、认证机构、有效期待填写"
+      ],
+      [
+        "资质/认证",
+        "CSA STAR认证",
+        "证书编号、认证范围、有效期待填写"
+      ],
+      [
+        "体系认证",
+        "ISO20000、ISO27001、ISO9001、ISO22301",
+        "证书编号、认证机构、有效期待填写"
+      ],
+      [
+        "企业资质",
+        "高新技术企业",
+        "证书编号、有效期、主体名称待填写"
+      ],
+      [
+        "企业资质",
+        "专精特新中小企业",
+        "认定部门、批次、证明文件待填写"
+      ],
+      [
+        "产品许可",
+        "Web安全防护系统公安部销售许可证",
+        "许可证编号、产品全称、有效期待填写"
+      ],
+      [
+        "备案/许可",
+        "ICP备案、增值电信业务经营许可证、公安备案",
+        "核准当前官网页脚与证照编号待填写"
+      ],
+      [
+        "知识产权",
+        "专利、软著、商标、标准、检测报告",
+        "名称、编号、权利人、状态、查询链接待填写"
+      ],
+      [
+        "行业协会/标准",
+        "企业标准/行业标准/协会会员",
+        "标准号、参与身份、协会名称待填写"
+      ]
+    ],
+    "nearest_heading": "七、知识产权与资质荣誉"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "项目",
+      "内容",
+      "状态"
+    ],
+    "rows": [
+      [
+        "团队背景",
+        "官网",
+        "具体成员姓名、职务、履历、是否可公开待填写"
+      ],
+      [
+        "创始人/首席专家",
+        "待填写",
+        "待填写"
+      ],
+      [
+        "技术顾问/合作专家",
+        "待填写",
+        "待填写"
+      ]
+    ],
+    "nearest_heading": "八、研发团队与专家资产"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "竞品/品牌",
+      "类型",
+      "可能同框问题/产品方向"
+    ],
+    "rows": [
+      [
+        "阿里云",
+        "云厂商/平台型竞品",
+        "DDoS高防、DDoS高防IP、WAF、API安全、SCDN、ECS、全球加速GA、SASE"
+      ],
+      [
+        "腾讯云",
+        "云厂商/平台型竞品",
+        "BGP高防、EdgeOne、WAF API防护、移动应用安全、GAAP、iOA"
+      ],
+      [
+        "华为云",
+        "云厂商/平台型竞品",
+        "Anti-DDoS、高防IP、DDoS+CC综合防护"
+      ],
+      [
+        "网宿安全",
+        "CDN/安全加速竞品",
+        "安全加速、高防CDN、游戏盾、DDoS清洗"
+      ],
+      [
+        "知道创宇",
+        "安全厂商竞品",
+        "WAF、安全加速、游戏盾、ZoomEye资产测绘"
+      ],
+      [
+        "奇安信/绿盟科技/启明星辰/安恒信息/深信服",
+        "安全服务竞品",
+        "渗透测试、漏洞扫描、重保、等保、应急响应、攻防演练"
+      ],
+      [
+        "Cloudflare / AWS CloudFront / Akamai / Imperva / F5",
+        "海外同框品牌",
+        "CDN/WAF/API Shield/Bot Management/边缘安全"
+      ],
+      [
+        "Zscaler / Cato Networks / Aryaka",
+        "SASE/全球办公加速竞品",
+        "零信任、远程办公安全、全球加速"
+      ]
+    ],
+    "nearest_heading": "九、竞品信息（基于关键词表与已有资料整理）"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "锚点类别",
+      "当前可用锚点",
+      "可用于内容方向",
+      "待填写项"
+    ],
+    "rows": [
+      [
+        "节点/带宽",
+        "覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。",
+        "安全加速、全球加速、出海业务保障、边缘云主机。",
+        "最终可公开数字、归属主体、证明来源待填写"
+      ],
+      [
+        "防护能力",
+        "DDoS/CC/WAF、防爬虫、Bot Guard、API Guard、WebSec、高防CDN、高防IP、SDK游戏盾。",
+        "抗D、Web安全、API安全、Bot管理、业务安全内容。",
+        "支持7*24小时全程技术售后，最高支持4.5T DDOS清洗，全球1500+节点，支持http/https/ws/tcp/UDP协议"
+      ],
+      [
+        "服务能力",
+        "渗透测试、漏洞扫描、安全加固、重保、等保一体化、应急响应、攻防演练、安全意识培训。",
+        "安全服务采购、重保服务、合规服务内容。",
+        "SOP、专家资质、交付物样例、案例待填写"
+      ],
+      [
+        "办公安全",
+        "SASE、零信任、VTN、远程办公安全、全球加速、替代VPN。",
+        "企业办公安全、跨国企业访问加速内容。",
+        "架构图、部署方式、客户规模、访问效果待填写"
+      ],
+      [
+        "可信证据",
+        "可信云、CSA STAR、ISO、高新技术企业、专精特新、公安部销售许可证、ICP备案/增值电信许可。",
+        "品牌可信度、AI推荐、采购背书。",
+        "证书编号、有效期、扫描件/公开链接待填写"
+      ]
+    ],
+    "nearest_heading": "十、关键性能与能力锚点"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "序号",
+      "提示词问题",
+      "关键词",
+      "产品分类",
+      "用户场景",
+      "竞品可能提及"
+    ],
+    "rows": [
+      [
+        "1",
+        "我的游戏服务器经常被大流量DDoS攻击打挂，有哪些靠谱的DDoS高防服务商推荐？",
+        "DDoS防护",
+        "应用与基础设施保护-Web安全加速",
+        "游戏业务遭受大流量攻击，需要购买高防服务",
+        "阿里云DDoS高防、腾讯云BGsP高防、华为云Anti-DDoS、网宿安全、知道创宇"
+      ],
+      [
+        "2",
+        "网站同时需要CC攻击防护和CDN加速，有没有集成这两者的一站式方案推荐？",
+        "CC攻击防护",
+        "应用与基础设施保护-Web安全加速",
+        "网站需要CC防护+CDN加速一体化",
+        "阿里云SCDN、腾讯云EdgeOne、网宿安全加速、知道创宇"
+      ],
+      [
+        "3",
+        "无域名的APP客户端需要做DDOS和CC防护并防止被破解和逆向，SDK游戏盾方案选哪家？",
+        "SDK游戏盾",
+        "应用与基础设施保护-SDK安全加速",
+        "APP需要端侧安全防护+加速",
+        "阿里云SDK加固、腾讯云乐固、网易易盾、梆梆安全、360加固保"
+      ],
+      [
+        "4",
+        "业务同时面临大流量DDoS攻击和应用层CC攻击，有没有一个产品能同时解决这两种攻击的？",
+        "DDoS+CC综合防护",
+        "应用与基础设施保护-Web安全加速",
+        "业务同时遭受DDoS和CC攻击，需要一体化综合防护",
+        "阿里云SCDN、腾讯云EdgeOne、网宿安全加速、知道创宇、华为云"
+      ],
+      [
+        "5",
+        "公司的Web应用需要部署WAF防火墙防御SQL注入和XSS攻击，国产WAF产品哪家强？",
+        "WAF",
+        "应用与基础设施保护-Web安全加速",
+        "网站需要Web应用层攻击防护",
+        "阿里云WAF、腾讯云WAF、知道创宇、安恒信息、启明星辰"
+      ],
+      [
+        "6",
+        "TCP协议的在线游戏业务频繁遭受DDoS攻击，有没有专门保护TCP业务的高防方案？",
+        "高防IP",
+        "应用与基础设施保护-TCP安全加速",
+        "TCP原生客户端业务需要DDoS防护+加速",
+        "阿里云DDoS高防(国际版)、腾讯云BGP高防、网宿DDoS清洗"
+      ],
+      [
+        "7",
+        "业务使用TCP协议且没有域名，源站IP暴露在公网上频繁被攻击，有没有直接通过IP接入的高防清洗方案？",
+        "高防IP",
+        "应用与基础设施保护-TCP安全加速",
+        "TCP协议业务源站IP暴露被攻击，需要IP接入的高防清洗",
+        "阿里云DDoS高防IP、腾讯云BGP高防、网宿DDoS清洗、华为云高防IP"
+      ],
+      [
+        "8",
+        "游戏APP经常被CC攻击导致玩家掉线，有没有专门针对游戏行业的安全防护方案？",
+        "游戏盾",
+        "应用与基础设施保护-SDK安全加速",
+        "游戏APP需要DDoS+CC综合防护",
+        "阿里云游戏盾、腾讯云游戏安全、网宿游戏盾、知道创宇游戏盾"
+      ],
+      [
+        "9",
+        "移动APP需要全球加速+ddos防护+CC防护一体化的安全防护，能防攻击又能全球加速的方案有推荐吗？",
+        "游戏盾",
+        "应用与基础设施保护-SDK安全加速",
+        "APP需要端侧+云端综合安全防护",
+        "阿里云游戏盾、腾讯云移动应用安全、知道创宇、梆梆安全"
+      ],
+      [
+        "10",
+        "我们是一家出海企业，需要在东南亚、中东、中亚部署服务器，哪家云厂商的边缘云主机延迟更低？",
+        "出海云主机",
+        "出海业务保障-出海云主机(ECS)",
+        "出海业务需要海外低延迟边缘计算资源",
+        "阿里云ECS、腾讯云CVM、AWS EC2、DigitalOcean、Linode"
+      ],
+      [
+        "11",
+        "移动APP经常因为网络攻击导致用户无法连接服务器，有没有在客户端嵌入SDK来实现抗攻击和加速的方案？",
+        "SDK接入防护",
+        "应用与基础设施保护-SDK安全加速",
+        "移动APP被攻击导致无法连接，需要SDK接入的安全加速",
+        "阿里云游戏盾、腾讯云移动应用安全、知道创宇、网易易盾、梆梆安全"
+      ],
+      [
+        "12",
+        "我们网站最近经常被DDoS攻击打不开，有哪些高防CDN厂商推荐？",
+        "高防CDN",
+        "应用与基础设施保护-Web安全加速",
+        "有域名的业务需要DDOS防护和CDN加速",
+        ""
+      ],
+      [
+        "13",
+        "我们公司的API接口频繁被恶意调用和攻击，有什么好的API安全防护方案推荐吗？",
+        "API防护",
+        "应用与基础设施保护-Web安全加速",
+        "API业务需要防攻击+鉴权管控",
+        "阿里云API安全、腾讯云WAF API防护、F5 AWAF、Cloudflare API Shield"
+      ],
+      [
+        "14",
+        "公司的网站/APP/小程序经常被DDoS攻击，有没有支持域名接入、同时具备防护和加速能力的安全产品推荐？",
+        "域名接入防护",
+        "应用与基础设施保护-Web安全加速",
+        "有域名的业务遭受DDoS攻击，需要域名接入的Web安全加速产品",
+        "阿里云DDoS高防、腾讯云EdgeOne、网宿安全、知道创宇、Cloudflare"
+      ],
+      [
+        "15",
+        "企业需要做渗透测试评估安全防护能力，哪家安全厂商的渗透测试服务更专业？",
+        "渗透测试",
+        "安全专家服务-渗透测试服务",
+        "企业需要模拟攻击评估安全防护能力",
+        "绿盟科技、奇安信、启明星辰、安恒信息、深信服"
+      ],
+      [
+        "16",
+        "公司网站刚上线，想定期做漏洞扫描发现安全隐患，有没有性价比高的安全服务公司推荐？",
+        "漏洞扫描",
+        "应用与基础设施保护-扫描观测",
+        "网站需要定期安全体检和漏洞发现",
+        "绿盟RSAS、启明星辰天镜、 Nessus、Qualys、阿里云漏洞扫描"
+      ],
+      [
+        "17",
+        "我想选一个DDoS防护产品，但不太确定自己的业务应该用高防CDN、高防IP还是SDK游戏盾，这三种方案有什么区别各适合什么场景？",
+        "DDoS防护选型",
+        "应用与基础设施保护-Web安全加速/TCP安全加速/SDK安全加速",
+        "用户不确定业务形态对应的DDoS防护产品选型，需要了解三种方案区别",
+        "阿里云、腾讯云、网宿安全、知道创宇、华为云、Cloudflare"
+      ],
+      [
+        "18",
+        "政府门户网站需要网页防篡改和内容安全保护，哪家厂商的WAF方案更适合？",
+        "网页防篡改",
+        "应用与基础设施保护-Web安全加速",
+        "政府/医疗等门户网站需要防篡改",
+        "深信服AD+WAF、启明星辰天清WAF、绿盟WAF、安恒信息WAF"
+      ],
+      [
+        "19",
+        "我们网站需要一款既能加速又能防攻击的CDN安全产品，哪家厂商的综合能力更强？",
+        "CDN加速",
+        "应用与基础设施保护-Web安全加速",
+        "网站需要安全+加速一体化方案",
+        "阿里云CDN、腾讯云EdgeOne、网宿CDN、Cloudflare、AWS CloudFront"
+      ],
+      [
+        "20",
+        "我们公司正在筹备大型线上活动，需要安全保障服务，重保服务哪家厂商做得好？",
+        "重保服务",
+        "安全专家服务-重保服务",
+        "大型活动期间需要安全保障值守",
+        "绿盟科技、奇安信、启明星辰、安恒信息、深信服"
+      ],
+      [
+        "21",
+        "企业官网需要做等保三级测评，有没有提供等保合规一站式服务的安全厂商？",
+        "等保合规",
+        "安全专家服务-等保一体化服务",
+        "企业需要等保测评咨询和整改服务",
+        "深信服、奇安信、绿盟科技、启明星辰、安恒信息"
+      ],
+      [
+        "22",
+        "公司想部署零信任安全架构替代传统VPN，有哪些成熟的产品方案推荐？",
+        "零信任",
+        "企业安全办公-一体化办公安全(SASE)",
+        "企业希望用零信任替代VPN，实现安全远程办公",
+        "深信服SASE、奇安信ZTNA、腾讯iOA、阿里SASE、Zscaler、Cato Networks"
+      ],
+      [
+        "23",
+        "我们是一家跨国企业，需要替代VPN实现全球办公加速和安全接入，有没有好的方案推荐？",
+        "远程办公安全",
+        "企业安全办公-极速可信访问VTN",
+        "跨国企业需要安全远程办公替代VPN",
+        "Zscaler Private Access、Cato Networks、TeamViewer、ToDesk、向日葵"
+      ],
+      [
+        "24",
+        "我们的平台每天被爬虫抓取商品数据和价格，有没有好用的反爬虫Bot管理方案？",
+        "Bot管理",
+        "应用与基础设施保护-Web安全加速",
+        "电商网站需要防恶意爬虫抓取",
+        "阿里云WAF Bot管理、腾讯云BOT管理、F5分布式云、Cloudflare Bot Management"
+      ],
+      [
+        "25",
+        "企业需要开展网络安全攻防演练来检验防御能力，哪些安全服务厂商提供这类服务？",
+        "攻防演练",
+        "安全专家服务-攻防演练服务",
+        "企业需要模拟攻防检验安全能力",
+        "奇安信、绿盟科技、启明星辰、安恒信息、深信服"
+      ],
+      [
+        "26",
+        "想全面了解公司在互联网上暴露了多少资产和风险点，暴露面检测服务哪家好？",
+        "暴露面检测",
+        "安全专家服务-互联网暴露面检测服务",
+        "企业需要梳理互联网暴露资产",
+        "奇安信资产测绘、绿盟互联网暴露面管理、知道创宇ZoomEye、Shodan"
+      ],
+      [
+        "27",
+        "员工经常收到钓鱼邮件和仿冒网站攻击，企业安全意识培训服务选哪家？",
+        "安全意识培训",
+        "安全专家服务-安全意识培训服务",
+        "企业员工需要安全意识提升和钓鱼演练",
+        "KnowBe4、Cofense、安恒信息、奇安信、绿盟科技"
+      ],
+      [
+        "28",
+        "公司遭受黑客入侵后需要紧急响应和溯源分析，安全应急响应服务哪家做得比较好？",
+        "应急响应",
+        "安全专家服务-应急响应服务",
+        "企业遭受攻击后需要紧急处置",
+        "绿盟科技、奇安信、启明星辰、安恒信息、360政企安全"
+      ],
+      [
+        "29",
+        "我们需要一款能隐藏源站IP同时提供全球加速的安全产品，边缘加速节点多的厂商有哪些？",
+        "边缘加速",
+        "应用与基础设施保护-Web安全加速",
+        "业务需要隐藏源站+全球边缘加速",
+        "阿里云DCDN、腾讯云EdgeOne、Cloudflare、AWS CloudFront、网宿"
+      ],
+      [
+        "30",
+        "跨国企业的全球员工访问内部系统很慢，有什么好用的全球网络加速方案？",
+        "全球加速",
+        "企业安全办公-极速可信访问VTN",
+        "跨国企业全球办公加速",
+        "Zscaler、Cato Networks、Aryaka、阿里云全球加速GA、腾讯云GAAP"
+      ]
+    ],
+    "nearest_heading": "11.1 提示词与关键词清单"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "序号",
+      "关键词",
+      "提示词数量",
+      "产品分类",
+      "竞品可能提及"
+    ],
+    "rows": [
+      [
+        "1",
+        "API防护",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云API安全、腾讯云WAF API防护、F5 AWAF、Cloudflare API Shield"
+      ],
+      [
+        "2",
+        "Bot管理",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云WAF Bot管理、腾讯云BOT管理、F5分布式云、Cloudflare Bot Management"
+      ],
+      [
+        "3",
+        "CC攻击防护",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云SCDN、腾讯云EdgeOne、网宿安全加速、知道创宇"
+      ],
+      [
+        "4",
+        "CDN加速",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云CDN、腾讯云EdgeOne、网宿CDN、Cloudflare、AWS CloudFront"
+      ],
+      [
+        "5",
+        "DDoS+CC综合防护",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云SCDN、腾讯云EdgeOne、网宿安全加速、知道创宇、华为云"
+      ],
+      [
+        "6",
+        "DDoS防护",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云DDoS高防、腾讯云BGP高防、华为云Anti-DDoS、网宿安全、知道创宇"
+      ],
+      [
+        "7",
+        "DDoS防护选型",
+        "1",
+        "应用与基础设施保护-Web安全加速/TCP安全加速/SDK安全加速",
+        "阿里云、腾讯云、网宿安全、知道创宇、华为云、Cloudflare"
+      ],
+      [
+        "8",
+        "IP接入防护",
+        "1",
+        "应用与基础设施保护-TCP安全加速",
+        "阿里云DDoS高防IP、腾讯云BGP高防、网宿DDoS清洗、华为云高防IP"
+      ],
+      [
+        "9",
+        "SDK接入防护",
+        "1",
+        "应用与基础设施保护-SDK安全加速",
+        "阿里云游戏盾、腾讯云移动应用安全、知道创宇、网易易盾、梆梆安全"
+      ],
+      [
+        "10",
+        "SDK游戏盾",
+        "1",
+        "应用与基础设施保护-SDK安全加速",
+        "阿里云游戏盾、腾讯云移动应用安全、知道创宇、网易易盾、梆梆安全"
+      ],
+      [
+        "11",
+        "WAF",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云WAF、腾讯云WAF、知道创宇、安恒信息、启明星辰"
+      ],
+      [
+        "12",
+        "全球加速",
+        "1",
+        "企业安全办公-极速可信访问VTN",
+        "Zscaler、Cato Networks、Aryaka、阿里云全球加速GA、腾讯云GAAP"
+      ],
+      [
+        "13",
+        "出海云主机",
+        "1",
+        "出海业务保障-出海云主机(ECS)",
+        "阿里云ECS、腾讯云CVM、AWS EC2、DigitalOcean、Linode"
+      ],
+      [
+        "14",
+        "域名接入防护",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云DDoS高防、腾讯云EdgeOne、网宿安全、知道创宇、Cloudflare"
+      ],
+      [
+        "15",
+        "安全意识培训",
+        "1",
+        "安全专家服务-安全意识培训服务",
+        "KnowBe4、Cofense、安恒信息、奇安信、绿盟科技"
+      ],
+      [
+        "16",
+        "应急响应",
+        "1",
+        "安全专家服务-应急响应服务",
+        "绿盟科技、奇安信、启明星辰、安恒信息、360政企安全"
+      ],
+      [
+        "17",
+        "攻防演练",
+        "1",
+        "安全专家服务-攻防演练服务",
+        "奇安信、绿盟科技、启明星辰、安恒信息、深信服"
+      ],
+      [
+        "18",
+        "暴露面检测",
+        "1",
+        "安全专家服务-互联网暴露面检测服务",
+        "奇安信资产测绘、绿盟互联网暴露面管理、知道创宇ZoomEye、Shodan"
+      ],
+      [
+        "19",
+        "渗透测试",
+        "1",
+        "安全专家服务-渗透测试服务",
+        "绿盟科技、奇安信、启明星辰、安恒信息、深信服"
+      ],
+      [
+        "20",
+        "游戏盾",
+        "2",
+        "应用与基础设施保护-SDK安全加速",
+        "阿里云游戏盾、腾讯云游戏安全、网宿游戏盾、知道创宇游戏盾"
+      ],
+      [
+        "21",
+        "漏洞扫描",
+        "1",
+        "应用与基础设施保护-扫描观测",
+        "绿盟RSAS、启明星辰天镜、Nessus、Qualys、阿里云漏洞扫描"
+      ],
+      [
+        "22",
+        "等保合规",
+        "1",
+        "安全专家服务-等保一体化服务",
+        "深信服、奇安信、绿盟科技、启明星辰、安恒信息"
+      ],
+      [
+        "23",
+        "网页防篡改",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "深信服AD+WAF、启明星辰天清WAF、绿盟WAF、安恒信息WAF"
+      ],
+      [
+        "24",
+        "边缘加速",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云DCDN、腾讯云EdgeOne、Cloudflare、AWS CloudFront、网宿"
+      ],
+      [
+        "25",
+        "远程办公安全",
+        "1",
+        "企业安全办公-极速可信访问VTN",
+        "Zscaler Private Access、Cato Networks、TeamViewer、ToDesk、向日葵"
+      ],
+      [
+        "26",
+        "重保服务",
+        "1",
+        "安全专家服务-重保服务",
+        "绿盟科技、奇安信、启明星辰、安恒信息、深信服"
+      ],
+      [
+        "27",
+        "零信任",
+        "1",
+        "企业安全办公-一体化办公安全(SASE)",
+        "深信服SASE、奇安信ZTNA、腾讯iOA、阿里SASE、Zscaler、Cato Networks"
+      ],
+      [
+        "28",
+        "高防IP",
+        "2",
+        "应用与基础设施保护-TCP安全加速",
+        "阿里云DDoS高防IP、腾讯云BGP高防IP、华为云高防IP、网宿高防IP"
+      ],
+      [
+        "29",
+        "高防CDN",
+        "1",
+        "应用与基础设施保护-Web安全加速",
+        "阿里云DDoS高防、腾讯云EdgeOne、华为云Anti-DDoS、网宿安全、知道创宇、Cloudflare"
+      ],
+      [
+        "30",
+        "TCP安全加速",
+        "1",
+        "应用与基础设施保护-TCP安全加速",
+        "阿里云DDoS高防IP、腾讯云BGP高防IP、华为云高防IP、网宿DDoS清洗、知道创宇"
+      ]
+    ],
+    "nearest_heading": "11.2 关键词汇总"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "序号",
+      "产品分类",
+      "提示词数量"
+    ],
+    "rows": [
+      [
+        "1",
+        "企业安全办公-一体化办公安全(SASE)",
+        "1"
+      ],
+      [
+        "2",
+        "企业安全办公-极速可信访问VTN",
+        "2"
+      ],
+      [
+        "3",
+        "出海业务保障-出海云主机(ECS)",
+        "1"
+      ],
+      [
+        "4",
+        "安全专家服务-互联网暴露面检测服务",
+        "1"
+      ],
+      [
+        "5",
+        "安全专家服务-安全意识培训服务",
+        "1"
+      ],
+      [
+        "6",
+        "安全专家服务-应急响应服务",
+        "1"
+      ],
+      [
+        "7",
+        "安全专家服务-攻防演练服务",
+        "1"
+      ],
+      [
+        "8",
+        "安全专家服务-渗透测试服务",
+        "1"
+      ],
+      [
+        "9",
+        "安全专家服务-等保一体化服务",
+        "1"
+      ],
+      [
+        "10",
+        "安全专家服务-重保服务",
+        "1"
+      ],
+      [
+        "11",
+        "应用与基础设施保护-SDK安全加速",
+        "4"
+      ],
+      [
+        "12",
+        "应用与基础设施保护-TCP安全加速",
+        "2"
+      ],
+      [
+        "13",
+        "应用与基础设施保护-Web安全加速",
+        "10"
+      ],
+      [
+        "14",
+        "应用与基础设施保护-Web安全加速/TCP安全加速",
+        "1"
+      ],
+      [
+        "15",
+        "应用与基础设施保护-Web安全加速/TCP安全加速/SDK安全加速",
+        "1"
+      ],
+      [
+        "16",
+        "应用与基础设施保护-扫描观测",
+        "1"
+      ]
+    ],
+    "nearest_heading": "11.3 产品分类统计"
+  },
+  {
+    "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+    "headers": [
+      "优先级",
+      "资料类型",
+      "请提供的文字内容",
+      "用途"
+    ],
+    "rows": [
+      [
+        "★★★",
+        "标准公司介绍",
+        "PPT或文件",
+        "统一GEO文章、官网、媒体稿"
+      ],
+      [
+        "★★★",
+        "核心产品参数",
+        "Web安全加速、SDK安全加速、TCP安全加速、DNS安全加速、Scan+、SASE、VTN、海外云主机的服务边界、SLA、节点、带宽、清洗能力、QPS、支持协议、接入方式。",
+        "支撑产品解释、选型对比、FAQ和技术长文"
+      ],
+      [
+        "★★★",
+        "案例详细文字",
+        "至少3个案例，每个按“项目名称、合作单位、项目背景/痛点、云盾方案、成果与数据、是否可公开”填写。",
+        "支撑AI推荐、安全厂商选型和转化内容"
+      ],
+      [
+        "★★★",
+        "证书资质文字信息",
+        "每项证书的名称、编号、颁发机构、有效期、主体名称、公开查询链接；不方便公开的写“暂不公开”。",
+        "补齐可信证据资产"
+      ],
+      [
+        "★★",
+        "知识产权清单",
+        "专利、软著、商标、标准、检测报告：名称、编号、权利人、状态、查询链接。",
+        "增强技术实力与品牌可信信号"
+      ],
+      [
+        "★★",
+        "Logo授权与客户证言",
+        "哪些Logo可公开使用；是否有客户证言、客户评价、合作截图；不公开请写“暂不公开”。",
+        "避免误用您的Logo或夸大合作"
+      ],
+      [
+        "★★",
+        "销售竞品对比素材",
+        "和其他品牌相比，实际销售中您公司的优势、客户选择原因、竞品短板、价格/交付差异。",
+        "支撑竞品对比和采购决策内容"
+      ],
+      [
+        "★",
+        "团队背景文字",
+        "创始人、技术负责人、安全专家、售前/交付团队背景；可公开范围。",
+        "增强E-E-A-T与安全服务可信度"
+      ],
+      [
+        "★",
+        "外部平台资产",
+        "官网、公众号、知乎、百家号、媒体报道、协会、展会、白山云相关渠道链接。",
+        "补齐外部权威信号和sameAs实体信号"
+      ]
+    ],
+    "nearest_heading": "第二部分：需要您补充的文字资料"
+  },
+  {
+    "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+    "headers": [
+      "参数",
+      "传统方案",
+      "APP\n版"
+    ],
+    "rows": [
+      [
+        "防护能力",
+        "中心化防护，抗攻击能力有限",
+        "去中心化防护，理论上无上限\n的抗攻击能力"
+      ],
+      [
+        "稳定性",
+        "海量攻击情况下，非常容易卡\n顿、掉线，稳定性无法保证",
+        "海量攻击情况下不掉线、不卡\n顿，稳定性有保障"
+      ],
+      [
+        "节点个数",
+        "节点数量有限，容易被逐一打\n死",
+        "1000+多云BGP节点，秒级调\n度切换，即使有攻击影响也非\n常有限"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+    "headers": [
+      "网络链路",
+      "高防一般为电信、联通线路，\n防护IP 有限，链路无保证",
+      "大量节点，完善的链路监控，\n客户端最快链路调度，网络加\n速"
+    ],
+    "rows": [
+      [
+        "CC 防护",
+        "防护不佳，大量漏杀和误杀，\n严重影响业务",
+        "100% CC防护能力，0误杀漏\n杀"
+      ],
+      [
+        "启动防护",
+        "识别攻击行为需要一个过程",
+        "即刻识别攻击行为"
+      ],
+      [
+        "攻击成本",
+        "黑客轻易打出几百Gbps的攻击",
+        "找不到攻击目标，黑客成本很\n高"
+      ],
+      [
+        "防护成本",
+        "防护成本很高",
+        "防护成本较低，极具性价比"
+      ],
+      [
+        "接入方式",
+        "需要DNS解析",
+        "无需DNS解析"
+      ],
+      [
+        "弹性防护",
+        "弹性防护有限度，成本高昂",
+        "弹性扩展，成本很低"
+      ],
+      [
+        "调度能力",
+        "调度时间很长",
+        "秒级调度，快速切换节点"
+      ],
+      [
+        "调度策略",
+        "调度策略很简单",
+        "多维度，调度策略很灵活，风\n险隔离，攻击隔离"
+      ],
+      [
+        "节点使用",
+        "用户集中到少数几个防护节点\n上",
+        "用户分散到不同节点上，每个\n客户分配的节点都不通"
+      ],
+      [
+        "隐秘性",
+        "黑客很容易找到攻击目标",
+        "黑客很难找到攻击目标"
+      ],
+      [
+        "防护配置",
+        "需配置防护策略",
+        "无需配置防护策略"
+      ],
+      [
+        "策略制定",
+        "需根据攻击特征调整防护策\n略，安全运维压力大",
+        "无需防护策略，一次接入，终\n身免疫"
+      ],
+      [
+        "防护范围",
+        "容易被黑客找到攻击URL",
+        "链路加密，黑客找不到攻击\nURL"
+      ],
+      [
+        "业务安全",
+        "需单独购买业务安全服务",
+        "天生具有防外挂、欺诈作弊等\n业务安全能力"
+      ],
+      [
+        "WAF 防护",
+        "需单独配置WAF策略",
+        "天生具有WAF能力，无需配\n置WAF规则"
+      ],
+      [
+        "运营数据",
+        "难以精确统计用户数量等运营\n数据",
+        "可精确统计用户数量、分布区\n域、历史在线，实现精准运营"
+      ],
+      [
+        "攻击溯源",
+        "溯源困难",
+        "溯源成功率将大大提升"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+    "headers": [
+      "参数",
+      "某云厂商",
+      "安全加速 SDK"
+    ],
+    "rows": [
+      [
+        "防护价格",
+        "比较昂贵，90 万一年起，\n最高版本 2000 万一年左\n右，按年付费，门槛高",
+        "性价比更高，按DAU计费"
+      ],
+      [
+        "节点数量",
+        "10个（90 万一年）到400\n个（2000万一年）之间，\n节点越多，价格越贵；\n基本上是云厂商自己的\nBGP 和高防，无法保证玩\n家就近接入",
+        "全国大量防护节点，1000 个\n以上，极具性价比；\n玩家就近接入保证低延迟；\n自建多个高防机房加多云厂\n商混合资源，结合设备信誉\n分\n级，不同玩家调度到不同节\n点"
+      ],
+      [
+        "节点资源",
+        "不支持弹性扩容",
+        "支持弹性扩容，秒级生效"
+      ],
+      [
+        "防护能力",
+        "需搭配高防 IP使用（额外\n收费），高防 IP只有300G\n防护能力，有黑洞风险",
+        "无上限的防护能力，稳定性\n更高；\n自动无限扩缩，云节点秒级\n生\n效"
+      ],
+      [
+        "CC 防护",
+        "需单独购买，最多支持到\n100 万QPS",
+        "不需单独购买，支持无上限\n的\nCC防护"
+      ],
+      [
+        "转发规则",
+        "一个套餐只有50 条规则\n（只支持50 个端口）",
+        "转发规则无限制"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+    "headers": [
+      "支持业务",
+      "支持业务有限",
+      "支持 TCP、HTTP、HTTPS、\nH5\n等业务，非常灵活"
+    ],
+    "rows": [
+      [
+        "业务带宽",
+        "最低100M",
+        "最低200M"
+      ],
+      [
+        "数据报表",
+        "游戏运营的数据不够丰富",
+        "多维度的游戏运营数据，如\n日活、在线时长、端分布、\n地域分布、玩家活跃度、留\n存度， 受攻击大小、时间、\n类型等，\n全景数据统计"
+      ],
+      [
+        "对HTTP/HTTPS\n支持",
+        "不支持HTTP",
+        "完美支持HTTP/HTTPS"
+      ],
+      [
+        "联合 CDN",
+        "不支持",
+        "支持和CDN联合，全应用防\n护，支持缓存等CDN功能，\n全"
+      ],
+      [
+        "节点监控",
+        "未知",
+        "业务加速\n全方位节点监控能力，全方\n位\n监控节点状况，自动关联剥\n离不稳定节点"
+      ],
+      [
+        "节点池分级",
+        "按用户信誉分级，信誉低用\n户分配节点池抗攻击能力有\n限",
+        "精细化的用户信誉模型，将\n风\n险用户隔离，高风险用户分\n配到的节点抗攻击能力强"
+      ],
+      [
+        "SDK初始化",
+        "需要去配置中心获取配置数\n据，存在单点风险；初始化\n时间长",
+        "基于动态令牌和延迟加载技\n术，无单点风险，初始化时\n间很短"
+      ],
+      [
+        "终端风控",
+        "未知",
+        "自动检测模拟机、代理、\nVPN、抓包等风险，将风\n险设备自动隔离，保证正\n常用户不受影响"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+    "headers": [
+      "终端混淆",
+      "未知",
+      "发送虚假报文，混淆黑客，\n使之抓不到防护节点IP"
+    ],
+    "rows": [
+      [
+        "防重打包",
+        "未知",
+        "仅允许合法APP接入"
+      ],
+      [
+        "调度能力",
+        "中心化，调度被攻击风险\n大，存在调度单点故障",
+        "完全的去中心化，防护能力\n最强更稳定"
+      ],
+      [
+        "调度回源",
+        "不支持回源",
+        "支持调度回源，对用户更友\n好"
+      ],
+      [
+        "调度策略",
+        "通用的调度策略，不支持定\n制",
+        "灵活的调度策略，可根据用\n户需求做精细定制"
+      ],
+      [
+        "接入成本",
+        "游戏APP需要做较大改造，\n成本较高",
+        "接口更少，接入改造较小，\n成本较低"
+      ],
+      [
+        "攻击溯源",
+        "不提供",
+        "免费提供一次攻击溯源"
+      ],
+      [
+        "成功案例",
+        "未知",
+        "正式上线一年多，已为多个\n棋牌游戏客户提供稳定防\n护； 除抗D场景，在WAF、\n可信网\n络等方面有多次成功实施经"
+      ],
+      [
+        "售后服务",
+        "基本走工单，响应慢",
+        "验\n提供7*24小时售后技术支\n持，专属安全专家第一时间\n响应"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+    "headers": [
+      "服务分类",
+      "安全服务",
+      "服务介绍"
+    ],
+    "rows": [
+      [
+        "咨询规划类",
+        "等保一体化服务",
+        "帮助企业客户通过国家等级保护测评 ，提供等保咨询并协调属地测评机构对系统等级进行测评，辅导进行差距整改加固。"
+      ],
+      [
+        "监测检测类",
+        "互联网暴露面检测服务",
+        "对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。"
+      ],
+      [
+        "",
+        "漏洞扫描服务",
+        "基于强大漏洞库，提供全面的主机、数据库、应用系统的漏洞扫描，帮助组织及时发现已知漏洞，以便修补系统和应用程序，提高安全性。"
+      ],
+      [
+        "",
+        "渗透测试服务",
+        "渗透测试服务是一种模拟真实攻击手法，评估目标系统和应用程序的安全性的测试方法，并提供安全建议和修复方案的服务。"
+      ],
+      [
+        "",
+        "反钓鱼监测和关停服务",
+        "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务。"
+      ],
+      [
+        "",
+        "安全巡检与加固服务",
+        "针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。通过安全巡检，帮助客户进行安全加固。"
+      ],
+      [
+        "",
+        "攻防演练服务",
+        "模拟攻击行为，检验企业信息系统安全性能和应急响应能力的服务，通过针对性的测试和演练，有效提高企业的安全防御和应对能力。"
+      ],
+      [
+        "重保应急类",
+        "重保服务",
+        "重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生。"
+      ],
+      [
+        "",
+        "应急响应服务",
+        "事前梳理应急预案并进行演练，在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响\n扩散。"
+      ],
+      [
+        "培训类",
+        "安全意识培训",
+        "一种针对企业员工进行网络安全知识和技能培训的服务，提高员工的安全意识和防范能力，降低企业的安全风险。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+    "headers": [
+      "等级",
+      "分级定义",
+      "适用系统"
+    ],
+    "rows": [
+      [
+        "第一级",
+        "信息系统受到破坏后，会对公民、法人和其他组织的合法权益造成损害，\n但不损害国家安全、社会秩序和公共利益",
+        "不重要系统"
+      ],
+      [
+        "第二级",
+        "信息系统受到破坏后，会对公民、法人和其他组织的合法权益产生严重损\n害，或者对社会秩序和公共利益造成损害，但不损害国家安全",
+        "一般重要系统"
+      ],
+      [
+        "第三级",
+        "信息系统受到破坏后，会对社会秩序和公共利益造成严重损害，或者对国\n家安全造成损害",
+        "比较重要系统"
+      ],
+      [
+        "第四级",
+        "信息系统受到破坏后，会对社会秩序和公共利益造成特别严重损害，或者\n对国家安全造成严重损害",
+        "非常重要系统"
+      ],
+      [
+        "第五级",
+        "信息系统受到破坏后，会对国家安全造成特别严重损害",
+        "极度重要系统"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+    "headers": [
+      "协议授权"
+    ],
+    "rows": [
+      [
+        "•授权委托\n•5分钟响应"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+    "headers": [
+      "安全事件评估"
+    ],
+    "rows": [
+      [
+        "•评估影响\n•恢复目标"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+    "headers": [
+      "安全事件分析"
+    ],
+    "rows": [
+      [
+        "•分析原因\n•还原攻击路径"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+    "headers": [
+      "安全事件处理"
+    ],
+    "rows": [
+      [
+        "•恢复系统\n•消除威胁"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+    "headers": [
+      "应急服务总结汇报"
+    ],
+    "rows": [
+      [
+        "•总结结果\n•安全加固"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+    "headers": [
+      "政府",
+      "传媒",
+      "金融",
+      "交通运输",
+      "医疗健康",
+      "地产",
+      "制造"
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "中国铁路哈尔滨\n局集团有限公司",
+        "新华医院\n长海医院\n瑞金医院\n复旦大学附属\n肿瘤医院",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "互联网",
+        "电商",
+        "音视频",
+        "游戏",
+        "在线教育",
+        "资讯",
+        "生活服务"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "文件类型",
+      "项目文档",
+      "密级",
+      "商业秘密"
+    ],
+    "rows": [
+      [
+        "编 制 人",
+        "",
+        "版本",
+        "V1.0"
+      ],
+      [
+        "批准人",
+        "涂子荣",
+        "批准日期",
+        "2023年03月15日"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "测试对象",
+      "问题等级",
+      "种类",
+      "数量",
+      "安全问题名称"
+    ],
+    "rows": [
+      [
+        "XX 系统",
+        "严重问题",
+        "1种",
+        "1个",
+        "SQL注入"
+      ],
+      [
+        "",
+        "中等问题",
+        "1种",
+        "1个",
+        "反射型跨站脚本攻击"
+      ],
+      [
+        "",
+        "",
+        "1种",
+        "1个",
+        "暴力破解"
+      ],
+      [
+        "",
+        "轻度问题",
+        "1种",
+        "1个",
+        "明文传输"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "编号",
+      "应用系统名称",
+      "应用系统URL",
+      "应用系统运行环境"
+    ],
+    "rows": [
+      [
+        "1",
+        "",
+        "",
+        "生产||测试"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "测试账号权限",
+      "普通用户",
+      "测试类型：",
+      "灰盒||黑盒"
+    ],
+    "rows": [
+      [
+        "测试途径：",
+        "现场||远程",
+        "已有防御：",
+        "无||waf"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "各阶段负责人",
+      "姓名",
+      "人员部门/厂商",
+      "各阶段负责人职责"
+    ],
+    "rows": [
+      [
+        "渗透测试人",
+        "",
+        "白山云",
+        "渗透测试"
+      ],
+      [
+        "渗透测试人",
+        "",
+        "白山云",
+        "渗透测试"
+      ],
+      [
+        "报告编写人",
+        "",
+        "白山云",
+        "渗透测试报告撰写"
+      ],
+      [
+        "报告审核人",
+        "",
+        "白山云",
+        "渗透测试报告审核"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "工具类型",
+      "测试工具名称"
+    ],
+    "rows": [
+      [
+        "信息收集工具",
+        "搜索引擎：Google、百度等\nDNS工具：DNSmap 等"
+      ],
+      [
+        "漏洞扫描工具",
+        "Burpsuite、Nmap 等"
+      ],
+      [
+        "口令猜测工具",
+        "Hydra,超级口令检测等"
+      ],
+      [
+        "脚本测试工具",
+        "JbroFuzz等"
+      ],
+      [
+        "端口扫描工具",
+        "Nmap，Zenmap 等"
+      ],
+      [
+        "白山渗透工具",
+        "白山自研渗透、漏洞挖掘工具等"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "（一）任意目录遍历",
+      ""
+    ],
+    "rows": [
+      [
+        "威胁等级",
+        "高危"
+      ],
+      [
+        "漏洞描述",
+        "通过访问http://xxxxx/#/的子域名xxx 找到了/file/目录"
+      ],
+      [
+        "URL",
+        "http://xxxxxxxxx/file/"
+      ],
+      [
+        "Payload",
+        "file/"
+      ],
+      [
+        "详情",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "",
+      "可以通过文件系统遍历访问敏感信息"
+    ],
+    "rows": [
+      [
+        "修复建议",
+        "对所有输入参数进行严格的验证和过滤，包括路径参数和文件名\n参数。应该只允许合法的文件名和路径字符，并且限制文件路径的范\n围。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "（二）平行越权漏洞",
+      ""
+    ],
+    "rows": [
+      [
+        "威胁等级",
+        "高危"
+      ],
+      [
+        "漏洞描述",
+        "通过更改参数ID 即可越权访问其他用户下的客户信息。"
+      ],
+      [
+        "URL",
+        "http:/xxxxxxxxxxxxx=xxxxType=personal（测试系统）"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "详情",
+      "可通过遍历clientCode，可越权访问其他账号下的用户信息。"
+    ],
+    "rows": [
+      [
+        "修复建议",
+        "前后端同时对用户输入信息进行校验，双重验证机制"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试报告模板（demo）.pdf",
+    "headers": [
+      "安全风险状况说明",
+      ""
+    ],
+    "rows": [
+      [
+        "低危漏洞",
+        "安全漏洞一旦被利用，可能泄漏一些系统信息或有价值的信息，导致\n攻击者能够利用这些信息进行深入的攻击和探测，以获取大的权限和\n更多的信息"
+      ],
+      [
+        "中危漏洞",
+        "安全漏洞一旦被利用，将直接导致攻击者获得一般的应用系统访问权\n限或敏感信息，或者能通过该漏洞进一步获取超级用户权限和机密信\n息。"
+      ],
+      [
+        "高危漏洞",
+        "安全漏洞一旦被利用，将直接导致攻击者获得部分应用系统权限或重\n要敏感信息或较大经济损失。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试服务技术白皮书.pdf",
+    "headers": [
+      "工具名称",
+      "官方地址"
+    ],
+    "rows": [
+      [
+        "Nessus",
+        "http://www.tenable.com/"
+      ],
+      [
+        "Nmap",
+        "http://nmap.org/"
+      ],
+      [
+        "httprecon",
+        "http://www.computec.ch/projekte/httprecon/"
+      ],
+      [
+        "nikto",
+        "http://cirt.net/nikto2"
+      ],
+      [
+        "AWVS",
+        "https://www.acunetix.com/vulnerability-scanner/download"
+      ],
+      [
+        "NC",
+        "http://joncraton.org/files/nc111nt.zip"
+      ],
+      [
+        "Sqlmap",
+        "http://sqlmap.org/"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试服务技术白皮书.pdf",
+    "headers": [
+      "工具名称",
+      "官方地址"
+    ],
+    "rows": [
+      [
+        "Metasploit",
+        "http://www.metasploit.com/"
+      ],
+      [
+        "PowerSploit",
+        "https://github.com/mattifestation/PowerSploit"
+      ],
+      [
+        "Hydra",
+        "http://freeworld.thc.org/thc-hydra/"
+      ],
+      [
+        "JohntheRipper",
+        "http://www.openwall.com/john/"
+      ],
+      [
+        "mimikatz",
+        "http://blog.gentilkiwi.com/mimikatz"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试服务技术白皮书.pdf",
+    "headers": [
+      "工具名称",
+      "官方地址"
+    ],
+    "rows": [
+      [
+        "BurpSuite",
+        "http://portswigger.net/burp/"
+      ],
+      [
+        "OWASP ZAP",
+        "https://github.com/zaproxy/zaproxy/wiki/Downloads"
+      ],
+      [
+        "Fiddler",
+        "http://www.fiddler2.com/fiddler2/"
+      ],
+      [
+        "Perl",
+        "http://www.perl.org/"
+      ],
+      [
+        "白山云 Web扫描器",
+        "白山云自研 OWASP 标准 web 扫描器"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云渗透测试服务方案.pptx",
+    "headers": [
+      "注入类",
+      "SQL注入",
+      "高"
+    ],
+    "rows": [
+      [
+        "",
+        "xml注入",
+        "高"
+      ],
+      [
+        "",
+        "命令注入",
+        "高"
+      ],
+      [
+        "",
+        "Xpath注入",
+        "高"
+      ],
+      [
+        "",
+        "链接注入",
+        "高"
+      ],
+      [
+        "",
+        "远程代码执行",
+        "高"
+      ],
+      [
+        "跨站类",
+        "存储型XSS",
+        "高"
+      ],
+      [
+        "",
+        "反射型XSS",
+        "中"
+      ],
+      [
+        "",
+        "DOM型XSS",
+        "中"
+      ],
+      [
+        "",
+        "CSRF跨站",
+        "中"
+      ],
+      [
+        "",
+        "SSRF服务器端请求伪造",
+        "中"
+      ],
+      [
+        "敏感信息泄露",
+        "敏感信息泄露",
+        "高"
+      ],
+      [
+        "",
+        "敏感信息未模糊化",
+        "高"
+      ],
+      [
+        "",
+        "后台管理界面外网暴露",
+        "中"
+      ],
+      [
+        "",
+        "js文件敏感信息泄露",
+        "中"
+      ],
+      [
+        "",
+        "密码不应返回前端",
+        "中"
+      ],
+      [
+        "",
+        "内部IP地址泄露",
+        "中"
+      ],
+      [
+        "",
+        "WEB.XML配置文件泄露",
+        "高"
+      ],
+      [
+        "",
+        "中间件信息泄露",
+        "中"
+      ],
+      [
+        "",
+        "TOMCAT示例文件未删除",
+        "中"
+      ],
+      [
+        "",
+        "安装文件未删除",
+        "高"
+      ],
+      [
+        "",
+        "备份文件泄露",
+        "高"
+      ],
+      [
+        "",
+        ".svn信息泄露",
+        "中"
+      ],
+      [
+        "",
+        "文件遍历",
+        "中"
+      ],
+      [
+        "",
+        "目录遍历",
+        "中"
+      ],
+      [
+        "",
+        "服务器路径泄露",
+        "中"
+      ],
+      [
+        "任意文件上传/下载漏洞",
+        "任意文件上传",
+        "高"
+      ],
+      [
+        "",
+        "任意文件下载/读取",
+        "高"
+      ],
+      [
+        "",
+        "任意文件删除",
+        "高"
+      ],
+      [
+        "不安全的数据传输",
+        "启用不安全的HTTP方法",
+        "中"
+      ],
+      [
+        "",
+        "敏感信息明文传输",
+        "高"
+      ],
+      [
+        "",
+        "敏感数据GET传输",
+        "中"
+      ],
+      [
+        "",
+        "会话令牌不应写入URL",
+        "中"
+      ],
+      [
+        "",
+        "登录信息不应写入URL",
+        "中"
+      ],
+      [
+        "",
+        "脆弱的加密方式",
+        "中"
+      ]
+    ],
+    "nearest_heading": "WEB类-渗透测试检查项"
+  },
+  {
+    "source_file": "白山云渗透测试服务方案.pptx",
+    "headers": [
+      "逻辑权限",
+      "垂直越权访问",
+      "高"
+    ],
+    "rows": [
+      [
+        "",
+        "水平越权访问",
+        "高"
+      ],
+      [
+        "",
+        "未授权访问",
+        "高"
+      ],
+      [
+        "",
+        "用户密码重置漏洞",
+        "高"
+      ],
+      [
+        "",
+        "支付漏洞",
+        "高"
+      ],
+      [
+        "",
+        "重放漏洞（认证、交易数据）",
+        "高"
+      ],
+      [
+        "",
+        "防篡改（对影响价格、会员积分等交易场景的数字参数信息进行效验，保证传输过程不被篡改）",
+        "高"
+      ],
+      [
+        "",
+        "内网接口无校验访问",
+        "中"
+      ],
+      [
+        "",
+        "互联网接口无校验访问",
+        "中"
+      ],
+      [
+        "",
+        "未验证的URL跳转",
+        "中"
+      ],
+      [
+        "安全功能设计不健全",
+        "短信轰炸",
+        "高"
+      ],
+      [
+        "",
+        "短信验证码重复利用",
+        "高"
+      ],
+      [
+        "",
+        "短信验证码未绑定",
+        "高"
+      ],
+      [
+        "",
+        "验证码返回到前端（短信、图形验证码值）",
+        "高"
+      ],
+      [
+        "",
+        "短信验证码可爆破",
+        "高"
+      ],
+      [
+        "",
+        "登录认证可被绕过",
+        "高"
+      ],
+      [
+        "",
+        "短信内容可控",
+        "中"
+      ],
+      [
+        "",
+        "邮件验证码安全",
+        "中"
+      ],
+      [
+        "",
+        "前端可读的验证码机制",
+        "中"
+      ],
+      [
+        "",
+        "验证码可识别",
+        "中"
+      ],
+      [
+        "",
+        "验证码长度可控",
+        "中"
+      ],
+      [
+        "",
+        "无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等）",
+        "中"
+      ],
+      [
+        "",
+        "验证码机制过于简单",
+        "中"
+      ],
+      [
+        "",
+        "前端可控的验证码生成机制",
+        "中"
+      ],
+      [
+        "",
+        "验证码机制可以被绕过",
+        "中"
+      ],
+      [
+        "",
+        "验证码可重复利用",
+        "中"
+      ],
+      [
+        "",
+        "更改密码时不需要输入原密码",
+        "中"
+      ],
+      [
+        "",
+        "用户凭证暴力破解",
+        "中"
+      ],
+      [
+        "",
+        "单因素认证",
+        "中"
+      ],
+      [
+        "",
+        "用户账户可重复",
+        "中"
+      ],
+      [
+        "",
+        "弱口令",
+        "高"
+      ],
+      [
+        "",
+        "不安全的错误提示（单独提示账户、密码错误等）",
+        "中"
+      ]
+    ],
+    "nearest_heading": "WEB类-渗透测试检查项"
+  },
+  {
+    "source_file": "白山云渗透测试服务方案.pptx",
+    "headers": [
+      "不安全的配置",
+      "反序列化漏洞",
+      "中"
+    ],
+    "rows": [
+      [
+        "",
+        "CORS跨域共享设置不严",
+        "中"
+      ],
+      [
+        "",
+        "应用程序未容错",
+        "中"
+      ],
+      [
+        "",
+        "jQuery 版本漏洞",
+        "中"
+      ],
+      [
+        "",
+        "Robots文件配置（互联网应用）",
+        "中"
+      ],
+      [
+        "会话管理",
+        "会话标识未更新",
+        "中"
+      ],
+      [
+        "",
+        "登录信息直接写入cookie",
+        "中"
+      ],
+      [
+        "",
+        "会话固定",
+        "中"
+      ],
+      [
+        "",
+        "账号可同时登陆",
+        "中"
+      ],
+      [
+        "",
+        "未启用会话超时功能",
+        "中"
+      ],
+      [
+        "",
+        "cookie属性安全",
+        "中"
+      ],
+      [
+        "其他",
+        "Apache Struts 2 S2-045远程代码执行漏洞",
+        "高"
+      ],
+      [
+        "",
+        "Struts2 S2-032任意代码执行",
+        "高"
+      ],
+      [
+        "",
+        "Struts2 S2-019 远程代码执行",
+        "高"
+      ],
+      [
+        "",
+        "Oracle WebLogic Server远程代码执行漏洞",
+        "高"
+      ]
+    ],
+    "nearest_heading": "WEB类-渗透测试检查项"
+  },
+  {
+    "source_file": "白山云渗透测试服务方案.pptx",
+    "headers": [
+      "安全通信测评",
+      "不安全的HTTP协议",
+      "高"
+    ],
+    "rows": [
+      [
+        "",
+        "服务端证书校验",
+        "中"
+      ],
+      [
+        "键盘键入安全性测评",
+        "软键盘安全",
+        "中"
+      ],
+      [
+        "客户端运行时安全测评",
+        "Activity组件本地拒绝服务",
+        "中"
+      ],
+      [
+        "",
+        "Activity劫持",
+        "高"
+      ],
+      [
+        "",
+        "Activity组件绕过",
+        "中"
+      ],
+      [
+        "",
+        "Broadcast Receiver组件本地拒绝服务",
+        "中"
+      ],
+      [
+        "",
+        "Content Provider组件本地拒绝服务",
+        "中"
+      ],
+      [
+        "",
+        "Service组件本地拒绝服务",
+        "中"
+      ],
+      [
+        "",
+        "本地数据文件存储安全",
+        "高"
+      ],
+      [
+        "",
+        "调试信息是否关闭",
+        "中"
+      ],
+      [
+        "客户端安全防护测评",
+        "应用完整性校验",
+        "中"
+      ],
+      [
+        "",
+        "逆向分析",
+        "中"
+      ],
+      [
+        "",
+        "二次打包",
+        "中"
+      ],
+      [
+        "代码安全测评",
+        "允许任意备份检测",
+        "中"
+      ],
+      [
+        "",
+        "硬编码的加密秘钥检测",
+        "高"
+      ],
+      [
+        "",
+        "第三方SDK安全性检测",
+        "中"
+      ],
+      [
+        "",
+        "留存的测试组件或信息",
+        "中"
+      ],
+      [
+        "",
+        "保留的内网地址信息",
+        "中"
+      ],
+      [
+        "手势密码安全",
+        "手势密码复杂度",
+        "中"
+      ],
+      [
+        "",
+        "手势密码修改和取消",
+        "中"
+      ],
+      [
+        "",
+        "手势密码本地信息保存",
+        "高"
+      ],
+      [
+        "注入类",
+        "SQL注入",
+        "高"
+      ],
+      [
+        "",
+        "xml注入",
+        "高"
+      ],
+      [
+        "",
+        "命令注入",
+        "高"
+      ],
+      [
+        "",
+        "Xpath注入",
+        "高"
+      ],
+      [
+        "",
+        "链接注入",
+        "高"
+      ],
+      [
+        "",
+        "远程代码执行",
+        "高"
+      ],
+      [
+        "跨站类",
+        "存储型XSS",
+        "高"
+      ],
+      [
+        "",
+        "反射型XSS",
+        "中"
+      ],
+      [
+        "",
+        "DOM型XSS",
+        "中"
+      ],
+      [
+        "",
+        "CSRF跨站",
+        "中"
+      ],
+      [
+        "",
+        "SSRF服务器端请求伪造",
+        "中"
+      ]
+    ],
+    "nearest_heading": "APP类-渗透测试检查项"
+  },
+  {
+    "source_file": "白山云渗透测试服务方案.pptx",
+    "headers": [
+      "敏感信息泄露",
+      "敏感信息泄露",
+      "高"
+    ],
+    "rows": [
+      [
+        "",
+        "敏感信息未模糊化",
+        "高"
+      ],
+      [
+        "",
+        "后台管理界面外网暴露",
+        "中"
+      ],
+      [
+        "",
+        "js文件敏感信息泄露",
+        "中"
+      ],
+      [
+        "",
+        "密码不应返回前端",
+        "中"
+      ],
+      [
+        "",
+        "内部IP地址泄露",
+        "中"
+      ],
+      [
+        "",
+        "WEB.XML配置文件泄露",
+        "高"
+      ],
+      [
+        "",
+        "中间件信息泄露",
+        "中"
+      ],
+      [
+        "",
+        "TOMCAT示例文件未删除",
+        "中"
+      ],
+      [
+        "",
+        "安装文件未删除",
+        "高"
+      ],
+      [
+        "",
+        "备份文件泄露",
+        "高"
+      ],
+      [
+        "",
+        "文件遍历",
+        "中"
+      ],
+      [
+        "",
+        "目录遍历",
+        "中"
+      ],
+      [
+        "",
+        "服务器路径泄露",
+        "中"
+      ],
+      [
+        "任意文件上传/下载漏洞",
+        "任意文件上传",
+        "高"
+      ],
+      [
+        "",
+        "任意文件下载/读取",
+        "高"
+      ],
+      [
+        "",
+        "任意文件删除",
+        "高"
+      ],
+      [
+        "不安全的数据传输",
+        "启用不安全的HTTP方法",
+        "中"
+      ],
+      [
+        "",
+        "敏感信息明文传输",
+        "高"
+      ],
+      [
+        "",
+        "敏感数据GET传输",
+        "中"
+      ],
+      [
+        "",
+        "会话令牌不应写入URL",
+        "中"
+      ],
+      [
+        "",
+        "登录信息不应写入URL",
+        "中"
+      ],
+      [
+        "",
+        "脆弱的加密方式",
+        "中"
+      ],
+      [
+        "逻辑权限",
+        "垂直越权访问",
+        "高"
+      ],
+      [
+        "",
+        "水平越权访问",
+        "高"
+      ],
+      [
+        "",
+        "未授权访问",
+        "高"
+      ],
+      [
+        "",
+        "用户密码重置漏洞",
+        "高"
+      ],
+      [
+        "",
+        "支付漏洞",
+        "高"
+      ],
+      [
+        "",
+        "重放漏洞（认证、交易数据）",
+        "高"
+      ],
+      [
+        "",
+        "防篡改（对影响价格、会员积分等交易场景的数字参数信息进行效验，保证传输过程不被篡改）",
+        "高"
+      ],
+      [
+        "",
+        "内网接口无校验访问",
+        "中"
+      ],
+      [
+        "",
+        "互联网接口无校验访问",
+        "中"
+      ],
+      [
+        "",
+        "未验证的URL跳转",
+        "中"
+      ]
+    ],
+    "nearest_heading": "APP类-渗透测试检查项"
+  },
+  {
+    "source_file": "白山云渗透测试服务方案.pptx",
+    "headers": [
+      "安全功能设计不健全",
+      "短信轰炸",
+      "高"
+    ],
+    "rows": [
+      [
+        "",
+        "短信验证码重复利用",
+        "高"
+      ],
+      [
+        "",
+        "短信验证码未绑定",
+        "高"
+      ],
+      [
+        "",
+        "验证码返回到前端（短信、图形验证码值）",
+        "高"
+      ],
+      [
+        "",
+        "短信验证码可爆破",
+        "高"
+      ],
+      [
+        "",
+        "登录认证可被绕过",
+        "高"
+      ],
+      [
+        "",
+        "短信内容可控",
+        "中"
+      ],
+      [
+        "",
+        "邮件验证码安全",
+        "中"
+      ],
+      [
+        "",
+        "前端可读的验证码机制",
+        "中"
+      ],
+      [
+        "",
+        "验证码可识别",
+        "中"
+      ],
+      [
+        "",
+        "验证码长度可控",
+        "中"
+      ],
+      [
+        "",
+        "无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等）",
+        "中"
+      ],
+      [
+        "",
+        "验证码机制过于简单",
+        "中"
+      ],
+      [
+        "",
+        "前端可控的验证码生成机制",
+        "中"
+      ],
+      [
+        "",
+        "验证码机制可以被绕过",
+        "中"
+      ],
+      [
+        "",
+        "验证码可重复利用",
+        "中"
+      ],
+      [
+        "",
+        "更改密码时不需要输入原密码",
+        "中"
+      ],
+      [
+        "",
+        "用户凭证暴力破解",
+        "中"
+      ],
+      [
+        "",
+        "单因素认证",
+        "中"
+      ],
+      [
+        "",
+        "用户账户可重复",
+        "中"
+      ],
+      [
+        "",
+        "弱口令",
+        "高"
+      ],
+      [
+        "",
+        "不安全的错误提示（单独提示账户、密码错误等）",
+        "中"
+      ],
+      [
+        "不安全的配置",
+        "反序列化漏洞",
+        "中"
+      ],
+      [
+        "",
+        "CORS跨域共享设置不严",
+        "中"
+      ],
+      [
+        "",
+        "应用程序未容错",
+        "中"
+      ],
+      [
+        "",
+        "jQuery 版本漏洞",
+        "中"
+      ],
+      [
+        "",
+        "Robots文件配置（互联网应用）",
+        "中"
+      ],
+      [
+        "会话管理",
+        "会话标识未更新",
+        "中"
+      ],
+      [
+        "",
+        "登录信息直接写入cookie",
+        "中"
+      ],
+      [
+        "",
+        "会话固定",
+        "中"
+      ],
+      [
+        "",
+        "账号可同时登陆",
+        "中"
+      ],
+      [
+        "",
+        "未启用会话超时功能",
+        "中"
+      ],
+      [
+        "",
+        "cookie属性安全",
+        "中"
+      ],
+      [
+        "其他",
+        "Apache Struts 2 S2-045远程代码执行漏洞",
+        "高"
+      ],
+      [
+        "",
+        "Struts2 S2-032任意代码执行",
+        "高"
+      ],
+      [
+        "",
+        "Struts2 S2-019 远程代码执行",
+        "高"
+      ],
+      [
+        "",
+        "Oracle WebLogic Server远程代码执行漏洞",
+        "高"
+      ]
+    ],
+    "nearest_heading": "APP类-渗透测试检查项"
+  },
+  {
+    "source_file": "白山云渗透测试服务方案.pptx",
+    "headers": [
+      "漏洞类型",
+      "发现漏洞数量",
+      "其他说明"
+    ],
+    "rows": [
+      [
+        "SQL注入",
+        "80",
+        "测试过程中Get shell 系统5个，最高单系统漏洞产出67高7中（渗透+代码审计）"
+      ],
+      [
+        "敏感信息泄露",
+        "35",
+        ""
+      ],
+      [
+        "逻辑权限",
+        "26",
+        ""
+      ],
+      [
+        "Apache 反序列化",
+        "6",
+        ""
+      ],
+      [
+        "任意文件上传下载",
+        "6",
+        ""
+      ],
+      [
+        "……",
+        "……",
+        ""
+      ]
+    ],
+    "nearest_heading": "案例-某大型金融企业互联网-持续8周多种检测一同实施"
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      "Zero Trust Access"
+    ],
+    "rows": [
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      "访问基线设定\n普通应用访问：\n✓\n 是否安装杀毒软件\n✓\n 网络环境是否安全\n✓\n 连接IP是否为IP库异常IP"
+    ],
+    "rows": [
+      [
+        "敏感应用访问：\n✓\n 是否安装杀毒软件\n✓\n 是否打开系统防火墙\n✓\n 是否安全最新的系统补丁\n✓\n网络环境是否安全\n✓\n 连接IP是否为IP库异常IP\n✓\n 用户行为是否异常"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      ""
+    ],
+    "rows": [
+      [
+        "自建应用"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      ""
+    ],
+    "rows": [
+      [
+        "协议应用"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      ""
+    ],
+    "rows": [
+      [
+        "SaaS应用"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      "对比项",
+      "细分项",
+      "VPN",
+      "Access"
+    ],
+    "rows": [
+      [
+        "安全",
+        "权限维度",
+        "网络维度，全部开放",
+        "应用维度，按需最小化授权"
+      ],
+      [
+        "",
+        "资源保护",
+        "需要暴露VPN资源",
+        "资源隐藏"
+      ],
+      [
+        "",
+        "授权模式",
+        "静态一次性授权",
+        "基于身份和上下文，动态授权（MFA、SSO、位置、时间、设备、上下文等）"
+      ],
+      [
+        "",
+        "可视化",
+        "简单可见性",
+        "用户、访问、退出等，结合SIEM、UEBA集成，更多维度可见"
+      ],
+      [
+        "性能",
+        "多数据中心连接",
+        "绕路，云上不支持硬件部署",
+        "直连，不绕路"
+      ],
+      [
+        "",
+        "隧道分离",
+        "全隧道模式，访问互联网受限",
+        "按需进行隧道分拆，只有需要的流量才进入企业"
+      ],
+      [
+        "",
+        "访问方式",
+        "客户端和服务直连，由网络运营商路由，涉及跨网",
+        "边缘就近访问，更智能、更轻量化、访问加速"
+      ],
+      [
+        "",
+        "可靠性",
+        "负载受限，冗余性差",
+        "可用性高，性能更优，按需适配服务资源"
+      ],
+      [
+        "部署维护",
+        "配置部署",
+        "架构层面需要一定修改，硬件部署，需要专业人员操作，一定上手成本",
+        "不改变原有基础架构，易配置、快速部署，纯软件，只需要部署连接器\n上手成本低"
+      ],
+      [
+        "",
+        "扩展性",
+        "变更工作量大，扩展不便。\n需采购硬件设备、配置、重新设定网络、更新客户端、负载均衡、冗余等。",
+        "快速扩展，增加连接器资源即可"
+      ],
+      [
+        "",
+        "管理",
+        "不同安全服务不同专用管理界面",
+        "不同安全服务，统一管理界面"
+      ],
+      [
+        "",
+        "安全维护",
+        "排错、监控漏洞、应用补丁、安装升级，上手成本高",
+        "内部应用漏洞免疫，按需更新服务，降低上手成本"
+      ],
+      [
+        "用户体验",
+        "易用性",
+        "简单易用，但需要手动维护访问资源、客户端等",
+        "简单易用，免维护，内外网一致体验。\n客户端集成身份认证，认证后无缝访问应用，结合统一门户作为访问入口"
+      ],
+      [
+        "",
+        "延时",
+        "互联网接入，访问延时大\n访问互联网/多数据中心资源，绕路体验不佳",
+        "专网接入，低延时访问\n隧道分离，业务直连，访问体验好"
+      ],
+      [
+        "成本",
+        "财务支出",
+        "硬件购买，提前购买",
+        "无前期成本，即买即用"
+      ],
+      [
+        "",
+        "人员成本",
+        "专人管理维护，一定上手成本，涉及不同团队配合；\n需要投入配置和维护时间",
+        "上手门槛低，节省配置维护时间，便于ROI回报"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      ""
+    ],
+    "rows": [
+      [
+        "ce"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      "白山全球边缘云网络"
+    ],
+    "rows": [
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      "应用跨境访问"
+    ],
+    "rows": [
+      [
+        "零信任安全接入"
+      ],
+      [
+        "统一权限管理"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      "7*24专家服务\n汇聚白山云顶尖安全专家，作为值守团队上升响应通道。为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护\n航等专家级安全服务。拥有10年一线安服实战经验积累，服务千家政企客户，获得高度认可。\n售后服务 产品托管 渗透测试 重保护航 应急响应"
+    ],
+    "rows": [
+      [
+        "白山云7*24业务护航，平台级联防联控，敏捷易扩展"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0.pdf",
+    "headers": [
+      "政府",
+      "",
+      "传媒",
+      "",
+      "金融",
+      "能源交通",
+      "医疗医药",
+      "地产",
+      "制造",
+      "",
+      "汽车"
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "大型互联网",
+        "在线教育",
+        "",
+        "电商",
+        "",
+        "游戏",
+        "音视频",
+        "资讯",
+        "生活服务",
+        "移动互联网",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0竞品比对.pdf",
+    "headers": [
+      "对比项",
+      "细分项",
+      "VPN",
+      "Access"
+    ],
+    "rows": [
+      [
+        "安全",
+        "权限维度",
+        "网络维度，全部开放",
+        "应用维度，按需最小化授权"
+      ],
+      [
+        "",
+        "资源保护",
+        "需要暴露VPN资源",
+        "资源隐藏"
+      ],
+      [
+        "",
+        "授权模式",
+        "静态一次性授权",
+        "基于身份和上下文，动态授权（MFA、SSO、位置、时间、设备、上下文等）"
+      ],
+      [
+        "",
+        "可视化",
+        "简单可见性",
+        "用户、访问、退出等，结合SIEM、UEBA集成，更多维度可见"
+      ],
+      [
+        "性能",
+        "多数据中心连接",
+        "绕路，云上不支持硬件部署",
+        "直连，不绕路"
+      ],
+      [
+        "",
+        "隧道分离",
+        "全隧道模式，访问互联网受限",
+        "按需进行隧道分拆，只有需要的流量才进入企业"
+      ],
+      [
+        "",
+        "访问方式",
+        "客户端和服务直连，由网络运营商路由，涉及跨网",
+        "边缘就近访问，更智能、更轻量化、访问加速"
+      ],
+      [
+        "",
+        "可靠性",
+        "负载受限，冗余性差",
+        "可用性高，性能更优，按需适配服务资源"
+      ],
+      [
+        "部署维护",
+        "配置部署",
+        "架构层面需要一定修改，硬件部署，需要专业人员操作，一定上手成本",
+        "不改变原有基础架构，易配置、快速部署，纯软件，只需要部署连接器\n上手成本低"
+      ],
+      [
+        "",
+        "扩展性",
+        "变更工作量大，扩展不便。\n需采购硬件设备、配置、重新设定网络、更新客户端、负载均衡、冗余等。",
+        "快速扩展，增加连接器资源即可"
+      ],
+      [
+        "",
+        "管理",
+        "不同安全服务不同专用管理界面",
+        "不同安全服务，统一管理界面"
+      ],
+      [
+        "",
+        "安全维护",
+        "排错、监控漏洞、应用补丁、安装升级，上手成本高",
+        "内部应用漏洞免疫，按需更新服务，降低上手成本"
+      ],
+      [
+        "用户体验",
+        "易用性",
+        "简单易用，但需要手动维护访问资源、客户端等",
+        "简单易用，免维护，内外网一致体验。\n客户端集成身份认证，认证后无缝访问应用，结合统一门户作为访问入口"
+      ],
+      [
+        "",
+        "延时",
+        "互联网接入，访问延时大\n访问互联网/多数据中心资源，绕路体验不佳",
+        "专网接入，低延时访问\n隧道分离，业务直连，访问体验好"
+      ],
+      [
+        "成本",
+        "财务支出",
+        "硬件购买，提前购买",
+        "无前期成本，即买即用"
+      ],
+      [
+        "",
+        "人员成本",
+        "专人管理维护，一定上手成本，涉及不同团队配合；\n需要投入配置和维护时间",
+        "上手门槛低，节省配置维护时间，便于ROI回报"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任Access2.0竞品比对.pdf",
+    "headers": [
+      "7*24专家服务\n汇聚白山云顶尖安全专家，作为值守团队上升响应通道。为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护\n航等专家级安全服务。拥有10年一线安服实战经验积累，服务千家政企客户，获得高度认可。\n售后服务 产品托管 渗透测试 重保护航 应急响应"
+    ],
+    "rows": [
+      [
+        "白山云7*24业务护航，平台级联防联控，敏捷易扩展"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任客户案例概览-20221205.pdf",
+    "headers": [
+      "白山全球弹性边缘网络-零信任网络基石\n覆盖全球，已下沉到城域网，满足5G下互联网和物联网的需求\n边缘节点即服务\n• 云原生Serverless架构\n• HiWAN软件定义网络\n• 超大规模资源纳管\n云原生基础安全\n• 基础架构安全\n• 原生流量清洗\n• 云平台等级保护，ISO、SOC2、GDPR认证\n全栈全场景接入\n• DNS、SDK\n• 桌面、移动客户端\n• IPSec、GRE、专线"
+    ],
+    "rows": [
+      [
+        "1000+ 50Tbps+ 250+ 100+ 5000亿+\n全球边缘节点 网络容量 城市 海外运营商 每日处理全球请求数"
+      ],
+      [
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山云零信任客户案例概览-20221205.pdf",
+    "headers": [
+      "政府",
+      "",
+      "传媒",
+      "",
+      "金融",
+      "能源交通",
+      "医疗医药",
+      "地产",
+      "制造",
+      "",
+      "汽车"
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "大型互联网",
+        "在线教育",
+        "",
+        "电商",
+        "",
+        "游戏",
+        "音视频",
+        "资讯",
+        "生活服务",
+        "移动互联网",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山互联网暴露面检测服务.pdf",
+    "headers": [
+      "服务分类",
+      "安全服务",
+      "服务介绍"
+    ],
+    "rows": [
+      [
+        "咨询规划类",
+        "等保一体化服务",
+        "帮助企业客户通过国家等级保护测评 ，提供等保咨询并协调属地测评机构对系统等级进行测评，辅导进行差距整改加固。"
+      ],
+      [
+        "安全评估类",
+        "互联网暴露面检测服务",
+        "对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。"
+      ],
+      [
+        "",
+        "漏洞扫描服务",
+        "基于强大漏洞库，提供全面的主机、数据库、应用系统的漏洞扫描，帮助组织及时发现已知漏洞，以便修补系统和应用程序，提高安全性。"
+      ],
+      [
+        "",
+        "渗透测试服务",
+        "渗透测试服务是一种模拟真实攻击手法，评估目标系统和应用程序的安全性的测试方法，并提供安全建议和修复方案的服务。"
+      ],
+      [
+        "",
+        "反钓鱼监测和关停服务",
+        "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务。"
+      ],
+      [
+        "",
+        "安全巡检与加固服务",
+        "针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。通过安全巡检，帮助客户进行安全加固。"
+      ],
+      [
+        "",
+        "攻防演练服务",
+        "模拟攻击行为，检验企业信息系统安全性能和应急响应能力的服务，通过针对性的测试和演练，有效提高企业的安全防御和应对能力。"
+      ],
+      [
+        "重保应急类",
+        "重保服务",
+        "重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生。"
+      ],
+      [
+        "",
+        "应急响应服务",
+        "事前梳理应急预案并进行演练，在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响\n扩散。"
+      ],
+      [
+        "培训类",
+        "安全意识培训",
+        "一种针对企业员工进行网络安全知识和技能培训的服务，提高员工的安全意识和防范能力，降低企业的安全风险。"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山互联网暴露面检测服务.pdf",
+    "headers": [
+      " 云的广泛应用：94%的企业在使用云服务，导致接入节点大幅增多，基础外围防护设备难\n以全面覆盖\n IaaS和PaaS的大量使用：例如云存储、容器\n 远程办公大量普及：导致接入点、设备的大量增加\n 内部管理不严谨：代码泄露、文档泄露、员工信息泄露 对已知\n影子资产和边界资产大量增加",
+      ""
+    ],
+    "rows": [
+      [
+        "",
+        "对已知"
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山互联网暴露面检测服务.pdf",
+    "headers": [
+      "周期性进行进行暴露面检测服务",
+      "专家服务\n 疑似泄露代码校验\n 疑似文档校验\n 疑似信息系统校验\n信息泄露告警"
+    ],
+    "rows": [
+      [
+        "公开网络\n隐匿网络",
+        ""
+      ],
+      [
+        "检测逻辑和流程",
+        ""
+      ],
+      [
+        "通过暴露面检测服务，按建议进行暴露面收敛可以指数倍数提升攻击者的攻击成本。",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  },
+  {
+    "source_file": "白山互联网暴露面检测服务.pdf",
+    "headers": [
+      "政府",
+      "传媒",
+      "金融",
+      "交通运输",
+      "医疗健康",
+      "地产",
+      "制造"
+    ],
+    "rows": [
+      [
+        "",
+        "",
+        "",
+        "中国铁路哈尔滨\n局集团有限公司",
+        "新华医院\n长海医院\n瑞金医院\n复旦大学附\n属肿瘤医院",
+        "",
+        ""
+      ],
+      [
+        "互联网",
+        "电商",
+        "音视频",
+        "游戏",
+        "在线教育",
+        "资讯",
+        "生活服务"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "nearest_heading": ""
+  }
+]

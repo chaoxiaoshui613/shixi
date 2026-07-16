@@ -1,0 +1,974 @@
+{
+  "meta": {
+    "generated_at": "2026-07-16",
+    "source_docs": [
+      "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "Web安全加速技术白皮书 v2.0 20200423.docx 2, 白山YUNDUN安全服务整体介绍.pdf",
+      "白山YUNDUN安全服务整体介绍.pdf"
+    ],
+    "term_count": 129
+  },
+  "terms": [
+    {
+      "term": "Web安全加速",
+      "plain": "将Web应用安全防护（DDoS防御、WAF等）与CDN内容加速能力融合的一体化云服务，同时保障网站的安全性和访问速度",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Web Security Acceleration",
+        "安全加速"
+      ]
+    },
+    {
+      "term": "漏洞入侵模块",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "自动机算法驱动引擎",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "语义分析引擎",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "规则检测引擎",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "机器学习模型检测引擎",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "风险决策模块",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "风险处置模块",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "智能解码引擎",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "智能Webshell识别",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "Webshell",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "安全策略管理系统",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "Web蜜罐",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "指定目录诱导",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "威胁设备诱导",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "大数据分析模块",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "云WAF",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "Fuzzing技术",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "有限状态机",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "多模式匹配",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "IO多路复用",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "内容安全模块",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "网页快照",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "内容替换",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "主被动数据抓取技术",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "精准访问控制模块",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "Bot行为管理",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "CC攻击",
+      "plain": "Challenge Collapsar攻击，一种应用层DDoS攻击，模拟正常用户请求耗尽目标服务器资源，区别于网络层的流量型攻击",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Challenge Collapsar",
+        "HTTP Flood"
+      ]
+    },
+    {
+      "term": "威胁情报库",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "ADS",
+      "plain": "Anti-DDoS System，抗DDoS攻击设备，包含引流模块、黑洞模块、检测防御模块和大数据分析模块，用于检测并清洗DDoS攻击流量",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Anti-DDoS System",
+        "抗DDoS系统"
+      ]
+    },
+    {
+      "term": "乐高松耦合分布式架构",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "DDoS攻击",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "ACK Flood攻击",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "TCP反射攻击",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "源站自学习神经元算法",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "LightGBM",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "纵深防御",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "0day漏洞",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "SQL注入",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "XSS注入",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "命令执行",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "无头浏览器",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "边缘防护节点",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "配置集群",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "Fuzzing",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "EEAT",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "冷启动知识注入",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+    },
+    {
+      "term": "BGP",
+      "plain": "Border Gateway Protocol，边界网关协议，用于在自治系统之间交换路由信息，ADS通过BGP路由通告将流量牵引至清洗设备",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Border Gateway Protocol",
+        "边界网关协议"
+      ]
+    },
+    {
+      "term": "OSPF",
+      "plain": "Open Shortest Path First，开放式最短路径优先，一种内部网关路由协议，ADS支持通过OSPF进行流量牵引",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Open Shortest Path First"
+      ]
+    },
+    {
+      "term": "SYN Flood",
+      "plain": "一种DDoS攻击方式，攻击者发送大量SYN报文但不完成TCP三次握手，耗尽目标服务器的连接资源",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "syn flood",
+        "SYN洪水攻击"
+      ]
+    },
+    {
+      "term": "SYN Cookie",
+      "plain": "一种防御SYN Flood攻击的技术，通过计算cookie值验证客户端SYN报文的真实性，无需在服务端维护半连接状态",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "syn cookie",
+        "SYN Cookie认证"
+      ]
+    },
+    {
+      "term": "DDoS",
+      "plain": "Distributed Denial of Service，分布式拒绝服务攻击，通过多台受控主机同时向目标发起攻击，使其无法提供正常服务",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, 白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "Distributed Denial of Service",
+        "分布式拒绝服务",
+        "DDoS防护"
+      ]
+    },
+    {
+      "term": "IP信誉库",
+      "plain": "基于大数据分析建立的IP地址信用评估数据库，通过多维度关联分析形成IP画像并标记威胁等级，用于精准过滤攻击流量",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "IP信誉数据库",
+        "IP reputation database"
+      ]
+    },
+    {
+      "term": "IP画像",
+      "plain": "通过多维度信息对IP地址进行关联分析，形成包含威胁等级、行为特征等属性的综合画像，用于识别恶意访问",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "IP profiling",
+        "IP特征画像"
+      ]
+    },
+    {
+      "term": "黑洞路由",
+      "plain": "一种流量丢弃机制，当DDoS攻击流量超过清洗设备承载上限时，通过路由通告将目标IP的流量全部丢弃，以保护整体网络",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "blackhole routing",
+        "黑洞"
+      ]
+    },
+    {
+      "term": "路由通告",
+      "plain": "通过BGP或OSPF等路由协议向网络中的路由器宣告特定路由信息，用于流量牵引或黑洞路由等场景",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "route advertisement",
+        "路由宣告"
+      ]
+    },
+    {
+      "term": "流量牵引",
+      "plain": "通过修改路由将原本流向目标服务器的流量重定向至安全清洗设备，清洗后再将正常流量回注至源站",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "traffic diversion",
+        "流量调度"
+      ]
+    },
+    {
+      "term": "CDN",
+      "plain": "Content Delivery Network，内容分发网络，通过全球分布的边缘节点缓存和分发内容，加速用户访问速度并降低源站压力",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, 白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "Content Delivery Network",
+        "内容分发网络"
+      ]
+    },
+    {
+      "term": "CNAME",
+      "plain": "Canonical Name，域名解析中的别名记录，用于将一个域名指向另一个域名，是Web安全加速服务的主要接入方式之一",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Canonical Name",
+        "别名记录"
+      ]
+    },
+    {
+      "term": "边缘节点",
+      "plain": "部署在CDN网络边缘的服务器节点，靠近最终用户，负责缓存内容、处理请求和提供安全防护，是CDN和安全加速服务的核心基础设施",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "edge node",
+        "CDN节点"
+      ]
+    },
+    {
+      "term": "源站",
+      "plain": "客户业务系统的原始服务器，存储网站内容和数据的源头，CDN和安全节点从源站获取未缓存的资源",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "origin server",
+        "源服务器"
+      ]
+    },
+    {
+      "term": "回源",
+      "plain": "当边缘节点未缓存请求内容时，节点向源站发起请求获取资源的过程；动态内容无法缓存，每次请求均需回源",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "origin pull",
+        "源站回源"
+      ]
+    },
+    {
+      "term": "智能调度",
+      "plain": "根据用户地理位置、运营商、节点质量、源站线路等多维度信息，动态选择最优边缘节点为访客提供服务，兼顾加速与安全",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "intelligent scheduling",
+        "DNS调度",
+        "智能DNS"
+      ]
+    },
+    {
+      "term": "动态加速",
+      "plain": "针对不可缓存的动态内容（API接口、动态页面等），通过智能路由选择最优回源路径和私有传输协议优化回源速度",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "dynamic acceleration",
+        "动态回源"
+      ]
+    },
+    {
+      "term": "页面加速",
+      "plain": "将静态资源（图片、CSS、JS等）缓存至边缘节点，用户就近获取资源，配合压缩和图片优化减少传输大小，提升加载速度",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "静态加速",
+        "page acceleration"
+      ]
+    },
+    {
+      "term": "DNS",
+      "plain": "Domain Name System，域名系统，将域名转换为IP地址的互联网基础服务",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Domain Name System",
+        "域名系统"
+      ]
+    },
+    {
+      "term": "LDNS",
+      "plain": "Local DNS，递归DNS服务器，接收终端用户的域名解析请求，缓存解析结果以加速后续查询",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Local DNS",
+        "递归DNS",
+        "本地DNS"
+      ]
+    },
+    {
+      "term": "TTL",
+      "plain": "Time To Live，DNS解析记录的生存时间，以秒为单位，决定了DNS缓存的有效时长，取值范围1-604800",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Time To Live",
+        "生存时间"
+      ]
+    },
+    {
+      "term": "NS",
+      "plain": "Name Server，域名服务器记录，指定域名的权威DNS服务器地址；NS接入方式是Web安全加速服务的一种接入模式",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Name Server",
+        "域名服务器"
+      ]
+    },
+    {
+      "term": "HTTP/2",
+      "plain": "HTTP协议的第二个主要版本，支持多路复用、Header压缩、请求优先级和服务端推送等特性，显著提升Web传输效率",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "HTTP2"
+      ]
+    },
+    {
+      "term": "HTTPS",
+      "plain": "基于TLS/SSL加密的HTTP协议，保障客户端与服务器之间数据传输的机密性和完整性",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "HTTP Secure",
+        "HTTP over TLS"
+      ]
+    },
+    {
+      "term": "SSL/TLS",
+      "plain": "Secure Sockets Layer / Transport Layer Security，加密通信协议，为网络通信提供安全保障，HTTPS基于TLS实现数据加密",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "SSL",
+        "TLS",
+        "Secure Sockets Layer",
+        "Transport Layer Security"
+      ]
+    },
+    {
+      "term": "DNS反射放大攻击",
+      "plain": "一种DDoS攻击方式，攻击者伪造目标IP向公共DNS服务器发送查询请求，利用DNS响应报文远大于请求报文的特点放大攻击流量",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "DNS amplification",
+        "DNS放大攻击"
+      ]
+    },
+    {
+      "term": "僵尸网络",
+      "plain": "由大量被恶意软件控制的计算机或设备组成的网络，可被攻击者远程操控发起大规模DDoS攻击",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "botnet",
+        "Botnet"
+      ]
+    },
+    {
+      "term": "虚假源IP",
+      "plain": "攻击者伪造数据包的源IP地址以隐藏真实身份或绕过基于IP的防护策略，常见于DDoS攻击中",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "spoofed source IP",
+        "IP spoofing",
+        "源IP伪造"
+      ]
+    },
+    {
+      "term": "重传认证",
+      "plain": "利用TCP重传机制过滤SYN Flood攻击的方法，虚假源IP的SYN报文不具备重传特性，可通过验证重传行为过滤大部分攻击报文",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "retransmission authentication"
+      ]
+    },
+    {
+      "term": "SaaS",
+      "plain": "Software as a Service，软件即服务模式，用户通过互联网直接使用软件服务，无需购买、安装和维护底层基础设施",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "Software as a Service",
+        "软件即服务"
+      ]
+    },
+    {
+      "term": "动态智能路由",
+      "plain": "边缘节点实时探测多条回源路径的质量，综合传输效率和节点回源效率选择最优路径，通过私有协议保障动态内容加速",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "dynamic intelligent routing",
+        "智能路由"
+      ]
+    },
+    {
+      "term": "秒刷技术",
+      "plain": "CDN缓存内容在全网节点的快速更新机制，可在秒级完成缓存内容的刷新，适用于需要紧急更新缓存内容的场景",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "instant purge",
+        "缓存秒刷"
+      ]
+    },
+    {
+      "term": "等保",
+      "plain": "网络安全等级保护制度的简称，国家要求对信息系统按重要程度分级保护的安全标准体系",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "等级保护",
+        "网络安全等级保护"
+      ]
+    },
+    {
+      "term": "HVV",
+      "plain": "护网行动（网络安全攻防实战演练），由国家组织的年度网络安全实战演习，检验关键信息基础设施的防护能力",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "护网行动",
+        "攻防实战演练"
+      ]
+    },
+    {
+      "term": "SD-WAN",
+      "plain": "软件定义广域网（Software-Defined Wide Area Network），用软件控制的方式灵活管理企业分支网络连接",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "Software-Defined WAN"
+      ]
+    },
+    {
+      "term": "WAF",
+      "plain": "Web应用防火墙（Web Application Firewall），专门防护网站和API的防火墙，可拦截SQL注入、XSS等Web攻击",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "Web应用防火墙",
+        "Web Application Firewall"
+      ]
+    },
+    {
+      "term": "API",
+      "plain": "应用程序编程接口（Application Programming Interface），软件系统之间通信和数据交换的标准接口",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "Application Programming Interface"
+      ]
+    },
+    {
+      "term": "IoT",
+      "plain": "物联网（Internet of Things），将物理设备连接到互联网，实现远程监控和智能控制的网络",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "Internet of Things",
+        "物联网"
+      ]
+    },
+    {
+      "term": "PCI-DSS",
+      "plain": "支付卡行业数据安全标准，处理信用卡支付的企业必须遵守的全球性安全规范",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "ITSS",
+      "plain": "信息技术服务标准，对IT服务企业能力和服务质量的分级认证体系",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "CMMI",
+      "plain": "软件能力成熟度模型集成，评估软件开发流程成熟度的国际标准",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "SOC",
+      "plain": "服务组织控制报告，评估服务提供商内部控制有效性的审计报告标准",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "ISO",
+      "plain": "国际标准化组织，制定全球通用的管理和技术标准，如ISO 27001信息安全标准",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "0DAY",
+      "plain": "尚未被厂商发现或修复的安全漏洞，攻击者可利用其执行任意代码获取系统权限，危害极大",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "零日漏洞",
+        "0day漏洞"
+      ]
+    },
+    {
+      "term": "渗透测试",
+      "plain": "模拟黑客攻击手法对系统进行受控的安全评估，发现弱点并提供修复建议",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "漏洞扫描",
+      "plain": "使用自动化工具检测主机、数据库、应用系统中已知安全漏洞的过程",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "暴露面",
+      "plain": "组织在互联网上可以被外部访问到的所有资产和信息的集合，包括网站、API、员工邮箱等",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "互联网暴露面",
+        "攻击面"
+      ]
+    },
+    {
+      "term": "安全加固",
+      "plain": "对系统进行配置优化和漏洞修复以提高其抵御攻击能力的操作",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "攻防演练",
+      "plain": "组织模拟攻击和防御场景的实战演习，检验安全团队的检测和响应能力",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "应急演练"
+      ]
+    },
+    {
+      "term": "红蓝对抗",
+      "plain": "安全演习模式：红队扮演攻击方模拟入侵，蓝队负责防御和检测，在对抗中检验防护效果",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "应急响应",
+      "plain": "安全事件发生后，安全专家进行紧急处理：评估影响、抑制扩散、清除威胁、恢复系统的完整流程",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "钓鱼网站",
+      "plain": "仿冒正规网站的虚假页面，诱导用户输入账号密码等敏感信息进行诈骗",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "网络钓鱼"
+      ]
+    },
+    {
+      "term": "勒索病毒",
+      "plain": "加密用户文件并索要赎金才能解密的恶意软件，常见攻击手段之一",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "挖矿病毒",
+      "plain": "偷偷占用被感染设备的计算资源来挖加密货币的恶意程序，会导致性能下降和电费飙升",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "越权",
+      "plain": "利用系统权限控制缺陷，访问或操作本无权限查看的数据和功能",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "越权访问"
+      ]
+    },
+    {
+      "term": "弱口令",
+      "plain": "容易被猜测和破解的简单密码，如123456、admin等，是最常见的安全隐患之一",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "基线检查",
+      "plain": "对照安全最佳实践标准检查系统配置是否满足最低安全要求",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "安全基线"
+      ]
+    },
+    {
+      "term": "日志审计",
+      "plain": "收集并分析系统运行日志以发现异常行为和安全事件的检测手段",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "溯源",
+      "plain": "追踪安全事件的攻击来源、渗透路径和攻击手法，还原完整的攻击链条",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "攻击溯源"
+      ]
+    },
+    {
+      "term": "横向蔓延",
+      "plain": "攻击者攻破一台主机后，以此为跳板进一步渗透内网其他系统的攻击手法",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "横向移动"
+      ]
+    },
+    {
+      "term": "影子资产",
+      "plain": "企业IT部门不知晓或未管理的IT资源，如员工私自搭建的服务器、过期的测试站点等",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "边界资产",
+      "plain": "部署在企业网络边界、直接面向互联网的IT资产，是安全防护的第一道防线",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "仿冒APP",
+      "plain": "外观和功能模仿正版应用的虚假APP，用于窃取用户信息和实施诈骗",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "仿冒应用"
+      ]
+    },
+    {
+      "term": "驻场服务",
+      "plain": "安全工程师派驻客户现场办公，实时提供安全监控和应急处理服务",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "等级保护制度",
+      "plain": "国家对信息系统按五个安全保护等级进行分类管理的法律要求，涉及定级、备案、建设、测评、检查全流程",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "网络安全等级保护",
+        "等保"
+      ]
+    },
+    {
+      "term": "零信任安全",
+      "plain": "不再默认信任网络内部用户和设备的安全模型，每次访问都要验证身份和权限，就像办公楼内每个房间都要刷卡才能进入",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "零信任"
+      ]
+    },
+    {
+      "term": "互联网暴露面检测",
+      "plain": "主动发现组织在互联网上被外部可见的全部资产和信息的安全性评估服务",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "暴露面检测"
+      ]
+    },
+    {
+      "term": "反钓鱼监测",
+      "plain": "持续监测互联网上仿冒组织的钓鱼网站、仿冒APP和钓鱼公众号并及时关停的服务",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "反钓鱼监测和关停"
+      ]
+    },
+    {
+      "term": "安全意识培训",
+      "plain": "面向企业全员开展网络安全知识和防范技能的培训，降低因人为因素导致的安全事件",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "重保",
+      "plain": "重要时期保障，国家级重要会议、活动、节假日期间的全周期安全防护服务，确保零事故",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "重要时期保障"
+      ]
+    },
+    {
+      "term": "安全巡检",
+      "plain": "定期对客户业务系统进行安全检查，涵盖基线、日志、暴露面和漏洞的全面体检服务",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "安全巡检与加固"
+      ]
+    },
+    {
+      "term": "边缘云",
+      "plain": "将计算和网络服务部署在靠近用户的网络边缘节点的云架构，实现低延迟和本地化处理",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "边缘云计算"
+      ]
+    },
+    {
+      "term": "API全生命周期管理",
+      "plain": "覆盖API从设计、开发、测试、发布、监控到下线的全阶段管理，确保API安全性",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "安全事件应急处置流程",
+      "plain": "安全事件从发现到恢复的标准化处理步骤：事前预案、事中响应、事后加固",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "漏洞库",
+      "plain": "汇集已知安全漏洞信息的数据库，漏洞扫描工具依赖它来识别系统风险",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "恶意扫描",
+      "plain": "攻击者对目标系统进行自动化探测以发现开放端口和已知漏洞的侦察行为",
+      "category": "jargon",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "YUNDUN",
+      "plain": "白山云旗下的安全服务品牌，提供渗透测试、等保合规、应急响应等综合安全服务",
+      "category": "product",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "白山YUNDUN"
+      ]
+    },
+    {
+      "term": "白山云",
+      "plain": "贵州白山云科技股份有限公司，提供CDN、SD-WAN、零信任安全、WAF、DDoS防护等边缘云服务的独立服务商",
+      "category": "product",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "白山云科技",
+        "Baishan Cloud"
+      ]
+    },
+    {
+      "term": "等保一体化服务",
+      "plain": "白山云提供的一站式等级保护合规服务，涵盖定级、备案、整改、测评全流程",
+      "category": "product",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "钓鱼监测关停",
+      "plain": "白山云反钓鱼服务的一站式能力：发现钓鱼网站/仿冒APP/钓鱼公众号并进行关停、下架、冻结",
+      "category": "product",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "反钓鱼监测和关停服务"
+      ]
+    },
+    {
+      "term": "可信云认证",
+      "plain": "中国信通院颁发的云服务权威评估认证，白山云CDN获AAA级最高级别认证",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf"
+    },
+    {
+      "term": "SASE",
+      "plain": "安全访问服务边缘（Secure Access Service Edge），将网络和安全功能融合为统一云服务的新型架构",
+      "category": "acronym",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "Secure Access Service Edge"
+      ]
+    }
+  ]
+}

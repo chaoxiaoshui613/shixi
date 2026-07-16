@@ -1,0 +1,23 @@
+# 将此片段合并进你现有的 docker-compose.yml
+# 复用你已有的 redis 服务（Orchestrator/PM/Architect那套消息总线）
+
+services:
+  doc-ingest-worker:
+    build: ./services/doc-ingest
+    command: ["--mode", "worker"]
+    volumes:
+      - ./clients:/data/clients   # 客户 raw_docs 输入 + knowledge 输出共享目录
+    environment:
+      - REDIS_URL=redis://redis:6379
+    depends_on:
+      - redis
+    deploy:
+      resources:
+        limits:
+          memory: 2G   # 大PDF/大docx解析时内存占用可能较高
+    restart: unless-stopped
+
+# 投递任务示例（从Orchestrator或任意能连Redis的进程）：
+#   redis-cli RPUSH doc_ingest:tasks '{"client_dir": "/data/clients/acme"}'
+# 消费结果：
+#   redis-cli BLPOP doc_ingest:results 0
