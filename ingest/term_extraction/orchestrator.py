@@ -154,16 +154,20 @@ def save_prompts(jobs: list[PromptJob], output_dir: str) -> list[str]:
     out.mkdir(parents=True, exist_ok=True)
     paths = []
     for job in jobs:
-        safe_name = (job.source_file.replace(" ", "_")
-                     .replace("/", "_")
-                     .replace(".", "_")
-                     .replace("[", "")
-                     .replace("]", ""))
+        safe_name = _safe_name(job.source_file)
         path = out / f"{safe_name}.prompt.md"
         content = f"{SYSTEM_PROMPT}\n\n---\n\n{job.prompt_text}"
         path.write_text(content, encoding="utf-8")
         paths.append(str(path))
     return paths
+
+
+def _safe_name(source_file: str) -> str:
+    return (source_file.replace(" ", "_")
+            .replace("/", "_")
+            .replace(".", "_")
+            .replace("[", "")
+            .replace("]", ""))
 
 
 def execute_prompt(prompt: str, claude_cmd: str = "claude", model: str | None = None) -> str:
@@ -224,13 +228,15 @@ def process_all(
     skip_docs: list[str] | None = None,
     claude_cmd: str = "claude",
     model: str | None = None,
+    resume: bool = False,
+    force: bool = False,
 ) -> dict:
     """Full orchestrator pipeline.
-    
+
     1. Build prompts from text_sections.json
     2. Optionally execute via claude CLI
     3. Always dedup and save via Python module
-    
+
     Returns summary dict.
     """
     client_path = Path(client_dir)
@@ -244,6 +250,19 @@ def process_all(
     print("=" * 60)
     print(f"Orchestrator: {client_path.name}")
     print("=" * 60)
+
+    # Completion guard: skip if term_glossary.json already has terms
+    glossary_path = client_path / "knowledge" / "term_glossary.json"
+    if glossary_path.exists() and not force:
+        try:
+            existing = json.loads(glossary_path.read_text(encoding="utf-8"))
+            existing_terms = existing.get("terms", []) if isinstance(existing, dict) else []
+            if len(existing_terms) > 0:
+                print(f"  term_glossary.json 已存在（{len(existing_terms)} 条术语），跳过。")
+                print(f"  加 --force 重新执行。")
+                return {"skipped": True, "reason": "already_exists", "term_count": len(existing_terms)}
+        except Exception:
+            pass  # Corrupted or empty, re-run
 
     # Step 1: Build prompts
     print("\n[1/3] Building extraction prompts...")
@@ -268,6 +287,17 @@ def process_all(
         all_llm_outputs: list[dict] = []
 
         for i, job in enumerate(jobs):
+            if resume:
+                cached = prompts_dir / f"{_safe_name(job.source_file)}.response.json"
+                if cached.exists():
+                    try:
+                        wrapper = json.loads(cached.read_text(encoding="utf-8"))
+                        all_llm_outputs.append(wrapper)
+                        print(f"  [{i + 1}/{len(jobs)}] {job.source_file} ... {len(wrapper.get('terms', []))} terms (cached) ✓")
+                        continue
+                    except Exception:
+                        pass  # Corrupted cache, re-run
+
             print(f"  [{i + 1}/{len(jobs)}] {job.source_file} ...", end=" ", flush=True)
             try:
                 response = execute_prompt(job.prompt_text, claude_cmd=claude_cmd, model=model)
@@ -286,6 +316,8 @@ def process_all(
                 for t in terms:
                     t["source"] = base_source
                 all_llm_outputs.append(wrapper)
+                cached = prompts_dir / f"{_safe_name(job.source_file)}.response.json"
+                cached.write_text(json.dumps(wrapper, ensure_ascii=False), encoding="utf-8")
                 print(f"{len(terms)} terms ✓")
             except Exception as e:
                 print(f"FAILED: {e}")
@@ -330,6 +362,8 @@ def main():
     parser.add_argument("--skip", nargs="*", default=None, help="Document filenames to skip")
     parser.add_argument("--claude-cmd", default="claude", help="Claude CLI command path")
     parser.add_argument("--model", default=None, help="Claude model to use (e.g. sonnet, opus)")
+    parser.add_argument("--resume", action="store_true", help="Skip already-cached prompts (断点续跑)")
+    parser.add_argument("--force", action="store_true", help="强制执行，即使 term_glossary.json 已存在")
     args = parser.parse_args()
 
     try:
@@ -340,8 +374,13 @@ def main():
             skip_docs=args.skip,
             claude_cmd=args.claude_cmd,
             model=args.model,
+            resume=args.resume,
+            force=args.force,
         )
-        print(f"\nDone. {summary['prompts_generated']} prompt(s) in {summary['prompts_dir']}")
+        if summary.get("skipped"):
+            print(f"\nDone (skipped — {summary.get('term_count', 0)} terms already exist)")
+        else:
+            print(f"\nDone. {summary['prompts_generated']} prompt(s) in {summary['prompts_dir']}")
     except Exception as e:
         print(f"Error: {e}", file=sys.stderr)
         sys.exit(1)
