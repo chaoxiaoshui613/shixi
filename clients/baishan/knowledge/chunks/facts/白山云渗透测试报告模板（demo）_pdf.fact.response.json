@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "id": "bc3740f6",
+      "source": "渗透测试",
+      "relation": "provides",
+      "target": "发现逻辑性更强更深层次安全隐患",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "渗透测试可以发现逻辑性更强、更深层次的安全隐患，并直观反映漏洞的潜在危害",
+      "category": "capability"
+    },
+    {
+      "id": "91684109",
+      "source": "漏洞扫描",
+      "relation": "used_in",
+      "target": "自动化漏洞检测",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "工具扫描具有很好的效率和速度，但是存在一定的误报率和漏报率",
+      "category": "use_case"
+    },
+    {
+      "id": "Burpsuite--7f026fb2",
+      "source": "burpsuite",
+      "relation": "used_in",
+      "target": "漏洞扫描",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "漏洞扫描工具 Burpsuite、Nmap 等",
+      "category": "use_case"
+    },
+    {
+      "id": "Nmap--b5d1ffee",
+      "source": "nmap",
+      "relation": "used_in",
+      "target": "端口扫描",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "端口扫描工具 Nmap，Zenmap 等",
+      "category": "use_case"
+    },
+    {
+      "id": "Hydra--1a20ae04",
+      "source": "hydra",
+      "relation": "used_in",
+      "target": "口令猜测",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "口令猜测工具 Hydra,超级口令检测等",
+      "category": "use_case"
+    },
+    {
+      "id": "OWASP--02608a6e",
+      "source": "owasp",
+      "relation": "complies_with",
+      "target": "渗透测试参考标准",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "参考标准  OWASP Testing Guide  OWASP OWASP_Top_10_2010_Chinese_V1.0",
+      "category": "compliance"
+    },
+    {
+      "id": "GB_T_20984-2007--9bf0e564",
+      "source": "gb/t_20984-2007",
+      "relation": "complies_with",
+      "target": "信息安全风险评估规范",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "GB/T 20984-2007 信息安全技术 信息安全风险评估规范",
+      "category": "compliance"
+    },
+    {
+      "id": "27f79630",
+      "source": "web应用防火墙",
+      "relation": "prevents",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "WAF检查web流量，从而找出可疑活动、封锁非法流量以及阻止黑客攻击（XSS攻击 and SQL注入）",
+      "category": "capability"
+    },
+    {
+      "id": "bf04e690",
+      "source": "web应用防火墙",
+      "relation": "prevents",
+      "target": "xss攻击",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "WAF检查web流量，从而找出可疑活动、封锁非法流量以及阻止黑客攻击（XSS攻击 and SQL注入）",
+      "category": "capability"
+    },
+    {
+      "id": "CDN--8bfeb92f",
+      "source": "cdn",
+      "relation": "provides",
+      "target": "隐藏源站真实ip",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "通过 CDN 加速可以隐藏服务器的真实IP，从一定程度上可以规避DDOS攻击",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18397,
+    "output_tokens": 4096,
+    "total_tokens": 22493,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33772
+  }
+}

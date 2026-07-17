@@ -1,0 +1,155 @@
+{
+  "edges": [
+    {
+      "id": "8e2a5b94",
+      "source": "渗透测试",
+      "relation": "provides",
+      "target": "模拟黑客攻击评估系统安全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试（Penetration Test）是由具备高技能和高素质的安全研究人员发起，通过模拟恶意黑客的攻击方法，来评估计算机网络系统安全的一种方法。"
+    },
+    {
+      "id": "40602eea",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "风险评估",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试工作往往作为风险评估的一个重要环节，为风险评估提供重要的原始参考数据。"
+    },
+    {
+      "id": "56e8e938",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "黑盒测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试往往是“黑盒测试”或者“灰盒测试”，测试者模拟黑客，不但要在未知系统中发现弱点，而且还要验证部分高危险的弱点。"
+    },
+    {
+      "id": "0bad5283",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "灰盒测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试往往是“黑盒测试”或者“灰盒测试”，测试者模拟黑客，不但要在未知系统中发现弱点，而且还要验证部分高危险的弱点。"
+    },
+    {
+      "id": "7aef1b19",
+      "source": "渗透测试",
+      "relation": "provides",
+      "target": "暴露被忽视的威胁路径",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试的攻击路径及手段不同于常见的安全产品，所以它往往能暴露出一条甚至多条被人们所忽视的威胁路径。"
+    },
+    {
+      "id": "9080a3cb",
+      "source": "渗透测试",
+      "relation": "provides",
+      "target": "明确安全隐患点",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试可以带来以下收益：明确安全隐患点。"
+    },
+    {
+      "id": "5cf0c6eb",
+      "source": "渗透测试",
+      "relation": "provides",
+      "target": "提高安全意识",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试可以带来以下收益：提高安全意识。"
+    },
+    {
+      "id": "fb458337",
+      "source": "渗透测试",
+      "relation": "provides",
+      "target": "提高安全技能",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试可以带来以下收益：提高安全技能。"
+    },
+    {
+      "id": "55e68c64",
+      "source": "渗透测试",
+      "relation": "complies_with",
+      "target": "iso/iec_27001",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作：ISO/IEC 27001:2013信息技术-安全技术-信息安全管理体系"
+    },
+    {
+      "id": "f77bfa3b",
+      "source": "渗透测试",
+      "relation": "complies_with",
+      "target": "gb/t20984-2007",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作：GB/T20984-2007信息安全技术 信息安全风险评估规范"
+    },
+    {
+      "id": "a0ce2880",
+      "source": "渗透测试",
+      "relation": "complies_with",
+      "target": "owasp测试指南",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "国际可参考标准：OWASP OWASP_Testing_Guide_v4"
+    },
+    {
+      "id": "b212061a",
+      "source": "保密性原则",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "保密性原则是渗透测试服务中最重要的原则，它是鼓励客户实施渗透测试服务的心理基础，同时也是对客户隐私权的最大尊重。"
+    },
+    {
+      "id": "096692be",
+      "source": "内部测试",
+      "relation": "used_in",
+      "target": "检测内部威胁源",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "内部测试是指经过用户授权后，测试人员到达用户工作现场，根据用户期望测试的目标直接接入到用户的办公网络甚至业务网络中。这种测试的好处就在于免去了测试人员从外部绕过防火墙、入侵保护等安全设备的工作。一般用于检测内部威胁源和路径。"
+    },
+    {
+      "id": "6044859f",
+      "source": "外部测试",
+      "relation": "used_in",
+      "target": "检测外部威胁源",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "外部测试与内部测试相反，测试人员无需到达客户现场，直接从互联网访问用户的某个接入到互联网的系统并进行测试即可。这种测试往往是应用于那些关注门户站点的用户，主要用于检测外部威胁源和路径。"
+    },
+    {
+      "id": "YUNDUN_____--aa698e38",
+      "source": "yundun盾眼实验室",
+      "relation": "provides",
+      "target": "渗透测试用例",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "YUNDUN盾眼实验室持续十年进行安全攻防研究，通过长期攻防对抗，积累了上万条渗透测试用例，及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中。"
+    },
+    {
+      "id": "2052da80",
+      "source": "信息安全服务规范",
+      "relation": "part_of",
+      "target": "ccrc认证体系",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "CCRC-ISV-C01: 2025 — 信息安全服务规范标准编号，CCRC发布的信息安全服务资质认证的技术规范文件。"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 21601,
+    "output_tokens": 3139,
+    "total_tokens": 24740,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32448
+  }
+}

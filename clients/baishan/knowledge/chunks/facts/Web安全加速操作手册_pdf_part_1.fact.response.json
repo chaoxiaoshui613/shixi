@@ -1,0 +1,74 @@
+{
+  "edges": [
+    {
+      "id": "19998b0f",
+      "source": "web安全防护解决方案",
+      "relation": "supports",
+      "target": "ipv4/ipv6双栈",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "目前方案支持 IPv4/IPv6 双栈自适应。"
+    },
+    {
+      "id": "1674960a",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "免费5mbps/月带宽",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "免费5Mbps/月的带宽峰值，不限流量，节点根据网站信誉度分配；"
+    },
+    {
+      "id": "0c32c791",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "网站快照，内容防篡改，多次大型网络安保无一被黑；"
+    },
+    {
+      "id": "55225f4d",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "bot管理",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "Bot风险管理、智能人机识别、精细化访问控制；"
+    },
+    {
+      "id": "3d5f08a1",
+      "source": "web安全加速",
+      "relation": "supports",
+      "target": "泛域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "支持泛域名添加，添加后将实现对其所有次级域名加速的效果；"
+    },
+    {
+      "id": "e598d6f1",
+      "source": "web安全加速",
+      "relation": "uses",
+      "target": "轮询",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "轮询 选择该模式时，将根据源站设置的优先级进行取源，设置的权重和访问该源站的比例成正比。"
+    },
+    {
+      "id": "875050be",
+      "source": "web安全加速",
+      "relation": "supports",
+      "target": "主备线路",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "源站线路类型分主备线路，节点取源根据负载均衡方式取主线路源，当取主线路源站均失败时，才会取备用线路源；"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18365,
+    "output_tokens": 4091,
+    "total_tokens": 22456,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 36954
+  }
+}

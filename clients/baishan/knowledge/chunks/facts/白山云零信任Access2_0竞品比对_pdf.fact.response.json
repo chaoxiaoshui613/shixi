@@ -1,0 +1,31 @@
+{
+  "edges": [
+    {
+      "id": "______Access2_0--25deddb3",
+      "source": "白山云零信任access2.0",
+      "relation": "provides",
+      "target": "最小授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "权限维度 网络维度，全部开放 应用维度，按需最小化授权",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--ffc1edc9",
+      "source": "白山云零信任access2.0",
+      "relation": "provides",
+      "target": "内网隐身",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "资源保护 需要暴露VPN资源 资源隐藏",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18469,
+    "output_tokens": 4096,
+    "total_tokens": 22565,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33191
+  }
+}

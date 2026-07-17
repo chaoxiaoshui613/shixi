@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "id": "______Access2_0--6b504cfe",
+      "source": "白山云零信任access2.0",
+      "relation": "provides",
+      "target": "五维安全纵深防御体系",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "基于零信任理念，构建端到端的五维安全纵深防御体系，保障网络安全性、访问安全性。",
+      "category": "architecture"
+    },
+    {
+      "id": "______Access2_0--83b378ea",
+      "source": "白山云零信任access2.0",
+      "relation": "uses",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "连接器出向机制，可关闭所有入向端口，实现内网彻底隐身",
+      "category": "architecture"
+    },
+    {
+      "id": "______Access2_0--8a55e9a4",
+      "source": "白山云零信任access2.0",
+      "relation": "supports",
+      "target": "免客户端访问",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "免客户端访问，无需进行任何浏览器设置，免安装任何证书或插件",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--b2f716ac",
+      "source": "白山云零信任access2.0",
+      "relation": "provides",
+      "target": "最小粒度动态授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "策略引擎根据用户、设备、应用、以及上下文，构建端到端多维度属性的动态细粒度访问控制策略，实现最小粒度授权",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--33085f7e",
+      "source": "白山云零信任access2.0",
+      "relation": "complies_with",
+      "target": "零信任sase成熟度能力评估先进级",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "国内首批零信任专业认证 零信任SASE成熟度能力评估：先进级",
+      "category": "compliance"
+    },
+    {
+      "id": "______Access2_0--798aed02",
+      "source": "白山云零信任access2.0",
+      "relation": "deployed_in",
+      "target": "全球边缘节点",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "1000+ 全球边缘节点",
+      "category": "architecture"
+    },
+    {
+      "id": "5f705568",
+      "source": "连接器",
+      "relation": "provides",
+      "target": "内网隐身",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "连接器出向机制，可关闭所有入向端口，实现内网彻底隐身",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--03bccb43",
+      "source": "白山云零信任access2.0",
+      "relation": "prevents",
+      "target": "apt攻击",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "有效防护恶意软件、勒索病毒、APT攻击、钓鱼链接、非法站点等多种新型高级威胁",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--4afa9368",
+      "source": "白山云零信任access2.0",
+      "relation": "supports",
+      "target": "客户端模式",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "免客户端和客户端模式按需组合",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--78272b0d",
+      "source": "白山云零信任access2.0",
+      "relation": "provides",
+      "target": "应用维度授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "权限维度 网络维度，全部开放 应用维度，按需最小化授权",
+      "category": "competitive"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 21924,
+    "output_tokens": 3358,
+    "total_tokens": 25282,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32114
+  }
+}

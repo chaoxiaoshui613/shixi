@@ -1,0 +1,251 @@
+{
+  "terms": [
+    {
+      "term": "YUNDUN",
+      "plain": "上海云盾信息技术有限公司，专注于提供新一代安全产品和服务的创新创业企业，提供云安全服务平台",
+      "category": "product",
+      "variants": [
+        "云盾",
+        "上海云盾"
+      ]
+    },
+    {
+      "term": "Web安全加速",
+      "plain": "YUNDUN提供的Web/API一站式安全加速服务，融合CDN加速、WAF防护和抗DDoS能力的综合安全产品",
+      "category": "product",
+      "variants": [
+        "互联网安全访问-Web安全加速"
+      ]
+    },
+    {
+      "term": "纵深安全加速",
+      "plain": "一种多层次、深度集成的安全加速理念，将安全防护与内容加速深度融合的产品设计思路",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "零信任安全",
+      "plain": "永不信任、始终验证的安全模型，YUNDUN融合零信任思想构建边缘安全平台",
+      "category": "concept",
+      "variants": [
+        "Zero Trust"
+      ]
+    },
+    {
+      "term": "Web应用防火墙",
+      "plain": "保护Web应用免遭漏洞、入侵、篡改、后门、爬虫、业务安全等威胁的安全产品，YUNDUN基于AI+语义+规则多引擎驱动",
+      "category": "product",
+      "variants": [
+        "WAF",
+        "云WAF",
+        "红网卫士"
+      ]
+    },
+    {
+      "term": "DDoS",
+      "plain": "分布式拒绝服务攻击，通过大量恶意流量耗尽目标资源导致服务不可用",
+      "category": "acronym",
+      "variants": [
+        "分布式拒绝服务攻击",
+        "抗D"
+      ]
+    },
+    {
+      "term": "CC攻击",
+      "plain": "Challenge Collapsar攻击，应用层DDoS攻击的一种，通过大量看似合法的请求耗尽服务器资源",
+      "category": "concept",
+      "variants": [
+        "CC攻击"
+      ]
+    },
+    {
+      "term": "CDN",
+      "plain": "内容分发网络，通过分布在全球的边缘节点加速内容传输，YUNDUN拥有400+服务节点",
+      "category": "acronym",
+      "variants": [
+        "内容分发网络"
+      ]
+    },
+    {
+      "term": "Bot管理",
+      "plain": "识别和管理自动化机器人流量的安全功能，区分友好爬虫和恶意Bot，YUNDUN使用ATD智能引擎及威胁情报库",
+      "category": "concept",
+      "variants": [
+        "BOT行为管理",
+        "爬虫管理"
+      ]
+    },
+    {
+      "term": "爬虫Bot",
+      "plain": "自动化爬取网站内容的机器人程序，恶意爬虫可能导致数据泄露和业务损失",
+      "category": "jargon",
+      "variants": [
+        "Bot",
+        "爬虫"
+      ]
+    },
+    {
+      "term": "SQL注入",
+      "plain": "通过向Web表单输入恶意SQL语句操纵后端数据库的攻击技术",
+      "category": "concept",
+      "variants": [
+        "SQL Injection"
+      ]
+    },
+    {
+      "term": "XSS攻击",
+      "plain": "跨站脚本攻击，攻击者向Web页面注入恶意脚本以窃取用户信息或劫持会话",
+      "category": "acronym",
+      "variants": [
+        "跨站脚本攻击"
+      ]
+    },
+    {
+      "term": "WebShell",
+      "plain": "以Web文件形式存在的网站后门，攻击者上传恶意脚本文件到目标服务器以获取远程控制权限",
+      "category": "concept",
+      "variants": [
+        "WebShell"
+      ]
+    },
+    {
+      "term": "Web蜜网",
+      "plain": "诱捕攻击者的虚拟网络环境，将高风险攻击者引导至蜜罐网络中以记录和分析攻击手法",
+      "category": "concept",
+      "variants": [
+        "蜜罐网络",
+        "Honeypot",
+        "Web蜜罐"
+      ]
+    },
+    {
+      "term": "0day漏洞",
+      "plain": "尚未被厂商发现或修复的安全漏洞，对这类漏洞没有公开的防护措施",
+      "category": "concept",
+      "variants": [
+        "零日漏洞"
+      ]
+    },
+    {
+      "term": "CVE",
+      "plain": "Common Vulnerabilities and Exposures，公开的安全漏洞字典标准编号体系",
+      "category": "acronym",
+      "variants": [
+        "通用漏洞与暴露"
+      ]
+    },
+    {
+      "term": "OWASP",
+      "plain": "Open Web Application Security Project，开放的Web应用安全项目组织，发布Web安全Top 10等权威指南",
+      "category": "acronym",
+      "variants": []
+    },
+    {
+      "term": "CNVD",
+      "plain": "国家信息安全漏洞共享平台，国家级安全漏洞信息库",
+      "category": "acronym",
+      "variants": [
+        "国家信息安全漏洞共享平台"
+      ]
+    },
+    {
+      "term": "威胁情报",
+      "plain": "关于安全威胁的上下文信息，包括攻击者特征、恶意IP、已知攻击模式等，用于增强防护能力",
+      "category": "concept",
+      "variants": [
+        "威胁情报库"
+      ]
+    },
+    {
+      "term": "BGP代播",
+      "plain": "通过BGP路由协议将流量牵引到清洗中心进行DDoS流量清洗后再回注到源站的技术",
+      "category": "concept",
+      "variants": [
+        "BGP路由代播"
+      ]
+    },
+    {
+      "term": "ATD智能引擎",
+      "plain": "高级威胁检测引擎，结合行为和数据分析识别恶意流量的智能分析系统",
+      "category": "product",
+      "variants": [
+        "高级威胁检测引擎"
+      ]
+    },
+    {
+      "term": "内容防篡改",
+      "plain": "保护网站内容不被非法修改的安全机制，YUNDUN提供网站快照功能在源站异常时保障服务在线",
+      "category": "concept",
+      "variants": [
+        "网站快照"
+      ]
+    },
+    {
+      "term": "人机识别",
+      "plain": "区分真实用户和自动化程序的验证技术，包括行为式验证码等挑战机制",
+      "category": "concept",
+      "variants": [
+        "验证码",
+        "行为式验证码"
+      ]
+    },
+    {
+      "term": "精准访问控制",
+      "plain": "基于多种HTTP字段（URL、IP、Referer、UA等）组合的精细化流量管控规则引擎",
+      "category": "concept",
+      "variants": [
+        "精准访问控制引擎"
+      ]
+    },
+    {
+      "term": "全网联动",
+      "plain": "安全攻击特征检测到后全网节点实时同步生效的分布式防护机制",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "智能边缘安全平台",
+      "plain": "YUNDUN融合AI技术的边缘侧安全服务平台，在网络边缘提供实时安全决策能力",
+      "category": "product",
+      "variants": []
+    },
+    {
+      "term": "语义语法分析引擎",
+      "plain": "基于语义理解分析HTTP请求内容的安全检测引擎，能够识别变形攻击和混淆攻击载荷",
+      "category": "concept",
+      "variants": [
+        "语义引擎"
+      ]
+    },
+    {
+      "term": "内容安全",
+      "plain": "对Web内容进行敏感信息过滤和替换的安全功能，支持反动言论、淫秽内容过滤和自定义敏感词库",
+      "category": "concept",
+      "variants": [
+        "敏感信息过滤"
+      ]
+    },
+    {
+      "term": "替身安全",
+      "plain": "YUNDUN的安全替身防护机制，源服务器对攻击者不可见，由边缘安全平台代为接收和处理流量",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "SHCERT",
+      "plain": "国家应急响应中心上海分中心，YUNDUN作为其技术支撑单位参与网络安全通报预警工作",
+      "category": "acronym",
+      "variants": [
+        "国家应急响应中心SHCERT"
+      ]
+    },
+    {
+      "term": "CNNVD",
+      "plain": "中国国家漏洞数据库，国家级信息安全漏洞管理平台",
+      "category": "acronym",
+      "variants": [
+        "中国国家漏洞数据库"
+      ]
+    }
+  ]
+}

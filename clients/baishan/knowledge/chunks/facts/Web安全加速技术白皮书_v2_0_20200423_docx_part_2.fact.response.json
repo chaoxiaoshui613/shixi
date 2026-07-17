@@ -1,0 +1,231 @@
+{
+  "edges": [
+    {
+      "id": "1cccccba",
+      "source": "引流模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "architecture"
+    },
+    {
+      "id": "cfa2a3ba",
+      "source": "黑洞模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "architecture"
+    },
+    {
+      "id": "4335629a",
+      "source": "检测防御模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "architecture"
+    },
+    {
+      "id": "7592bf6c",
+      "source": "大数据分析模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "architecture"
+    },
+    {
+      "id": "729eea87",
+      "source": "引流模块",
+      "relation": "provides",
+      "target": "流量牵引",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "引流模块通过路由通告的方式，将流经上层交换机的流量牵引至ADS进行清洗。",
+      "category": "capability"
+    },
+    {
+      "id": "898a44d9",
+      "source": "黑洞模块",
+      "relation": "provides",
+      "target": "ip黑洞处理",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "黑洞模块将超过一定流量阈值的IP，通知上层交换机将其黑洞掉，达到舍小保大的目的。",
+      "category": "capability"
+    },
+    {
+      "id": "51ec8f67",
+      "source": "检测防御模块",
+      "relation": "provides",
+      "target": "多种ddos攻击检测",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS攻击检测防御模块可以对多种攻击进行检测防御，检测防御攻击类型包括land flood、icmp flood等。",
+      "category": "capability"
+    },
+    {
+      "id": "45f2aecb",
+      "source": "大数据分析模块",
+      "relation": "provides",
+      "target": "ip画像和ip信誉库",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "大数据分析模块通过多种维度信息进行关联分析，形成IP画像，标记IP的威胁等级，输出IP信誉库。",
+      "category": "capability"
+    },
+    {
+      "id": "ADS--5a49b32e",
+      "source": "ads",
+      "relation": "uses",
+      "target": "重传认证",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "重传认证利用重传特性可以过滤掉大部分的攻击报文。",
+      "category": "capability"
+    },
+    {
+      "id": "ADS--1456e649",
+      "source": "ads",
+      "relation": "uses",
+      "target": "syn_cookie",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "syn cookie认证分为right seq和error seq两种。",
+      "category": "capability"
+    },
+    {
+      "id": "ADS--3b802011",
+      "source": "ads",
+      "relation": "uses",
+      "target": "ip信誉库过滤",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "通过IP信誉库识别此IP是否为僵尸网络IP，过滤掉僵尸网络IP发起的syn攻击报文。",
+      "category": "capability"
+    },
+    {
+      "id": "ADS--f6b0cc8b",
+      "source": "ads",
+      "relation": "uses",
+      "target": "源ip阈值过滤",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "设置源IP阈值，将超过阈值的IP进行限速或者加入黑名单。",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--569feaad",
+      "source": "yundun",
+      "relation": "uses",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN依靠集团CDN能力的结合得到解决。",
+      "category": "architecture"
+    },
+    {
+      "id": "1d1daa4d",
+      "source": "云安全节点",
+      "relation": "provides",
+      "target": "tcp防拥塞",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "可依据算法实现TCP防拥塞，并配合动态路由选路以及内容压缩技术共同实现链路优化。",
+      "category": "capability"
+    },
+    {
+      "id": "a68e5bc1",
+      "source": "云安全节点",
+      "relation": "supports",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "自动启用HTTP2，HTTP2的多路复用等特性优化了请求性能。",
+      "category": "capability"
+    },
+    {
+      "id": "caccd1c3",
+      "source": "云安全节点",
+      "relation": "supports",
+      "target": "缓存策略",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "提供精细化Cache能力，支持后缀名、精准匹配、模糊匹配、目录等多种缓存类型。",
+      "category": "capability"
+    },
+    {
+      "id": "3ce4975a",
+      "source": "智能调度系统",
+      "relation": "provides",
+      "target": "最优边缘节点分配",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "智能调度系统根据业务系统访客分布、边缘节点质量等信息为站点调取最优边缘节点。",
+      "category": "capability"
+    },
+    {
+      "id": "64b0e38c",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "零部署零维护零修改",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "Web安全加速是完全基于SaaS模式，零部署、零维护、零修改。",
+      "category": "use_case"
+    },
+    {
+      "id": "f2569851",
+      "source": "web安全加速",
+      "relation": "supports",
+      "target": "ns接入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "Web安全加速提供两种接入方式NS方式和CNAME方式。",
+      "category": "use_case"
+    },
+    {
+      "id": "f8d85254",
+      "source": "web安全加速",
+      "relation": "supports",
+      "target": "cname接入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "Web安全加速提供两种接入方式NS方式和CNAME方式。",
+      "category": "use_case"
+    },
+    {
+      "id": "NS__--809c83ad",
+      "source": "ns接入",
+      "relation": "provides",
+      "target": "dns安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "使用NS方式接入的域名可以额外免费享受DNS安全加速服务。",
+      "category": "use_case"
+    },
+    {
+      "id": "04ea9101",
+      "source": "云安全节点",
+      "relation": "supports",
+      "target": "webp图片优化",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "支持WebP图片优化、页面优化等功能。",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 19644,
+    "output_tokens": 5555,
+    "total_tokens": 25199,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 46228
+  }
+}

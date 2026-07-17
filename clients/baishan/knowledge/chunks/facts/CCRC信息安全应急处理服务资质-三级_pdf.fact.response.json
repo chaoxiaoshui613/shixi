@@ -1,0 +1,51 @@
+{
+  "edges": [
+    {
+      "id": "YUNDUN--b38482c5",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "ccrc-isv-c01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "信息安全应急处理服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--ac9b1db5",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "ccrc-isv-r01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "信息安全应急处理服务资质符合 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--abc40102",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "三级服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "信息安全应急处理服务资质符合 三级服务资质要求",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--250eb70c",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "信息安全应急处理服务",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司 信息安全应急处理服务资质符合 三级服务资质要求",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16295,
+    "output_tokens": 2045,
+    "total_tokens": 18340,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 18293
+  }
+}

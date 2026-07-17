@@ -1,0 +1,31 @@
+{
+  "edges": [
+    {
+      "id": "YUNDUN--2796a11e",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "信息安全风险评估服务资质三级",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司 信息安全风险评估服务资质符合...三级服务资质要求",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--b38482c5",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "ccrc-isv-c01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "信息安全风险评估服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16293,
+    "output_tokens": 1031,
+    "total_tokens": 17324,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10992
+  }
+}

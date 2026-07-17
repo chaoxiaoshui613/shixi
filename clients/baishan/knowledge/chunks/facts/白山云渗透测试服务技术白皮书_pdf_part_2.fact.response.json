@@ -1,0 +1,151 @@
+{
+  "edges": [
+    {
+      "id": "Nessus--5c3c8c43",
+      "source": "nessus",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 5.1 信息收集工具 工具名称 官方地址 Nessus http://www.tenable.com/",
+      "category": "use_case"
+    },
+    {
+      "id": "Nmap--a882f343",
+      "source": "nmap",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 5.1 信息收集工具 工具名称 官方地址 Nmap http://nmap.org/",
+      "category": "use_case"
+    },
+    {
+      "id": "nikto--5fc8e40b",
+      "source": "nikto",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 5.1 信息收集工具 工具名称 官方地址 nikto http://cirt.net/nikto2",
+      "category": "use_case"
+    },
+    {
+      "id": "AWVS--2f77390b",
+      "source": "awvs",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 5.1 信息收集工具 工具名称 官方地址 AWVS https://www.acunetix.com/vulnerability-scanner/download",
+      "category": "use_case"
+    },
+    {
+      "id": "NC--3daef511",
+      "source": "nc",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 5.1 信息收集工具 工具名称 官方地址 NC http://joncraton.org/files/nc111nt.zip",
+      "category": "use_case"
+    },
+    {
+      "id": "Sqlmap--1d58f322",
+      "source": "sqlmap",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 5.1 信息收集工具 工具名称 官方地址 Sqlmap http://sqlmap.org/",
+      "category": "use_case"
+    },
+    {
+      "id": "Metasploit--1b63651f",
+      "source": "metasploit",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 5.2 溢出及口令破解工具 工具名称 Metasploit http://www.metasploit.com/",
+      "category": "use_case"
+    },
+    {
+      "id": "PowerSploit--e48f6251",
+      "source": "powersploit",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 5.2 工具名称 PowerSploit https://github.com/mattifestation/PowerSploit",
+      "category": "use_case"
+    },
+    {
+      "id": "Hydra--e7e0924a",
+      "source": "hydra",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 5.2 工具名称 Hydra http://freeworld.thc.org/thc-hydra/",
+      "category": "use_case"
+    },
+    {
+      "id": "John_the_Ripper--b0011abf",
+      "source": "john_the_ripper",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 5.2 工具名称 JohntheRipper http://www.openwall.com/john/",
+      "category": "use_case"
+    },
+    {
+      "id": "mimikatz--6286c812",
+      "source": "mimikatz",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 5.2 工具名称 mimikatz http://blog.gentilkiwi.com/mimikatz",
+      "category": "use_case"
+    },
+    {
+      "id": "Burpsuite--83d96f5c",
+      "source": "burpsuite",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 5.3 WEB WEB漏洞挖掘工具 工具名称 BurpSuite http://portswigger.net/burp/",
+      "category": "use_case"
+    },
+    {
+      "id": "OWASP_ZAP--0f67337a",
+      "source": "owasp_zap",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 5.3 工具名称 OWASP ZAP https://github.com/zaproxy/zaproxy/wiki/Downloads",
+      "category": "use_case"
+    },
+    {
+      "id": "Fiddler--6d2ef672",
+      "source": "fiddler",
+      "relation": "used_in",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 5.3 工具名称 Fiddler http://www.fiddler2.com/fiddler2/",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16493,
+    "output_tokens": 4096,
+    "total_tokens": 20589,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 36566
+  }
+}

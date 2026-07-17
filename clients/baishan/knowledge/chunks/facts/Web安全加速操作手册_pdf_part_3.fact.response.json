@@ -1,0 +1,171 @@
+{
+  "edges": [
+    {
+      "id": "60d95b45",
+      "source": "分组管理",
+      "relation": "provides",
+      "target": "按分组批量配置域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "用户可以按照分组对组内域名进行批量配置，点击【批量配置】后会跳转到批量配置按分组配置的页面。",
+      "category": "capability"
+    },
+    {
+      "id": "6d5dd8e1",
+      "source": "分组管理",
+      "relation": "provides",
+      "target": "按分组清理缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "用户可以按照分组对组内域名进行缓存清理，点击【清理缓存】后针对分组中域名提交清理缓存认证。",
+      "category": "capability"
+    },
+    {
+      "id": "66633575",
+      "source": "清理缓存",
+      "relation": "provides",
+      "target": "强制取源更新文件",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "强制取源拉取更新的文件，并更新 Web 安全加速节点上的指定文件。支持对指定域名整站、指定 URL及指定目录刷新。",
+      "category": "capability"
+    },
+    {
+      "id": "b03040c2",
+      "source": "整站刷新",
+      "relation": "has_capability",
+      "target": "每分钟最多2次刷新任务",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "单账号每分钟仅支持添加 2 次整站刷新任务，单次最多支持提交 200条，每天最多支持2000 条整站刷新任务。",
+      "category": "capability"
+    },
+    {
+      "id": "5589d727",
+      "source": "指定url刷新",
+      "relation": "has_capability",
+      "target": "每分钟最多2次刷新任务",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "单账号每分钟仅支持添加 2 次指定 URL 刷新任务，单次最多支持提交 200条，每天最多支持 2000 条指定URL刷新任务。",
+      "category": "capability"
+    },
+    {
+      "id": "fda202b4",
+      "source": "指定目录刷新",
+      "relation": "has_capability",
+      "target": "每分钟最多2次刷新任务",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "单账号每分钟仅支持添加 2 次指定目录刷新任务，单次最多支持提交 200条，每天最多支持 2000 条指定目录刷新任务。",
+      "category": "capability"
+    },
+    {
+      "id": "9aa88f2e",
+      "source": "缓存预热",
+      "relation": "provides",
+      "target": "提前预热资源到节点",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "提前将需要缓存的资源预热到节点上，提升缓存命中率和请求速度。",
+      "category": "capability"
+    },
+    {
+      "id": "7b002a89",
+      "source": "配置模板",
+      "relation": "supports",
+      "target": "绑定至业务功能",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "在【Web安全加速-配置模板】处点击“绑定至业务”按钮，进入“业务绑定”页面。",
+      "category": "use_case"
+    },
+    {
+      "id": "002b5f77",
+      "source": "证书管理",
+      "relation": "supports",
+      "target": "let's_encrypt免费证书",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "免费证书只支持 Let‘s Encrypt 的域名型证书，有效期为 3 个月，到期自动续签。",
+      "category": "capability"
+    },
+    {
+      "id": "d8c1071d",
+      "source": "证书关联",
+      "relation": "requires",
+      "target": "域名已加入业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "证书关联业务时，仅针对证书绑定的且已经添加到 Web安全加速-业务列表中的域名。",
+      "category": "requirement"
+    },
+    {
+      "id": "e967609b",
+      "source": "任务列表",
+      "relation": "provides",
+      "target": "展示任务详情",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "展示批量配置任务与模板配置任务及详情。",
+      "category": "capability"
+    },
+    {
+      "id": "51038403",
+      "source": "统计报表",
+      "relation": "provides",
+      "target": "流量带宽分析指标",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "【流量带宽】下包括命中缓存流量、回源总流量、CDN流量、带宽峰值等监控指标。",
+      "category": "capability"
+    },
+    {
+      "id": "6000187a",
+      "source": "统计报表",
+      "relation": "provides",
+      "target": "漏洞入侵分析指标",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "【漏洞入侵分析】下包括攻击总次数、攻击类型总数、攻击IP总数、TOP5攻击IP、攻击IP地理分布等。",
+      "category": "capability"
+    },
+    {
+      "id": "8f80955f",
+      "source": "统计报表",
+      "relation": "provides",
+      "target": "cc攻击分析指标",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "【CC攻击分析】下包括攻击总次数、攻击峰值、肉鸡总数、TOP10今日被攻击界面等。",
+      "category": "capability"
+    },
+    {
+      "id": "e08257e4",
+      "source": "统计报表",
+      "relation": "provides",
+      "target": "bot面板分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "【Bot面板】下包括请求次数及占比（真人、已知合法Bot、已知恶意Bot、未知Bot）等。",
+      "category": "capability"
+    },
+    {
+      "id": "17cadb08",
+      "source": "操作记录",
+      "relation": "provides",
+      "target": "日志查询和导出",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "操作记录可以查看 Web 安全加速操作记录，可以通过起止日期、日志关键词查询记录，可以导出查询的记录。",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 17924,
+    "output_tokens": 3927,
+    "total_tokens": 21851,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32666
+  }
+}

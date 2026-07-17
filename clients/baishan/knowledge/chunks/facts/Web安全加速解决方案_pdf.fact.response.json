@@ -1,0 +1,191 @@
+{
+  "edges": [
+    {
+      "id": "24e53ac1",
+      "source": "web安全加速",
+      "relation": "uses",
+      "target": "语义分析引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "漏洞入侵防护：基于语义分析、规则和机器学习三大引擎，检测和处置针对Web系统脆弱性的入侵行为",
+      "category": "architecture"
+    },
+    {
+      "id": "3760b1b3",
+      "source": "web安全加速",
+      "relation": "uses",
+      "target": "规则检测引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "漏洞入侵防护：基于语义分析、规则和机器学习三大引擎，检测和处置针对Web系统脆弱性的入侵行为",
+      "category": "architecture"
+    },
+    {
+      "id": "58c83833",
+      "source": "web安全加速",
+      "relation": "uses",
+      "target": "机器学习模型检测引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "漏洞入侵防护：基于语义分析、规则和机器学习三大引擎，检测和处置针对Web系统脆弱性的入侵行为",
+      "category": "architecture"
+    },
+    {
+      "id": "c5064252",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "DDoS攻击防护：基于自研ADS系统，全力清洗DDoS攻击",
+      "category": "capability"
+    },
+    {
+      "id": "87a67ff5",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "web蜜网",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "Web蜜网：作为一种欺骗防御技术，诱捕攻击者攻击手段和新型攻击手法",
+      "category": "capability"
+    },
+    {
+      "id": "2a82c002",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "webshell检测",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "WebShell检测：基于双向流量检测引擎，精确识别WebShell",
+      "category": "capability"
+    },
+    {
+      "id": "19acb971",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "cc攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "CC攻击防护：基于CC智能引擎，配合基线学习和访客鉴权，提供灵活可配置的精准访问控制策略",
+      "category": "capability"
+    },
+    {
+      "id": "4584071f",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "内容安全：过滤和替换应用系统中的敏感信息，支持定制专属敏感词库",
+      "category": "capability"
+    },
+    {
+      "id": "f2201995",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "内容防篡改",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "网站快照：通过网站快照保障内容安全，实现内容防篡改和源站永久在线",
+      "category": "capability"
+    },
+    {
+      "id": "55225f4d",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "bot管理",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "Bot行为管理：大数据机器学习+千站千面，私有威胁情报库，区分正常Bot和恶意Bot流量",
+      "category": "capability"
+    },
+    {
+      "id": "93e4daf4",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "内容防盗链",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "内容防盗链：保护网站资源不被盗用，支持IP、Referer、UA等多种黑白名单策略",
+      "category": "capability"
+    },
+    {
+      "id": "9c61f35e",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "区域屏蔽",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "区域屏蔽：根据特定业务需求，允许或禁止指定区域的用户访问",
+      "category": "capability"
+    },
+    {
+      "id": "c71d69b2",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "访客鉴权",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "访客鉴权：支持定制时间戳防盗链，支持域名路径维度的鉴权开关",
+      "category": "capability"
+    },
+    {
+      "id": "3b227cc4",
+      "source": "web安全加速",
+      "relation": "supports",
+      "target": "ipv4/ipv6双栈",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "支持IPv4/IPv6双栈接入流量加速和防护，同时支持双栈回源",
+      "category": "capability"
+    },
+    {
+      "id": "e8a132ad",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "回源优化",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "回源优化：支持轮询、IP哈希、COOKIE粘住等多种回源策略，支持回源长连接，支持回源健康检查",
+      "category": "capability"
+    },
+    {
+      "id": "8140e72e",
+      "source": "web安全加速",
+      "relation": "complies_with",
+      "target": "iso_27001",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "合规资质：ISO 27001 信息安全管理体系认证",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--38f42fa2",
+      "source": "yundun",
+      "relation": "deployed_in",
+      "target": "中国政府网",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系",
+      "category": "use_case"
+    },
+    {
+      "id": "YUNDUN--7d89969a",
+      "source": "yundun",
+      "relation": "used_in",
+      "target": "银联商务",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "白山基于自身充足的高防资源储备、优秀的调度算法、高效的回源优化以及定制平台级异构方案连续第四年中标了银联商务总公司互联网DDOS云防护综合接入服务采购项目",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 20245,
+    "output_tokens": 3027,
+    "total_tokens": 23272,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 24435
+  }
+}

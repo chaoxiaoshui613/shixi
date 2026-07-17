@@ -1,0 +1,171 @@
+{
+  "edges": [
+    {
+      "id": "dddfa2fc",
+      "source": "等保一体化服务",
+      "relation": "provides",
+      "target": "等保咨询与测评协调",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "帮助企业客户通过国家等级保护测评，提供等保咨询并协调属地测评机构对系统等级进行测评，辅导进行差距整改加固。",
+      "category": "capability"
+    },
+    {
+      "id": "f49eeeb6",
+      "source": "互联网暴露面检测",
+      "relation": "provides",
+      "target": "it资产检测与收敛建议",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "capability"
+    },
+    {
+      "id": "3b54cb73",
+      "source": "漏洞扫描",
+      "relation": "provides",
+      "target": "主机与数据库漏洞扫描",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "基于强大漏洞库，提供全面的主机、数据库、应用系统的漏洞扫描，帮助组织及时发现已知漏洞。",
+      "category": "capability"
+    },
+    {
+      "id": "4077a01f",
+      "source": "渗透测试",
+      "relation": "provides",
+      "target": "模拟攻击评估安全",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "渗透测试服务是一种模拟真实攻击手法，评估目标系统和应用程序的安全性的测试方法，并提供安全建议和修复方案的服务。",
+      "category": "capability"
+    },
+    {
+      "id": "b107a64d",
+      "source": "反钓鱼监测",
+      "relation": "provides",
+      "target": "钓鱼网站发现与关停",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务。",
+      "category": "capability"
+    },
+    {
+      "id": "05d6b352",
+      "source": "安全巡检与加固",
+      "relation": "provides",
+      "target": "基线检查与日志审计",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。通过安全巡检，帮助客户进行安全加固。",
+      "category": "capability"
+    },
+    {
+      "id": "e1a77b56",
+      "source": "攻防演练",
+      "relation": "provides",
+      "target": "检验安全性能与应急",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "模拟攻击行为，检验企业信息系统安全性能和应急响应能力的服务，通过针对性的测试和演练，有效提高企业的安全防御和应对能力。",
+      "category": "capability"
+    },
+    {
+      "id": "245e9187",
+      "source": "重保服务",
+      "relation": "provides",
+      "target": "重要时期全周期保障",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生。",
+      "category": "capability"
+    },
+    {
+      "id": "9429d8f8",
+      "source": "应急响应",
+      "relation": "provides",
+      "target": "阻止攻击扩散与恢复",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响扩散。",
+      "category": "capability"
+    },
+    {
+      "id": "46d68a58",
+      "source": "安全意识培训",
+      "relation": "provides",
+      "target": "员工安全意识提升",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "一种针对企业员工进行网络安全知识和技能培训的服务，提高员工的安全意识和防范能力，降低企业的安全风险。",
+      "category": "capability"
+    },
+    {
+      "id": "e0829af4",
+      "source": "边缘云平台",
+      "relation": "provides",
+      "target": "cdn与安全防护功能",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--e07fb033",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "iso_27001",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "ISO 27001 信息安全管理体系认证",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--b38c1f1e",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "国家信息安全等级保护三级认证",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "国家信息安全等级保护三级认证",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--ab2fdd38",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "itss三级",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "ITSS(信息技术服务标准)三级",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--3f641494",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "pci-dss",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "PCI-DSS(支付卡行业数据安全标准)认证",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--3338f735",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "soc_2",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "SOC 2 (服务组织控制报告)",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 20131,
+    "output_tokens": 5380,
+    "total_tokens": 25511,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 39641
+  }
+}

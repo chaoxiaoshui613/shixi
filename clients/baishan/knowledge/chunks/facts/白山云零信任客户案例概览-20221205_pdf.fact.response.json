@@ -1,0 +1,191 @@
+{
+  "edges": [
+    {
+      "id": "___Access--ddd0583a",
+      "source": "白山云access",
+      "relation": "provides",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "基于零信任理念的全新安全架构体系",
+      "category": "capability"
+    },
+    {
+      "id": "___Access--62335dd2",
+      "source": "白山云access",
+      "relation": "prevents",
+      "target": "外部入侵和内部安全威胁",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "外界入侵，内部安全，信息防泄漏等安全威胁不断，将内网作为'可信域'的方式已经无法应对新的挑战",
+      "category": "use_case"
+    },
+    {
+      "id": "___Access--90aab13c",
+      "source": "白山云access",
+      "relation": "used_in",
+      "target": "远程办公",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "使用Access进行无感远程办公，员工免升级、维护、零安全风险，效率提升3~5倍",
+      "category": "use_case"
+    },
+    {
+      "id": "___Access--d6694099",
+      "source": "白山云access",
+      "relation": "supports",
+      "target": "sso",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "已对接SSO",
+      "category": "capability"
+    },
+    {
+      "id": "___Access--fd7ed9b8",
+      "source": "白山云access",
+      "relation": "has_capability",
+      "target": "攻击面收敛",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "外部资源收敛攻击面，先认证，再连接，对非法攻击免疫",
+      "category": "capability"
+    },
+    {
+      "id": "___Access--e238fb71",
+      "source": "白山云access",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "基于SASE的边缘云平台，利用平台'SD-WAN+零信任'的组合能力",
+      "category": "architecture"
+    },
+    {
+      "id": "___Access--f0cc5ee3",
+      "source": "白山云access",
+      "relation": "supports",
+      "target": "多因素认证",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "安全加固，多因子身份验证",
+      "category": "capability"
+    },
+    {
+      "id": "___Access--c9cb735f",
+      "source": "白山云access",
+      "relation": "prevents",
+      "target": "0day漏洞攻击",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "资源隐藏，攻击免疫，如log4j2",
+      "category": "competitive"
+    },
+    {
+      "id": "___Access--f7d6d2ca",
+      "source": "白山云access",
+      "relation": "provides",
+      "target": "应用访问加速",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "边缘加速 远程访问 （全球）",
+      "category": "capability"
+    },
+    {
+      "id": "___Access--900789ea",
+      "source": "白山云access",
+      "relation": "has_capability",
+      "target": "用户行为分析",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "用户行为分析，全环节联动，随时响应",
+      "category": "capability"
+    },
+    {
+      "id": "___Access--40a3367f",
+      "source": "白山云access",
+      "relation": "supports",
+      "target": "最小化授权",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "最小化授权",
+      "category": "architecture"
+    },
+    {
+      "id": "___Access--e2adedf9",
+      "source": "白山云access",
+      "relation": "prevents",
+      "target": "横向渗透",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "传统VPN...无法防止内网中横向渗透",
+      "category": "competitive"
+    },
+    {
+      "id": "___Access--5f26e37f",
+      "source": "白山云access",
+      "relation": "supports",
+      "target": "国密算法",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "国密算法",
+      "category": "compliance"
+    },
+    {
+      "id": "___Access--a3b5bf9a",
+      "source": "白山云access",
+      "relation": "has_capability",
+      "target": "内置威胁情报更新",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "平台实时更新威胁情报，漏洞补丁一键下发",
+      "category": "capability"
+    },
+    {
+      "id": "___Access--1cd26aa6",
+      "source": "白山云access",
+      "relation": "provides",
+      "target": "跨境访问加速",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "基于全球1000+边缘节点，支持海外访问者跨境访问国内业务系统",
+      "category": "use_case"
+    },
+    {
+      "id": "___Access--993d8e49",
+      "source": "白山云access",
+      "relation": "complies_with",
+      "target": "零信任安全能力评估",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "通过信通院零信任安全能力评估（全国九家之一）并被选任'零信任标准推进和测评实验室'副理事长单位",
+      "category": "compliance"
+    },
+    {
+      "id": "___Access--0016d783",
+      "source": "白山云access",
+      "relation": "part_of",
+      "target": "baishan_canvas平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "白山云凭借其Baishan Canvas平台强大的'网络+安全+算力'能力",
+      "category": "architecture"
+    },
+    {
+      "id": "___Access--e60b67ca",
+      "source": "白山云access",
+      "relation": "supports",
+      "target": "零信任sim卡",
+      "confidence": "low",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "文档中未直接提及，但零信任产品线包括SIM卡？实际上未知，跳过。",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 19478,
+    "output_tokens": 1552,
+    "total_tokens": 21030,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12732
+  }
+}

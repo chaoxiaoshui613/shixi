@@ -1,0 +1,91 @@
+{
+  "edges": [
+    {
+      "id": "2d634fd6",
+      "source": "互联网暴露面检测",
+      "relation": "provides",
+      "target": "发现暴露资产",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "对XXX公司进行了互联网暴露面检测，目前发现XXX个相关资产。存在XXX系统暴露在公网的不安全场景。",
+      "category": "capability"
+    },
+    {
+      "id": "0291eb38",
+      "source": "信息资产",
+      "relation": "has_capability",
+      "target": "指纹特征信息",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "信息资产暴露的过程中，不可避免的会出现信息特征的暴露。攻击者可以通过识别这些特征从而获取当前服务信息。",
+      "category": "architecture"
+    },
+    {
+      "id": "67f73a12",
+      "source": "影子资产",
+      "relation": "part_of",
+      "target": "信息资产",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "影子资产通常指不在企业内IT管理部门或IT安全部门管辖和预期范围内的IT资产，可能是IP服务器、对外开放的服务或数据库，也可能是云资源等。",
+      "category": "architecture"
+    },
+    {
+      "id": "1adda1ef",
+      "source": "资产收敛",
+      "relation": "provides",
+      "target": "减少攻击面",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "信息资产暴露面的收敛，主要需要考虑3方面的场景：确认哪些系统或服务可以进行收敛和关闭，哪些属于“影子资产”。",
+      "category": "use_case"
+    },
+    {
+      "id": "b9ffefab",
+      "source": "云防护",
+      "relation": "provides",
+      "target": "保护核心业务系统",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "核心业务系统源站疑似暴露，建议收敛到内网或vpn下，如果需开放公网，建议云防护，并做好监控。",
+      "category": "capability"
+    },
+    {
+      "id": "ce5ab7f9",
+      "source": "指纹识别",
+      "relation": "used_in",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "攻击者通过指纹识别发现某个业务系统使用某开源组件或者商业软件搭建，通过检索发现该版本存在的系统配置文件信息泄露漏洞或者其他已公开漏洞。",
+      "category": "use_case"
+    },
+    {
+      "id": "4967f3a1",
+      "source": "渗透测试",
+      "relation": "used_in",
+      "target": "安全运营",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "进行常态化、定期和事件型风险评估、渗透测试、安全运营、漏洞应急响应等工作。",
+      "category": "architecture"
+    },
+    {
+      "id": "4aba04f6",
+      "source": "眼密爆破",
+      "relation": "used_in",
+      "target": "攻击获取权限",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "攻击者可能会通过漏洞利用、账密爆破等威胁行为，直接窃取敏感数据",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 17059,
+    "output_tokens": 2822,
+    "total_tokens": 19881,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 25525
+  }
+}

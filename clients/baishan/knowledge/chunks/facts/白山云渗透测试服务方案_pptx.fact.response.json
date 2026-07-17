@@ -1,0 +1,31 @@
+{
+  "edges": [
+    {
+      "id": "____YUNDUN--ff6787dc",
+      "source": "白山云盾yundun",
+      "relation": "provides",
+      "target": "云安全服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "YUNDUN安全事业部专注于云安全服务、渗透测试等安全服务。",
+      "category": "capability"
+    },
+    {
+      "id": "____YUNDUN--b4431a02",
+      "source": "白山云盾yundun",
+      "relation": "provides",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "YUNDUN安全事业部专注于云安全服务、渗透测试等安全服务。",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 17886,
+    "output_tokens": 4096,
+    "total_tokens": 21982,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 40682
+  }
+}

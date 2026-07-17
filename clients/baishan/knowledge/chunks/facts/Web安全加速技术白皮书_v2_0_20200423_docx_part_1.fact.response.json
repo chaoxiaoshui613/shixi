@@ -1,0 +1,71 @@
+{
+  "edges": [
+    {
+      "id": "fd859a39",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "uses",
+      "target": "规则检测引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "自动机算法驱动引擎可灵活调配三大核心检测引擎对威胁进行检测",
+      "category": "architecture"
+    },
+    {
+      "id": "b68af811",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "uses",
+      "target": "语义检测引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "自动机算法驱动引擎可灵活调配三大核心检测引擎对威胁进行检测",
+      "category": "architecture"
+    },
+    {
+      "id": "3d4db14d",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "uses",
+      "target": "机器学习模型检测引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "自动机算法驱动引擎可灵活调配三大核心检测引擎对威胁进行检测",
+      "category": "architecture"
+    },
+    {
+      "id": "21550d89",
+      "source": "规则检测引擎",
+      "relation": "used_in",
+      "target": "快速响应新型漏洞",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "规则检测引擎，主要用于紧急漏洞、新型漏洞、0day漏洞等快速响应",
+      "category": "use_case"
+    },
+    {
+      "id": "70a8f6d7",
+      "source": "语义检测引擎",
+      "relation": "used_in",
+      "target": "应对绕过手法",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "语义检测引擎，主要用于应对各种绕过手法",
+      "category": "use_case"
+    },
+    {
+      "id": "cb1884c0",
+      "source": "机器学习模型检测引擎",
+      "relation": "used_in",
+      "target": "检测未知威胁",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "机器学习模型检测引擎，则主要作为实时漏洞防护体系中最后一道主要防线",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 21344,
+    "output_tokens": 4096,
+    "total_tokens": 25440,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 44196
+  }
+}

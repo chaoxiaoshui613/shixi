@@ -1,0 +1,31 @@
+{
+  "edges": [
+    {
+      "id": "YUNDUN--bea3a805",
+      "source": "yundun",
+      "relation": "provides",
+      "target": "web漏洞扫描",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 1]",
+      "context": "YUNDUN Web漏洞扫描报告 扫描对象 rsbot.lvluoyun.com",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--56c7c695",
+      "source": "yundun",
+      "relation": "provides",
+      "target": "web漏洞扫描报告",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 1]",
+      "context": "本报告由上海云盾信息技术有限公司生成",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16162,
+    "output_tokens": 575,
+    "total_tokens": 16737,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6853
+  }
+}

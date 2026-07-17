@@ -1,0 +1,127 @@
+{
+  "terms": [
+    {
+      "term": "缓存预热",
+      "plain": "提前将需要缓存的资源推送到CDN节点上，提升首次访问时的缓存命中率和请求速度的技术",
+      "category": "concept",
+      "variants": [
+        "预热刷新",
+        "cache preheat"
+      ]
+    },
+    {
+      "term": "清理缓存",
+      "plain": "强制从源站重新拉取最新文件并更新CDN加速节点上的缓存内容，支持整站、指定URL和指定目录三种刷新方式",
+      "category": "concept",
+      "variants": [
+        "缓存刷新",
+        "purge cache"
+      ]
+    },
+    {
+      "term": "整站刷新",
+      "plain": "对域名下所有缓存内容进行强制刷新，从源站重新拉取全部文件更新到所有加速节点",
+      "category": "concept",
+      "variants": [
+        "全站刷新"
+      ]
+    },
+    {
+      "term": "分组管理",
+      "plain": "对Web安全加速域名按业务需要归类管理，支持按分组进行批量配置和缓存清理的功能",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "配置模板",
+      "plain": "预定义的Web安全加速配置集合，可绑定到多个业务域名实现配置复用，减少重复操作",
+      "category": "concept",
+      "variants": [
+        "配置模板"
+      ]
+    },
+    {
+      "term": "证书管理",
+      "plain": "管理SSL/TLS证书的功能模块，支持证书申购、上传、下载、关联业务和删除的全生命周期管理",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "Let's Encrypt",
+      "plain": "免费自动化证书颁发机构，YUNDUN支持Let's Encrypt的免费域名型证书，有效期为3个月且到期自动续签",
+      "category": "product",
+      "variants": []
+    },
+    {
+      "term": "域名型证书",
+      "plain": "Domain Validation证书，仅验证域名所有权的SSL证书类型，适用于大部分Web安全场景",
+      "category": "concept",
+      "variants": [
+        "DV证书",
+        "Domain Validation"
+      ]
+    },
+    {
+      "term": "统计报表",
+      "plain": "Web安全加速的监控分析功能，涵盖流量带宽、访问分析、请求分布、状态码分析、热点分析、漏洞入侵分析、CC攻击分析和Bot面板等指标",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "Bot面板",
+      "plain": "分析展示真人访问与Bot请求占比及趋势的监控面板，区分已知合法Bot、已知恶意Bot和未知Bot",
+      "category": "concept",
+      "variants": [
+        "Bot流量分析面板"
+      ]
+    },
+    {
+      "term": "ISP分布",
+      "plain": "按互联网服务提供商维度统计请求来源分布的分析指标，用于了解不同运营商用户的访问情况",
+      "category": "acronym",
+      "variants": [
+        "运营商分布"
+      ]
+    },
+    {
+      "term": "状态码分析",
+      "plain": "对HTTP响应状态码（包括错误码）的统计分析，用于监控网站健康状态和排查问题",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "可视化推演",
+      "plain": "实时展示WAF攻击数据的安全分析功能，以可视化方式呈现攻击态势和防护效果",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "错误码",
+      "plain": "HTTP协议中表示请求失败的响应状态码，如4xx客户端错误和5xx服务器错误",
+      "category": "concept",
+      "variants": [
+        "HTTP错误码"
+      ]
+    },
+    {
+      "term": "批量配置",
+      "plain": "按照分组对组内所有域名同时应用相同配置的功能，提高运维效率",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "命中缓存流量",
+      "plain": "用户请求被CDN节点缓存直接响应的流量，不经过源站，命中率越高表示加速效果越好",
+      "category": "concept",
+      "variants": [
+        "缓存命中流量"
+      ]
+    },
+    {
+      "term": "回源总流量",
+      "plain": "CDN节点未能命中缓存而需要去源站拉取数据所产生的总流量",
+      "category": "concept",
+      "variants": []
+    }
+  ]
+}

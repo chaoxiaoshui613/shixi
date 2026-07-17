@@ -1,0 +1,92 @@
+{
+  "terms": [
+    {
+      "term": "回源",
+      "plain": "CDN/WAF服务中，将用户请求转发到源站服务器的过程，需要配置源站IP或域名",
+      "category": "concept",
+      "variants": [
+        "源站回源",
+        "回源配置"
+      ]
+    },
+    {
+      "term": "泛域名",
+      "plain": "使用通配符（*）匹配所有子域名的域名形式，如*.example.com匹配所有子级域名",
+      "category": "concept",
+      "variants": [
+        "泛域名解析",
+        "Wildcard Domain"
+      ]
+    },
+    {
+      "term": "CNAME记录",
+      "plain": "DNS中的别名解析记录，将一个域名指向另一个域名，是CDN接入的核心DNS配置方式",
+      "category": "acronym",
+      "variants": [
+        "CNAME",
+        "别名记录",
+        "别名解析"
+      ]
+    },
+    {
+      "term": "A记录",
+      "plain": "DNS地址记录，将域名直接指向一个IPv4地址",
+      "category": "acronym",
+      "variants": [
+        "A记录"
+      ]
+    },
+    {
+      "term": "DNS解析记录",
+      "plain": "域名系统中将域名映射到IP地址或其他域名记录集的配置条目",
+      "category": "concept",
+      "variants": [
+        "DNS记录"
+      ]
+    },
+    {
+      "term": "非标端口",
+      "plain": "除HTTP默认80、HTTPS默认443之外的端口号，部分非标端口因安全原因被WAF/CDN服务禁用",
+      "category": "concept",
+      "variants": [
+        "非标准端口"
+      ]
+    },
+    {
+      "term": "SSL&TLS",
+      "plain": "网络通信加密协议，用于保护客户端和服务器之间的数据传输安全",
+      "category": "acronym",
+      "variants": [
+        "SSL",
+        "TLS",
+        "SSL/TLS证书"
+      ]
+    },
+    {
+      "term": "HTTPS",
+      "plain": "基于SSL/TLS协议的加密HTTP传输协议，为网站提供身份验证和数据加密保护",
+      "category": "acronym",
+      "variants": []
+    },
+    {
+      "term": "源站",
+      "plain": "存放原始内容的服务器，CDN/WAF加速和保护的最终目标服务器",
+      "category": "concept",
+      "variants": [
+        "源服务器"
+      ]
+    },
+    {
+      "term": "接入方式",
+      "plain": "域名接入安全加速服务的方式，包括CNAME接入、NS接入等不同模式",
+      "category": "concept",
+      "variants": []
+    },
+    {
+      "term": "DNS安全加速",
+      "plain": "YUNDUN提供的免费DNS解析服务，支持@做别名解析，确保顶级域名也在安全加速保护范围内",
+      "category": "product",
+      "variants": []
+    }
+  ]
+}

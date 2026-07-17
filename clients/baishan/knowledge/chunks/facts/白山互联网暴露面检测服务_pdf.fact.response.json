@@ -1,0 +1,101 @@
+{
+  "edges": [
+    {
+      "id": "05f98b0b",
+      "source": "互联网暴露面检测",
+      "relation": "provides",
+      "target": "it资产域名移动应用等检测报告",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "capability"
+    },
+    {
+      "id": "c097d050",
+      "source": "暴露面收敛",
+      "relation": "requires",
+      "target": "识别减少ip端口服务暴露",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "收敛暴露面要求包括：a）应识别和减少互联网和内网资产的互联网协议地址、端口、应用服务等暴露面",
+      "category": "compliance"
+    },
+    {
+      "id": "8366ccc8",
+      "source": "影子资产",
+      "relation": "provides",
+      "target": "进入内网途径",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "通过影子资产可进入内网，内网沦陷",
+      "category": "use_case"
+    },
+    {
+      "id": "3fb31ddf",
+      "source": "互联网暴露面检测",
+      "relation": "used_in",
+      "target": "构建常态化暴露面检测机制",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "构建了常态化的互联网暴露面检测机制，每月一次检测",
+      "category": "use_case"
+    },
+    {
+      "id": "580f3db2",
+      "source": "边缘云平台",
+      "relation": "provides",
+      "target": "cdn/sd-wan/零信任等核心功能",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "capability"
+    },
+    {
+      "id": "ca606962",
+      "source": "白山云盾",
+      "relation": "certifies",
+      "target": "iso_27001",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "ISO 27001 信息安全管理体系认证",
+      "category": "compliance"
+    },
+    {
+      "id": "660a5766",
+      "source": "白山云盾",
+      "relation": "certifies",
+      "target": "等级保护三级认证",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "国家信息安全等级保护三级认证",
+      "category": "compliance"
+    },
+    {
+      "id": "3778abb6",
+      "source": "白山云盾",
+      "relation": "certifies",
+      "target": "可信云认证",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "可信云认证",
+      "category": "compliance"
+    },
+    {
+      "id": "acbbe976",
+      "source": "白山云盾",
+      "relation": "used_in",
+      "target": "2022攻防实战演练",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "在2022年网络安全攻防实战演练中，为20余家企事业单位及政府部门一站式解决方案，保障客户在攻防演练期间“零事故”。",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18375,
+    "output_tokens": 4094,
+    "total_tokens": 22469,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 42006
+  }
+}

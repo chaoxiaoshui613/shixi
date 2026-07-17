@@ -1,0 +1,41 @@
+{
+  "edges": [
+    {
+      "id": "YUNDUN--abc40102",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "三级服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合...三级服务资质要求",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--f4abd1f8",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "ccrc-isv-c01:2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "符合 CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--9f8564ea",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "ccrc-isv-r01:2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "符合 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16295,
+    "output_tokens": 1548,
+    "total_tokens": 17843,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 15459
+  }
+}

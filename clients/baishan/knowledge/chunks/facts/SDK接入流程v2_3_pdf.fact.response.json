@@ -1,0 +1,251 @@
+{
+  "edges": [
+    {
+      "id": "fd856555",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "init接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用init接口初始化，传入参数accesskey、UUID（两个参数必填，必须调用）。",
+      "category": "capability"
+    },
+    {
+      "id": "730e3697",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "getserveripandport接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用getServerIPAndPort接口获取本地代理IP以及端口（必须调用）。",
+      "category": "capability"
+    },
+    {
+      "id": "49e3b337",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用init接口初始化，传入参数accesskey、UUID。",
+      "category": "requirement"
+    },
+    {
+      "id": "64086fcf",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "uuid",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用init接口初始化，传入参数accesskey、UUID。",
+      "category": "requirement"
+    },
+    {
+      "id": "ce2d4e97",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "取消证书校验",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "SDK不支持证书校验，https的请求需要取消证书校验。",
+      "category": "requirement"
+    },
+    {
+      "id": "9bfbdcca",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "android",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "Android 接入流程接口示例。",
+      "category": "use_case"
+    },
+    {
+      "id": "672acae4",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "ios",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "IOS SDK接入流程接口示例。",
+      "category": "use_case"
+    },
+    {
+      "id": "2b1b4300",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "windows",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "Windows SDK 接入示例。",
+      "category": "use_case"
+    },
+    {
+      "id": "fffe27e2",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "本地代理",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "获取安全代理的IP和端口，和本地代理建立链接。",
+      "category": "architecture"
+    },
+    {
+      "id": "0696448a",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "端口转发",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "控制台转发规则配置方式分为两种：1）端口转发 2）域名+端口转发。",
+      "category": "capability"
+    },
+    {
+      "id": "9a1d00eb",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "域名+端口转发",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "控制台转发规则配置方式分为两种：1）端口转发 2）域名+端口转发。",
+      "category": "capability"
+    },
+    {
+      "id": "304c68d6",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "轮询",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "负载均衡模式：轮询、多个源的情况下，回源负载均衡；",
+      "category": "architecture"
+    },
+    {
+      "id": "86e7ab5b",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "ip哈希",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "IP哈希，同一个客户端IP回源IP固定为一个。",
+      "category": "architecture"
+    },
+    {
+      "id": "30228490",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "客户端网络处理健壮",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "客户端的网络处理需更健壮，在网络层异常时应尽快重连重试。",
+      "category": "requirement"
+    },
+    {
+      "id": "7900e4de",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "关闭源安全策略",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "SDK节点较多且会不定期变动，建议关闭源安全策略。",
+      "category": "requirement"
+    },
+    {
+      "id": "3e2d3dfb",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "不混淆sdk的jar包",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "如果Android项目做了java代码混淆，请确保不要混淆SDK的jar包。",
+      "category": "requirement"
+    },
+    {
+      "id": "8996a129",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "模拟器",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "支持封禁模拟器，默认为允许，有需求联系技术配置或者登陆控制台配置精准访问控制。",
+      "category": "capability"
+    },
+    {
+      "id": "14ae2d34",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "心跳机制通过业务层面判断",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "心跳机制要通过业务层面做判断，接入sdk后，业务数据走的是TCP转发。",
+      "category": "requirement"
+    },
+    {
+      "id": "013da1f4",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "x-forwarded-for",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "通过HTTP协议中请求头X-Forwarded-For或者TCP中封装到业务数据回源。",
+      "category": "architecture"
+    },
+    {
+      "id": "b510c1c0",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "灰度测试",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "建议上线前多做测试，可灰度测试2~3天，再进行全局更新。",
+      "category": "use_case"
+    },
+    {
+      "id": "21523438",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "armeabi",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "SDK端提供 armeabi，armeabi-v7a，x86。",
+      "category": "architecture"
+    },
+    {
+      "id": "b7cb9ebf",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "framework",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "ios我们提供了.a和framework，集成其中之一即可。",
+      "category": "architecture"
+    },
+    {
+      "id": "8288c8eb",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "libz",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "由于我们的SDK依赖于libz，需要将这个库也添加进来。",
+      "category": "architecture"
+    },
+    {
+      "id": "e4ede858",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "集成验收",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "四．集成验收：客户端抓包分析，源IP是否暴露。",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18325,
+    "output_tokens": 2719,
+    "total_tokens": 21044,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 18146
+  }
+}

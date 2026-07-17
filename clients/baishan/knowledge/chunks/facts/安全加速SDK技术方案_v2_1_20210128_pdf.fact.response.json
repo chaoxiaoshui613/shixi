@@ -1,0 +1,261 @@
+{
+  "edges": [
+    {
+      "id": "44a851d0",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "去中心化防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "去中心化防护，理论上无上限的抗攻击能力",
+      "category": "capability"
+    },
+    {
+      "id": "e1a8acc9",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "100%_cc防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "100% CC防护能力，0误杀漏杀",
+      "category": "capability"
+    },
+    {
+      "id": "799f9a0b",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "自研加密算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过自研加密算法对数据进行加密处理，每个终端均分配唯一秘钥",
+      "category": "architecture"
+    },
+    {
+      "id": "e90d2a6f",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "sase架构",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "安全加速SDK基于SASE架构",
+      "category": "architecture"
+    },
+    {
+      "id": "3d1825de",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "环境安全检测",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过SDK可以精准识别每个终端当前运行环境风险（虚拟机、模拟器运行、加速器、系统root/越狱）",
+      "category": "capability"
+    },
+    {
+      "id": "1bfdad17",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "防重打包",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过APP签名技术，对APP应用的每个文件分配唯一识别指纹，替换任何一个文件将导致应用无法运行",
+      "category": "capability"
+    },
+    {
+      "id": "2bdba459",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "可自动关联攻击事件和风险终端，自动隔离风险终端，提升溯源准确性",
+      "category": "capability"
+    },
+    {
+      "id": "ca64c2a0",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "websocket",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "针对比较规范的应用层协议（http、https、ws、wss、TCP）",
+      "category": "capability"
+    },
+    {
+      "id": "2ab09127",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "udp多路传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "结合UDP多路传输、跨国跨境加速等技术，提高全网用户访问速度",
+      "category": "architecture"
+    },
+    {
+      "id": "beba3e68",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过与防护节点建立加密隧道，接管客户端与服务器端网络连接，一链一密",
+      "category": "architecture"
+    },
+    {
+      "id": "5e2e9bbe",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "设备信誉模型",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过设备信誉模型智能评估设备风险等级",
+      "category": "architecture"
+    },
+    {
+      "id": "a7710bb3",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "业务安全防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "可高效解决恶意注册、撞库、暴力破解、针对APP的大流量CC攻击等业务问题",
+      "category": "capability"
+    },
+    {
+      "id": "0c5c99be",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "隐藏业务主机",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "基于SASE架构，隐藏业务真实主机，黑客无法在互联网上发起扫描和定向入侵",
+      "category": "capability"
+    },
+    {
+      "id": "b9407f4c",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "数据加密传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "加密数据在网络中进行传播时可防止数据遭受监听、嗅探，无法做任何伪造和重放攻击请求",
+      "category": "capability"
+    },
+    {
+      "id": "ccdd7220",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "全场景运营报告",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "安全加速SDK不仅可展示防护数据，还具备运营数据分析能力，可提供全场景运营报告",
+      "category": "capability"
+    },
+    {
+      "id": "43a6d924",
+      "source": "安全加速sdk",
+      "relation": "uses",
+      "target": "纵深安全加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "基于身份访问，构建端、边、云一体化纵深安全加速",
+      "category": "architecture"
+    },
+    {
+      "id": "49e3b337",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "首先需要在安全加速SDK管理控制台中添加新套餐，获得AccessKey",
+      "category": "requirement"
+    },
+    {
+      "id": "1b42d4d9",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "android/ios/windows",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "SDK全面覆盖iOS、Android、Windows",
+      "category": "capability"
+    },
+    {
+      "id": "343adf82",
+      "source": "安全加速sdk",
+      "relation": "used_in",
+      "target": "原生app",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "一切TCP协议的原生应用，如原生游戏、电商、金融、物联网等原生APP",
+      "category": "use_case"
+    },
+    {
+      "id": "da68257c",
+      "source": "安全加速sdk",
+      "relation": "provides",
+      "target": "7*24小时售后技术支持",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "提供7*24小时售后技术支持，专属安全专家第一时间响应",
+      "category": "capability"
+    },
+    {
+      "id": "7bb9dc99",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "弹性扩容",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "支持弹性扩容，秒级生效",
+      "category": "capability"
+    },
+    {
+      "id": "57f75c89",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "终端混淆",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "发送虚假报文，混淆黑客，使之抓不到防护节点IP",
+      "category": "capability"
+    },
+    {
+      "id": "e1b918c3",
+      "source": "安全加速sdk",
+      "relation": "has_capability",
+      "target": "调度回源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "支持调度回源，对用户更友好",
+      "category": "capability"
+    },
+    {
+      "id": "04f7340e",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "cdn联合",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "支持和CDN联合，全应用防护，支持缓存等CDN功能",
+      "category": "capability"
+    },
+    {
+      "id": "263dc0ed",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "http/https",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "完美支持HTTP/HTTPS",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 20717,
+    "output_tokens": 6917,
+    "total_tokens": 27634,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 45675
+  }
+}

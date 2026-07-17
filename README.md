@@ -97,10 +97,33 @@ build_and_save()     → term_glossary.json
 ```
 
 关键设计决策：
-- **自包含 prompt**：文档文本内联在 prompt 中，`claude -p` 无需读文件、无需 tool approval
+- **自包含 prompt**：文档文本内联在 prompt 中，LLM 调用无需额外文件读取
 - **双格式兼容**：同时处理 `{"terms": [...]}` 和裸 `[...]` 两种 LLM 输出格式
 - **自动分块**：大文档按 `--max-chars` 边界自动拆分（默认 10000 字符）
-- **容错执行**：单文档失败不影响其他文档，Pipeline 继续执行
+- **容错执行**：单文档失败不影响 Pipeline 继续执行
+- **JSON 恢复**：`_try_recover_json()` 处理 reasoning 模型截断输出
+- **空响应重试**：token 耗尽时自动以更大预算重试
+
+### Phase 2b: 事实卡片抽取（已完成）
+
+从文档中提取 subject-predicate-object 三元组，引用术语库实体，构建知识图谱。
+
+```bash
+.venv/bin/python -m ingest.fact_extraction.orchestrator --client-dir clients/baishan --execute --resume
+```
+
+输出：`knowledge_graph.json`（591 entities, 1389 edges, 11 种 predicate 类型）
+
+关键设计：
+- **直接 LLM API 调用**：`ingest/llm/client.py` 零依赖（stdlib only），OpenAI 兼容
+- **知识图谱格式**：entity + edge 设计，兼容 MCP/Neo4j/RDF
+- **双向同步**：`save_graph()` + `derive_term_glossary()` 保持图谱与术语表一致
+- **断点续跑**：`.fact.response.json` 缓存，`--resume` 跳过已处理文档
+
+### Phase 2c: 概念关系抽取（规划中）
+
+抽取术语间的语义关系（`is_a`, `depends_on`, `enhances`, `competes_with`, `synonym_of`, `part_of`）。
+6 种关系类型已在 `fact_extraction/models.py` 中定义，成本约 ¥1。
 
 ### Layer 3: Web Service（规划中）
 
@@ -120,33 +143,38 @@ ingest/
 │   ├── pdf_parser.py
 │   ├── pptx_parser.py
 │   └── xlsx_parser.py
-└── term_extraction/
-    ├── orchestrator.py        # Layer 2 编排器（核心）
-    ├── service.py             # 术语解析/去重/持久化
-    ├── models.py              # Term, Glossary
-    └── prompts.py
+├── term_extraction/           # Phase 2a: 术语抽取
+│   ├── models.py              # Term, Glossary
+│   ├── orchestrator.py        # 编排器
+│   └── service.py             # 解析/去重/持久化
+├── fact_extraction/           # Phase 2b: 事实卡片
+│   ├── models.py              # GraphEntity, GraphEdge, KnowledgeGraph
+│   ├── orchestrator.py        # 编排器
+│   └── service.py             # 解析/去重/持久化/JSON恢复
+└── llm/                       # 零依赖 LLM API 客户端
+    └── client.py              # OpenAI 兼容 HTTP 调用
 
 clients/{name}/
 ├── raw_docs/                  # 源文档
 └── knowledge/                 # 结构化输出
     ├── document_outline.json
-    ├── chunks/
-    │   ├── text_sections.json
-    │   ├── parameters.json
-    │   └── prompts/
-    └── term_glossary.json
-
-sample/                        # Layer 3 原型
-scripts/
-└── term_extraction_cli.py
+    ├── knowledge_graph.json   # 知识图谱（entities + edges）
+    ├── term_glossary.json     # 术语表（从图谱派生）
+    └── chunks/
+        ├── text_sections.json
+        ├── parameters.json
+        ├── prompts/           # Phase 2a 缓存
+        └── facts/             # Phase 2b 缓存
+            ├── *.fact.prompt.md
+            └── *.fact.response.json
 ```
 
 ## 环境
 
 - Python 3.12 | 包管理：`uv`
 - Claude Code CLI（AI 框架调度器）
-- `ANTHROPIC_MODEL` 环境变量控制模型
 
+```
 ## 客户端规范
 
 ```

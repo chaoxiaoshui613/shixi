@@ -57,7 +57,7 @@ GEO (Generative Engine Optimization) content generation engine. Ingests client t
 
 **核心设计**：Claude Code CLI 不是"被调用的工具"，而是整个 AI 层的**框架调度器**。它调度自身 LLM 能力 + Skills + MCP + Goals + Sub-agents 完成语义抽取工作。Python 模块只做数据 I/O、prompt 构造和去重合并——不调任何 LLM API。
 
-**Orchestrator 管道**：
+**Phase 2a: 术语提取管道**：
 
 ```
 text_sections.json
@@ -79,47 +79,65 @@ dedup_and_merge()    → 同名保留最长解释，合并 sources/variants
 build_and_save()     → term_glossary.json
 ```
 
-**关键设计决策**：
-- **自包含 prompt**：文档文本内联，`claude -p` 无需读文件、无需 tool approval
-- **双格式兼容**：同时处理 `{"terms": [...]}` 和裸 `[...]` 两种 LLM 输出格式
-- **自动分块**：大文档按 `--max-chars` 边界自动拆分（默认 10000 字符）
-- **Category 归一化**：LLM 输出的中文分类（"产品服务"）映射到 4-value taxonomy（acronym/concept/product/jargon）
-- **断点续跑**：`--resume` 自动跳过已缓存的 prompt（`.response.json`），支持中断后重跑
-- **容错执行**：单文档失败不影响其他文档，Pipeline 继续执行
+**Phase 2b: 事实卡片抽取管道**：
 
-**Orchestrator CLI**：
-
-```bash
-# 仅构建 prompts（审查用，不执行）
-.venv/bin/python -m ingest.term_extraction.orchestrator --client-dir clients/baishan
-
-# 构建 + 执行 + 去重 + 保存
-.venv/bin/python -m ingest.term_extraction.orchestrator --client-dir clients/baishan --execute
-
-# 断点续跑（跳过已缓存的 prompt）
-.venv/bin/python -m ingest.term_extraction.orchestrator --client-dir clients/baishan --execute --resume
-
-# 指定 LLM 模型
-.venv/bin/python -m ingest.term_extraction.orchestrator \
-  --client-dir clients/baishan --execute --model deepseek-v4-flash
-
-# 调整分块大小 + 跳过特定文档
-.venv/bin/python -m ingest.term_extraction.orchestrator \
-  --client-dir clients/baishan --execute --max-chars 8000 --skip doc1.pdf doc2.docx
+```
+text_sections.json + knowledge_graph.json (或 term_glossary.json)
+    ↓
+import_from_glossary()  → term → GraphEntity + GraphEdge (has_definition 等)
+    ↓
+build_fact_prompts()     → 按 source_file 分组，591 entities 内联
+    ↓
+[save_prompts]           → 写入 chunks/facts/*.fact.prompt.md
+    ↓
+[--execute]
+    ↓
+llm.chat()               → 直接 HTTP 调用 LLM API (OpenAI 兼容，零依赖)
+    ↓
+parse_llm_facts()        → 提取 facts[] ← _try_recover_json() 容错
+    ↓
+dedup_facts()            → edge_id() 哈希去重（非 ASCII 名 hash-only 降级）
+    ↓
+merge_into_graph()       → 同 document 增量合并 → save_graph()
+    ↓
+derive_term_glossary()   → 知识图谱 → term_glossary.json 双向同步
 ```
 
-输出：`clients/{name}/knowledge/term_glossary.json`
+**关键设计决策**：
+- **自包含 prompt**：文档文本内联，`claude -p` / LLM API 无需额外文件读取
+- **双阶段架构差异**：Phase 2a 通过 `claude -p` 子进程调用；Phase 2b 通过 `ingest/llm/client.py` 直接 HTTP 调用，零依赖（仅 stdlib `urllib`）
+- **双格式兼容**：同时处理 `{"terms": [...]}` 和裸 `[...]` 输出格式 (Phase 2a)
+- **JSON 恢复容错**：`_try_recover_json()` 处理截断 JSON（reasoning tokens 耗尽），自动修正缺失引号、多余逗号
+- **自动分块**：大文档按 `--max-chars` 边界自动拆分（默认 10000 字符）
+- **Category 归一化**：LLM 输出的中文分类 → 4-value taxonomy（acronym/concept/product/jargon）
+- **断点续跑**：`--resume` 跳过已缓存的 prompt（`.response.json` / `.fact.response.json`），支持中断重跑
+- **容错执行**：单文档失败不影响 Pipeline
+- **空响应重试**：reasoning 模型 token 耗尽时自动以 max_tokens=16384 重试
+- **知识图谱格式**：entity + edge 设计，兼容 MCP/Neo4j/RDF
 
-**LLM 配置**（环境变量）：
+**Phase 2a CLI**：
 
 ```bash
-# 通过环境变量控制后端 LLM
-export ANTHROPIC_MODEL=deepseek-v4-flash   # 默认模型
-export ANTHROPIC_BASE_URL=https://api.deepseek.com/v1  # DeepSeek API 兼容端点
+.venv/bin/python -m ingest.term_extraction.orchestrator --client-dir clients/baishan --execute --resume
+```
 
-# 或通过 --model 参数覆盖
-.venv/bin/python -m ingest.term_extraction.orchestrator \
-  --client-dir clients/baishan --execute --model sonnet
+**Phase 2b CLI**：
+
+```bash
+.venv/bin/python -m ingest.fact_extraction.orchestrator --client-dir clients/baishan --execute --resume
+```
+
+输出：
+- `clients/{name}/knowledge/term_glossary.json` — Phase 2a
+- `clients/{name}/knowledge/knowledge_graph.json` — Phase 2b
+- `clients/{name}/knowledge/chunks/facts/*.fact.response.json` — 缓存
+
+**LLM 配置**：
+
+```bash
+export LLM_API_KEY=sk-xxx
+export LLM_BASE_URL=https://api.deepseek.com/v1
+# Phase 2b 默认模型 deepseek-v4-flash，可通过 --model 覆盖
 ```
 
 ## Project Structure
@@ -137,25 +155,32 @@ ingest/
 │   ├── pdf_parser.py
 │   ├── pptx_parser.py
 │   └── xlsx_parser.py
-└── term_extraction/           # Layer 2 数据处理
-    ├── __init__.py
-    ├── models.py              # Term, Glossary dataclasses
-    ├── orchestrator.py        # 核心编排器（build/execute/dedup/save）
-    ├── service.py             # 术语解析/去重/持久化
-    └── prompts.py             # (旧) prompt 模板，当前由 orchestrator 内联
+├── term_extraction/           # Phase 2a: 术语抽取
+│   ├── models.py              # Term, Glossary dataclasses
+│   ├── orchestrator.py        # build/execute/dedup/save
+│   └── service.py             # 术语解析/去重/持久化
+├── fact_extraction/           # Phase 2b: 事实卡片抽取
+│   ├── models.py              # GraphEntity, GraphEdge, KnowledgeGraph
+│   ├── orchestrator.py        # build/execute/dedup/merge/save
+│   └── service.py             # 事实解析/去重/持久化/JSON恢复
+└── llm/                       # 零依赖 LLM API 客户端
+    └── client.py              # OpenAI 兼容 HTTP 调用（stdlib only）
 
 clients/{name}/
 ├── raw_docs/                  # 源文档（输入）
 └── knowledge/                 # 输出
     ├── document_outline.json
     ├── ingest_summary.json
-    ├── chunks/
-    │   ├── text_sections.json
-    │   ├── parameters.json
-    │   └── prompts/           # 生成的 prompts + 缓存响应
-    │       ├── *.prompt.md
-    │       └── *.response.json
-    └── term_glossary.json
+    ├── knowledge_graph.json   # 知识图谱（entities + edges）
+    ├── term_glossary.json     # 术语表（从图谱派生）
+    └── chunks/
+        ├── text_sections.json
+        ├── parameters.json
+        ├── prompts/           # Phase 2a prompts + 缓存
+        │   └── *.response.json
+        └── facts/             # Phase 2b prompts + 缓存
+            ├── *.fact.prompt.md
+            └── *.fact.response.json
 
 sources/                       # 样本语料（白山云 23 份文档）
 ```
@@ -166,11 +191,11 @@ sources/                       # 样本语料（白山云 23 份文档）
 # Layer 1: 解析文档
 .venv/bin/python -m ingest.cli --client-dir clients/baishan
 
-# Layer 2: 术语提取（仅构建 prompt）
-.venv/bin/python -m ingest.term_extraction.orchestrator --client-dir clients/baishan
-
-# Layer 2: 术语提取（全自动）
+# Phase 2a: 术语提取
 .venv/bin/python -m ingest.term_extraction.orchestrator --client-dir clients/baishan --execute --resume
+
+# Phase 2b: 事实卡片抽取
+.venv/bin/python -m ingest.fact_extraction.orchestrator --client-dir clients/baishan --execute --resume
 ```
 
 ## Key Design Decisions
@@ -200,17 +225,24 @@ sources/                       # 样本语料（白山云 23 份文档）
 | H2 | ≥18pt | |
 | H3 | ≥15pt | Filters: skip single-char, symbol-only, short numeric-only lines |
 
-## Current Phase: Term Glossary Extraction
+## Phase Status
 
-Phase 2a in progress. The orchestrator pipeline is functional:
-- Builds prompts from parsed `text_sections.json`
-- Executes via `claude -p` subprocess targeting an LLM backend
-- Parses, deduplicates, and saves to `term_glossary.json`
-- Supports resume (`--resume`) and model selection (`--model`)
+| Phase | Status | Output | Description |
+|-------|--------|--------|-------------|
+| 1 | ✅ Complete | `text_sections.json`, `parameters.json` | 确定性文档解析 |
+| 2a | ✅ Complete | `term_glossary.json` (591 terms) | 术语提取 |
+| 2b | ✅ Complete | `knowledge_graph.json` (591 entities, 1389 edges) | 事实卡片抽取 |
+| 2c | 🔜 Planned | — | 概念关系抽取（`is_a`, `depends_on`, 等） |
+| 3 | ❍ Planned | — | 知识缺口探测 |
+| 4 | ❍ Planned | — | GEO 内容生成 |
+| 5 | ❍ Planned | — | Web Service 桥接层 |
 
-### Next Phases (Planned)
+### Phase 2c: Concept Relationship Extraction (Planned Next)
 
-- **Fact cards + concept relationships**: Agent-based semantic extraction, review chain
+Extract semantic relations between glossary terms (`is_a`, `depends_on`, `enhances`, `competes_with`, `synonym_of`, `part_of`). 6 relation types already defined in `fact_extraction/models.py`. Estimated cost ~¥1 (DeepSeek Flash), comparable to Phase 2b.
+
+### Future Phases
+
 - **Knowledge gap detection**: Self-identify missing information, generate client questions
 - **GEO content generation**: Multi-agent article generation optimized for AI search
 - **Extractability verification**: Feedback loop verifying generated content is AI-search-engine friendly

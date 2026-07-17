@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "id": "YUNDUN--bea3a805",
+      "source": "yundun",
+      "relation": "provides",
+      "target": "web漏洞扫描",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "YUNDUN Web漏洞扫描报告 目录 1. 安全概况 2. 漏洞统计",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--e1531e30",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "远程命令执行漏洞",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "Spring Framework 远程命令执行漏洞 高危",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--cf2781b3",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "csrf",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "表单CSRF攻击 中危",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--d781a04e",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "点击劫持",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "响应头X-Frame-Options字段检测 低危",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--6cb571ff",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "发现电子邮件地址模式 低危",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--6c647168",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "口令爆破",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "登录验证码检测 低危",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--edac74f2",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "服务器版本信息泄露",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "响应头Server字段检测 低危",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--fdd22051",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "危险的http方法",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "启用TRACE 和 TRACK HTTP方法 低危",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--89b987cb",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "暗链",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "恶意链接检测 信息",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--8f063570",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "owasp",
+      "confidence": "medium",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "OWASP漏洞个数 36  OWASP Top 10 占比分布",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 28775,
+    "output_tokens": 3702,
+    "total_tokens": 32477,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 37691
+  }
+}

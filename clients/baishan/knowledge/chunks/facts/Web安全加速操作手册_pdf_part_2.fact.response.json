@@ -1,0 +1,211 @@
+{
+  "edges": [
+    {
+      "id": "d78db07f",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "显隐性转发功能",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "显示隐性转发配置窗口；将请求自动重定向到指定URL",
+      "category": "capability"
+    },
+    {
+      "id": "01a9425a",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "回源配置功能",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "支持指定回源地址和监听端口，支持回源到IP及域名",
+      "category": "capability"
+    },
+    {
+      "id": "b157aeb8",
+      "source": "web安全加速",
+      "relation": "supports",
+      "target": "webp格式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "WebP自适应智能判断浏览器是否支持WebP，返回WebP格式图片或原图",
+      "category": "capability"
+    },
+    {
+      "id": "a5c45287",
+      "source": "永远在线",
+      "relation": "provides",
+      "target": "源站宕机时提供静态内容",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "当检测到源站宕机，则立即将网站快照里爬取的网站静态内容对外提供展示",
+      "category": "use_case"
+    },
+    {
+      "id": "b12b903a",
+      "source": "web应用防火墙",
+      "relation": "prevents",
+      "target": "sql注入攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "capability"
+    },
+    {
+      "id": "Web__--dc7e0b76",
+      "source": "web蜜网",
+      "relation": "used_in",
+      "target": "诱捕高风险攻击者",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "推出针对高风险攻击者使用的工具及其攻击手法的诱捕技术",
+      "category": "capability"
+    },
+    {
+      "id": "Bot__--9570c60d",
+      "source": "bot管理",
+      "relation": "supports",
+      "target": "区分友好和恶意机器人",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "capability"
+    },
+    {
+      "id": "2fda729f",
+      "source": "精准访问控制",
+      "relation": "provides",
+      "target": "自定义访问控制策略",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "针对七层提供精准化访问控制台，可以根据业务情况定制专有防护策略",
+      "category": "capability"
+    },
+    {
+      "id": "_CC--2160f1ee",
+      "source": "防cc",
+      "relation": "prevents",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "有效防止CC攻击，防护等级分为默认、普通、严格和验证码四种",
+      "category": "capability"
+    },
+    {
+      "id": "dab1d3a1",
+      "source": "区域屏蔽",
+      "relation": "provides",
+      "target": "基于地理位置的访问控制",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "可根据业务需求，允许或禁止特定区域的终端用户对网站资源的访问",
+      "category": "capability"
+    },
+    {
+      "id": "a97ba257",
+      "source": "防盗链",
+      "relation": "prevents",
+      "target": "资源被盗用",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "保护网站资源不被外部盗用",
+      "category": "capability"
+    },
+    {
+      "id": "c22548ab",
+      "source": "源站保护",
+      "relation": "prevents",
+      "target": "源站过载",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "根据源站处理性能，设置一定时间内回源请求次数限制，超出的请求将被丢弃",
+      "category": "capability"
+    },
+    {
+      "id": "642547d7",
+      "source": "访客鉴权",
+      "relation": "provides",
+      "target": "请求签名验证",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "通过算法签名对请求进行校验，可100%识别针对应用的各种CC攻击",
+      "category": "capability"
+    },
+    {
+      "id": "HTTPS--2fc0d472",
+      "source": "https",
+      "relation": "supports",
+      "target": "http跳转https",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "HTTP跳转HTTPS方式包括关闭、全量跳转、指定浏览器跳转",
+      "category": "capability"
+    },
+    {
+      "id": "OCSP_Stapling--21708a51",
+      "source": "ocsp_stapling",
+      "relation": "provides",
+      "target": "证书状态主动推送",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "由优化节点获取网站证书的状态，主动推送给浏览器，避免因此造成的用户访问延迟",
+      "category": "capability"
+    },
+    {
+      "id": "WebSocket--2251054b",
+      "source": "websocket",
+      "relation": "supports",
+      "target": "websocket协议",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "开启开关后，即可支持WebSocket协议",
+      "category": "capability"
+    },
+    {
+      "id": "_DDoS--466eeb2e",
+      "source": "防ddos",
+      "relation": "prevents",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "已开启套餐所分配的资源池内全力防御服务",
+      "category": "capability"
+    },
+    {
+      "id": "c0f2d923",
+      "source": "web安全加速",
+      "relation": "complies_with",
+      "target": "websocket支持",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "仅限开通Web安全加速高级版及以上或高防IP套餐后支持WebSocket",
+      "category": "compliance"
+    },
+    {
+      "id": "7c5314fc",
+      "source": "dns安全加速",
+      "relation": "used_in",
+      "target": "隐藏源服务器ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "基于DNS安全流量接管，隐藏源服务器IP",
+      "category": "use_case"
+    },
+    {
+      "id": "5cdb7bd2",
+      "source": "批量配置",
+      "relation": "used_in",
+      "target": "批量修改域名配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "用户勾选需要批量配置的网站，勾选完成后，点击批量配置按钮",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 22639,
+    "output_tokens": 2549,
+    "total_tokens": 25188,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 20891
+  }
+}

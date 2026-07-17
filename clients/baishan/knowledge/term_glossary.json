@@ -1,83 +1,358 @@
 {
   "meta": {
-    "generated_at": "2026-07-16",
+    "generated_at": "2026-07-17",
     "source_docs": [
+      "08-云盾Web安全加速.pptx",
       "4层业务接入操作手册.docx",
-      "4层业务接入操作手册.docx, SDK接入流程v2.3.pdf",
-      "4层业务接入操作手册.docx, Web安全加速操作手册.pdf 1, 安全加速SDK技术方案 v2.1 20210128.pdf",
       "CCRC信息安全安全运维服务资质-三级.pdf",
-      "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
+      "CCRC信息安全应急处理服务资质-三级.pdf",
       "CCRC信息安全风险评估服务资质-三级.pdf",
       "SDK接入流程v2.3.pdf",
-      "SDK接入流程v2.3.pdf, Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 1",
-      "SDK接入流程v2.3.pdf, Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1",
-      "SDK接入流程v2.3.pdf, Web安全加速操作手册.pdf 1",
-      "SDK接入流程v2.3.pdf, 安全加速SDK技术方案 v2.1 20210128.pdf",
+      "Web安全加速技术白皮书 v2.0 20200423.docx",
       "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2, demo用例漏扫报告模板.pdf 2, 安全加速SDK技术方案 v2.1 20210128.pdf",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 1",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 1, XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 1, demo用例漏扫报告模板.pdf 2, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务技术白皮书.pdf 2",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 1, demo用例漏扫报告模板.pdf 2, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
       "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1, demo用例漏扫报告模板.pdf 1, demo用例漏扫报告模板.pdf 2, 白山互联网暴露面检测服务.pdf",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 2, XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试报告模板（demo）.pdf, 白山互联网暴露面检测服务.pdf",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 2, 安全加速SDK技术方案 v2.1 20210128.pdf",
-      "Web安全加速技术白皮书 v2.0 20200423.docx 2, 白山云零信任Access2.0.pdf 1",
+      "Web安全加速操作手册.pdf",
       "Web安全加速操作手册.pdf 1",
-      "Web安全加速操作手册.pdf 1, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 1, 白山互联网暴露面检测服务.pdf",
+      "Web安全加速操作手册.pdf 2",
+      "Web安全加速操作手册.pdf 3",
+      "Web安全加速解决方案.pdf",
       "XXX公司互联网暴露面检测报告模版.docx",
-      "XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 2, 白山互联网暴露面检测服务.pdf",
-      "XXX公司互联网暴露面检测报告模版.docx, 白山云零信任Access2.0.pdf 1",
-      "XXX公司互联网暴露面检测报告模版.docx, 白山互联网暴露面检测服务.pdf",
+      "demo用例漏扫报告模板.pdf",
       "demo用例漏扫报告模板.pdf 1",
-      "demo用例漏扫报告模板.pdf 1, demo用例漏扫报告模板.pdf 2",
       "demo用例漏扫报告模板.pdf 2",
-      "demo用例漏扫报告模板.pdf 2, 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 安全加速SDK技术方案 v2.1 20210128.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云零信任Access2.0.pdf 1, 白山互联网暴露面检测服务.pdf",
-      "demo用例漏扫报告模板.pdf 2, 白山云渗透测试报告模板（demo）.pdf",
-      "demo用例漏扫报告模板.pdf 2, 白山云渗透测试服务技术白皮书.pdf 1",
-      "demo用例漏扫报告模板.pdf 2, 白山云渗透测试服务方案.pptx",
       "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
-      "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2, 白山云零信任客户案例概览-20221205.pdf, 白山互联网暴露面检测服务.pdf",
-      "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 白山云零信任Access2.0.pdf 1, 白山云零信任客户案例概览-20221205.pdf",
+      "安全加速SDK产品介绍v20210326.pptx",
       "安全加速SDK技术方案 v2.1 20210128.pdf",
-      "安全加速SDK技术方案 v2.1 20210128.pdf, 白山云渗透测试报告模板（demo）.pdf",
-      "安全加速SDK技术方案 v2.1 20210128.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云零信任Access2.0.pdf 1",
-      "安全加速SDK技术方案 v2.1 20210128.pdf, 白山云零信任Access2.0.pdf 2",
+      "白山YUNDUN安全服务整体介绍.pdf",
       "白山云渗透测试报告模板（demo）.pdf",
-      "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1",
-      "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
-      "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 2",
-      "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务方案.pptx",
-      "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务方案.pptx, 白山互联网暴露面检测服务.pdf",
+      "白山云渗透测试服务技术白皮书.pdf",
       "白山云渗透测试服务技术白皮书.pdf 1",
-      "白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务技术白皮书.pdf 2",
-      "白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
-      "白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 2",
       "白山云渗透测试服务技术白皮书.pdf 2",
       "白山云渗透测试服务方案.pptx",
+      "白山云零信任Access2.0.pdf",
       "白山云零信任Access2.0.pdf 1",
-      "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2",
-      "白山云零信任Access2.0.pdf 1, 白山云零信任客户案例概览-20221205.pdf",
       "白山云零信任Access2.0.pdf 2",
-      "白山云零信任Access2.0.pdf 2, 白山云零信任客户案例概览-20221205.pdf",
-      "白山云零信任Access2.0.pdf 2, 白山互联网暴露面检测服务.pdf",
+      "白山云零信任Access2.0竞品比对.pdf",
       "白山云零信任客户案例概览-20221205.pdf",
       "白山互联网暴露面检测服务.pdf"
     ],
-    "term_count": 410
+    "term_count": 591
   },
   "terms": [
+    {
+      "term": "YUNDUN",
+      "plain": "云盾，上海云盾信息技术有限公司旗下的Web安全防护品牌，提供Web漏洞扫描、DDoS防御、WAF等安全服务",
+      "category": "product",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1, demo用例漏扫报告模板.pdf 1, demo用例漏扫报告模板.pdf 2, 白山互联网暴露面检测服务.pdf, 08-云盾Web安全加速.pptx, 08-云盾Web安全加速.pptx, 08-云盾Web安全加速.pptx, CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf, Web安全加速技术白皮书 v2.0 20200423.docx [part 2], Web安全加速解决方案.pdf, demo用例漏扫报告模板.pdf [part 1], demo用例漏扫报告模板.pdf [part 1], demo用例漏扫报告模板.pdf [part 2], demo用例漏扫报告模板.pdf [part 2], 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "云盾",
+        "上海云盾",
+        "yundun_dns",
+        "yundun_web漏洞扫描",
+        "白山yundun"
+      ]
+    },
+    {
+      "term": "Web安全加速",
+      "plain": "YUNDUN的核心产品，基于SaaS模式提供Web业务系统的安全防护和访问加速一体化服务，包含DDoS防御、CDN加速、HTTPS加速等功能。",
+      "category": "product",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1, Web安全加速操作手册.pdf 3, 08-云盾Web安全加速.pptx, 08-云盾Web安全加速.pptx, 08-云盾Web安全加速.pptx, 4层业务接入操作手册.docx, Web安全加速技术白皮书 v2.0 20200423.docx [part 2], Web安全加速操作手册.pdf [part 1], Web安全加速操作手册.pdf [part 1], Web安全加速解决方案.pdf, Web安全加速操作手册.pdf [part 2], Web安全加速解决方案.pdf",
+      "variants": [
+        "互联网安全访问-web安全加速",
+        "yundun_web安全加速",
+        "云安全加速"
+      ]
+    },
+    {
+      "term": "纵深安全加速",
+      "plain": "一种多层次、深度集成的安全加速理念，将安全防护与内容加速深度融合的产品设计思路",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "零信任安全",
+      "plain": "永不信任、始终验证的安全理念，不自动信任任何内部或外部请求，对所有访问请求进行持续身份验证和授权",
+      "category": "concept",
+      "source": ", 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "zero_trust",
+        "零信任"
+      ]
+    },
+    {
+      "term": "Web应用防火墙",
+      "plain": "保护Web应用免遭漏洞、入侵、篡改、后门、爬虫、业务安全等威胁的安全产品，YUNDUN基于AI+语义+规则多引擎驱动",
+      "category": "product",
+      "source": "08-云盾Web安全加速.pptx, Web安全加速操作手册.pdf [part 2]",
+      "variants": [
+        "WAF",
+        "云waf",
+        "红网卫士"
+      ]
+    },
+    {
+      "term": "DDoS",
+      "plain": "Distributed Denial of Service，分布式拒绝服务攻击，通过大量恶意流量耗尽目标资源导致服务不可用的网络攻击方式",
+      "category": "acronym",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 1, Web安全加速解决方案.pdf, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf, 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "分布式拒绝服务攻击",
+        "抗d",
+        "分布式拒绝服务"
+      ]
+    },
+    {
+      "term": "CC攻击",
+      "plain": "Challenge Collapsar，HTTP Flood攻击的一种，通过大量HTTP请求耗尽Web应用层资源，常由僵尸网络发起。",
+      "category": "concept",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 3, Web安全加速解决方案.pdf, demo用例漏扫报告模板.pdf 2, 安全加速SDK技术方案 v2.1 20210128.pdf",
+      "variants": [
+        "challenge_collapsar",
+        "http_flood",
+        "cc攻击分析",
+        "DDoS攻击"
+      ]
+    },
+    {
+      "term": "CDN",
+      "plain": "Content Delivery Network，内容分发网络，通过在全球分布的边缘节点缓存内容，加速用户访问速度并降低源站压力。",
+      "category": "acronym",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速解决方案.pdf, XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试报告模板（demo）.pdf, 白山云零信任Access2.0竞品比对.pdf, 白山互联网暴露面检测服务.pdf, 白山云渗透测试报告模板（demo）.pdf",
+      "variants": [
+        "内容分发网络",
+        "content_delivery_network"
+      ]
+    },
+    {
+      "term": "Bot管理",
+      "plain": "识别和管理自动化机器人流量的安全功能，区分友好爬虫和恶意Bot，YUNDUN使用ATD智能引擎及威胁情报库",
+      "category": "concept",
+      "source": "08-云盾Web安全加速.pptx, Web安全加速操作手册.pdf [part 2]",
+      "variants": [
+        "Bot行为管理",
+        "爬虫管理"
+      ]
+    },
+    {
+      "term": "爬虫Bot",
+      "plain": "自动化爬取网站内容的机器人程序，恶意爬虫可能导致数据泄露和业务损失",
+      "category": "jargon",
+      "source": "",
+      "variants": [
+        "Bot",
+        "爬虫"
+      ]
+    },
+    {
+      "term": "SQL注入",
+      "plain": "通过向Web应用程序输入恶意SQL语句来操纵后端数据库的安全漏洞，可导致数据泄露、权限提升等严重后果。",
+      "category": "concept",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, demo用例漏扫报告模板.pdf 2, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
+      "variants": [
+        "sql_injection",
+        "sql注入攻击",
+        "sqli",
+        "sql注入漏洞",
+        "注入漏洞"
+      ]
+    },
+    {
+      "term": "XSS攻击",
+      "plain": "跨站脚本攻击，攻击者向Web页面注入恶意脚本以窃取用户信息或劫持会话",
+      "category": "acronym",
+      "source": "",
+      "variants": [
+        "跨站脚本攻击"
+      ]
+    },
+    {
+      "term": "WebShell",
+      "plain": "基于双向流量检测引擎识别的恶意网页后门脚本，攻击者通过上传WebShell获取服务器控制权限",
+      "category": "concept",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 2, Web安全加速解决方案.pdf",
+      "variants": [
+        "网页后门"
+      ]
+    },
+    {
+      "term": "Web蜜网",
+      "plain": "基于欺骗防御技术的安全机制，诱捕攻击者并获取其攻击手段和新型攻击手法，助力精准溯源及优化防御规则",
+      "category": "concept",
+      "source": ", Web安全加速操作手册.pdf 2, Web安全加速解决方案.pdf, Web安全加速操作手册.pdf [part 2]",
+      "variants": [
+        "蜜罐网络",
+        "honeypot",
+        "Web蜜罐",
+        "web_honeypot",
+        "蜜网"
+      ]
+    },
+    {
+      "term": "0day漏洞",
+      "plain": "尚未被厂商发现或修复的安全漏洞，对这类漏洞没有公开的防护措施",
+      "category": "concept",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
+      "variants": [
+        "零日漏洞",
+        "0day"
+      ]
+    },
+    {
+      "term": "CVE",
+      "plain": "Common Vulnerabilities and Exposures，通用漏洞与暴露，公开披露的网络安全漏洞标准编号体系",
+      "category": "acronym",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速解决方案.pdf",
+      "variants": [
+        "通用漏洞与暴露",
+        "通用漏洞与披露"
+      ]
+    },
+    {
+      "term": "OWASP",
+      "plain": "Open Web Application Security Project，开放式Web应用程序安全项目，提供Web应用安全测试指南和Top 10漏洞清单等标准参考。",
+      "category": "acronym",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速解决方案.pdf, demo用例漏扫报告模板.pdf 2, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试报告模板（demo）.pdf",
+      "variants": [
+        "开放web应用安全项目",
+        "owasp_top_10",
+        "owasp_testing_guide",
+        "open_web_application_security_project"
+      ]
+    },
+    {
+      "term": "CNVD",
+      "plain": "China National Vulnerability Database，国家信息安全漏洞库，中国国家级网络安全漏洞信息库",
+      "category": "acronym",
+      "source": ", Web安全加速解决方案.pdf",
+      "variants": [
+        "国家信息安全漏洞共享平台",
+        "国家信息安全漏洞库"
+      ]
+    },
+    {
+      "term": "威胁情报",
+      "plain": "关于安全威胁的信息集合，包括攻击者、攻击工具、攻击手法等情报数据，用于指导安全防护决策。",
+      "category": "concept",
+      "source": ", 安全加速SDK技术方案 v2.1 20210128.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云零信任Access2.0.pdf 1",
+      "variants": [
+        "威胁情报库",
+        "威胁数据",
+        "threat_intelligence",
+        "权威威胁情报"
+      ]
+    },
+    {
+      "term": "BGP代播",
+      "plain": "通过BGP路由协议将流量牵引到清洗中心进行DDoS流量清洗后再回注到源站的技术",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "bgp路由代播"
+      ]
+    },
+    {
+      "term": "ATD智能引擎",
+      "plain": "高级威胁检测引擎，结合行为和数据分析识别恶意流量的智能分析系统",
+      "category": "product",
+      "source": ", Web安全加速操作手册.pdf 2",
+      "variants": [
+        "高级威胁检测引擎"
+      ]
+    },
+    {
+      "term": "内容防篡改",
+      "plain": "保护网站内容不被非法修改的安全机制，YUNDUN提供网站快照功能在源站异常时保障服务在线",
+      "category": "concept",
+      "source": ", Web安全加速操作手册.pdf 1",
+      "variants": [
+        "网站快照"
+      ]
+    },
+    {
+      "term": "人机识别",
+      "plain": "区分人类用户和自动化程序的验证机制，作为精准访问控制的一种处置动作",
+      "category": "concept",
+      "source": ", Web安全加速操作手册.pdf 3",
+      "variants": [
+        "验证码",
+        "行为式验证码"
+      ]
+    },
+    {
+      "term": "精准访问控制",
+      "plain": "基于自定义规则的访问控制策略，支持命中观察、人机识别、阻断、封禁、放行、蜜网牵引等多种处置方式",
+      "category": "concept",
+      "source": ", SDK接入流程v2.3.pdf, Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 1, Web安全加速操作手册.pdf 2, Web安全加速操作手册.pdf 3, 08-云盾Web安全加速.pptx, 08-云盾Web安全加速.pptx, Web安全加速操作手册.pdf [part 2]",
+      "variants": [
+        "精准访问控制引擎"
+      ]
+    },
+    {
+      "term": "全网联动",
+      "plain": "安全攻击特征检测到后全网节点实时同步生效的分布式防护机制",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "智能边缘安全平台",
+      "plain": "YUNDUN融合AI技术的边缘侧安全服务平台，在网络边缘提供实时安全决策能力",
+      "category": "product",
+      "source": "08-云盾Web安全加速.pptx",
+      "variants": []
+    },
+    {
+      "term": "语义语法分析引擎",
+      "plain": "基于语义理解分析HTTP请求内容的安全检测引擎，能够识别变形攻击和混淆攻击载荷",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "语义引擎"
+      ]
+    },
+    {
+      "term": "内容安全",
+      "plain": "对Web内容进行敏感信息过滤和替换的安全功能，支持反动言论、淫秽内容过滤和自定义敏感词库",
+      "category": "concept",
+      "source": "08-云盾Web安全加速.pptx",
+      "variants": [
+        "敏感信息过滤"
+      ]
+    },
+    {
+      "term": "替身安全",
+      "plain": "YUNDUN的安全替身防护机制，源服务器对攻击者不可见，由边缘安全平台代为接收和处理流量",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "SHCERT",
+      "plain": "国家应急响应中心上海分中心，YUNDUN作为其技术支撑单位参与网络安全通报预警工作",
+      "category": "acronym",
+      "source": "",
+      "variants": [
+        "国家应急响应中心shcert"
+      ]
+    },
+    {
+      "term": "CNNVD",
+      "plain": "中国国家漏洞数据库，国家级信息安全漏洞管理平台",
+      "category": "acronym",
+      "source": ", Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "中国国家漏洞数据库"
+      ]
+    },
     {
       "term": "四层业务",
       "plain": "基于传输层（TCP/UDP）通过IP+端口形式访问的网络服务，常见于App内部API调用或软件内部直接发起的网络请求，不经过浏览器",
       "category": "concept",
       "source": "4层业务接入操作手册.docx",
       "variants": [
-        "Layer 4业务",
-        "L4业务"
+        "layer_4业务",
+        "l4业务"
       ]
     },
     {
@@ -86,15 +361,16 @@
       "category": "concept",
       "source": "4层业务接入操作手册.docx",
       "variants": [
-        "Layer 7业务",
-        "L7业务"
+        "layer_7业务",
+        "l7业务"
       ]
     },
     {
       "term": "七层转发",
       "plain": "应用层HTTP/HTTPS流量转发方式，Web安全加速产品默认使用此方式接入业务，通过域名进行路由和防护",
       "category": "jargon",
-      "source": "4层业务接入操作手册.docx, SDK接入流程v2.3.pdf"
+      "source": "4层业务接入操作手册.docx, SDK接入流程v2.3.pdf",
+      "variants": []
     },
     {
       "term": "四层转发",
@@ -102,15 +378,16 @@
       "category": "jargon",
       "source": "4层业务接入操作手册.docx, SDK接入流程v2.3.pdf",
       "variants": [
-        "Layer 4转发",
-        "L4转发"
+        "layer_4转发",
+        "l4转发"
       ]
     },
     {
       "term": "TCP安全加速",
       "plain": "云盾YUNDUN提供的四层TCP流量安全防护与加速产品，为IP+端口形式的业务提供DDoS防护和链路加速",
       "category": "product",
-      "source": "4层业务接入操作手册.docx"
+      "source": "4层业务接入操作手册.docx",
+      "variants": []
     },
     {
       "term": "TCP套餐",
@@ -118,7 +395,7 @@
       "category": "product",
       "source": "4层业务接入操作手册.docx",
       "variants": [
-        "TCP包"
+        "tcp包"
       ]
     },
     {
@@ -144,7 +421,8 @@
       "term": "转发规则",
       "plain": "定义四层流量如何从防护节点转发到源站IP和端口的配置规则，每个TCP套餐默认支持50条规则",
       "category": "jargon",
-      "source": "4层业务接入操作手册.docx, SDK接入流程v2.3.pdf"
+      "source": "4层业务接入操作手册.docx, SDK接入流程v2.3.pdf",
+      "variants": []
     },
     {
       "term": "节点",
@@ -159,7 +437,8 @@
       "term": "源端口",
       "plain": "源站服务器上实际运行业务服务的端口号，转发规则中将流量导向的目标端口，用于验证节点到源站的连通性",
       "category": "jargon",
-      "source": "4层业务接入操作手册.docx"
+      "source": "4层业务接入操作手册.docx",
+      "variants": []
     },
     {
       "term": "监听代码",
@@ -167,23 +446,25 @@
       "category": "jargon",
       "source": "4层业务接入操作手册.docx",
       "variants": [
-        "CNAME监听代码"
+        "cname监听代码"
       ]
     },
     {
       "term": "CCRC",
-      "plain": "中国网络安全审查认证和市场监管大数据中心，负责信息安全产品和服务认证的权威机构",
+      "plain": "中国网络安全审查认证和市场监管认证中心（China Cybersecurity Review and Certification），负责信息安全服务资质认证的国家级机构",
       "category": "acronym",
-      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
+      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
       "variants": [
-        "中国网络安全审查认证和市场监管大数据中心"
+        "中国网络安全审查认证和市场监管大数据中心",
+        "中国网络安全审查认证和市场监管认证中心"
       ]
     },
     {
       "term": "信息安全服务资质认证",
       "plain": "对信息安全服务提供者的技术能力、管理水平、服务规范进行评定和分级的认证体系",
       "category": "concept",
-      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "variants": []
     },
     {
       "term": "信息系统安全运维",
@@ -196,121 +477,229 @@
     },
     {
       "term": "ISV",
-      "plain": "Information Security Service 的缩写，即信息安全服务",
+      "plain": "Information Security Vendor（信息安全服务提供商），CCRC证书编号中表示信息安全服务厂商的代码",
       "category": "acronym",
-      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": [
+        "information_security_vendor"
+      ]
     },
     {
       "term": "三级服务资质",
-      "plain": "信息安全服务资质分级中的第三级，代表具备基本的信息安全服务能力",
+      "plain": "CCRC信息安全服务资质中的最低等级（三级），代表企业具备基本的信息安全服务能力，适用于初创或中小型安全服务商",
       "category": "concept",
-      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": [
+        "三级资质",
+        "三级服务能力"
+      ]
     },
     {
       "term": "信息安全服务规范",
-      "plain": "规定信息安全服务应满足的技术能力、服务流程和管理要求的标准文件（CCRC-ISV-C01: 2025）",
+      "plain": "CCRC制定的信息安全服务资质认证技术标准文件，规定了对信息安全服务提供商的各项技术要求和管理要求",
       "category": "concept",
-      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf, 白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "variants": []
     },
     {
       "term": "信息安全服务资质认证实施规则",
-      "plain": "规定信息安全服务资质认证的申请、审核、颁证和监督等环节的详细规则（CCRC-ISV-R01: 2025）",
+      "plain": "规定信息安全服务资质认证的申请、审核、颁证和监督等环节的详细规则",
       "category": "concept",
-      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": []
     },
     {
       "term": "安全运维服务",
       "plain": "为客户提供信息系统的安全运营、漏洞管理、事件监控和应急响应的专业服务",
       "category": "jargon",
-      "source": "CCRC信息安全安全运维服务资质-三级.pdf"
+      "source": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "variants": []
     },
     {
-      "term": "信息安全风险评估",
-      "plain": "对信息系统的资产、威胁、脆弱性及其风险进行识别、分析和评价的系统过程",
+      "term": "CCRC-ISV-C01: 2025",
+      "plain": "信息安全服务规范标准编号，CCRC发布的信息安全服务资质认证的技术规范文件，2025年版",
+      "category": "acronym",
+      "source": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "variants": []
+    },
+    {
+      "term": "CCRC-ISV-R01: 2025",
+      "plain": "信息安全服务资质认证实施规则标准编号，CCRC发布的认证流程和实施规则文件，2025年版",
+      "category": "acronym",
+      "source": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "variants": []
+    },
+    {
+      "term": "信息安全应急处理服务",
+      "plain": "面向客户的信息安全事件应急响应与处置服务，包括安全事件监测、分析、抑制、根除和恢复等全流程服务能力",
       "category": "concept",
-      "source": "CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "variants": [
+        "信息安全应急响应服务",
+        "应急处理服务"
+      ]
+    },
+    {
+      "term": "信息安全服务资质",
+      "plain": "CCRC依据国家标准对信息安全服务提供商的能力进行评定后颁发的资格认证，分为不同级别和方向",
+      "category": "concept",
+      "source": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "variants": [
+        "信息安全服务资质认证",
+        "信息安全管理体系认证"
+      ]
+    },
+    {
+      "term": "统一社会信用代码",
+      "plain": "中国境内法人和其他组织的唯一身份标识代码，相当于企业的'身份证号'，由18位数字和字母组成",
+      "category": "concept",
+      "source": "CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": [
+        "统一信用代码",
+        "uscc"
+      ]
+    },
+    {
+      "term": "信息安全应急处理",
+      "plain": "信息安全事件发生时的紧急响应和处理过程，包括事件检测、分析、遏制、消除和恢复等环节",
+      "category": "concept",
+      "source": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "variants": [
+        "安全应急响应",
+        "应急处理"
+      ]
+    },
+    {
+      "term": "首次颁证日期",
+      "plain": "认证证书首次颁发的日期，用于追溯认证历史，后续续证或升级时以此日期为基准计算连续认证年限",
+      "category": "jargon",
+      "source": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "variants": []
+    },
+    {
+      "term": "定期监督",
+      "plain": "CCRC在证书有效期内对获证企业进行的定期审核和检查，以确保其持续符合认证要求，未通过监督可能导致证书暂停或撤销",
+      "category": "jargon",
+      "source": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "variants": [
+        "监督审核",
+        "年审"
+      ]
+    },
+    {
+      "term": "信息安全服务资质认证证书",
+      "plain": "证明信息安全服务提供者具备相应服务能力的法定证明文件",
+      "category": "concept",
+      "source": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": []
     },
     {
       "term": "信息安全风险评估服务资质",
-      "plain": "针对信息安全风险评估服务提供者的专业能力进行认证的资质等级评定",
+      "plain": "对信息安全风险评估服务提供者的技术能力、服务流程和管理水平进行评定和分级的资质认证体系",
       "category": "concept",
-      "source": "CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": []
     },
     {
-      "term": "上海云盾信息技术有限公司",
-      "plain": "持有CCRC信息安全风险评估服务资质三级证书的信息技术服务企业",
+      "term": "信息安全风险评估",
+      "plain": "对信息系统的机密性、完整性和可用性等安全属性所面临的威胁、脆弱性及风险进行系统化识别、分析和评价的全过程",
       "category": "jargon",
-      "source": "CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": []
+    },
+    {
+      "term": "风险评估",
+      "plain": "运用系统化的方法，识别和分析信息资产所面临的威胁、存在的脆弱性以及可能造成的影响，确定风险等级并给出处理建议的专业活动",
+      "category": "jargon",
+      "source": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": []
     },
     {
       "term": "信息安全风险评估服务",
-      "plain": "通过识别资产、威胁和脆弱性，评估信息系统安全风险并提供处置建议的专业服务",
+      "plain": "依据相关标准和规范，运用风险评估方法和工具，为客户信息系统提供资产识别、威胁分析、脆弱性检测和风险评价的专业服务",
       "category": "jargon",
-      "source": "CCRC信息安全风险评估服务资质-三级.pdf"
+      "source": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "variants": []
     },
     {
       "term": "SDK",
+      "plain": "变体: SDK接入, SDK套餐, SDK版本",
       "category": "acronym",
       "source": "SDK接入流程v2.3.pdf",
       "variants": [
-        "SDK接入",
-        "SDK套餐",
-        "SDK版本"
+        "sdk接入",
+        "sdk套餐",
+        "sdk版本"
       ]
     },
     {
       "term": "AccessKey",
+      "plain": "变体: accesskey",
       "category": "acronym",
-      "source": "SDK接入流程v2.3.pdf, 安全加速SDK技术方案 v2.1 20210128.pdf",
-      "variants": [
-        "accesskey"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "UUID",
+      "plain": "",
       "category": "acronym",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "端口转发",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "域名+端口转发",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "负载均衡模式",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "轮询",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf, Web安全加速操作手册.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "IP哈希",
+      "plain": "变体: IP哈希",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf, Web安全加速操作手册.pdf 1",
-      "variants": [
-        "IP哈希"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "回源",
+      "plain": "边缘节点在未命中缓存时向源站服务器请求数据的机制，是CDN架构中的核心数据获取方式",
       "category": "jargon",
-      "source": "SDK接入流程v2.3.pdf, Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1",
+      "source": "SDK接入流程v2.3.pdf, Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1, Web安全加速操作手册.pdf 3, Web安全加速解决方案.pdf",
       "variants": [
         "回源请求",
+        "回源优化",
+        "源站回源",
         "回源配置",
-        "回源设置"
+        "回源设置",
+        "回源流量",
+        "origin_pull",
+        "back-to-origin"
       ]
     },
     {
       "term": "源服务器",
+      "plain": "变体: 源配置, 源类型",
       "category": "concept",
       "source": "SDK接入流程v2.3.pdf",
       "variants": [
@@ -320,105 +709,127 @@
     },
     {
       "term": "安全加速SDK",
+      "plain": "变体: AntiDDoS-SDK, 安全SDK",
       "category": "product",
-      "source": "SDK接入流程v2.3.pdf, 安全加速SDK技术方案 v2.1 20210128.pdf",
+      "source": "SDK接入流程v2.3.pdf, SDK接入流程v2.3.pdf, 安全加速SDK技术方案 v2.1 20210128.pdf, 安全加速SDK产品介绍v20210326.pptx, 安全加速SDK产品介绍v20210326.pptx, 安全加速SDK技术方案 v2.1 20210128.pdf, 安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
-        "AntiDDoS-SDK",
-        "安全SDK"
+        "antiddos-sdk",
+        "安全sdk"
       ]
     },
     {
       "term": "init接口",
+      "plain": "变体: init()",
       "category": "concept",
       "source": "SDK接入流程v2.3.pdf",
       "variants": [
-        "init()"
+        "init"
       ]
     },
     {
       "term": "getServerIPAndPort接口",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "本地代理",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "X-Forwarded-For",
+      "plain": "",
       "category": "acronym",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "心跳机制",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "TCP转发",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "证书校验",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "代码混淆",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "高防节点",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "灰度测试",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
-    },
-    {
-      "term": "精准访问控制",
-      "category": "product",
-      "source": "SDK接入流程v2.3.pdf, Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 1",
-      "variants": [
-        "精准访问控制模块"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "WebSocket",
+      "plain": "",
       "category": "acronym",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "Web安全加速操作手册.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "安全代理",
+      "plain": "变体: 安全代理IP, 安全代理端口",
       "category": "concept",
       "source": "SDK接入流程v2.3.pdf",
       "variants": [
-        "安全代理IP",
+        "安全代理ip",
         "安全代理端口"
       ]
     },
     {
       "term": "模拟器",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "framework",
+      "plain": "",
       "category": "acronym",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "Wireshark",
+      "plain": "",
       "category": "product",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "armeabi",
+      "plain": "变体: armeabi-v7a",
       "category": "acronym",
       "source": "SDK接入流程v2.3.pdf",
       "variants": [
@@ -427,39 +838,28 @@
     },
     {
       "term": "libz",
+      "plain": "",
       "category": "acronym",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "回源端口",
+      "plain": "",
       "category": "concept",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "SSL加密",
+      "plain": "",
       "category": "acronym",
-      "source": "SDK接入流程v2.3.pdf"
+      "source": "",
+      "variants": []
     },
     {
-      "term": "Web安全加速",
-      "category": "product",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 1",
-      "variants": [
-        "Web安全加速产品",
-        "Web安全加速",
-        "云安全加速"
-      ]
-    },
-    {
-      "term": "云WAF",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "云WAF防护集群"
-      ]
-    },
-    {
-      "term": "自动机算法驱动引擎",
+      "term": "自动机算法",
+      "plain": "变体: 自动机算法核心驱动引擎",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
@@ -467,62 +867,111 @@
       ]
     },
     {
-      "term": "1+3防护体系",
+      "term": "1+3核心防护体系",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "1+3核心防护体系"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "规则检测引擎",
+      "plain": "变体: 规则引擎",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
       "variants": [
         "规则引擎"
       ]
     },
     {
       "term": "语义检测引擎",
+      "plain": "变体: 语义分析引擎",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
       "variants": [
         "语义分析引擎"
       ]
     },
     {
       "term": "机器学习模型检测引擎",
+      "plain": "变体: 机器学习引擎",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
       "variants": [
-        "机器学习引擎",
-        "AI模型检测引擎"
+        "机器学习引擎"
       ]
     },
     {
-      "term": "SQL注入",
-      "plain": "通过向Web应用程序输入恶意SQL语句来操纵后端数据库的安全漏洞，可导致数据泄露、权限提升等严重后果。",
+      "term": "智能解码引擎",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, demo用例漏扫报告模板.pdf 2, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "有限状态机",
+      "plain": "变体: FSM",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
-        "SQL注入攻击",
-        "SQL注入点",
-        "SQL Injection",
-        "SQLi",
-        "SQL注入漏洞",
-        "注入漏洞"
+        "fsm"
       ]
+    },
+    {
+      "term": "多模式匹配",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "感兴趣项",
+      "plain": "",
+      "category": "jargon",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "事项表",
+      "plain": "",
+      "category": "jargon",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "风险决策模块",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "风险处置模块",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
     },
     {
       "term": "XSS注入",
-      "category": "acronym",
+      "plain": "变体: 跨站脚本攻击",
+      "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
-        "XSS攻击"
+        "跨站脚本攻击"
+      ]
+    },
+    {
+      "term": "命令执行",
+      "plain": "变体: 命令执行攻击",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "命令执行攻击"
       ]
     },
     {
       "term": "Fuzzing技术",
+      "plain": "变体: 模糊测试",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
@@ -530,631 +979,1739 @@
       ]
     },
     {
-      "term": "智能解码引擎",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
-    },
-    {
-      "term": "Webshell",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "Webshell识别",
-        "Webshell检测"
-      ]
-    },
-    {
-      "term": "LightGBM",
+      "term": "WAF",
+      "plain": "Web Application Firewall，基于语义分析、规则和机器学习三大引擎，检测和处置针对Web系统脆弱性的入侵行为的应用层安全防护技术",
       "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
-    },
-    {
-      "term": "Web蜜罐",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 3, Web安全加速解决方案.pdf, demo用例漏扫报告模板.pdf 2, 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 安全加速SDK技术方案 v2.1 20210128.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf, 白山互联网暴露面检测服务.pdf",
       "variants": [
-        "WEB蜜罐系统",
-        "蜜罐系统",
-        "蜜网系统"
-      ]
-    },
-    {
-      "term": "指定目录诱导",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "目录诱导模式"
-      ]
-    },
-    {
-      "term": "威胁设备诱导",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
-    },
-    {
-      "term": "网页快照",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "替身镜像服务"
-      ]
-    },
-    {
-      "term": "内容替换",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
-    },
-    {
-      "term": "主被动数据抓取技术",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "主被动数据抓取"
-      ]
-    },
-    {
-      "term": "CC攻击",
-      "plain": "Challenge Collapsar攻击，通过大量请求耗尽服务器资源导致拒绝服务的攻击方式",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2, demo用例漏扫报告模板.pdf 2, 安全加速SDK技术方案 v2.1 20210128.pdf",
-      "variants": [
-        "CC攻击防护",
-        "Challenge Collapsar",
-        "DDoS攻击",
-        "CC攻击"
-      ]
-    },
-    {
-      "term": "Bot行为管理",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "Bot管理"
+        "Web应用防火墙",
+        "云waf",
+        "网页应用防火墙",
+        "web_application_firewall"
       ]
     },
     {
       "term": "ADS",
+      "plain": "Anti-DDoS System，云盾的DDoS攻击检测防御系统，包含引流模块、黑洞模块、检测防御模块和大数据分析模块。",
       "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速解决方案.pdf, Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
       "variants": [
-        "YUNDUN ADS",
-        "攻击检测防御系统"
+        "抗ddos系统",
+        "anti-ddos_system",
+        "攻击检测系统"
       ]
     },
     {
-      "term": "ACK Flood攻击",
+      "term": "ACK Flood",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "ACK Flood"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "TCP反射攻击",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "反射攻击"
-      ]
+      "source": "",
+      "variants": []
     },
     {
-      "term": "客户源站自学习神经元算法",
+      "term": "神经元算法",
+      "plain": "变体: 客户源站自学习神经元算法",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
-        "自学习神经元算法"
+        "客户源站自学习神经元算法"
       ]
     },
     {
       "term": "乐高松耦合分布式架构",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "横向扩展",
+      "plain": "变体: 水平扩展",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
-        "松耦合架构"
+        "水平扩展"
+      ]
+    },
+    {
+      "term": "灾备冗余",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "Web蜜罐",
+      "plain": "变体: WEB蜜罐系统, 蜜罐",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "web蜜罐系统",
+        "蜜罐"
+      ]
+    },
+    {
+      "term": "指定目录诱导",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "威胁设备诱导",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "内容安全模块",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "网页快照",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "内容替换",
+      "plain": "检测和替换网页中敏感信息的安全功能，支持默认词库和定制专属词库",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 2, Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "替身镜像服务",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "主被动数据抓取",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "无头浏览器",
+      "plain": "变体: Headless Browser",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "headless_browser"
+      ]
+    },
+    {
+      "term": "防盗链",
+      "plain": "",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "区域屏蔽",
+      "plain": "根据业务需求允许或禁止特定地理区域用户访问的安全策略，支持国家、省市等维度",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 2, Web安全加速解决方案.pdf, Web安全加速操作手册.pdf [part 2]",
+      "variants": [
+        "geo-blocking",
+        "地理封锁"
+      ]
+    },
+    {
+      "term": "源站保护",
+      "plain": "",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "防CC攻击",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "访客鉴权",
+      "plain": "对访问请求进行身份验证和授权检查的安全机制，支持定制时间戳防盗链和域名路径维度的鉴权开关",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 2, Web安全加速解决方案.pdf, Web安全加速操作手册.pdf [part 2]",
+      "variants": [
+        "访问鉴权"
+      ]
+    },
+    {
+      "term": "Bot行为管理",
+      "plain": "基于大数据机器学习和私有威胁情报库，区分正常Bot和恶意Bot流量并进行针对性管理的安全技术",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速操作手册.pdf 2, Web安全加速解决方案.pdf",
+      "variants": [
+        "机器人行为管理",
+        "爬虫管理",
+        "bot_management"
       ]
     },
     {
       "term": "威胁情报库",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "YUNDUN威胁情报库"
-      ]
-    },
-    {
-      "term": "0day漏洞",
-      "category": "jargon",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
-      "variants": [
-        "零日漏洞",
-        "新型漏洞",
-        "0Day",
-        "0day"
-      ]
-    },
-    {
-      "term": "CNNVD",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
-    },
-    {
-      "term": "CVE",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
-    },
-    {
-      "term": "OWASP",
-      "plain": "Open Web Application Security Project，开放式Web应用程序安全项目，提供Web应用安全测试指南和Top 10漏洞清单等标准参考。",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, demo用例漏扫报告模板.pdf 2, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务技术白皮书.pdf 2",
-      "variants": [
-        "OWASP Top 10",
-        "OWASP Testing Guide",
-        "Open Web Application Security Project"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "安全策略管理系统",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
-      "variants": [
-        "安全策略管理系统"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "全网实时下发",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1"
+      "source": "",
+      "variants": []
     },
     {
-      "term": "有偿漏洞收集",
+      "term": "应急响应",
+      "plain": "系统遭到黑客攻击时的紧急处理服务，安全专家帮助阻止攻击扩散、抑制影响并恢复系统",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf, 白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "应急响应服务",
+        "incident_response",
+        "安全应急响应"
+      ]
+    },
+    {
+      "term": "LightGBM",
+      "plain": "变体: 轻量梯度提升机",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "轻量梯度提升机"
+      ]
+    },
+    {
+      "term": "词袋文件",
+      "plain": "变体: Bag of Words",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
-        "漏洞奖励计划"
+        "bag_of_words"
       ]
     },
     {
-      "term": "引流模块",
+      "term": "向量化",
+      "plain": "变体: 向量化矩阵转换",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "黑洞模块",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "BGP",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
-        "Border Gateway Protocol"
-      ]
-    },
-    {
-      "term": "OSPF",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "Open Shortest Path First"
-      ]
-    },
-    {
-      "term": "GEOIP过滤",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "IP信誉库",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "IP信誉库过滤"
-      ]
-    },
-    {
-      "term": "大数据分析模块",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "SYN Flood",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "SYN洪水攻击"
-      ]
-    },
-    {
-      "term": "SYN Cookie",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "syn cookie认证"
-      ]
-    },
-    {
-      "term": "重传认证",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "僵尸网络",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, 安全加速SDK技术方案 v2.1 20210128.pdf",
-      "variants": [
-        "肉鸡"
+        "向量化矩阵转换"
       ]
     },
     {
       "term": "IP画像",
+      "plain": "基于源IP的多种维度信息进行关联分析形成的IP特征描述，包括威胁等级评估，用于区分攻击IP和正常访客。",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
     },
     {
-      "term": "CNAME",
+      "term": "纵深防御",
+      "plain": "在网络的多个层次部署安全防御措施，形成多层次、立体化的安全防护体系",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速解决方案.pdf",
+      "variants": [
+        "深度防御",
+        "defense_in_depth"
+      ]
+    },
+    {
+      "term": "源站",
+      "plain": "Origin Server，业务系统部署的原始服务器，CDN和安全加速服务的最终数据来源。",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1, Web安全加速解决方案.pdf",
+      "variants": [
+        "源服务器",
+        "源站服务器",
+        "源站ip",
+        "源站地址",
+        "源站配置",
+        "origin_server"
+      ]
+    },
+    {
+      "term": "防护节点",
+      "plain": "变体: 边缘防护节点",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "边缘防护节点"
+      ]
+    },
+    {
+      "term": "配置集群",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "长连接",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "爬虫",
+      "plain": "变体: 网络爬虫, Web Crawler",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "网络爬虫",
+        "web_crawler"
+      ]
+    },
+    {
+      "term": "正则表达式",
+      "plain": "变体: Regex",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "regex"
+      ]
+    },
+    {
+      "term": "指纹特征",
+      "plain": "",
+      "category": "jargon",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "语法树",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "payload",
+      "plain": "变体: 攻击载荷",
+      "category": "jargon",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
+      "variants": [
+        "攻击载荷"
+      ]
+    },
+    {
+      "term": "大数据分析",
+      "plain": "对海量安全日志和事件进行大数据分析以发现潜在威胁",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1, 安全加速SDK技术方案 v2.1 20210128.pdf, 白山云零信任Access2.0.pdf 2",
+      "variants": [
+        "大数据平台"
+      ]
+    },
+    {
+      "term": "OSI",
+      "plain": "变体: 开放系统互连模型",
       "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 1",
       "variants": [
-        "Canonical Name"
+        "开放系统互连模型"
       ]
     },
     {
-      "term": "NS接入",
+      "term": "引流模块",
+      "plain": "ADS的组件之一，通过BGP/OSPF等路由协议通告被防护IP的32位路由信息，将攻击流量牵引至ADS进行清洗。",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "variants": []
+    },
+    {
+      "term": "黑洞模块",
+      "plain": "ADS的组件之一，当攻击流量达到ADS入向带宽极限时，通过路由通告通知上层交换机将目标IP黑洞掉，实现舍小保大。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "variants": []
+    },
+    {
+      "term": "检测防御模块",
+      "plain": "ADS的核心组件，可检测和防御多种DDoS攻击类型，包括SYN Flood、ICMP Flood、UDP分片、DNS反射放大等。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "variants": []
+    },
+    {
+      "term": "大数据分析模块",
+      "plain": "ADS的组件之一，通过多维度信息关联分析形成IP画像和IP信誉库，精准识别和过滤高危IP的攻击流量。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "variants": []
+    },
+    {
+      "term": "BGP",
+      "plain": "Border Gateway Protocol，边界网关协议，互联网核心路由协议，ADS用于向交换机通告路由信息牵引流量。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速解决方案.pdf",
       "variants": [
-        "NS方式接入"
+        "border_gateway_protocol"
       ]
     },
     {
-      "term": "CNAME接入",
+      "term": "OSPF",
+      "plain": "Open Shortest Path First，开放式最短路径优先协议，一种内部网关路由协议，ADS用于与交换机建立邻居关系进行流量牵引。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "open_shortest_path_first"
+      ]
+    },
+    {
+      "term": "SYN Flood",
+      "plain": "一种DDoS攻击方式，攻击者发送大量TCP SYN请求报文消耗服务器连接资源，导致正常用户无法建立连接。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "SYN Cookie",
+      "plain": "一种SYN Flood防御技术，服务器不立即分配连接资源，而是通过加密Cookie验证TCP握手的源IP真实性。",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
       "variants": [
-        "CNAME方式接入"
+        "syn_cookie认证"
+      ]
+    },
+    {
+      "term": "重传认证",
+      "plain": "利用TCP重传特性过滤DDoS攻击报文的防御技术，大部分SYN Flood攻击不具备重传特性，可过滤掉大部分攻击报文。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "IP信誉库",
+      "plain": "基于大数据分析形成的IP地址威胁等级数据库，通过多维度关联分析标记IP的安全风险等级，用于精准过滤攻击流量。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "ip信誉数据库"
+      ]
+    },
+    {
+      "term": "僵尸网络",
+      "plain": "Botnet，被黑客远程控制的大量计算机组成的网络，常用于发起大规模DDoS攻击，单个IP的流量特征可能接近正常用户。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, 安全加速SDK技术方案 v2.1 20210128.pdf",
+      "variants": [
+        "botnet",
+        "肉鸡"
+      ]
+    },
+    {
+      "term": "GEOIP过滤",
+      "plain": "基于IP地址地理位置信息进行访问控制或流量过滤的技术，用于识别和阻断来自特定区域的攻击流量。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "ICMP Flood",
+      "plain": "ICMP洪水攻击，通过向目标发送大量ICMP（如Ping）报文耗尽目标网络带宽和处理资源的DDoS攻击方式。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "连接耗尽",
+      "plain": "一种DDoS攻击方式，通过消耗服务器连接表等有限资源，使服务器无法处理新的合法连接请求。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "DNS反射放大",
+      "plain": "DNS Reflection Amplification，攻击者伪造源IP向开放DNS服务器发送查询请求，DNS服务器将大量响应数据发送至目标IP的DDoS攻击方式。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "dns反射放大攻击"
+      ]
+    },
+    {
+      "term": "TCP反射",
+      "plain": "利用TCP协议特性进行反射放大的DDoS攻击方式，攻击者伪造源IP发送TCP请求，服务器响应发往目标IP。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "虚假源IP",
+      "plain": "Spoofed IP，攻击者伪造的数据包源IP地址，用于隐藏攻击源身份或实现反射放大攻击。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "源ip伪造",
+        "ip_spoofing"
+      ]
+    },
+    {
+      "term": "黑白名单过滤",
+      "plain": "通过预先配置的白名单（允许）和黑名单（阻止）IP地址列表对网络流量进行访问控制的安全手段。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "报文合法性检查",
+      "plain": "对网络数据包的协议头、校验和等字段进行合法性验证的安全检测技术，用于识别和过滤畸形攻击报文。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "防御阈值",
+      "plain": "安全系统中预设的流量或连接数触发阈值，超过阈值将触发相应的防御动作，如将源IP加入黑名单。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "边缘节点",
+      "plain": "CDN网络中部署在用户侧附近的服务器节点，用于缓存静态内容并就近响应终端用户请求，降低访问延迟。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速解决方案.pdf, 白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "edge_node",
+        "cdn节点",
+        "边缘计算节点",
+        "pop节点",
+        "point_of_presence",
+        "全球边缘节点"
       ]
     },
     {
       "term": "智能调度系统",
+      "plain": "YUNDUN的DNS调度系统，根据访客分布、节点质量、源站线路、攻击数据等综合信息，为请求分配最优边缘节点。",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, 安全加速SDK技术方案 v2.1 20210128.pdf",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, 安全加速SDK技术方案 v2.1 20210128.pdf, Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
       "variants": [
         "智能调度模块"
       ]
     },
     {
+      "term": "动态加速",
+      "plain": "通过链路优化技术、动态路由选路和内容压缩等手段加速API接口和动态内容的传输，解决跨地域跨运营商传输问题。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "动态回源加速"
+      ]
+    },
+    {
       "term": "动态智能路由",
+      "plain": "实时探测不同回源路径的质量，比较各节点传输效率和回源效率，综合判定最优回源路径的路由技术。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "TCP防拥塞",
+      "plain": "TCP拥塞控制优化技术，通过算法防止网络拥塞导致的性能下降和丢包，保证数据传输的稳定性和效率。",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
       "variants": [
-        "动态智能路由系统"
+        "tcp拥塞控制"
       ]
     },
     {
-      "term": "边缘节点",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, 白山云零信任Access2.0.pdf 1",
-      "variants": [
-        "边缘服务节点",
-        "PoP节点",
-        "Point of Presence"
-      ]
-    },
-    {
-      "term": "YUNDUN",
-      "plain": "云盾，上海云盾信息技术有限公司旗下的Web安全防护品牌，提供Web漏洞扫描、DDoS防御、WAF等安全服务",
-      "category": "product",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1, demo用例漏扫报告模板.pdf 1, demo用例漏扫报告模板.pdf 2, 白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "上海云盾",
-        "云盾",
-        "YUNDUN DNS",
-        "YUNDUN Web漏洞扫描",
-        "白山YUNDUN"
-      ]
-    },
-    {
-      "term": "CDN",
-      "plain": "内容分发网络，使用户通过最近的节点访问网站内容以提升响应速度，同时可隐藏服务器真实IP规避DDOS攻击。",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试报告模板（demo）.pdf, 白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "Content Delivery Network",
-        "内容分发网络"
-      ]
-    },
-    {
-      "term": "HTTP2",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "HTTP/2",
-        "h2"
-      ]
-    },
-    {
-      "term": "WebP",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "HTTPS安全加速",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "SaaS",
-      "category": "acronym",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "Software as a Service"
-      ]
-    },
-    {
-      "term": "DNS安全加速",
-      "category": "product",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1",
-      "variants": [
-        "DNS安全加速服务"
-      ]
-    },
-    {
-      "term": "递归DNS",
+      "term": "秒刷技术",
+      "plain": "CDN缓存内容的全网秒级快速刷新技术，支持在秒级内完成所有边缘节点的内容更新，确保用户获取最新内容。",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
       "variants": [
-        "LDNS"
+        "缓存秒刷"
+      ]
+    },
+    {
+      "term": "缓存策略",
+      "plain": "CDN节点缓存内容的规则配置，支持按后缀名、精准匹配、模糊匹配、目录等多种方式进行缓存，可配置秒级缓存时间。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "cache策略"
+      ]
+    },
+    {
+      "term": "CNAME",
+      "plain": "Canonical Name，DNS的别名记录，将一个域名解析到另一个域名，YUNDUN使用CNAME将用户域名指向其安全加速节点。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1, Web安全加速操作手册.pdf 2",
+      "variants": [
+        "canonical_name",
+        "别名记录"
+      ]
+    },
+    {
+      "term": "NS接入",
+      "plain": "通过将域名的NS服务器地址修改为YUNDUN提供的NS地址，将DNS解析托管给安全服务，可获得额外的DNS安全加速服务。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "variants": [
+        "ns方式接入",
+        "nameserver接入"
+      ]
+    },
+    {
+      "term": "CNAME接入",
+      "plain": "通过添加DNS CNAME解析记录将域名指向YUNDUN服务别名，使业务流量经过安全加速节点的接入方式。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "cname方式接入"
+      ]
+    },
+    {
+      "term": "LDNS",
+      "plain": "Local DNS，递归DNS服务器，终端用户配置的本地DNS服务器，负责递归解析域名查询。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "local_dns",
+        "递归dns"
       ]
     },
     {
       "term": "权威DNS",
+      "plain": "Authoritative DNS，存储域名与IP地址映射关系的权威解析记录，响应递归DNS的域名查询请求。",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "authoritative_dns"
+      ]
     },
     {
-      "term": "TTL",
+      "term": "HTTP2",
+      "plain": "HTTP/2协议，支持多路复用、Header压缩、请求优先级划分和服务器推送等特性，可有效提高网页传输效率。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "http/2",
+        "http2.0"
+      ]
+    },
+    {
+      "term": "多路复用",
+      "plain": "Multiplexing，HTTP/2的核心特性，允许在单个TCP连接上同时并发传输多个请求和响应，消除HTTP/1.x的队头阻塞。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "multiplexing"
+      ]
+    },
+    {
+      "term": "全链路HTTPS",
+      "plain": "从用户端到CDN边缘节点再到源站服务器的全程HTTPS加密通信方案，提供端到端的传输安全保护。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "全链路加密"
+      ]
+    },
+    {
+      "term": "SaaS",
+      "plain": "Software as a Service，软件即服务模式，YUNDUN Web安全加速基于SaaS模式提供零部署、零维护、零修改的安全服务。",
       "category": "acronym",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
       "variants": [
-        "Time To Live"
+        "software_as_a_service",
+        "软件即服务"
       ]
     },
     {
-      "term": "TCP防拥塞",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "秒刷技术",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "DNS反射放大攻击",
+      "term": "零部署零维护零修改",
+      "plain": "YUNDUN Web安全加速的'三个零'服务模式，用户无需部署硬件、无需日常维护、无需修改业务系统即可接入安全服务。",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
       "variants": [
-        "DNS反射放大"
+        "三个零服务"
       ]
     },
     {
-      "term": "Land Flood",
+      "term": "云安全节点",
+      "plain": "YUNDUN部署在云端的安全防护和加速服务节点，兼具CDN加速能力和DDoS/WAF安全防护功能。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "variants": []
+    },
+    {
+      "term": "A记录",
+      "plain": "DNS A记录，将域名指向一个IPv4地址的最基本DNS记录类型。",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "land flood攻击"
-      ]
-    },
-    {
-      "term": "ICMP Flood",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "icmp flood攻击"
-      ]
-    },
-    {
-      "term": "连接耗尽",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "MX记录",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "Mail Exchange记录"
-      ]
+      "variants": []
     },
     {
       "term": "AAAA记录",
+      "plain": "DNS AAAA记录，将域名指向一个IPv6地址的DNS记录类型。",
       "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "ipv6记录"
+      ]
+    },
+    {
+      "term": "MX记录",
+      "plain": "Mail Exchange record，DNS的邮件交换记录，指定处理域名邮件的服务器地址。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "mail_exchange_record",
+        "邮件交换记录"
+      ]
+    },
+    {
+      "term": "TXT记录",
+      "plain": "DNS文本记录，可存储任意文本信息，长度限制255字符，常用于域名所有权验证等场景。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "text_record",
+        "文本记录"
+      ]
+    },
+    {
+      "term": "NS记录",
+      "plain": "Name Server record，DNS名称服务器记录，指定域名由哪个DNS服务器负责解析。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "name_server_record",
+        "名称服务器记录"
+      ]
     },
     {
       "term": "SRV记录",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
+      "plain": "Service record，DNS服务记录，指定特定服务由哪台计算机提供，格式为：服务名.协议.类型。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "service_record",
+        "服务记录"
+      ]
     },
     {
       "term": "泛解析",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "智能解析线路",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
-    },
-    {
-      "term": "URL缓存策略",
+      "plain": "Wildcard DNS resolution，通过通配符(*)实现的DNS泛解析，使所有子域名解析到同一IP地址。",
       "category": "concept",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
       "variants": [
-        "缓存策略"
+        "泛域名解析",
+        "wildcard_dns"
       ]
     },
     {
-      "term": "内容压缩",
-      "category": "concept",
-      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2"
+      "term": "TTL",
+      "plain": "Time To Live，DNS记录的缓存生存时间，取值区间为1-604800秒，决定递归DNS缓存解析结果的时长。",
+      "category": "acronym",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "time_to_live"
+      ]
     },
     {
-      "term": "DNSpod",
+      "term": "私有传输协议",
+      "plain": "YUNDUN自有的优化传输协议，用于保障动态内容加速及关键内容的快速同步，区别于标准TCP/UDP协议。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": [
+        "私有协议"
+      ]
+    },
+    {
+      "term": "专属私有链路",
+      "plain": "YUNDUN为加速服务建立的专用网络链路，用于保障关键内容的快速同步和传输质量。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "DNS安全加速",
+      "plain": "YUNDUN提供的DNS安全服务，通过智能解析和流量调度提升DNS解析的安全性和速度，使用NS接入方式可免费享受。",
+      "category": "product",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2, Web安全加速操作手册.pdf 1, Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "页面加速",
+      "plain": "将静态资源（JS/CSS/图片等）缓存至CDN边缘节点，提供WebP图片优化、HTML压缩等功能，加速页面加载速度。",
+      "category": "concept",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
+    },
+    {
+      "term": "WebP",
+      "plain": "Google开发的现代图片格式，相比JPEG和PNG提供更优的压缩效率和更小的文件体积，用于Web页面图片优化加速。",
       "category": "product",
       "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
-      "variants": [
-        "DNSPod"
-      ]
+      "variants": []
     },
     {
-      "term": "NS模式",
+      "term": "land flood",
+      "plain": "一种DDoS攻击方式，发送源IP地址和目的IP地址相同的伪造TCP SYN报文，导致目标系统处理异常。",
       "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
     },
     {
-      "term": "DDoS",
-      "category": "acronym",
-      "source": "Web安全加速操作手册.pdf 1, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 1, 白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "分布式拒绝服务攻击",
-        "分布式拒绝服务"
-      ]
-    },
-    {
-      "term": "源站",
+      "term": "源IP阈值过滤",
+      "plain": "对单个源IP的报文频率设置阈值，超过阈值的IP进行限速或加入黑名单的DDoS防御技术。",
       "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1",
-      "variants": [
-        "源站地址",
-        "源站配置"
-      ]
-    },
-    {
-      "term": "负载均衡",
-      "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
-    },
-    {
-      "term": "COOKIE粘住",
-      "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
-    },
-    {
-      "term": "取源协议",
-      "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
-    },
-    {
-      "term": "协议跟随",
-      "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
-    },
-    {
-      "term": "监听端口",
-      "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
-    },
-    {
-      "term": "主备线路",
-      "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
-    },
-    {
-      "term": "内容防篡改",
-      "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1",
-      "variants": [
-        "网站快照"
-      ]
-    },
-    {
-      "term": "智能人机识别",
-      "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx 2",
+      "variants": []
     },
     {
       "term": "泛域名",
+      "plain": "通配符域名，以 *.example.com 形式匹配所有子域名，申购泛域名证书需先接入主域名的DNS安全加速",
       "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": ", Web安全加速操作手册.pdf 1, Web安全加速操作手册.pdf 3",
+      "variants": [
+        "泛域名解析",
+        "wildcard_domain",
+        "通配符域名",
+        "泛域名证书"
+      ]
     },
     {
-      "term": "HTTP",
+      "term": "CNAME记录",
+      "plain": "DNS中的别名解析记录，将一个域名指向另一个域名，是CDN接入的核心DNS配置方式",
       "category": "acronym",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": "",
+      "variants": [
+        "CNAME",
+        "别名记录",
+        "别名解析"
+      ]
+    },
+    {
+      "term": "DNS解析记录",
+      "plain": "域名系统中将域名映射到IP地址或其他域名记录集的配置条目",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "dns记录"
+      ]
+    },
+    {
+      "term": "非标端口",
+      "plain": "除HTTP默认80、HTTPS默认443之外的端口号，部分非标端口因安全原因被WAF/CDN服务禁用",
+      "category": "concept",
+      "source": ", Web安全加速解决方案.pdf",
+      "variants": [
+        "非标准端口",
+        "non-standard_ports"
+      ]
+    },
+    {
+      "term": "SSL&TLS",
+      "plain": "网络通信加密协议，用于保护客户端和服务器之间的数据传输安全",
+      "category": "acronym",
+      "source": "",
+      "variants": [
+        "SSL",
+        "tls",
+        "ssl/tls证书"
+      ]
     },
     {
       "term": "HTTPS",
+      "plain": "基于SSL/TLS协议的加密HTTP传输协议，为网站提供身份验证和数据加密保护",
       "category": "acronym",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": ", Web安全加速操作手册.pdf 1, Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "接入方式",
+      "plain": "域名接入安全加速服务的方式，包括CNAME接入、NS接入等不同模式",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "NS模式",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "负载均衡",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "COOKIE粘住",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "取源协议",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "协议跟随",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "监听端口",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "主备线路",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "智能人机识别",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "HTTP",
+      "plain": "",
+      "category": "acronym",
+      "source": "",
+      "variants": []
     },
     {
       "term": "DNS",
+      "plain": "",
       "category": "acronym",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "IPv4/IPv6双栈",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "替身攻防",
+      "plain": "",
       "category": "concept",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "Bot",
+      "plain": "自动化程序/机器人，区分已知合法Bot（如搜索引擎爬虫）、已知恶意Bot和未知Bot，用于流量分析和安全防护",
       "category": "jargon",
-      "source": "Web安全加速操作手册.pdf 1",
+      "source": "Web安全加速操作手册.pdf 1, Web安全加速操作手册.pdf 3",
       "variants": [
-        "爬虫Bot"
+        "爬虫Bot",
+        "机器人",
+        "Bot面板"
       ]
     },
     {
       "term": "Web安全防护解决方案",
+      "plain": "",
       "category": "product",
-      "source": "Web安全加速操作手册.pdf 1"
+      "source": "Web安全加速操作手册.pdf [part 1]",
+      "variants": []
+    },
+    {
+      "term": "显隐性转发",
+      "plain": "",
+      "category": "product",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "回源配置",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "源站设置",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "回源HOST",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "Range回源",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "回源健康检查",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "回源保持长连接",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "高级缓存",
+      "plain": "",
+      "category": "product",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "页面压缩",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "WebP自适应",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "异步加载",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "全链路优化",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "永远在线",
+      "plain": "",
+      "category": "product",
+      "source": "Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "网站快照",
+      "plain": "通过保存网站静态快照实现内容防篡改和源站永久在线的安全机制，支持分区域分时段访问快照",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 2, Web安全加速解决方案.pdf",
+      "variants": [
+        "网页快照"
+      ]
+    },
+    {
+      "term": "浏览器缓存优化",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "OCSP Stapling",
+      "plain": "",
+      "category": "acronym",
+      "source": "Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "自定义HTTP响应头",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "漏洞攻击防护",
+      "plain": "",
+      "category": "product",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "WAF拦截页面定制",
+      "plain": "",
+      "category": "product",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "防CC",
+      "plain": "",
+      "category": "product",
+      "source": "Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "防DDoS",
+      "plain": "",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "DNS安全流量接管",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "移动端跳转",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "HTTP跳转HTTPS",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "批量配置",
+      "plain": "按照分组对组内所有域名同时应用相同配置的功能，提高运维效率",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 2, Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 2]",
+      "variants": []
+    },
+    {
+      "term": "域名节点调度",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "TCP安全加速网络",
+      "plain": "",
+      "category": "product",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "云安全加速",
+      "plain": "云盾安全加速产品的统称，包含Web安全加速、DNS安全加速等子产品",
+      "category": "product",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "分组管理",
+      "plain": "对Web安全加速域名按业务需要归类管理，支持按分组进行批量配置和缓存清理的功能",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "预热刷新",
+      "plain": "缓存预热和缓存清理的统称，包括强制取源拉取更新文件和清理节点缓存",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "清理缓存",
+      "plain": "强制从源站重新拉取最新文件并更新CDN加速节点上的缓存内容，支持整站、指定URL和指定目录三种刷新方式",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": [
+        "缓存刷新",
+        "purge_cache"
+      ]
+    },
+    {
+      "term": "整站刷新",
+      "plain": "对指定域名的全部缓存进行刷新清理，单账号每分钟最多2次，单次最多200条，每天最多2000条",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": [
+        "全站刷新"
+      ]
+    },
+    {
+      "term": "指定URL刷新",
+      "plain": "对指定URL的缓存进行精确刷新清理，单账号每分钟最多2次，单次最多200条，每天最多2000条",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "指定目录刷新",
+      "plain": "对指定目录下的所有缓存进行刷新清理，单账号每分钟最多2次，单次最多200条，每天最多2000条",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "缓存预热",
+      "plain": "提前将需要缓存的资源推送到CDN节点上，提升首次访问时的缓存命中率和请求速度的技术",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": [
+        "预热刷新",
+        "cache_preheat"
+      ]
+    },
+    {
+      "term": "配置模板",
+      "plain": "预定义的Web安全加速配置集合，可绑定到多个业务域名实现配置复用，减少重复操作",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "证书管理",
+      "plain": "管理SSL/TLS证书的功能模块，支持证书申购、上传、下载、关联业务和删除的全生命周期管理",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "Let's Encrypt",
+      "plain": "免费自动化证书颁发机构，YUNDUN支持Let's Encrypt的免费域名型证书，有效期为3个月且到期自动续签",
+      "category": "product",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "域名型证书",
+      "plain": "Domain Validation证书，仅验证域名所有权的SSL证书类型，适用于大部分Web安全场景",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": [
+        "dv证书",
+        "domain_validation"
+      ]
+    },
+    {
+      "term": "证书关联",
+      "plain": "将SSL证书绑定到已接入Web安全加速业务的域名，实现HTTPS加密访问",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "任务列表",
+      "plain": "展示批量配置任务、模板配置任务及缓存预热/清理任务的进度和详情的功能页面",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "统计报表",
+      "plain": "Web安全加速的监控分析功能，涵盖流量带宽、访问分析、请求分布、状态码分析、热点分析、漏洞入侵分析、CC攻击分析和Bot面板等指标",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "命中缓存流量",
+      "plain": "用户请求被CDN节点缓存直接响应的流量，不经过源站，命中率越高表示加速效果越好",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": [
+        "缓存命中流量"
+      ]
+    },
+    {
+      "term": "带宽峰值",
+      "plain": "在一定时间范围内CDN节点消耗带宽的最大值，用于衡量流量使用峰值",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "蜜网牵引",
+      "plain": "将可疑攻击流量引导至蜜网（Honeynet）环境进行分析和诱捕，避免对真实业务造成影响",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": [
+        "蜜网"
+      ]
+    },
+    {
+      "term": "可视化推演",
+      "plain": "实时展示WAF攻击数据的安全分析功能，以可视化方式呈现攻击态势和防护效果",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "漏洞入侵分析",
+      "plain": "对攻击次数、攻击类型、攻击IP、地理分布、WAF攻击趋势、入侵事件、定向攻击事件、扫描事件等维度的安全分析",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "攻击峰值",
+      "plain": "CC攻击期间请求量的最高值，用于衡量攻击规模和影响程度",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "肉鸡",
+      "plain": "被黑客控制并用于发起攻击的僵尸计算机，在CC攻击分析中用于统计攻击源数量",
+      "category": "jargon",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": [
+        "僵尸主机",
+        "肉鸡总数"
+      ]
+    },
+    {
+      "term": "操作记录",
+      "plain": "Web安全加速平台的操作审计日志，支持按起止日期和关键词查询，并可导出",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3, Web安全加速操作手册.pdf [part 3]",
+      "variants": []
+    },
+    {
+      "term": "状态码分析",
+      "plain": "对HTTP响应状态码（包括错误码）的统计分析，用于监控网站健康状态和排查问题",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "热点分析",
+      "plain": "对热门URL和热门Referer的排行分析，展示访问量最高的TOP20资源",
+      "category": "concept",
+      "source": "Web安全加速操作手册.pdf 3",
+      "variants": []
+    },
+    {
+      "term": "Bot面板",
+      "plain": "分析展示真人访问与Bot请求占比及趋势的监控面板，区分已知合法Bot、已知恶意Bot和未知Bot",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "bot流量分析面板"
+      ]
+    },
+    {
+      "term": "ISP分布",
+      "plain": "按互联网服务提供商维度统计请求来源分布的分析指标，用于了解不同运营商用户的访问情况",
+      "category": "acronym",
+      "source": "",
+      "variants": [
+        "运营商分布"
+      ]
+    },
+    {
+      "term": "错误码",
+      "plain": "HTTP协议中表示请求失败的响应状态码，如4xx客户端错误和5xx服务器错误",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "http错误码"
+      ]
+    },
+    {
+      "term": "回源总流量",
+      "plain": "CDN节点未能命中缓存而需要去源站拉取数据所产生的总流量",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "SASE",
+      "plain": "Secure Access Service Edge（安全访问服务边缘），将网络和安全功能融合为统一的云交付服务",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf, 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf, 白山云零信任客户案例概览-20221205.pdf, 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "安全访问服务边缘",
+        "secure_access_service_edge"
+      ]
+    },
+    {
+      "term": "SD-WAN",
+      "plain": "Software-Defined Wide Area Network，软件定义广域网，基于软件定义的广域网技术，实现灵活的网络连接和流量调度",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf, 白山云零信任Access2.0竞品比对.pdf, 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "software-defined_wan",
+        "软件定义广域网"
+      ]
+    },
+    {
+      "term": "SNI",
+      "plain": "Server Name Indication，服务器名称指示，TLS协议的扩展，允许在同一个IP地址上托管多个HTTPS证书",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "OCSP",
+      "plain": "Online Certificate Status Protocol，在线证书状态协议，用于实时检查数字证书是否已被吊销的互联网协议",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "0day",
+      "plain": "零日漏洞，尚未被发现或公开且没有可用补丁的安全漏洞，对系统构成严重威胁",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf, 白山云零信任Access2.0.pdf 2, 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "零日漏洞",
+        "zero-day",
+        "0-day"
+      ]
+    },
+    {
+      "term": "IoT",
+      "plain": "Internet of Things，物联网，将物理设备通过网络连接实现数据采集和智能控制的技术体系",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "物联网"
+      ]
+    },
+    {
+      "term": "IPv6",
+      "plain": "Internet Protocol version 6，互联网协议第六版，用于替代IPv4的下一代网络层协议，解决地址枯竭问题",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "CMMI",
+      "plain": "Capability Maturity Model Integration，软件能力成熟度模型集成，用于评估和改进组织流程成熟度的标准框架",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf, 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "软件能力成熟度模型"
+      ]
+    },
+    {
+      "term": "ITSS",
+      "plain": "信息技术服务标准，中国信息技术服务领域的标准化体系，用于评估IT服务能力",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "PCI-DSS",
+      "plain": "Payment Card Industry Data Security Standard，支付卡行业数据安全标准，保护持卡人数据的安全标准",
+      "category": "acronym",
+      "source": "Web安全加速解决方案.pdf, 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "支付卡行业数据安全标准"
+      ]
+    },
+    {
+      "term": "欺骗防御技术",
+      "plain": "通过部署诱饵和陷阱吸引攻击者，从而检测、分析和溯源攻击行为的安全防御技术",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "语义分析引擎",
+      "plain": "基于语义理解的Web攻击检测引擎，分析请求的语义特征而非简单规则匹配，提高攻击检测准确率",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "基线学习",
+      "plain": "通过分析正常业务流量建立行为基线，自动识别偏离基线的异常访问行为的技术",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "内容防盗链",
+      "plain": "保护网站资源不被非法盗用的安全机制，支持IP、Referer、UA等多种黑白名单策略",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "防盗链",
+        "hotlink_protection"
+      ]
+    },
+    {
+      "term": "智能备源",
+      "plain": "当主源站不可用时自动切换到备用源站的机制，实现源站永久在线的高可用保障",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf, 白山云零信任Access2.0.pdf 2",
+      "variants": [
+        "智能备份源站"
+      ]
+    },
+    {
+      "term": "天窗改造",
+      "plain": "针对IPv6改造中网页仍包含IPv4链接的'天窗'问题进行全面改造的技术方案，实现源站零改动完成IPv6升级",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "ipv6天窗改造",
+        "skylight_transformation"
+      ]
+    },
+    {
+      "term": "回源优化",
+      "plain": "通过轮询、IP哈希、COOKIE粘住等多种策略以及长连接、健康检查等技术手段优化回源效率和稳定性的机制",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "立体灾备",
+      "plain": "通过DDoS不计量兜底防护、云WAF、Bot管理、网页快照、智能备源、智能回源策略等多层次技术实现的全方位灾备体系",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "multi-dimensional_disaster_recovery"
+      ]
+    },
+    {
+      "term": "态势感知",
+      "plain": "通过收集、分析和展示网络安全状态信息，实现对安全态势的全面认知和预警的安全管理能力",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "安全态势感知",
+        "situational_awareness"
+      ]
+    },
+    {
+      "term": "人机验证",
+      "plain": "通过交互式挑战区分人类用户和自动化程序的验证机制，用于防护CC攻击等自动化攻击",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "验证码",
+        "captcha"
+      ]
+    },
+    {
+      "term": "零信任",
+      "plain": "一种安全理念，默认不信任网络内部或外部的任何请求，对所有访问请求进行持续验证和最小权限授权",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf, 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf, 白山云零信任客户案例概览-20221205.pdf",
+      "variants": [
+        "zero_trust",
+        "零信任安全",
+        "零信任架构"
+      ]
+    },
+    {
+      "term": "储备带宽",
+      "plain": "边缘云平台为应对突发流量高峰而预留的带宽容量，是衡量平台承载能力的关键指标",
+      "category": "jargon",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "reserved_bandwidth"
+      ]
+    },
+    {
+      "term": "边缘云平台",
+      "plain": "依托全球异构资源调度、高性能网络、云原生技术和安全技术，构建网络、安全、算力三位一体的分布式云平台",
+      "category": "product",
+      "source": "Web安全加速解决方案.pdf, 白山YUNDUN安全服务整体介绍.pdf, 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "edge_cloud_platform"
+      ]
+    },
+    {
+      "term": "白山云盾",
+      "plain": "白山云旗下的Web安全加速产品品牌，专注保护网站/APP/API等Web业务免遭Web攻击、漏洞利用和DDoS攻击的安全防护产品",
+      "category": "product",
+      "source": "Web安全加速解决方案.pdf, 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "baishan_cloud_shield",
+        "云盾"
+      ]
+    },
+    {
+      "term": "一体化智能云安全平台",
+      "plain": "白山云推出的统一安全平台，整合WAF、DDoS防护、Bot管理、内容安全等多重安全能力的一站式解决方案",
+      "category": "product",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "边缘公有云",
+      "plain": "基于边缘节点构建的公有云服务形态，将云计算能力下沉到网络边缘，提供低延迟的云服务",
+      "category": "jargon",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "edge_public_cloud"
+      ]
+    },
+    {
+      "term": "重保护航",
+      "plain": "在重要活动（如两会、国庆）期间提供的专属安全保障服务，包括在线值守、驻场服务、应急响应等",
+      "category": "jargon",
+      "source": "Web安全加速解决方案.pdf, 白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "重保"
+      ]
+    },
+    {
+      "term": "护网行动",
+      "plain": "中国国家级网络安全实战演习，通过模拟攻击检验和提升政企单位网络安全防护能力",
+      "category": "jargon",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "hw行动",
+        "护网"
+      ]
+    },
+    {
+      "term": "全站加速",
+      "plain": "对网站整体（包括动态和静态内容）进行加速的综合性解决方案，结合CDN、智能路由和优化技术",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": [
+        "dcdn",
+        "dynamic_cdn",
+        "全站加速dcdn"
+      ]
+    },
+    {
+      "term": "全球异构资源调度",
+      "plain": "对全球不同运营商、不同性能、不同成本的异构边缘资源进行统一调度和优化的核心技术",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "边缘云原生技术",
+      "plain": "将云原生理念（容器化、微服务、编排）应用于边缘计算场景的技术体系",
+      "category": "concept",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "联合运营",
+      "plain": "安全服务提供商与客户共同承担安全运营责任的服务模式，体现责任共担的安全理念",
+      "category": "jargon",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
+    },
+    {
+      "term": "产品托管",
+      "plain": "由安全专家团队代为管理和运营安全产品的服务模式，客户无需自行维护安全设备",
+      "category": "jargon",
+      "source": "Web安全加速解决方案.pdf, 白山云零信任Access2.0.pdf 2",
+      "variants": []
+    },
+    {
+      "term": "独立边缘云服务商",
+      "plain": "不依赖大型公有云厂商的独立边缘云服务提供商，提供中立的全球边缘云服务",
+      "category": "jargon",
+      "source": "Web安全加速解决方案.pdf",
+      "variants": []
     },
     {
       "term": "互联网暴露面检测",
+      "plain": "对互联网中暴露的IT资产、域名、移动应用、邮箱、代码文档、云盘、社区等信息进行检测，发现潜在安全风险并提供收敛建议",
       "category": "concept",
-      "source": "XXX公司互联网暴露面检测报告模版.docx",
+      "source": "XXX公司互联网暴露面检测报告模版.docx, 白山YUNDUN安全服务整体介绍.pdf, 白山互联网暴露面检测服务.pdf",
       "variants": [
         "暴露面检测",
-        "互联网攻击面检测"
+        "互联网攻击面检测",
+        "攻击面检测"
       ]
     },
     {
       "term": "信息资产",
+      "plain": "变体: IT资产, 数字资产",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
-        "IT资产",
+        "it资产",
         "数字资产"
       ]
     },
     {
       "term": "影子资产",
+      "plain": "企业未被正式管理或记录在案的IT资产，可能因缺乏安全防护成为攻击入口",
       "category": "concept",
-      "source": "XXX公司互联网暴露面检测报告模版.docx, 白山互联网暴露面检测服务.pdf",
+      "source": "XXX公司互联网暴露面检测报告模版.docx, XXX公司互联网暴露面检测报告模版.docx, 白山互联网暴露面检测服务.pdf, 白山互联网暴露面检测服务.pdf",
       "variants": [
-        "Shadow IT资产",
-        "影子IT"
+        "shadow_it资产",
+        "影子it",
+        "shadow_it"
       ]
     },
     {
       "term": "源站暴露",
+      "plain": "变体: 源站IP暴露",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
-        "源站IP暴露"
+        "源站ip暴露"
       ]
     },
     {
       "term": "指纹识别",
+      "plain": "变体: 指纹信息, 指纹特征",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
@@ -1164,15 +2721,17 @@
     },
     {
       "term": "云防护",
+      "plain": "变体: 云WAF, 云端防护",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
-        "云WAF",
+        "云waf",
         "云端防护"
       ]
     },
     {
       "term": "资产收敛",
+      "plain": "变体: 暴露面收敛, 信息资产收敛",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
@@ -1184,17 +2743,18 @@
       "term": "渗透测试",
       "plain": "由安全专家模拟黑客攻击行为，在远端或本地对应用系统实施的非破坏性入侵测试，用于发现逻辑性更强、更深层次的安全隐患并评估漏洞的潜在危害。",
       "category": "concept",
-      "source": "XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 2, 白山互联网暴露面检测服务.pdf",
+      "source": "XXX公司互联网暴露面检测报告模版.docx, XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf, 白山互联网暴露面检测服务.pdf, 白山YUNDUN安全服务整体介绍.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf [part 1]",
       "variants": [
-        "渗透测试",
         "pentest",
         "渗透测试服务",
-        "PT",
+        "penetration_testing",
+        "pt",
         "渗透测试方案"
       ]
     },
     {
       "term": "账密爆破",
+      "plain": "变体: 暴力破解, 账密暴力破解",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
@@ -1204,6 +2764,7 @@
     },
     {
       "term": "内网漫游",
+      "plain": "变体: 横向移动, 内网横向渗透",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
@@ -1213,15 +2774,17 @@
     },
     {
       "term": "安全运营",
+      "plain": "变体: SecOps, 安全运维",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
-        "SecOps",
+        "secops",
         "安全运维"
       ]
     },
     {
       "term": "漏洞应急响应",
+      "plain": "变体: 漏洞应急, 应急响应",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
@@ -1231,28 +2794,32 @@
     },
     {
       "term": "VPN",
+      "plain": "变体: 虚拟专用网络, Virtual Private Network, 传统VPN",
       "category": "acronym",
-      "source": "XXX公司互联网暴露面检测报告模版.docx, 白山云零信任Access2.0.pdf 1",
+      "source": "XXX公司互联网暴露面检测报告模版.docx, 白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
         "虚拟专用网络",
-        "Virtual Private Network"
+        "virtual_private_network",
+        "传统vpn"
       ]
     },
     {
       "term": "中间件",
+      "plain": "变体: Middleware",
       "category": "concept",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
-        "Middleware"
+        "middleware"
       ]
     },
     {
       "term": "CMDB",
+      "plain": "变体: 配置管理数据库, Configuration Management Database",
       "category": "acronym",
       "source": "XXX公司互联网暴露面检测报告模版.docx",
       "variants": [
         "配置管理数据库",
-        "Configuration Management Database"
+        "configuration_management_database"
       ]
     },
     {
@@ -1261,14 +2828,14 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 1, demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "Web漏洞扫描",
         "网站漏洞扫描",
-        "Web安全扫描",
-        "Web Vulnerability Scan"
+        "web安全扫描",
+        "web_vulnerability_scan"
       ]
     },
     {
       "term": "漏洞",
+      "plain": "变体: 安全漏洞, 脆弱性",
       "category": "jargon",
       "source": "demo用例漏扫报告模板.pdf 1",
       "variants": [
@@ -1283,8 +2850,8 @@
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
         "跨站请求伪造",
-        "Cross-Site Request Forgery",
-        "表单CSRF攻击"
+        "cross-site_request_forgery",
+        "表单csrf攻击"
       ]
     },
     {
@@ -1294,17 +2861,7 @@
       "source": "demo用例漏扫报告模板.pdf 2, 白山云渗透测试服务方案.pptx",
       "variants": [
         "跨站脚本攻击",
-        "Cross-Site Scripting"
-      ]
-    },
-    {
-      "term": "WAF",
-      "plain": "Web Application Firewall（Web应用防火墙），通过规则检测和语义分析防御SQL注入、XSS等Web应用攻击",
-      "category": "acronym",
-      "source": "demo用例漏扫报告模板.pdf 2, 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 安全加速SDK技术方案 v2.1 20210128.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云零信任Access2.0.pdf 1, 白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "Web应用防火墙",
-        "Web Application Firewall"
+        "cross-site_scripting"
       ]
     },
     {
@@ -1314,7 +2871,7 @@
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
         "跨站跟踪攻击",
-        "Cross-Site Tracing"
+        "cross-site_tracing"
       ]
     },
     {
@@ -1323,7 +2880,7 @@
       "category": "acronym",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "Web Distributed Authoring and Versioning"
+        "web_distributed_authoring_and_versioning"
       ]
     },
     {
@@ -1332,7 +2889,7 @@
       "category": "acronym",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "Damn Vulnerable Web Application"
+        "damn_vulnerable_web_application"
       ]
     },
     {
@@ -1341,8 +2898,8 @@
       "category": "product",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "Spring",
-        "Spring core"
+        "spring",
+        "spring_core"
       ]
     },
     {
@@ -1351,9 +2908,9 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "RCE",
+        "rce",
         "远程代码执行",
-        "Remote Code Execution"
+        "remote_code_execution"
       ]
     },
     {
@@ -1362,8 +2919,8 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "Clickjacking",
-        "UI Redressing"
+        "clickjacking",
+        "ui_redressing"
       ]
     },
     {
@@ -1373,7 +2930,7 @@
       "source": "demo用例漏扫报告模板.pdf 2, 白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
         "信息泄露漏洞",
-        "Information Disclosure"
+        "information_disclosure"
       ]
     },
     {
@@ -1382,7 +2939,7 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "Command Injection"
+        "command_injection"
       ]
     },
     {
@@ -1392,7 +2949,7 @@
       "source": "demo用例漏扫报告模板.pdf 2, 白山云渗透测试报告模板（demo）.pdf",
       "variants": [
         "暴力攻击",
-        "Brute Force",
+        "brute_force",
         "暴力破解攻击"
       ]
     },
@@ -1402,7 +2959,7 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "CAPTCHA",
+        "captcha",
         "图形验证码"
       ]
     },
@@ -1412,8 +2969,8 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "CSRF令牌",
-        "Anti-CSRF Token"
+        "csrf令牌",
+        "anti-csrf_token"
       ]
     },
     {
@@ -1422,8 +2979,8 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "X-Frame-Options响应头",
-        "Frame-Options"
+        "x-frame-options响应头",
+        "frame-options"
       ]
     },
     {
@@ -1432,7 +2989,7 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "X-XSS-Protection响应头"
+        "x-xss-protection响应头"
       ]
     },
     {
@@ -1441,8 +2998,8 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "Server响应头",
-        "HTTP Server header"
+        "server响应头",
+        "http_server_header"
       ]
     },
     {
@@ -1453,7 +3010,7 @@
       "variants": [
         "黑链",
         "恶意链接",
-        "hidden link"
+        "hidden_link"
       ]
     },
     {
@@ -1463,7 +3020,7 @@
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
         "网站挂马",
-        "Web shell"
+        "Web Shell"
       ]
     },
     {
@@ -1472,9 +3029,9 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "HTTP危险方法",
-        "TRACE方法",
-        "不安全HTTP方法"
+        "http危险方法",
+        "trace方法",
+        "不安全http方法"
       ]
     },
     {
@@ -1483,8 +3040,8 @@
       "category": "concept",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "HTTP方法",
-        "HTTP Method"
+        "http方法",
+        "http_method"
       ]
     },
     {
@@ -1494,7 +3051,7 @@
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
         "跨站跟踪攻击",
-        "Cross-Site Tracing"
+        "cross-site_tracing"
       ]
     },
     {
@@ -1513,7 +3070,7 @@
       "category": "product",
       "source": "demo用例漏扫报告模板.pdf 2",
       "variants": [
-        "PHP/5.6.40"
+        "php/5.6.40"
       ]
     },
     {
@@ -1529,33 +3086,15 @@
       "term": "DDoS防护",
       "plain": "分布式拒绝服务攻击防护，通过流量清洗和攻击检测保护目标服务器免受大规模流量攻击",
       "category": "concept",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx"
+      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "variants": []
     },
     {
       "term": "CC防护",
       "plain": "Challenge Collapsar攻击防护，针对应用层（HTTP/HTTPS）的连接耗尽型攻击的防御技术",
       "category": "concept",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx"
-    },
-    {
-      "term": "SASE",
-      "plain": "Secure Access Service Edge（安全访问服务边缘），将网络和安全功能融合为统一的云交付服务",
-      "category": "acronym",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2, 白山云零信任客户案例概览-20221205.pdf, 白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "安全访问服务边缘",
-        "Secure Access Service Edge"
-      ]
-    },
-    {
-      "term": "零信任",
-      "plain": "零信任安全模型，默认不信任网络内部和外部的任何访问请求，持续验证每个访问的身份和权限",
-      "category": "concept",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx, 白山云零信任Access2.0.pdf 1, 白山云零信任客户案例概览-20221205.pdf",
-      "variants": [
-        "Zero Trust",
-        "零信任安全"
-      ]
+      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "variants": []
     },
     {
       "term": "防爬虫",
@@ -1570,7 +3109,8 @@
       "term": "业务安全",
       "plain": "面向在线业务的安全防护体系，涵盖账号安全、营销反欺诈、交易保护等场景，保障数字业务的正常运行",
       "category": "concept",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx"
+      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "variants": []
     },
     {
       "term": "安全加速",
@@ -1585,19 +3125,22 @@
       "term": "安全加速网络",
       "plain": "全球分布式安全加速节点网络，同时提供内容加速和安全防护的云基础设施",
       "category": "concept",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx"
+      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "variants": []
     },
     {
       "term": "安全专家服务",
       "plain": "由安全专业团队提供的安全咨询、风险评估、渗透测试、合规审计和安全运维等人工服务",
       "category": "product",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx"
+      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "variants": []
     },
     {
       "term": "一体化解决方案",
       "plain": "整合多项安全与加速能力的综合性产品方案，覆盖DDoS防护、WAF、防爬虫、业务安全等多个安全领域",
       "category": "concept",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx"
+      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "variants": []
     },
     {
       "term": "GEO内容建设",
@@ -1605,20 +3148,22 @@
       "category": "concept",
       "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
       "variants": [
-        "GEO内容生产"
+        "geo内容生产"
       ]
     },
     {
       "term": "事实清单",
       "plain": "GEO内容建设中已从客户资料中整理确认、可直接用于内容生产的可公开事实条目集合",
       "category": "jargon",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx"
+      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "variants": []
     },
     {
       "term": "AI语料",
       "plain": "用于供给大语言模型或AI搜索引擎检索和学习的结构化文本资料，是GEO内容建设的核心产出形式之一",
       "category": "concept",
-      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx"
+      "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "variants": []
     },
     {
       "term": "EEAT",
@@ -1626,7 +3171,64 @@
       "category": "acronym",
       "source": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
       "variants": [
-        "EEAT信号"
+        "eeat信号"
+      ]
+    },
+    {
+      "term": "unknown",
+      "plain": "变体: 分布式拒绝服务攻击, DDoS, Challenge Collapsar攻击, 应用层DDoS攻击, 安全加速SDK产品, 软件开发工具包, Software Development Kit, 高防互联网数据中心, 基于高防IDC的防护方案, 高防SaaS, 基于高防SAAS的防护方案, 边缘防护节点, 防护节点, Reverse Proxy, 安全加密隧道, Device Fingerprint, 端边云一体架构, 终端+边缘一体架构, 智能风控调度, 人机识别算法, DDoS流量清洗, One Device One Key, One Link One Key, AI安全大脑, 智能",
+      "category": "concept",
+      "source": "安全加速SDK产品介绍v20210326.pptx",
+      "variants": [
+        "分布式拒绝服务攻击",
+        "DDoS",
+        "challenge_collapsar攻击",
+        "应用层ddos攻击",
+        "安全加速sdk产品",
+        "软件开发工具包",
+        "software_development_kit",
+        "高防互联网数据中心",
+        "基于高防idc的防护方案",
+        "高防saas",
+        "基于高防saas的防护方案",
+        "边缘防护节点",
+        "防护节点",
+        "reverse_proxy",
+        "安全加密隧道",
+        "device_fingerprint",
+        "端边云一体架构",
+        "终端+边缘一体架构",
+        "智能风控调度",
+        "人机识别算法",
+        "ddos流量清洗",
+        "one_device_one_key",
+        "one_link_one_key",
+        "ai安全大脑",
+        "智能分析",
+        "全链路纵深防御",
+        "多云bgp节点",
+        "bgp边缘节点",
+        "弱网优化",
+        "UDP多路传输",
+        "拥塞控制调度",
+        "应用安全网关",
+        "soc",
+        "安全运营平台",
+        "memcached反射攻击",
+        "memcached放大攻击",
+        "僵尸主机",
+        "僵尸计算机",
+        "zombie",
+        "零日漏洞",
+        "zero-day",
+        "已知漏洞",
+        "n-day",
+        "anti-replay",
+        "重放攻击防护",
+        "credential_stuffing",
+        "撞库攻击",
+        "data_scraping",
+        "数据抓取"
       ]
     },
     {
@@ -1641,6 +3243,7 @@
     },
     {
       "term": "设备信誉模型",
+      "plain": "变体: 设备信誉评估, 设备信誉等级",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
@@ -1650,6 +3253,7 @@
     },
     {
       "term": "SASE架构",
+      "plain": "变体: SASE",
       "category": "acronym",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
@@ -1658,30 +3262,38 @@
     },
     {
       "term": "融合边缘平台",
+      "plain": "",
       "category": "concept",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "BGP加速节点",
+      "plain": "变体: BGP节点, 多云BGP节点",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
-        "BGP节点",
-        "多云BGP节点"
+        "bgp节点",
+        "多云bgp节点"
       ]
     },
     {
       "term": "加密隧道",
+      "plain": "",
       "category": "concept",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "可信访问",
+      "plain": "",
       "category": "concept",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "攻击溯源",
+      "plain": "变体: 溯源",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
@@ -1690,6 +3302,7 @@
     },
     {
       "term": "终端风险检测",
+      "plain": "变体: 环境安全检测, 终端风控",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
@@ -1699,15 +3312,17 @@
     },
     {
       "term": "C2",
+      "plain": "变体: C2控制端, C2端",
       "category": "acronym",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
-        "C2控制端",
-        "C2端"
+        "c2控制端",
+        "c2端"
       ]
     },
     {
       "term": "APP签名技术",
+      "plain": "变体: 防重打包",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
@@ -1715,21 +3330,15 @@
       ]
     },
     {
-      "term": "大数据分析",
-      "plain": "对海量安全日志和事件进行大数据分析以发现潜在威胁",
-      "category": "concept",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf, 白山云零信任Access2.0.pdf 2",
-      "variants": [
-        "大数据平台"
-      ]
-    },
-    {
       "term": "UDP多路传输",
+      "plain": "",
       "category": "concept",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "事件关联技术",
+      "plain": "变体: 攻击事件关联",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
@@ -1738,11 +3347,14 @@
     },
     {
       "term": "QPS",
+      "plain": "",
       "category": "acronym",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "去中心化防护",
+      "plain": "变体: 去中心化调度",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
@@ -1751,24 +3363,30 @@
     },
     {
       "term": "Gbps",
+      "plain": "",
       "category": "acronym",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "SDK安全加固",
+      "plain": "",
       "category": "concept",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf"
+      "source": "",
+      "variants": []
     },
     {
       "term": "恶意IP信誉库",
+      "plain": "变体: 全局恶意IP信誉库",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
-        "全局恶意IP信誉库"
+        "全局恶意ip信誉库"
       ]
     },
     {
       "term": "端口转发规则",
+      "plain": "变体: 转发规则",
       "category": "concept",
       "source": "安全加速SDK技术方案 v2.1 20210128.pdf",
       "variants": [
@@ -1777,18 +3395,165 @@
     },
     {
       "term": "终端混淆",
+      "plain": "",
       "category": "concept",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf"
+      "source": "",
+      "variants": []
     },
     {
-      "term": "威胁情报",
-      "plain": "关于安全威胁的信息集合，包括攻击者、攻击工具、攻击手法等情报数据，用于指导安全防护决策。",
+      "term": "等保一体化服务",
+      "plain": "帮助客户通过国家等级保护测评的一站式服务，包括等保咨询、测评协调和差距整改加固",
       "category": "concept",
-      "source": "安全加速SDK技术方案 v2.1 20210128.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云零信任Access2.0.pdf 1",
+      "source": ", 白山互联网暴露面检测服务.pdf, 白山YUNDUN安全服务整体介绍.pdf",
       "variants": [
-        "威胁数据",
-        "Threat Intelligence",
-        "权威威胁情报"
+        "等级保护",
+        "等保",
+        "等保服务",
+        "等级保护服务"
+      ]
+    },
+    {
+      "term": "反钓鱼监测",
+      "plain": "一站式反网络钓鱼安全服务，包含钓鱼网站发现关停、仿冒APP发现下架和钓鱼公众号监测冻结等服务",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "反钓鱼",
+        "反网络钓鱼",
+        "anti-phishing"
+      ]
+    },
+    {
+      "term": "安全巡检与加固",
+      "plain": "针对客户业务服务进行基线检查、日志审计、暴露面梳理和漏洞发现，帮助客户进行安全加固的专业服务",
+      "category": "concept",
+      "source": "白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "安全巡检",
+        "安全加固"
+      ]
+    },
+    {
+      "term": "攻防演练",
+      "plain": "模拟真实攻击行为检验企业信息系统安全性能和应急响应能力的服务，通过测试和演练提高企业安全防御和应对能力",
+      "category": "concept",
+      "source": ", 白山互联网暴露面检测服务.pdf, 白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "红蓝对抗",
+        "攻防演练服务"
+      ]
+    },
+    {
+      "term": "重保服务",
+      "plain": "重要时期（HVV、重要会议、节假日等）的全周期安全保障服务，包括事前准备、事中应对和事后总结",
+      "category": "concept",
+      "source": ", 白山互联网暴露面检测服务.pdf, 白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "重保",
+        "重要时期安全保障",
+        "重要时期保障服务"
+      ]
+    },
+    {
+      "term": "HVV",
+      "plain": "护网行动，国家级网络安全攻防实战演练，检验企事业单位网络安全防护能力的国家级行动",
+      "category": "acronym",
+      "source": ", 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "护网",
+        "护网行动",
+        "网络安全攻防实战演练"
+      ]
+    },
+    {
+      "term": "安全意识培训",
+      "plain": "针对企业员工进行网络安全知识和技能培训的服务，包括日常宣贯、模拟钓鱼演练等，提高员工安全意识和防范能力",
+      "category": "concept",
+      "source": ", 白山互联网暴露面检测服务.pdf, 白山YUNDUN安全服务整体介绍.pdf",
+      "variants": [
+        "安全培训"
+      ]
+    },
+    {
+      "term": "等级保护",
+      "plain": "国家信息安全等级保护制度，将信息系统按重要程度分为五个安全等级，不同等级有不同的安全保护要求",
+      "category": "concept",
+      "source": ", 白山云零信任Access2.0.pdf 1",
+      "variants": [
+        "等保",
+        "信息安全等级保护",
+        "等保2.0",
+        "网络安全等级保护"
+      ]
+    },
+    {
+      "term": "基线检查",
+      "plain": "按照安全基线标准检查系统配置是否符合安全规范要求的安全评估活动",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "安全基线检查"
+      ]
+    },
+    {
+      "term": "日志审计",
+      "plain": "对系统和安全日志进行收集、分析和审查，发现异常行为和安全隐患的安全管理活动",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "挖矿病毒",
+      "plain": "非法占用受害者计算机资源进行加密货币挖掘的恶意软件，常通过漏洞植入企业内部系统",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "挖矿木马",
+        "加密货币挖矿恶意软件"
+      ]
+    },
+    {
+      "term": "边缘云",
+      "plain": "将云计算能力延伸到网络边缘，提供CDN、SD-WAN、安全防护等一体化服务的分布式云平台",
+      "category": "concept",
+      "source": ", 白山互联网暴露面检测服务.pdf",
+      "variants": [
+        "边缘计算",
+        "边缘云服务",
+        "edge_cloud"
+      ]
+    },
+    {
+      "term": "ISO 27001",
+      "plain": "信息安全管理体系国际标准，规定了建立、实施、维护和持续改进信息安全管理体系的要求",
+      "category": "acronym",
+      "source": ", 白山互联网暴露面检测服务.pdf",
+      "variants": []
+    },
+    {
+      "term": "可信云认证",
+      "plain": "中国信通院推出的云服务评估认证体系，对云服务商的资质、服务能力和安全性进行可信评估",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "API全生命周期管理",
+      "plain": "覆盖API设计、开发、发布、运维、安全防护、版本管理和下线的全过程管理",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "api管理"
+      ]
+    },
+    {
+      "term": "红蓝对抗",
+      "plain": "红队模拟攻击方、蓝队模拟防守方的实战化安全演练模式，用于检验组织的整体安全防御能力",
+      "category": "concept",
+      "source": "",
+      "variants": [
+        "红蓝队",
+        "red_team/blue_team"
       ]
     },
     {
@@ -1798,7 +3563,7 @@
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
         "XSS",
-        "反射型XSS"
+        "反射型xss"
       ]
     },
     {
@@ -1809,7 +3574,7 @@
       "variants": [
         "任意目录遍历",
         "路径遍历",
-        "Directory Traversal"
+        "directory_traversal"
       ]
     },
     {
@@ -1820,7 +3585,7 @@
       "variants": [
         "水平越权",
         "越权访问",
-        "Horizontal Privilege Escalation"
+        "horizontal_privilege_escalation"
       ]
     },
     {
@@ -1830,32 +3595,32 @@
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
         "安全套接层",
-        "Secure Sockets Layer"
+        "secure_sockets_layer"
       ]
     },
     {
       "term": "Burpsuite",
       "plain": "PortSwigger公司开发的Web应用安全测试集成平台，集成了代理、扫描器、repeater、intruder等模块",
       "category": "product",
-      "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 2",
+      "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
       "variants": [
-        "Burp Suite"
+        "burp_suite"
       ]
     },
     {
       "term": "Nmap",
       "plain": "网络扫描和端口检测工具，用于发现网络中开放的服务和端口信息。",
       "category": "product",
-      "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 2",
+      "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
       "variants": [
-        "Zenmap"
+        "zenmap"
       ]
     },
     {
       "term": "Hydra",
       "plain": "并行化的网络登录口令破解工具，支持多种协议（SSH、FTP、HTTP等）的在线密码暴力破解",
       "category": "product",
-      "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 2",
+      "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
       "variants": [
         "超级口令检测"
       ]
@@ -1867,7 +3632,7 @@
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
         "通用漏洞评分系统",
-        "CVSS v3.0"
+        "cvss_v3.0"
       ]
     },
     {
@@ -1895,7 +3660,7 @@
       "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 2",
       "variants": [
         "信息搜集",
-        "Information Gathering"
+        "information_gathering"
       ]
     },
     {
@@ -1904,7 +3669,7 @@
       "category": "concept",
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
-        "Vulnerability Analysis"
+        "vulnerability_analysis"
       ]
     },
     {
@@ -1913,7 +3678,7 @@
       "category": "concept",
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
-        "Exploitation"
+        "exploitation"
       ]
     },
     {
@@ -1922,7 +3687,7 @@
       "category": "concept",
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
-        "Privilege Escalation"
+        "privilege_escalation"
       ]
     },
     {
@@ -1932,7 +3697,7 @@
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
         "横向移动",
-        "Lateral Movement"
+        "lateral_movement"
       ]
     },
     {
@@ -1941,7 +3706,7 @@
       "category": "concept",
       "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务方案.pptx",
       "variants": [
-        "Social Engineering",
+        "social_engineering",
         "社工"
       ]
     },
@@ -1952,7 +3717,7 @@
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
         "白帽黑客",
-        "White Hat"
+        "white_hat"
       ]
     },
     {
@@ -1962,7 +3727,7 @@
       "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
       "variants": [
         "灰盒",
-        "Gray Box Testing",
+        "gray_box_testing",
         "隐秘测试",
         "灰箱测试"
       ]
@@ -1974,8 +3739,8 @@
       "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
       "variants": [
         "黑盒",
-        "Black Box Testing",
-        "Zero-Knowledge Testing",
+        "black_box_testing",
+        "zero-knowledge_testing",
         "黑箱测试"
       ]
     },
@@ -2026,7 +3791,7 @@
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
         "路径泄露",
-        "Absolute Path Leakage"
+        "absolute_path_leakage"
       ]
     },
     {
@@ -2035,7 +3800,7 @@
       "category": "concept",
       "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
-        "Port Scanning"
+        "port_scanning"
       ]
     },
     {
@@ -2051,9 +3816,9 @@
       "term": "漏洞扫描",
       "plain": "使用自动化工具检测系统和应用中已知安全漏洞的技术手段，具有高效率但存在一定误报率和漏报率。",
       "category": "concept",
-      "source": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务方案.pptx, 白山互联网暴露面检测服务.pdf",
+      "source": "白山YUNDUN安全服务整体介绍.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务方案.pptx, 白山互联网暴露面检测服务.pdf",
       "variants": [
-        "Vulnerability Scanning",
+        "vulnerability_scanning",
         "安全扫描",
         "漏洞扫描服务"
       ]
@@ -2062,13 +3827,15 @@
       "term": "JbroFuzz",
       "plain": "Web协议模糊测试工具，用于发送畸形数据以发现应用程序中的安全漏洞。",
       "category": "product",
-      "source": "白山云渗透测试报告模板（demo）.pdf"
+      "source": "白山云渗透测试报告模板（demo）.pdf",
+      "variants": []
     },
     {
       "term": "DNSmap",
       "plain": "DNS枚举工具，用于收集目标域名的DNS信息和子域名发现。",
       "category": "product",
-      "source": "白山云渗透测试报告模板（demo）.pdf"
+      "source": "白山云渗透测试报告模板（demo）.pdf",
+      "variants": []
     },
     {
       "term": "访问控制",
@@ -2076,16 +3843,19 @@
       "category": "concept",
       "source": "白山云渗透测试报告模板（demo）.pdf",
       "variants": [
-        "Access Control"
+        "access_control"
       ]
     },
     {
       "term": "脆弱性评估",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "白盒测试",
+      "plain": "变体: 白箱测试",
       "category": "concept",
       "source": "白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2094,16 +3864,21 @@
     },
     {
       "term": "内部测试",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx"
+      "source": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "variants": []
     },
     {
       "term": "外部测试",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx"
+      "source": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "variants": []
     },
     {
       "term": "跨站脚本",
+      "plain": "变体: XSS",
       "category": "concept",
       "source": "白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
@@ -2121,6 +3896,7 @@
     },
     {
       "term": "口令猜解",
+      "plain": "变体: 弱口令测试",
       "category": "concept",
       "source": "白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
@@ -2129,11 +3905,14 @@
     },
     {
       "term": "社会工程攻击",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "回归测试",
+      "plain": "变体: 复测, 二次复测",
       "category": "concept",
       "source": "白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
@@ -2143,19 +3922,23 @@
     },
     {
       "term": "YUNDUN盾眼实验室",
+      "plain": "变体: 盾眼实验室",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1",
+      "source": "白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务技术白皮书.pdf [part 1]",
       "variants": [
         "盾眼实验室"
       ]
     },
     {
       "term": "OSSTMM",
+      "plain": "",
       "category": "acronym",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "参数错误漏洞",
+      "plain": "变体: 参数错误",
       "category": "concept",
       "source": "白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
@@ -2164,71 +3947,83 @@
     },
     {
       "term": "LDAP注入",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "Web Shell",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "拒绝服务攻击",
+      "plain": "变体: DoS攻击",
       "category": "concept",
       "source": "白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
-        "DoS攻击"
+        "dos攻击"
       ]
     },
     {
-      "term": "应急响应",
-      "plain": "安全事件发生后的紧急处理和恢复服务",
-      "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1, 白山云渗透测试服务方案.pptx, 白山云零信任Access2.0.pdf 2"
-    },
-    {
       "term": "信息系统审计标准",
+      "plain": "变体: ISACA",
       "category": "acronym",
       "source": "白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
-        "ISACA"
+        "isaca"
       ]
     },
     {
       "term": "WASC",
+      "plain": "变体: Web应用安全委员会",
       "category": "acronym",
       "source": "白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
-        "Web应用安全委员会"
+        "web应用安全委员会"
       ]
     },
     {
       "term": "应用安全检测",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "主机安全检测",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "网络安全检测",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "数据安全检测",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "安全意识检测",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "中华人民共和国网络安全法",
+      "plain": "变体: 网络安全法",
       "category": "concept",
       "source": "白山云渗透测试服务技术白皮书.pdf 1",
       "variants": [
@@ -2237,132 +4032,154 @@
     },
     {
       "term": "XSS Worm",
+      "plain": "",
       "category": "jargon",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "单次服务",
+      "plain": "",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "年度服务",
+      "plain": "",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "XPath注入",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "口令破解",
       "plain": "通过暴力破解、字典攻击、彩虹表等方式获取系统或应用口令的技术",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2",
+      "variants": []
     },
     {
       "term": "漏洞挖掘",
       "plain": "通过自动化工具或人工分析发现软件、系统或网络中的安全漏洞的过程",
       "category": "concept",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2",
+      "variants": []
     },
     {
       "term": "安全渗透测试报告",
       "plain": "渗透测试的最终交付物，内容包括测试目标、测试依据、测试结论、漏洞名称、漏洞描述、漏洞危害、修复建议及整体安全建议等",
       "category": "jargon",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2",
+      "variants": []
     },
     {
       "term": "APP类渗透测试",
       "plain": "针对移动应用程序（APP）的渗透测试，包括客户端安全、数据传输安全、服务端API安全等测试项目",
       "category": "jargon",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2",
+      "variants": []
     },
     {
       "term": "Nessus",
       "plain": "Tenable公司开发的漏洞扫描工具，用于自动检测系统漏洞、配置缺陷和合规性问题",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "Sqlmap",
       "plain": "开源的SQL注入漏洞检测和利用工具，支持多种数据库类型",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "Metasploit",
       "plain": "著名的渗透测试框架，提供漏洞验证、exploit开发、payload生成等功能的集成化平台",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "OWASP ZAP",
       "plain": "OWASP组织维护的开源Web应用安全扫描器，提供自动漏洞扫描和手动测试功能",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2",
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
       "variants": [
-        "ZAP",
-        " Zed Attack Proxy"
+        "zap",
+        "zed_attack_proxy"
       ]
     },
     {
       "term": "John the Ripper",
       "plain": "开源的离线口令破解工具，支持多种哈希算法的密码破解",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "mimikatz",
       "plain": "Windows凭据提取工具，可以从系统内存中提取明文密码、哈希值和Kerberos票据",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "NC",
       "plain": "Netcat的缩写，网络瑞士军刀，用于TCP/UDP连接的读写操作，常用于端口探测、数据传输和反向shell",
       "category": "acronym",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2",
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
       "variants": [
-        "Netcat"
+        "netcat"
       ]
     },
     {
       "term": "AWVS",
       "plain": "Acunetix Web Vulnerability Scanner的缩写，商业级Web应用漏洞扫描器，支持SQL注入、XSS等多种漏洞检测",
       "category": "acronym",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2",
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
       "variants": [
-        "Acunetix Web Vulnerability Scanner"
+        "acunetix_web_vulnerability_scanner"
       ]
     },
     {
       "term": "nikto",
       "plain": "开源的Web服务器扫描器，可检测服务器配置问题、危险文件和过时版本等",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "PowerSploit",
       "plain": "基于PowerShell的渗透测试框架，提供脚本注入、权限提升、持久化等后渗透利用模块",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "Fiddler",
       "plain": "HTTP/HTTPS调试代理工具，用于捕获、分析和修改Web流量",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2, 白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "variants": []
     },
     {
       "term": "白山云Web扫描器",
       "plain": "白山云自研的符合OWASP标准的Web漏洞扫描器，用于自动化检测Web应用安全漏洞",
       "category": "product",
-      "source": "白山云渗透测试服务技术白皮书.pdf 2"
+      "source": "白山云渗透测试服务技术白皮书.pdf 2",
+      "variants": []
     },
     {
       "term": "垂直越权",
+      "plain": "变体: 越权操作, 权限提升",
       "category": "jargon",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2372,6 +4189,7 @@
     },
     {
       "term": "口令爆破",
+      "plain": "变体: 暴力破解, 密码爆破",
       "category": "jargon",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2381,14 +4199,16 @@
     },
     {
       "term": "中间人攻击",
+      "plain": "变体: MITM攻击",
       "category": "concept",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
-        "MITM攻击"
+        "mitm攻击"
       ]
     },
     {
       "term": "后门",
+      "plain": "变体: 后门程序",
       "category": "jargon",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2397,6 +4217,7 @@
     },
     {
       "term": "溢出测试",
+      "plain": "变体: 缓冲区溢出测试",
       "category": "jargon",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2405,6 +4226,7 @@
     },
     {
       "term": "安全加固",
+      "plain": "变体: 系统加固, 安全整改",
       "category": "concept",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2414,11 +4236,14 @@
     },
     {
       "term": "威胁建模",
+      "plain": "",
       "category": "concept",
-      "source": "白山云渗透测试服务方案.pptx"
+      "source": "",
+      "variants": []
     },
     {
       "term": "情报搜集",
+      "plain": "变体: 信息搜集, 信息收集",
       "category": "jargon",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2428,6 +4253,7 @@
     },
     {
       "term": "复测",
+      "plain": "变体: 回归测试, 二次复测",
       "category": "jargon",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2437,6 +4263,7 @@
     },
     {
       "term": "Anti-DDoS",
+      "plain": "变体: DDoS防护",
       "category": "product",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2445,6 +4272,7 @@
     },
     {
       "term": "白山云盾YUNDUN",
+      "plain": "变体: YUNDUN",
       "category": "product",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2453,6 +4281,7 @@
     },
     {
       "term": "盾眼实验室",
+      "plain": "变体: YUNDUN盾眼实验室",
       "category": "product",
       "source": "白山云渗透测试服务方案.pptx",
       "variants": [
@@ -2463,9 +4292,9 @@
       "term": "连接器",
       "plain": "部署在企业内网的组件，建立从边缘云到企业内部应用的安全连接通道",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf, 白山云零信任Access2.0.pdf [part 1]",
       "variants": [
-        "Connector",
+        "connector",
         "服务连接器"
       ]
     },
@@ -2475,12 +4304,13 @@
       "category": "concept",
       "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2",
       "variants": [
-        "Policy Engine",
+        "policy_engine",
         "访问策略引擎"
       ]
     },
     {
       "term": "持续信任评估",
+      "plain": "变体: 持续风险评估",
       "category": "concept",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
@@ -2489,34 +4319,39 @@
     },
     {
       "term": "内网隐身",
+      "plain": "变体: 内网隐藏, 内网隐身, 攻击面隐藏",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 1",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
         "内网隐藏",
-        "内网隐身"
+        "攻击面隐藏"
       ]
     },
     {
       "term": "最小授权",
+      "plain": "变体: 最小权限, Least Privilege, 最小粒度授权",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 1",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
         "最小权限",
-        "Least Privilege",
+        "least_privilege",
         "最小粒度授权"
       ]
     },
     {
       "term": "动态授权",
+      "plain": "变体: Dynamic Authorization, 动态自适应访问控制, 上下文动态授权",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 1",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
-        "Dynamic Authorization",
-        "动态自适应访问控制"
+        "dynamic_authorization",
+        "动态自适应访问控制",
+        "上下文动态授权"
       ]
     },
     {
       "term": "ZTNA",
+      "plain": "变体: 零信任网络访问",
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
@@ -2527,16 +4362,18 @@
       "term": "SSO",
       "plain": "单点登录，允许用户使用一组凭据登录多个应用系统",
       "category": "acronym",
-      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
         "单点登录",
-        "Single Sign-On"
+        "single_sign-on",
+        "统一认证"
       ]
     },
     {
       "term": "MFA",
+      "plain": "变体: 多因素认证, 多因子认证",
       "category": "acronym",
-      "source": "白山云零信任Access2.0.pdf 1",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
         "多因素认证",
         "多因子认证"
@@ -2544,8 +4381,10 @@
     },
     {
       "term": "SIEM",
+      "plain": "",
       "category": "acronym",
-      "source": "白山云零信任Access2.0.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "SOAR",
@@ -2553,21 +4392,22 @@
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2",
       "variants": [
-        "Security Orchestration Automation and Response"
+        "security_orchestration_automation_and_response"
       ]
     },
     {
       "term": "UEBA",
       "plain": "用户与实体行为分析，利用机器学习分析用户和实体的异常行为",
       "category": "acronym",
-      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
         "用户和实体行为分析",
-        "User and Entity Behavior Analytics"
+        "user_and_entity_behavior_analytics"
       ]
     },
     {
       "term": "APT",
+      "plain": "变体: 高级持续性威胁",
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
@@ -2576,53 +4416,52 @@
     },
     {
       "term": "BYOD",
+      "plain": "",
       "category": "acronym",
-      "source": "白山云零信任Access2.0.pdf 1"
-    },
-    {
-      "term": "等级保护",
-      "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 1",
-      "variants": [
-        "等保",
-        "等保2.0",
-        "网络安全等级保护"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "数据安全网关",
+      "plain": "",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "隧道分离",
+      "plain": "变体: Split Tunneling, 分隧道",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 1",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
-        "Split Tunneling"
+        "split_tunneling",
+        "分隧道"
       ]
     },
     {
       "term": "数据脱敏",
+      "plain": "变体: 数据掩码, Data Masking",
       "category": "concept",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
         "数据掩码",
-        "Data Masking"
+        "data_masking"
       ]
     },
     {
       "term": "白山云Access",
+      "plain": "变体: Access, 零信任Access, 白山云零信任Access",
       "category": "product",
-      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任客户案例概览-20221205.pdf",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任客户案例概览-20221205.pdf, 白山云零信任客户案例概览-20221205.pdf",
       "variants": [
-        "Access",
-        "零信任Access",
-        "白山云零信任Access"
+        "access",
+        "零信任access",
+        "白山云零信任access"
       ]
     },
     {
       "term": "Canvas",
+      "plain": "变体: Baishan Canvas",
       "category": "product",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
@@ -2631,6 +4470,7 @@
     },
     {
       "term": "SDP",
+      "plain": "变体: 软件定义边界",
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
@@ -2641,45 +4481,53 @@
       "term": "IAM",
       "plain": "身份与访问管理系统，负责用户身份管理和访问权限控制",
       "category": "acronym",
-      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2",
+      "source": "白山云零信任Access2.0.pdf 1, 白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf",
       "variants": [
         "身份与访问管理",
-        "Identity and Access Management"
+        "identity_and_access_management",
+        "身份管理系统"
       ]
     },
     {
       "term": "OIDC",
+      "plain": "变体: OpenID Connect",
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
-        "OpenID Connect"
+        "openid_connect"
       ]
     },
     {
       "term": "SAML",
+      "plain": "变体: Security Assertion Markup Language",
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
-        "Security Assertion Markup Language"
+        "security_assertion_markup_language"
       ]
     },
     {
       "term": "千人千面",
+      "plain": "",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "零信任SIM卡",
+      "plain": "",
       "category": "product",
-      "source": "白山云零信任Access2.0.pdf 1"
+      "source": "",
+      "variants": []
     },
     {
       "term": "远程浏览器隔离",
+      "plain": "变体: Remote Browser Isolation, RBI",
       "category": "concept",
       "source": "白山云零信任Access2.0.pdf 1",
       "variants": [
-        "Remote Browser Isolation",
-        "RBI"
+        "remote_browser_isolation",
+        "rbi"
       ]
     },
     {
@@ -2688,20 +4536,22 @@
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 2",
       "variants": [
-        "Application Proxy"
+        "application_proxy"
       ]
     },
     {
       "term": "持续安全评估",
       "plain": "零信任架构中持续对用户行为、设备状态和访问环境进行安全风险评估的机制",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "控制引擎",
       "plain": "负责实施访问控制决策的组件，根据策略引擎的判定结果执行允许或阻断操作",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "最小化授权",
@@ -2710,44 +4560,52 @@
       "source": "白山云零信任Access2.0.pdf 2, 白山云零信任客户案例概览-20221205.pdf",
       "variants": [
         "最小权限原则",
-        "Least Privilege"
+        "least_privilege"
       ]
     },
     {
       "term": "应用门户",
       "plain": "零信任架构中统一呈现和管理企业内部应用的入口界面",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "边缘加速",
       "plain": "利用边缘节点对应用访问进行加速的技术",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "应用访问加速",
       "plain": "通过边缘云网络对企业应用的访问进行加速，提升远程办公体验",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "应用加速"
+      ]
     },
     {
       "term": "深度威胁识别",
       "plain": "利用多种检测技术对网络流量进行深度分析以识别高级威胁",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "异常拦截",
       "plain": "对检测到的异常行为和威胁进行实时阻断",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "统一管控",
       "plain": "通过云端控制台对分散的业务应用、身份权限和安全策略进行集中统一管理",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "轻量级客户端",
@@ -2763,31 +4621,36 @@
       "term": "流量牵引",
       "plain": "将用户访问流量从原始路径引导至安全边缘网络进行处理的技术",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "就近接入",
       "plain": "用户终端自动连接到地理位置上最近的边缘节点以获得最佳访问性能",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "优化选路",
       "plain": "根据实时网络状况选择最佳的传输路径以提高访问速度和稳定性",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "智能调度",
       "plain": "基于智能算法动态分配网络资源和调度请求到最优的边缘节点",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "智能选路",
       "plain": "利用智能算法实时选择最优网络路径，减少延迟和丢包",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "CPE",
@@ -2795,7 +4658,7 @@
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 2",
       "variants": [
-        "Customer Premises Equipment"
+        "customer_premises_equipment"
       ]
     },
     {
@@ -2804,14 +4667,15 @@
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 2",
       "variants": [
-        "Virtual CPE"
+        "virtual_cpe"
       ]
     },
     {
       "term": "Client Connector",
       "plain": "部署在用户终端上的连接器软件，用于建立从客户端到边缘云的安全隧道",
       "category": "product",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "Tunnel",
@@ -2823,148 +4687,151 @@
       ]
     },
     {
-      "term": "智能备源",
-      "plain": "自动检测主用资源状态，异常时智能切换到备用资源以保证服务连续性",
-      "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
-    },
-    {
       "term": "国密算法",
       "plain": "中国国家密码管理局制定的商用密码算法标准",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "机器学习引擎",
       "plain": "利用机器学习算法进行威胁检测和用户行为分析的引擎",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "规则引擎",
       "plain": "基于预定义规则进行安全检测和决策的引擎",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "身份管理中心",
       "plain": "集中管理用户身份信息、认证凭证和身份生命周期的系统",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "信任评估",
       "plain": "综合用户身份、设备状态、行为模式和环境因素进行信任等级评估",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "细粒度动态授权",
       "plain": "根据用户属性、环境上下文和行为变化实时调整访问权限的授权模式",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "边界安全",
       "plain": "传统网络安全模型中在网络边界部署的安全防护措施",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "应用跨境加速",
       "plain": "利用全球边缘节点对跨国企业应用访问进行加速，解决跨境访问延迟问题",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "SaaS应用加速",
       "plain": "通过边缘云网络加速SaaS应用的访问速度，提升用户体验",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "加密传输协议",
       "plain": "白山云自有的加密协议，用于在客户端和边缘节点之间实现安全数据传输",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "中立云安全",
       "plain": "不绑定特定云平台的中立性云安全服务，可对接多家公有云和私有云",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "管家式安全服务",
       "plain": "提供7×24小时安全专家团队的全方位安全托管和代维服务",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
-    },
-    {
-      "term": "产品托管",
-      "plain": "由安全专家团队代为管理和运维安全产品的服务模式",
-      "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
-    },
-    {
-      "term": "重保护航",
-      "plain": "在重大活动或重要时期提供专项安全保障服务",
-      "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "可编程边缘网络",
       "plain": "基于Serverless技术的可编程边缘计算平台，支持开发者自定义边缘逻辑",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "混合边缘云",
       "plain": "融合公有云、私有云和边缘节点的混合云服务模式",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "应用集成编排",
       "plain": "将多个应用和服务通过编排方式集成为统一的工作流",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "应用控制",
       "plain": "对应用访问进行精细化的权限控制和安全管理",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "行为审计",
       "plain": "对用户在系统中的操作行为进行记录和审计分析",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "访问端安全检测",
       "plain": "对发起访问的终端设备进行安全状态检测，确保设备符合安全基线",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "资产巡检",
       "plain": "对IT资产进行自动化的定期检查和安全状态评估",
       "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "IoT设备",
       "plain": "物联网设备，在零信任架构中需要纳入安全管控的终端设备",
       "category": "acronym",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2",
+      "variants": []
     },
     {
       "term": "可信云",
       "plain": "中国云计算服务可信评估体系认证",
       "category": "concept",
-      "source": "白山云零信任Access2.0.pdf 2"
+      "source": "白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf",
+      "variants": []
     },
     {
       "term": "CAS",
@@ -2972,7 +4839,7 @@
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 2",
       "variants": [
-        "Central Authentication Service"
+        "central_authentication_service"
       ]
     },
     {
@@ -2981,25 +4848,15 @@
       "category": "acronym",
       "source": "白山云零信任Access2.0.pdf 2",
       "variants": [
-        "Next-Gen SIEM"
+        "next-gen_siem"
       ]
     },
     {
       "term": "Baishan Canvas",
       "plain": "白山云推出的「网络+安全+算力」融合的边缘云平台",
       "category": "product",
-      "source": "白山云零信任Access2.0.pdf 2"
-    },
-    {
-      "term": "0Day",
-      "plain": "零日漏洞，指被发现时厂商尚未发布补丁的安全漏洞",
-      "category": "jargon",
-      "source": "白山云零信任Access2.0.pdf 2, 白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "零日漏洞",
-        "0-Day",
-        "0-day"
-      ]
+      "source": "白山云零信任Access2.0.pdf 2, 白山云零信任Access2.0竞品比对.pdf",
+      "variants": []
     },
     {
       "term": "Nday",
@@ -3007,17 +4864,138 @@
       "category": "jargon",
       "source": "白山云零信任Access2.0.pdf 2",
       "variants": [
-        "N-Day漏洞",
+        "n-day漏洞",
         "已知漏洞"
       ]
     },
     {
+      "term": "PoP",
+      "plain": "变体: 边缘节点",
+      "category": "acronym",
+      "source": "白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "边缘节点"
+      ]
+    },
+    {
+      "term": "白山云零信任Access2.0",
+      "plain": "变体: Access2.0",
+      "category": "product",
+      "source": "白山云零信任Access2.0.pdf [part 1], 白山云零信任Access2.0.pdf [part 2], 白山云零信任Access2.0.pdf [part 2], 白山云零信任Access2.0竞品比对.pdf, 白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "access2.0"
+      ]
+    },
+    {
       "term": "攻击面收敛",
+      "plain": "",
       "category": "jargon",
-      "source": "白山云零信任客户案例概览-20221205.pdf"
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "应用维度授权",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "免客户端访问",
+      "plain": "变体: 无客户端访问",
+      "category": "concept",
+      "source": "白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "无客户端访问"
+      ]
+    },
+    {
+      "term": "五维纵深防御",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "智能路由",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "多协议层加速",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "安全兜底",
+      "plain": "",
+      "category": "jargon",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "云防",
+      "plain": "变体: 云防护",
+      "category": "jargon",
+      "source": "白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "云防护"
+      ]
+    },
+    {
+      "term": "安全基座",
+      "plain": "",
+      "category": "jargon",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "连接器出向机制",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "跨境应用加速",
+      "plain": "",
+      "category": "concept",
+      "source": "",
+      "variants": []
+    },
+    {
+      "term": "安全托管",
+      "plain": "变体: MSS, 安全代维",
+      "category": "concept",
+      "source": "白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "mss",
+        "安全代维"
+      ]
+    },
+    {
+      "term": "联防联控",
+      "plain": "变体: 协同防御",
+      "category": "jargon",
+      "source": "白山云零信任Access2.0竞品比对.pdf",
+      "variants": [
+        "协同防御"
+      ]
+    },
+    {
+      "term": "零信任标准推进和测评实验室",
+      "plain": "",
+      "category": "jargon",
+      "source": "",
+      "variants": []
     },
     {
       "term": "暴露面检测",
+      "plain": "变体: 互联网暴露面检测",
       "category": "concept",
       "source": "白山互联网暴露面检测服务.pdf",
       "variants": [
@@ -3026,6 +5004,7 @@
     },
     {
       "term": "暴露面收敛",
+      "plain": "变体: 收敛暴露面",
       "category": "concept",
       "source": "白山互联网暴露面检测服务.pdf",
       "variants": [
@@ -3034,107 +5013,41 @@
     },
     {
       "term": "边界资产",
+      "plain": "",
       "category": "jargon",
-      "source": "白山互联网暴露面检测服务.pdf"
-    },
-    {
-      "term": "等保一体化服务",
-      "category": "concept",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "等保服务",
-        "等级保护服务"
-      ]
-    },
-    {
-      "term": "HVV",
-      "category": "acronym",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "护网行动",
-        "网络安全攻防实战演练"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "社工",
+      "plain": "变体: 社会工程学, Social Engineering",
       "category": "jargon",
       "source": "白山互联网暴露面检测服务.pdf",
       "variants": [
         "社会工程学",
-        "Social Engineering"
+        "social_engineering"
       ]
     },
     {
       "term": "反钓鱼",
+      "plain": "变体: 反网络钓鱼, Anti-Phishing",
       "category": "concept",
       "source": "白山互联网暴露面检测服务.pdf",
       "variants": [
         "反网络钓鱼",
-        "Anti-Phishing"
-      ]
-    },
-    {
-      "term": "重保服务",
-      "category": "concept",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "重要时期保障服务"
+        "anti-phishing"
       ]
     },
     {
       "term": "应急响应服务",
+      "plain": "",
       "category": "concept",
-      "source": "白山互联网暴露面检测服务.pdf"
-    },
-    {
-      "term": "SD-WAN",
-      "category": "acronym",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "软件定义广域网"
-      ]
-    },
-    {
-      "term": "零信任安全",
-      "category": "concept",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "零信任",
-        "Zero Trust"
-      ]
-    },
-    {
-      "term": "边缘云",
-      "category": "concept",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "边缘云服务",
-        "Edge Cloud"
-      ]
-    },
-    {
-      "term": "ISO 27001",
-      "category": "acronym",
-      "source": "白山互联网暴露面检测服务.pdf"
-    },
-    {
-      "term": "PCI-DSS",
-      "category": "acronym",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "支付卡行业数据安全标准"
-      ]
-    },
-    {
-      "term": "CMMI",
-      "category": "acronym",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "软件能力成熟度模型"
-      ]
+      "source": "",
+      "variants": []
     },
     {
       "term": "CCIA",
+      "plain": "变体: 中国网络安全产业联盟",
       "category": "acronym",
       "source": "白山互联网暴露面检测服务.pdf",
       "variants": [
@@ -3143,6 +5056,7 @@
     },
     {
       "term": "SOC 2",
+      "plain": "变体: 服务组织控制报告",
       "category": "acronym",
       "source": "白山互联网暴露面检测服务.pdf",
       "variants": [
@@ -3150,17 +5064,39 @@
       ]
     },
     {
-      "term": "安全意识培训",
-      "category": "concept",
-      "source": "白山互联网暴露面检测服务.pdf"
+      "term": "yundun_product",
+      "plain": "自动从事实抽取创建: uses → 纵深安全加速",
+      "category": "term",
+      "source": "08-云盾Web安全加速.pptx",
+      "variants": []
     },
     {
-      "term": "攻防演练",
-      "category": "concept",
-      "source": "白山互联网暴露面检测服务.pdf",
-      "variants": [
-        "攻防演练服务"
-      ]
+      "term": "web安全加速_product",
+      "plain": "自动从事实抽取创建: supports → ipv4/ipv6双栈",
+      "category": "term",
+      "source": "08-云盾Web安全加速.pptx",
+      "variants": []
+    },
+    {
+      "term": "眼密爆破",
+      "plain": "自动从事实抽取创建: used_in → 攻击获取权限",
+      "category": "term",
+      "source": "XXX公司互联网暴露面检测报告模版.docx",
+      "variants": []
+    },
+    {
+      "term": "保密性原则",
+      "plain": "自动从事实抽取创建: used_in → 渗透测试",
+      "category": "term",
+      "source": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "variants": []
+    },
+    {
+      "term": "自动机算法核心驱动引擎",
+      "plain": "自动从事实抽取创建: uses → 规则检测引擎",
+      "category": "term",
+      "source": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "variants": []
     }
   ]
 }

@@ -1,0 +1,141 @@
+{
+  "edges": [
+    {
+      "id": "c59b5c15",
+      "source": "四层业务",
+      "relation": "used_in",
+      "target": "app内部api调用",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "只有在app内，api接口调用，或者软件内部，直接针对 ip+端口发起网络请求的业务，属于四层业务",
+      "category": "use_case"
+    },
+    {
+      "id": "2f271606",
+      "source": "四层业务",
+      "relation": "used_in",
+      "target": "软件内部网络请求",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "只有在app内，api接口调用，或者软件内部，直接针对 ip+端口发起网络请求的业务，属于四层业务",
+      "category": "use_case"
+    },
+    {
+      "id": "5d672609",
+      "source": "四层业务",
+      "relation": "requires",
+      "target": "客户能修改代码",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "业务可以修改代码，本身具有一定的代码修改能力的客户才行",
+      "category": "requirement"
+    },
+    {
+      "id": "35f89fec",
+      "source": "tcp安全加速",
+      "relation": "supports",
+      "target": "四层业务",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "用户的实际业务是通过：ip+端口 这种形式访问的，属于四层业务 ... 通过tcp安全加速来接入",
+      "category": "capability"
+    },
+    {
+      "id": "66fa810c",
+      "source": "tcp安全加速",
+      "relation": "uses",
+      "target": "cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "将原本对源ip+端口发起网络请求的代码，改成对 cname值 +端口发起网络请求",
+      "category": "architecture"
+    },
+    {
+      "id": "85d1f4de",
+      "source": "tcp安全加速",
+      "relation": "uses",
+      "target": "高防ip",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "通过代码将cname值解析出来高防ip，接着对解析出来的高防ip+端口发起网络请求",
+      "category": "architecture"
+    },
+    {
+      "id": "0e38d004",
+      "source": "tcp安全加速",
+      "relation": "requires",
+      "target": "监听代码",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "要新增监听代码，来实时判断cname值解析的ip是否有变动",
+      "category": "requirement"
+    },
+    {
+      "id": "TCP__--8e48769a",
+      "source": "tcp套餐",
+      "relation": "provides",
+      "target": "节点分配_国内/海外",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "开通tcp套餐，分配节点，根据用户业务形态，分配海外或者国内节点",
+      "category": "capability"
+    },
+    {
+      "id": "TCP__--d71874bf",
+      "source": "tcp套餐",
+      "relation": "provides",
+      "target": "默认50条转发规则",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "套餐默认转发规则为50条，扩容50条一组起步",
+      "category": "capability"
+    },
+    {
+      "id": "TCP__--af14c5e9",
+      "source": "tcp套餐",
+      "relation": "provides",
+      "target": "cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "每个tcp套餐都有一个cname值，将此cname值提供给客户",
+      "category": "capability"
+    },
+    {
+      "id": "66d68c1a",
+      "source": "web安全加速",
+      "relation": "prevents",
+      "target": "浏览器直接ip+端口访问",
+      "confidence": "medium",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "如果用户的ip+端口的访问形式是直接在浏览器中输入的...属于七层业务，且无法接入我司防护",
+      "category": "competitive"
+    },
+    {
+      "id": "80bc1997",
+      "source": "源端口",
+      "relation": "used_in",
+      "target": "连通性测试",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "我们能做的是测试节点到源端口是否通",
+      "category": "use_case"
+    },
+    {
+      "id": "eb7ecb27",
+      "source": "节点",
+      "relation": "used_in",
+      "target": "tcp安全加速网络",
+      "confidence": "medium",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "分配节点，根据用户业务形态，分配海外或者国内节点",
+      "category": "architecture"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16519,
+    "output_tokens": 2873,
+    "total_tokens": 19392,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 22643
+  }
+}

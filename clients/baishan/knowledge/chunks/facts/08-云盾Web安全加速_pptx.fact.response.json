@@ -1,0 +1,241 @@
+{
+  "edges": [
+    {
+      "id": "YUNDUN--51019cbe",
+      "source": "yundun",
+      "relation": "provides",
+      "target": "一站式数字业务安全与加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "以纵深安全加速的产品理念，运用零信任安全思想，融合全球智能边缘安全平台，一站式解决数字业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--b6f2f4be",
+      "source": "yundun",
+      "relation": "supports",
+      "target": "shcert",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "YUNDUN作为国家应急响应中心SHCERT技术支撑单位",
+      "category": "use_case"
+    },
+    {
+      "id": "YUNDUN--bf43e373",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "日均清洗600gbps_ddos",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "日均清洗DDoS峰值600Gbps以上",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--10ea0ca1",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "iso_27001",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "通过GB/T22080-2016/ISO/IEC27001:2013",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--1659ecba",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "高新技术企业认证",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "获得高新技术企业认证",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--ab05e6fc",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "等级保护",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "YUNDUN云平台通过信息系统安全等级保护三级认证",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--fa1f8cc2",
+      "source": "yundun",
+      "relation": "complies_with",
+      "target": "cnnvd",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "产品通过公安部、CNNVD的权威认证",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--5e152609",
+      "source": "yundun",
+      "relation": "uses",
+      "target": "智能边缘安全平台",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "融合全球智能边缘安全平台",
+      "category": "architecture"
+    },
+    {
+      "id": "YUNDUN--9f1cdf49",
+      "source": "yundun",
+      "relation": "uses",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "运用零信任安全思想",
+      "category": "concept"
+    },
+    {
+      "id": "YUNDUN--ca15950e",
+      "source": "yundun",
+      "relation": "uses",
+      "target": "纵深安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "以纵深安全加速的产品理念",
+      "category": "concept"
+    },
+    {
+      "id": "3b227cc4",
+      "source": "web安全加速",
+      "relation": "supports",
+      "target": "ipv4/ipv6双栈",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "Web安全加速 Web/API一站式安全加速服务，IPv4/IPv6双栈自适应",
+      "category": "capability"
+    },
+    {
+      "id": "02ee404f",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "替身安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "Web安全加速 正常访客（CDN） DDoS/CC 黑客渗透 爬虫Bot 替身安全",
+      "category": "capability"
+    },
+    {
+      "id": "78dbff9e",
+      "source": "web应用防火墙",
+      "relation": "uses",
+      "target": "语义语法分析引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "智能边缘安全平台 AI实时决策引擎 语义语法分析引擎 威胁情报 智能解码引擎 规则检测引擎",
+      "category": "architecture"
+    },
+    {
+      "id": "458e34db",
+      "source": "web应用防火墙",
+      "relation": "uses",
+      "target": "智能解码引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "智能解码引擎 规则检测引擎",
+      "category": "architecture"
+    },
+    {
+      "id": "117d0f9a",
+      "source": "web应用防火墙",
+      "relation": "uses",
+      "target": "规则检测引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "规则检测引擎",
+      "category": "architecture"
+    },
+    {
+      "id": "27f79630",
+      "source": "web应用防火墙",
+      "relation": "prevents",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "漏洞攻击防护 基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击",
+      "category": "capability"
+    },
+    {
+      "id": "bf04e690",
+      "source": "web应用防火墙",
+      "relation": "prevents",
+      "target": "xss攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "capability"
+    },
+    {
+      "id": "35ca742c",
+      "source": "web应用防火墙",
+      "relation": "provides",
+      "target": "web蜜网",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "Web应用防火墙-应用安全 Webshell防护/Web蜜网",
+      "category": "capability"
+    },
+    {
+      "id": "74823b4c",
+      "source": "web应用防火墙",
+      "relation": "provides",
+      "target": "内容防篡改",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "内容安全：网站快照，内容防篡改",
+      "category": "capability"
+    },
+    {
+      "id": "78f68066",
+      "source": "web应用防火墙",
+      "relation": "provides",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "网站快照 支持分时分区域网站快照功能",
+      "category": "capability"
+    },
+    {
+      "id": "7184039d",
+      "source": "web应用防火墙",
+      "relation": "prevents",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "CC攻击防护 应用层CC攻击识别算法防御引擎",
+      "category": "capability"
+    },
+    {
+      "id": "c9673b7e",
+      "source": "web安全加速",
+      "relation": "provides",
+      "target": "全网联动",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "全网联动 对于所有Cc攻击会话特征全网同步实时生效",
+      "category": "capability"
+    },
+    {
+      "id": "e06a03e7",
+      "source": "web应用防火墙",
+      "relation": "provides",
+      "target": "精准访问控制",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "精准访问控制 针对七层提供精准化访问控制台",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18208,
+    "output_tokens": 4096,
+    "total_tokens": 22304,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 30063
+  }
+}

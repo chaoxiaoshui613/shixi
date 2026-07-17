@@ -1,0 +1,71 @@
+{
+  "edges": [
+    {
+      "id": "______Access2_0--9331d744",
+      "source": "白山云零信任access2.0",
+      "relation": "provides",
+      "target": "攻击面收敛",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "某招聘企业消除安全边界，抵御内外安全威胁 构建以身份为中心的零信任安全体系，助力各分支机构及外部合作伙伴安全便捷办公。互联网应用攻击面收敛；",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--ffc1edc9",
+      "source": "白山云零信任access2.0",
+      "relation": "provides",
+      "target": "内网隐身",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "资源隐藏，攻击免疫，如log4j2；",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--d3e0e258",
+      "source": "白山云零信任access2.0",
+      "relation": "uses",
+      "target": "轻量级客户端",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "轻量级客户端将流量牵引至全球边缘云网络，实现企业海内外应用的高效安全访问",
+      "category": "architecture"
+    },
+    {
+      "id": "______Access2_0--3a00acc0",
+      "source": "白山云零信任access2.0",
+      "relation": "provides",
+      "target": "流量牵引",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "轻量级客户端将流量牵引至全球边缘云网络",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--e3f5baa1",
+      "source": "白山云零信任access2.0",
+      "relation": "supports",
+      "target": "就近接入",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "就近接入（全球）",
+      "category": "capability"
+    },
+    {
+      "id": "______Access2_0--b3e103b0",
+      "source": "白山云零信任access2.0",
+      "relation": "supports",
+      "target": "智能选路",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "智能选路",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18354,
+    "output_tokens": 4096,
+    "total_tokens": 22450,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 30526
+  }
+}
