@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "id": "零信任安全:synonym_of:零信任",
+      "source": "零信任安全",
+      "relation": "synonym_of",
+      "target": "零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "构建以身份为中心的零信任安全体系；基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:competes_with:vpn",
+      "source": "零信任安全",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "企业逐步摒弃传统VPN方式远程办公，使用Access进行无感远程办公，替代VPN",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:sso",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "sso",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "已对接SSO；微信工作台SSO登录，对接企微身份认证",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:mfa",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "mfa",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "安全加固，多因子身份验证",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:持续信任评估",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "持续信任评估",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "持续安全评估；用户行为分析，全环节联动",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:威胁情报",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "平台实时更新威胁情报，漏洞补丁一键下发",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:ueba",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "ueba",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "用户行为分析，全环节联动，随时响应；UEBA",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:边缘云平台",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "白山通过采用基于SASE的边缘云平台，利用平台SD-WAN+零信任的组合能力",
+      "category": "relation"
+    },
+    {
+      "id": "client_connector:is_a:连接器",
+      "source": "client_connector",
+      "relation": "is_a",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "Client Connector (L4-L7 tunnel)；连接器出向机制",
+      "category": "relation"
+    },
+    {
+      "id": "sase架构:depends_on:零信任安全",
+      "source": "sase架构",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "SASE云端控制中心；白山凭借Baishan Canvas平台获评信通院SASE成熟度能力先进级",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 19460,
+    "output_tokens": 2969,
+    "total_tokens": 22429,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 25070
+  }
+}

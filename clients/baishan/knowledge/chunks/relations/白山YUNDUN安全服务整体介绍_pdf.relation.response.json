@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "id": "等保一体化服务:depends_on:等级保护",
+      "source": "等保一体化服务",
+      "relation": "depends_on",
+      "target": "等级保护",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "等保一体化服务 帮助企业客户通过国家等级保护测评",
+      "category": "relation"
+    },
+    {
+      "id": "互联网暴露面检测:depends_on:信息资产",
+      "source": "互联网暴露面检测",
+      "relation": "depends_on",
+      "target": "信息资产",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:part_of:边缘云平台",
+      "source": "cdn",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan:part_of:边缘云平台",
+      "source": "sd-wan",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:part_of:边缘云平台",
+      "source": "零信任安全",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:part_of:边缘云平台",
+      "source": "web应用防火墙",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:边缘云平台",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "api全生命周期管理:part_of:边缘云平台",
+      "source": "api全生命周期管理",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:hvv",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "hvv",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "重要时期（HVV、重要会议、节假日等）提供全周期的保障服务",
+      "category": "relation"
+    },
+    {
+      "id": "应急响应服务:is_a:应急响应",
+      "source": "应急响应服务",
+      "relation": "is_a",
+      "target": "应急响应",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响扩散",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 20038,
+    "output_tokens": 4634,
+    "total_tokens": 24672,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 34258
+  }
+}

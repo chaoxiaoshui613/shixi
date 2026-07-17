@@ -38,7 +38,7 @@
       "白山互联网暴露面检测服务.pdf"
     ],
     "entity_count": 591,
-    "edge_count": 1389
+    "edge_count": 1709
   },
   "entities": [
     {
@@ -15334,15 +15334,6 @@
       "context": "YUNDUN盾眼实验室持续十年进行安全攻防研究，通过长期攻防对抗，积累了上万条渗透测试用例，及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中。"
     },
     {
-      "id": "2052da80",
-      "source": "信息安全服务规范",
-      "relation": "part_of",
-      "target": "ccrc认证体系",
-      "confidence": "medium",
-      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
-      "context": "CCRC-ISV-C01: 2025 — 信息安全服务规范标准编号，CCRC发布的信息安全服务资质认证的技术规范文件。"
-    },
-    {
       "id": "Nessus--5c3c8c43",
       "source": "nessus",
       "relation": "used_in",
@@ -15831,16 +15822,6 @@
       "source_file": "白山云零信任客户案例概览-20221205.pdf",
       "context": "通过信通院零信任安全能力评估（全国九家之一）并被选任'零信任标准推进和测评实验室'副理事长单位",
       "category": "compliance"
-    },
-    {
-      "id": "___Access--0016d783",
-      "source": "白山云access",
-      "relation": "part_of",
-      "target": "baishan_canvas平台",
-      "confidence": "high",
-      "source_file": "白山云零信任客户案例概览-20221205.pdf",
-      "context": "白山云凭借其Baishan Canvas平台强大的'网络+安全+算力'能力",
-      "category": "architecture"
     },
     {
       "id": "___Access--e60b67ca",
@@ -16841,6 +16822,3226 @@
       "source_file": "白山YUNDUN安全服务整体介绍.pdf",
       "context": "SOC 2 (服务组织控制报告)",
       "category": "compliance"
+    },
+    {
+      "id": "0day:synonym_of:0day漏洞",
+      "source": "0day",
+      "relation": "synonym_of",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "0day漏洞虚拟补丁 0day漏洞快速防护",
+      "category": "relation"
+    },
+    {
+      "id": "ddos:synonym_of:ddos攻击",
+      "source": "ddos",
+      "relation": "synonym_of",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "第一家提供不计量抗DDoS服务 和 无计量DDoS防御",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:语义语法分析引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "语义语法分析引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "基于AI+语义+规则多引擎驱动，图中列出语义语法分析引擎",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制:part_of:web应用防火墙",
+      "source": "精准访问控制",
+      "relation": "part_of",
+      "target": "web应用防火墙",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "精准访问控制出现在Web应用防火墙功能列表中",
+      "category": "relation"
+    },
+    {
+      "id": "蜜网牵引:part_of:精准访问控制",
+      "source": "蜜网牵引",
+      "relation": "part_of",
+      "target": "精准访问控制",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "处置动作 支持阻断、封禁、放行、人机验证、蜜网牵引、重定向等",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:内容安全",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "内容安全 支持分区域、分时间对外提供快照访问控制及敏感信息过滤服务 网站快照",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:atd智能引擎",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "atd智能引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:威胁情报库",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    },
+    {
+      "id": "全网联动:part_of:防cc攻击",
+      "source": "全网联动",
+      "relation": "part_of",
+      "target": "防cc攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "全网联动 对于所有Cc攻击会话特征全网同步实时生效",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:is_a:欺骗防御技术",
+      "source": "web蜜网",
+      "relation": "is_a",
+      "target": "欺骗防御技术",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "Web蜜网 针对高风险攻击者使用的工具及其攻击手法的诱捕技术",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:纵深安全加速",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "纵深安全加速",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "以纵深安全加速的产品理念",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:零信任安全",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "运用零信任安全思想",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:智能边缘安全平台",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "智能边缘安全平台",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "融合全球智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:is_a:安全加速",
+      "source": "web安全加速",
+      "relation": "is_a",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "Web安全加速 Web/API一站式安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:web安全加速",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "无计量DDoS防御 出现在Web安全加速产品介绍中",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:part_of:web应用防火墙",
+      "source": "漏洞攻击防护",
+      "relation": "part_of",
+      "target": "web应用防火墙",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "漏洞攻击防护 作为Web应用防火墙的一个子功能",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:规则检测引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "规则检测引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "基于AI+语义+规则多引擎驱动，图中列出规则检测引擎",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:机器学习模型检测引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "机器学习模型检测引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "基于AI+语义+规则多引擎驱动，AI指机器学习引擎",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:智能解码引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能解码引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "架构图中列出智能解码引擎作为WAF组件",
+      "category": "relation"
+    },
+    {
+      "id": "四层业务:depends_on:tcp安全加速",
+      "source": "四层业务",
+      "relation": "depends_on",
+      "target": "tcp安全加速",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "只有在app内，api接口调用，或者软件内部，直接针对ip+端口发起网络请求的业务，属于四层业务，比如在代码中：socket（1.1.1.2,80），这种业务可以接入，通过tcp安全加速来接入",
+      "category": "relation"
+    },
+    {
+      "id": "四层业务:depends_on:四层转发",
+      "source": "四层业务",
+      "relation": "depends_on",
+      "target": "四层转发",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "因为四层转发要修改软件内部代码",
+      "category": "relation"
+    },
+    {
+      "id": "七层业务:depends_on:web安全加速",
+      "source": "七层业务",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "一般的域名业务为七层转发，在web安全加速那边添加配置接入",
+      "category": "relation"
+    },
+    {
+      "id": "七层业务:depends_on:七层转发",
+      "source": "七层业务",
+      "relation": "depends_on",
+      "target": "七层转发",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "一般的域名业务为七层转发",
+      "category": "relation"
+    },
+    {
+      "id": "tcp套餐:part_of:tcp安全加速",
+      "source": "tcp套餐",
+      "relation": "part_of",
+      "target": "tcp安全加速",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "第一步，开通tcp套餐，分配节点，根据用户业务形态，分配海外或者国内节点",
+      "category": "relation"
+    },
+    {
+      "id": "转发规则:part_of:tcp套餐",
+      "source": "转发规则",
+      "relation": "part_of",
+      "target": "tcp套餐",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "套餐默认转发规则为50条，扩容50条一组起步",
+      "category": "relation"
+    },
+    {
+      "id": "cname值:part_of:tcp套餐",
+      "source": "cname值",
+      "relation": "part_of",
+      "target": "tcp套餐",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "每个tcp套餐都有一个cname值，将此cname值提供给客户",
+      "category": "relation"
+    },
+    {
+      "id": "监听代码:depends_on:cname值",
+      "source": "监听代码",
+      "relation": "depends_on",
+      "target": "cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "要新增监听代码，来实时判断cname值解析的ip是否有变动",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:depends_on:cname值",
+      "source": "高防ip",
+      "relation": "depends_on",
+      "target": "cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "先在代码中，通过代码将cname值解析出来高防ip",
+      "category": "relation"
+    },
+    {
+      "id": "节点:part_of:tcp安全加速网络",
+      "source": "节点",
+      "relation": "part_of",
+      "target": "tcp安全加速网络",
+      "confidence": "medium",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "第一步，开通tcp套餐，分配节点，根据用户业务形态，分配海外或者国内节点",
+      "category": "relation"
+    },
+    {
+      "id": "信息系统安全运维:is_a:信息安全服务资质",
+      "source": "信息系统安全运维",
+      "relation": "is_a",
+      "target": "信息安全服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "三级服务资质:is_a:信息安全服务资质",
+      "source": "三级服务资质",
+      "relation": "is_a",
+      "target": "信息安全服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc-isv-c01:_2025:synonym_of:信息安全服务规范",
+      "source": "ccrc-isv-c01:_2025",
+      "relation": "synonym_of",
+      "target": "信息安全服务规范",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc-isv-r01:_2025:synonym_of:信息安全服务资质认证实施规则",
+      "source": "ccrc-isv-r01:_2025",
+      "relation": "synonym_of",
+      "target": "信息安全服务资质认证实施规则",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:ccrc-isv-c01:_2025",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "ccrc-isv-c01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "兹证明 上海云盾信息技术有限公司 统一社会信用代码：913101125791845496 信息安全应急处理服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:ccrc-isv-r01:_2025",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "ccrc-isv-r01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "兹证明 ... 信息安全应急处理服务资质符合 ... CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:定期监督",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "定期监督",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "证书有效期内本证书的有效性依据发证机构的定期监督获得保持",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:三级服务资质",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "三级服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "信息安全应急处理服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "首次颁证日期:part_of:信息安全服务资质认证证书",
+      "source": "首次颁证日期",
+      "relation": "part_of",
+      "target": "信息安全服务资质认证证书",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf, CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书包含首次颁证日期: 2025年12月5日",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全应急处理服务:depends_on:三级服务资质",
+      "source": "信息安全应急处理服务",
+      "relation": "depends_on",
+      "target": "三级服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "信息安全应急处理服务资质符合 ... 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估服务资质:is_a:信息安全服务资质",
+      "source": "信息安全风险评估服务资质",
+      "relation": "is_a",
+      "target": "信息安全服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "信息安全风险评估服务资质符合...三级服务资质要求（属于信息安全服务资质的一种）",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估服务资质:depends_on:ccrc-isv-c01:_2025",
+      "source": "信息安全风险评估服务资质",
+      "relation": "depends_on",
+      "target": "ccrc-isv-c01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "信息安全风险评估服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估服务资质:depends_on:ccrc-isv-r01:_2025",
+      "source": "信息安全风险评估服务资质",
+      "relation": "depends_on",
+      "target": "ccrc-isv-r01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "信息安全风险评估服务资质符合 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:信息安全风险评估服务资质",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "信息安全风险评估服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书载明信息安全风险评估服务资质符合要求",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:ccrc",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "ccrc",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书由CCRC颁发",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:信息安全风险评估服务资质",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "信息安全风险评估服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得信息安全风险评估服务资质认证",
+      "category": "relation"
+    },
+    {
+      "id": "定期监督:part_of:信息安全服务资质认证证书",
+      "source": "定期监督",
+      "relation": "part_of",
+      "target": "信息安全服务资质认证证书",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书有效期内本证书的有效性依据发证机构的定期监督获得保持",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估服务资质:depends_on:信息安全风险评估服务",
+      "source": "信息安全风险评估服务资质",
+      "relation": "depends_on",
+      "target": "信息安全风险评估服务",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "资质认证针对信息安全风险评估服务能力",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:yundun",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "yundun",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书颁发给上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc-isv-c01:_2025:is_a:信息安全服务规范",
+      "source": "ccrc-isv-c01:_2025",
+      "relation": "is_a",
+      "target": "信息安全服务规范",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc-isv-r01:_2025:is_a:信息安全服务资质认证实施规则",
+      "source": "ccrc-isv-r01:_2025",
+      "relation": "is_a",
+      "target": "信息安全服务资质认证实施规则",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:init接口",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "init接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用init接口初始化，传入参数accesskey、UUID（两个参数必填，必须调用）。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:getserveripandport接口",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "getserveripandport接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用getServerIPAndPort接口获取本地代理IP以及端口（必须调用）。",
+      "category": "relation"
+    },
+    {
+      "id": "轮询:is_a:负载均衡模式",
+      "source": "轮询",
+      "relation": "is_a",
+      "target": "负载均衡模式",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf, Web安全加速操作手册.pdf [part 1], Web安全加速解决方案.pdf",
+      "context": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端IP回源IP固定为一个。",
+      "category": "relation"
+    },
+    {
+      "id": "ip哈希:is_a:负载均衡模式",
+      "source": "ip哈希",
+      "relation": "is_a",
+      "target": "负载均衡模式",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf, Web安全加速操作手册.pdf [part 1], Web安全加速解决方案.pdf",
+      "context": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端IP回源IP固定为一个。",
+      "category": "relation"
+    },
+    {
+      "id": "端口转发:is_a:转发规则",
+      "source": "端口转发",
+      "relation": "is_a",
+      "target": "转发规则",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "控制台转发规则配置方式分为两种：1）端口转发 2）域名+端口转发",
+      "category": "relation"
+    },
+    {
+      "id": "域名+端口转发:is_a:转发规则",
+      "source": "域名+端口转发",
+      "relation": "is_a",
+      "target": "转发规则",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "控制台转发规则配置方式分为两种：1）端口转发 2）域名+端口转发",
+      "category": "relation"
+    },
+    {
+      "id": "本地代理:synonym_of:安全代理",
+      "source": "本地代理",
+      "relation": "synonym_of",
+      "target": "安全代理",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用getServerIPAndPort接口获取本地代理IP以及端口。向本地代理发起HTTP请求时，需要设置请求头中的host为真实的业务域名。",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:源服务器",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "源服务器",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "源配置：配置回源IP以及对应的回原端口，该端口为真实业务端口。",
+      "category": "relation"
+    },
+    {
+      "id": "心跳机制:depends_on:tcp转发",
+      "source": "心跳机制",
+      "relation": "depends_on",
+      "target": "tcp转发",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "心跳机制要通过业务层面做判断，接入sdk后，业务数据走的是TCP转发，单纯看网络连通性并不准确。",
+      "category": "relation"
+    },
+    {
+      "id": "语义检测引擎:synonym_of:语义分析引擎",
+      "source": "语义检测引擎",
+      "relation": "synonym_of",
+      "target": "语义分析引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "基于语义分析引擎、规则引擎和机器学习引擎三大部分；语义检测引擎，主要用于应对各种绕过手法",
+      "category": "relation"
+    },
+    {
+      "id": "内容安全模块:part_of:web安全加速",
+      "source": "内容安全模块",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "内容安全模块包含网页快照和内容替换两部分，是Web安全加速产品的重要组成部分",
+      "category": "relation"
+    },
+    {
+      "id": "网页快照:part_of:内容安全模块",
+      "source": "网页快照",
+      "relation": "part_of",
+      "target": "内容安全模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "内容安全模块包含网页快照和内容替换两部分",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:part_of:内容安全模块",
+      "source": "内容替换",
+      "relation": "part_of",
+      "target": "内容安全模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "内容安全模块包含网页快照和内容替换两部分",
+      "category": "relation"
+    },
+    {
+      "id": "引流模块:part_of:ads",
+      "source": "引流模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1], Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS的组件之一，通过BGP/OSPF等路由协议通告被防护IP的32位路由信息",
+      "category": "relation"
+    },
+    {
+      "id": "黑洞模块:part_of:ads",
+      "source": "黑洞模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1], Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS的组件之一，当攻击流量达到ADS入向带宽极限时，通过路由通告通知上层交换机将目标IP黑洞掉",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:part_of:ads",
+      "source": "检测防御模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1], Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析模块:part_of:ads",
+      "source": "大数据分析模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1], Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS的组件之一，通过多维度信息关联分析形成IP画像和IP信誉库",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:depends_on:有限状态机",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "depends_on",
+      "target": "有限状态机",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "通过构造出的一个有限状态机，对请求报文内容，从前向后，游标式扫描",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:depends_on:多模式匹配",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "depends_on",
+      "target": "多模式匹配",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "在扫描的过程中，可以同时发现所有感兴趣的项，即多模式匹配过程",
+      "category": "relation"
+    },
+    {
+      "id": "智能解码引擎:depends_on:自动机算法核心驱动引擎",
+      "source": "智能解码引擎",
+      "relation": "depends_on",
+      "target": "自动机算法核心驱动引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "智能解码引擎的驱动仍然是依靠自动机算法核心驱动引擎",
+      "category": "relation"
+    },
+    {
+      "id": "规则检测引擎:depends_on:正则表达式",
+      "source": "规则检测引擎",
+      "relation": "depends_on",
+      "target": "正则表达式",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "多数规则是基于正则表达式模式匹配，无论从性能方面考虑，还是处理速度上",
+      "category": "relation"
+    },
+    {
+      "id": "语义检测引擎:depends_on:sql注入",
+      "source": "语义检测引擎",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "语义检测引擎，主要用于应对各种绕过手法，目前支持SQL注入语义检测",
+      "category": "relation"
+    },
+    {
+      "id": "语义检测引擎:depends_on:xss注入",
+      "source": "语义检测引擎",
+      "relation": "depends_on",
+      "target": "xss注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "支持SQL注入语义检测和XSS注入语义检测",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:sql注入",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:xss注入",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "xss注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:命令执行",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "命令执行",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护",
+      "category": "relation"
+    },
+    {
+      "id": "全网实时下发:depends_on:安全策略管理系统",
+      "source": "全网实时下发",
+      "relation": "depends_on",
+      "target": "安全策略管理系统",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色...策略发布时，会发布到生产环境中的配置集群",
+      "category": "relation"
+    },
+    {
+      "id": "威胁情报库:enhances:bot行为管理",
+      "source": "威胁情报库",
+      "relation": "enhances",
+      "target": "bot行为管理",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "Bot行为管理和CC攻击还可另外配置YUNDUN的威胁情报库，通过二者的结合，可精准甄别",
+      "category": "relation"
+    },
+    {
+      "id": "威胁情报库:enhances:防cc攻击",
+      "source": "威胁情报库",
+      "relation": "enhances",
+      "target": "防cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "Bot行为管理和CC攻击还可另外配置YUNDUN的威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:语义分析引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "语义分析引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "YUNDUN基于AI+语义+规则多引擎驱动",
+      "category": "relation"
+    },
+    {
+      "id": "引流模块:depends_on:bgp",
+      "source": "引流模块",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "支持BGP、OSPF等多种路由协议方式的流量牵引，ADS与上层交换机（路由器）建立BGP或OSPF邻居",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:geoip过滤",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "geoip过滤",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:黑白名单过滤",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "黑白名单过滤",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:ip信誉库",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "ip信誉库",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:cdn",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN依靠集团CDN能力的结合得到解决。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:saas",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "saas",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN Web安全加速是完全基于SaaS(软件即服务)模式为用户业务系统提供安全服务",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度系统:depends_on:边缘节点",
+      "source": "智能调度系统",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN智能调度系统根据业务系统访客分布、全局边缘节点质量、源站线路、运营商分布、攻击数据等信息结合智能风控调度策略为站点调取最优边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "多路复用:part_of:http2",
+      "source": "多路复用",
+      "relation": "part_of",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "自动启用HTTP2，HTTP2的多路复用、Header压缩、划分请求优先级、服务端推送等特性",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:cname记录",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "cname记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2], Web安全加速操作手册.pdf [part 1]",
+      "context": "新增相应的cname解析记录，记录值处输入YUNDUN服务别名",
+      "category": "relation"
+    },
+    {
+      "id": "ns接入:depends_on:ns记录",
+      "source": "ns接入",
+      "relation": "depends_on",
+      "target": "ns记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "记录类型YUNDUN支持A记录、CNAME记录、MX记录、TXT记录，NS记录、AAAA记录以及SRV记录。",
+      "category": "relation"
+    },
+    {
+      "id": "dns安全加速:depends_on:ns接入",
+      "source": "dns安全加速",
+      "relation": "depends_on",
+      "target": "ns接入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "使用NS方式接入的域名可以额外免费享受DNS安全加速服务。",
+      "category": "relation"
+    },
+    {
+      "id": "全链路https:depends_on:证书管理",
+      "source": "全链路https",
+      "relation": "depends_on",
+      "target": "证书管理",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "支持HTTPS安全加速，提供证书管理和全链路https安全加速方案。",
+      "category": "relation"
+    },
+    {
+      "id": "缓存策略:part_of:页面加速",
+      "source": "缓存策略",
+      "relation": "part_of",
+      "target": "页面加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN云安全节点提供精细化缓存能力，客户可按需配置缓存策略，支持后缀名、精准匹配、模糊匹配、目录、游客等多种缓存类型",
+      "category": "relation"
+    },
+    {
+      "id": "动态加速:depends_on:动态智能路由",
+      "source": "动态加速",
+      "relation": "depends_on",
+      "target": "动态智能路由",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "边缘节点在接到请求转发回源过程中，会基于动态智能路由系统，选择探测结果中最优的回源路径。通过私有传输协议优化和专属私有链路，保障动态内容加速",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:part_of:云安全加速",
+      "source": "web安全加速",
+      "relation": "part_of",
+      "target": "云安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "选择【云安全加速--Web 安全加速—业务列表】",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:is_a:接入方式",
+      "source": "cname接入",
+      "relation": "is_a",
+      "target": "接入方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "CNAME模式...通过在您的DNS服务商添加该CNAME记录，则可实现网站加速。",
+      "category": "relation"
+    },
+    {
+      "id": "ns接入:is_a:接入方式",
+      "source": "ns接入",
+      "relation": "is_a",
+      "target": "接入方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "NS模式...须将网站托管到 YUNDUN DNS 安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "ns接入:depends_on:dns安全加速",
+      "source": "ns接入",
+      "relation": "depends_on",
+      "target": "dns安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "须将网站托管到 YUNDUN DNS 安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "cookie粘住:is_a:负载均衡模式",
+      "source": "cookie粘住",
+      "relation": "is_a",
+      "target": "负载均衡模式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1], Web安全加速解决方案.pdf",
+      "context": "支持轮询、IP哈希、COOKIE粘住等多种回源策略",
+      "category": "relation"
+    },
+    {
+      "id": "负载均衡模式:part_of:回源配置",
+      "source": "负载均衡模式",
+      "relation": "part_of",
+      "target": "回源配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "在【回源配置】点击【新增】，填写源站配置。负载均衡方式说明...",
+      "category": "relation"
+    },
+    {
+      "id": "ipv4/ipv6双栈:part_of:web安全加速",
+      "source": "ipv4/ipv6双栈",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "目前方案支持 IPv4/IPv6 双栈自适应。",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:web安全加速",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "产品特色：网站快照，内容防篡改，多次大型网络安保无一被黑",
+      "category": "relation"
+    },
+    {
+      "id": "内容防篡改:part_of:web安全加速",
+      "source": "内容防篡改",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "产品特色：网站快照，内容防篡改，多次大型网络安保无一被黑",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:part_of:web安全加速",
+      "source": "bot管理",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "产品特色：Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "智能人机识别:part_of:web安全加速",
+      "source": "智能人机识别",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "产品特色：Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制:part_of:web安全加速",
+      "source": "精准访问控制",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1]",
+      "context": "产品特色：Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "统计报表:part_of:web安全加速",
+      "source": "统计报表",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 1], Web安全加速操作手册.pdf [part 3]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—统计报表】",
+      "category": "relation"
+    },
+    {
+      "id": "回源保持长连接:depends_on:源服务器",
+      "source": "回源保持长连接",
+      "relation": "depends_on",
+      "target": "源服务器",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "回源使用连接保活可以复用现有的连接（需源服务器支持 keepalive）",
+      "category": "relation"
+    },
+    {
+      "id": "永远在线:depends_on:网站快照",
+      "source": "永远在线",
+      "relation": "depends_on",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "该功能需配合网站快照使用",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:证书管理",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "证书管理",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "在证书管理模块中上传证书。上传后须选择证书，方可开启 HTTPS加速",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:part_of:内容安全",
+      "source": "内容替换",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2], Web安全加速解决方案.pdf",
+      "context": "内容安全——5.1.6.2. 内容替换",
+      "category": "relation"
+    },
+    {
+      "id": "预热刷新:part_of:web安全加速",
+      "source": "预热刷新",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—预热刷新】",
+      "category": "relation"
+    },
+    {
+      "id": "清理缓存:part_of:预热刷新",
+      "source": "清理缓存",
+      "relation": "part_of",
+      "target": "预热刷新",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "5.3. 预热刷新 5.3.1. 清理缓存",
+      "category": "relation"
+    },
+    {
+      "id": "缓存预热:part_of:预热刷新",
+      "source": "缓存预热",
+      "relation": "part_of",
+      "target": "预热刷新",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "5.3.2. 缓存预热",
+      "category": "relation"
+    },
+    {
+      "id": "整站刷新:is_a:清理缓存",
+      "source": "整站刷新",
+      "relation": "is_a",
+      "target": "清理缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "支持对指定域名整站、指定 URL及指定目录刷新",
+      "category": "relation"
+    },
+    {
+      "id": "指定url刷新:is_a:清理缓存",
+      "source": "指定url刷新",
+      "relation": "is_a",
+      "target": "清理缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "支持对指定域名整站、指定 URL及指定目录刷新",
+      "category": "relation"
+    },
+    {
+      "id": "指定目录刷新:is_a:清理缓存",
+      "source": "指定目录刷新",
+      "relation": "is_a",
+      "target": "清理缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "支持对指定域名整站、指定 URL及指定目录刷新",
+      "category": "relation"
+    },
+    {
+      "id": "分组管理:part_of:web安全加速",
+      "source": "分组管理",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—业务列表】，点击进入【分组管理】",
+      "category": "relation"
+    },
+    {
+      "id": "批量配置:part_of:分组管理",
+      "source": "批量配置",
+      "relation": "part_of",
+      "target": "分组管理",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "5.2.2. 分组批量配置 用户可以按照分组对组内域名进行批量配置",
+      "category": "relation"
+    },
+    {
+      "id": "证书管理:part_of:web安全加速",
+      "source": "证书管理",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—证书管理】",
+      "category": "relation"
+    },
+    {
+      "id": "证书关联:depends_on:证书管理",
+      "source": "证书关联",
+      "relation": "depends_on",
+      "target": "证书管理",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "5.5.4. 证书关联 证书关联业务时，仅针对证书绑定的且已经添加到 Web安全加速-业务列表中的域名",
+      "category": "relation"
+    },
+    {
+      "id": "命中缓存流量:part_of:统计报表",
+      "source": "命中缓存流量",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "流量带宽 命中缓存流量、回源总流量、CDN流量",
+      "category": "relation"
+    },
+    {
+      "id": "回源总流量:part_of:统计报表",
+      "source": "回源总流量",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "流量带宽 命中缓存流量、回源总流量、CDN流量",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击:part_of:统计报表",
+      "source": "cc攻击",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "CC攻击分析 攻击总次数、攻击峰值、肉鸡总数",
+      "category": "relation"
+    },
+    {
+      "id": "攻击峰值:part_of:cc攻击",
+      "source": "攻击峰值",
+      "relation": "part_of",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "CC攻击分析 攻击总次数、攻击峰值、肉鸡总数",
+      "category": "relation"
+    },
+    {
+      "id": "肉鸡:part_of:cc攻击",
+      "source": "肉鸡",
+      "relation": "part_of",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "CC攻击分析 攻击总次数、攻击峰值、肉鸡总数",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制:part_of:统计报表",
+      "source": "精准访问控制",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "精准访问控制 命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数",
+      "category": "relation"
+    },
+    {
+      "id": "人机识别:part_of:精准访问控制",
+      "source": "人机识别",
+      "relation": "part_of",
+      "target": "精准访问控制",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "精准访问控制 ... 命中人机识别次数",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:可视化推演",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "可视化推演",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "可视化推演 实时展示WAF攻击数据",
+      "category": "relation"
+    },
+    {
+      "id": "防cc攻击:depends_on:基线学习",
+      "source": "防cc攻击",
+      "relation": "depends_on",
+      "target": "基线学习",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "基于CC智能引擎，配合基线学习和访客鉴权",
+      "category": "relation"
+    },
+    {
+      "id": "防cc攻击:depends_on:访客鉴权",
+      "source": "防cc攻击",
+      "relation": "depends_on",
+      "target": "访客鉴权",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "基于CC智能引擎，配合基线学习和访客鉴权",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:enhances:内容防篡改",
+      "source": "网站快照",
+      "relation": "enhances",
+      "target": "内容防篡改",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "通过网站快照保障内容安全，实现内容防篡改和源站永久在线",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:enhances:永远在线",
+      "source": "网站快照",
+      "relation": "enhances",
+      "target": "永远在线",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "通过网站快照实现内容防篡改和源站永久在线",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:ads",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "基于自研ADS系统，全力清洗DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:part_of:立体灾备",
+      "source": "web应用防火墙",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括DDoS不计量兜底防护、云WAF+0Day漏洞应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:part_of:立体灾备",
+      "source": "bot管理",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括云WAF、Bot管理、网页快照、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:立体灾备",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括云WAF、Bot管理、网页快照、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "智能备源:part_of:立体灾备",
+      "source": "智能备源",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括云WAF、Bot管理、网页快照、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:立体灾备",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括DDoS不计量兜底防护、云WAF",
+      "category": "relation"
+    },
+    {
+      "id": "webp自适应:enhances:页面加速",
+      "source": "webp自适应",
+      "relation": "enhances",
+      "target": "页面加速",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "支持WebP自适应，缩小图片大小，提高图片渲染速度",
+      "category": "relation"
+    },
+    {
+      "id": "影子资产:is_a:信息资产",
+      "source": "影子资产",
+      "relation": "is_a",
+      "target": "信息资产",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "影子资产通常指不在企业内IT管理部门或IT安全部门管辖和预期范围内的IT资产",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:part_of:渗透测试",
+      "source": "信息收集",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx, 白山云渗透测试服务方案.pptx",
+      "context": "使用自动化的安全扫描工具，完成初步的信息收集、服务判断、版本判断、补丁判断等工作",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞挖掘:part_of:渗透测试",
+      "source": "漏洞挖掘",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "通过白盒审计进行深度的漏洞挖掘，为攻击提供最新的利用方式（0Day）",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞利用:part_of:渗透测试",
+      "source": "漏洞利用",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "攻击者可能利用该漏洞未授权查看配置文件并发现包括数据库连接的用户名、密码等敏感信息",
+      "category": "relation"
+    },
+    {
+      "id": "权限提升:part_of:渗透测试",
+      "source": "权限提升",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "针对其进行攻击，并取得权限后进行内网漫游",
+      "category": "relation"
+    },
+    {
+      "id": "内网漫游:part_of:渗透测试",
+      "source": "内网漫游",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "取得权限后进行内网漫游，获取更多企业内权限和数据",
+      "category": "relation"
+    },
+    {
+      "id": "云防护:enhances:源站保护",
+      "source": "云防护",
+      "relation": "enhances",
+      "target": "源站保护",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "核心业务系统源站疑似暴露，建议收敛到内网或vpn下，如果需开放公网，建议云防护",
+      "category": "relation"
+    },
+    {
+      "id": "资产收敛:synonym_of:暴露面收敛",
+      "source": "资产收敛",
+      "relation": "synonym_of",
+      "target": "暴露面收敛",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "信息资产暴露面的收敛，主要需要考虑3方面的场景",
+      "category": "relation"
+    },
+    {
+      "id": "0day漏洞:is_a:漏洞",
+      "source": "0day漏洞",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "通过白盒审计进行深度的漏洞挖掘，为攻击提供最新的利用方式（0Day）",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞利用:depends_on:0day漏洞",
+      "source": "漏洞利用",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "通过白盒审计进行深度的漏洞挖掘，为攻击提供最新的利用方式（0Day）",
+      "category": "relation"
+    },
+    {
+      "id": "远程命令执行漏洞:is_a:高危漏洞",
+      "source": "远程命令执行漏洞",
+      "relation": "is_a",
+      "target": "高危漏洞",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "Spring Framework 远程命令执行漏洞 高危",
+      "category": "relation"
+    },
+    {
+      "id": "csrf:is_a:中危漏洞",
+      "source": "csrf",
+      "relation": "is_a",
+      "target": "中危漏洞",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "表单CSRF攻击 中危",
+      "category": "relation"
+    },
+    {
+      "id": "x-frame-options:enhances:点击劫持",
+      "source": "x-frame-options",
+      "relation": "enhances",
+      "target": "点击劫持",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "修改Web服务器配置，添加X-Frame-Options响应头，赋值有DENY/SAMEORIGIN/ALLOW-FROM",
+      "category": "relation"
+    },
+    {
+      "id": "server字段:depends_on:信息泄露",
+      "source": "server字段",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "响应头部的Server字段包含服务器信息，攻击者可通过获取服务器版本信息，收集相关漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "危险的http方法:depends_on:xst攻击",
+      "source": "危险的http方法",
+      "relation": "depends_on",
+      "target": "xst攻击",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "攻击者可利用该方法进行跨站跟踪攻击（即XST攻击）",
+      "category": "relation"
+    },
+    {
+      "id": "暗链:depends_on:挂马",
+      "source": "暗链",
+      "relation": "depends_on",
+      "target": "挂马",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "网站上出现恶意链接，网站可能已经被挂马",
+      "category": "relation"
+    },
+    {
+      "id": "验证码:is_a:人机识别",
+      "source": "验证码",
+      "relation": "is_a",
+      "target": "人机识别",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "使用图形验证码或滑块拖动等其他验证方式",
+      "category": "relation"
+    },
+    {
+      "id": "远程命令执行漏洞:depends_on:spring_framework",
+      "source": "远程命令执行漏洞",
+      "relation": "depends_on",
+      "target": "spring_framework",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "该漏洞广泛存在于Spring 框架以及衍生的框架中",
+      "category": "relation"
+    },
+    {
+      "id": "远程命令执行漏洞:depends_on:waf",
+      "source": "远程命令执行漏洞",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "建议受影响的用户暂时采用WAF防护",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:sase",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "context": "面向企业数字业务提供安全加速、DDoS/CC/WAF防护、防爬虫、业务安全、SASE及安全专家服务等一体化解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx, 安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟，支持基于SDK的设备粒度调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能选路",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:udp多路传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "全球 1000+多云BGP分布式节点，实现就近网络节点接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "终端环境检测 多终端自动适应，深度优化多种协议，全面检测终端环境中的风险行为",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉模型",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉模型",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx, 安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过设备信誉模型智能评估设备风险等级，为智能调度、身份可信识别提供多维度参考数据",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "设备指纹唯一，可实现攻击设备回溯，攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:精准访问控制",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "精准访问控制",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "提供精准访问控制能力，支持IP、访客区域、设备指纹、终端系统、终端风险类型等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:替身安全",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "替身安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "隐藏攻击目标 SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:ddos防护",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "安全加速SDK...理论上可无限防御DDoS攻击，保障海量攻击下业务的平稳流畅",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:防cc",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "防cc",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "依托SDK链路加密，动态校验用户请求，拒绝非法访问，快速识别，即可响应，100%防御针对APP业务的CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度:competes_with:dns",
+      "source": "智能调度",
+      "relation": "competes_with",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:part_of:纵深安全加速",
+      "source": "安全加速sdk",
+      "relation": "part_of",
+      "target": "纵深安全加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "构建端、边、云一体化纵深安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:加密隧道",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过与防护节点建立加密隧道，接管客户端与服务器端网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:恶意ip信誉库",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "恶意ip信誉库",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "未通过校验的连接会被记录为非法连接并进入全局恶意IP信誉库",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度:depends_on:设备信誉模型",
+      "source": "智能调度",
+      "relation": "depends_on",
+      "target": "设备信誉模型",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "智能调度算法会根据设备信誉值分配服务IP",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度:depends_on:bgp加速节点",
+      "source": "智能调度",
+      "relation": "depends_on",
+      "target": "bgp加速节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过1000+多云BGP加速节点资源可在彻底解决DDOS防护问题",
+      "category": "relation"
+    },
+    {
+      "id": "融合边缘平台:part_of:智能调度",
+      "source": "融合边缘平台",
+      "relation": "part_of",
+      "target": "智能调度",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "融合边缘平台的核心为智能调度模块",
+      "category": "relation"
+    },
+    {
+      "id": "攻击溯源:depends_on:事件关联技术",
+      "source": "攻击溯源",
+      "relation": "depends_on",
+      "target": "事件关联技术",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "攻击事件关联将大大提升溯源的成功率",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:业务安全",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "天生具备WAF和业务安全防护能力，可高效解决恶意注册、撞库、暴力破解等业务问题",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:威胁情报",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "结合云盾威胁情报，成功溯源到C2端",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:app签名技术",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "app签名技术",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "通过APP签名技术，对APP应用的每个文件分配唯一识别指纹",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端混淆",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端混淆",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "发送虚假报文，混淆黑客，终端混淆",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:synonym_of:白山云盾",
+      "source": "yundun",
+      "relation": "synonym_of",
+      "target": "白山云盾",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "白山云盾YUNDUN，安全加速SDK是白山云盾集十年DDOS防护经验",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:去中心化防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "去中心化防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "context": "以智能防护和去中心化调度为特点",
+      "category": "relation"
+    },
+    {
+      "id": "等保一体化服务:depends_on:等级保护",
+      "source": "等保一体化服务",
+      "relation": "depends_on",
+      "target": "等级保护",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "等保一体化服务 帮助企业客户通过国家等级保护测评",
+      "category": "relation"
+    },
+    {
+      "id": "互联网暴露面检测:depends_on:信息资产",
+      "source": "互联网暴露面检测",
+      "relation": "depends_on",
+      "target": "信息资产",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:part_of:边缘云平台",
+      "source": "cdn",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf, 白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan:part_of:边缘云平台",
+      "source": "sd-wan",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf, 白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:part_of:边缘云平台",
+      "source": "零信任安全",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf, 白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:part_of:边缘云平台",
+      "source": "web应用防火墙",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf, 白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:边缘云平台",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf, 白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "api全生命周期管理:part_of:边缘云平台",
+      "source": "api全生命周期管理",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf, 白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:hvv",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "hvv",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "重要时期（HVV、重要会议、节假日等）提供全周期的保障服务",
+      "category": "relation"
+    },
+    {
+      "id": "应急响应服务:is_a:应急响应",
+      "source": "应急响应服务",
+      "relation": "is_a",
+      "target": "应急响应",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响扩散",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:synonym_of:waf",
+      "source": "web应用防火墙",
+      "relation": "synonym_of",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "安装web应用防火墙WAF",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:enhances:源站保护",
+      "source": "cdn",
+      "relation": "enhances",
+      "target": "源站保护",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "使用CDN加速可以隐藏服务器的真实IP，从一定程度上可以规避DDOS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:enhances:防ddos",
+      "source": "cdn",
+      "relation": "enhances",
+      "target": "防ddos",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "使用CDN加速可以隐藏服务器的真实IP，从一定程度上可以规避DDOS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:ssl",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "ssl",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "SSL安全协议利用加密来确保web浏览器和服务器之间的通讯安全，将http网站转换成https网站",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:owasp",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "国际可参考的标准包括：OWASP OWASP_Testing_Guide_v4",
+      "category": "relation"
+    },
+    {
+      "id": "风险评估:depends_on:gb/t_20984-2007",
+      "source": "风险评估",
+      "relation": "depends_on",
+      "target": "gb/t_20984-2007",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "参考标准：GB/T 20984-2007 信息安全技术 信息安全风险评估规范",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:burpsuite",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "burpsuite",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "渗透测试工具：Burpsuite、Nmap等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:nmap",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "nmap",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "渗透测试工具：Burpsuite、Nmap等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:hydra",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "hydra",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "渗透测试工具：Hydra,超级口令检测等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:jbrofuzz",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "jbrofuzz",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "渗透测试工具：JbroFuzz等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:dnsmap",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "dnsmap",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "渗透测试工具：DNS工具：DNSmap等",
+      "category": "relation"
+    },
+    {
+      "id": "高危漏洞:is_a:漏洞",
+      "source": "高危漏洞",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务方案.pptx",
+      "context": "高危漏洞 安全漏洞一旦被利用，将直接导致攻击者获得部分应用系统权限或重要敏感信息或较大经济损失",
+      "category": "relation"
+    },
+    {
+      "id": "中危漏洞:is_a:漏洞",
+      "source": "中危漏洞",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf, 白山云渗透测试服务方案.pptx",
+      "context": "中危漏洞 安全漏洞一旦被利用，将直接导致攻击者获得一般的应用系统访问权限或敏感信息",
+      "category": "relation"
+    },
+    {
+      "id": "低危漏洞:is_a:漏洞",
+      "source": "低危漏洞",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "低危漏洞 安全漏洞一旦被利用，可能泄漏一些系统信息或有价值的信息",
+      "category": "relation"
+    },
+    {
+      "id": "绝对路径泄漏:is_a:信息泄露",
+      "source": "绝对路径泄漏",
+      "relation": "is_a",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "绝对路径泄漏 威胁等级 低危 漏洞描述 通过访问...泄漏系统信息",
+      "category": "relation"
+    },
+    {
+      "id": "平行越权:is_a:漏洞",
+      "source": "平行越权",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "平行越权漏洞 威胁等级 高危 漏洞描述 通过更改参数ID 即可越权访问其他用户下的客户信息",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:is_a:高危漏洞",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "高危漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "SQL注入 严重问题",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:is_a:渗透测试",
+      "source": "内部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1], 白山云渗透测试服务方案.pptx",
+      "context": "按测试的位置划分 内部测试：测试人员到达用户工作现场，接入到用户的办公网络甚至业务网络中。",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:is_a:渗透测试",
+      "source": "外部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1], 白山云渗透测试服务方案.pptx",
+      "context": "按测试的位置划分 外部测试：从互联网访问用户的某个接入到互联网的系统进行测试。",
+      "category": "relation"
+    },
+    {
+      "id": "黑盒测试:is_a:渗透测试",
+      "source": "黑盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1], 白山云渗透测试服务方案.pptx",
+      "context": "按测试的方法划分 黑盒测试 ：渗透者完全处于对系统一无所知的状态。",
+      "category": "relation"
+    },
+    {
+      "id": "白盒测试:is_a:渗透测试",
+      "source": "白盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1], 白山云渗透测试服务方案.pptx",
+      "context": "按测试的方法划分 白盒测试 ：测试者可以通过正常渠道向被测单位取得各种资料。",
+      "category": "relation"
+    },
+    {
+      "id": "灰盒测试:is_a:渗透测试",
+      "source": "灰盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1], 白山云渗透测试服务方案.pptx",
+      "context": "按测试的方法划分 灰盒测试 ：介于白盒测试与黑盒测试之间。",
+      "category": "relation"
+    },
+    {
+      "id": "单次服务:is_a:渗透测试",
+      "source": "单次服务",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "根据服务的周期不同分为单次服务和年度服务两种类型",
+      "category": "relation"
+    },
+    {
+      "id": "年度服务:is_a:渗透测试",
+      "source": "年度服务",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "根据服务的周期不同分为单次服务和年度服务两种类型",
+      "category": "relation"
+    },
+    {
+      "id": "应用安全检测:part_of:渗透测试",
+      "source": "应用安全检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "主机安全检测:part_of:渗透测试",
+      "source": "主机安全检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全检测:part_of:渗透测试",
+      "source": "网络安全检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "数据安全检测:part_of:渗透测试",
+      "source": "数据安全检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识检测:part_of:渗透测试",
+      "source": "安全意识检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:保密性原则",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "保密性原则",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "保密性原则是渗透测试服务中最重要的原则，它是鼓励客户实施渗透测试服务的心理基础",
+      "category": "relation"
+    },
+    {
+      "id": "yundun盾眼实验室:enhances:渗透测试",
+      "source": "yundun盾眼实验室",
+      "relation": "enhances",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1], 白山云渗透测试服务方案.pptx",
+      "context": "YUNDUN盾眼实验室持续十年进行安全攻防研究...均有效运用在渗透测试服务中。",
+      "category": "relation"
+    },
+    {
+      "id": "nessus:is_a:信息收集",
+      "source": "nessus",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 工具名称 官方地址 Nessus http://www.tenable.com/",
+      "category": "relation"
+    },
+    {
+      "id": "nmap:is_a:信息收集",
+      "source": "nmap",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... Nmap http://nmap.org/",
+      "category": "relation"
+    },
+    {
+      "id": "nikto:is_a:信息收集",
+      "source": "nikto",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... nikto http://cirt.net/nikto2",
+      "category": "relation"
+    },
+    {
+      "id": "awvs:is_a:信息收集",
+      "source": "awvs",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... AWVS https://www.acunetix.com/vulnerability-scanner/download",
+      "category": "relation"
+    },
+    {
+      "id": "nc:is_a:信息收集",
+      "source": "nc",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... NC http://joncraton.org/files/nc111nt.zip",
+      "category": "relation"
+    },
+    {
+      "id": "sqlmap:is_a:信息收集",
+      "source": "sqlmap",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... Sqlmap http://sqlmap.org/",
+      "category": "relation"
+    },
+    {
+      "id": "metasploit:is_a:溢出攻击",
+      "source": "metasploit",
+      "relation": "is_a",
+      "target": "溢出攻击",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 Metasploit http://www.metasploit.com/",
+      "category": "relation"
+    },
+    {
+      "id": "powersploit:is_a:溢出攻击",
+      "source": "powersploit",
+      "relation": "is_a",
+      "target": "溢出攻击",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 PowerSploit https://github.com/mattifestation/PowerSploit",
+      "category": "relation"
+    },
+    {
+      "id": "hydra:is_a:口令破解",
+      "source": "hydra",
+      "relation": "is_a",
+      "target": "口令破解",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 ... Hydra http://freeworld.thc.org/thc-hydra/",
+      "category": "relation"
+    },
+    {
+      "id": "john_the_ripper:is_a:口令破解",
+      "source": "john_the_ripper",
+      "relation": "is_a",
+      "target": "口令破解",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 ... JohntheRipper http://www.openwall.com/john/",
+      "category": "relation"
+    },
+    {
+      "id": "mimikatz:is_a:口令破解",
+      "source": "mimikatz",
+      "relation": "is_a",
+      "target": "口令破解",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 ... mimikatz http://blog.gentilkiwi.com/mimikatz",
+      "category": "relation"
+    },
+    {
+      "id": "burpsuite:is_a:漏洞挖掘",
+      "source": "burpsuite",
+      "relation": "is_a",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 BurpSuite http://portswigger.net/burp/",
+      "category": "relation"
+    },
+    {
+      "id": "owasp_zap:is_a:漏洞挖掘",
+      "source": "owasp_zap",
+      "relation": "is_a",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 OWASP ZAP https://github.com/zaproxy/zaproxy/wiki/Downloads",
+      "category": "relation"
+    },
+    {
+      "id": "fiddler:is_a:漏洞挖掘",
+      "source": "fiddler",
+      "relation": "is_a",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 Fiddler http://www.fiddler2.com/fiddler2/",
+      "category": "relation"
+    },
+    {
+      "id": "白山云web扫描器:is_a:漏洞挖掘",
+      "source": "白山云web扫描器",
+      "relation": "is_a",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 白山云 Web扫描器 白山云自研 OWASP 标准 web 扫描器",
+      "category": "relation"
+    },
+    {
+      "id": "情报搜集:part_of:渗透测试",
+      "source": "情报搜集",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "渗透测试服务流程：情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "威胁建模:part_of:渗透测试",
+      "source": "威胁建模",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "渗透测试服务流程：情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞分析:part_of:渗透测试",
+      "source": "漏洞分析",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "渗透测试服务流程：情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:0day漏洞",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "YUNDUN盾眼实验室...及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中。",
+      "category": "relation"
+    },
+    {
+      "id": "xss攻击:is_a:漏洞",
+      "source": "xss攻击",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "共发现28个漏洞 其中XSS共14个、垂直越权共2个、SQL注入1个等",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:is_a:漏洞",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "共发现28个漏洞 其中XSS共14个、垂直越权共2个、SQL注入1个等",
+      "category": "relation"
+    },
+    {
+      "id": "垂直越权:is_a:漏洞",
+      "source": "垂直越权",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "共发现28个漏洞 其中XSS共14个、垂直越权共2个、SQL注入1个等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:漏洞扫描",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "渗透测试实施过程规划...使用专业扫描器 互联网IP漏洞扫描",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:is_a:零信任",
+      "source": "白山云零信任access2.0",
+      "relation": "is_a",
+      "target": "零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:连接器",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1], 白山云零信任Access2.0竞品比对.pdf",
+      "context": "连接器出向机制，可关闭所有入向端口，实现内网彻底隐身",
+      "category": "relation"
+    },
+    {
+      "id": "内网隐身:depends_on:连接器",
+      "source": "内网隐身",
+      "relation": "depends_on",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "连接器出向机制，可关闭所有入向端口，实现内网彻底隐身",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:策略引擎",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "策略引擎",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "策略引擎根据用户、设备、应用、以及上下文，构建端到端多维度属性的动态细粒度访问控制策略",
+      "category": "relation"
+    },
+    {
+      "id": "动态授权:depends_on:策略引擎",
+      "source": "动态授权",
+      "relation": "depends_on",
+      "target": "策略引擎",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "最小粒度动态授权 策略引擎根据用户、设备、应用、以及上下文，构建端到端多维度属性的动态细粒度访问控制策略",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:身份管理中心",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "身份管理中心",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "控制平面包括身份管理中心、策略引擎、持续信任评估",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:边缘节点",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1], 白山云零信任Access2.0竞品比对.pdf",
+      "context": "1000+全球边缘节点，为全球任何位置的员工和资源提供可靠和高性能的网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:云防",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "云防",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "10年云防积累，日均阻断上亿次的Web漏洞威胁，全网安全能力兜底",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:智能路由",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1], 白山云零信任Access2.0竞品比对.pdf",
+      "context": "智能路由和和多协议层加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:多协议层加速",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "多协议层加速",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1], 白山云零信任Access2.0竞品比对.pdf",
+      "context": "智能路由和和多协议层加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:sso",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "sso",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "一键免密登录，安全访问所有应用服务... SSO",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:威胁情报",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "云端威胁情报... 基于威胁情报实现安全接入互联网",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:competes_with:vpn",
+      "source": "白山云零信任access2.0",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1], 白山云零信任Access2.0.pdf [part 2], 白山云零信任Access2.0竞品比对.pdf",
+      "context": "企业逐步摒弃传统VPN方式远程办公，使用Access进行无感远程办公，员工免升级、维护、零安全风险",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:is_a:零信任安全",
+      "source": "白山云零信任access2.0",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2], 白山云零信任Access2.0竞品比对.pdf",
+      "context": "某招聘企业消除安全边界，抵御内外安全威胁 构建以身份为中心的零信任安全体系，助力各分支机构及外部合作伙伴安全便捷办公。",
+      "category": "relation"
+    },
+    {
+      "id": "跨境应用加速:depends_on:加密传输协议",
+      "source": "跨境应用加速",
+      "relation": "depends_on",
+      "target": "加密传输协议",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "跨境应用加速服务，覆盖全球，采用白山云自有加密传输协议，全程加密，保障数据安全",
+      "category": "relation"
+    },
+    {
+      "id": "baishan_canvas:is_a:sase架构",
+      "source": "baishan_canvas",
+      "relation": "is_a",
+      "target": "sase架构",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "白山云凭借其Baishan Canvas平台强大的「网络+安全+算力」能力，获评SASE成熟度能力先进级",
+      "category": "relation"
+    },
+    {
+      "id": "持续安全评估:part_of:零信任安全",
+      "source": "持续安全评估",
+      "relation": "part_of",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "办公无边界，安全零信任 持续安全评估 机器学习引擎 大数据分析 规则引擎 身份管理中心",
+      "category": "relation"
+    },
+    {
+      "id": "最小授权:part_of:零信任安全",
+      "source": "最小授权",
+      "relation": "part_of",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 2], 白山云零信任客户案例概览-20221205.pdf",
+      "context": "按需隐藏 持续安全评估 最小化授权",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:边缘云平台",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "边缘云平台",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "轻量级客户端将流量牵引至全球边缘云网络，实现企业海内外应用的高效安全访问",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:动态授权",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "动态授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "基于身份和上下文，动态授权（MFA、SSO、位置、时间、设备、上下文等）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:隧道分离",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "隧道分离",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "按需进行隧道分拆，只有需要的流量才进入企业",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:web应用防火墙",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "web应用防火墙",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "内置WAF，日均阻断上亿次的Web漏洞威胁",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:ddos防护",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "节点内置高防DDoS能力，按需开启WAF服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:enhances:应用访问加速",
+      "source": "白山云零信任access2.0",
+      "relation": "enhances",
+      "target": "应用访问加速",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "总部/分支应用定向访问加速，效果提升50%以上",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:enhances:跨境应用加速",
+      "source": "白山云零信任access2.0",
+      "relation": "enhances",
+      "target": "跨境应用加速",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "跨境应用加速服务，覆盖全球1000+边缘节点加速保障",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:enhances:免客户端访问",
+      "source": "白山云零信任access2.0",
+      "relation": "enhances",
+      "target": "免客户端访问",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "免客户端访问，无需进行任何浏览器设置，免安装任何证书或插件",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:enhances:最小授权",
+      "source": "白山云零信任access2.0",
+      "relation": "enhances",
+      "target": "最小授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "应用维度，按需最小化授权",
+      "category": "relation"
+    },
+    {
+      "id": "连接器出向机制:enhances:内网隐身",
+      "source": "连接器出向机制",
+      "relation": "enhances",
+      "target": "内网隐身",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "零信任连接器出向连接机制彻底隐藏内网端口，使得外界找不到攻击对象，收敛攻击面",
+      "category": "relation"
+    },
+    {
+      "id": "连接器出向机制:enhances:攻击面收敛",
+      "source": "连接器出向机制",
+      "relation": "enhances",
+      "target": "攻击面收敛",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "零信任连接器出向连接机制彻底隐藏内网端口，使得外界找不到攻击对象，收敛攻击面",
+      "category": "relation"
+    },
+    {
+      "id": "内网隐身:part_of:纵深防御",
+      "source": "内网隐身",
+      "relation": "part_of",
+      "target": "纵深防御",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "五维纵深防御体系：内网隐身/身份可信/最小授权/安全联动/可视化运营",
+      "category": "relation"
+    },
+    {
+      "id": "最小授权:part_of:纵深防御",
+      "source": "最小授权",
+      "relation": "part_of",
+      "target": "纵深防御",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "五维纵深防御体系：内网隐身/身份可信/最小授权/安全联动/可视化运营",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:统一管控",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "统一管控",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "不同安全服务，统一管理界面",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:iam",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "iam",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "支持定制化适配企业自建IAM，以及内部应用SSO打通",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:零信任安全",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "借助Access构建以身份为中心的零信任体系",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:competes_with:vpn",
+      "source": "零信任安全",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "企业逐步摒弃传统VPN方式远程办公，使用Access进行无感远程办公",
+      "category": "relation"
+    },
+    {
+      "id": "sso:part_of:零信任安全",
+      "source": "sso",
+      "relation": "part_of",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "支持工作台SSO免登",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云平台:depends_on:sase",
+      "source": "边缘云平台",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "白山通过采用基于SASE的边缘云平台",
+      "category": "relation"
+    },
+    {
+      "id": "边缘节点:part_of:边缘云平台",
+      "source": "边缘节点",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "白山云全球1000+自建边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "策略引擎:part_of:零信任安全",
+      "source": "策略引擎",
+      "relation": "part_of",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "策略引擎+控制引擎",
+      "category": "relation"
+    },
+    {
+      "id": "控制引擎:part_of:零信任安全",
+      "source": "控制引擎",
+      "relation": "part_of",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "策略引擎+控制引擎",
+      "category": "relation"
+    },
+    {
+      "id": "动态授权:part_of:零信任安全",
+      "source": "动态授权",
+      "relation": "part_of",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "细粒度动态授权",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:enhances:攻击面收敛",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "攻击面收敛",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "外部资源收敛攻击面",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:enhances:应用访问加速",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "应用访问加速",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "边缘加速（全球）速度+安全",
+      "category": "relation"
+    },
+    {
+      "id": "红蓝对抗:enhances:零信任安全",
+      "source": "红蓝对抗",
+      "relation": "enhances",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "红蓝对抗中，全方位保障业务安全稳定",
+      "category": "relation"
+    },
+    {
+      "id": "互联网暴露面检测:depends_on:暴露面收敛",
+      "source": "互联网暴露面检测",
+      "relation": "depends_on",
+      "target": "暴露面收敛",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "通过暴露面检测服务，按建议进行暴露面收敛可以指数倍数提升攻击者的攻击成本。",
+      "category": "relation"
+    },
+    {
+      "id": "信息泄露:depends_on:0day漏洞",
+      "source": "信息泄露",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "通过泄露的源代码，可进行代码审计，为攻击提供最新的利用方式（0Day）。",
+      "category": "relation"
+    },
+    {
+      "id": "复测:synonym_of:回归测试",
+      "source": "复测",
+      "relation": "synonym_of",
+      "target": "回归测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "经整改或加固后，测试人员进行回归测试，即二次复测",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:part_of:风险评估",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "风险评估",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试工作往往作为风险评估的一个重要环节，为风险评估提供重要的原始参考数据",
+      "category": "relation"
+    },
+    {
+      "id": "口令猜解:part_of:渗透测试",
+      "source": "口令猜解",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "在渗透测试过程中，对用户口令的猜解测试也是一个重要的工作环节",
+      "category": "relation"
+    },
+    {
+      "id": "溢出攻击:part_of:渗透测试",
+      "source": "溢出攻击",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "溢出攻击的测试过程中，测试人员将根据收集的信息以确认应用或系统的版本",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:iso/iec_27001",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "iso/iec_27001",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:gb/t_20984-2007",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "gb/t_20984-2007",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息系统审计标准",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息系统审计标准",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:synonym_of:零信任",
+      "source": "零信任安全",
+      "relation": "synonym_of",
+      "target": "零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "构建以身份为中心的零信任安全体系；基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:sso",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "sso",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "已对接SSO；微信工作台SSO登录，对接企微身份认证",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:mfa",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "mfa",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "安全加固，多因子身份验证",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:持续信任评估",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "持续信任评估",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "持续安全评估；用户行为分析，全环节联动",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:威胁情报",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "平台实时更新威胁情报，漏洞补丁一键下发",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:ueba",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "ueba",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "用户行为分析，全环节联动，随时响应；UEBA",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:边缘云平台",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "白山通过采用基于SASE的边缘云平台，利用平台SD-WAN+零信任的组合能力",
+      "category": "relation"
+    },
+    {
+      "id": "client_connector:is_a:连接器",
+      "source": "client_connector",
+      "relation": "is_a",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "Client Connector (L4-L7 tunnel)；连接器出向机制",
+      "category": "relation"
+    },
+    {
+      "id": "sase架构:depends_on:零信任安全",
+      "source": "sase架构",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "context": "SASE云端控制中心；白山凭借Baishan Canvas平台获评信通院SASE成熟度能力先进级",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息收集",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "利用各种信息来源与搜集技术方法，获取测试对象的基础信息和对外暴露的敏感信息，已有的系统和服务配置、安全措施等。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:漏洞分析",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "漏洞分析",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "利用前一阶段收集到的信息挖掘可能存在的漏洞，搜索暴露的服务或API、应用程序、端口等可能存在的配置或代码型漏洞。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:漏洞利用",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "漏洞利用",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "在验证漏洞存在后，尝试绕过已有的安全措施来建立对系统或资源的访问，深入利用发现的漏洞对目标进行攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞利用:part_of:权限提升",
+      "source": "漏洞利用",
+      "relation": "part_of",
+      "target": "权限提升",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包括获取服务器敏感信息、获取服务器权限、权限提升、横向渗透等。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞利用:part_of:横向渗透",
+      "source": "漏洞利用",
+      "relation": "part_of",
+      "target": "横向渗透",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包括获取服务器敏感信息、获取服务器权限、权限提升、横向渗透等。",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:depends_on:社会工程学",
+      "source": "信息收集",
+      "relation": "depends_on",
+      "target": "社会工程学",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "信息收集来源主要包括各种威胁情报数据库、Github 类代码托管平台、Google/Baidu等高级搜索技术，社会工程学、扫描探测等。",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:depends_on:端口扫描",
+      "source": "信息收集",
+      "relation": "depends_on",
+      "target": "端口扫描",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "信息收集来源主要包括各种威胁情报数据库、Github 类代码托管平台、Google/Baidu等高级搜索技术，社会工程学、扫描探测等。",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:depends_on:威胁情报",
+      "source": "信息收集",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "信息收集来源主要包括各种威胁情报数据库、Github 类代码托管平台、Google/Baidu等高级搜索技术，社会工程学、扫描探测等。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:ptes",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "ptes",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "Penetration Testing Execution Standard 作为参考标准",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:cvss",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "cvss",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "Common Vulnerability Scoring System Version 3.0 作为参考标准",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估:depends_on:gb/t_20984-2007",
+      "source": "信息安全风险评估",
+      "relation": "depends_on",
+      "target": "gb/t_20984-2007",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "GB/T 20984-2007 信息安全技术 信息安全风险评估规范，作为参考标准",
+      "category": "relation"
     }
   ]
 }

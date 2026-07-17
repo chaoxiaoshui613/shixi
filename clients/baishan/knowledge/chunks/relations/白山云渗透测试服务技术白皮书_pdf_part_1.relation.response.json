@@ -1,0 +1,211 @@
+{
+  "edges": [
+    {
+      "id": "内部测试:is_a:渗透测试",
+      "source": "内部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "目前，白山云的渗透测试服务根据测试的位置不同可以分为内部测试和外部测试",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:is_a:渗透测试",
+      "source": "外部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "目前，白山云的渗透测试服务根据测试的位置不同可以分为内部测试和外部测试",
+      "category": "relation"
+    },
+    {
+      "id": "黑盒测试:is_a:渗透测试",
+      "source": "黑盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "根据测试的方法不同分为黑盒测试、白盒测试、灰盒测试三类",
+      "category": "relation"
+    },
+    {
+      "id": "白盒测试:is_a:渗透测试",
+      "source": "白盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "根据测试的方法不同分为黑盒测试、白盒测试、灰盒测试三类",
+      "category": "relation"
+    },
+    {
+      "id": "灰盒测试:is_a:渗透测试",
+      "source": "灰盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "根据测试的方法不同分为黑盒测试、白盒测试、灰盒测试三类",
+      "category": "relation"
+    },
+    {
+      "id": "复测:synonym_of:回归测试",
+      "source": "复测",
+      "relation": "synonym_of",
+      "target": "回归测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "经整改或加固后，测试人员进行回归测试，即二次复测",
+      "category": "relation"
+    },
+    {
+      "id": "应用安全检测:part_of:渗透测试",
+      "source": "应用安全检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "主机安全检测:part_of:渗透测试",
+      "source": "主机安全检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全检测:part_of:渗透测试",
+      "source": "网络安全检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "数据安全检测:part_of:渗透测试",
+      "source": "数据安全检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识检测:part_of:渗透测试",
+      "source": "安全意识检测",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试从应用安全、主机安全、网络安全、数据安全和安全意识五个方面对信息系统进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:part_of:风险评估",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "风险评估",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "渗透测试工作往往作为风险评估的一个重要环节，为风险评估提供重要的原始参考数据",
+      "category": "relation"
+    },
+    {
+      "id": "口令猜解:part_of:渗透测试",
+      "source": "口令猜解",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "在渗透测试过程中，对用户口令的猜解测试也是一个重要的工作环节",
+      "category": "relation"
+    },
+    {
+      "id": "溢出攻击:part_of:渗透测试",
+      "source": "溢出攻击",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "溢出攻击的测试过程中，测试人员将根据收集的信息以确认应用或系统的版本",
+      "category": "relation"
+    },
+    {
+      "id": "yundun盾眼实验室:enhances:渗透测试",
+      "source": "yundun盾眼实验室",
+      "relation": "enhances",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "YUNDUN盾眼实验室持续十年进行安全攻防研究，通过长期攻防对抗，积累了上万条渗透测试用例，及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:0day漏洞",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:owasp",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:iso/iec_27001",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "iso/iec_27001",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:gb/t_20984-2007",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "gb/t_20984-2007",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息系统审计标准",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息系统审计标准",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 1]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 21584,
+    "output_tokens": 6038,
+    "total_tokens": 27622,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 47968
+  }
+}

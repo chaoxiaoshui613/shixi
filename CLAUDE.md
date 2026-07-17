@@ -1,6 +1,7 @@
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Language: 使用中文沟通。
 
 ## Project Overview
 
@@ -163,6 +164,13 @@ ingest/
 │   ├── models.py              # GraphEntity, GraphEdge, KnowledgeGraph
 │   ├── orchestrator.py        # build/execute/dedup/merge/save
 │   └── service.py             # 事实解析/去重/持久化/JSON恢复
+├── relation_extraction/       # Phase 2c: 概念关系抽取
+│   ├── orchestrator.py        # process_relations pipeline
+│   └── service.py             # 实体解析/JSON 解析
+├── gap_detection/             # Phase 3: 知识缺口探测
+│   ├── models.py              # KnowledgeGap, ClientQuestion, GapReport
+│   ├── orchestrator.py        # process_gaps pipeline
+│   └── service.py             # 结构性检测/LLM prompt/问题生成
 └── llm/                       # 零依赖 LLM API 客户端
     └── client.py              # OpenAI 兼容 HTTP 调用（stdlib only）
 
@@ -173,14 +181,20 @@ clients/{name}/
     ├── ingest_summary.json
     ├── knowledge_graph.json   # 知识图谱（entities + edges）
     ├── term_glossary.json     # 术语表（从图谱派生）
+    ├── knowledge_gaps.json    # Phase 3: 缺口报告 + 问题
     └── chunks/
         ├── text_sections.json
         ├── parameters.json
         ├── prompts/           # Phase 2a prompts + 缓存
         │   └── *.response.json
-        └── facts/             # Phase 2b prompts + 缓存
-            ├── *.fact.prompt.md
-            └── *.fact.response.json
+        ├── facts/             # Phase 2b prompts + 缓存
+        │   ├── *.fact.prompt.md
+        │   └── *.fact.response.json
+        ├── relations/         # Phase 2c prompts + 缓存
+        │   ├── *.relation.prompt.md
+        │   └── *.relation.response.json
+        └── gaps/              # Phase 3 prompts + 缓存
+            └── *.semantic.response.json
 
 sources/                       # 样本语料（白山云 23 份文档）
 ```
@@ -196,6 +210,15 @@ sources/                       # 样本语料（白山云 23 份文档）
 
 # Phase 2b: 事实卡片抽取
 .venv/bin/python -m ingest.fact_extraction.orchestrator --client-dir clients/baishan --execute --resume
+
+# Phase 2c: 概念关系抽取
+.venv/bin/python -m ingest.relation_extraction.orchestrator --client-dir clients/baishan --execute --resume
+
+# Phase 3: 知识缺口探测
+.venv/bin/python -m ingest.gap_detection.orchestrator --client-dir clients/baishan
+
+# Phase 3 (含 LLM 语义分析):
+.venv/bin/python -m ingest.gap_detection.orchestrator --client-dir clients/baishan --execute
 ```
 
 ## Key Design Decisions
@@ -232,17 +255,12 @@ sources/                       # 样本语料（白山云 23 份文档）
 | 1 | ✅ Complete | `text_sections.json`, `parameters.json` | 确定性文档解析 |
 | 2a | ✅ Complete | `term_glossary.json` (591 terms) | 术语提取 |
 | 2b | ✅ Complete | `knowledge_graph.json` (591 entities, 1389 edges) | 事实卡片抽取 |
-| 2c | 🔜 Planned | — | 概念关系抽取（`is_a`, `depends_on`, 等） |
-| 3 | ❍ Planned | — | 知识缺口探测 |
-| 4 | ❍ Planned | — | GEO 内容生成 |
+| 2c | ✅ Complete | `knowledge_graph.json` (+305 edges = 1709 total) | 概念关系抽取 |
+| 3 | ✅ Complete | `knowledge_gaps.json` (830 gaps, 893 questions) | 知识缺口探测 |
+| 4 | 🔜 Planned | — | GEO 内容生成 |
 | 5 | ❍ Planned | — | Web Service 桥接层 |
-
-### Phase 2c: Concept Relationship Extraction (Planned Next)
-
-Extract semantic relations between glossary terms (`is_a`, `depends_on`, `enhances`, `competes_with`, `synonym_of`, `part_of`). 6 relation types already defined in `fact_extraction/models.py`. Estimated cost ~¥1 (DeepSeek Flash), comparable to Phase 2b.
 
 ### Future Phases
 
-- **Knowledge gap detection**: Self-identify missing information, generate client questions
 - **GEO content generation**: Multi-agent article generation optimized for AI search
 - **Extractability verification**: Feedback loop verifying generated content is AI-search-engine friendly

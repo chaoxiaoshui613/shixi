@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "id": "影子资产:is_a:信息资产",
+      "source": "影子资产",
+      "relation": "is_a",
+      "target": "信息资产",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "影子资产通常指不在企业内IT管理部门或IT安全部门管辖和预期范围内的IT资产",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:part_of:渗透测试",
+      "source": "信息收集",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "在渗透测试信息收集环节中可以快速识别目标服务",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞挖掘:part_of:渗透测试",
+      "source": "漏洞挖掘",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "通过白盒审计进行深度的漏洞挖掘，为攻击提供最新的利用方式（0Day）",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞利用:part_of:渗透测试",
+      "source": "漏洞利用",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "攻击者可能利用该漏洞未授权查看配置文件并发现包括数据库连接的用户名、密码等敏感信息",
+      "category": "relation"
+    },
+    {
+      "id": "权限提升:part_of:渗透测试",
+      "source": "权限提升",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "针对其进行攻击，并取得权限后进行内网漫游",
+      "category": "relation"
+    },
+    {
+      "id": "内网漫游:part_of:渗透测试",
+      "source": "内网漫游",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "取得权限后进行内网漫游，获取更多企业内权限和数据",
+      "category": "relation"
+    },
+    {
+      "id": "云防护:enhances:源站保护",
+      "source": "云防护",
+      "relation": "enhances",
+      "target": "源站保护",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "核心业务系统源站疑似暴露，建议收敛到内网或vpn下，如果需开放公网，建议云防护",
+      "category": "relation"
+    },
+    {
+      "id": "资产收敛:synonym_of:暴露面收敛",
+      "source": "资产收敛",
+      "relation": "synonym_of",
+      "target": "暴露面收敛",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "信息资产暴露面的收敛，主要需要考虑3方面的场景",
+      "category": "relation"
+    },
+    {
+      "id": "0day漏洞:is_a:漏洞",
+      "source": "0day漏洞",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "通过白盒审计进行深度的漏洞挖掘，为攻击提供最新的利用方式（0Day）",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞利用:depends_on:0day漏洞",
+      "source": "漏洞利用",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "通过白盒审计进行深度的漏洞挖掘，为攻击提供最新的利用方式（0Day）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 17041,
+    "output_tokens": 5362,
+    "total_tokens": 22403,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 41619
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "edges": [
+    {
+      "id": "nessus:is_a:信息收集",
+      "source": "nessus",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 工具名称 官方地址 Nessus http://www.tenable.com/",
+      "category": "relation"
+    },
+    {
+      "id": "nmap:is_a:信息收集",
+      "source": "nmap",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... Nmap http://nmap.org/",
+      "category": "relation"
+    },
+    {
+      "id": "nikto:is_a:信息收集",
+      "source": "nikto",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... nikto http://cirt.net/nikto2",
+      "category": "relation"
+    },
+    {
+      "id": "awvs:is_a:信息收集",
+      "source": "awvs",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... AWVS https://www.acunetix.com/vulnerability-scanner/download",
+      "category": "relation"
+    },
+    {
+      "id": "nc:is_a:信息收集",
+      "source": "nc",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... NC http://joncraton.org/files/nc111nt.zip",
+      "category": "relation"
+    },
+    {
+      "id": "sqlmap:is_a:信息收集",
+      "source": "sqlmap",
+      "relation": "is_a",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "信息收集工具 ... Sqlmap http://sqlmap.org/",
+      "category": "relation"
+    },
+    {
+      "id": "metasploit:is_a:溢出攻击",
+      "source": "metasploit",
+      "relation": "is_a",
+      "target": "溢出攻击",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 Metasploit http://www.metasploit.com/",
+      "category": "relation"
+    },
+    {
+      "id": "powersploit:is_a:溢出攻击",
+      "source": "powersploit",
+      "relation": "is_a",
+      "target": "溢出攻击",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 PowerSploit https://github.com/mattifestation/PowerSploit",
+      "category": "relation"
+    },
+    {
+      "id": "hydra:is_a:口令破解",
+      "source": "hydra",
+      "relation": "is_a",
+      "target": "口令破解",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 ... Hydra http://freeworld.thc.org/thc-hydra/",
+      "category": "relation"
+    },
+    {
+      "id": "john_the_ripper:is_a:口令破解",
+      "source": "john_the_ripper",
+      "relation": "is_a",
+      "target": "口令破解",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 ... JohntheRipper http://www.openwall.com/john/",
+      "category": "relation"
+    },
+    {
+      "id": "mimikatz:is_a:口令破解",
+      "source": "mimikatz",
+      "relation": "is_a",
+      "target": "口令破解",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "溢出及口令破解工具 ... mimikatz http://blog.gentilkiwi.com/mimikatz",
+      "category": "relation"
+    },
+    {
+      "id": "burpsuite:is_a:漏洞挖掘",
+      "source": "burpsuite",
+      "relation": "is_a",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 BurpSuite http://portswigger.net/burp/",
+      "category": "relation"
+    },
+    {
+      "id": "owasp_zap:is_a:漏洞挖掘",
+      "source": "owasp_zap",
+      "relation": "is_a",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 OWASP ZAP https://github.com/zaproxy/zaproxy/wiki/Downloads",
+      "category": "relation"
+    },
+    {
+      "id": "fiddler:is_a:漏洞挖掘",
+      "source": "fiddler",
+      "relation": "is_a",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 Fiddler http://www.fiddler2.com/fiddler2/",
+      "category": "relation"
+    },
+    {
+      "id": "白山云web扫描器:is_a:漏洞挖掘",
+      "source": "白山云web扫描器",
+      "relation": "is_a",
+      "target": "漏洞挖掘",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "WEB漏洞挖掘工具 白山云 Web扫描器 白山云自研 OWASP 标准 web 扫描器",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16476,
+    "output_tokens": 6469,
+    "total_tokens": 22945,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 52837
+  }
+}

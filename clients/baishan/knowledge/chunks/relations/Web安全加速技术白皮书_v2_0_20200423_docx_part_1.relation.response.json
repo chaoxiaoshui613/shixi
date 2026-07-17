@@ -1,0 +1,241 @@
+{
+  "edges": [
+    {
+      "id": "语义检测引擎:synonym_of:语义分析引擎",
+      "source": "语义检测引擎",
+      "relation": "synonym_of",
+      "target": "语义分析引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "基于语义分析引擎、规则引擎和机器学习引擎三大部分；语义检测引擎，主要用于应对各种绕过手法",
+      "category": "relation"
+    },
+    {
+      "id": "内容安全模块:part_of:web安全加速",
+      "source": "内容安全模块",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "内容安全模块包含网页快照和内容替换两部分，是Web安全加速产品的重要组成部分",
+      "category": "relation"
+    },
+    {
+      "id": "网页快照:part_of:内容安全模块",
+      "source": "网页快照",
+      "relation": "part_of",
+      "target": "内容安全模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "内容安全模块包含网页快照和内容替换两部分",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:part_of:内容安全模块",
+      "source": "内容替换",
+      "relation": "part_of",
+      "target": "内容安全模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "内容安全模块包含网页快照和内容替换两部分",
+      "category": "relation"
+    },
+    {
+      "id": "引流模块:part_of:ads",
+      "source": "引流模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "ADS的组件之一，通过BGP/OSPF等路由协议通告被防护IP的32位路由信息",
+      "category": "relation"
+    },
+    {
+      "id": "黑洞模块:part_of:ads",
+      "source": "黑洞模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "ADS的组件之一，当攻击流量达到ADS入向带宽极限时，通过路由通告通知上层交换机将目标IP黑洞掉",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:part_of:ads",
+      "source": "检测防御模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "ADS的核心组件，可检测和防御多种DDoS攻击类型",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析模块:part_of:ads",
+      "source": "大数据分析模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "ADS的组件之一，通过多维度信息关联分析形成IP画像和IP信誉库",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:depends_on:有限状态机",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "depends_on",
+      "target": "有限状态机",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "通过构造出的一个有限状态机，对请求报文内容，从前向后，游标式扫描",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:depends_on:多模式匹配",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "depends_on",
+      "target": "多模式匹配",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "在扫描的过程中，可以同时发现所有感兴趣的项，即多模式匹配过程",
+      "category": "relation"
+    },
+    {
+      "id": "智能解码引擎:depends_on:自动机算法核心驱动引擎",
+      "source": "智能解码引擎",
+      "relation": "depends_on",
+      "target": "自动机算法核心驱动引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "智能解码引擎的驱动仍然是依靠自动机算法核心驱动引擎",
+      "category": "relation"
+    },
+    {
+      "id": "规则检测引擎:depends_on:正则表达式",
+      "source": "规则检测引擎",
+      "relation": "depends_on",
+      "target": "正则表达式",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "多数规则是基于正则表达式模式匹配，无论从性能方面考虑，还是处理速度上",
+      "category": "relation"
+    },
+    {
+      "id": "语义检测引擎:depends_on:sql注入",
+      "source": "语义检测引擎",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "语义检测引擎，主要用于应对各种绕过手法，目前支持SQL注入语义检测",
+      "category": "relation"
+    },
+    {
+      "id": "语义检测引擎:depends_on:xss注入",
+      "source": "语义检测引擎",
+      "relation": "depends_on",
+      "target": "xss注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "支持SQL注入语义检测和XSS注入语义检测",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:sql注入",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:xss注入",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "xss注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:命令执行",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "命令执行",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护",
+      "category": "relation"
+    },
+    {
+      "id": "全网实时下发:depends_on:安全策略管理系统",
+      "source": "全网实时下发",
+      "relation": "depends_on",
+      "target": "安全策略管理系统",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色...策略发布时，会发布到生产环境中的配置集群",
+      "category": "relation"
+    },
+    {
+      "id": "威胁情报库:enhances:bot行为管理",
+      "source": "威胁情报库",
+      "relation": "enhances",
+      "target": "bot行为管理",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "Bot行为管理和CC攻击还可另外配置YUNDUN的威胁情报库，通过二者的结合，可精准甄别",
+      "category": "relation"
+    },
+    {
+      "id": "威胁情报库:enhances:防cc攻击",
+      "source": "威胁情报库",
+      "relation": "enhances",
+      "target": "防cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "Bot行为管理和CC攻击还可另外配置YUNDUN的威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:语义分析引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "语义分析引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "YUNDUN基于AI+语义+规则多引擎驱动",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:规则检测引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "规则检测引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "YUNDUN基于AI+语义+规则多引擎驱动",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:机器学习模型检测引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "机器学习模型检测引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 1]",
+      "context": "YUNDUN基于AI+语义+规则多引擎驱动",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 21279,
+    "output_tokens": 6909,
+    "total_tokens": 28188,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 56361
+  }
+}

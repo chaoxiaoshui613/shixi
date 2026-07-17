@@ -1,0 +1,71 @@
+{
+  "edges": [
+    {
+      "id": "回源保持长连接:depends_on:源服务器",
+      "source": "回源保持长连接",
+      "relation": "depends_on",
+      "target": "源服务器",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "回源使用连接保活可以复用现有的连接（需源服务器支持 keepalive）",
+      "category": "relation"
+    },
+    {
+      "id": "永远在线:depends_on:网站快照",
+      "source": "永远在线",
+      "relation": "depends_on",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "该功能需配合网站快照使用",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:证书管理",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "证书管理",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "在证书管理模块中上传证书。上传后须选择证书，方可开启 HTTPS加速",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:内容安全",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "内容安全——5.1.6.1. 网站快照",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:part_of:内容安全",
+      "source": "内容替换",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "内容安全——5.1.6.2. 内容替换",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:atd智能引擎",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "atd智能引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "Bot行为管理 使用 ATD 智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 22622,
+    "output_tokens": 6256,
+    "total_tokens": 28878,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 47599
+  }
+}

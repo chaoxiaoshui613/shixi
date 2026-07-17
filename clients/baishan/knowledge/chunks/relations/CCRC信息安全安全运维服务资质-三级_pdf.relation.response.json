@@ -1,0 +1,51 @@
+{
+  "edges": [
+    {
+      "id": "信息系统安全运维:is_a:信息安全服务资质",
+      "source": "信息系统安全运维",
+      "relation": "is_a",
+      "target": "信息安全服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "三级服务资质:is_a:信息安全服务资质",
+      "source": "三级服务资质",
+      "relation": "is_a",
+      "target": "信息安全服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc-isv-c01:_2025:synonym_of:信息安全服务规范",
+      "source": "ccrc-isv-c01:_2025",
+      "relation": "synonym_of",
+      "target": "信息安全服务规范",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc-isv-r01:_2025:synonym_of:信息安全服务资质认证实施规则",
+      "source": "ccrc-isv-r01:_2025",
+      "relation": "synonym_of",
+      "target": "信息安全服务资质认证实施规则",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16277,
+    "output_tokens": 2673,
+    "total_tokens": 18950,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 25674
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "edges": [
+    {
+      "id": "远程命令执行漏洞:is_a:高危漏洞",
+      "source": "远程命令执行漏洞",
+      "relation": "is_a",
+      "target": "高危漏洞",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "Spring Framework 远程命令执行漏洞 高危",
+      "category": "relation"
+    },
+    {
+      "id": "csrf:is_a:中危漏洞",
+      "source": "csrf",
+      "relation": "is_a",
+      "target": "中危漏洞",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "表单CSRF攻击 中危",
+      "category": "relation"
+    },
+    {
+      "id": "x-frame-options:enhances:点击劫持",
+      "source": "x-frame-options",
+      "relation": "enhances",
+      "target": "点击劫持",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "修改Web服务器配置，添加X-Frame-Options响应头，赋值有DENY/SAMEORIGIN/ALLOW-FROM",
+      "category": "relation"
+    },
+    {
+      "id": "server字段:depends_on:信息泄露",
+      "source": "server字段",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "响应头部的Server字段包含服务器信息，攻击者可通过获取服务器版本信息，收集相关漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "危险的http方法:depends_on:xst攻击",
+      "source": "危险的http方法",
+      "relation": "depends_on",
+      "target": "xst攻击",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "攻击者可利用该方法进行跨站跟踪攻击（即XST攻击）",
+      "category": "relation"
+    },
+    {
+      "id": "暗链:depends_on:挂马",
+      "source": "暗链",
+      "relation": "depends_on",
+      "target": "挂马",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "网站上出现恶意链接，网站可能已经被挂马",
+      "category": "relation"
+    },
+    {
+      "id": "验证码:is_a:人机识别",
+      "source": "验证码",
+      "relation": "is_a",
+      "target": "人机识别",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "使用图形验证码或滑块拖动等其他验证方式",
+      "category": "relation"
+    },
+    {
+      "id": "远程命令执行漏洞:depends_on:spring_framework",
+      "source": "远程命令执行漏洞",
+      "relation": "depends_on",
+      "target": "spring_framework",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "该漏洞广泛存在于Spring 框架以及衍生的框架中",
+      "category": "relation"
+    },
+    {
+      "id": "远程命令执行漏洞:depends_on:waf",
+      "source": "远程命令执行漏洞",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf [part 2]",
+      "context": "建议受影响的用户暂时采用WAF防护",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 28758,
+    "output_tokens": 5558,
+    "total_tokens": 34316,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 43941
+  }
+}

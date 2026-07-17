@@ -1,0 +1,211 @@
+{
+  "edges": [
+    {
+      "id": "白山云零信任access2.0:is_a:零信任安全",
+      "source": "白山云零信任access2.0",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:competes_with:vpn",
+      "source": "白山云零信任access2.0",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "白山云零信任PK传统VPN",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:连接器",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "只需要部署连接器",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:边缘节点",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "边缘就近访问，更智能、更轻量化、访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:动态授权",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "动态授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "基于身份和上下文，动态授权（MFA、SSO、位置、时间、设备、上下文等）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:隧道分离",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "隧道分离",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "按需进行隧道分拆，只有需要的流量才进入企业",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:web应用防火墙",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "web应用防火墙",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "内置WAF，日均阻断上亿次的Web漏洞威胁",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:ddos防护",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "节点内置高防DDoS能力，按需开启WAF服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:智能路由",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "智能路由和和多协议层加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:多协议层加速",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "多协议层加速",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "智能路由和和多协议层加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:enhances:应用访问加速",
+      "source": "白山云零信任access2.0",
+      "relation": "enhances",
+      "target": "应用访问加速",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "总部/分支应用定向访问加速，效果提升50%以上",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:enhances:跨境应用加速",
+      "source": "白山云零信任access2.0",
+      "relation": "enhances",
+      "target": "跨境应用加速",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "跨境应用加速服务，覆盖全球1000+边缘节点加速保障",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:enhances:免客户端访问",
+      "source": "白山云零信任access2.0",
+      "relation": "enhances",
+      "target": "免客户端访问",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "免客户端访问，无需进行任何浏览器设置，免安装任何证书或插件",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:enhances:最小授权",
+      "source": "白山云零信任access2.0",
+      "relation": "enhances",
+      "target": "最小授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "应用维度，按需最小化授权",
+      "category": "relation"
+    },
+    {
+      "id": "连接器出向机制:enhances:内网隐身",
+      "source": "连接器出向机制",
+      "relation": "enhances",
+      "target": "内网隐身",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "零信任连接器出向连接机制彻底隐藏内网端口，使得外界找不到攻击对象，收敛攻击面",
+      "category": "relation"
+    },
+    {
+      "id": "连接器出向机制:enhances:攻击面收敛",
+      "source": "连接器出向机制",
+      "relation": "enhances",
+      "target": "攻击面收敛",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "零信任连接器出向连接机制彻底隐藏内网端口，使得外界找不到攻击对象，收敛攻击面",
+      "category": "relation"
+    },
+    {
+      "id": "内网隐身:part_of:纵深防御",
+      "source": "内网隐身",
+      "relation": "part_of",
+      "target": "纵深防御",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "五维纵深防御体系：内网隐身/身份可信/最小授权/安全联动/可视化运营",
+      "category": "relation"
+    },
+    {
+      "id": "最小授权:part_of:纵深防御",
+      "source": "最小授权",
+      "relation": "part_of",
+      "target": "纵深防御",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "五维纵深防御体系：内网隐身/身份可信/最小授权/安全联动/可视化运营",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:统一管控",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "统一管控",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "不同安全服务，统一管理界面",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:iam",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "iam",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "context": "支持定制化适配企业自建IAM，以及内部应用SSO打通",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18451,
+    "output_tokens": 6725,
+    "total_tokens": 25176,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 55476
+  }
+}

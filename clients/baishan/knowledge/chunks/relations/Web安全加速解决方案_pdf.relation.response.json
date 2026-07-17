@@ -1,0 +1,181 @@
+{
+  "edges": [
+    {
+      "id": "防cc攻击:depends_on:基线学习",
+      "source": "防cc攻击",
+      "relation": "depends_on",
+      "target": "基线学习",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "基于CC智能引擎，配合基线学习和访客鉴权",
+      "category": "relation"
+    },
+    {
+      "id": "防cc攻击:depends_on:访客鉴权",
+      "source": "防cc攻击",
+      "relation": "depends_on",
+      "target": "访客鉴权",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "基于CC智能引擎，配合基线学习和访客鉴权",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:威胁情报库",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "私有威胁情报库，区分正常Bot和恶意Bot流量",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:enhances:内容防篡改",
+      "source": "网站快照",
+      "relation": "enhances",
+      "target": "内容防篡改",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "通过网站快照保障内容安全，实现内容防篡改和源站永久在线",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:enhances:永远在线",
+      "source": "网站快照",
+      "relation": "enhances",
+      "target": "永远在线",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "通过网站快照实现内容防篡改和源站永久在线",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:ads",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "基于自研ADS系统，全力清洗DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "轮询:is_a:负载均衡模式",
+      "source": "轮询",
+      "relation": "is_a",
+      "target": "负载均衡模式",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "支持轮询、IP哈希、COOKIE粘住等多种回源策略",
+      "category": "relation"
+    },
+    {
+      "id": "ip哈希:is_a:负载均衡模式",
+      "source": "ip哈希",
+      "relation": "is_a",
+      "target": "负载均衡模式",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "支持轮询、IP哈希、COOKIE粘住等多种回源策略",
+      "category": "relation"
+    },
+    {
+      "id": "cookie粘住:is_a:负载均衡模式",
+      "source": "cookie粘住",
+      "relation": "is_a",
+      "target": "负载均衡模式",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "支持轮询、IP哈希、COOKIE粘住等多种回源策略",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:part_of:立体灾备",
+      "source": "web应用防火墙",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括DDoS不计量兜底防护、云WAF+0Day漏洞应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:part_of:立体灾备",
+      "source": "bot管理",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括云WAF、Bot管理、网页快照、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:立体灾备",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括云WAF、Bot管理、网页快照、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "智能备源:part_of:立体灾备",
+      "source": "智能备源",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括云WAF、Bot管理、网页快照、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:立体灾备",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "立体灾备",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "立体灾备包括DDoS不计量兜底防护、云WAF",
+      "category": "relation"
+    },
+    {
+      "id": "webp自适应:enhances:页面加速",
+      "source": "webp自适应",
+      "relation": "enhances",
+      "target": "页面加速",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "支持WebP自适应，缩小图片大小，提高图片渲染速度",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:part_of:内容安全",
+      "source": "内容替换",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "检测和替换敏感信息、反动言论和淫秽内容",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:内容安全",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf",
+      "context": "内容安全防护包括网站快照和内容替换",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 20227,
+    "output_tokens": 7426,
+    "total_tokens": 27653,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 56334
+  }
+}

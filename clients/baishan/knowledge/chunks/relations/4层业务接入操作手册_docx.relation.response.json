@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "id": "四层业务:depends_on:tcp安全加速",
+      "source": "四层业务",
+      "relation": "depends_on",
+      "target": "tcp安全加速",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "只有在app内，api接口调用，或者软件内部，直接针对ip+端口发起网络请求的业务，属于四层业务，比如在代码中：socket（1.1.1.2,80），这种业务可以接入，通过tcp安全加速来接入",
+      "category": "relation"
+    },
+    {
+      "id": "四层业务:depends_on:四层转发",
+      "source": "四层业务",
+      "relation": "depends_on",
+      "target": "四层转发",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "因为四层转发要修改软件内部代码",
+      "category": "relation"
+    },
+    {
+      "id": "七层业务:depends_on:web安全加速",
+      "source": "七层业务",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "一般的域名业务为七层转发，在web安全加速那边添加配置接入",
+      "category": "relation"
+    },
+    {
+      "id": "七层业务:depends_on:七层转发",
+      "source": "七层业务",
+      "relation": "depends_on",
+      "target": "七层转发",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "一般的域名业务为七层转发",
+      "category": "relation"
+    },
+    {
+      "id": "tcp套餐:part_of:tcp安全加速",
+      "source": "tcp套餐",
+      "relation": "part_of",
+      "target": "tcp安全加速",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "第一步，开通tcp套餐，分配节点，根据用户业务形态，分配海外或者国内节点",
+      "category": "relation"
+    },
+    {
+      "id": "转发规则:part_of:tcp套餐",
+      "source": "转发规则",
+      "relation": "part_of",
+      "target": "tcp套餐",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "套餐默认转发规则为50条，扩容50条一组起步",
+      "category": "relation"
+    },
+    {
+      "id": "cname值:part_of:tcp套餐",
+      "source": "cname值",
+      "relation": "part_of",
+      "target": "tcp套餐",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "每个tcp套餐都有一个cname值，将此cname值提供给客户",
+      "category": "relation"
+    },
+    {
+      "id": "监听代码:depends_on:cname值",
+      "source": "监听代码",
+      "relation": "depends_on",
+      "target": "cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "要新增监听代码，来实时判断cname值解析的ip是否有变动",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:depends_on:cname值",
+      "source": "高防ip",
+      "relation": "depends_on",
+      "target": "cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "先在代码中，通过代码将cname值解析出来高防ip",
+      "category": "relation"
+    },
+    {
+      "id": "节点:part_of:tcp安全加速网络",
+      "source": "节点",
+      "relation": "part_of",
+      "target": "tcp安全加速网络",
+      "confidence": "medium",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "第一步，开通tcp套餐，分配节点，根据用户业务形态，分配海外或者国内节点",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16501,
+    "output_tokens": 2447,
+    "total_tokens": 18948,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 24074
+  }
+}

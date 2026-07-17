@@ -1,0 +1,181 @@
+{
+  "edges": [
+    {
+      "id": "渗透测试:depends_on:信息收集",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息收集",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "利用各种信息来源与搜集技术方法，获取测试对象的基础信息和对外暴露的敏感信息，已有的系统和服务配置、安全措施等。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:漏洞分析",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "漏洞分析",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "利用前一阶段收集到的信息挖掘可能存在的漏洞，搜索暴露的服务或API、应用程序、端口等可能存在的配置或代码型漏洞。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:漏洞利用",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "漏洞利用",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "在验证漏洞存在后，尝试绕过已有的安全措施来建立对系统或资源的访问，深入利用发现的漏洞对目标进行攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞利用:part_of:权限提升",
+      "source": "漏洞利用",
+      "relation": "part_of",
+      "target": "权限提升",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包括获取服务器敏感信息、获取服务器权限、权限提升、横向渗透等。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞利用:part_of:横向渗透",
+      "source": "漏洞利用",
+      "relation": "part_of",
+      "target": "横向渗透",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包括获取服务器敏感信息、获取服务器权限、权限提升、横向渗透等。",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:depends_on:社会工程学",
+      "source": "信息收集",
+      "relation": "depends_on",
+      "target": "社会工程学",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "信息收集来源主要包括各种威胁情报数据库、Github 类代码托管平台、Google/Baidu等高级搜索技术，社会工程学、扫描探测等。",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:depends_on:端口扫描",
+      "source": "信息收集",
+      "relation": "depends_on",
+      "target": "端口扫描",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "信息收集来源主要包括各种威胁情报数据库、Github 类代码托管平台、Google/Baidu等高级搜索技术，社会工程学、扫描探测等。",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:depends_on:威胁情报",
+      "source": "信息收集",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "信息收集来源主要包括各种威胁情报数据库、Github 类代码托管平台、Google/Baidu等高级搜索技术，社会工程学、扫描探测等。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:burpsuite",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "burpsuite",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "漏洞扫描工具 Burpsuite、Nmap 等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:nmap",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "nmap",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "漏洞扫描工具 Burpsuite、Nmap 等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:hydra",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "hydra",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "口令猜测工具 Hydra,超级口令检测等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:dnsmap",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "dnsmap",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "DNS工具：DNSmap 等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:ptes",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "ptes",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "Penetration Testing Execution Standard 作为参考标准",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:cvss",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "cvss",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "Common Vulnerability Scoring System Version 3.0 作为参考标准",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估:depends_on:gb/t_20984-2007",
+      "source": "信息安全风险评估",
+      "relation": "depends_on",
+      "target": "gb/t_20984-2007",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "GB/T 20984-2007 信息安全技术 信息安全风险评估规范，作为参考标准",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:ssl",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "ssl",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "安全套接层（SSL）安全协议利用加密来确保 web 浏览器和服务器之间的通讯安全，将http 网站转换成https网站。",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:enhances:源站保护",
+      "source": "cdn",
+      "relation": "enhances",
+      "target": "源站保护",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "通过CDN加速可以隐藏服务器的真实IP，从一定程度上可以规避DDOS攻击。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18331,
+    "output_tokens": 5041,
+    "total_tokens": 23372,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 45153
+  }
+}

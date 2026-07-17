@@ -1,0 +1,31 @@
+{
+  "edges": [
+    {
+      "id": "yundun:depends_on:零信任安全",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "context": "公司依托大数据、AI、零信任等技术和全球安全加速网络，面向企业数字业务提供安全加速、DDoS/CC/WAF防护、防爬虫、业务安全、SASE及安全专家服务等一体化解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:sase",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "context": "面向企业数字业务提供安全加速、DDoS/CC/WAF防护、防爬虫、业务安全、SASE及安全专家服务等一体化解决方案。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16384,
+    "output_tokens": 2181,
+    "total_tokens": 18565,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 19208
+  }
+}

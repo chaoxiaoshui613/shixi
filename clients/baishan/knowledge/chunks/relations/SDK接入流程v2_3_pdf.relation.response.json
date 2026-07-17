@@ -1,0 +1,101 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:init接口",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "init接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用init接口初始化，传入参数accesskey、UUID（两个参数必填，必须调用）。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:getserveripandport接口",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "getserveripandport接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用getServerIPAndPort接口获取本地代理IP以及端口（必须调用）。",
+      "category": "relation"
+    },
+    {
+      "id": "轮询:is_a:负载均衡模式",
+      "source": "轮询",
+      "relation": "is_a",
+      "target": "负载均衡模式",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端IP回源IP固定为一个。",
+      "category": "relation"
+    },
+    {
+      "id": "ip哈希:is_a:负载均衡模式",
+      "source": "ip哈希",
+      "relation": "is_a",
+      "target": "负载均衡模式",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端IP回源IP固定为一个。",
+      "category": "relation"
+    },
+    {
+      "id": "端口转发:is_a:转发规则",
+      "source": "端口转发",
+      "relation": "is_a",
+      "target": "转发规则",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "控制台转发规则配置方式分为两种：1）端口转发 2）域名+端口转发",
+      "category": "relation"
+    },
+    {
+      "id": "域名+端口转发:is_a:转发规则",
+      "source": "域名+端口转发",
+      "relation": "is_a",
+      "target": "转发规则",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "控制台转发规则配置方式分为两种：1）端口转发 2）域名+端口转发",
+      "category": "relation"
+    },
+    {
+      "id": "本地代理:synonym_of:安全代理",
+      "source": "本地代理",
+      "relation": "synonym_of",
+      "target": "安全代理",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用getServerIPAndPort接口获取本地代理IP以及端口。向本地代理发起HTTP请求时，需要设置请求头中的host为真实的业务域名。",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:源服务器",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "源服务器",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "源配置：配置回源IP以及对应的回原端口，该端口为真实业务端口。",
+      "category": "relation"
+    },
+    {
+      "id": "心跳机制:depends_on:tcp转发",
+      "source": "心跳机制",
+      "relation": "depends_on",
+      "target": "tcp转发",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "心跳机制要通过业务层面做判断，接入sdk后，业务数据走的是TCP转发，单纯看网络连通性并不准确。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18307,
+    "output_tokens": 3163,
+    "total_tokens": 21470,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 29121
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "edges": [
+    {
+      "id": "白山云零信任access2.0:is_a:零信任安全",
+      "source": "白山云零信任access2.0",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "某招聘企业消除安全边界，抵御内外安全威胁 构建以身份为中心的零信任安全体系，助力各分支机构及外部合作伙伴安全便捷办公。",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:competes_with:vpn",
+      "source": "白山云零信任access2.0",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "企业逐步摒弃传统VPN方式远程办公，使用Access进行无感远程办公，员工免升级、维护、零安全风险",
+      "category": "relation"
+    },
+    {
+      "id": "跨境应用加速:depends_on:加密传输协议",
+      "source": "跨境应用加速",
+      "relation": "depends_on",
+      "target": "加密传输协议",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "跨境应用加速服务，覆盖全球，采用白山云自有加密传输协议，全程加密，保障数据安全",
+      "category": "relation"
+    },
+    {
+      "id": "baishan_canvas:is_a:sase架构",
+      "source": "baishan_canvas",
+      "relation": "is_a",
+      "target": "sase架构",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "白山云凭借其Baishan Canvas平台强大的「网络+安全+算力」能力，获评SASE成熟度能力先进级",
+      "category": "relation"
+    },
+    {
+      "id": "持续安全评估:part_of:零信任安全",
+      "source": "持续安全评估",
+      "relation": "part_of",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "办公无边界，安全零信任 持续安全评估 机器学习引擎 大数据分析 规则引擎 身份管理中心",
+      "category": "relation"
+    },
+    {
+      "id": "最小授权:part_of:零信任安全",
+      "source": "最小授权",
+      "relation": "part_of",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "按需隐藏 持续安全评估 最小化授权",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:边缘云平台",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "边缘云平台",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 2]",
+      "context": "轻量级客户端将流量牵引至全球边缘云网络，实现企业海内外应用的高效安全访问",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18337,
+    "output_tokens": 5365,
+    "total_tokens": 23702,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 50071
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "edges": [
+    {
+      "id": "信息安全风险评估服务资质:is_a:信息安全服务资质",
+      "source": "信息安全风险评估服务资质",
+      "relation": "is_a",
+      "target": "信息安全服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "信息安全风险评估服务资质符合...三级服务资质要求（属于信息安全服务资质的一种）",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估服务资质:depends_on:ccrc-isv-c01:_2025",
+      "source": "信息安全风险评估服务资质",
+      "relation": "depends_on",
+      "target": "ccrc-isv-c01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "信息安全风险评估服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估服务资质:depends_on:ccrc-isv-r01:_2025",
+      "source": "信息安全风险评估服务资质",
+      "relation": "depends_on",
+      "target": "ccrc-isv-r01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "信息安全风险评估服务资质符合 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》",
+      "category": "relation"
+    },
+    {
+      "id": "三级服务资质:is_a:信息安全服务资质",
+      "source": "三级服务资质",
+      "relation": "is_a",
+      "target": "信息安全服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "三级服务资质要求（信息安全服务资质的等级之一）",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:信息安全风险评估服务资质",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "信息安全风险评估服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书载明信息安全风险评估服务资质符合要求",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:ccrc",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "ccrc",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书由CCRC颁发",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:信息安全风险评估服务资质",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "信息安全风险评估服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得信息安全风险评估服务资质认证",
+      "category": "relation"
+    },
+    {
+      "id": "首次颁证日期:part_of:信息安全服务资质认证证书",
+      "source": "首次颁证日期",
+      "relation": "part_of",
+      "target": "信息安全服务资质认证证书",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书包含首次颁证日期: 2025年12月5日",
+      "category": "relation"
+    },
+    {
+      "id": "定期监督:part_of:信息安全服务资质认证证书",
+      "source": "定期监督",
+      "relation": "part_of",
+      "target": "信息安全服务资质认证证书",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书有效期内本证书的有效性依据发证机构的定期监督获得保持",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全风险评估服务资质:depends_on:信息安全风险评估服务",
+      "source": "信息安全风险评估服务资质",
+      "relation": "depends_on",
+      "target": "信息安全风险评估服务",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "资质认证针对信息安全风险评估服务能力",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:yundun",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "yundun",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书颁发给上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc-isv-c01:_2025:is_a:信息安全服务规范",
+      "source": "ccrc-isv-c01:_2025",
+      "relation": "is_a",
+      "target": "信息安全服务规范",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc-isv-r01:_2025:is_a:信息安全服务资质认证实施规则",
+      "source": "ccrc-isv-r01:_2025",
+      "relation": "is_a",
+      "target": "信息安全服务资质认证实施规则",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16275,
+    "output_tokens": 3035,
+    "total_tokens": 19310,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 23407
+  }
+}

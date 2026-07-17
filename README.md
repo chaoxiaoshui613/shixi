@@ -120,10 +120,28 @@ build_and_save()     → term_glossary.json
 - **双向同步**：`save_graph()` + `derive_term_glossary()` 保持图谱与术语表一致
 - **断点续跑**：`.fact.response.json` 缓存，`--resume` 跳过已处理文档
 
-### Phase 2c: 概念关系抽取（规划中）
+### Phase 2c: 概念关系抽取（已完成）
 
 抽取术语间的语义关系（`is_a`, `depends_on`, `enhances`, `competes_with`, `synonym_of`, `part_of`）。
-6 种关系类型已在 `fact_extraction/models.py` 中定义，成本约 ¥1。
+6 种关系类型已在 `fact_extraction/models.py` 中定义。成本约 ¥1，新增 305 条关系边。
+
+```bash
+.venv/bin/python -m ingest.relation_extraction.orchestrator --client-dir clients/baishan --execute --resume
+```
+
+### Phase 3: 知识缺口探测（已完成）
+
+自动识别知识图谱中的结构性缺口（孤立实体、缺少定义、低连接度等），生成待补充问题列表。
+
+```bash
+# 结构性缺口分析（仅代码，零 API 成本）
+.venv/bin/python -m ingest.gap_detection.orchestrator --client-dir clients/baishan
+
+# 含 LLM 语义分析
+.venv/bin/python -m ingest.gap_detection.orchestrator --client-dir clients/baishan --execute
+```
+
+输出：`knowledge_gaps.json`（830 个结构性缺口 + 893 个客户端问题）
 
 ### Layer 3: Web Service（规划中）
 
@@ -151,6 +169,13 @@ ingest/
 │   ├── models.py              # GraphEntity, GraphEdge, KnowledgeGraph
 │   ├── orchestrator.py        # 编排器
 │   └── service.py             # 解析/去重/持久化/JSON恢复
+├── relation_extraction/        # Phase 2c: 概念关系抽取
+│   ├── orchestrator.py        # 管线编排
+│   └── service.py             # 实体解析/JSON解析
+├── gap_detection/              # Phase 3: 知识缺口探测
+│   ├── models.py              # KnowledgeGap, ClientQuestion, GapReport
+│   ├── orchestrator.py        # 管线编排
+│   └── service.py             # 结构性检测/LLM prompt/问题生成
 └── llm/                       # 零依赖 LLM API 客户端
     └── client.py              # OpenAI 兼容 HTTP 调用
 
@@ -160,13 +185,19 @@ clients/{name}/
     ├── document_outline.json
     ├── knowledge_graph.json   # 知识图谱（entities + edges）
     ├── term_glossary.json     # 术语表（从图谱派生）
+    ├── knowledge_gaps.json    # Phase 3: 缺口报告 + 问题
     └── chunks/
         ├── text_sections.json
         ├── parameters.json
         ├── prompts/           # Phase 2a 缓存
-        └── facts/             # Phase 2b 缓存
-            ├── *.fact.prompt.md
-            └── *.fact.response.json
+        ├── facts/             # Phase 2b 缓存
+        │   ├── *.fact.prompt.md
+        │   └── *.fact.response.json
+        ├── relations/         # Phase 2c 缓存
+        │   ├── *.relation.prompt.md
+        │   └── *.relation.response.json
+        └── gaps/              # Phase 3 缓存
+            └── *.semantic.response.json
 ```
 
 ## 环境

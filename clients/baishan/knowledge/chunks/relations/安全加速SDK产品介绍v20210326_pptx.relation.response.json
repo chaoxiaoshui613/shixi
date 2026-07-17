@@ -1,0 +1,131 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:智能调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟，支持基于SDK的设备粒度调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能选路",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:udp多路传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "全球 1000+多云BGP分布式节点，实现就近网络节点接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "终端环境检测 多终端自动适应，深度优化多种协议，全面检测终端环境中的风险行为",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉模型",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉模型",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "设备指纹唯一，可实现攻击设备回溯，攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:精准访问控制",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "精准访问控制",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "提供精准访问控制能力，支持IP、访客区域、设备指纹、终端系统、终端风险类型等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:替身安全",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "替身安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "隐藏攻击目标 SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:ddos防护",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "安全加速SDK...理论上可无限防御DDoS攻击，保障海量攻击下业务的平稳流畅",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:防cc",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "防cc",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "依托SDK链路加密，动态校验用户请求，拒绝非法访问，快速识别，即可响应，100%防御针对APP业务的CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度:competes_with:dns",
+      "source": "智能调度",
+      "relation": "competes_with",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 19125,
+    "output_tokens": 6854,
+    "total_tokens": 25979,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 52721
+  }
+}

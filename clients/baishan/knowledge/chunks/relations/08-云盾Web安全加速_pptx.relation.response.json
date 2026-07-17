@@ -1,0 +1,201 @@
+{
+  "edges": [
+    {
+      "id": "0day:synonym_of:0day漏洞",
+      "source": "0day",
+      "relation": "synonym_of",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "0day漏洞虚拟补丁 0day漏洞快速防护",
+      "category": "relation"
+    },
+    {
+      "id": "ddos:synonym_of:ddos攻击",
+      "source": "ddos",
+      "relation": "synonym_of",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "第一家提供不计量抗DDoS服务 和 无计量DDoS防御",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:语义语法分析引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "语义语法分析引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "基于AI+语义+规则多引擎驱动，图中列出语义语法分析引擎",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制:part_of:web应用防火墙",
+      "source": "精准访问控制",
+      "relation": "part_of",
+      "target": "web应用防火墙",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "精准访问控制出现在Web应用防火墙功能列表中",
+      "category": "relation"
+    },
+    {
+      "id": "蜜网牵引:part_of:精准访问控制",
+      "source": "蜜网牵引",
+      "relation": "part_of",
+      "target": "精准访问控制",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "处置动作 支持阻断、封禁、放行、人机验证、蜜网牵引、重定向等",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:内容安全",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "内容安全 支持分区域、分时间对外提供快照访问控制及敏感信息过滤服务 网站快照",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:atd智能引擎",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "atd智能引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:威胁情报库",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    },
+    {
+      "id": "全网联动:part_of:防cc攻击",
+      "source": "全网联动",
+      "relation": "part_of",
+      "target": "防cc攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "全网联动 对于所有Cc攻击会话特征全网同步实时生效",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:is_a:欺骗防御技术",
+      "source": "web蜜网",
+      "relation": "is_a",
+      "target": "欺骗防御技术",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "Web蜜网 针对高风险攻击者使用的工具及其攻击手法的诱捕技术",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:纵深安全加速",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "纵深安全加速",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "以纵深安全加速的产品理念",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:零信任安全",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "运用零信任安全思想",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:智能边缘安全平台",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "智能边缘安全平台",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "融合全球智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:is_a:安全加速",
+      "source": "web安全加速",
+      "relation": "is_a",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "Web安全加速 Web/API一站式安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:web安全加速",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "无计量DDoS防御 出现在Web安全加速产品介绍中",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:part_of:web应用防火墙",
+      "source": "漏洞攻击防护",
+      "relation": "part_of",
+      "target": "web应用防火墙",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "漏洞攻击防护 作为Web应用防火墙的一个子功能",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:规则检测引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "规则检测引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "基于AI+语义+规则多引擎驱动，图中列出规则检测引擎",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:机器学习模型检测引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "机器学习模型检测引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "基于AI+语义+规则多引擎驱动，AI指机器学习引擎",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:depends_on:智能解码引擎",
+      "source": "web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能解码引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "架构图中列出智能解码引擎作为WAF组件",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18190,
+    "output_tokens": 6663,
+    "total_tokens": 24853,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 65379
+  }
+}

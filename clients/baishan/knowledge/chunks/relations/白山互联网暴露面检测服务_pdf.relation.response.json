@@ -1,0 +1,91 @@
+{
+  "edges": [
+    {
+      "id": "互联网暴露面检测:depends_on:暴露面收敛",
+      "source": "互联网暴露面检测",
+      "relation": "depends_on",
+      "target": "暴露面收敛",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "通过暴露面检测服务，按建议进行暴露面收敛可以指数倍数提升攻击者的攻击成本。",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:part_of:边缘云平台",
+      "source": "cdn",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan:part_of:边缘云平台",
+      "source": "sd-wan",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:part_of:边缘云平台",
+      "source": "零信任安全",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "web应用防火墙:part_of:边缘云平台",
+      "source": "web应用防火墙",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:边缘云平台",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "api全生命周期管理:part_of:边缘云平台",
+      "source": "api全生命周期管理",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能。",
+      "category": "relation"
+    },
+    {
+      "id": "信息泄露:depends_on:0day漏洞",
+      "source": "信息泄露",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "通过泄露的源代码，可进行代码审计，为攻击提供最新的利用方式（0Day）。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 18357,
+    "output_tokens": 2680,
+    "total_tokens": 21037,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 25091
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "edges": [
+    {
+      "id": "白山云零信任access2.0:is_a:零信任",
+      "source": "白山云零信任access2.0",
+      "relation": "is_a",
+      "target": "零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:连接器",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "连接器出向机制，可关闭所有入向端口，实现内网彻底隐身",
+      "category": "relation"
+    },
+    {
+      "id": "内网隐身:depends_on:连接器",
+      "source": "内网隐身",
+      "relation": "depends_on",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "连接器出向机制，可关闭所有入向端口，实现内网彻底隐身",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:策略引擎",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "策略引擎",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "策略引擎根据用户、设备、应用、以及上下文，构建端到端多维度属性的动态细粒度访问控制策略",
+      "category": "relation"
+    },
+    {
+      "id": "动态授权:depends_on:策略引擎",
+      "source": "动态授权",
+      "relation": "depends_on",
+      "target": "策略引擎",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "最小粒度动态授权 策略引擎根据用户、设备、应用、以及上下文，构建端到端多维度属性的动态细粒度访问控制策略",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:身份管理中心",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "身份管理中心",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "控制平面包括身份管理中心、策略引擎、持续信任评估",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:边缘节点",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "1000+全球边缘节点，为全球任何位置的员工和资源提供可靠和高性能的网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:云防",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "云防",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "10年云防积累，日均阻断上亿次的Web漏洞威胁，全网安全能力兜底",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:智能路由",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "智能路由和和多协议层加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:多协议层加速",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "多协议层加速",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "智能路由和和多协议层加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:sso",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "sso",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "一键免密登录，安全访问所有应用服务... SSO",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:威胁情报",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "云端威胁情报... 基于威胁情报实现安全接入互联网",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:competes_with:vpn",
+      "source": "白山云零信任access2.0",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "白山云零信任PK传统VPN对比表显示Access在权限、安全、性能等方面优于VPN",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 21907,
+    "output_tokens": 3641,
+    "total_tokens": 25548,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 31982
+  }
+}

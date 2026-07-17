@@ -1,0 +1,181 @@
+{
+  "edges": [
+    {
+      "id": "黑盒测试:is_a:渗透测试",
+      "source": "黑盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "按测试的方法划分 黑盒测试 ：渗透者完全处于对系统一无所知的状态。",
+      "category": "relation"
+    },
+    {
+      "id": "白盒测试:is_a:渗透测试",
+      "source": "白盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "按测试的方法划分 白盒测试 ：测试者可以通过正常渠道向被测单位取得各种资料。",
+      "category": "relation"
+    },
+    {
+      "id": "灰盒测试:is_a:渗透测试",
+      "source": "灰盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "按测试的方法划分 灰盒测试 ：介于白盒测试与黑盒测试之间。",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:is_a:渗透测试",
+      "source": "内部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "按测试的位置划分 内部测试：测试人员到达用户工作现场，接入到用户的办公网络甚至业务网络中。",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:is_a:渗透测试",
+      "source": "外部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "按测试的位置划分 外部测试：从互联网访问用户的某个接入到互联网的系统进行测试。",
+      "category": "relation"
+    },
+    {
+      "id": "情报搜集:part_of:渗透测试",
+      "source": "情报搜集",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "渗透测试服务流程：情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "威胁建模:part_of:渗透测试",
+      "source": "威胁建模",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "渗透测试服务流程：情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞分析:part_of:渗透测试",
+      "source": "漏洞分析",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "渗透测试服务流程：情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集:part_of:渗透测试",
+      "source": "信息收集",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "使用自动化的安全扫描工具，完成初步的信息收集、服务判断、版本判断、补丁判断等工作",
+      "category": "relation"
+    },
+    {
+      "id": "yundun盾眼实验室:enhances:渗透测试",
+      "source": "yundun盾眼实验室",
+      "relation": "enhances",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "YUNDUN盾眼实验室持续十年进行安全攻防研究...均有效运用在渗透测试服务中。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:0day漏洞",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "YUNDUN盾眼实验室...及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中。",
+      "category": "relation"
+    },
+    {
+      "id": "高危漏洞:is_a:漏洞",
+      "source": "高危漏洞",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "发现漏洞407个，其中高危漏洞190个，中危漏洞154个",
+      "category": "relation"
+    },
+    {
+      "id": "中危漏洞:is_a:漏洞",
+      "source": "中危漏洞",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "发现漏洞407个，其中高危漏洞190个，中危漏洞154个",
+      "category": "relation"
+    },
+    {
+      "id": "xss攻击:is_a:漏洞",
+      "source": "xss攻击",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "共发现28个漏洞 其中XSS共14个、垂直越权共2个、SQL注入1个等",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:is_a:漏洞",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "共发现28个漏洞 其中XSS共14个、垂直越权共2个、SQL注入1个等",
+      "category": "relation"
+    },
+    {
+      "id": "垂直越权:is_a:漏洞",
+      "source": "垂直越权",
+      "relation": "is_a",
+      "target": "漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "共发现28个漏洞 其中XSS共14个、垂直越权共2个、SQL注入1个等",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:漏洞扫描",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "context": "渗透测试实施过程规划...使用专业扫描器 互联网IP漏洞扫描",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 17868,
+    "output_tokens": 5397,
+    "total_tokens": 23265,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 46371
+  }
+}

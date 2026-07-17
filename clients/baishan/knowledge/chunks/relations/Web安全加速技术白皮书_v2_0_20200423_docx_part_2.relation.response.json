@@ -1,0 +1,191 @@
+{
+  "edges": [
+    {
+      "id": "引流模块:part_of:ads",
+      "source": "引流模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "黑洞模块:part_of:ads",
+      "source": "黑洞模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:part_of:ads",
+      "source": "检测防御模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析模块:part_of:ads",
+      "source": "大数据分析模块",
+      "relation": "part_of",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "引流模块:depends_on:bgp",
+      "source": "引流模块",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "支持BGP、OSPF等多种路由协议方式的流量牵引，ADS与上层交换机（路由器）建立BGP或OSPF邻居",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:geoip过滤",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "geoip过滤",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:黑白名单过滤",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "黑白名单过滤",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:ip信誉库",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "ip信誉库",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "yundun:depends_on:cdn",
+      "source": "yundun",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN依靠集团CDN能力的结合得到解决。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:saas",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "saas",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN Web安全加速是完全基于SaaS(软件即服务)模式为用户业务系统提供安全服务",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度系统:depends_on:边缘节点",
+      "source": "智能调度系统",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN智能调度系统根据业务系统访客分布、全局边缘节点质量、源站线路、运营商分布、攻击数据等信息结合智能风控调度策略为站点调取最优边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "多路复用:part_of:http2",
+      "source": "多路复用",
+      "relation": "part_of",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "自动启用HTTP2，HTTP2的多路复用、Header压缩、划分请求优先级、服务端推送等特性",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:cname记录",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "cname记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "新增相应的cname解析记录，记录值处输入YUNDUN服务别名",
+      "category": "relation"
+    },
+    {
+      "id": "ns接入:depends_on:ns记录",
+      "source": "ns接入",
+      "relation": "depends_on",
+      "target": "ns记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "记录类型YUNDUN支持A记录、CNAME记录、MX记录、TXT记录，NS记录、AAAA记录以及SRV记录。",
+      "category": "relation"
+    },
+    {
+      "id": "dns安全加速:depends_on:ns接入",
+      "source": "dns安全加速",
+      "relation": "depends_on",
+      "target": "ns接入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "使用NS方式接入的域名可以额外免费享受DNS安全加速服务。",
+      "category": "relation"
+    },
+    {
+      "id": "全链路https:depends_on:证书管理",
+      "source": "全链路https",
+      "relation": "depends_on",
+      "target": "证书管理",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "支持HTTPS安全加速，提供证书管理和全链路https安全加速方案。",
+      "category": "relation"
+    },
+    {
+      "id": "缓存策略:part_of:页面加速",
+      "source": "缓存策略",
+      "relation": "part_of",
+      "target": "页面加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "YUNDUN云安全节点提供精细化缓存能力，客户可按需配置缓存策略，支持后缀名、精准匹配、模糊匹配、目录、游客等多种缓存类型",
+      "category": "relation"
+    },
+    {
+      "id": "动态加速:depends_on:动态智能路由",
+      "source": "动态加速",
+      "relation": "depends_on",
+      "target": "动态智能路由",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "边缘节点在接到请求转发回源过程中，会基于动态智能路由系统，选择探测结果中最优的回源路径。通过私有传输协议优化和专属私有链路，保障动态内容加速",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 19552,
+    "output_tokens": 4186,
+    "total_tokens": 23738,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 37485
+  }
+}

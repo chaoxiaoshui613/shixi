@@ -1,0 +1,71 @@
+{
+  "edges": [
+    {
+      "id": "信息安全服务资质认证证书:depends_on:ccrc-isv-c01:_2025",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "ccrc-isv-c01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "兹证明 上海云盾信息技术有限公司 统一社会信用代码：913101125791845496 信息安全应急处理服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:ccrc-isv-r01:_2025",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "ccrc-isv-r01:_2025",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "兹证明 ... 信息安全应急处理服务资质符合 ... CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:定期监督",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "定期监督",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "证书有效期内本证书的有效性依据发证机构的定期监督获得保持",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全服务资质认证证书:depends_on:三级服务资质",
+      "source": "信息安全服务资质认证证书",
+      "relation": "depends_on",
+      "target": "三级服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "信息安全应急处理服务资质符合 CCRC-ISV-C01: 2025《信息安全服务规范》 CCRC-ISV-R01: 2025《信息安全服务资质认证实施规则》 三级服务资质要求",
+      "category": "relation"
+    },
+    {
+      "id": "首次颁证日期:part_of:信息安全服务资质认证证书",
+      "source": "首次颁证日期",
+      "relation": "part_of",
+      "target": "信息安全服务资质认证证书",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "首次颁证日期: 2025年 12月 5日",
+      "category": "relation"
+    },
+    {
+      "id": "信息安全应急处理服务:depends_on:三级服务资质",
+      "source": "信息安全应急处理服务",
+      "relation": "depends_on",
+      "target": "三级服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "信息安全应急处理服务资质符合 ... 三级服务资质要求",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 16277,
+    "output_tokens": 3305,
+    "total_tokens": 19582,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 29057
+  }
+}
