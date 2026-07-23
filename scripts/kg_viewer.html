@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Graph Viewer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', sans-serif;
+            background: #0f1117;
+            color: #e1e4e8;
+            overflow: hidden;
+            height: 100vh;
+        }
+        /* Header */
+        .header {
+            height: 48px;
+            background: #161b22;
+            border-bottom: 1px solid #30363d;
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            gap: 16px;
+            z-index: 100;
+        }
+        .header h1 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #58a6ff;
+            white-space: nowrap;
+        }
+        .header .stats {
+            font-size: 12px;
+            color: #8b949e;
+            display: flex;
+            gap: 16px;
+        }
+        .header .stats span { white-space: nowrap; }
+        .header .stats b { color: #e1e4e8; }
+        /* Search */
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            padding: 0 10px;
+            margin-left: auto;
+            height: 32px;
+            min-width: 280px;
+        }
+        .search-bar input {
+            background: transparent;
+            border: none;
+            outline: none;
+            color: #e1e4e8;
+            font-size: 13px;
+            width: 100%;
+            height: 100%;
+        }
+        .search-bar input::placeholder { color: #484f58; }
+        .search-bar .icon { color: #484f58; margin-right: 6px; font-size: 14px; }
+        /* Type filter pills */
+        .type-filters {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+        }
+        .type-pill {
+            font-size: 11px;
+            padding: 2px 8px;
+            border-radius: 12px;
+            border: 1px solid #30363d;
+            background: transparent;
+            color: #8b949e;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s;
+        }
+        .type-pill:hover { border-color: #58a6ff; color: #58a6ff; }
+        .type-pill.active {
+            background: rgba(88,166,255,0.15);
+            border-color: #58a6ff;
+            color: #58a6ff;
+        }
+        /* Layout */
+        .main {
+            display: flex;
+            height: calc(100vh - 48px);
+        }
+        /* Left Panel - Entity List */
+        .left-panel {
+            width: 300px;
+            min-width: 300px;
+            background: #161b22;
+            border-right: 1px solid #30363d;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .panel-title {
+            padding: 10px 12px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #8b949e;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid #21262d;
+        }
+        .entity-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 4px;
+        }
+        .entity-list::-webkit-scrollbar { width: 6px; }
+        .entity-list::-webkit-scrollbar-track { background: transparent; }
+        .entity-list::-webkit-scrollbar-thumb { background: #30363d; border-radius: 3px; }
+        .entity-item {
+            padding: 8px 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: background 0.1s;
+        }
+        .entity-item:hover { background: #1c2128; }
+        .entity-item.active { background: #1f6feb33; }
+        .entity-item .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        .entity-item .name {
+            font-size: 13px;
+            color: #e1e4e8;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .entity-item .type-label {
+            font-size: 10px;
+            color: #484f58;
+            margin-left: auto;
+            flex-shrink: 0;
+        }
+        /* Center - Graph Canvas */
+        .graph-container {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+        }
+        .graph-container svg {
+            width: 100%;
+            height: 100%;
+        }
+        /* Graph legend */
+        .legend {
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+            background: #161b22ee;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 8px 12px;
+            font-size: 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .legend-item .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+        }
+        /* Graph controls */
+        .graph-controls {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            display: flex;
+            gap: 4px;
+        }
+        .graph-btn {
+            width: 32px;
+            height: 32px;
+            background: #161b22ee;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            color: #8b949e;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            transition: all 0.15s;
+        }
+        .graph-btn:hover { background: #21262d; color: #e1e4e8; }
+        /* Depth selector */
+        .depth-selector {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            display: flex;
+            gap: 4px;
+        }
+        .depth-btn {
+            padding: 4px 12px;
+            background: #161b22ee;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            color: #8b949e;
+            cursor: pointer;
+            font-size: 12px;
+            transition: all 0.15s;
+        }
+        .depth-btn:hover { background: #21262d; color: #e1e4e8; }
+        .depth-btn.active { background: #1f6feb33; border-color: #58a6ff; color: #58a6ff; }
+        /* Right Panel - Entity Detail */
+        .right-panel {
+            width: 360px;
+            min-width: 360px;
+            background: #161b22;
+            border-left: 1px solid #30363d;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .detail-content {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+        }
+        .detail-content::-webkit-scrollbar { width: 6px; }
+        .detail-content::-webkit-scrollbar-track { background: transparent; }
+        .detail-content::-webkit-scrollbar-thumb { background: #30363d; border-radius: 3px; }
+        .detail-header {
+            margin-bottom: 16px;
+        }
+        .detail-header .entity-name {
+            font-size: 18px;
+            font-weight: 600;
+            color: #e1e4e8;
+            margin-bottom: 6px;
+        }
+        .detail-header .entity-type {
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 12px;
+            display: inline-block;
+        }
+        .detail-header .entity-id {
+            font-size: 11px;
+            color: #484f58;
+            margin-top: 6px;
+            font-family: monospace;
+        }
+        .detail-section {
+            margin-bottom: 16px;
+        }
+        .detail-section-title {
+            font-size: 12px;
+            font-weight: 600;
+            color: #8b949e;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+        .observation-item {
+            font-size: 13px;
+            color: #b1bac4;
+            padding: 6px 0;
+            border-bottom: 1px solid #21262d;
+            line-height: 1.5;
+        }
+        .relation-item {
+            padding: 8px 10px;
+            background: #0d1117;
+            border-radius: 6px;
+            margin-bottom: 6px;
+            cursor: pointer;
+            transition: background 0.1s;
+        }
+        .relation-item:hover { background: #1c2128; }
+        .relation-item .rel-type {
+            font-size: 12px;
+            color: #58a6ff;
+            margin-bottom: 2px;
+        }
+        .relation-item .rel-target {
+            font-size: 13px;
+            color: #e1e4e8;
+        }
+        .relation-item .rel-confidence {
+            font-size: 10px;
+            color: #484f58;
+            margin-top: 2px;
+        }
+        .relation-item .rel-source {
+            font-size: 10px;
+            color: #58a6ff;
+            margin-top: 2px;
+            font-style: italic;
+        }
+        /* Loading */
+        .loading-overlay {
+            position: absolute;
+            inset: 0;
+            background: #0f1117cc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 50;
+        }
+        .spinner {
+            width: 32px;
+            height: 32px;
+            border: 3px solid #30363d;
+            border-top-color: #58a6ff;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        /* Empty state */
+        .empty-state {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: #484f58;
+            font-size: 14px;
+            text-align: center;
+            padding: 20px;
+        }
+        /* Tooltip */
+        .tooltip {
+            position: absolute;
+            background: #1c2128ee;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 12px;
+            pointer-events: none;
+            z-index: 200;
+            max-width: 250px;
+            display: none;
+        }
+        .tooltip .tt-name { font-weight: 600; color: #e1e4e8; }
+        .tooltip .tt-type { color: #58a6ff; font-size: 11px; }
+        /* SVG styles */
+        .link {
+            stroke: #30363d;
+            stroke-opacity: 0.6;
+            stroke-width: 1;
+        }
+        .node-circle {
+            cursor: pointer;
+            stroke-width: 2;
+            transition: r 0.15s;
+        }
+        .node-circle:hover {
+            filter: brightness(1.3);
+        }
+        .node-label {
+            font-size: 10px;
+            fill: #b1bac4;
+            pointer-events: none;
+            text-anchor: middle;
+        }
+        .link-label {
+            font-size: 9px;
+            fill: #484f58;
+            pointer-events: none;
+            text-anchor: middle;
+        }
+        /* D3 arrow markers */
+        .arrow {
+            fill: #484f58;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Knowledge Graph</h1>
+        <div class="stats" id="stats">
+            <span>Loading...</span>
+        </div>
+        <div class="type-filters" id="typeFilters"></div>
+        <div class="search-bar">
+            <span class="icon">&#128269;</span>
+            <input type="text" id="searchInput" placeholder="Search entities..." />
+        </div>
+    </div>
+    <div class="main">
+        <!-- Left: Entity List -->
+        <div class="left-panel">
+            <div class="panel-title">Entities</div>
+            <div class="entity-list" id="entityList"></div>
+        </div>
+        <!-- Center: Graph -->
+        <div class="graph-container" id="graphContainer">
+            <svg id="graphSvg"></svg>
+            <div class="depth-selector">
+                <button class="depth-btn active" data-depth="1">Depth 1</button>
+                <button class="depth-btn" data-depth="2">Depth 2</button>
+            </div>
+            <div class="graph-controls">
+                <button class="graph-btn" id="zoomIn" title="Zoom In">+</button>
+                <button class="graph-btn" id="zoomOut" title="Zoom Out">-</button>
+                <button class="graph-btn" id="zoomFit" title="Fit View">&#9634;</button>
+            </div>
+            <div class="legend" id="legend"></div>
+            <div class="tooltip" id="tooltip">
+                <div class="tt-name"></div>
+                <div class="tt-type"></div>
+            </div>
+            <div class="loading-overlay" id="graphLoading" style="display:none;">
+                <div class="spinner"></div>
+            </div>
+        </div>
+        <!-- Right: Detail -->
+        <div class="right-panel">
+            <div class="panel-title">Entity Detail</div>
+            <div class="detail-content" id="detailContent">
+                <div class="empty-state">Click an entity to view details</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script>
+        // ===== CONFIG =====
+        const TYPE_COLORS = {
+            product:   '#3fb950',
+            concept:   '#58a6ff',
+            acronym:   '#d29922',
+            term:      '#f778ba',
+            person:    '#bc8cff',
+            org:       '#ff7b72',
+            tech:      '#79c0ff',
+            feature:   '#56d364',
+            default:   '#8b949e',
+        };
+
+        function getColor(type) {
+            return TYPE_COLORS[type] || TYPE_COLORS.default;
+        }
+
+        // ===== STATE =====
+        let currentGraph = { nodes: [], edges: [] };
+        let selectedEntity = null;
+        let currentDepth = 1;
+        let currentTypeFilter = '';
+        let searchDebounce = null;
+
+        // ===== D3 SETUP =====
+        const svg = d3.select('#graphSvg');
+        const container = document.getElementById('graphContainer');
+        let width = container.clientWidth;
+        let height = container.clientHeight;
+
+        const g = svg.append('g');
+        const zoom = d3.zoom()
+            .scaleExtent([0.1, 5])
+            .on('zoom', (event) => g.attr('transform', event.transform));
+        svg.call(zoom);
+
+        // Arrow marker
+        svg.append('defs').append('marker')
+            .attr('id', 'arrowhead')
+            .attr('viewBox', '0 -5 10 10')
+            .attr('refX', 20)
+            .attr('refY', 0)
+            .attr('markerWidth', 6)
+            .attr('markerHeight', 6)
+            .attr('orient', 'auto')
+            .append('path')
+            .attr('d', 'M0,-5L10,0L0,5')
+            .attr('class', 'arrow');
+
+        const simulation = d3.forceSimulation()
+            .force('link', d3.forceLink().id(d => d.id).distance(80))
+            .force('charge', d3.forceManyBody().strength(-200))
+            .force('center', d3.forceCenter(width / 2, height / 2))
+            .force('collision', d3.forceCollide().radius(20));
+
+        let linkGroup, nodeGroup, labelGroup;
+
+        function initGraph() {
+            g.selectAll('*').remove();
+
+            linkGroup = g.append('g').attr('class', 'links');
+            nodeGroup = g.append('g').attr('class', 'nodes');
+            labelGroup = g.append('g').attr('class', 'labels');
+        }
+        initGraph();
+
+        // ===== RENDER GRAPH =====
+        function renderGraph(data) {
+            currentGraph = data;
+            g.selectAll('*').remove();
+            linkGroup = g.append('g').attr('class', 'links');
+            nodeGroup = g.append('g').attr('class', 'nodes');
+            labelGroup = g.append('g').attr('class', 'labels');
+
+            const links = data.edges.map(e => ({...e}));
+            const nodes = data.nodes.map(n => ({...n}));
+
+            // Links
+            const link = linkGroup.selectAll('line')
+                .data(links)
+                .enter().append('line')
+                .attr('class', 'link')
+                .attr('marker-end', 'url(#arrowhead)');
+
+            // Nodes
+            const node = nodeGroup.selectAll('circle')
+                .data(nodes)
+                .enter().append('circle')
+                .attr('class', 'node-circle')
+                .attr('r', d => {
+                    // Bigger node for selected
+                    return d.id === selectedEntity ? 10 : 6;
+                })
+                .attr('fill', d => getColor(d.type))
+                .attr('stroke', d => d.id === selectedEntity ? '#ffffff' : getColor(d.type))
+                .attr('stroke-opacity', d => d.id === selectedEntity ? 1 : 0.3)
+                .on('click', (event, d) => {
+                    event.stopPropagation();
+                    selectEntity(d.id);
+                })
+                .on('mouseover', (event, d) => {
+                    showTooltip(event, d);
+                    d3.select(event.target).transition().duration(150).attr('r', 10);
+                })
+                .on('mouseout', (event, d) => {
+                    hideTooltip();
+                    d3.select(event.target).transition().duration(150)
+                        .attr('r', d.id === selectedEntity ? 10 : 6);
+                })
+                .call(d3.drag()
+                    .on('start', dragStarted)
+                    .on('drag', dragged)
+                    .on('end', dragEnded));
+
+            // Labels
+            const label = labelGroup.selectAll('text')
+                .data(nodes)
+                .enter().append('text')
+                .attr('class', 'node-label')
+                .text(d => d.name.length > 8 ? d.name.slice(0, 8) + '...' : d.name)
+                .attr('dy', d => d.id === selectedEntity ? -16 : -10);
+
+            simulation
+                .nodes(nodes)
+                .force('link').links(links);
+            simulation
+                .force('center', d3.forceCenter(width / 2, height / 2))
+                .alpha(1).restart();
+
+            simulation.on('tick', () => {
+                link
+                    .attr('x1', d => d.source.x)
+                    .attr('y1', d => d.source.y)
+                    .attr('x2', d => d.target.x)
+                    .attr('y2', d => d.target.y);
+                node
+                    .attr('cx', d => d.x)
+                    .attr('cy', d => d.y);
+                label
+                    .attr('x', d => d.x)
+                    .attr('y', d => d.y);
+            });
+
+            // Auto fit
+            setTimeout(() => fitView(), 800);
+        }
+
+        function dragStarted(event, d) {
+            if (!event.active) simulation.alphaTarget(0.3).restart();
+            d.fx = d.x; d.fy = d.y;
+        }
+        function dragged(event, d) {
+            d.fx = event.x; d.fy = event.y;
+        }
+        function dragEnded(event, d) {
+            if (!event.active) simulation.alphaTarget(0);
+            d.fx = null; d.fy = null;
+        }
+
+        function fitView() {
+            if (!currentGraph.nodes.length) return;
+            const nodes = nodeGroup.selectAll('circle').data();
+            if (!nodes.length) return;
+            const xs = nodes.map(d => d.x).filter(v => v != null);
+            const ys = nodes.map(d => d.y).filter(v => v != null);
+            const x0 = Math.min(...xs), x1 = Math.max(...xs);
+            const y0 = Math.min(...ys), y1 = Math.max(...ys);
+            const pad = 60;
+            const dw = (x1 - x0) + pad * 2;
+            const dh = (y1 - y0) + pad * 2;
+            const scale = Math.min(width / dw, height / dh, 2);
+            const cx = (x0 + x1) / 2;
+            const cy = (y0 + y1) / 2;
+            svg.transition().duration(500).call(
+                zoom.transform,
+                d3.zoomIdentity.translate(width / 2, height / 2).scale(scale).translate(-cx, -cy)
+            );
+        }
+
+        // ===== TOOLTIP =====
+        const tooltip = document.getElementById('tooltip');
+        function showTooltip(event, d) {
+            tooltip.querySelector('.tt-name').textContent = d.name;
+            tooltip.querySelector('.tt-type').textContent = d.type;
+            tooltip.style.display = 'block';
+            tooltip.style.left = (event.offsetX + 15) + 'px';
+            tooltip.style.top = (event.offsetY - 10) + 'px';
+        }
+        function hideTooltip() {
+            tooltip.style.display = 'none';
+        }
+
+        // ===== LOAD STATS =====
+        async function loadStats() {
+            try {
+                const resp = await fetch('/api/stats');
+                const data = await resp.json();
+                document.getElementById('stats').innerHTML = `
+                    <span>Entities: <b>${data.entityCount}</b></span>
+                    <span>Relations: <b>${data.relationCount}</b></span>
+                `;
+                // Build type filter pills
+                const filtersEl = document.getElementById('typeFilters');
+                filtersEl.innerHTML = '';
+                data.types.forEach(t => {
+                    const pill = document.createElement('button');
+                    pill.className = 'type-pill';
+                    pill.textContent = `${t.type} (${t.count})`;
+                    pill.style.borderLeft = `3px solid ${getColor(t.type)}`;
+                    pill.onclick = () => toggleTypeFilter(t.type, pill);
+                    filtersEl.appendChild(pill);
+                });
+                // Build legend
+                const legendEl = document.getElementById('legend');
+                legendEl.innerHTML = '';
+                data.types.forEach(t => {
+                    const item = document.createElement('div');
+                    item.className = 'legend-item';
+                    item.innerHTML = `<span class="dot" style="background:${getColor(t.type)}"></span>${t.type}`;
+                    legendEl.appendChild(item);
+                });
+            } catch (e) {
+                console.error('Failed to load stats', e);
+            }
+        }
+
+        // ===== SEARCH & LIST =====
+        async function searchEntities() {
+            const q = document.getElementById('searchInput').value.trim();
+            try {
+                const params = new URLSearchParams({ q, type_filter: currentTypeFilter, limit: 200 });
+                const resp = await fetch(`/api/entities?${params}`);
+                const data = await resp.json();
+                renderEntityList(data.entities);
+            } catch (e) {
+                console.error('Search failed', e);
+            }
+        }
+
+        function renderEntityList(entities) {
+            const listEl = document.getElementById('entityList');
+            if (!entities.length) {
+                listEl.innerHTML = '<div class="empty-state">No entities found</div>';
+                return;
+            }
+            listEl.innerHTML = entities.map(e => `
+                <div class="entity-item ${e.id === selectedEntity ? 'active' : ''}" 
+                     data-id="${escapeAttr(e.id)}" data-name="${escapeAttr(e.name)}">
+                    <span class="dot" style="background:${getColor(e.type)}"></span>
+                    <span class="name">${escapeHtml(e.name)}</span>
+                    <span class="type-label">${escapeHtml(e.type)}</span>
+                </div>
+            `).join('');
+            listEl.querySelectorAll('.entity-item').forEach(el => {
+                el.onclick = () => selectEntity(el.dataset.id);
+            });
+        }
+
+        function escapeHtml(s) {
+            const d = document.createElement('div');
+            d.textContent = s;
+            return d.innerHTML;
+        }
+        function escapeAttr(s) {
+            return s.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        }
+
+        // ===== TYPE FILTER =====
+        function toggleTypeFilter(type, pill) {
+            if (currentTypeFilter === type) {
+                currentTypeFilter = '';
+                pill.classList.remove('active');
+            } else {
+                currentTypeFilter = type;
+                document.querySelectorAll('.type-pill').forEach(p => p.classList.remove('active'));
+                pill.classList.add('active');
+            }
+            searchEntities();
+        }
+
+        // ===== SELECT ENTITY =====
+        async function selectEntity(entityId) {
+            selectedEntity = entityId;
+            // Highlight in list
+            document.querySelectorAll('.entity-item').forEach(el => {
+                el.classList.toggle('active', el.dataset.id === entityId);
+            });
+            // Load detail
+            loadDetail(entityId);
+            // Load graph
+            await loadGraph(entityId);
+        }
+
+        // ===== LOAD DETAIL =====
+        async function loadDetail(entityId) {
+            const detailEl = document.getElementById('detailContent');
+            detailEl.innerHTML = '<div class="loading-overlay"><div class="spinner"></div></div>';
+            try {
+                const resp = await fetch(`/api/entity/${encodeURIComponent(entityId)}`);
+                const data = await resp.json();
+                if (data.error) {
+                    detailEl.innerHTML = '<div class="empty-state">Entity not found</div>';
+                    return;
+                }
+                let observations = [];
+                try { observations = JSON.parse(data.observations); } catch(e) { observations = [data.observations]; }
+
+                let html = `
+                    <div class="detail-header">
+                        <div class="entity-name">${escapeHtml(data.name)}</div>
+                        <span class="entity-type" style="background:${getColor(data.type)}22;color:${getColor(data.type)}">${escapeHtml(data.type)}</span>
+                        <div class="entity-id">${escapeHtml(data.id)}</div>
+                    </div>
+                `;
+                if (observations.length) {
+                    html += `<div class="detail-section">
+                        <div class="detail-section-title">Observations</div>
+                        ${observations.map(o => `<div class="observation-item">${escapeHtml(o)}</div>`).join('')}
+                    </div>`;
+                }
+                if (data.outgoing && data.outgoing.length) {
+                    html += `<div class="detail-section">
+                        <div class="detail-section-title">Outgoing Relations (${data.outgoing.length})</div>
+                        ${data.outgoing.map(r => `
+                            <div class="relation-item" data-id="${escapeAttr(r.target_id)}">
+                                <div class="rel-type">${escapeHtml(r.relation)}</div>
+                                <div class="rel-target">${escapeHtml(r.target_name)} <span style="color:#484f58">(${r.target_type})</span></div>
+                                ${r.source_file ? `<div class="rel-source">来源: ${escapeHtml(r.source_file.slice(0, 60))}${r.source_file.length > 60 ? '...' : ''}</div>` : ''}
+                                ${r.context ? `<div class="rel-confidence">${escapeHtml(r.context.slice(0, 100))}${r.context.length > 100 ? '...' : ''}</div>` : ''}
+                            </div>
+                        `).join('')}
+                    </div>`;
+                }
+                if (data.incoming && data.incoming.length) {
+                    html += `<div class="detail-section">
+                        <div class="detail-section-title">Incoming Relations (${data.incoming.length})</div>
+                        ${data.incoming.map(r => `
+                            <div class="relation-item" data-id="${escapeAttr(r.source_id)}">
+                                <div class="rel-type">${escapeHtml(r.relation)}</div>
+                                <div class="rel-target">${escapeHtml(r.source_name)} <span style="color:#484f58">(${r.source_type})</span></div>
+                                ${r.source_file ? `<div class="rel-source">来源: ${escapeHtml(r.source_file.slice(0, 60))}${r.source_file.length > 60 ? '...' : ''}</div>` : ''}
+                                ${r.context ? `<div class="rel-confidence">${escapeHtml(r.context.slice(0, 100))}${r.context.length > 100 ? '...' : ''}</div>` : ''}
+                            </div>
+                        `).join('')}
+                    </div>`;
+                }
+                detailEl.innerHTML = html;
+                // Clickable relations
+                detailEl.querySelectorAll('.relation-item[data-id]').forEach(el => {
+                    el.onclick = () => selectEntity(el.dataset.id);
+                });
+            } catch (e) {
+                detailEl.innerHTML = '<div class="empty-state">Failed to load entity detail</div>';
+            }
+        }
+
+        // ===== LOAD GRAPH =====
+        async function loadGraph(center) {
+            const loadingEl = document.getElementById('graphLoading');
+            loadingEl.style.display = 'flex';
+            try {
+                const params = new URLSearchParams({ center: center || '', depth: currentDepth, limit: 100 });
+                const resp = await fetch(`/api/graph?${params}`);
+                const data = await resp.json();
+                renderGraph(data);
+            } catch (e) {
+                console.error('Failed to load graph', e);
+            } finally {
+                loadingEl.style.display = 'none';
+            }
+        }
+
+        // ===== CONTROLS =====
+        document.getElementById('zoomIn').onclick = () => svg.transition().duration(300).call(zoom.scaleBy, 1.5);
+        document.getElementById('zoomOut').onclick = () => svg.transition().duration(300).call(zoom.scaleBy, 0.67);
+        document.getElementById('zoomFit').onclick = fitView;
+
+        // Depth buttons
+        document.querySelectorAll('.depth-btn').forEach(btn => {
+            btn.onclick = () => {
+                document.querySelectorAll('.depth-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentDepth = parseInt(btn.dataset.depth);
+                if (selectedEntity) loadGraph(selectedEntity);
+            };
+        });
+
+        // Search input
+        document.getElementById('searchInput').addEventListener('input', () => {
+            clearTimeout(searchDebounce);
+            searchDebounce = setTimeout(searchEntities, 300);
+        });
+
+        // Click on empty space deselects
+        svg.on('click', () => {
+            selectedEntity = null;
+            document.querySelectorAll('.entity-item').forEach(el => el.classList.remove('active'));
+            document.getElementById('detailContent').innerHTML = '<div class="empty-state">Click an entity to view details</div>';
+        });
+
+        // Resize
+        window.addEventListener('resize', () => {
+            width = container.clientWidth;
+            height = container.clientHeight;
+            simulation.force('center', d3.forceCenter(width / 2, height / 2));
+        });
+
+        // ===== INIT =====
+        loadStats();
+        searchEntities();
+        // Load initial graph (overview with top nodes)
+        loadGraph('');
+    </script>
+</body>
+</html>
