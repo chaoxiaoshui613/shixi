@@ -33,32 +33,6 @@ except ImportError:
 
 DEFAULT_FACTS_DIR = "clients/baishan/knowledge/chunks/facts"
 DEFAULT_CHROMA_DIR = "clients/baishan/knowledge/chroma_db"
-DEFAULT_EMBEDDING_MODEL = "BAAI/bge-base-zh"
-
-
-def get_embedding_function(model_name: str = DEFAULT_EMBEDDING_MODEL):
-    """创建基于 sentence-transformers 的 Chroma embedding function."""
-    from sentence_transformers import SentenceTransformer
-
-    _model = SentenceTransformer(model_name)
-
-    class BGEEmbeddingFunction:
-        def __call__(self, input: list[str]) -> list[list[float]]:
-            embeddings = _model.encode(input, normalize_embeddings=True)
-            return embeddings.tolist()
-
-        def embed_query(self, input) -> list[float]:
-            embedding = _model.encode(input, normalize_embeddings=True)
-            return embedding.tolist()
-
-        def embed_documents(self, input) -> list[list[float]]:
-            embeddings = _model.encode(input, normalize_embeddings=True)
-            return embeddings.tolist()
-
-        def name(self) -> str:
-            return model_name
-
-    return BGEEmbeddingFunction()
 
 
 def load_fact_edges(facts_dir: str) -> list[dict]:
@@ -99,11 +73,10 @@ def build_documents(edges: list[dict]) -> tuple[list[str], list[dict], list[str]
     documents = []
     metadatas = []
     ids = []
-    seen_ids = set()
 
     for edge in edges:
         eid = edge.get("id", "")
-        if not eid or eid in seen_ids:
+        if not eid:
             continue
 
         source = edge.get("source", "unknown")
@@ -126,10 +99,6 @@ def build_documents(edges: list[dict]) -> tuple[list[str], list[dict], list[str]
             "category": edge.get("category", ""),
         })
         ids.append(eid)
-        seen_ids.add(eid)
-
-    if len(seen_ids) < len(edges):
-        print(f"  去重: {len(edges)} 条边 -> {len(seen_ids)} 条唯一边（跳过 {len(edges) - len(seen_ids)} 条重复）")
 
     return documents, metadatas, ids
 
@@ -138,7 +107,6 @@ def build_chroma_db(
     facts_dir: str,
     chroma_dir: str,
     collection_name: str = "baishan_facts",
-    embedding_model: str = DEFAULT_EMBEDDING_MODEL,
     rebuild: bool = False,
     batch_size: int = 500,
 ) -> None:
@@ -161,15 +129,11 @@ def build_chroma_db(
         except Exception:
             pass
 
-    # 创建 embedding function
-    print(f"加载 embedding 模型: {embedding_model}")
-    embed_fn = get_embedding_function(embedding_model)
-
     # 获取或创建 collection
+    # 使用 sentence-transformers 的多语言模型，对中文支持较好
     collection = client.get_or_create_collection(
         name=collection_name,
         metadata={"hnsw:space": "cosine"},
-        embedding_function=embed_fn,
     )
 
     existing_count = collection.count()
@@ -188,9 +152,8 @@ def build_chroma_db(
         )
         print(f"  已插入 {end}/{total} 条")
 
-    print(f"\n向量数据库构建完成!")
+    print(f"\n✅ 向量数据库构建完成!")
     print(f"   Collection: {collection_name}")
-    print(f"   Embedding 模型: {embedding_model}")
     print(f"   文档数: {collection.count()}")
     print(f"   存储路径: {chroma_path}")
 
@@ -200,7 +163,6 @@ def main():
     parser.add_argument("--facts-dir", default=DEFAULT_FACTS_DIR, help="事实 JSON 文件目录")
     parser.add_argument("--chroma-dir", default=DEFAULT_CHROMA_DIR, help="Chroma 数据库存储目录")
     parser.add_argument("--collection", default="baishan_facts", help="Collection 名称")
-    parser.add_argument("--embedding-model", default=DEFAULT_EMBEDDING_MODEL, help=f"Embedding 模型 (默认: {DEFAULT_EMBEDDING_MODEL})")
     parser.add_argument("--rebuild", action="store_true", help="重建数据库（清空已有数据）")
     parser.add_argument("--batch-size", type=int, default=500, help="批量插入大小")
     args = parser.parse_args()
@@ -209,7 +171,6 @@ def main():
         facts_dir=args.facts_dir,
         chroma_dir=args.chroma_dir,
         collection_name=args.collection,
-        embedding_model=args.embedding_model,
         rebuild=args.rebuild,
         batch_size=args.batch_size,
     )

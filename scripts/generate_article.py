@@ -34,7 +34,6 @@ DEFAULT_NEO4J_USER = "neo4j"
 DEFAULT_SUPPLEMENTARY_DIR = "KG_Supplementary_Materials"
 DEFAULT_CHROMA_DIR = "clients/baishan/knowledge/chroma_db"
 DEFAULT_CHROMA_COLLECTION = "baishan_facts"
-DEFAULT_CHROMA_EMBEDDING_MODEL = "BAAI/bge-base-zh"
 
 
 # ── Chroma 向量检索（可选依赖） ──────────────────────────────────────
@@ -42,55 +41,31 @@ _chroma_client = None
 _chroma_collection = None
 
 
-def _get_chroma_collection(chroma_dir: str, collection_name: str, embedding_model: str):
+def _get_chroma_collection(chroma_dir: str, collection_name: str):
     """懒加载 Chroma collection（只在首次查询时初始化）."""
     global _chroma_client, _chroma_collection
     if _chroma_collection is not None:
         return _chroma_collection
     try:
         import chromadb
-        from sentence_transformers import SentenceTransformer
-
-        _model = SentenceTransformer(embedding_model)
-
-        class BGEEmbeddingFunction:
-            def __call__(self, input: list[str]) -> list[list[float]]:
-                embeddings = _model.encode(input, normalize_embeddings=True)
-                return embeddings.tolist()
-
-            def embed_query(self, input) -> list[float]:
-                embedding = _model.encode(input, normalize_embeddings=True)
-                return embedding.tolist()
-
-            def embed_documents(self, input) -> list[list[float]]:
-                embeddings = _model.encode(input, normalize_embeddings=True)
-                return embeddings.tolist()
-
-            def name(self) -> str:
-                return embedding_model
-
         _chroma_client = chromadb.PersistentClient(path=chroma_dir)
-        _chroma_collection = _chroma_client.get_collection(
-            collection_name,
-            embedding_function=BGEEmbeddingFunction(),
-        )
+        _chroma_collection = _chroma_client.get_collection(collection_name)
         return _chroma_collection
     except ImportError:
-        print("  chromadb 或 sentence-transformers 未安装，跳过向量检索")
-        print("  pip install chromadb sentence-transformers")
+        print("  ⚠ chromadb 未安装，跳过向量检索（pip install chromadb）")
         return None
     except Exception as e:
-        print(f"  无法加载 Chroma: {e}")
+        print(f"  ⚠ 无法加载 Chroma: {e}")
         return None
 
 
-def query_chroma(query_text: str, chroma_dir: str, collection_name: str, embedding_model: str, n_results: int = 15) -> str:
+def query_chroma(query_text: str, chroma_dir: str, collection_name: str, n_results: int = 15) -> str:
     """从 Chroma 向量库中检索与主题最相关的事实.
 
     Returns:
         格式化的参考事实文本，供 LLM 润色时引用。
     """
-    collection = _get_chroma_collection(chroma_dir, collection_name, embedding_model)
+    collection = _get_chroma_collection(chroma_dir, collection_name)
     if collection is None:
         return ""
 
@@ -167,53 +142,33 @@ def call_llm(api_url: str, api_key: str, model: str, system_prompt: str, user_pr
 
 
 def extract_keywords(text: str) -> list[str]:
-    """从文本中提取关键词，支持中文分词."""
+    """从文本中提取关键词。"""
     clean = re.sub(r'[，。！？、；：""''（）【】《》\n,.!?;:"\'()<>]', ' ', text)
-
-    # 尝试用 jieba 分词（如果安装了的话）
-    try:
-        import jieba
-        words = list(jieba.analyse.extract_tags(clean, topK=15)
-                     if hasattr(jieba, 'analyse')
-                     else jieba.cut_for_search(clean))
-    except ImportError:
-        # 没有 jieba，退化为按空格分割 + 2-gram 兜底
-        words = clean.split()
-
+    words = clean.split()
     stopwords = {
         '的', '了', '是', '在', '我', '有', '和', '就', '不', '人', '都', '一', '一个',
         '上', '也', '很', '到', '说', '要', '去', '你', '会', '着', '没有', '看', '好',
-        '自己', '这', '那', '什么', '怎么', '为什么', '可以', '能', '能够',
+        '自己', '这', '那', '什么', '怎么', '为什么', '可以', '能', '能够', '可以',
         '支持', '提供', '进行', '通过', '基于', '以及', '包括', '等', '等多',
         '产品', '服务', '技术', '系统', '功能', '能力', '解决方案', '企业', '用户',
-        '如何', '帮助', '防御', '实现', '使用', '需要', '本文', '介绍',
     }
     keywords = []
     for w in words:
         w = w.strip()
-        if len(w) >= 2 and w not in stopwords and w not in keywords:
+        if len(w) >= 2 and w not in stopwords:
             keywords.append(w)
-    return keywords[:12]
+    return keywords[:10]
 
 
 def extract_kg_context_from_neo4j(uri: str, user: str, password: str, user_text: str, level: str = "compact") -> str:
     """从 Neo4j 查询与主题相关的知识图谱上下文.
 
-    策略：
-    1. 用关键词精确匹配实体（name 或 id 包含关键词）
-    2. 只查询这些匹配实体之间的直接关系（1-hop），不向外扩展无关邻居
-    3. 不做 fallback——如果关键词匹配不到实体，返回空上下文，而不是拉入全图热门实体
+    只查询名称/ID包含关键词的实体，以及这些实体之间的关系。
+    过滤掉与主题无关的实体，防止模型看到不相关的概念后自行编造关联。
     """
     driver = GraphDatabase.driver(uri, auth=(user, password))
     lines = []
     keywords = extract_keywords(user_text)
-
-    if not keywords:
-        print("  未提取到关键词，跳过知识图谱查询")
-        driver.close()
-        return ""
-
-    print(f"  提取到关键词: {keywords}")
 
     try:
         with driver.session() as session:
@@ -256,52 +211,55 @@ def extract_kg_context_from_neo4j(uri: str, user: str, password: str, user_text:
                     seen.add(e["id"])
                     entities.append(e)
 
-            if not entities:
-                print("  知识图谱中未匹配到任何相关实体，返回空上下文")
-                return ""
+            entity_map = {e["id"]: e for e in entities}
 
-            print(f"  匹配到 {len(entities)} 个相关实体")
-
-            # --- 2. 只查询匹配实体之间的关系（不扩展邻居） ---
-            entity_ids = [e["id"] for e in entities]
-            core_edges = []
-            if entity_ids:
-                rel_result = session.run(
-                    "MATCH (s:Entity)-[r:RELATION]->(t:Entity) "
-                    "WHERE s.id IN $ids AND t.id IN $ids "
-                    "AND NOT r.relation_type IN ['has_variant', 'has_definition'] "
-                    "AND (r.audit_verdict IS NULL OR r.audit_verdict <> 'reject') "
-                    "RETURN s.name AS src_name, t.name AS tgt_name, "
-                    "r.relation_type AS rel, r.context AS ctx",
-                    {"ids": entity_ids}
+            # 如果匹配太少，补充核心实体
+            if len(entities) < 5:
+                result = session.run(
+                    "MATCH (n:Entity)-[r]-(m:Entity) "
+                    "WITH n, count(r) AS degree "
+                    "ORDER BY degree DESC LIMIT 15 "
+                    "RETURN n.id AS id, n.name AS name, n.type AS type, n.observations AS observations"
                 )
-                for record in rel_result:
-                    core_edges.append({
-                        "source": record["src_name"],
-                        "target": record["tgt_name"],
-                        "relation": record["rel"],
-                        "context": record["ctx"] or "",
+                for record in result:
+                    eid = record["id"]
+                    if eid in seen:
+                        continue
+                    obs_raw = record["observations"]
+                    observations = []
+                    if obs_raw:
+                        try:
+                            if isinstance(obs_raw, str):
+                                observations = json.loads(obs_raw)
+                            elif isinstance(obs_raw, list):
+                                observations = obs_raw
+                        except Exception:
+                            observations = [str(obs_raw)]
+                    entities.append({
+                        "id": eid,
+                        "name": record["name"],
+                        "type": record["type"] or "unknown",
+                        "observations": observations,
                     })
+                    seen.add(eid)
 
-            print(f"  匹配到 {len(core_edges)} 条相关关系")
-
-            # --- 3. 格式化输出 ---
-            lines.append(f"## 知识图谱实体信息（共 {len(entities)} 个实体，均与主题关键词相关）\n")
+            lines.append(f"## 知识图谱实体信息（共 {len(entities)} 个实体）\n")
 
             # 按类型分组
             type_groups = {}
             for e in entities:
                 t = e["type"]
-                type_groups.setdefault(t, []).append(e)
+                type_groups.setdefault(t, []).append(e["name"])
 
-            for t, elist in sorted(type_groups.items()):
-                lines.append(f"\n### {t} ({len(elist)}个)")
-                for e in elist[:15]:
-                    lines.append(f"- **{e['name']}**")
+            for t, names in sorted(type_groups.items()):
+                lines.append(f"\n### {t} ({len(names)}个)")
+                lines.append(", ".join(names[:30]))
+                if len(names) > 30:
+                    lines.append(f"... 等共 {len(names)} 个")
 
-            # 核心实体详细描述
+            # 匹配的实体详细描述
             lines.append("\n\n## 核心实体详细描述\n")
-            for e in entities[:20]:
+            for e in entities[:30]:
                 name = e["name"]
                 obs = e["observations"]
                 desc = ""
@@ -314,9 +272,72 @@ def extract_kg_context_from_neo4j(uri: str, user: str, password: str, user_text:
                         break
                 if not desc and obs:
                     desc = obs[0]
-                lines.append(f"- **{name}** ({e['type']}): {desc[:150]}")
+                lines.append(f"- **{name}** ({e['type']}): {desc[:120]}")
 
-            # 关系
+            # --- 2. 查询匹配实体的1-hop邻居（增加知识图谱利用深度） ---
+            # 邻居实体：与关键词匹配实体直接相连的其他实体
+            # 限制每个实体最多取3个邻居，防止信息过载
+            entity_ids = [e["id"] for e in entities]
+            neighbor_ids = set()
+            if entity_ids:
+                result = session.run(
+                    "MATCH (s:Entity)-[r:RELATION]->(t:Entity) "
+                    "WHERE s.id IN $ids "
+                    "AND NOT r.relation_type IN ['has_variant', 'has_definition'] "
+                    "AND (r.audit_verdict IS NULL OR r.audit_verdict <> 'reject') "
+                    "WITH s, t "
+                    "ORDER BY s.id "
+                    "WITH s, collect(t)[0..3] AS neighbors "
+                    "UNWIND neighbors AS nbr "
+                    "RETURN DISTINCT nbr.id AS id, nbr.name AS name, nbr.type AS type, nbr.observations AS observations",
+                    {"ids": entity_ids}
+                )
+                for record in result:
+                    eid = record["id"]
+                    if eid in seen:
+                        continue
+                    obs_raw = record["observations"]
+                    observations = []
+                    if obs_raw:
+                        try:
+                            if isinstance(obs_raw, str):
+                                observations = json.loads(obs_raw)
+                            elif isinstance(obs_raw, list):
+                                observations = obs_raw
+                        except Exception:
+                            observations = [str(obs_raw)]
+                    entities.append({
+                        "id": eid,
+                        "name": record["name"],
+                        "type": record["type"] or "unknown",
+                        "observations": observations,
+                    })
+                    seen.add(eid)
+                    neighbor_ids.add(eid)
+
+            # 更新实体ID列表（包含匹配实体+邻居）
+            all_entity_ids = [e["id"] for e in entities]
+
+            # --- 3. 查询所有相关实体之间的关系（匹配实体之间 + 匹配实体→邻居） ---
+            core_edges = []
+            if all_entity_ids:
+                rel_result = session.run(
+                    "MATCH (s:Entity)-[r:RELATION]->(t:Entity) "
+                    "WHERE s.id IN $ids AND t.id IN $ids "
+                    "AND NOT r.relation_type IN ['has_variant', 'has_definition'] "
+                    "AND (r.audit_verdict IS NULL OR r.audit_verdict <> 'reject') "
+                    "RETURN s.name AS src_name, t.name AS tgt_name, "
+                    "r.relation_type AS rel, r.context AS ctx",
+                    {"ids": all_entity_ids}
+                )
+                for record in rel_result:
+                    core_edges.append({
+                        "source": record["src_name"],
+                        "target": record["tgt_name"],
+                        "relation": record["rel"],
+                        "context": record["ctx"] or "",
+                    })
+
             lines.append(f"\n\n## 核心实体关系（共 {len(core_edges)} 条）\n")
             rel_groups = {}
             for e in core_edges:
@@ -324,13 +345,13 @@ def extract_kg_context_from_neo4j(uri: str, user: str, password: str, user_text:
 
             for rel, elist in sorted(rel_groups.items()):
                 lines.append(f"\n### {rel} ({len(elist)}条)")
-                for e in elist[:15]:
+                for e in elist[:20]:
                     ctx = e.get("context", "")
                     if ctx:
-                        lines.append(f"- {e['source']} --[{rel}]--> {e['target']} ({ctx[:80]})")
+                        lines.append(f"- {e['source']} --[{rel}]--> {e['target']} ({ctx[:60]})")
                     else:
                         lines.append(f"- {e['source']} --[{rel}]--> {e['target']}")
-                if len(elist) > 15:
+                if len(elist) > 20:
                     lines.append(f"- ... 等共 {len(elist)} 条")
 
     finally:
@@ -564,7 +585,6 @@ def main():
     parser.add_argument("--neo4j-password", required=True, help="Neo4j 密码（必填）")
     parser.add_argument("--chroma-dir", default="", help="Chroma 向量数据库路径（如: clients/baishan/knowledge/chroma_db）")
     parser.add_argument("--chroma-collection", default=DEFAULT_CHROMA_COLLECTION, help="Chroma collection 名称")
-    parser.add_argument("--chroma-embedding-model", default=DEFAULT_CHROMA_EMBEDDING_MODEL, help=f"Chroma embedding 模型 (默认: {DEFAULT_CHROMA_EMBEDDING_MODEL})")
     parser.add_argument("--chroma-top-k", type=int, default=15, help="Chroma 检索返回条数（默认: 15）")
     parser.add_argument("--supplementary-dir", default="", help="行业补充材料目录路径（与 chroma 二选一）")
     parser.add_argument("--supplementary-top-k", type=int, default=3, help="最多选取几篇补充材料（默认: 3）")
@@ -596,7 +616,6 @@ def main():
             query_text=text,
             chroma_dir=args.chroma_dir,
             collection_name=args.chroma_collection,
-            embedding_model=args.chroma_embedding_model,
             n_results=args.chroma_top_k,
         )
         if supplementary_context:
