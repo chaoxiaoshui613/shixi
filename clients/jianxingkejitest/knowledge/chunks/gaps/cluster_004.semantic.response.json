@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_004",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_004_______0",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What industrial communication protocols (e.g., EtherCAT, CANopen) does the motion controller support, and what is its maximum number of synchronized axes?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运动控制器' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______1",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What specific vacuum level (e.g., 10^-7 Torr) and outgassing standards do the high vacuum compatible components meet, and what type of lubricants are used?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高真空兼容' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______2",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "How does the piezoelectric stage compensate for inherent hysteresis and creep, and does it integrate closed-loop capacitive sensor feedback?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电位移台' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004__________3",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What specific metrology techniques (e.g., optical, e-beam) are utilized in the semiconductor inspection equipment, and what is its throughput in wafers per hour?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '半导体量检测设备' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_miniled_______4",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What mass transfer technology (e.g., laser-induced, elastomer stamp) does the MiniLED equipment utilize, and what is the guaranteed transfer yield and UPH?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MiniLED巨量转移设备' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____5",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What type of guide mechanisms (e.g., crossed roller bearings, air bearings) are used in the translation stages, and what are their maximum load capacities?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '位移台' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____6",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What accuracy grades (e.g., JIS C3, C5) and preload mechanisms are available for the ball screws used in precision stages?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '丝杠' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______7",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What type of actuators are used to adjust the segmented mirrors in active optics, and what is the control loop bandwidth for correcting aberrations?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '主动光学' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______8",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What is the maximum resolution of the grating sensors, and how do they handle environmental contamination such as dust or oil mist?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '光栅传感器' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______9",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "What specific bonding processes (e.g., thermosonic, flip-chip) does the bonding equipment support, and what is its post-bond alignment accuracy?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '键合设备' in cluster 'cluster_004'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1645,
+    "output_tokens": 3496,
+    "total_tokens": 5141,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 64155
+  }
+}

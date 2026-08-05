@@ -1,0 +1,41 @@
+{
+  "edges": [
+    {
+      "id": "通道切换电路:part_of:电容传感器",
+      "source": "通道切换电路",
+      "relation": "part_of",
+      "target": "电容传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 12]",
+      "context": "发明名称为一种电容传感器通道切换电路",
+      "category": "relation"
+    },
+    {
+      "id": "行程检测装置:part_of:螺纹压电驱动器",
+      "source": "行程检测装置",
+      "relation": "part_of",
+      "target": "螺纹压电驱动器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 12]",
+      "context": "发明名称为一种螺纹压电驱动器的行程检测装置",
+      "category": "relation"
+    },
+    {
+      "id": "柔性球关节铰链:part_of:并联运动平台",
+      "source": "柔性球关节铰链",
+      "relation": "part_of",
+      "target": "并联运动平台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 12]",
+      "context": "发明名称为柔性球关节铰链及并联运动平台",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1429,
+    "output_tokens": 1942,
+    "total_tokens": 3371,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 35859
+  }
+}

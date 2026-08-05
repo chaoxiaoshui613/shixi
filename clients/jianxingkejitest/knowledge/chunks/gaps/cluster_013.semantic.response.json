@@ -1,0 +1,77 @@
+{
+  "cluster": "cluster_013",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_013_afm_0",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "AFM所依赖的高精度压电平台的具体位移分辨率、最大扫描范围以及闭环控制带宽是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AFM' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_sem_fib_1",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "SEM/FIB设备与纳米操作机配合时，采用何种硬件接口和通信协议来实现纳米级精度的协同控制与数据同步？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SEM/FIB' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_da_2",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "用于驱动压电陶瓷的DA转换器的分辨率（位数）、最大采样率以及输出电压范围具体是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DA' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013____3",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "信号调理电路中使用的运放，其输入失调电压温漂系数（ppm/℃）和电压噪声密度指标分别是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运放' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_pecvd_4",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "PECVD设备支持沉积哪些类型的薄膜材料，其典型沉积速率和膜厚均匀性指标分别是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PECVD' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_mes_5",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "MES系统通过哪些工业通信协议（如SECS/GEM、OPC UA）与底层半导体或精密加工设备进行实时数据采集和指令下发？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MES' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_sdk_6",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "提供的SDK支持哪些编程语言和操作系统环境，是否包含对压电平台底层控制和传感器高频数据读取的API接口？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SDK' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_tsi___7",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "TSI仪表在监测轴振动和轴向位移时，其测量精度和频响范围是多少，是否完全符合API 670等旋转机械监测行业标准？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TSI仪表' in cluster 'cluster_013'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1337,
+    "output_tokens": 2357,
+    "total_tokens": 3694,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 43655
+  }
+}

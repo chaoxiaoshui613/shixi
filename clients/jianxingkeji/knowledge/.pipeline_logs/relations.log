@@ -1,0 +1,31 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\jianxingkeji --resume --execute --model qwen3.7-max-preview
+
+============================================================
+Relation Extraction — jianxingkeji
+============================================================
+
+[0] Loaded graph: 39 entities, 90 edges
+
+[1/4] Building prompts...
+  1 prompt(s)
+       755 chars | 见行科技（ACTUSTECH）品牌素材库.md
+
+[2/4] Executing via API (model: qwen3.7-max-preview)...
+  [1/1] 见行科技（ACTUSTECH）品牌素材库.md ... 19 relations (6728 tok, 42594ms)
+
+  Raw relations: 19
+
+[3/4] Deduplicating...
+  19 -> 19
+
+[4/4] Merging into graph...
+
+  Graph: 39 entities, 109 edges (+19 new)
+
+--- Token / Cost ---
+  Input:     2,118
+  Output:    4,610
+  Total:     6,728
+  Cost:   0.02 (DeepSeek Flash 1/4 per M)
+  Time:   43s
+Done. -> knowledge_graph.json

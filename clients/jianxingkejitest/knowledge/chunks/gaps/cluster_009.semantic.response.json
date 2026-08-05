@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_009",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_009_________0",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "在满载（如250kg）情况下，六自由度定位台的各轴动态带宽、最大加速度和共振频率分别是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '六自由度定位台' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_________1",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "纳米级压电平台在闭环控制中采用哪种类型的位移传感器（如电容式、应变片式），其传感器噪声底和采样带宽指标是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '纳米级压电平台' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______2",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "超低温兼容设备在极低温（如4K）和超高真空（UHV）环境下，其材料的放气率和压电常数衰减率是否能满足量子计算或空间探测的严苛要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '超低温兼容' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_____3",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "在跨尺度定位系统中，宏动机构（如直线电机）与微动机构（如压电平台）之间的协同控制算法和主从切换逻辑是如何实现的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨尺度' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______4",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "用于半导体前道检测的精密定位平台需要满足哪些特定的洁净室等级（如ISO Class 1）、抗微振动标准及抗电磁干扰要求？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '半导体检测' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009__________5",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "准零刚度隔振系统的六自由度隔振起始频率是多少，且在不同负载条件下的低频振动传递率曲线表现如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '准零刚度隔振技术' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______6",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "特种电机（如音圈电机）如何与压电执行器在机械结构和控制回路上集成，以实现大行程与纳米级精度的结合？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '特种电机' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_________7",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "超精密运动控制系统的底层控制器支持哪些实时工业通信协议（如EtherCAT），其位置环的刷新频率和时钟抖动指标是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '超精密运动控制' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______8",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "应用于同步辐射光源等大科学装置的定位台，具备哪些抗强辐射、耐超高真空及耐受极端热变形的特殊设计？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大科学装置' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______9",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "纳米操作机在扫描电镜（SEM）内工作时，其末端执行器的三维力反馈分辨率和视觉伺服系统的延迟是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '纳米操作机' in cluster 'cluster_009'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1366,
+    "output_tokens": 2994,
+    "total_tokens": 4360,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 54717
+  }
+}

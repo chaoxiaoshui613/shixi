@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_010",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_010________0",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "精密隔振平台的隔振频率范围、最大承载质量是多少，以及采用的是主动隔振还是被动隔振技术？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精密隔振平台' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_lamost_1",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "LAMOST的焦面光纤定位系统具体采用了哪些精密运动控制或隔振技术来保证光谱观测的稳定性？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LAMOST' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_______2",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "菲索干涉仪如何与压电定位平台集成，以实现对光学元件表面形貌的纳米级在线检测与闭环校准？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '菲索干涉仪' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_______3",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "在半导体精密装备或压电定位领域，企业申报“首台（套）”重大技术装备需要满足哪些核心技术指标突破和国产化率要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '首台（套）' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________4",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "刀口密封结构在真空压电定位平台应用中能达到的极限真空度级别是多少，通常匹配何种材质的软金属垫圈？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '刀口密封结构' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_________5",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "针对压电尺蠖电机，非对称电压波形的具体占空比、频率和电压幅值参数如何定量影响其单步位移量和最大运动速度？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '非对称电压波形' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______6",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "在长周期的精密仪器或半导体装备硬件研发中，企业如何具体落地“敏捷协作”机制以跨部门缩短交付周期？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏捷协作' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_______7",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "在光刻对准等半导体精密装备的供应链中，主要面临哪些核心零部件断供的系统性风险，企业应如何构建替代方案？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '系统性风险' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_xyrz____8",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "XYRz压电台在X、Y轴的直线运动行程和绕Z轴的旋转角度范围分别是多少，其对应的最高闭环分辨率和重复定位精度（3σ）是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'XYRz压电台' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_________9",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "内闭环运动模组中集成的位移传感器通常采用哪种技术路线（如电容、光栅或应变片），其控制系统的采样频率和闭环带宽是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内闭环运动模组' in cluster 'cluster_010'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1501,
+    "output_tokens": 2972,
+    "total_tokens": 4473,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 54233
+  }
+}

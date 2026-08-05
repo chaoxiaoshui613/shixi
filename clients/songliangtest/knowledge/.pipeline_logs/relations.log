@@ -1,0 +1,33 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\songliangtest --resume --execute --model qwen3.7-plus
+
+============================================================
+Relation Extraction — songliangtest
+============================================================
+
+[0] Loaded graph: 101 entities, 291 edges
+
+[1/4] Building prompts...
+  2 prompt(s)
+     3,396 chars | 颂量 ITNIO TECH 一站式 CPaaS 平台.md
+     3,989 chars | 颂量ITNIO TECH-2026.05.15.pptx
+
+[2/4] Executing via API (model: qwen3.7-plus)...
+  [1/2] 颂量 ITNIO TECH 一站式 CPaaS 平台.md ... 29 relations (14398 tok, 148577ms)
+  [2/2] 颂量ITNIO TECH-2026.05.15.pptx ... 30 relations (13029 tok, 121358ms)
+
+  Raw relations: 59
+
+[3/4] Deduplicating...
+  59 -> 50
+
+[4/4] Merging into graph...
+
+  Graph: 101 entities, 341 edges (+50 new)
+
+--- Token / Cost ---
+  Input:    11,667
+  Output:   15,760
+  Total:    27,427
+  Cost:   0.07 (DeepSeek Flash 1/4 per M)
+  Time:   270s
+Done. -> knowledge_graph.json

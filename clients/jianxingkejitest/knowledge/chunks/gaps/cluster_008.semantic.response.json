@@ -1,0 +1,77 @@
+{
+  "cluster": "cluster_008",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_008______0",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "光学平台的固有频率和隔振效率是多少？是否提供主动隔振选项以应对低频振动？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '光学平台' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_____1",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "控制器支持哪些工业通信接口（如EtherCAT）和软件API？最多可以同步控制多少个通道？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '控制器' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008________2",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "叶尖间隙系统采用哪种测量原理（如电容、微波），其传感器探头能承受的最高温度和最大转速是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '叶尖间隙系统' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____________3",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "针对超高真空（UHV）和超低温环境，运动控制组件采用了哪些低除气率材料和无磁/干摩擦润滑设计？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '极端环境纳米运动控制' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______4",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "六自由度定位系统采用的是并联（Hexapod）还是串联结构？控制器如何补偿各轴运动时的机械串扰（Crosstalk）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '六自由度' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008________5",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "针对压电材料固有的迟滞（Hysteresis）和蠕变（Creep）效应，系统采用了哪些补偿算法或闭环技术来消除误差？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电纳米定位' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008________6",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "旋转机械监测系统的部署是否完全符合API 670等行业标准？如何配置危险报警和停机联锁逻辑？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '旋转机械监测' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______7",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "在纳米光刻工艺中，纳米定位系统如何与曝光光源或电子束实现纳秒级的硬件同步和位置触发（Position Triggering）？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '纳米光刻' in cluster 'cluster_008'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1438,
+    "output_tokens": 2577,
+    "total_tokens": 4015,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 47329
+  }
+}

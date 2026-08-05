@@ -1,14 +1,19 @@
 """Probe: find a request param that disables reasoning on deepseek-v4-flash."""
 import json
+import os
 import sys
 from pathlib import Path
 from urllib import request
 
-base = "http://192.168.77.99:3000"
-key = "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP"
+ROOT_DIR = Path(__file__).resolve().parents[2]
+base = os.environ.get("DOC2GEO_API_URL", "http://192.168.77.99:3000")
+key = os.environ.get("DOC2GEO_API_KEY", "")
 url = base.rstrip("/") + "/v1/chat/completions"
 
-prompts_dir = Path("clients/songliangtest/knowledge/chunks/facts")
+if not key:
+    raise SystemExit("DOC2GEO_API_KEY is required")
+
+prompts_dir = ROOT_DIR / "clients/songliangtest/knowledge/chunks/facts"
 candidates = sorted(prompts_dir.glob("*.fact.prompt.md"))
 prompt_file = candidates[0]
 text = prompt_file.read_text(encoding="utf-8")

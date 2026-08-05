@@ -1,0 +1,41 @@
+{
+  "edges": [
+    {
+      "id": "四象限跟踪定位传感器:depends_on:电涡流差动非线性效应",
+      "source": "四象限跟踪定位传感器",
+      "relation": "depends_on",
+      "target": "电涡流差动非线性效应",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 10]",
+      "context": "一种基于电涡流差动非线性效应的四象限跟踪定位传感器",
+      "category": "relation"
+    },
+    {
+      "id": "电容位移传感器:part_of:移相器",
+      "source": "电容位移传感器",
+      "relation": "part_of",
+      "target": "移相器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 10]",
+      "context": "一种集成高精度电容位移传感器的压电驱动机械式移相器",
+      "category": "relation"
+    },
+    {
+      "id": "多模态驱动控制:enhances:多定子压电马达",
+      "source": "多模态驱动控制",
+      "relation": "enhances",
+      "target": "多定子压电马达",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 10]",
+      "context": "一种多模态驱动控制的多定子压电马达",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1876,
+    "output_tokens": 2093,
+    "total_tokens": 3969,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 38907
+  }
+}

@@ -1,0 +1,39 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.gap_detection.orchestrator --client-dir E:\work\doc2geo\clients\jianxingkeji --resume --execute --model qwen3.7-max-preview
+
+============================================================
+Knowledge Gap Detection — jianxingkeji
+============================================================
+
+[0] Loaded graph: 39 entities, 109 edges
+
+[1/4] Detecting structural gaps...
+  30 structural gap(s) found
+    low_connectivity              :   15
+    missing_variant               :    7
+    no_semantic_relations         :    8
+    severity=low    :    7
+    severity=medium :   23
+
+[2/4] Generating client questions...
+  30 question(s) from structural gaps
+
+[3/4] Semantic gap analysis via LLM...
+  5 entity cluster(s)
+  [1/5] cluster 1/5 (product, 2 entities) ... 6 questions (2302 tok, 22562ms)
+  [2/5] cluster 2/5 (concept, 24 entities) ... 10 questions (4725 tok, 31343ms)
+  [3/5] cluster 3/5 (acronym, 2 entities) ... 8 questions (2387 tok, 22312ms)
+  [4/5] cluster 4/5 (jargon, 4 entities) ... 4 questions (2193 tok, 23577ms)
+  [5/5] cluster 5/5 (term, 7 entities) ... 7 questions (3184 tok, 30312ms)
+
+  Total semantic questions: 35
+  Token cost — Input: 3,284, Output: 11,507
+
+[4/4] Building gap report...
+  Saved: E:\work\doc2geo\clients\jianxingkeji\knowledge\knowledge_gaps.json
+
+--- Summary ---
+  Structural gaps: 30
+  Client questions: 65
+  High priority: 0
+  Time: 130s
+Done. -> knowledge_gaps.json

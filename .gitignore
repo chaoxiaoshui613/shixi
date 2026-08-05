@@ -4,7 +4,14 @@ __pycache__/
 .claude/
 .DS_Store
 .env
-knowledge/.pipeline_state.json
-knowledge/.pipeline_logs/
-clients/*/knowledge/.pipeline_state.json
-clients/*/knowledge/.pipeline_logs/
+# .uploads/
+# .trae-html-share-packages/
+# knowledge/.pipeline_state.json
+# knowledge/.pipeline_logs/
+# clients/*/knowledge/.pipeline_state.json
+# clients/*/knowledge/.pipeline_logs/
+# clients/*/knowledge/.agent/
+# clients/*/knowledge/chunks/
+# clients/*/knowledge/chroma_db/
+# clients/*/knowledge/mineru_output/
+# clients/*/knowledge/mineru_*/

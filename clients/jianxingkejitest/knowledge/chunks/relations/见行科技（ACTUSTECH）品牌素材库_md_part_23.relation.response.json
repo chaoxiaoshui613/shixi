@@ -1,0 +1,121 @@
+{
+  "edges": [
+    {
+      "id": "yzl-17:competes_with:pl121",
+      "source": "yzl-17",
+      "relation": "competes_with",
+      "target": "pl121",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "核心对标见行产品为YZL-17 ↔ PL121",
+      "category": "relation"
+    },
+    {
+      "id": "c202:is_a:电容传感器",
+      "source": "c202",
+      "relation": "is_a",
+      "target": "电容传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "对应产品为C202电容传感器",
+      "category": "relation"
+    },
+    {
+      "id": "pr210:is_a:超声转台",
+      "source": "pr210",
+      "relation": "is_a",
+      "target": "超声转台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "对应产品为PR210-42超声转台",
+      "category": "relation"
+    },
+    {
+      "id": "超声转台:is_a:旋转台",
+      "source": "超声转台",
+      "relation": "is_a",
+      "target": "旋转台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "参数类别为最大速度（旋转台）；典型值为540°/s；对应产品为PR210-42超声转台",
+      "category": "relation"
+    },
+    {
+      "id": "e202:is_a:电涡流传感器",
+      "source": "e202",
+      "relation": "is_a",
+      "target": "电涡流传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "对应产品为E202电涡流传感器",
+      "category": "relation"
+    },
+    {
+      "id": "pz系列:is_a:压电促动器",
+      "source": "pz系列",
+      "relation": "is_a",
+      "target": "压电促动器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "对应产品为PZ系列压电促动器",
+      "category": "relation"
+    },
+    {
+      "id": "准零刚度隔振技术:enhances:精密隔振平台",
+      "source": "准零刚度隔振技术",
+      "relation": "enhances",
+      "target": "精密隔振平台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "对标产品为精密隔振平台；核心精度/优势为准零刚度隔振技术",
+      "category": "relation"
+    },
+    {
+      "id": "主被动混合隔振:enhances:精密隔振平台",
+      "source": "主被动混合隔振",
+      "relation": "enhances",
+      "target": "精密隔振平台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "对标产品为精密隔振平台；核心精度/优势为准零刚度隔振技术，主被动混合隔振",
+      "category": "relation"
+    },
+    {
+      "id": "闭环线性度0.02%:enhances:yzl-17",
+      "source": "闭环线性度0.02%",
+      "relation": "enhances",
+      "target": "yzl-17",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "核心对标见行产品为YZL-17 ↔ PL121；核心参数差距为见行优势：闭环线性度0.02%",
+      "category": "relation"
+    },
+    {
+      "id": "重复精度:enhances:yzl-17",
+      "source": "重复精度",
+      "relation": "enhances",
+      "target": "yzl-17",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "核心参数差距为见行优势：闭环线性度0.02%、重复精度更高",
+      "category": "relation"
+    },
+    {
+      "id": "精密测量、光学实验:depends_on:精密隔振平台",
+      "source": "精密测量、光学实验",
+      "relation": "depends_on",
+      "target": "精密隔振平台",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 23]",
+      "context": "对标产品为精密隔振平台；核心精度/优势为准零刚度隔振技术，主被动混合隔振；主要应用行业为精密测量、光学实验",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2631,
+    "output_tokens": 4393,
+    "total_tokens": 7024,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 80266
+  }
+}

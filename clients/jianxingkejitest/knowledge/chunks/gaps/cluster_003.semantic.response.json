@@ -1,0 +1,69 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_003______0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the specific measurement ranges, resolution limits, and target material constraints for the capacitive and eddy current gap detection sensors?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '间隙检测' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003____1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Which industrial fieldbus protocols (e.g., EtherCAT, PROFINET) are supported for the 64-channel networking, and what is the synchronization jitter across channels?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '组网' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003___________2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What is the maximum dynamic payload capacity and the expected fatigue life cycle of the flexure mechanisms under continuous operation?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '纳米柔性铰链位移台' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the typical hysteresis and creep percentages for the piezo actuators, and what is the required drive voltage range to achieve full nominal stroke?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电促动器' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Does the 6-DOF platform utilize a parallel (e.g., Stewart) or serial kinematic architecture, and what are the typical cross-talk errors between the axes?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '六自由度平台' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "How does the grating closed-loop system compensate for thermal drift, and what encoder signal interfaces (e.g., 1Vpp sine/cosine, digital) are supported?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '光栅闭环' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______6",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the maximum linear velocity and continuous thrust force specifications for the inchworm motors at their highest stepping frequencies?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '尺蠖电机' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1627,
+    "output_tokens": 2542,
+    "total_tokens": 4169,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 47375
+  }
+}

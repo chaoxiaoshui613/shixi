@@ -1,0 +1,101 @@
+{
+  "edges": [
+    {
+      "id": "电容位移传感器:part_of:移相器",
+      "source": "电容位移传感器",
+      "relation": "part_of",
+      "target": "移相器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "一种集成高精度电容位移传感器的压电驱动机械式移相器",
+      "category": "relation"
+    },
+    {
+      "id": "压电驱动单元:part_of:移相器",
+      "source": "压电驱动单元",
+      "relation": "part_of",
+      "target": "移相器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "用于压电驱动移相器的压电驱动单元及其装配预紧工艺",
+      "category": "relation"
+    },
+    {
+      "id": "光栅位移传感器:depends_on:莫尔条纹",
+      "source": "光栅位移传感器",
+      "relation": "depends_on",
+      "target": "莫尔条纹",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "一种基于纵向莫尔条纹相关计算的光栅位移传感器",
+      "category": "relation"
+    },
+    {
+      "id": "闭环测量系统:depends_on:压电位移台",
+      "source": "闭环测量系统",
+      "relation": "depends_on",
+      "target": "压电位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "一种基于压电位移台的高稳定性闭环测量系统",
+      "category": "relation"
+    },
+    {
+      "id": "参考探头:part_of:电涡流位移传感器",
+      "source": "参考探头",
+      "relation": "part_of",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "一种传感器参考探头、处理电路及电涡流位移传感器",
+      "category": "relation"
+    },
+    {
+      "id": "间隙检测:depends_on:电涡流传感器",
+      "source": "间隙检测",
+      "relation": "depends_on",
+      "target": "电涡流传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "一种超薄的、用于极端间隙检测环境的探头以及电涡流传感器",
+      "category": "relation"
+    },
+    {
+      "id": "柔性探头:part_of:电容位移传感器",
+      "source": "柔性探头",
+      "relation": "part_of",
+      "target": "电容位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "一种电容位移传感器及其柔性探头、柔性连接线",
+      "category": "relation"
+    },
+    {
+      "id": "通道切换电路:part_of:电容传感器",
+      "source": "通道切换电路",
+      "relation": "part_of",
+      "target": "电容传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "一种电容传感器通道切换电路",
+      "category": "relation"
+    },
+    {
+      "id": "差动位移传感器:enhances:高精度安装",
+      "source": "差动位移传感器",
+      "relation": "enhances",
+      "target": "高精度安装",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 11]",
+      "context": "一种易于实现高精度安装的差动位移传感器",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1957,
+    "output_tokens": 2565,
+    "total_tokens": 4522,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 46920
+  }
+}

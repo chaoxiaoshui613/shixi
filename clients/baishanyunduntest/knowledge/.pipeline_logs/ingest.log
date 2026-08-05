@@ -1,0 +1,13 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.cli --client-dir E:\work\doc2geo\clients\baishanyunduntest
+
+Found 1 file(s) to process
+
+  [PPTX] 08-云盾Web安全加速.pptx ...     [MinerU API] POST http://192.168.77.99:8000/file_parse (08-云盾Web安全加速.pptx)
+OK [mineru] 52 sections, 137 paragraphs, 0 tables
+
+  OK document_outline.json
+  OK parameters.json (0 tables)
+  OK text_sections.json (52 sections)
+  OK ingest_summary.json
+
+Done. 1 file(s) processed.

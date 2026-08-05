@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_007",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_007___________________0",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "该检测技术主要采用哪些无损检测手段（如超声相控阵、激光散斑或X射线），其针对大型结构件的检测精度、扫描速度和可检测缺陷类型是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '飞机复合材料大型结构件成型质量检测' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007____1",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "六足并联平台在半导体光刻、天文光学或生物医疗等具体应用场景中，其最大负载能力、各轴极限行程及典型部署方案是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '六足' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_________2",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "光谱共焦传感器的最大测量量程、最高采样频率、光斑尺寸是多少，是否支持在真空、高低温或强磁场等极端环境下工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '光谱共焦传感器' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______3",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "压电定位系统采用何种控制算法或硬件架构来补偿压电陶瓷固有的迟滞、蠕变和非线性效应，以实现纳米级闭环精度？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电定位' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_id___4",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "位移台内置的ID芯片采用哪种通信接口协议（如I2C、1-Wire），存储容量多大，是否支持用户自定义写入校准数据或具备防篡改加密功能？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ID芯片' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007__________5",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "企业获得“专精特新”及“创新型中小企业”资质认定所依托的核心主导产品是什么，这些产品在细分市场的占有率或技术壁垒体现在哪里？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专精特新中小企业' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______6",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "激光振镜的最大扫描速度、阶跃响应时间、定位精度指标是多少，兼容哪些波长范围的激光器及最大入射光斑直径？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '激光振镜' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007____7",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "运动控制系统如何通过算法（如陷波滤波器或输入整形）抑制机械谐振，且外部负载质量的变化对系统谐振频率的具体影响模型是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '谐振' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_pm_____8",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "标称的pm级分辨率和闭环精度是在何种严格的环境条件（如恒温恒湿、主动隔振）下，使用何种基准测量仪器（如双频激光干涉仪）验证得出的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'pm级分辨率' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_______9",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "无铁芯直线电机的连续推力、峰值推力、推力常数以及热时间常数是多少，在高负载连续运行时采用何种热管理或冷却方案？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无铁芯电机' in cluster 'cluster_007'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1322,
+    "output_tokens": 3173,
+    "total_tokens": 4495,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 58125
+  }
+}

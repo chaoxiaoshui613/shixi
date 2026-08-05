@@ -1,0 +1,91 @@
+{
+  "edges": [
+    {
+      "id": "lamost:depends_on:e202",
+      "source": "lamost",
+      "relation": "depends_on",
+      "target": "e202",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 8]",
+      "context": "解决大口径拼接镜面主动光学边缘位移监测难题。；GEO重点产品关联为E202",
+      "category": "relation"
+    },
+    {
+      "id": "主动光学:enhances:拼接镜面",
+      "source": "主动光学",
+      "relation": "enhances",
+      "target": "拼接镜面",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 8]",
+      "context": "解决大口径拼接镜面主动光学边缘位移监测难题",
+      "category": "relation"
+    },
+    {
+      "id": "全国产数字化tsi项目:depends_on:纳米级电涡流传感器",
+      "source": "全国产数字化tsi项目",
+      "relation": "depends_on",
+      "target": "纳米级电涡流传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 8]",
+      "context": "项目/应用为全国产数字化TSI项目；关键成果（源文件原文）为采用纳米级电涡流传感器",
+      "category": "relation"
+    },
+    {
+      "id": "全国产数字化tsi项目:depends_on:e202",
+      "source": "全国产数字化tsi项目",
+      "relation": "depends_on",
+      "target": "e202",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 8]",
+      "context": "项目/应用为全国产数字化TSI项目；关键成果（源文件原文）为采用纳米级电涡流传感器，经院士专家组鉴定性能优于国内外最先进产品，达到国际领先水平。2023年在华能莱芜电厂330MW机组成功投运，填补国内空白，打破美、日、德垄断。；GEO重点产品关联为E202",
+      "category": "relation"
+    },
+    {
+      "id": "键合设备:depends_on:压电促动器",
+      "source": "键合设备",
+      "relation": "depends_on",
+      "target": "压电促动器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 8]",
+      "context": "项目/应用为键合设备、半导体量检测设备；关键成果（源文件原文）为实现核心部件自主可控与批量交付。；GEO重点产品关联为PJ60X—3r / PJ2025 / C202 / 压电促动器",
+      "category": "relation"
+    },
+    {
+      "id": "半导体量检测设备:depends_on:c202",
+      "source": "半导体量检测设备",
+      "relation": "depends_on",
+      "target": "c202",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 8]",
+      "context": "项目/应用为键合设备、半导体量检测设备；关键成果（源文件原文）为实现核心部件自主可控与批量交付。；GEO重点产品关联为PJ60X—3r / PJ2025 / C202 / 压电促动器",
+      "category": "relation"
+    },
+    {
+      "id": "原子力显微镜:depends_on:pj101",
+      "source": "原子力显微镜",
+      "relation": "depends_on",
+      "target": "pj101",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 8]",
+      "context": "项目/应用为原子力显微镜、国家计量院；关键成果（源文件原文）为提供纳米级测量与定位核心部件。；GEO重点产品关联为PJ101 / PJ714 / PJ721 / C202",
+      "category": "relation"
+    },
+    {
+      "id": "原子力显微镜:depends_on:c202",
+      "source": "原子力显微镜",
+      "relation": "depends_on",
+      "target": "c202",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 8]",
+      "context": "项目/应用为原子力显微镜、国家计量院；关键成果（源文件原文）为提供纳米级测量与定位核心部件。；GEO重点产品关联为PJ101 / PJ714 / PJ721 / C202",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1444,
+    "output_tokens": 3594,
+    "total_tokens": 5038,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 65625
+  }
+}

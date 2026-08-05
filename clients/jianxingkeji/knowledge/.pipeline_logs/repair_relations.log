@@ -1,0 +1,56 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.repair_relations --client-dir E:\work\doc2geo\clients\jianxingkeji --api-key sk-b6dbf1b34d834724835eb5810fbf3bb2 --base-url https://dashscope.aliyuncs.com/compatible-mode/v1 --model qwen3.7-max-preview
+
+Repair candidates: 52 rejected edge(s)
+  [1/52] 电涡流位移传感 --[requires]--> 电路优化 ... drop
+  [2/52] 电容位移传感 --[requires]--> 电路优化 ... candidate: 电容位移传感 --[requires]--> 电路优化
+  [3/52] 六足平台 --[uses]--> 柔性铰链台 ... drop
+  [4/52] 低噪声电路 --[depends_on]--> 电路优化 ... drop
+  [5/52] id芯片即插即用 --[supports]--> 上位机软件 ... candidate: 上位机软件 --[supports]--> id芯片即插即用
+  [6/52] id芯片即插即用 --[has_capability]--> c202 ... candidate: c202 --[has_capability]--> id芯片即插即用
+  [7/52] id芯片即插即用 --[has_capability]--> ct3001 ... candidate: ct3001 --[supports]--> id芯片即插即用
+  [8/52] 真空/高真空兼容 --[requires]--> 电路优化 ... drop
+  [9/52] 极端环境定制 --[uses]--> 电路优化 ... drop
+  [10/52] 极端环境定制 --[requires]--> 制造保障 ... candidate: 极端环境定制 --[requires]--> 制造保障
+  [11/52] 电容位移传感 --[is_a]--> c202 ... candidate: c202 --[uses]--> 电容位移传感
+  [12/52] 电容位移传感 --[is_a]--> ct3001 ... candidate: ct3001 --[uses]--> 电容位移传感
+  [13/52] 六足平台 --[requires]--> 电路优化 ... drop
+  [14/52] 超低温漂 --[provides]--> 温度补偿 ... candidate: 温度补偿 --[provides]--> 超低温漂
+  [15/52] 超低温漂 --[provides]--> 精密绕线 ... candidate: 精密绕线 --[provides]--> 超低温漂
+  [16/52] 超低温漂 --[provides]--> 电路优化 ... candidate: 电路优化 --[provides]--> 超低温漂
+  [17/52] 超低温漂 --[has_capability]--> 温补晶振 ... candidate: 温补晶振 --[has_capability]--> 超低温漂
+  [18/52] 超低温漂 --[has_capability]--> c202 ... candidate: c202 --[has_capability]--> 超低温漂
+  [19/52] 超低温漂 --[has_capability]--> ct3001 ... candidate: ct3001 --[has_capability]--> 超低温漂
+  [20/52] 超低温漂 --[supports]--> 低噪声电路 ... candidate: 低噪声电路 --[supports]--> 超低温漂
+  [21/52] 低噪声电路 --[depends_on]--> 精密绕线 ... drop
+  [22/52] 低噪声电路 --[enhances]--> 温度系数 ... drop
+  [23/52] 内置温度补偿模块 --[depends_on]--> 精密绕线 ... drop
+  [24/52] 内置温度补偿模块 --[requires]--> 电路优化 ... candidate: 内置温度补偿模块 --[depends_on]--> 电路优化
+  [25/52] id芯片即插即用 --[enhances]--> 自动找零 ... drop
+  [26/52] 极端环境定制 --[has_capability]--> 电容位移传感 ... candidate: 电容位移传感 --[has_capability]--> 极端环境定制
+  [27/52] 极端环境定制 --[has_capability]--> 压电致动 ... candidate: 压电致动 --[has_capability]--> 极端环境定制
+  [28/52] 极端环境定制 --[has_capability]--> 柔性铰链台 ... candidate: 柔性铰链台 --[has_capability]--> 极端环境定制
+  [29/52] 极端环境定制 --[has_capability]--> 线性促动器 ... candidate: 线性促动器 --[has_capability]--> 极端环境定制
+  [30/52] 极端环境定制 --[has_capability]--> c202 ... candidate: c202 --[has_capability]--> 极端环境定制
+  [31/52] 极端环境定制 --[has_capability]--> ct3001 ... candidate: ct3001 --[has_capability]--> 极端环境定制
+  [32/52] 制造保障 --[uses]--> 电路优化 ... drop
+  [33/52] 制造保障 --[uses]--> 温度补偿 ... drop
+  [34/52] 制造保障 --[uses]--> 低噪声电路 ... drop
+  [35/52] 制造保障 --[uses]--> 滤波 ... drop
+  [36/52] ≤±0.02%fs/℃ --[provides]--> 温度补偿 ... candidate: 温度补偿 --[provides]--> ≤±0.02%fs/℃
+  [37/52] ≤±0.02%fs/℃ --[supports]--> 电路优化 ... candidate: 电路优化 --[supports]--> ≤±0.02%fs/℃
+  [38/52] ≤±0.02%fs/℃ --[supports]--> 低噪声电路 ... candidate: 低噪声电路 --[supports]--> ≤±0.02%fs/℃
+  [39/52] ≤±0.02%fs/℃ --[supports]--> 运放 ... candidate: 运放 --[supports]--> ≤±0.02%fs/℃
+  [40/52] ≤±0.02%fs/℃ --[supports]--> 温补晶振 ... candidate: 温补晶振 --[supports]--> ≤±0.02%fs/℃
+  [41/52] ≤±0.02%fs/℃ --[supports]--> 精密绕线 ... candidate: 精密绕线 --[supports]--> ≤±0.02%fs/℃
+  [42/52] ≤±0.02%fs/℃ --[requires]--> 极端环境定制 ... candidate: 极端环境定制 --[requires]--> ≤±0.02%fs/℃
+  [43/52] ≤±0.02%fs/℃ --[has_capability]--> c202 ... candidate: c202 --[has_capability]--> ≤±0.02%fs/℃
+  [44/52] ≤±0.02%fs/℃ --[has_capability]--> ct3001 ... candidate: ct3001 --[has_capability]--> ≤±0.02%fs/℃
+  [45/52] ≤±0.02%fs/℃ --[supports]--> 信号处理 ... candidate: 信号处理 --[supports]--> ≤±0.02%fs/℃
+  [46/52] ≤±0.02%fs/℃ --[supports]--> 滤波 ... candidate: 滤波 --[supports]--> ≤±0.02%fs/℃
+  [47/52] 标准项目推进流程 --[part_of]--> 风险预警与进度通报 ... drop (invalid candidate)
+  [48/52] 标准项目推进流程 --[enhances]--> 交付透明化 ... candidate: 交付透明化 --[enhances]--> 标准项目推进流程
+  [49/52] 标准项目推进流程 --[part_of]--> 需求对接“四问法” ... candidate: 需求对接“四问法” --[part_of]--> 标准项目推进流程
+  [50/52] 标准项目推进流程 --[part_of]--> 方案三件套 ... candidate: 方案三件套 --[part_of]--> 标准项目推进流程
+  [51/52] 标准项目推进流程 --[depends_on]--> 极端环境定制 ... candidate: 极端环境定制 --[depends_on]--> 标准项目推进流程
+  [52/52] 标准项目推进流程 --[part_of]--> 电路优化 ... candidate: 电路优化 --[part_of]--> 标准项目推进流程
+Repair complete: 37 candidate(s), 15 dropped

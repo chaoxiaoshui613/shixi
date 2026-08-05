@@ -1,0 +1,121 @@
+{
+  "edges": [
+    {
+      "id": "丝杠:part_of:位移台",
+      "source": "丝杠",
+      "relation": "part_of",
+      "target": "位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "电磁类位移台...驱动为直流无刷+丝杠，集成驱动。",
+      "category": "relation"
+    },
+    {
+      "id": "步进电机:part_of:位移台",
+      "source": "步进电机",
+      "relation": "part_of",
+      "target": "位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "电磁类位移台...型号为ES-50...驱动为两相步进电机。",
+      "category": "relation"
+    },
+    {
+      "id": "无铁芯直线电机:part_of:位移台",
+      "source": "无铁芯直线电机",
+      "relation": "part_of",
+      "target": "位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "电磁类位移台...型号为L-130...驱动为无铁芯直线电机，速度200mm/s。",
+      "category": "relation"
+    },
+    {
+      "id": "运动控制器:depends_on:伺服",
+      "source": "运动控制器",
+      "relation": "depends_on",
+      "target": "伺服",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "型号为PE101...关键特性为伺服25kHz，20位DA",
+      "category": "relation"
+    },
+    {
+      "id": "运动控制器:depends_on:da",
+      "source": "运动控制器",
+      "relation": "depends_on",
+      "target": "da",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "型号为PE101...关键特性为伺服25kHz，20位DA",
+      "category": "relation"
+    },
+    {
+      "id": "运动控制器:depends_on:id芯片",
+      "source": "运动控制器",
+      "relation": "depends_on",
+      "target": "id芯片",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "型号为PE112...关键特性为伺服20kHz，支持ID芯片",
+      "category": "relation"
+    },
+    {
+      "id": "压电位移台:depends_on:运动控制器",
+      "source": "压电位移台",
+      "relation": "depends_on",
+      "target": "运动控制器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "型号为PE101；适配产品为单轴压电位移台",
+      "category": "relation"
+    },
+    {
+      "id": "压电促动器:depends_on:运动控制器",
+      "source": "压电促动器",
+      "relation": "depends_on",
+      "target": "运动控制器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "型号为PE301；适配产品为压电促动器",
+      "category": "relation"
+    },
+    {
+      "id": "压电螺钉:depends_on:运动控制器",
+      "source": "压电螺钉",
+      "relation": "depends_on",
+      "target": "运动控制器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "型号为PE201；适配产品为压电螺钉",
+      "category": "relation"
+    },
+    {
+      "id": "旋转台:depends_on:运动控制器",
+      "source": "旋转台",
+      "relation": "depends_on",
+      "target": "运动控制器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "型号为PE501；适配产品为压电超声旋转台",
+      "category": "relation"
+    },
+    {
+      "id": "控制器:synonym_of:运动控制器",
+      "source": "控制器",
+      "relation": "synonym_of",
+      "target": "运动控制器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 7]",
+      "context": "运动控制器/驱动器...上位机软件-配套各类型控制器",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1696,
+    "output_tokens": 3523,
+    "total_tokens": 5219,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 64140
+  }
+}

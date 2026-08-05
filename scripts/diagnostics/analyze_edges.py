@@ -2,7 +2,7 @@ import csv
 from pathlib import Path
 
 # 自动定位项目根目录（脚本在 scripts/ 下）
-ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_DIR = Path(__file__).resolve().parents[2]
 
 entities = set()
 with open(ROOT_DIR / 'clients/baishan/knowledge/import/entities.csv', 'r', encoding='utf-8') as f:

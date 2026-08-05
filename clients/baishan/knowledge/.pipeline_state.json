@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "client_dir": "E:\\work\\doc2geo\\clients\\baishan",
+  "steps": {
+    "validate": {
+      "status": "succeeded",
+      "description": "校验解析结果质量",
+      "command": [
+        "E:\\anaconda\\python.exe",
+        "-m",
+        "ingest.cli",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\baishan",
+        "--validate"
+      ],
+      "updated_at": "2026-07-30T08:37:55Z",
+      "started_at": "2026-07-30T08:37:55Z",
+      "error": "",
+      "ended_at": "2026-07-30T08:37:55Z",
+      "elapsed_s": 0.17,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\baishan\\knowledge\\.pipeline_logs\\validate.log"
+    }
+  },
+  "last_started_at": "2026-08-03T02:09:14Z",
+  "last_finished_at": "2026-08-03T02:09:14Z"
+}

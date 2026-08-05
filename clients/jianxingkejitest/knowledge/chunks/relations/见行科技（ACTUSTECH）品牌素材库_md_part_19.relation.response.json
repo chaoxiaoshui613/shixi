@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "id": "sp系列:competes_with:pj714/pj721",
+      "source": "sp系列",
+      "relation": "competes_with",
+      "target": "pj714/pj721",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "核心对标见行产品为SP系列 ↔ PJ714/PJ721",
+      "category": "relation"
+    },
+    {
+      "id": "纳米台:competes_with:pj101",
+      "source": "纳米台",
+      "relation": "competes_with",
+      "target": "pj101",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "对标产品为单/双/三轴纳米台、控制器...核心对标见行产品为NPX60 ↔ PJ101",
+      "category": "relation"
+    },
+    {
+      "id": "物镜定位器:competes_with:pj系列",
+      "source": "物镜定位器",
+      "relation": "competes_with",
+      "target": "pj系列",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "对标产品为单/三轴台、物镜定位器、促动器...核心对标见行产品为PX系列 ↔ PJ系列",
+      "category": "relation"
+    },
+    {
+      "id": "促动器:competes_with:pj系列",
+      "source": "促动器",
+      "relation": "competes_with",
+      "target": "pj系列",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "对标产品为单/三轴台、物镜定位器、促动器...核心对标见行产品为PX系列 ↔ PJ系列",
+      "category": "relation"
+    },
+    {
+      "id": "压电台:competes_with:pj系列",
+      "source": "压电台",
+      "relation": "competes_with",
+      "target": "pj系列",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "对标产品为压电台、XPS控制器、光学平台...核心对标见行产品为NP系列 ↔ PJ系列",
+      "category": "relation"
+    },
+    {
+      "id": "xps控制器:competes_with:pj系列",
+      "source": "xps控制器",
+      "relation": "competes_with",
+      "target": "pj系列",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "对标产品为压电台、XPS控制器、光学平台...核心对标见行产品为NP系列 ↔ PJ系列",
+      "category": "relation"
+    },
+    {
+      "id": "0.2nm开环分辨率:is_a:开环分辨率",
+      "source": "0.2nm开环分辨率",
+      "relation": "is_a",
+      "target": "开环分辨率",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "核心精度/优势为0.2nm开环分辨率，行程至1500μm",
+      "category": "relation"
+    },
+    {
+      "id": "线性度0.02%:is_a:线性度",
+      "source": "线性度0.02%",
+      "relation": "is_a",
+      "target": "线性度",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "见行优势：线性度0.02%远优于0.2%",
+      "category": "relation"
+    },
+    {
+      "id": "0.2nm分辨率:is_a:分辨率",
+      "source": "0.2nm分辨率",
+      "relation": "is_a",
+      "target": "分辨率",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "核心精度/优势为光学平台全球领先，0.2nm分辨率",
+      "category": "relation"
+    },
+    {
+      "id": "电容闭环:is_a:闭环",
+      "source": "电容闭环",
+      "relation": "is_a",
+      "target": "闭环",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 19]",
+      "context": "核心精度/优势为首创电容闭环，24位数字控制",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2189,
+    "output_tokens": 5096,
+    "total_tokens": 7285,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 92765
+  }
+}

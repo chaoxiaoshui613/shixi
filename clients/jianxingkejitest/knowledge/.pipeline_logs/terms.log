@@ -1,0 +1,45 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.term_extraction.orchestrator --client-dir E:\work\doc2geo\clients\jianxingkejitest --resume --execute --model deepseek-v4-flash
+
+============================================================
+Orchestrator: jianxingkejitest
+============================================================
+
+[1/3] Building extraction prompts...
+  13 prompt(s) generated
+  Saved to E:\work\doc2geo\clients\jianxingkejitest\knowledge\chunks\prompts/
+  Total content: 24,421 chars
+     1,964 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 1]
+     1,927 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 2]
+     1,961 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 3]
+     1,937 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 4]
+     1,976 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 5]
+     1,972 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 6]
+     1,819 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 7]
+     1,806 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 8]
+     1,952 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 9]
+     1,980 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 10]
+     1,981 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 11]
+     1,953 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 12]
+     1,193 chars | 见行科技（ACTUSTECH）品牌素材库.md [part 13]
+
+[2/3] Executing via OpenAI-compatible API (model: deepseek-v4-flash)...
+  [1/13] 见行科技（ACTUSTECH）品牌素材库.md [part 1] ... 30 terms OK
+  [2/13] 见行科技（ACTUSTECH）品牌素材库.md [part 2] ... 24 terms OK
+  [3/13] 见行科技（ACTUSTECH）品牌素材库.md [part 3] ... 26 terms OK
+  [4/13] 见行科技（ACTUSTECH）品牌素材库.md [part 4] ... 26 terms OK
+  [5/13] 见行科技（ACTUSTECH）品牌素材库.md [part 5] ... 29 terms OK
+  [6/13] 见行科技（ACTUSTECH）品牌素材库.md [part 6] ... 21 terms OK
+  [7/13] 见行科技（ACTUSTECH）品牌素材库.md [part 7] ... 27 terms OK
+  [8/13] 见行科技（ACTUSTECH）品牌素材库.md [part 8] ... (split retry 3) 53 terms OK
+  [9/13] 见行科技（ACTUSTECH）品牌素材库.md [part 9] ... (split retry 3) (split retry 2) 74 terms OK
+  [10/13] 见行科技（ACTUSTECH）品牌素材库.md [part 10] ... 23 terms OK
+  [11/13] 见行科技（ACTUSTECH）品牌素材库.md [part 11] ... 25 terms OK
+  [12/13] 见行科技（ACTUSTECH）品牌素材库.md [part 12] ... (split retry 3) 41 terms OK
+  [13/13] 见行科技（ACTUSTECH）品牌素材库.md [part 13] ... 20 terms OK
+
+  Merging 13 LLM outputs...
+
+[3/3] Dedup and save...
+  328 terms saved to term_glossary.json
+
+Done. 13 prompt(s) in E:\work\doc2geo\clients\jianxingkejitest\knowledge\chunks\prompts

@@ -1,0 +1,61 @@
+{
+  "edges": [
+    {
+      "id": "scanner:competes_with:pj系列",
+      "source": "scanner",
+      "relation": "competes_with",
+      "target": "pj系列",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 21]",
+      "context": "核心对标见行产品为Scanner ↔ PJ系列",
+      "category": "relation"
+    },
+    {
+      "id": "pc06:competes_with:c202",
+      "source": "pc06",
+      "relation": "competes_with",
+      "target": "c202",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 21]",
+      "context": "核心对标见行产品为PC06 ↔ C202",
+      "category": "relation"
+    },
+    {
+      "id": "c202:is_a:电容传感器",
+      "source": "c202",
+      "relation": "is_a",
+      "target": "电容传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 21]",
+      "context": "对标产品为电容传感器、主轴误差分析仪；...核心对标见行产品为PC06 ↔ C202",
+      "category": "relation"
+    },
+    {
+      "id": "sh-660:is_a:六自由度定位台",
+      "source": "sh-660",
+      "relation": "is_a",
+      "target": "六自由度定位台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 21]",
+      "context": "对标产品为六自由度定位台；...核心对标见行产品为SH-660",
+      "category": "relation"
+    },
+    {
+      "id": "sh-660:competes_with:六足",
+      "source": "sh-660",
+      "relation": "competes_with",
+      "target": "六足",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 21]",
+      "context": "核心对标见行产品为SH-660 ↔ 见行无六足",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2593,
+    "output_tokens": 3828,
+    "total_tokens": 6421,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 70219
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "cluster": "cluster_014",
+  "entity_count": 1,
+  "questions": [
+    {
+      "id": "semantic_cluster_014_fs_0",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "在仪器仪表的精度规格中，基于满量程（%FS）的误差表示法与基于实际读数（%RD）的误差表示法有何本质区别，在何种测量场景下应优先关注%FS指标？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FS' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_fs_1",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "在传感器信号调理电路或数据采集系统中，如何通过硬件增益调节或软件校准算法来精确设定和补偿满量程（FS）偏差？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FS' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_fs_2",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "在模数转换器（ADC）中，满量程范围（FSR）与参考电压（Vref）、分辨率（位数）以及量化误差之间的具体数学计算关系是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FS' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_fs_3",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "哪些国际或行业测量标准（如IEC或ISO标准）明确规定了使用%FS来标定温度漂移、线性度或迟滞误差的测试方法和合规要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FS' in cluster 'cluster_014'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 289,
+    "output_tokens": 1671,
+    "total_tokens": 1960,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 31375
+  }
+}

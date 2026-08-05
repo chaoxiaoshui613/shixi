@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_005",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_005_________0",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What are the typical measurement range, sub-nanometer resolution limits, and sensitivity to target material dielectric variations for the capacitive displacement sensor?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电容位移传感器' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_________1",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What are the maximum tilt angle range, mechanical resonant frequency, and closed-loop control bandwidth of the piezoelectric differential fast steering mirror?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电差动快摆镜' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_________2",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "Which specific vibration modes (e.g., longitudinal, bending) are combined in the multi-modal drive control, and what control algorithms are used to synchronize or switch between them?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多模态驱动控制' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_________3",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What is the compensation accuracy (e.g., in ppm/°C), the supported operating temperature range, and does the temperature drift self-correction circuit rely on analog hardware networks or digital algorithmic processing?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '温漂自校正电路' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_________4",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What are the physical grating pitch, maximum allowable traversal speed, and the electronic interpolation factor used to achieve the final resolution in the grating displacement sensor?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '光栅位移传感器' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____________5",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What are the compatible laser wavelength ranges, minimum detectable spot size, and ultimate position resolution limits for the four-quadrant tracking and positioning sensor in optical alignment applications?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '四象限跟踪定位传感器' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________6",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "By what quantitative margin does the translational gear transmission reduce backlash compared to traditional rotary gears, and what are its maximum load capacity and typical deployment scenarios?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '平动齿轮传动' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_____7",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What is the total phase shift range, phase resolution, and response time of the phase shifter when integrated into an optical interferometry system?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '移相器' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______8",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What are the minimum bending radius, mechanical fatigue life, and signal attenuation characteristics of the flexible probe when deployed in confined or complex geometries?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '柔性探头' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________9",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What are the control loop bandwidth, steady-state positioning error, and feedback latency specifications for the closed-loop measurement system?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '闭环测量系统' in cluster 'cluster_005'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1700,
+    "output_tokens": 3888,
+    "total_tokens": 5588,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 70734
+  }
+}

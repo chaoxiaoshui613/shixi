@@ -7,17 +7,18 @@ python analyze_kg_gaps.py --neo4j-password <password>
 python analyze_kg_gaps.py --neo4j-password <password> --output materials.txt
 """
 import json
+import os
 import urllib.request
 import argparse
 from collections import Counter
 
 from neo4j import GraphDatabase
 
-DEFAULT_API_URL = "http://192.168.77.99:3000"
-DEFAULT_API_KEY = "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP"
-DEFAULT_MODEL = "deepseek-v4-flash"
-DEFAULT_NEO4J_URI = "bolt://192.168.77.187:7687"
-DEFAULT_NEO4J_USER = "neo4j"
+DEFAULT_API_URL = os.environ.get("DOC2GEO_API_URL", "http://192.168.77.99:3000")
+DEFAULT_API_KEY = os.environ.get("DOC2GEO_API_KEY", "")
+DEFAULT_MODEL = os.environ.get("DOC2GEO_MODEL", "deepseek-v4-flash")
+DEFAULT_NEO4J_URI = os.environ.get("DOC2GEO_NEO4J_URI", "bolt://192.168.77.187:7687")
+DEFAULT_NEO4J_USER = os.environ.get("DOC2GEO_NEO4J_USER", "neo4j")
 
 
 def call_llm(url, key, model, system, user, max_tokens=4096, temp=0.3):

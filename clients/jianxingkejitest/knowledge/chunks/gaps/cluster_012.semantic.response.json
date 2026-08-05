@@ -1,0 +1,53 @@
+{
+  "cluster": "cluster_012",
+  "entity_count": 1,
+  "questions": [
+    {
+      "id": "semantic_cluster_012_____0",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "液氧泵主要采用哪些结构类型（如潜液式、多级离心式），其在航天推进剂加注与工业空分系统中的选型依据是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '液氧泵' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_____1",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "在-190℃极端低温环境下，液氧泵通常采用哪些特殊的耐低温材料和密封技术（如迷宫密封）来防止液氧泄漏和材料冷脆？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '液氧泵' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_____2",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "在电涡流传感器极端低温测试案例中，传感器具体安装在液氧泵的哪个部件（如主轴），用于监测哪些关键运行参数（如轴位移、转子振动）？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '液氧泵' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_____3",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "由于液氧的强助燃性，液氧泵在制造、装配和维护过程中必须遵循哪些严格的禁油脱脂标准和防爆安全规范？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '液氧泵' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_____4",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "应用于航天火箭发动机涡轮泵系统的液氧泵，其关键性能指标（如超高转速、扬程、必需汽蚀余量）通常处于什么范围？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '液氧泵' in cluster 'cluster_012'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 294,
+    "output_tokens": 1322,
+    "total_tokens": 1616,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 24906
+  }
+}
