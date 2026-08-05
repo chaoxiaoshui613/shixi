@@ -2,26 +2,29 @@
 
 Architecture:
   Python orchestrator handles data I/O and workflow.
-  Claude Code CLI (subprocess) is the LLM engine — text in, JSON out.
-  No tool approval needed: prompts are self-contained with document text inline.
+  An OpenAI-compatible API is the default LLM engine. Claude Code CLI remains
+  available as an optional local provider.
 
 Usage:
     # Build prompts only (review before executing)
     python -m ingest.term_extraction.orchestrator --client-dir clients/baishan
 
-    # Build + execute via claude CLI subprocess + auto dedup
+    # Build + execute via the configured API + auto dedup
     python -m ingest.term_extraction.orchestrator --client-dir clients/baishan --execute
 """
 
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 import time
 from pathlib import Path
 from dataclasses import dataclass, field
 
+from ingest.llm.client import LLMClient
+from ingest.section_text import section_to_text as render_section_to_text
 from ingest.term_extraction.service import build_and_save_glossary, parse_llm_terms, dedup_and_merge
 
 SYSTEM_PROMPT = """You are a security domain terminology extraction expert.
@@ -46,19 +49,7 @@ Output format:
 
 def section_to_text(sec: dict) -> str:
     """Render a section as compact text."""
-    heading = sec.get("heading", "")
-    level = sec.get("level", 1)
-    paras = sec.get("paragraphs", [])
-    text_parts = []
-    for p in paras:
-        t = p.get("text", "") if isinstance(p, dict) else str(p)
-        if t.strip():
-            text_parts.append(t.strip())
-    body = " ".join(text_parts)
-    if not body:
-        return ""
-    prefix = "#" * min(level, 6)
-    return f"{prefix} {heading}\n{body}\n"
+    return render_section_to_text(sec)
 
 
 @dataclass
@@ -66,11 +57,13 @@ class PromptJob:
     source_file: str
     prompt_text: str
     char_count: int = 0
+    doc_text: str = ""
+    base_source: str = ""
 
 
 def build_prompts(
     text_sections_path: str,
-    max_chars: int = 10000,
+    max_chars: int = 2000,
     exclude: set[str] | None = None,
 ) -> list[PromptJob]:
     """Group sections by source_file, build one self-contained prompt per doc.
@@ -114,6 +107,8 @@ def build_prompts(
                 source_file=source_file,
                 prompt_text=prompt,
                 char_count=len(full_text),
+                doc_text=full_text,
+                base_source=source_file,
             ))
         else:
             # Split into chunks by section boundary
@@ -141,6 +136,8 @@ def build_prompts(
                     source_file=f"{source_file} [part {i + 1}]",
                     prompt_text=prompt,
                     char_count=len(chunk),
+                    doc_text=chunk,
+                    base_source=source_file,
                 ))
 
     # Filter out empty chunks
@@ -170,6 +167,10 @@ def _safe_name(source_file: str) -> str:
             .replace("]", ""))
 
 
+def _base_source_name(source_file: str) -> str:
+    return re.sub(r"\s+\[part\s+\d+\]$", "", source_file).strip()
+
+
 def execute_prompt(prompt: str, claude_cmd: str = "claude", model: str | None = None) -> str:
     """Execute a self-contained prompt via claude CLI subprocess.
 
@@ -188,9 +189,147 @@ def execute_prompt(prompt: str, claude_cmd: str = "claude", model: str | None = 
     if result.returncode != 0:
         raise RuntimeError(
             f"claude CLI failed (exit {result.returncode}):\n"
-            f"stderr: {result.stderr[:500]}"
+            f"stderr: {result.stderr[:500]}\n"
+            f"stdout: {result.stdout[:500]}"
         )
     return result.stdout.strip()
+
+
+def execute_api_prompt(prompt: str, model: str | None = None, max_tokens: int = 8192) -> str:
+    """Execute a prompt with the project's OpenAI-compatible LLM client."""
+    response = LLMClient(model=model).chat(
+        system=SYSTEM_PROMPT,
+        user=prompt,
+        max_tokens=max_tokens,
+    )
+    return response.content.strip()
+
+
+def compact_retry_prompt(prompt: str, reason: str) -> str:
+    """Build a smaller-output retry prompt for unstable JSON completions."""
+    return (
+        f"{prompt}\n\n"
+        "The previous response could not be used because: "
+        f"{reason}.\n"
+        "Retry with a smaller, stricter output:\n"
+        "- Return ONLY valid JSON.\n"
+        "- Extract at most 30 high-value terms.\n"
+        "- Keep each plain explanation under 45 Chinese characters.\n"
+        "- variants must be a short array; use [] if there are no aliases.\n"
+        "- Do not include markdown, comments, trailing commas, or incomplete strings.\n"
+        'Schema: {"terms":[{"term":"...","plain":"...","category":"acronym|concept|product|jargon","variants":[]}]}\n'
+    )
+
+
+def _make_prompt(source_file: str, doc_text: str, is_chunk: bool = False) -> str:
+    begin = "DOCUMENT CHUNK" if is_chunk else "DOCUMENT"
+    return (
+        f"Document: {source_file}\n\n"
+        f"---BEGIN {begin}---\n{doc_text}\n---END {begin}---\n\n"
+        f"Extract industry terms. Return ONLY valid JSON per the schema."
+    )
+
+
+def _parse_terms_response(response: str) -> dict:
+    json_str = extract_json_from_response(response)
+    parsed = json.loads(json_str)
+    if isinstance(parsed, list):
+        return {"terms": parsed}
+    if isinstance(parsed, dict) and "terms" in parsed:
+        return parsed
+    raise ValueError(f"Unexpected JSON structure: {type(parsed)}")
+
+
+def _split_text(text: str, max_chars: int) -> list[str]:
+    chunks: list[str] = []
+    current: list[str] = []
+    current_len = 0
+    for line in text.split("\n"):
+        line_len = len(line) + 1
+        if current_len + line_len > max_chars and current:
+            chunks.append("\n".join(current))
+            current = []
+            current_len = 0
+        current.append(line)
+        current_len += line_len
+    if current:
+        chunks.append("\n".join(current))
+    return chunks
+
+
+def _execute_term_job(
+    job: PromptJob,
+    prompts_dir: Path,
+    provider: str,
+    model: str | None,
+    claude_cmd: str,
+    resume: bool,
+    depth: int = 0,
+) -> dict:
+    cached = prompts_dir / f"{_safe_name(job.source_file)}.response.json"
+    if resume and cached.exists():
+        return json.loads(cached.read_text(encoding="utf-8"))
+
+    try:
+        response = (
+            execute_api_prompt(job.prompt_text, model=model)
+            if provider == "api"
+            else execute_prompt(job.prompt_text, claude_cmd=claude_cmd, model=model)
+        )
+        if provider == "api" and not response.strip():
+            response = execute_api_prompt(
+                compact_retry_prompt(job.prompt_text, "empty completion"),
+                model=model,
+                max_tokens=4096,
+            )
+        try:
+            wrapper = _parse_terms_response(response)
+        except json.JSONDecodeError as parse_error:
+            if provider != "api":
+                raise
+            response = execute_api_prompt(
+                compact_retry_prompt(job.prompt_text, str(parse_error)),
+                model=model,
+                max_tokens=4096,
+            )
+            wrapper = _parse_terms_response(response)
+
+        base_source = job.base_source or _base_source_name(job.source_file)
+        for term in wrapper.get("terms", []):
+            term["source"] = base_source
+        cached.write_text(json.dumps(wrapper, ensure_ascii=False), encoding="utf-8")
+        return wrapper
+    except Exception:
+        if depth < 2 and len(job.doc_text) > 700:
+            sub_max = max(500, len(job.doc_text) // 2)
+            subchunks = _split_text(job.doc_text, sub_max)
+            if len(subchunks) > 1:
+                print(f"(split retry {len(subchunks)}) ", end="", flush=True)
+                merged: list[dict] = []
+                base_source = job.base_source or _base_source_name(job.source_file)
+                for index, chunk in enumerate(subchunks, start=1):
+                    sub_source = f"{job.source_file} [subpart {index}]"
+                    subjob = PromptJob(
+                        source_file=sub_source,
+                        prompt_text=_make_prompt(sub_source, chunk, is_chunk=True),
+                        char_count=len(chunk),
+                        doc_text=chunk,
+                        base_source=base_source,
+                    )
+                    sub_wrapper = _execute_term_job(
+                        subjob,
+                        prompts_dir,
+                        provider,
+                        model,
+                        claude_cmd,
+                        resume,
+                        depth + 1,
+                    )
+                    merged.extend(sub_wrapper.get("terms", []))
+                wrapper = {"terms": merged}
+                cached.write_text(json.dumps(wrapper, ensure_ascii=False), encoding="utf-8")
+                return wrapper
+        raise
 
 
 def extract_json_from_response(response: str) -> str:
@@ -224,9 +363,10 @@ def extract_json_from_response(response: str) -> str:
 def process_all(
     client_dir: str,
     execute: bool = False,
-    max_chars: int = 10000,
+    max_chars: int = 2000,
     skip_docs: list[str] | None = None,
     claude_cmd: str = "claude",
+    provider: str = "api",
     model: str | None = None,
     resume: bool = False,
     force: bool = False,
@@ -234,7 +374,7 @@ def process_all(
     """Full orchestrator pipeline.
 
     1. Build prompts from text_sections.json
-    2. Optionally execute via claude CLI
+    2. Optionally execute via the configured LLM provider
     3. Always dedup and save via Python module
 
     Returns summary dict.
@@ -283,8 +423,14 @@ def process_all(
 
     # Step 2: Execute
     if execute:
-        print(f"\n[2/3] Executing via claude CLI ({claude_cmd})...")
+        engine = (
+            f"OpenAI-compatible API (model: {model or 'default'})"
+            if provider == "api"
+            else f"claude CLI ({claude_cmd})"
+        )
+        print(f"\n[2/3] Executing via {engine}...")
         all_llm_outputs: list[dict] = []
+        failed_jobs: list[str] = []
 
         for i, job in enumerate(jobs):
             if resume:
@@ -293,41 +439,33 @@ def process_all(
                     try:
                         wrapper = json.loads(cached.read_text(encoding="utf-8"))
                         all_llm_outputs.append(wrapper)
-                        print(f"  [{i + 1}/{len(jobs)}] {job.source_file} ... {len(wrapper.get('terms', []))} terms (cached) ✓")
+                        print(f"  [{i + 1}/{len(jobs)}] {job.source_file} ... {len(wrapper.get('terms', []))} terms (cached) OK")
                         continue
                     except Exception:
                         pass  # Corrupted cache, re-run
 
             print(f"  [{i + 1}/{len(jobs)}] {job.source_file} ...", end=" ", flush=True)
             try:
-                response = execute_prompt(job.prompt_text, claude_cmd=claude_cmd, model=model)
-                json_str = extract_json_from_response(response)
-                parsed = json.loads(json_str)
-                # Normalize: handle both {"terms": [...]} and raw [...] format
-                if isinstance(parsed, list):
-                    wrapper = {"terms": parsed}
-                elif isinstance(parsed, dict) and "terms" in parsed:
-                    wrapper = parsed
-                else:
-                    raise ValueError(f"Unexpected JSON structure: {type(parsed)}")
-                terms = wrapper["terms"]
-                # Tag source
-                base_source = job.source_file.replace(" [part", "").replace("]", "").split(" [part")[0].strip()
-                for t in terms:
-                    t["source"] = base_source
+                wrapper = _execute_term_job(job, prompts_dir, provider, model, claude_cmd, resume)
+                terms = wrapper.get("terms", [])
                 all_llm_outputs.append(wrapper)
-                cached = prompts_dir / f"{_safe_name(job.source_file)}.response.json"
-                cached.write_text(json.dumps(wrapper, ensure_ascii=False), encoding="utf-8")
-                print(f"{len(terms)} terms ✓")
+                print(f"{len(terms)} terms OK")
             except Exception as e:
                 print(f"FAILED: {e}")
-                # Continue with next doc
+                failed_jobs.append(f"{job.source_file}: {e}")
 
         # Merge all LLM outputs
         print(f"\n  Merging {len(all_llm_outputs)} LLM outputs...")
         merged_terms = []
         for out in all_llm_outputs:
             merged_terms.extend(out.get("terms", []))
+
+        if failed_jobs:
+            raise RuntimeError(
+                f"{len(failed_jobs)} term-extraction LLM task(s) failed; "
+                "term extraction is incomplete.\n"
+                + "\n".join(failed_jobs)
+            )
 
         # Step 3: Dedup and save
         print(f"\n[3/3] Dedup and save...")
@@ -357,11 +495,12 @@ def main():
         description="Term extraction orchestrator",
     )
     parser.add_argument("--client-dir", required=True, help="Client directory path")
-    parser.add_argument("--execute", action="store_true", help="Execute prompts via claude CLI")
-    parser.add_argument("--max-chars", type=int, default=10000, help="Max chars per prompt chunk")
+    parser.add_argument("--execute", action="store_true", help="Execute prompts via configured LLM provider")
+    parser.add_argument("--max-chars", type=int, default=2000, help="Max chars per prompt chunk")
     parser.add_argument("--skip", nargs="*", default=None, help="Document filenames to skip")
     parser.add_argument("--claude-cmd", default="claude", help="Claude CLI command path")
-    parser.add_argument("--model", default=None, help="Claude model to use (e.g. sonnet, opus)")
+    parser.add_argument("--provider", choices=["api", "claude"], default="api", help="LLM provider (default: api)")
+    parser.add_argument("--model", default=None, help="Model name for the selected provider")
     parser.add_argument("--resume", action="store_true", help="Skip already-cached prompts (断点续跑)")
     parser.add_argument("--force", action="store_true", help="强制执行，即使 term_glossary.json 已存在")
     args = parser.parse_args()
@@ -373,6 +512,7 @@ def main():
             max_chars=args.max_chars,
             skip_docs=args.skip,
             claude_cmd=args.claude_cmd,
+            provider=args.provider,
             model=args.model,
             resume=args.resume,
             force=args.force,

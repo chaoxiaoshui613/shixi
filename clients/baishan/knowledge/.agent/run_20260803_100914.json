@@ -1,0 +1,43 @@
+[
+  {
+    "at": "2026-08-03T10:09:14",
+    "event": "agent_started",
+    "command": [
+      "E:\\anaconda\\python.exe",
+      "-m",
+      "ingest.pipeline",
+      "--env-file",
+      "E:\\work\\doc2geo\\.env",
+      "--client-dir",
+      "E:\\work\\doc2geo\\clients\\baishan",
+      "--only",
+      "validate"
+    ],
+    "mode": "observe"
+  },
+  {
+    "at": "2026-08-03T10:09:14",
+    "event": "pipeline_run",
+    "attempt": 0,
+    "result": {
+      "returncode": 0,
+      "output_tail": "========================================================================\ndoc2geo pipeline: baishan\n状态文件: E:\\work\\doc2geo\\clients\\baishan\\knowledge\\.pipeline_state.json\n日志目录: E:\\work\\doc2geo\\clients\\baishan\\knowledge\\.pipeline_logs\n========================================================================\n\n[validate] 已完成，跳过。\n\n全部步骤完成。\n",
+      "command": [
+        "E:\\anaconda\\python.exe",
+        "-m",
+        "ingest.pipeline",
+        "--env-file",
+        "E:\\work\\doc2geo\\.env",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\baishan",
+        "--only",
+        "validate"
+      ]
+    }
+  },
+  {
+    "at": "2026-08-03T10:09:14",
+    "event": "agent_completed",
+    "status": "succeeded"
+  }
+]

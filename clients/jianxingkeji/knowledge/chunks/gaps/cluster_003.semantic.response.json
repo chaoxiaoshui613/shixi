@@ -1,0 +1,45 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 4,
+  "questions": [
+    {
+      "id": "semantic_cluster_003___________0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "在应用“四问法”时，针对“什么环境”这一问，通常需要收集客户哪些具体的IT基础设施参数、网络拓扑或数据安全合规性要求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '需求对接“四问法”' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "“方案三件套”中的A/B方案路径通常基于哪些核心维度（如总体拥有成本、实施周期、技术架构复杂度）进行差异化设计？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '方案三件套' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "在“六步走推进”的“复盘沉淀”阶段，具体会产出哪些标准化的知识资产，这些资产如何结构化地反哺到下一次项目的“需求对接”中？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '六步走推进' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "实施“交付透明化”时，项目团队通常使用哪些具体的协同工具或客户数据看板来同步进度，且针对潜在风险的预警触发机制和沟通话术是如何界定的？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '交付透明化' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 427,
+    "output_tokens": 1766,
+    "total_tokens": 2193,
+    "model": "qwen3.7-max-preview",
+    "latency_ms": 23577
+  }
+}

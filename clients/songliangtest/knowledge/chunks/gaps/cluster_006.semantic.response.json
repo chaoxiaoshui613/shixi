@@ -1,0 +1,45 @@
+{
+  "cluster": "cluster_006",
+  "entity_count": 4,
+  "questions": [
+    {
+      "id": "semantic_cluster_006__________0",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "What specific underlying technologies (e.g., satellite, low-frequency bands, mesh networks) are utilized by the communication resources to ensure reliable connectivity in remote areas, and what are the typical latency and bandwidth metrics?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '偏远地区通信触达' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________1",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "How does the intelligent verification solution dynamically route international SMS and voice traffic to optimize delivery rates and bypass local telecom regulations, and what are the guaranteed SLAs for delivery latency?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国际短信语音服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________2",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "What specific encryption algorithms and key management protocols are used in the distributed encrypted storage to prevent data leakage, and what is the replication factor and consensus mechanism used to eliminate single points of failure?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '单点故障和数据泄露' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________3",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "Which specific countries are classified as 'key countries' for direct operator connections, and what technical protocols (e.g., SS7, SIP, SMPP) are used to establish these direct links to ensure lower latency and higher throughput?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重点国家直连资源' in cluster 'cluster_006'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 406,
+    "output_tokens": 2214,
+    "total_tokens": 2620,
+    "model": "qwen3.7-plus",
+    "latency_ms": 38188
+  }
+}

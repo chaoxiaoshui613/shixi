@@ -1,0 +1,171 @@
+{
+  "edges": [
+    {
+      "id": "CPaaS--075df534",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全渠道通信能力整合",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "颂量 ITNIO TECH 一站式 CPaaS 平台，整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "capability"
+    },
+    {
+      "id": "eed3d3ea",
+      "source": "运营商直连",
+      "relation": "deployed_in",
+      "target": "东南亚、中东、拉美、非洲等",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "重点国家直连资源，东南亚、中东、南美洲、非洲等热门出海市场拥有100+直连资源。",
+      "category": "architecture"
+    },
+    {
+      "id": "24eafcbc",
+      "source": "智能路由",
+      "relation": "provides",
+      "target": "保障高到达率",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "自研智能路由与通道自动切换，保障高到达率",
+      "category": "capability"
+    },
+    {
+      "id": "ba33e6d4",
+      "source": "通道自动切换",
+      "relation": "provides",
+      "target": "保障消息发送成功率",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "自研智能路由与通道自动切换，保障高到达率",
+      "category": "capability"
+    },
+    {
+      "id": "387ddb75",
+      "source": "反欺诈保护机制",
+      "relation": "prevents",
+      "target": "恶意请求与虚假号码刷量",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "内建反欺诈保护机制...内置反欺诈风控体系",
+      "category": "capability"
+    },
+    {
+      "id": "93388970",
+      "source": "防盗刷",
+      "relation": "prevents",
+      "target": "恶意利用接口高频刷取资源",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "防盗刷 + 风险预警机制",
+      "category": "capability"
+    },
+    {
+      "id": "566f21c9",
+      "source": "分布式加密存储",
+      "relation": "provides",
+      "target": "防止单点故障和数据泄露",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "分布式加密存储...数据加密存储",
+      "category": "architecture"
+    },
+    {
+      "id": "API--a92fc3b6",
+      "source": "api",
+      "relation": "provides",
+      "target": "开发者快速接入服务",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "提供完善API与易用SDK，可在短时间内启动并运行我们的服务",
+      "category": "capability"
+    },
+    {
+      "id": "HTTP_Basic_Authentic--8c971f79",
+      "source": "http_basic_authentication",
+      "relation": "supports",
+      "target": "api接口访问保护",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "支持HTTP Basic Authentication。",
+      "category": "compliance"
+    },
+    {
+      "id": "6285cc41",
+      "source": "请求频率控制",
+      "relation": "prevents",
+      "target": "异常高并发或恶意调用",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "具备请求频率控制等安全功能。",
+      "category": "capability"
+    },
+    {
+      "id": "88c2dda6",
+      "source": "多区域多节点部署架构",
+      "relation": "provides",
+      "target": "保障99.99%系统可用性",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "多区域多节点部署架构...系统稳定运行保障 99.99% 可用性。",
+      "category": "architecture"
+    },
+    {
+      "id": "Sender-ID--f41a2b33",
+      "source": "sender-id",
+      "relation": "provides",
+      "target": "强化海外用户品牌认知",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "品牌专属 Sender-ID 下发短信，强化海外用户品牌认知，提升品牌影响力",
+      "category": "use_case"
+    },
+    {
+      "id": "3a4edbde",
+      "source": "短信验证码",
+      "relation": "used_in",
+      "target": "东南亚智能硬件出海场景",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "短信验证服务落地后，东南亚各国用户验证码回填率提升至 80% 以上。",
+      "category": "use_case"
+    },
+    {
+      "id": "be327429",
+      "source": "国际语音外呼",
+      "relation": "used_in",
+      "target": "跨境电商订单售后沟通",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "配套国际语音外呼工具，订单售后二次客户沟通成功率提升至 80%。",
+      "category": "use_case"
+    },
+    {
+      "id": "ERP--bdbc1bad",
+      "source": "erp",
+      "relation": "uses",
+      "target": "短信验证码筛选真实买家",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "店小秘旗下东南亚本土电商 ERP 服务商...采用颂量方案：短信验证码",
+      "category": "use_case"
+    },
+    {
+      "id": "4c97db41",
+      "source": "云通信",
+      "relation": "used_in",
+      "target": "智能身份认证与营销推广",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "为出海企业提供智能身份认证、营销推广、全场景信息通知等标准化云通讯解决方案。",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2802,
+    "output_tokens": 4038,
+    "total_tokens": 6840,
+    "model": "qwen3.7-plus",
+    "latency_ms": 69483
+  }
+}

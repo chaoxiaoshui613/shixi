@@ -1,0 +1,211 @@
+{
+  "edges": [
+    {
+      "id": "CT3001--527572bb",
+      "source": "ct3001",
+      "relation": "uses",
+      "target": "级联方案",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "CT3001为3台C202级联方案",
+      "category": "architecture"
+    },
+    {
+      "id": "CT3001--1a31f2ed",
+      "source": "ct3001",
+      "relation": "provides",
+      "target": "多通道控制",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "实现更高通道数的同步测量需求",
+      "category": "capability"
+    },
+    {
+      "id": "C202--d45d7652",
+      "source": "c202",
+      "relation": "supports",
+      "target": "级联方案",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "展现了C202平台在系统集成中的扩展能力",
+      "category": "architecture"
+    },
+    {
+      "id": "fb05bc04",
+      "source": "上位机软件",
+      "relation": "provides",
+      "target": "波形编辑",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "功能：波形编辑",
+      "category": "capability"
+    },
+    {
+      "id": "14b85ee0",
+      "source": "上位机软件",
+      "relation": "provides",
+      "target": "伺服参数自整定",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "功能：...伺服参数自整定",
+      "category": "capability"
+    },
+    {
+      "id": "dd9db278",
+      "source": "上位机软件",
+      "relation": "provides",
+      "target": "自动找零",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "功能：...自动找零",
+      "category": "capability"
+    },
+    {
+      "id": "72ca90cb",
+      "source": "上位机软件",
+      "relation": "provides",
+      "target": "多通道控制",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "功能：...多通道控制",
+      "category": "capability"
+    },
+    {
+      "id": "7e759504",
+      "source": "探头线圈电阻值",
+      "relation": "used_in",
+      "target": "温度补偿",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "利用探头线圈电阻值（R）与温度（T）的强相关性...进行动态补偿",
+      "category": "architecture"
+    },
+    {
+      "id": "2179ecbd",
+      "source": "运放",
+      "relation": "has_capability",
+      "target": "超低温漂",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "精选低温漂运放",
+      "category": "capability"
+    },
+    {
+      "id": "fca19309",
+      "source": "温补晶振",
+      "relation": "used_in",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "电路优化：精选低温漂运放、温补晶振",
+      "category": "architecture"
+    },
+    {
+      "id": "aa4ed008",
+      "source": "滤波",
+      "relation": "used_in",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "优化滤波与信号处理",
+      "category": "architecture"
+    },
+    {
+      "id": "fb16b8c3",
+      "source": "信号处理",
+      "relation": "used_in",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "优化滤波与信号处理",
+      "category": "architecture"
+    },
+    {
+      "id": "8bcfb72b",
+      "source": "精密绕线",
+      "relation": "used_in",
+      "target": "制造保障",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "制造保障：精密绕线",
+      "category": "architecture"
+    },
+    {
+      "id": "0099fd9e",
+      "source": "温度系数",
+      "relation": "has_capability",
+      "target": "≤±0.02%fs/℃",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "平均温度系数≤±0.02%FS/℃",
+      "category": "capability"
+    },
+    {
+      "id": "d7cbc55c",
+      "source": "柔性铰链台",
+      "relation": "part_of",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "architecture"
+    },
+    {
+      "id": "9aa1df96",
+      "source": "线性促动器",
+      "relation": "part_of",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "architecture"
+    },
+    {
+      "id": "0d13be26",
+      "source": "需求对接“四问法”",
+      "relation": "provides",
+      "target": "明确客户需求",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "需求对接“四问法”：为什么现在做？什么环境？怎么接入？什么叫成功？",
+      "category": "use_case"
+    },
+    {
+      "id": "7f8ebab1",
+      "source": "方案三件套",
+      "relation": "provides",
+      "target": "需求清单及方案路径",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "方案三件套：需求清单（结构化）、方案路径（A/B选项）、边界与风险说明",
+      "category": "use_case"
+    },
+    {
+      "id": "7c838cb7",
+      "source": "六步走推进",
+      "relation": "provides",
+      "target": "标准项目推进流程",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "六步走推进：需求会→内部评审→方案报价→验收写入计划→进度通报→复盘沉淀",
+      "category": "use_case"
+    },
+    {
+      "id": "9382836a",
+      "source": "交付透明化",
+      "relation": "provides",
+      "target": "风险预警与进度通报",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "交付透明化：开工对齐里程碑，提前风险预警，固定频率通报",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2003,
+    "output_tokens": 4848,
+    "total_tokens": 6851,
+    "model": "qwen3.7-max-preview",
+    "latency_ms": 50000
+  }
+}

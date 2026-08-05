@@ -1,0 +1,2061 @@
+{
+  "meta": {
+    "generated_at": "2026-08-04",
+    "client": "songliangtest",
+    "total_structural_gaps": 82,
+    "total_questions": 156,
+    "by_type": {
+      "low_connectivity": 41,
+      "missing_variant": 29,
+      "no_semantic_relations": 12
+    },
+    "by_severity": {
+      "low": 29,
+      "medium": 53
+    },
+    "high_priority": 0
+  },
+  "structural_gaps": [
+    {
+      "id": "lowconn_双向消息",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "双向消息",
+      "entity_name": "双向消息",
+      "entity_type": "concept",
+      "description": "'双向消息' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "nosem_双向消息",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "双向消息",
+      "entity_name": "双向消息",
+      "entity_type": "concept",
+      "description": "'双向消息' has 2 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "2 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_sip标准中继",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "sip标准中继",
+      "entity_name": "SIP标准中继",
+      "entity_type": "concept",
+      "description": "'SIP标准中继' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "nosem_sip标准中继",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "sip标准中继",
+      "entity_name": "SIP标准中继",
+      "entity_type": "concept",
+      "description": "'SIP标准中继' has 2 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "2 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_sdk",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "sdk",
+      "entity_name": "SDK",
+      "entity_type": "acronym",
+      "description": "'SDK' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "lowconn_验证码回填率",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "验证码回填率",
+      "entity_name": "验证码回填率",
+      "entity_type": "jargon",
+      "description": "'验证码回填率' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "nosem_验证码回填率",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "验证码回填率",
+      "entity_name": "验证码回填率",
+      "entity_type": "jargon",
+      "description": "'验证码回填率' has 2 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "2 edges, all definition/variant type"
+    },
+    {
+      "id": "nosem_otp",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "otp",
+      "entity_name": "OTP",
+      "entity_type": "acronym",
+      "description": "'OTP' has 3 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "3 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_mcc",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "mcc",
+      "entity_name": "MCC",
+      "entity_type": "acronym",
+      "description": "'MCC' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "nosem_mcc",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "mcc",
+      "entity_name": "MCC",
+      "entity_type": "acronym",
+      "description": "'MCC' has 1 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "1 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_mnc",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "mnc",
+      "entity_name": "MNC",
+      "entity_type": "acronym",
+      "description": "'MNC' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "nosem_mnc",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "mnc",
+      "entity_name": "MNC",
+      "entity_type": "acronym",
+      "description": "'MNC' has 1 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "1 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_rcs",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "rcs",
+      "entity_name": "RCS",
+      "entity_type": "acronym",
+      "description": "'RCS' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "nosem_rcs",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "rcs",
+      "entity_name": "RCS",
+      "entity_type": "acronym",
+      "description": "'RCS' has 1 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "1 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_断网重连",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "断网重连",
+      "entity_name": "断网重连",
+      "entity_type": "jargon",
+      "description": "'断网重连' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "lowconn_外呼",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "外呼",
+      "entity_name": "外呼",
+      "entity_type": "jargon",
+      "description": "'外呼' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "lowconn_主叫/被叫",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "主叫/被叫",
+      "entity_name": "主叫/被叫",
+      "entity_type": "jargon",
+      "description": "'主叫/被叫' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "nosem_主叫/被叫",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "主叫/被叫",
+      "entity_name": "主叫/被叫",
+      "entity_type": "jargon",
+      "description": "'主叫/被叫' has 1 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "1 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_号码自带线路",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "号码自带线路",
+      "entity_name": "号码自带线路",
+      "entity_type": "jargon",
+      "description": "'号码自带线路' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "lowconn_智能外呼",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "智能外呼",
+      "entity_name": "智能外呼",
+      "entity_type": "concept",
+      "description": "'智能外呼' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "nosem_智能外呼",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "智能外呼",
+      "entity_name": "智能外呼",
+      "entity_type": "concept",
+      "description": "'智能外呼' has 1 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "1 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_vasp证书",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "vasp证书",
+      "entity_name": "VASP证书",
+      "entity_type": "acronym",
+      "description": "'VASP证书' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "nosem_vasp证书",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "vasp证书",
+      "entity_name": "VASP证书",
+      "entity_type": "acronym",
+      "description": "'VASP证书' has 2 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "2 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_pse证书",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "pse证书",
+      "entity_name": "PSE证书",
+      "entity_type": "acronym",
+      "description": "'PSE证书' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "nosem_pse证书",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "pse证书",
+      "entity_name": "PSE证书",
+      "entity_type": "acronym",
+      "description": "'PSE证书' has 2 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "2 edges, all definition/variant type"
+    },
+    {
+      "id": "nosem_出海",
+      "type": "no_semantic_relations",
+      "severity": "medium",
+      "entity_id": "出海",
+      "entity_name": "出海",
+      "entity_type": "jargon",
+      "description": "'出海' has 3 edge(s) but only definition/variant — no semantic relations (e.g., provides, depends_on).",
+      "evidence": "3 edges, all definition/variant type"
+    },
+    {
+      "id": "lowconn_全渠道通信能力整合",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "全渠道通信能力整合",
+      "entity_name": "全渠道通信能力整合",
+      "entity_type": "term",
+      "description": "'全渠道通信能力整合' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "novar_全渠道通信能力整合",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "全渠道通信能力整合",
+      "entity_name": "全渠道通信能力整合",
+      "entity_type": "term",
+      "description": "'全渠道通信能力整合' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_东南亚、中东、拉美、非洲等",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "东南亚、中东、拉美、非洲等",
+      "entity_name": "东南亚、中东、拉美、非洲等",
+      "entity_type": "term",
+      "description": "'东南亚、中东、拉美、非洲等' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "novar_东南亚、中东、拉美、非洲等",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "东南亚、中东、拉美、非洲等",
+      "entity_name": "东南亚、中东、拉美、非洲等",
+      "entity_type": "term",
+      "description": "'东南亚、中东、拉美、非洲等' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_保障高到达率",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "保障高到达率",
+      "entity_name": "保障高到达率",
+      "entity_type": "term",
+      "description": "'保障高到达率' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_保障高到达率",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "保障高到达率",
+      "entity_name": "保障高到达率",
+      "entity_type": "term",
+      "description": "'保障高到达率' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_保障消息发送成功率",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "保障消息发送成功率",
+      "entity_name": "保障消息发送成功率",
+      "entity_type": "term",
+      "description": "'保障消息发送成功率' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_保障消息发送成功率",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "保障消息发送成功率",
+      "entity_name": "保障消息发送成功率",
+      "entity_type": "term",
+      "description": "'保障消息发送成功率' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_恶意请求与虚假号码刷量",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "恶意请求与虚假号码刷量",
+      "entity_name": "恶意请求与虚假号码刷量",
+      "entity_type": "term",
+      "description": "'恶意请求与虚假号码刷量' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_恶意请求与虚假号码刷量",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "恶意请求与虚假号码刷量",
+      "entity_name": "恶意请求与虚假号码刷量",
+      "entity_type": "term",
+      "description": "'恶意请求与虚假号码刷量' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_恶意利用接口高频刷取资源",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "恶意利用接口高频刷取资源",
+      "entity_name": "恶意利用接口高频刷取资源",
+      "entity_type": "term",
+      "description": "'恶意利用接口高频刷取资源' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_恶意利用接口高频刷取资源",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "恶意利用接口高频刷取资源",
+      "entity_name": "恶意利用接口高频刷取资源",
+      "entity_type": "term",
+      "description": "'恶意利用接口高频刷取资源' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "novar_防止单点故障和数据泄露",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "防止单点故障和数据泄露",
+      "entity_name": "防止单点故障和数据泄露",
+      "entity_type": "term",
+      "description": "'防止单点故障和数据泄露' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_开发者快速接入服务",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "开发者快速接入服务",
+      "entity_name": "开发者快速接入服务",
+      "entity_type": "term",
+      "description": "'开发者快速接入服务' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "novar_开发者快速接入服务",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "开发者快速接入服务",
+      "entity_name": "开发者快速接入服务",
+      "entity_type": "term",
+      "description": "'开发者快速接入服务' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_api接口访问保护",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "api接口访问保护",
+      "entity_name": "api接口访问保护",
+      "entity_type": "term",
+      "description": "'api接口访问保护' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_api接口访问保护",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "api接口访问保护",
+      "entity_name": "api接口访问保护",
+      "entity_type": "term",
+      "description": "'api接口访问保护' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_异常高并发或恶意调用",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "异常高并发或恶意调用",
+      "entity_name": "异常高并发或恶意调用",
+      "entity_type": "term",
+      "description": "'异常高并发或恶意调用' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_异常高并发或恶意调用",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "异常高并发或恶意调用",
+      "entity_name": "异常高并发或恶意调用",
+      "entity_type": "term",
+      "description": "'异常高并发或恶意调用' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_保障99.99%系统可用性",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "保障99.99%系统可用性",
+      "entity_name": "保障99.99%系统可用性",
+      "entity_type": "term",
+      "description": "'保障99.99%系统可用性' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_保障99.99%系统可用性",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "保障99.99%系统可用性",
+      "entity_name": "保障99.99%系统可用性",
+      "entity_type": "term",
+      "description": "'保障99.99%系统可用性' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_强化海外用户品牌认知",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "强化海外用户品牌认知",
+      "entity_name": "强化海外用户品牌认知",
+      "entity_type": "term",
+      "description": "'强化海外用户品牌认知' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_强化海外用户品牌认知",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "强化海外用户品牌认知",
+      "entity_name": "强化海外用户品牌认知",
+      "entity_type": "term",
+      "description": "'强化海外用户品牌认知' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_东南亚智能硬件出海场景",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "东南亚智能硬件出海场景",
+      "entity_name": "东南亚智能硬件出海场景",
+      "entity_type": "term",
+      "description": "'东南亚智能硬件出海场景' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_东南亚智能硬件出海场景",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "东南亚智能硬件出海场景",
+      "entity_name": "东南亚智能硬件出海场景",
+      "entity_type": "term",
+      "description": "'东南亚智能硬件出海场景' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_跨境电商订单售后沟通",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "跨境电商订单售后沟通",
+      "entity_name": "跨境电商订单售后沟通",
+      "entity_type": "term",
+      "description": "'跨境电商订单售后沟通' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_跨境电商订单售后沟通",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "跨境电商订单售后沟通",
+      "entity_name": "跨境电商订单售后沟通",
+      "entity_type": "term",
+      "description": "'跨境电商订单售后沟通' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_短信验证码筛选真实买家",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "短信验证码筛选真实买家",
+      "entity_name": "短信验证码筛选真实买家",
+      "entity_type": "term",
+      "description": "'短信验证码筛选真实买家' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_短信验证码筛选真实买家",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "短信验证码筛选真实买家",
+      "entity_name": "短信验证码筛选真实买家",
+      "entity_type": "term",
+      "description": "'短信验证码筛选真实买家' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_智能身份认证与营销推广",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "智能身份认证与营销推广",
+      "entity_name": "智能身份认证与营销推广",
+      "entity_type": "term",
+      "description": "'智能身份认证与营销推广' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_智能身份认证与营销推广",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "智能身份认证与营销推广",
+      "entity_name": "智能身份认证与营销推广",
+      "entity_type": "term",
+      "description": "'智能身份认证与营销推广' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_接口恶意盗刷",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "接口恶意盗刷",
+      "entity_name": "接口恶意盗刷",
+      "entity_type": "term",
+      "description": "'接口恶意盗刷' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "novar_接口恶意盗刷",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "接口恶意盗刷",
+      "entity_name": "接口恶意盗刷",
+      "entity_type": "term",
+      "description": "'接口恶意盗刷' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_短信语音智能切换",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "短信语音智能切换",
+      "entity_name": "短信语音智能切换",
+      "entity_type": "term",
+      "description": "'短信语音智能切换' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_短信语音智能切换",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "短信语音智能切换",
+      "entity_name": "短信语音智能切换",
+      "entity_type": "term",
+      "description": "'短信语音智能切换' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_提升品牌影响力",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "提升品牌影响力",
+      "entity_name": "提升品牌影响力",
+      "entity_type": "term",
+      "description": "'提升品牌影响力' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_提升品牌影响力",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "提升品牌影响力",
+      "entity_name": "提升品牌影响力",
+      "entity_type": "term",
+      "description": "'提升品牌影响力' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_新品推广",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "新品推广",
+      "entity_name": "新品推广",
+      "entity_type": "term",
+      "description": "'新品推广' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_新品推广",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "新品推广",
+      "entity_name": "新品推广",
+      "entity_type": "term",
+      "description": "'新品推广' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_提升用户数据真实性",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "提升用户数据真实性",
+      "entity_name": "提升用户数据真实性",
+      "entity_type": "term",
+      "description": "'提升用户数据真实性' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_提升用户数据真实性",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "提升用户数据真实性",
+      "entity_name": "提升用户数据真实性",
+      "entity_type": "term",
+      "description": "'提升用户数据真实性' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_东南亚回填率超80%",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "东南亚回填率超80%",
+      "entity_name": "东南亚回填率超80%",
+      "entity_type": "term",
+      "description": "'东南亚回填率超80%' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_东南亚回填率超80%",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "东南亚回填率超80%",
+      "entity_name": "东南亚回填率超80%",
+      "entity_type": "term",
+      "description": "'东南亚回填率超80%' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_提升验证信息回填率",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "提升验证信息回填率",
+      "entity_name": "提升验证信息回填率",
+      "entity_type": "term",
+      "description": "'提升验证信息回填率' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_提升验证信息回填率",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "提升验证信息回填率",
+      "entity_name": "提升验证信息回填率",
+      "entity_type": "term",
+      "description": "'提升验证信息回填率' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_催收与营销",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "催收与营销",
+      "entity_name": "催收与营销",
+      "entity_type": "term",
+      "description": "'催收与营销' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_催收与营销",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "催收与营销",
+      "entity_name": "催收与营销",
+      "entity_type": "term",
+      "description": "'催收与营销' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_人工外呼成本",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "人工外呼成本",
+      "entity_name": "人工外呼成本",
+      "entity_type": "term",
+      "description": "'人工外呼成本' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "novar_人工外呼成本",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "人工外呼成本",
+      "entity_name": "人工外呼成本",
+      "entity_type": "term",
+      "description": "'人工外呼成本' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_偏远地区通信触达",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "偏远地区通信触达",
+      "entity_name": "偏远地区通信触达",
+      "entity_type": "term",
+      "description": "'偏远地区通信触达' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_偏远地区通信触达",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "偏远地区通信触达",
+      "entity_name": "偏远地区通信触达",
+      "entity_type": "term",
+      "description": "'偏远地区通信触达' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "novar_国际短信语音服务",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "国际短信语音服务",
+      "entity_name": "国际短信语音服务",
+      "entity_type": "term",
+      "description": "'国际短信语音服务' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_单点故障和数据泄露",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "单点故障和数据泄露",
+      "entity_name": "单点故障和数据泄露",
+      "entity_type": "term",
+      "description": "'单点故障和数据泄露' has only 1 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "1 incident edges"
+    },
+    {
+      "id": "novar_单点故障和数据泄露",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "单点故障和数据泄露",
+      "entity_name": "单点故障和数据泄露",
+      "entity_type": "term",
+      "description": "'单点故障和数据泄露' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    },
+    {
+      "id": "lowconn_重点国家直连资源",
+      "type": "low_connectivity",
+      "severity": "medium",
+      "entity_id": "重点国家直连资源",
+      "entity_name": "重点国家直连资源",
+      "entity_type": "term",
+      "description": "'重点国家直连资源' has only 2 edge(s). Low connectivity suggests incomplete knowledge.",
+      "evidence": "2 incident edges"
+    },
+    {
+      "id": "novar_重点国家直连资源",
+      "type": "missing_variant",
+      "severity": "low",
+      "entity_id": "重点国家直连资源",
+      "entity_name": "重点国家直连资源",
+      "entity_type": "term",
+      "description": "'重点国家直连资源' has no variant or alias recorded.",
+      "evidence": "No has_variant edge"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_lowconn_双向消息",
+      "gap_id": "lowconn_双向消息",
+      "question": "关于'双向消息'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '双向消息' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_nosem_双向消息",
+      "gap_id": "nosem_双向消息",
+      "question": "'双向消息'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity '双向消息' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_sip标准中继",
+      "gap_id": "lowconn_sip标准中继",
+      "question": "关于'SIP标准中继'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity 'SIP标准中继' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_nosem_sip标准中继",
+      "gap_id": "nosem_sip标准中继",
+      "question": "'SIP标准中继'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity 'SIP标准中继' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_sdk",
+      "gap_id": "lowconn_sdk",
+      "question": "关于'SDK'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity 'SDK' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_lowconn_验证码回填率",
+      "gap_id": "lowconn_验证码回填率",
+      "question": "关于'验证码回填率'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '验证码回填率' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_nosem_验证码回填率",
+      "gap_id": "nosem_验证码回填率",
+      "question": "'验证码回填率'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity '验证码回填率' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_nosem_otp",
+      "gap_id": "nosem_otp",
+      "question": "'OTP'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity 'OTP' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_mcc",
+      "gap_id": "lowconn_mcc",
+      "question": "关于'MCC'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity 'MCC' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_nosem_mcc",
+      "gap_id": "nosem_mcc",
+      "question": "'MCC'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity 'MCC' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_mnc",
+      "gap_id": "lowconn_mnc",
+      "question": "关于'MNC'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity 'MNC' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_nosem_mnc",
+      "gap_id": "nosem_mnc",
+      "question": "'MNC'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity 'MNC' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_rcs",
+      "gap_id": "lowconn_rcs",
+      "question": "关于'RCS'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity 'RCS' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_nosem_rcs",
+      "gap_id": "nosem_rcs",
+      "question": "'RCS'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity 'RCS' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_断网重连",
+      "gap_id": "lowconn_断网重连",
+      "question": "关于'断网重连'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '断网重连' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_lowconn_外呼",
+      "gap_id": "lowconn_外呼",
+      "question": "关于'外呼'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '外呼' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_lowconn_主叫/被叫",
+      "gap_id": "lowconn_主叫/被叫",
+      "question": "关于'主叫/被叫'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '主叫/被叫' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_nosem_主叫/被叫",
+      "gap_id": "nosem_主叫/被叫",
+      "question": "'主叫/被叫'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity '主叫/被叫' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_号码自带线路",
+      "gap_id": "lowconn_号码自带线路",
+      "question": "关于'号码自带线路'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '号码自带线路' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_lowconn_智能外呼",
+      "gap_id": "lowconn_智能外呼",
+      "question": "关于'智能外呼'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '智能外呼' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_nosem_智能外呼",
+      "gap_id": "nosem_智能外呼",
+      "question": "'智能外呼'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity '智能外呼' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_vasp证书",
+      "gap_id": "lowconn_vasp证书",
+      "question": "关于'VASP证书'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity 'VASP证书' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_nosem_vasp证书",
+      "gap_id": "nosem_vasp证书",
+      "question": "'VASP证书'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity 'VASP证书' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_pse证书",
+      "gap_id": "lowconn_pse证书",
+      "question": "关于'PSE证书'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity 'PSE证书' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_nosem_pse证书",
+      "gap_id": "nosem_pse证书",
+      "question": "'PSE证书'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity 'PSE证书' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_nosem_出海",
+      "gap_id": "nosem_出海",
+      "question": "'出海'与哪些其他概念或产品有关联？它提供什么能力？依赖什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "Entity '出海' only has definition/variant edges, no semantic relations."
+    },
+    {
+      "id": "q_lowconn_全渠道通信能力整合",
+      "gap_id": "lowconn_全渠道通信能力整合",
+      "question": "关于'全渠道通信能力整合'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '全渠道通信能力整合' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_novar_全渠道通信能力整合",
+      "gap_id": "novar_全渠道通信能力整合",
+      "question": "'全渠道通信能力整合'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_东南亚、中东、拉美、非洲等",
+      "gap_id": "lowconn_东南亚、中东、拉美、非洲等",
+      "question": "关于'东南亚、中东、拉美、非洲等'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '东南亚、中东、拉美、非洲等' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_novar_东南亚、中东、拉美、非洲等",
+      "gap_id": "novar_东南亚、中东、拉美、非洲等",
+      "question": "'东南亚、中东、拉美、非洲等'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_保障高到达率",
+      "gap_id": "lowconn_保障高到达率",
+      "question": "关于'保障高到达率'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '保障高到达率' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_保障高到达率",
+      "gap_id": "novar_保障高到达率",
+      "question": "'保障高到达率'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_保障消息发送成功率",
+      "gap_id": "lowconn_保障消息发送成功率",
+      "question": "关于'保障消息发送成功率'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '保障消息发送成功率' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_保障消息发送成功率",
+      "gap_id": "novar_保障消息发送成功率",
+      "question": "'保障消息发送成功率'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_恶意请求与虚假号码刷量",
+      "gap_id": "lowconn_恶意请求与虚假号码刷量",
+      "question": "关于'恶意请求与虚假号码刷量'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '恶意请求与虚假号码刷量' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_恶意请求与虚假号码刷量",
+      "gap_id": "novar_恶意请求与虚假号码刷量",
+      "question": "'恶意请求与虚假号码刷量'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_恶意利用接口高频刷取资源",
+      "gap_id": "lowconn_恶意利用接口高频刷取资源",
+      "question": "关于'恶意利用接口高频刷取资源'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '恶意利用接口高频刷取资源' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_恶意利用接口高频刷取资源",
+      "gap_id": "novar_恶意利用接口高频刷取资源",
+      "question": "'恶意利用接口高频刷取资源'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_novar_防止单点故障和数据泄露",
+      "gap_id": "novar_防止单点故障和数据泄露",
+      "question": "'防止单点故障和数据泄露'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_开发者快速接入服务",
+      "gap_id": "lowconn_开发者快速接入服务",
+      "question": "关于'开发者快速接入服务'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '开发者快速接入服务' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_novar_开发者快速接入服务",
+      "gap_id": "novar_开发者快速接入服务",
+      "question": "'开发者快速接入服务'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_api接口访问保护",
+      "gap_id": "lowconn_api接口访问保护",
+      "question": "关于'api接口访问保护'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity 'api接口访问保护' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_api接口访问保护",
+      "gap_id": "novar_api接口访问保护",
+      "question": "'api接口访问保护'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_异常高并发或恶意调用",
+      "gap_id": "lowconn_异常高并发或恶意调用",
+      "question": "关于'异常高并发或恶意调用'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '异常高并发或恶意调用' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_异常高并发或恶意调用",
+      "gap_id": "novar_异常高并发或恶意调用",
+      "question": "'异常高并发或恶意调用'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_保障99.99%系统可用性",
+      "gap_id": "lowconn_保障99.99%系统可用性",
+      "question": "关于'保障99.99%系统可用性'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '保障99.99%系统可用性' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_保障99.99%系统可用性",
+      "gap_id": "novar_保障99.99%系统可用性",
+      "question": "'保障99.99%系统可用性'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_强化海外用户品牌认知",
+      "gap_id": "lowconn_强化海外用户品牌认知",
+      "question": "关于'强化海外用户品牌认知'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '强化海外用户品牌认知' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_强化海外用户品牌认知",
+      "gap_id": "novar_强化海外用户品牌认知",
+      "question": "'强化海外用户品牌认知'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_东南亚智能硬件出海场景",
+      "gap_id": "lowconn_东南亚智能硬件出海场景",
+      "question": "关于'东南亚智能硬件出海场景'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '东南亚智能硬件出海场景' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_东南亚智能硬件出海场景",
+      "gap_id": "novar_东南亚智能硬件出海场景",
+      "question": "'东南亚智能硬件出海场景'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_跨境电商订单售后沟通",
+      "gap_id": "lowconn_跨境电商订单售后沟通",
+      "question": "关于'跨境电商订单售后沟通'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '跨境电商订单售后沟通' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_跨境电商订单售后沟通",
+      "gap_id": "novar_跨境电商订单售后沟通",
+      "question": "'跨境电商订单售后沟通'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_短信验证码筛选真实买家",
+      "gap_id": "lowconn_短信验证码筛选真实买家",
+      "question": "关于'短信验证码筛选真实买家'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '短信验证码筛选真实买家' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_短信验证码筛选真实买家",
+      "gap_id": "novar_短信验证码筛选真实买家",
+      "question": "'短信验证码筛选真实买家'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_智能身份认证与营销推广",
+      "gap_id": "lowconn_智能身份认证与营销推广",
+      "question": "关于'智能身份认证与营销推广'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '智能身份认证与营销推广' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_智能身份认证与营销推广",
+      "gap_id": "novar_智能身份认证与营销推广",
+      "question": "'智能身份认证与营销推广'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_接口恶意盗刷",
+      "gap_id": "lowconn_接口恶意盗刷",
+      "question": "关于'接口恶意盗刷'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '接口恶意盗刷' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_novar_接口恶意盗刷",
+      "gap_id": "novar_接口恶意盗刷",
+      "question": "'接口恶意盗刷'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_短信语音智能切换",
+      "gap_id": "lowconn_短信语音智能切换",
+      "question": "关于'短信语音智能切换'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '短信语音智能切换' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_短信语音智能切换",
+      "gap_id": "novar_短信语音智能切换",
+      "question": "'短信语音智能切换'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_提升品牌影响力",
+      "gap_id": "lowconn_提升品牌影响力",
+      "question": "关于'提升品牌影响力'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '提升品牌影响力' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_提升品牌影响力",
+      "gap_id": "novar_提升品牌影响力",
+      "question": "'提升品牌影响力'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_新品推广",
+      "gap_id": "lowconn_新品推广",
+      "question": "关于'新品推广'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '新品推广' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_新品推广",
+      "gap_id": "novar_新品推广",
+      "question": "'新品推广'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_提升用户数据真实性",
+      "gap_id": "lowconn_提升用户数据真实性",
+      "question": "关于'提升用户数据真实性'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '提升用户数据真实性' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_提升用户数据真实性",
+      "gap_id": "novar_提升用户数据真实性",
+      "question": "'提升用户数据真实性'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_东南亚回填率超80%",
+      "gap_id": "lowconn_东南亚回填率超80%",
+      "question": "关于'东南亚回填率超80%'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '东南亚回填率超80%' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_东南亚回填率超80%",
+      "gap_id": "novar_东南亚回填率超80%",
+      "question": "'东南亚回填率超80%'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_提升验证信息回填率",
+      "gap_id": "lowconn_提升验证信息回填率",
+      "question": "关于'提升验证信息回填率'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '提升验证信息回填率' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_提升验证信息回填率",
+      "gap_id": "novar_提升验证信息回填率",
+      "question": "'提升验证信息回填率'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_催收与营销",
+      "gap_id": "lowconn_催收与营销",
+      "question": "关于'催收与营销'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '催收与营销' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_催收与营销",
+      "gap_id": "novar_催收与营销",
+      "question": "'催收与营销'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_人工外呼成本",
+      "gap_id": "lowconn_人工外呼成本",
+      "question": "关于'人工外呼成本'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '人工外呼成本' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_novar_人工外呼成本",
+      "gap_id": "novar_人工外呼成本",
+      "question": "'人工外呼成本'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_偏远地区通信触达",
+      "gap_id": "lowconn_偏远地区通信触达",
+      "question": "关于'偏远地区通信触达'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '偏远地区通信触达' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_偏远地区通信触达",
+      "gap_id": "novar_偏远地区通信触达",
+      "question": "'偏远地区通信触达'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_novar_国际短信语音服务",
+      "gap_id": "novar_国际短信语音服务",
+      "question": "'国际短信语音服务'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_单点故障和数据泄露",
+      "gap_id": "lowconn_单点故障和数据泄露",
+      "question": "关于'单点故障和数据泄露'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '单点故障和数据泄露' has low connectivity (1 incident edges)."
+    },
+    {
+      "id": "q_novar_单点故障和数据泄露",
+      "gap_id": "novar_单点故障和数据泄露",
+      "question": "'单点故障和数据泄露'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "q_lowconn_重点国家直连资源",
+      "gap_id": "lowconn_重点国家直连资源",
+      "question": "关于'重点国家直连资源'还有哪些重要信息没有覆盖？它的功能、用途或相关概念是什么？",
+      "category": "general",
+      "priority": "medium",
+      "context": "Entity '重点国家直连资源' has low connectivity (2 incident edges)."
+    },
+    {
+      "id": "q_novar_重点国家直连资源",
+      "gap_id": "novar_重点国家直连资源",
+      "question": "'重点国家直连资源'是否有其他名称、简称或别名？",
+      "category": "definition",
+      "priority": "low"
+    },
+    {
+      "id": "semantic_cluster_000_aws_0",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "How is the global infrastructure structured in terms of Regions and Availability Zones, and what are the core foundational services (e.g., EC2, S3) that leverage this architecture for high availability and disaster recovery?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AWS' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_aws_1",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What specific industry compliance certifications (e.g., HIPAA, PCI-DSS, FedRAMP) does AWS support, and how is the shared responsibility model defined for security between AWS and the customer?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AWS' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_aws_2",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What are the primary pricing models (e.g., On-Demand, Reserved Instances, Spot) and which specific enterprise workloads or industry use cases drive the highest adoption of AWS?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AWS' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_whatsapp_select_3",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What are the exact quantitative thresholds (e.g., monthly message volume, API usage metrics) and qualitative SLAs required to achieve and maintain the WhatsApp Select partner tier?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WhatsApp Select' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_whatsapp_select_4",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What specific technical and commercial benefits (e.g., higher messaging rate limits, priority support, access to beta features) does the Select tier provide compared to standard Business Solution Provider (BSP) tiers?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WhatsApp Select' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_whatsapp_select_5",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What specific technical integration requirements or API access privileges (e.g., Cloud API vs. On-Premises API, webhook configurations, encryption standards) are mandated for or granted to WhatsApp Select partners?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WhatsApp Select' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_001______0",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "国际短信在不同国家（如东南亚、中东）的Sender-ID注册具体需要哪些资质文件，以及短信服务的计费模式（如按条/按段计费，失败是否不计费）是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国际短信' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_ai___1",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "AI语音服务具体支持哪些小语种的TTS（文本转语音）和ASR（语音识别），以及国际语音外呼和语音群呼的系统最大并发呼叫量（CPS）和接通率SLA是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI语音' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______2",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "双向消息具体支持哪些主流的OTT渠道（如WhatsApp, Viber, Line），并且企业如何通过Webhook机制接收和处理用户的上行回复消息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双向消息' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______3",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "云呼叫中心系统最大支持多少并发坐席，提供哪些标准API或SDK用于与企业现有的CRM或工单系统进行深度集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云呼叫中心' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______4",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "智能路由和通道自动切换的触发阈值（如失败率或延迟达到多少时切换）是多少，且通道切换的延迟是否能控制在毫秒级以保证验证码的实时性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能路由' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________5",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "反欺诈保护机制具体基于哪些维度（如设备指纹、IP画像、行为序列）进行风控，以及请求频率控制的默认QPS限制和自定义限流策略是如何配置的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反欺诈保护机制' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________6",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "分布式加密存储具体采用哪种加密算法（如AES-256）和密钥管理机制，多区域多节点部署架构的RPO（恢复点目标）和RTO（恢复时间目标）指标是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分布式加密存储' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_http_basic_authentication_7",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "除了HTTP Basic Authentication外，API接口是否支持更安全的认证方式（如OAuth 2.0、API Key或HMAC签名）以满足金融级安全合规要求？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTP Basic Authentication' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______8",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "针对金融科技客户，云通信服务是否通过了PCI-DSS、GDPR或SOC2等特定行业合规认证，以保障交易和身份验证数据的安全？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '金融科技' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_sender-id_9",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "不同国家（如印度TRAI规定、中东国家）对Sender-ID的字符长度、是否允许纯字母以及预注册审批流程有哪些具体的差异化限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Sender-ID' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_sip_____10",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "SIP标准中继支持哪些音频编解码格式（如G.711, G.729, Opus），以及是否支持SRTP加密以保障语音通话的传输安全？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SIP标准中继' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_vasp____11",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "获取VASP和PSE等区域性合规证书的平均审批周期、所需核心材料以及年度维护成本是多少？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VASP 证书' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_002______0",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "风控预警系统具体监控哪些核心指标（如请求频率、IP异常），并在触发阈值时采取哪些自动化处置动作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风控预警' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________1",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "全链路数据加密具体采用了哪些加密算法和密钥管理方案，以满足哪些国际或国内的数据安全合规标准？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路数据加密' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________2",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "分布式节点架构在全球部署了哪些核心区域节点，其容灾切换的RTO和RPO指标分别是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分布式节点架构' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____3",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "在主要目标市场（如东南亚、欧美），行业平均的短信送达率标准是多少，平台通过哪些技术手段保障送达率高于行业平均水平？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '送达率' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____4",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "影响验证码回填率的核心因素有哪些，平台如何通过UI/UX优化或通道选择来提升最终的验证回填率？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回填率' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______5",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "如何监控和评估第三方通道的质量，在什么具体指标下系统会自动将流量从第三方通道切换回运营商直连通道？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '第三方通道' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______6",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "平台作为云安全联盟成员，具体获得了哪些CSA相关的安全认证（如STAR认证），并参与了哪些核心安全标准的制定？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云安全联盟' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______7",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "双向短信的上行回复消息处理延迟是多少，支持哪些典型的业务交互场景（如退订回复、指令确认）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双向短信' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______8",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "国际语音服务支持哪些语种的TTS播报或真人客服，其并发呼叫能力和具体的计费模式是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国际语音' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002________9",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "智能路由调度算法具体综合了哪些维度（如延迟、成本、历史成功率）进行权重计算，路由策略的调整频率是怎样的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能路由调度' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______10",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "加密存储是采用字段级、表级还是磁盘级加密，对于敏感信息（如手机号）在日志和备份中是否有具体的脱敏规则？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加密存储' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______11",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "智能外呼系统中的ASR语音识别准确率和NLP意图识别能力达到什么水平，单节点支持的最大并发外呼量是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能外呼' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____12",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "云通讯平台提供哪些编程语言的SDK，其核心API的SLA服务等级协议（如可用性、响应时间）承诺是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云通讯' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______13",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "跨境电商在使用云通讯时面临的最核心的多语言和多时区通信痛点是什么，平台如何帮助其满足目标市场的通信合规要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨境电商' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________14",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "运营商直连通道目前覆盖了全球多少个国家和地区的多少家主流运营商，主要采用哪些接入协议（如SMPP、SIP）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运营商直连通道' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______15",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "通讯资源池是否支持弹性扩容，平台如何管理和分配不同国家的号码资源（如长号、短号、106号码）以优化到达率？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '通讯资源' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________16",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "智能验证解决方案具体支持哪些验证方式的无缝降级组合，其防刷机制（如设备指纹、行为分析）如何降低恶意请求率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能验证解决方案' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_003_cpaas_0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What specific third-party messaging channels (e.g., WhatsApp, Viber, LINE) does the CPaaS platform support, and what are the guaranteed high-availability SLA metrics?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CPaaS' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_api_1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What authentication methods (e.g., OAuth 2.0, API keys) and rate-limiting policies are enforced for the CPaaS APIs?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'API' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sdk_2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Which specific programming languages and platforms (e.g., iOS, Android, Web, Node.js, Python, Java) are officially supported by the provided SDKs?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SDK' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_erp_3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "How do cross-border e-commerce ERP systems typically integrate with the CPaaS platform (e.g., via REST API, middleware, or native plugins) to automate order status notifications?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ERP' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_otp_4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Does the OTP service support intelligent multi-channel routing (e.g., automatic fallback from SMS to voice) and what specific anti-flooding security mechanisms are in place?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OTP' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_mcc_5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "How is MCC data specifically utilized within the CPaaS platform for phone number format validation, intelligent routing, or HLR (Home Location Register) lookups?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MCC' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_mnc_6",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "How is MNC data combined with MCC to optimize carrier-specific routing and improve SMS delivery rates within the CPaaS platform?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MNC' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sms_7",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the specific technical rules for long SMS splitting and billing, template/signature approval processes, and handling of mobile-originated (MO) messages?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SMS' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_rcs_8",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Does the RCS service support automatic fallback to traditional SMS upon delivery failure, and what specific rich media interactive card types (e.g., carousels, quick replies) are supported?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RCS' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_did_9",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Which countries and number types (local, toll-free, mobile) are supported for DID provisioning, and what are the concurrency limits and pricing models?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DID' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sip___10",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Which audio codecs (e.g., G.711, G.729) are supported for SIP trunking, what is the maximum concurrent channel capacity, and are SRTP/TLS encryption protocols supported?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SIP中继' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_vasp___11",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What specific compliance restrictions or real-name registration requirements apply to sending SMS or voice messages via CPaaS in the Philippines after obtaining a VASP certificate?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VASP证书' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_pse___12",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What specific data localization or content compliance restrictions apply to electronic communication services in Indonesia when operating under a PSE certificate?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PSE证书' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_iso27001_13",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Does the scope of the CPaaS platform's ISO27001 certification explicitly cover end-to-end encryption and privacy protection mechanisms for customer communication data?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO27001' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_gsma_14",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Does the CPaaS platform comply with specific GSMA industry standards, such as the RCS MaaP standard or the GSMA anti-fraud and anti-spam guidelines?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GSMA' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_004______0",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "出海企业在不同国家或地区（如东南亚、中东）开展业务时，具体需要满足哪些本地通信合规和数据隐私法规要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出海企业' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____1",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "在跨国短信或语音通信中，有哪些具体的技术或路由策略（如智能路由、号码清洗）可以显著提升不同国家运营商的到达率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '到达率' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____2",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "云通信平台通常采用哪些具体的技术策略（如频次控制、设备指纹、行为分析）来实现防盗刷，同时不影响正常用户的验证体验？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防盗刷' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004________3",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "除了优化短信文案和发送时机，还有哪些SDK或前端技术（如一键登录、自动读取短信）可以有效提升验证码回填率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '验证码回填率' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______4",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "部署运营商专线相比普通共享通道，在延迟、并发处理能力和SLA保障方面具体有哪些量化指标的提升？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运营商专线' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______5",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "在实时语音或IM通信中，断网重连机制是如何保证消息不丢失且通话状态无缝恢复的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '断网重连' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____6",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "在设计智能外呼系统时，如何配置并发策略和防骚扰机制以符合目标市场的电信监管要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '外呼' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______7",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "在跨国外呼场景中，主叫号码外显需要满足哪些本地运营商的合规认证要求，以避免被标记为骚扰电话？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '主叫/被叫' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004________8",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "使用“号码自带线路”的DID号码时，在并发容量、支持的号码类型以及跨国漫游方面有哪些具体的限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '号码自带线路' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______9",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "“开箱即用”的云通信PaaS产品通常提供哪些级别的定制化能力（如API/SDK扩展、UI组件定制），以满足企业特定的业务逻辑需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '开箱即用' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______10",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "在智能语音机器人转接人工坐席时，系统如何无缝传递通话上下文和用户意图，以减少用户的重复描述？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '转接人工' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____11",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "针对东南亚、中东、拉美等新兴市场，当地通信基础设施的差异对云通信产品的架构设计和网络部署提出了哪些特殊要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出海' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_005_api_0",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What specific programming languages, SDKs, and webhook callback mechanisms are supported for developers to integrate with the CPaaS platform?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'api' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_________1",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What specific encryption standards (e.g., AES-256, TLS 1.3) and global data privacy compliance frameworks (e.g., GDPR, CCPA) are implemented in the storage architecture?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分布式加密存储' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_______2",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "How many local carriers are directly connected in the target regions, and what specific types of local number resources (e.g., short codes, toll-free, 10DLC) are available?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运营商直连' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_cpaas_3",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What is the pricing model (e.g., pay-as-you-go, subscription tiers) and how are billing rates structured across different countries and communication channels?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cpaas' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____________4",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "Beyond the 99.99% availability guarantee, what are the specific SLA metrics for API response latency, message throughput (TPS), and disaster recovery RTO/RPO?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多区域多节点部署架构' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_sender-id_5",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What are the specific registration requirements, lead times, and regulatory compliance processes for deploying Sender-IDs in highly regulated markets like the Middle East and India?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sender-id' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______6",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "What specific Text-to-Speech (TTS) languages, voice personas, and concurrent call limits are supported for the outbound voice services?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '语音群呼' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______7",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "Does the SMS platform support advanced messaging features such as Rich Communication Services (RCS), MMS, or automated handling of long SMS concatenation and Unicode characters?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '营销短信' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_006__________0",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "What specific underlying technologies (e.g., satellite, low-frequency bands, mesh networks) are utilized by the communication resources to ensure reliable connectivity in remote areas, and what are the typical latency and bandwidth metrics?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '偏远地区通信触达' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________1",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "How does the intelligent verification solution dynamically route international SMS and voice traffic to optimize delivery rates and bypass local telecom regulations, and what are the guaranteed SLAs for delivery latency?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国际短信语音服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________2",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "What specific encryption algorithms and key management protocols are used in the distributed encrypted storage to prevent data leakage, and what is the replication factor and consensus mechanism used to eliminate single points of failure?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '单点故障和数据泄露' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________3",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "Which specific countries are classified as 'key countries' for direct operator connections, and what technical protocols (e.g., SS7, SIP, SMPP) are used to establish these direct links to ensure lower latency and higher throughput?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重点国家直连资源' in cluster 'cluster_006'"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "cluster": "cluster_004",
+  "entity_count": 7,
+  "questions": [
+    {
+      "id": "semantic_cluster_004______0",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "在电路优化过程中，除了温补晶振外，还需要哪些关键元器件配合，以及优化的核心性能指标（如功耗、相位噪声、频率稳定性）具体是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电路优化' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______1",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "制造保障体系中，精密绕线工艺的具体公差标准、自动化程度以及关键质量控制（QC）流程是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '制造保障' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004___0_02_fs___2",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "≤±0.02%fs/℃ 这一温度系数指标是在哪个具体的工作温度范围（如-40℃至+85℃）内测得的，且符合哪些行业测试标准？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '≤±0.02%fs/℃' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004________3",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "需求对接“四问法”具体包含哪四个核心问题，以及该方法如何确保非技术需求能准确转化为工程技术规格？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '明确客户需求' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004___________4",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "“方案三件套”具体包含哪三份标准化文档或工具，它们如何协同工作以输出最终的需求清单及方案路径？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '需求清单及方案路径' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004__________5",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "“六步走推进”的具体六个阶段名称是什么，每个阶段的关键评审节点（Gate Review）和必须交付物有哪些？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '标准项目推进流程' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004___________6",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "在交付透明化机制中，风险预警的具体触发阈值是什么，进度通报的标准频率及面向客户使用的协同平台是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险预警与进度通报' in cluster 'cluster_004'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 529,
+    "output_tokens": 2655,
+    "total_tokens": 3184,
+    "model": "qwen3.7-max-preview",
+    "latency_ms": 30312
+  }
+}

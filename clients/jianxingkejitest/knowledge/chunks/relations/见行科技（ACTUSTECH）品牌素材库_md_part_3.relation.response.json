@@ -1,0 +1,101 @@
+{
+  "edges": [
+    {
+      "id": "ct3001:is_a:级联方案",
+      "source": "ct3001",
+      "relation": "is_a",
+      "target": "级联方案",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "CT3001为3台C202级联方案，实现更高通道数的同步测量需求",
+      "category": "relation"
+    },
+    {
+      "id": "ct3001:depends_on:c202",
+      "source": "ct3001",
+      "relation": "depends_on",
+      "target": "c202",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "CT3001为3台C202级联方案，实现更高通道数的同步测量需求",
+      "category": "relation"
+    },
+    {
+      "id": "级联方案:enhances:同步测量",
+      "source": "级联方案",
+      "relation": "enhances",
+      "target": "同步测量",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "CT3001为3台C202级联方案，实现更高通道数的同步测量需求",
+      "category": "relation"
+    },
+    {
+      "id": "静态分辨率:depends_on:fso",
+      "source": "静态分辨率",
+      "relation": "depends_on",
+      "target": "fso",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "关键参数为单通道，静态分辨率0.01% FSO",
+      "category": "relation"
+    },
+    {
+      "id": "数字线性:depends_on:fso",
+      "source": "数字线性",
+      "relation": "depends_on",
+      "target": "fso",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "数字线性<±0.05% FSO",
+      "category": "relation"
+    },
+    {
+      "id": "分辨率:depends_on:fso",
+      "source": "分辨率",
+      "relation": "depends_on",
+      "target": "fso",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "分辨率0.00015% FSO(10Hz)",
+      "category": "relation"
+    },
+    {
+      "id": "温漂:depends_on:ppm",
+      "source": "温漂",
+      "relation": "depends_on",
+      "target": "ppm",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "温漂<200ppm/℃",
+      "category": "relation"
+    },
+    {
+      "id": "sdk:enhances:c101",
+      "source": "sdk",
+      "relation": "enhances",
+      "target": "c101",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "特点为低成本，支持数字/模拟输出，提供二次开发SDK。",
+      "category": "relation"
+    },
+    {
+      "id": "组网:enhances:间隙检测",
+      "source": "组网",
+      "relation": "enhances",
+      "target": "间隙检测",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 3]",
+      "context": "型号为CG101间隙检测；关键参数为量程7mm（拓展10mm），精度±0.1mm，探头厚度0.27mm，无线传输，单机8通道，最大组网64通道",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1302,
+    "output_tokens": 3689,
+    "total_tokens": 4991,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 67266
+  }
+}

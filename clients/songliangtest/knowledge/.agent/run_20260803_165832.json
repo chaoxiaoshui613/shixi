@@ -1,0 +1,59 @@
+[
+  {
+    "at": "2026-08-03T16:58:32",
+    "event": "agent_started",
+    "command": [
+      "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+      "-m",
+      "ingest.pipeline",
+      "--env-file",
+      "E:\\work\\doc2geo\\.env",
+      "--client-dir",
+      "E:\\work\\doc2geo\\clients\\songliangtest"
+    ],
+    "mode": "safe"
+  },
+  {
+    "at": "2026-08-03T17:27:55",
+    "event": "pipeline_run",
+    "attempt": 0,
+    "result": {
+      "returncode": 1,
+      "output_tail": "========================================================================\ndoc2geo pipeline: songliangtest\n状态文件: E:\\work\\doc2geo\\clients\\songliangtest\\knowledge\\.pipeline_state.json\n日志目录: E:\\work\\doc2geo\\clients\\songliangtest\\knowledge\\.pipeline_logs\n========================================================================\n\n[ingest] 解析 raw_docs 中的 PDF/DOCX/PPTX/XLSX，生成结构化 JSON\nFound 2 file(s) to process\n\n  [MD] 颂量 ITNIO TECH 一站式 CPaaS 平台.md ... OK [builtin] 22 sections, 58 paragraphs, 2 tables\n  [PPTX] 颂量ITNIO TECH-2026.05.15.pptx ...     [MinerU API] POST http://192.168.77.99:8000/file_parse (颂量ITNIO TECH-2026.05.15.pptx)\nOK [mineru] 25 sections, 229 paragraphs, 0 tables\n\n  OK document_outline.json\n  OK parameters.json (2 tables)\n  OK text_sections.json (47 sections)\n  OK ingest_summary.json\n\nDone. 2 file(s) processed.\n[ingest] 完成，用时 4.34s\n\n[validate] 校验解析结果质量\n\n============================================================\nValidation Report — songliangtest\n============================================================\nFiles processed: 2, failed: 0\n\n  [PPTX] 颂量ITNIO TECH-2026.05.15.pptx\n    Sections: 25 (0 empty, 0%)\n    Paragraphs: 229 (3356 chars, median 8)\n    Tables: 0 (0 poor quality)\n    Levels: {2: 14, 3: 11}\n    Issues:\n      ⚠ High short-paragraph ratio: 201/229 ≤20 chars\n\n  [MD] 颂量 ITNIO TECH 一站式 CPaaS 平台.md\n    Sections: 22 (2 empty, 9%)\n    Paragraphs: 58 (3011 chars, median 42)\n    Tables: 2 (0 poor quality)\n    Levels: {2: 8, 3: 14}\n    Issues:\n      ⚠ High short-paragraph ratio: 21/58 ≤20 chars\n    Empty headings (first 2 of 2):\n      L3: 2.1 国际短信四大产品线\n      L3: 2.2 国际语音五大产品线\n\n  Verdict: ISSUES (2 critical, 0 warnings)\n============================================================\n\n[validate] 完成，用时 0.17s\n\n[terms] 抽取术语表 term_glossary.json\n============================================================\nOrchestrator: songliangtest\n============================================================\n\n[1/3] Building extraction prompts...\n  4 prompt(s) generated\n  Saved to E:\\work\\doc2geo\\clients\\songliangtest\\knowledge\\chunks\\prompts/\n  Total content: 7,383 chars\n     1,847 chars | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]\n     1,548 chars | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]\n     1,996 chars | 颂量ITNIO TECH-2026.05.15.pptx [part 1]\n     1,992 chars | 颂量ITNIO TECH-2026.05.15.pptx [part 2]\n\n[2/3] Executing via OpenAI-compatible API (model: deepseek-v4-flash)...\n  [1/4] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1] ... 29 terms OK\n  [2/4] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2] ... 27 terms OK\n  [3/4] 颂量ITNIO TECH-2026.05.15.pptx [part 1] ... 26 terms OK\n  [4/4] 颂量ITNIO TECH-2026.05.15.pptx [part 2] ... 18 terms OK\n\n  Merging 4 LLM outputs...\n\n[3/3] Dedup and save...\n  72 terms saved to term_glossary.json\n\nDone. 4 prompt(s) in E:\\work\\doc2geo\\clients\\songliangtest\\knowledge\\chunks\\prompts\n[terms] 完成，用时 270.23s\n\n[facts] 抽取事实三元组并生成 knowledge_graph.json\n============================================================\nFact Extraction — songliangtest\n============================================================\n\n[0] Importing from term_glossary.json...\n  → 72 entities, 215 edges\n\n[1/4] Building prompts...\n  4 prompt(s)\n     1,847 chars |  37 terms | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]\n     1,548 chars |  32 terms | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]\n     1,996 chars |  30 terms | 颂量ITNIO TECH-2026.05.15.pptx [part 1]\n     1,992 chars |  25 terms | 颂量ITNIO TECH-2026.05.15.pptx [part 2]\n\n[2/4] Executing via API (model: deepseek-v4-flash)...\n  [1/4] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1] ... (split retry 3) (split retry 2) FAILED: LLM returned unusable fact JSON after 3 attempts: second retry returned empty content; last_content_len=0; last_total_tokens=5380; last_latency_ms=42906\n  [2/4] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2] ... (split retry 3) FAILED: LLM returned unusable fact JSON after 3 attempts: second retry returned empty content; last_content_len=0; last_total_tokens=5780; last_latency_ms=39983\n  [3/4] 颂量ITNIO TECH-2026.05.15.pptx [part 1] ... (split retry 3) (split retry 2) FAILED: LLM returned unusable fact JSON after 3 attempts: second retry returned empty content; last_content_len=0; last_total_tokens=5510; last_latency_ms=31234\n  [4/4] 颂量ITNIO TECH-2026.05.15.pptx [part 2] ... (split retry 3) (split retry 2) FAILED: LLM returned unusable fact JSON after 3 attempts: second retry returned empty content; last_content_len=0; last_total_tokens=5628; last_latency_ms=34640\n\n  Raw edges: 0\nTraceback (most recent call last):\n  File \"E:\\anaconda\\envs\\mineru_py310\\lib\\runpy.py\", line 196, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"E:\\anaconda\\envs\\mineru_py310\\lib\\runpy.py\", line 86, in _run_code\n    exec(code, run_globals)\n  File \"E:\\work\\doc2geo\\ingest\\fact_extraction\\orchestrator.py\", line 498, in <module>\n    main()\n  File \"E:\\work\\doc2geo\\ingest\\fact_extraction\\orchestrator.py\", line 482, in main\n    result = process_facts(\n  File \"E:\\work\\doc2geo\\ingest\\fact_extraction\\orchestrator.py\", line 396, in process_facts\n    raise RuntimeError(\nRuntimeError: 4 fact-extraction LLM task(s) failed; fact extraction is incomplete.\n颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]: LLM returned unusable fact JSON after 3 attempts: second retry returned empty content; last_content_len=0; last_total_tokens=5380; last_latency_ms=42906\n颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]: LLM returned unusable fact JSON after 3 attempts: second retry returned empty content; last_content_len=0; last_total_tokens=5780; last_latency_ms=39983\n颂量ITNIO TECH-2026.05.15.pptx [part 1]: LLM returned unusable fact JSON after 3 attempts: second retry returned empty content; last_content_len=0; last_total_tokens=5510; last_latency_ms=31234\n颂量ITNIO TECH-2026.05.15.pptx [part 2]: LLM returned unusable fact JSON after 3 attempts: second retry returned empty content; last_content_len=0; last_total_tokens=5628; last_latency_ms=34640\n\n步骤失败: facts\n修复问题后重新运行同一命令，默认会从失败步骤继续。\n",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.pipeline",
+        "--env-file",
+        "E:\\work\\doc2geo\\.env",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest"
+      ]
+    }
+  },
+  {
+    "at": "2026-08-03T17:27:55",
+    "event": "diagnosis",
+    "diagnosis": {
+      "failed_step": "facts",
+      "error_class": "unknown_code_error",
+      "confidence": 0.65,
+      "evidence": [
+        "python traceback"
+      ],
+      "recommended_action": "invoke_pi",
+      "requires_human": true,
+      "details": {}
+    }
+  },
+  {
+    "at": "2026-08-03T17:27:55",
+    "event": "policy_decision",
+    "decision": {
+      "allowed": true,
+      "action": "invoke_pi",
+      "reason": "Pi Agent code repair requires --allow-pi",
+      "requires_human": false
+    }
+  }
+]

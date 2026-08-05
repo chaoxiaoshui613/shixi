@@ -1,0 +1,71 @@
+{
+  "edges": [
+    {
+      "id": "e101:is_a:电涡流传感器",
+      "source": "e101",
+      "relation": "is_a",
+      "target": "电涡流传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 2]",
+      "context": "#### 电涡流传感器\n表格1：\n列包括：型号、关键参数、特点。\n型号为E101一体式",
+      "category": "relation"
+    },
+    {
+      "id": "e202:is_a:电涡流传感器",
+      "source": "e202",
+      "relation": "is_a",
+      "target": "电涡流传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 2]",
+      "context": "型号为E202通用型（GEO核心）；关键参数为量程±0.2mm",
+      "category": "relation"
+    },
+    {
+      "id": "温度补偿模块:part_of:e101",
+      "source": "温度补偿模块",
+      "relation": "part_of",
+      "target": "e101",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 2]",
+      "context": "型号为E101一体式...特点为电路集成在探头内部，内置温度补偿模块",
+      "category": "relation"
+    },
+    {
+      "id": "差动测量:part_of:e202",
+      "source": "差动测量",
+      "relation": "part_of",
+      "target": "e202",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 2]",
+      "context": "型号为E202通用型（GEO核心）...特点为双通道四探头差动测量",
+      "category": "relation"
+    },
+    {
+      "id": "id芯片即插即用:depends_on:id芯片",
+      "source": "id芯片即插即用",
+      "relation": "depends_on",
+      "target": "id芯片",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 2]",
+      "context": "内置温度补偿模块 - 支持ID芯片即插即用功能",
+      "category": "relation"
+    },
+    {
+      "id": "高真空兼容:is_a:真空兼容",
+      "source": "高真空兼容",
+      "relation": "is_a",
+      "target": "真空兼容",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 2]",
+      "context": "支持真空/高真空兼容、极端环境定制",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1616,
+    "output_tokens": 3488,
+    "total_tokens": 5104,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 64015
+  }
+}

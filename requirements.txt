@@ -1,0 +1,32 @@
+# doc2geo full pipeline dependencies
+# Recommended interpreter: Python 3.10 or 3.11.
+#
+# Install with:
+#   pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn
+#
+# After installing MinerU, download its local pipeline models once:
+#   mineru-models-download -s huggingface -m pipeline
+
+# MinerU PDF parsing. The pipeline extra installs OCR, layout, table, and model utilities.
+mineru[pipeline]==3.4.4
+
+# Keep MinerU's layout model compatible. transformers 5.x is incompatible with PPDocLayoutV2.
+torch==2.13.0
+torchvision==0.28.0
+transformers==4.57.3
+
+# Built-in deterministic parsers: PDF / Word / PowerPoint / Excel.
+PyMuPDF>=1.24,<2
+pdfplumber>=0.11,<1
+python-docx>=1.1,<2
+python-pptx>=1.0,<2
+openpyxl>=3.1,<4
+
+# Knowledge graph import, query, and visualization.
+neo4j>=5.0,<7
+fastapi>=0.110,<1
+uvicorn>=0.29,<1
+
+# Milvus RAG build and query.
+pymilvus>=2.4,<3
+sentence-transformers>=3.0,<6

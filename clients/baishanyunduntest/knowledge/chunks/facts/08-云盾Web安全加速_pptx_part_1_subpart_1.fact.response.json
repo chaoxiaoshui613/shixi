@@ -1,0 +1,121 @@
+{
+  "edges": [
+    {
+      "id": "YUNDUN--34875885",
+      "source": "yundun",
+      "relation": "provides",
+      "target": "云安全服务平台",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "YUNDUN在国内最早提供了云安全服务平台",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--9f1cdf49",
+      "source": "yundun",
+      "relation": "uses",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "运用零信任安全思想",
+      "category": "architecture"
+    },
+    {
+      "id": "YUNDUN--ca15950e",
+      "source": "yundun",
+      "relation": "uses",
+      "target": "纵深安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "以纵深安全加速的产品理念",
+      "category": "architecture"
+    },
+    {
+      "id": "YUNDUN--5e152609",
+      "source": "yundun",
+      "relation": "uses",
+      "target": "智能边缘安全平台",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "融合全球智能边缘安全平台",
+      "category": "architecture"
+    },
+    {
+      "id": "YUNDUN--58388080",
+      "source": "yundun",
+      "relation": "provides",
+      "target": "不计量抗ddos服务",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "第一家提供不计量抗DDoS服务",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--b30ae8ae",
+      "source": "yundun",
+      "relation": "certifies",
+      "target": "公安部、cnnvd认证",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "产品通过公安部、CNNVD的权威认证",
+      "category": "compliance"
+    },
+    {
+      "id": "YUNDUN--cf725b83",
+      "source": "yundun",
+      "relation": "provides",
+      "target": "网络安全通报预警支持",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "持续为国家相关部门的网络安全通报预警工作提供支持",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--4764d347",
+      "source": "yundun",
+      "relation": "used_in",
+      "target": "重大活动网络安全保障",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "承担了诸如世界互联网大会、G20峰会等重大活动网络安全保障工作",
+      "category": "use_case"
+    },
+    {
+      "id": "YUNDUN--f9b08ec0",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "阻断web漏洞威胁",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "日均阻断上亿次的Web漏洞威胁",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--f11b93f4",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "拦截bot请求",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "拦截数十亿次的Bot请求",
+      "category": "capability"
+    },
+    {
+      "id": "YUNDUN--6ad1cf40",
+      "source": "yundun",
+      "relation": "has_capability",
+      "target": "清洗ddos攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx",
+      "context": "日均清洗DDoS峰值600Gbps以上",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1608,
+    "output_tokens": 1919,
+    "total_tokens": 3527,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 14921
+  }
+}

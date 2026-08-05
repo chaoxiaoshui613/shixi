@@ -61,6 +61,7 @@ def _sections_from_toc(toc: list, pages_text: list[str], source: str) -> list[Se
             level=min(level, 3),
             paragraphs=paragraphs,
             tables=[],
+            page_number=start_page,
         ))
     return sections
 
@@ -100,6 +101,29 @@ def _collect_headings(fitz_doc) -> list[dict]:
     return merged
 
 
+def _page_lines(fitz_doc) -> list[list[dict]]:
+    pages: list[list[dict]] = []
+    for page_num in range(fitz_doc.page_count):
+        page_items = []
+        page = fitz_doc[page_num]
+        for block in page.get_text("dict")["blocks"]:
+            if block.get("type") != 0:
+                continue
+            for line in block.get("lines", []):
+                spans = line.get("spans", [])
+                if not spans:
+                    continue
+                text = "".join(s.get("text", "") for s in spans).strip()
+                if text:
+                    page_items.append({
+                        "text": text,
+                        "y0": line["bbox"][1],
+                    })
+        page_items.sort(key=lambda item: item["y0"])
+        pages.append(page_items)
+    return pages
+
+
 def _sections_from_fonts(fitz_doc, pdf_doc, source: str) -> list[Section]:
     """
     Hybrid section builder.
@@ -112,19 +136,42 @@ def _sections_from_fonts(fitz_doc, pdf_doc, source: str) -> list[Section]:
     """
     headings = _collect_headings(fitz_doc)
     if not headings:
-        return []
+        pages_text = [p.extract_text() or "" for p in pdf_doc.pages]
+        paragraphs = [
+            re.sub(r"\s+", " ", pt).strip()
+            for pt in pages_text
+            if pt and pt.strip()
+        ]
+        return [Section(
+            heading="（全文）",
+            level=0,
+            paragraphs=paragraphs,
+            tables=[],
+            page_number=1 if paragraphs else None,
+            needs_llm_segmentation=not paragraphs,
+        )]
 
-    pages_text = [p.extract_text() or "" for p in pdf_doc.pages]
+    pages_lines = _page_lines(fitz_doc)
 
     sections: list[Section] = []
     for i, h in enumerate(headings):
-        next_page = headings[i + 1]["page"] if i + 1 < len(headings) else len(pages_text) + 1
+        next_h = headings[i + 1] if i + 1 < len(headings) else None
         body_parts = []
-        for bp in range(h["page"], min(next_page, len(pages_text) + 1)):
-            pt = pages_text[bp - 1].strip()
-            if pt:
-                body_parts.append(re.sub(r"\s+", " ", pt).strip())
+        for page_no in range(h["page"], (next_h["page"] if next_h else len(pages_lines) + 1) + 1):
+            if page_no < 1 or page_no > len(pages_lines):
+                continue
+
+            for line in pages_lines[page_no - 1]:
+                if page_no == h["page"] and line["y0"] <= h["y0"]:
+                    continue
+                if next_h and page_no == next_h["page"] and line["y0"] >= next_h["y0"]:
+                    continue
+                if line["text"] == h["text"]:
+                    continue
+                body_parts.append(line["text"])
+
         body = " ".join(body_parts) if body_parts else ""
+        body = re.sub(r"\s+", " ", body).strip()
         sections.append(Section(
             heading=h["text"],
             level=h["level"],

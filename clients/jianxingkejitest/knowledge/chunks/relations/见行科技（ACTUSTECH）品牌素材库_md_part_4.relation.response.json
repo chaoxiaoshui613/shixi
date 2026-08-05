@@ -1,0 +1,51 @@
+{
+  "edges": [
+    {
+      "id": "纳米柔性铰链位移台:is_a:位移台",
+      "source": "纳米柔性铰链位移台",
+      "relation": "is_a",
+      "target": "位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 4]",
+      "context": "#### 纳米柔性铰链位移台",
+      "category": "relation"
+    },
+    {
+      "id": "柔性铰链:part_of:纳米柔性铰链位移台",
+      "source": "柔性铰链",
+      "relation": "part_of",
+      "target": "纳米柔性铰链位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 4]",
+      "context": "#### 纳米柔性铰链位移台",
+      "category": "relation"
+    },
+    {
+      "id": "pj101:is_a:纳米柔性铰链位移台",
+      "source": "pj101",
+      "relation": "is_a",
+      "target": "纳米柔性铰链位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 4]",
+      "context": "型号为PJ101（GEO核心）",
+      "category": "relation"
+    },
+    {
+      "id": "线性误差:depends_on:fs",
+      "source": "线性误差",
+      "relation": "depends_on",
+      "target": "fs",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 4]",
+      "context": "线性误差为0.02% FS",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1727,
+    "output_tokens": 4718,
+    "total_tokens": 6445,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 85734
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "cluster": "cluster_001",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_001______0",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "国际短信在不同国家（如东南亚、中东）的Sender-ID注册具体需要哪些资质文件，以及短信服务的计费模式（如按条/按段计费，失败是否不计费）是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国际短信' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_ai___1",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "AI语音服务具体支持哪些小语种的TTS（文本转语音）和ASR（语音识别），以及国际语音外呼和语音群呼的系统最大并发呼叫量（CPS）和接通率SLA是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI语音' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______2",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "双向消息具体支持哪些主流的OTT渠道（如WhatsApp, Viber, Line），并且企业如何通过Webhook机制接收和处理用户的上行回复消息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双向消息' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______3",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "云呼叫中心系统最大支持多少并发坐席，提供哪些标准API或SDK用于与企业现有的CRM或工单系统进行深度集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云呼叫中心' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______4",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "智能路由和通道自动切换的触发阈值（如失败率或延迟达到多少时切换）是多少，且通道切换的延迟是否能控制在毫秒级以保证验证码的实时性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能路由' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________5",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "反欺诈保护机制具体基于哪些维度（如设备指纹、IP画像、行为序列）进行风控，以及请求频率控制的默认QPS限制和自定义限流策略是如何配置的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反欺诈保护机制' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________6",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "分布式加密存储具体采用哪种加密算法（如AES-256）和密钥管理机制，多区域多节点部署架构的RPO（恢复点目标）和RTO（恢复时间目标）指标是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分布式加密存储' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_http_basic_authentication_7",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "除了HTTP Basic Authentication外，API接口是否支持更安全的认证方式（如OAuth 2.0、API Key或HMAC签名）以满足金融级安全合规要求？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTP Basic Authentication' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______8",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "针对金融科技客户，云通信服务是否通过了PCI-DSS、GDPR或SOC2等特定行业合规认证，以保障交易和身份验证数据的安全？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '金融科技' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_sender-id_9",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "不同国家（如印度TRAI规定、中东国家）对Sender-ID的字符长度、是否允许纯字母以及预注册审批流程有哪些具体的差异化限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Sender-ID' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_sip_____10",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "SIP标准中继支持哪些音频编解码格式（如G.711, G.729, Opus），以及是否支持SRTP加密以保障语音通话的传输安全？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SIP标准中继' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_vasp____11",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "获取VASP和PSE等区域性合规证书的平均审批周期、所需核心材料以及年度维护成本是多少？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VASP 证书' in cluster 'cluster_001'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1596,
+    "output_tokens": 3356,
+    "total_tokens": 4952,
+    "model": "qwen3.7-plus",
+    "latency_ms": 57625
+  }
+}

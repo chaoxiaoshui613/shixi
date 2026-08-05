@@ -1,0 +1,41 @@
+{
+  "edges": [
+    {
+      "id": "柔性铰链台:part_of:压电致动",
+      "source": "柔性铰链台",
+      "relation": "part_of",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 1]",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "relation"
+    },
+    {
+      "id": "线性促动器:part_of:压电致动",
+      "source": "线性促动器",
+      "relation": "part_of",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 1]",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "relation"
+    },
+    {
+      "id": "控制器:part_of:压电致动",
+      "source": "控制器",
+      "relation": "part_of",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md [part 1]",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1426,
+    "output_tokens": 1700,
+    "total_tokens": 3126,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 31468
+  }
+}

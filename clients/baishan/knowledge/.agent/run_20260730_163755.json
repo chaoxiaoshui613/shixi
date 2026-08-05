@@ -1,0 +1,43 @@
+[
+  {
+    "at": "2026-07-30T16:37:55",
+    "event": "agent_started",
+    "command": [
+      "E:\\anaconda\\python.exe",
+      "-m",
+      "ingest.pipeline",
+      "--env-file",
+      "E:\\work\\doc2geo\\.env",
+      "--client-dir",
+      "E:\\work\\doc2geo\\clients\\baishan",
+      "--only",
+      "validate"
+    ],
+    "mode": "observe"
+  },
+  {
+    "at": "2026-07-30T16:37:55",
+    "event": "pipeline_run",
+    "attempt": 0,
+    "result": {
+      "returncode": 0,
+      "output_tail": "========================================================================\ndoc2geo pipeline: baishan\n状态文件: E:\\work\\doc2geo\\clients\\baishan\\knowledge\\.pipeline_state.json\n日志目录: E:\\work\\doc2geo\\clients\\baishan\\knowledge\\.pipeline_logs\n========================================================================\n\n[validate] 校验解析结果质量\n\n============================================================\nValidation Report — baishan\n============================================================\nFiles processed: 23, failed: 0\n\n  [PPTX] 安全加速SDK产品介绍v20210326.pptx\n    Sections: 24 (0 empty, 0%)\n    Paragraphs: 347 (4350 chars, median 5)\n    Tables: 0 (0 poor quality)\n    Levels: {1: 12, 2: 11, 3: 1}\n    Issues:\n      ⚠ High short-paragraph ratio: 294/347 ≤20 chars\n\n  [PDF] 安全加速SDK技术方案 v2.1 20210128.pdf\n    Sections: 25 (0 empty, 0%)\n    Paragraphs: 13 (7418 chars, median 634)\n    Tables: 5 (0 poor quality)\n    Levels: {1: 6, 2: 10, 3: 9}\n\n  [DOCX] 4层业务接入操作手册.docx\n    Sections: 1 (0 empty, 0%)\n    Paragraphs: 19 (749 chars, median 29)\n    Tables: 0 (0 poor quality)\n    Levels: {0: 1}\n    Issues:\n      ⚠ High short-paragraph ratio: 7/19 ≤20 chars\n\n  [PDF] 白山云渗透测试服务技术白皮书.pdf\n    Sections: 45 (0 empty, 0%)\n    Paragraphs: 16 (10578 chars, median 727)\n    Tables: 3 (0 poor quality)\n    Levels: {1: 6, 2: 21, 3: 18}\n\n  [PDF] 白山云零信任客户案例概览-20221205.pdf\n    Sections: 76 (0 empty, 0%)\n    Paragraphs: 21 (5190 chars, median 267)\n    Tables: 2 (0 poor quality)\n    Levels: {1: 23, 2: 15, 3: 38}\n\n  [PDF] SDK接入流程v2.3.pdf\n    Sections: 9 (0 empty, 0%)\n    Paragraphs: 5 (5737 chars, median 659)\n    Tables: 0 (0 poor quality)\n    Levels: {2: 1, 3: 8}\n\n  [PDF] CCRC信息安全安全运维服务资质-三级.pdf\n    Sections: 3 (0 empty, 0%)\n    Paragraphs: 1 (348 chars, median 348)\n    Tables: 0 (0 poor quality)\n    Levels: {1: 1, 3: 2}\n\n  [PDF] 白山YUNDUN安全服务整体介绍.pdf\n    Sections: 86 (0 empty, 0%)\n    Paragraphs: 32 (6327 chars, median 180)\n    Tables: 8 (0 poor quality)\n    Levels: {1: 36, 3: 35, 2: 15}\n\n  [DOCX] XXX公司互联网暴露面检测报告模版.docx\n    Sections: 9 (0 empty, 0%)\n    Paragraphs: 26 (1657 chars, median 32)\n    Tables: 2 (0 poor quality)\n    Levels: {1: 6, 2: 1, 3: 2}\n    Issues:\n      ⚠ High short-paragraph ratio: 8/26 ≤20 chars\n\n  [PPTX] 08-云盾Web安全加速.pptx\n    Sections: 20 (0 empty, 0%)\n    Paragraphs: 180 (3596 chars, median 8)\n    Tables: 0 (0 poor quality)\n    Levels: {1: 8, 3: 5, 2: 7}\n    Issues:\n      ⚠ High short-paragraph ratio: 131/180 ≤20 chars\n\n  [DOCX] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx\n    Sections: 22 (13 empty, 59%)\n    Paragraphs: 8 (485 chars, median 46)\n    Tables: 15 (0 poor quality)\n    Levels: {1: 5, 2: 11, 3: 6}\n    Issues:\n      ⚠ High empty-section ratio: 13/22 (59%)\n    Empty headings (first 5 of 13):\n      L3: 2.1 GEO核心产品索引\n      L3: 2.2 核心产品与服务说明\n      L2: 三、核心应用模块\n      L2: 四、行业应用场景\n      L2: 五、已收录标杆项目与落地案例\n      ... and 8 more\n\n  [PDF] CCRC信息安全应急处理服务资质-三级.pdf\n    Sections: 3 (0 empty, 0%)\n    Paragraphs: 1 (348 chars, median 348)\n    Tables: 0 (0 poor quality)\n    Levels: {1: 1, 3: 2}\n\n  [PDF] 白山云渗透测试报告模板（demo）.pdf\n    Sections: 29 (0 empty, 0%)\n    Paragraphs: 10 (3933 chars, median 365)\n    Tables: 11 (0 poor quality)\n    Levels: {1: 7, 2: 15, 3: 7}\n\n  [PDF] Web安全加速操作手册.pdf\n    Sections: 17 (0 empty, 0%)\n    Paragraphs: 13 (21812 chars, median 496)\n    Tables: 12 (0 poor quality)\n    Levels: {2: 1, 3: 16}\n\n  [PDF] 白山互联网暴露面检测服务.pdf\n    Sections: 57 (0 empty, 0%)\n    Paragraphs: 21 (3680 chars, median 117)\n    Tables: 4 (0 poor quality)\n    Levels: {1: 29, 2: 17, 3: 11}\n\n  [PDF] Web安全加速解决方案.pdf\n    Sections: 77 (0 empty, 0%)\n    Paragraphs: 29 (6841 chars, median 217)\n    Tables: 5 (1 poor quality)\n    Levels: {1: 22, 2: 43, 3: 12}\n\n  [PDF] 白山云零信任Access2.0竞品比对.pdf\n    Sections: 29 (0 empty, 0%)\n    Paragraphs: 9 (3697 chars, median 324)\n    Tables: 2 (0 poor quality)\n    Levels: {1: 11, 2: 12, 3: 6}\n\n  [PDF] 白山云零信任Access2.0.pdf\n    Sections: 170 (0 empty, 0%)\n    Paragraphs: 56 (12776 chars, median 220)\n    Tables: 11 (4 poor quality)\n    Levels: {1: 55, 3: 44, 2: 71}\n\n  [PPTX] 白山云渗透测试服务方案.pptx\n    Sections: 25 (0 empty, 0%)\n    Paragraphs: 136 (2746 chars, median 8)\n    Tables: 7 (0 poor quality)\n    Levels: {1: 25}\n    Issues:\n      ⚠ High short-paragraph ratio: 96/136 ≤20 chars\n\n  [PDF] demo用例漏扫报告模板.pdf\n    Sections: 7 (0 empty, 0%)\n    Paragraphs: 2 (30052 chars, median 29912)\n    Tables: 61 (2 poor quality)\n    Levels: {2: 1, 3: 5, 1: 1}\n\n  [DOCX] Web安全加速技术白皮书 v2.0 20200423.docx\n    Sections: 49 (0 empty, 0%)\n    Paragraphs: 194 (15179 chars, median 52)\n    Tables: 4 (0 poor quality)\n    Levels: {2: 22, 1: 5, 3: 14, 4: 8}\n\n  [PDF] CCRC信息安全风险评估服务资质-三级.pdf\n    Sections: 3 (0 empty, 0%)\n    Paragraphs: 1 (348 chars, median 348)\n    Tables: 0 (0 poor quality)\n    Levels: {1: 1, 3: 2}\n\n  Verdict: ISSUES (6 critical, 0 warnings)\n============================================================\n\n[validate] 完成，用时 0.17s\n\n全部步骤完成。\n",
+      "command": [
+        "E:\\anaconda\\python.exe",
+        "-m",
+        "ingest.pipeline",
+        "--env-file",
+        "E:\\work\\doc2geo\\.env",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\baishan",
+        "--only",
+        "validate"
+      ]
+    }
+  },
+  {
+    "at": "2026-07-30T16:37:55",
+    "event": "agent_completed",
+    "status": "succeeded"
+  }
+]

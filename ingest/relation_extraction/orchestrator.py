@@ -16,12 +16,18 @@ Usage:
 from __future__ import annotations
 
 import json
+import os
+import re
 import sys
 import tempfile
 import time
 from pathlib import Path
 
 from ingest.llm import LLMClient
+from ingest.section_text import (
+    section_body_blocks,
+    section_heading_line,
+)
 from ingest.fact_extraction.models import (
     GraphEdge,
     GraphEntity,
@@ -67,8 +73,9 @@ SYSTEM_PROMPT = _build_system_prompt()
 
 def build_relation_prompts(
     text_sections_path: str,
-    entities_text: str,
-    max_chars: int = 10000,
+    entities: list[GraphEntity],
+    max_chars: int = 1000,
+    overlap_chars: int = 80,
     exclude: set[str] | None = None,
 ) -> list[dict]:
     """Build relation extraction prompts from parsed sections + entities."""
@@ -82,71 +89,203 @@ def build_relation_prompts(
     if exclude:
         doc_map = {k: v for k, v in doc_map.items() if k not in exclude}
 
-    def render_section(sec: dict) -> str:
-        heading = sec.get("heading", "") or ""
-        level = min(sec.get("level", 1), 6)
-        paras = sec.get("paragraphs", [])
-        text_parts = []
-        for p in paras:
-            t = p.get("text", "") if isinstance(p, dict) else str(p)
-            if t.strip():
-                text_parts.append(t.strip())
-        body = " ".join(text_parts)
-        return f"{'#' * level} {heading}\n{body}\n" if body else ""
-
-    def split_text(text: str, max_chars: int) -> list[str]:
-        chunks, current, current_len = [], [], 0
-        for line in text.split("\n"):
-            ll = len(line) + 1
-            if current_len + ll > max_chars and current:
-                chunks.append("\n".join(current))
-                current, current_len = [], 0
-            current.append(line)
-            current_len += ll
-        if current:
-            chunks.append("\n".join(current))
-        return chunks
-
     jobs = []
     for source_file, secs in doc_map.items():
-        all_text = "\n".join(
-            p for p in (render_section(s) for s in secs) if p
-        )
-        if not all_text.strip():
-            continue
+        doc_chunks = _build_doc_chunks(secs, max_chars, overlap_chars)
+        total_parts = len(doc_chunks)
+        for i, chunk in enumerate(doc_chunks, start=1):
+            matched = _matching_entities_for_chunk(entities, chunk)
+            if len(matched) < 2:
+                continue
 
-        user_prompt = (
-            f"Document: {source_file}\n\n"
-            f"Known glossary terms (extract relations ONLY between these):\n"
-            f"{entities_text}\n\n"
-            f"---BEGIN DOCUMENT---\n{all_text}\n---END DOCUMENT---\n\n"
-            f"Extract concept relations. Return ONLY valid JSON per the schema."
-        )
-
-        if len(all_text) <= max_chars:
+            sf = f"{source_file} [part {i}]" if total_parts > 1 else source_file
+            entities_text = _entities_text(matched)
             jobs.append({
-                "source_file": source_file,
-                "prompt_text": user_prompt,
-                "char_count": len(all_text),
+                "source_file": sf,
+                "prompt_text": _make_user_prompt(sf, entities_text, chunk),
+                "doc_text": chunk,
+                "char_count": len(chunk),
+                "entity_count": len(matched),
             })
-        else:
-            chunks = split_text(all_text, max_chars)
-            for i, chunk in enumerate(chunks):
-                sf = f"{source_file} [part {i + 1}]" if len(chunks) > 1 else source_file
-                chunk_prompt = (
-                    f"Document: {source_file}\n\n"
-                    f"Known glossary terms (extract relations ONLY between these):\n"
-                    f"{entities_text}\n\n"
-                    f"---BEGIN DOCUMENT (part {i + 1})---\n{chunk}\n---END DOCUMENT---\n\n"
-                    f"Extract concept relations. Return ONLY valid JSON per the schema."
-                )
-                jobs.append({
-                    "source_file": sf,
-                    "prompt_text": chunk_prompt,
-                    "char_count": len(chunk),
-                })
 
     return [j for j in jobs if j["char_count"] > 0]
+
+
+def _build_doc_chunks(secs: list[dict], max_chars: int, overlap_chars: int = 80) -> list[str]:
+    chunks: list[str] = []
+    current = ""
+    for sec in secs:
+        rendered = _render_section(sec).strip()
+        if not rendered:
+            continue
+
+        pieces = _section_chunks(sec, max_chars, overlap_chars) if len(rendered) > max_chars else [rendered]
+        for piece in pieces:
+            piece = piece.strip()
+            if not piece:
+                continue
+            candidate = f"{current}\n{piece}".strip() if current else piece
+            if current and len(candidate) > max_chars:
+                chunks.append(current.strip())
+                current = piece
+            else:
+                current = candidate
+
+    if current.strip():
+        chunks.append(current.strip())
+    return chunks
+
+
+def _section_paragraphs(sec: dict) -> list[str]:
+    return section_body_blocks(sec)
+
+
+def _render_section(sec: dict) -> str:
+    body = "\n".join(section_body_blocks(sec))
+    if not body:
+        return ""
+    return f"{_section_heading_line(sec)}\n{body}"
+
+
+def _section_heading_line(sec: dict) -> str:
+    return section_heading_line(sec)
+
+
+def _with_heading(sec: dict, body: str) -> str:
+    body = body.strip()
+    if not body:
+        return ""
+    return f"{_section_heading_line(sec)}\n{body}"
+
+
+def _section_chunks(sec: dict, max_chars: int, overlap_chars: int = 80) -> list[str]:
+    section_text = _render_section(sec).strip()
+    if not section_text:
+        return []
+    if len(section_text) <= max_chars:
+        return [section_text]
+
+    body_chunks = []
+    current = ""
+    for paragraph in _section_paragraphs(sec):
+        candidate = f"{current}\n{paragraph}".strip() if current else paragraph
+        if current and len(_with_heading(sec, candidate)) > max_chars:
+            body_chunks.append(current)
+            current = ""
+
+        if len(_with_heading(sec, paragraph)) <= max_chars:
+            current = f"{current}\n{paragraph}".strip() if current else paragraph
+            continue
+
+        budget = max_chars - len(_section_heading_line(sec)) - 1
+        for sentence_chunk in _split_text(paragraph, budget):
+            if sentence_chunk.strip():
+                body_chunks.append(sentence_chunk.strip())
+
+    if current:
+        body_chunks.append(current)
+
+    chunks = []
+    previous_body = ""
+    for body in body_chunks:
+        merged_body = _merge_overlap(previous_body, body, overlap_chars)
+        chunk = _with_heading(sec, merged_body)
+        if chunk:
+            chunks.append(chunk)
+        previous_body = body
+    return chunks
+
+
+def _merge_overlap(previous_body: str, body: str, overlap_chars: int) -> str:
+    body = body.strip()
+    if not previous_body or overlap_chars <= 0:
+        return body
+    overlap = previous_body.strip()[-overlap_chars:].strip()
+    if not overlap or body.startswith(overlap):
+        return body
+    return f"上文：{overlap}\n{body}"
+
+
+def _split_text(text: str, max_chars: int) -> list[str]:
+    max_chars = max(50, max_chars)
+    units = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if len(line) <= max_chars:
+            units.append(line)
+            continue
+        for sentence in re.split(r'(?<=[。！？；.!?;•])\s*', line):
+            sentence = sentence.strip()
+            if not sentence:
+                continue
+            if len(sentence) <= max_chars:
+                units.append(sentence)
+            else:
+                for i in range(0, len(sentence), max_chars):
+                    units.append(sentence[i:i + max_chars])
+
+    chunks, current, current_len = [], [], 0
+    for unit in units:
+        unit_len = len(unit) + 1
+        if current and current_len + unit_len > max_chars:
+            chunks.append("\n".join(current))
+            current, current_len = [], 0
+        current.append(unit)
+        current_len += unit_len
+    if current:
+        chunks.append("\n".join(current))
+    return chunks
+
+
+def _matching_entities_for_chunk(entities: list[GraphEntity], doc_text: str) -> list[GraphEntity]:
+    text_lower = doc_text.lower()
+    matches = []
+    seen = set()
+    for entity in entities:
+        name = entity.name.strip()
+        if not name or name.lower() not in text_lower:
+            continue
+        if entity.id in seen:
+            continue
+        seen.add(entity.id)
+        matches.append(entity)
+    return matches
+
+
+def _entities_text(entities: list[GraphEntity]) -> str:
+    lines = []
+    for entity in entities:
+        obs = (entity.observations[0][:100] if entity.observations else "")
+        lines.append(f"  - {entity.name} — [{entity.type}] {obs}")
+    return "\n".join(lines)
+
+
+def _make_user_prompt(source_file: str, entities_text: str, doc_text: str) -> str:
+    return (
+        f"Document: {source_file}\n\n"
+        "Known glossary terms (extract relations ONLY between these):\n"
+        f"{entities_text}\n\n"
+        f"---BEGIN DOCUMENT---\n{doc_text}\n---END DOCUMENT---\n\n"
+        "Extract concept relations. Return ONLY valid JSON per the schema."
+    )
+
+
+def _relation_retry_prompt(prompt: str, reason: str) -> str:
+    return (
+        f"{prompt}\n\n"
+        "The previous response was unusable because: "
+        f"{reason}.\n"
+        "Retry with stricter formatting:\n"
+        "- Return ONLY valid JSON.\n"
+        "- Use only the listed glossary terms as subject and object.\n"
+        "- Include only relations directly supported by the document text.\n"
+        "- If no relation is supported, return {\"relations\": []}.\n"
+        "- Do not include markdown, comments, or trailing commas.\n"
+        'Schema: {"relations":[{"subject":"...","relation":"uses","object":"...",'
+        '"confidence":"high","context":"..."}]}\n'
+    )
 
 
 def _safe_name(source_file: str) -> str:
@@ -154,12 +293,119 @@ def _safe_name(source_file: str) -> str:
             .replace(".", "_").replace("[", "").replace("]", ""))
 
 
+def _call_relation_llm(llm: LLMClient, job: dict, entities: list[GraphEntity]) -> tuple[list[GraphEdge], dict]:
+    attempts = [
+        ("initial", job["prompt_text"]),
+        ("format retry", _relation_retry_prompt(job["prompt_text"], "empty or invalid JSON response")),
+    ]
+    last_error: Exception | None = None
+    last_resp = None
+
+    for label, prompt in attempts:
+        resp = llm.chat(system=SYSTEM_PROMPT, user=prompt, max_tokens=8192)
+        last_resp = resp
+        if not resp.content.strip():
+            last_error = ValueError(f"{label} returned empty content")
+            time.sleep(2)
+            continue
+        try:
+            edges = parse_concept_relations(
+                resp.content,
+                source_file=job["source_file"],
+                entities=entities,
+            )
+            usage = {
+                "input_tokens": resp.input_tokens,
+                "output_tokens": resp.output_tokens,
+                "total_tokens": resp.total_tokens,
+                "model": resp.model,
+                "latency_ms": resp.latency_ms,
+            }
+            return edges, usage
+        except Exception as error:
+            last_error = error
+            time.sleep(2)
+
+    if last_resp is not None:
+        raise RuntimeError(
+            f"LLM returned unusable relation JSON after {len(attempts)} attempts: {last_error}; "
+            f"last_content_len={len(last_resp.content or '')}; "
+            f"last_total_tokens={last_resp.total_tokens}; "
+            f"last_latency_ms={last_resp.latency_ms}"
+        )
+    raise RuntimeError(f"LLM relation extraction failed before response: {last_error}")
+
+
+def _execute_relation_job(
+    llm: LLMClient,
+    job: dict,
+    entities: list[GraphEntity],
+    prompts_dir: Path,
+    resume: bool,
+    force: bool,
+    depth: int = 0,
+) -> tuple[list[GraphEdge], dict]:
+    sf = _safe_name(job["source_file"])
+    cached = prompts_dir / f"{sf}.relation.response.json"
+    prompt_path = prompts_dir / f"{sf}.relation.prompt.md"
+    prompt_path.write_text(f"{SYSTEM_PROMPT}\n\n---\n\n{job['prompt_text']}", encoding="utf-8")
+
+    if resume and not force and cached.exists():
+        wrapper = json.loads(cached.read_text(encoding="utf-8"))
+        edges = [GraphEdge(**e) for e in wrapper.get("edges", [])]
+        return edges, wrapper.get("_usage", {})
+
+    try:
+        edges, usage = _call_relation_llm(llm, job, entities)
+        cached.write_text(json.dumps({
+            "edges": [e.to_dict() for e in edges],
+            "_usage": usage,
+        }, ensure_ascii=False, indent=2), encoding="utf-8")
+        return edges, usage
+    except Exception as error:
+        doc_text = job.get("doc_text", "")
+        if depth < 3 and len(doc_text) > 80:
+            sub_max = max(80, len(doc_text) // 2)
+            subchunks = _split_text(doc_text, sub_max)
+            subjobs = []
+            for idx, chunk in enumerate(subchunks, start=1):
+                matched = _matching_entities_for_chunk(entities, chunk)
+                if len(matched) < 2:
+                    continue
+                sub_source = f"{job['source_file']} [subpart {idx}]"
+                subjobs.append({
+                    "source_file": sub_source,
+                    "prompt_text": _make_user_prompt(sub_source, _entities_text(matched), chunk),
+                    "doc_text": chunk,
+                    "char_count": len(chunk),
+                    "entity_count": len(matched),
+                })
+            if subjobs:
+                print(f"(split retry {len(subjobs)}) ", end="", flush=True)
+                all_edges: list[GraphEdge] = []
+                usage_total = {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0, "latency_ms": 0}
+                for subjob in subjobs:
+                    sub_edges, sub_usage = _execute_relation_job(
+                        llm, subjob, entities, prompts_dir, resume, force, depth + 1
+                    )
+                    all_edges.extend(sub_edges)
+                    for key in ("input_tokens", "output_tokens", "total_tokens", "latency_ms"):
+                        usage_total[key] += int(sub_usage.get(key, 0) or 0)
+                return all_edges, usage_total
+
+        (prompts_dir / f"{sf}.relation.raw_error.txt").write_text(
+            f"Error: {error}", encoding="utf-8"
+        )
+        raise
+
+
 def process_relations(
     client_dir: str,
     execute: bool = False,
-    max_chars: int = 10000,
+    max_chars: int | None = None,
     model: str | None = None,
     resume: bool = False,
+    force: bool = False,
     derive_only: bool = False,
     max_docs: int | None = None,
 ) -> dict:
@@ -184,12 +430,6 @@ def process_relations(
 
     print(f"\n[0] Loaded graph: {len(graph.entities)} entities, {len(graph.edges)} edges")
 
-    entity_lines = []
-    for e in graph.entities:
-        obs = (e.observations[0][:100] if e.observations else "")
-        entity_lines.append(f"  - {e.name} — [{e.type}] {obs}")
-    entities_text = "\n".join(entity_lines)
-
     if derive_only:
         derive_term_glossary(graph, client_dir)
         save_graph(graph, client_dir)
@@ -197,8 +437,11 @@ def process_relations(
         return {"derived": True}
 
     print("\n[1/4] Building prompts...")
+    if max_chars is None:
+        max_chars = int(os.environ.get("DOC2GEO_RELATION_MAX_CHARS", "1000"))
+    overlap_chars = int(os.environ.get("DOC2GEO_RELATION_OVERLAP_CHARS", "80"))
     jobs = build_relation_prompts(
-        str(text_sections_path), entities_text, max_chars=max_chars
+        str(text_sections_path), graph.entities, max_chars=max_chars, overlap_chars=overlap_chars
     )
     if max_docs:
         jobs = jobs[:max_docs]
@@ -210,7 +453,7 @@ def process_relations(
 
     print(f"  {len(jobs)} prompt(s)")
     for j in jobs:
-        print(f"    {j['char_count']:>6,} chars | {j['source_file']}")
+        print(f"    {j['char_count']:>6,} chars | {j.get('entity_count', 0):>3} entities | {j['source_file']}")
 
     if not execute:
         print("\n[2/4] Skipped (use --execute)")
@@ -222,57 +465,18 @@ def process_relations(
     tok_in, tok_out = 0, 0
 
     for i, job in enumerate(jobs):
-        sf = _safe_name(job["source_file"])
-        cached = prompts_dir / f"{sf}.relation.response.json"
-
-        if resume and cached.exists():
-            try:
-                wrapper = json.loads(cached.read_text(encoding="utf-8"))
-                edges = [GraphEdge(**e) for e in wrapper.get("edges", [])]
-                all_edges.extend(edges)
-                u = wrapper.get("_usage", {})
-                tok_in += u.get("input_tokens", 0)
-                tok_out += u.get("output_tokens", 0)
-                print(f"  [{i+1}/{len(jobs)}] {job['source_file']} ... {len(edges)} relations (cached)")
-                continue
-            except Exception:
-                pass
-
         print(f"  [{i+1}/{len(jobs)}] {job['source_file']} ...", end=" ", flush=True)
         try:
-            resp = llm.chat(system=SYSTEM_PROMPT, user=job["prompt_text"], max_tokens=8192)
-            if not resp.content.strip():
-                print("(empty, retry 16K) ", end="", flush=True)
-                resp = llm.chat(system=SYSTEM_PROMPT, user=job["prompt_text"], max_tokens=16384)
-
-            edges = parse_concept_relations(
-                resp.content, source_file=job["source_file"],
-                entities=graph.entities,
-            )
+            edges, usage = _execute_relation_job(llm, job, graph.entities, prompts_dir, resume, force)
             all_edges.extend(edges)
-            tok_in += resp.input_tokens
-            tok_out += resp.output_tokens
-
-            cached.write_text(json.dumps({
-                "edges": [e.to_dict() for e in edges],
-                "_usage": {
-                    "input_tokens": resp.input_tokens,
-                    "output_tokens": resp.output_tokens,
-                    "total_tokens": resp.total_tokens,
-                    "model": resp.model,
-                    "latency_ms": resp.latency_ms,
-                },
-            }, ensure_ascii=False, indent=2), encoding="utf-8")
-            print(f"{len(edges)} relations ({resp.total_tokens} tok, {resp.latency_ms}ms)")
+            tok_in += int(usage.get("input_tokens", 0) or 0)
+            tok_out += int(usage.get("output_tokens", 0) or 0)
+            total_tokens = int(usage.get("total_tokens", 0) or 0)
+            latency_ms = int(usage.get("latency_ms", 0) or 0)
+            cached_label = " cached" if total_tokens == 0 else ""
+            print(f"{len(edges)} relations{cached_label} ({total_tokens} tok, {latency_ms}ms)")
         except Exception as e:
             print(f"FAILED: {e}")
-            try:
-                raw = resp.content[:2000] if "resp" in dir() else "(no response)"
-                (prompts_dir / f"{sf}.relation.raw_error.txt").write_text(
-                    f"Error: {e}\n\n_raw_content:\n{raw}", encoding="utf-8"
-                )
-            except Exception:
-                pass
 
     print(f"\n  Raw relations: {len(all_edges)}")
     print("\n[3/4] Deduplicating...")
@@ -326,8 +530,14 @@ def main():
     p.add_argument("--client-dir", required=True)
     p.add_argument("--execute", action="store_true")
     p.add_argument("--resume", action="store_true")
+    p.add_argument("--force", action="store_true", help="Ignore cached LLM responses")
     p.add_argument("--derive", action="store_true", help="Regenerate derived views only")
-    p.add_argument("--max-chars", type=int, default=10000)
+    p.add_argument(
+        "--max-chars",
+        type=int,
+        default=int(os.environ.get("DOC2GEO_RELATION_MAX_CHARS", "1000")),
+        help="Max document characters per relation-extraction prompt",
+    )
     p.add_argument("--model", default=None)
     p.add_argument("--max-docs", type=int, default=None, help="Limit for testing")
     args = p.parse_args()
@@ -338,6 +548,7 @@ def main():
         max_chars=args.max_chars,
         model=args.model,
         resume=args.resume,
+        force=args.force,
         derive_only=args.derive,
         max_docs=args.max_docs,
     )

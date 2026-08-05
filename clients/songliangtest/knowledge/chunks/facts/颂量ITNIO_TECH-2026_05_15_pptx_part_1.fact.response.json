@@ -1,0 +1,231 @@
+{
+  "edges": [
+    {
+      "id": "99f1e4d9",
+      "source": "国际短信",
+      "relation": "part_of",
+      "target": "cpaas",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "architecture"
+    },
+    {
+      "id": "0886a024",
+      "source": "国际语音",
+      "relation": "part_of",
+      "target": "cpaas",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "architecture"
+    },
+    {
+      "id": "DID--82d58c8a",
+      "source": "did",
+      "relation": "part_of",
+      "target": "cpaas",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "architecture"
+    },
+    {
+      "id": "72635864",
+      "source": "云呼叫中心",
+      "relation": "part_of",
+      "target": "cpaas",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "architecture"
+    },
+    {
+      "id": "eee33539",
+      "source": "云通讯",
+      "relation": "used_in",
+      "target": "跨境电商",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "目前，颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "use_case"
+    },
+    {
+      "id": "806e353f",
+      "source": "云通讯",
+      "relation": "used_in",
+      "target": "金融科技",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "目前，颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "use_case"
+    },
+    {
+      "id": "9bd5998a",
+      "source": "短信验证码",
+      "relation": "uses",
+      "target": "智能路由调度",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "短信验证码 优化路由设置，让身份验证更高效",
+      "category": "capability"
+    },
+    {
+      "id": "c7bd6932",
+      "source": "短信验证码",
+      "relation": "supports",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "短信验证码... 对接方式 API",
+      "category": "capability"
+    },
+    {
+      "id": "eda595eb",
+      "source": "通知短信",
+      "relation": "supports",
+      "target": "开箱即用",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "通知短信... 对接方式 API/开箱即用",
+      "category": "capability"
+    },
+    {
+      "id": "30bd2235",
+      "source": "营销短信",
+      "relation": "supports",
+      "target": "开箱即用",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "营销短信... 对接方式 API/开箱即用",
+      "category": "capability"
+    },
+    {
+      "id": "12cc8db4",
+      "source": "双向短信",
+      "relation": "supports",
+      "target": "开箱即用",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "双向短信... 对接方式 API/开箱即用",
+      "category": "capability"
+    },
+    {
+      "id": "d0d18570",
+      "source": "云呼叫中心",
+      "relation": "supports",
+      "target": "sip中继",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "云呼叫中心... 对接方式 SIP/API/开箱即用",
+      "category": "capability"
+    },
+    {
+      "id": "1716d9a6",
+      "source": "语音群呼",
+      "relation": "has_capability",
+      "target": "转接人工",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "语音群呼 自行上传的录音文件进行批量外呼，支持群呼后发送短信和转接人工",
+      "category": "capability"
+    },
+    {
+      "id": "DID--7fa632ea",
+      "source": "did",
+      "relation": "has_capability",
+      "target": "号码自带线路",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "DID号码 “号码自带线路” 指定固定号码作为呼叫的外显和接听号码",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--af1007b6",
+      "source": "cpaas",
+      "relation": "has_capability",
+      "target": "智能路由调度",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量ITNIO TECH一站式CPaaS平台... 智能路由调度 断网重连 防盗刷和预警机制",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6543f011",
+      "source": "cpaas",
+      "relation": "has_capability",
+      "target": "断网重连",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量ITNIO TECH一站式CPaaS平台... 智能路由调度 断网重连 防盗刷和预警机制",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--e800a9f9",
+      "source": "cpaas",
+      "relation": "prevents",
+      "target": "接口恶意盗刷",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量ITNIO TECH一站式CPaaS平台... 智能路由调度 断网重连 防盗刷和预警机制",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6f554cea",
+      "source": "cpaas",
+      "relation": "has_capability",
+      "target": "加密存储",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量ITNIO TECH一站式CPaaS平台... 智能路由调度 断网重连 防盗刷和预警机制 加密存储",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--78cf19bb",
+      "source": "cpaas",
+      "relation": "supports",
+      "target": "sip中继",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量ITNIO TECH一站式CPaaS平台... 加密存储 SIP中继",
+      "category": "capability"
+    },
+    {
+      "id": "c48b2ed2",
+      "source": "语音验证码",
+      "relation": "has_capability",
+      "target": "短信语音智能切换",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "语音验证码 短信、语音 智能切换验证方式 智能调度 多通道",
+      "category": "capability"
+    },
+    {
+      "id": "1f4ddbb4",
+      "source": "国际短信",
+      "relation": "uses",
+      "target": "sender-id",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "通过品牌专属Sender-ID发送信息，培养用户心智，提升品牌影响力",
+      "category": "capability"
+    },
+    {
+      "id": "Sender-ID--5f418199",
+      "source": "sender-id",
+      "relation": "provides",
+      "target": "提升品牌影响力",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "通过品牌专属Sender-ID发送信息，培养用户心智，提升品牌影响力",
+      "category": "competitive"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2463,
+    "output_tokens": 6110,
+    "total_tokens": 8573,
+    "model": "qwen3.7-plus",
+    "latency_ms": 104687
+  }
+}

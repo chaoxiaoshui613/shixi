@@ -1,0 +1,362 @@
+{
+  "edges": [
+    {
+      "id": "PJ101--48a90c04",
+      "source": "pj101",
+      "relation": "has_capability",
+      "target": "最高闭环分辨率0.5_nm",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "参数类别为最高闭环分辨率；典型值为0.5 nm；对应产品为PJ101",
+      "category": "capability"
+    },
+    {
+      "id": "PJ101--454235db",
+      "source": "pj101",
+      "relation": "has_capability",
+      "target": "最佳线性度0.02%_fs",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "参数类别为最佳线性度；典型值为0.02% FS；对应产品为PJ101",
+      "category": "capability"
+    },
+    {
+      "id": "C202--6be18219",
+      "source": "c202",
+      "relation": "has_capability",
+      "target": "最低温漂±20_ppm/℃",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "参数类别为最低温漂（传感器）；典型值为±20 ppm/℃；对应产品为C202",
+      "category": "capability"
+    },
+    {
+      "id": "PZ__--4c26ef54",
+      "source": "pz系列",
+      "relation": "has_capability",
+      "target": "最大阻滞力850_n",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "参数类别为最大阻滞力；典型值为850 N；对应产品为PZ系列压电促动器",
+      "category": "capability"
+    },
+    {
+      "id": "E202--5e27b9be",
+      "source": "e202",
+      "relation": "has_capability",
+      "target": "最高传感器带宽10_khz",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "参数类别为最高传感器带宽；典型值为10 kHz；对应产品为E202电涡流传感器",
+      "category": "capability"
+    },
+    {
+      "id": "LAMOST--8c444522",
+      "source": "lamost",
+      "relation": "uses",
+      "target": "见行科技传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "LAMOST项目实现11.5小时连续稳定观测，较德国方案提升1个数量级",
+      "category": "use_case"
+    },
+    {
+      "id": "TSI--126a56ac",
+      "source": "tsi",
+      "relation": "uses",
+      "target": "纳米级电涡流传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "采用见行纳米级电涡流传感器，性能优于美、日、德，达到国际领先水平",
+      "category": "architecture"
+    },
+    {
+      "id": "c2434a4d",
+      "source": "电涡流传感器",
+      "relation": "used_in",
+      "target": "全国产数字化tsi项目",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "采用见行纳米级电涡流传感器...2023年在华能莱芜电厂330MW机组成功投运",
+      "category": "use_case"
+    },
+    {
+      "id": "TSI--a40b0552",
+      "source": "tsi",
+      "relation": "certifies",
+      "target": "首台_套_重大技术装备",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "入选国家能源局第四批首台（套）重大技术装备、2024年度国有企业十大数字技术成果",
+      "category": "compliance"
+    },
+    {
+      "id": "f51ecb89",
+      "source": "超声转台",
+      "relation": "uses",
+      "target": "光栅传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "开发新型超声驱动结构，融合高精度光栅传感器+自研控制算法",
+      "category": "architecture"
+    },
+    {
+      "id": "833b7296",
+      "source": "超声转台",
+      "relation": "used_in",
+      "target": "光刻对准",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "通过>10⁷次寿命测试（精度衰减<8%），批量交付于半导体光刻对准、空间光调制器",
+      "category": "use_case"
+    },
+    {
+      "id": "aa242994",
+      "source": "移相器",
+      "relation": "used_in",
+      "target": "菲索干涉仪",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "应用场景为菲索平面/球面激光干涉仪（光学表面形貌检测）",
+      "category": "use_case"
+    },
+    {
+      "id": "26689c4a",
+      "source": "移相器",
+      "relation": "has_capability",
+      "target": "兼容10⁻⁶_pa高真空",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "兼容10⁻⁶ Pa高真空",
+      "category": "capability"
+    },
+    {
+      "id": "07549778",
+      "source": "压电螺钉",
+      "relation": "uses",
+      "target": "惯性驱动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "核心技术为惯性驱动（锯齿波→压电堆微变形→静摩擦推进）",
+      "category": "architecture"
+    },
+    {
+      "id": "26b4358b",
+      "source": "压电螺钉",
+      "relation": "complies_with",
+      "target": "uhv",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "实现超高真空（UHV）兼容，突破材料、工艺、高温等多重难关",
+      "category": "compliance"
+    },
+    {
+      "id": "562702b3",
+      "source": "电涡流传感器",
+      "relation": "uses",
+      "target": "刀口密封结构",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "解决方案为...金属垫圈+刀口密封结构",
+      "category": "architecture"
+    },
+    {
+      "id": "1824b125",
+      "source": "电涡流传感器",
+      "relation": "used_in",
+      "target": "液氧泵",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "液氧泵专用电涡流传感器...极端环境为液氧（-183℃）、强氧化性、高压",
+      "category": "use_case"
+    },
+    {
+      "id": "5f1fc5ce",
+      "source": "六足平台",
+      "relation": "uses",
+      "target": "pl200-6",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "阶段为尺蠖六足；驱动方式为尺蠖电机（PL200-6）",
+      "category": "architecture"
+    },
+    {
+      "id": "HEB-640--e282ee5c",
+      "source": "heb-640",
+      "relation": "uses",
+      "target": "直流无刷电机",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "阶段为电磁轻载六足（HEB-640）；驱动方式为直流无刷电机",
+      "category": "architecture"
+    },
+    {
+      "id": "1e737276",
+      "source": "六足平台",
+      "relation": "uses",
+      "target": "丝杠",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "阶段为电磁重载六足（在研）；驱动方式为直流无刷+丝杠",
+      "category": "architecture"
+    },
+    {
+      "id": "41262c58",
+      "source": "尺蠖电机",
+      "relation": "uses",
+      "target": "直线滚动导轨",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "解决方案为微型直线滚动导轨替代简易螺钉导向，消除背隙",
+      "category": "architecture"
+    },
+    {
+      "id": "03654e1a",
+      "source": "直线滚动导轨",
+      "relation": "prevents",
+      "target": "背隙",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "微型直线滚动导轨替代简易螺钉导向，消除背隙，寿命提升数个数量级",
+      "category": "capability"
+    },
+    {
+      "id": "40683460",
+      "source": "尺蠖电机",
+      "relation": "uses",
+      "target": "非对称电压波形",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "解决方案为差动/并联驱动结构+非对称电压波形",
+      "category": "architecture"
+    },
+    {
+      "id": "XYRz___--ab6f3632",
+      "source": "xyrz压电台",
+      "relation": "used_in",
+      "target": "晶圆对准",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "晶圆对准XYRz压电台：从部件到模组的价值跃升",
+      "category": "use_case"
+    },
+    {
+      "id": "XYRz___--e859b1ce",
+      "source": "xyrz压电台",
+      "relation": "provides",
+      "target": "内闭环运动模组",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "见行优化方案为承接安装与调试，交付内闭环运动模组",
+      "category": "capability"
+    },
+    {
+      "id": "efb5e8b4",
+      "source": "内闭环运动模组",
+      "relation": "has_capability",
+      "target": "俯仰偏摆±8μrad以内",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "优化后性能为重复精度单向±1nm/双向±3nm，俯仰偏摆±8μrad以内",
+      "category": "capability"
+    },
+    {
+      "id": "MES--d051a186",
+      "source": "mes",
+      "relation": "used_in",
+      "target": "生产追溯",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "重塑了规则和系统（研发轨道、生产追溯...口头传令→MES数字神经",
+      "category": "use_case"
+    },
+    {
+      "id": "59d3bb5f",
+      "source": "敏捷协作",
+      "relation": "uses",
+      "target": "kpi",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "四项措施为制度保障（KPI联动）、高效沟通",
+      "category": "architecture"
+    },
+    {
+      "id": "572b53f4",
+      "source": "敏捷协作",
+      "relation": "uses",
+      "target": "四级响应",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "四项措施包括高效沟通（四级响应：即时/迭代/专项/直达）",
+      "category": "architecture"
+    },
+    {
+      "id": "2b1c312a",
+      "source": "流程再造",
+      "relation": "uses",
+      "target": "秒批",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "四项措施包括流程再造（下放/秒批/时段自选）",
+      "category": "architecture"
+    },
+    {
+      "id": "068a7b2d",
+      "source": "敏捷协作",
+      "relation": "uses",
+      "target": "ab岗",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "四项措施包括高效执行（AB岗、一专多能）",
+      "category": "architecture"
+    },
+    {
+      "id": "286ed6fa",
+      "source": "第一性原理",
+      "relation": "used_in",
+      "target": "战略事项决策",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "战略事项慢思考（第一性原理、系统性风险、机会成本）",
+      "category": "use_case"
+    },
+    {
+      "id": "dcecf469",
+      "source": "容错文化",
+      "relation": "used_in",
+      "target": "审批权下放配套",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "新要求为决策能力提升、配套机制完善、容错文化培育",
+      "category": "use_case"
+    },
+    {
+      "id": "00b274d7",
+      "source": "闭环模式",
+      "relation": "used_in",
+      "target": "新人培训",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "安全防线为新人培训闭环模式（隐患案例+模拟场景）",
+      "category": "use_case"
+    },
+    {
+      "id": "e792e157",
+      "source": "一人一机一档",
+      "relation": "used_in",
+      "target": "安全生产管理",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "安全防线包括“一人一机一档”；自2019年至今生产安全事故“零记录”",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 6643,
+    "output_tokens": 8957,
+    "total_tokens": 15600,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 162250,
+    "finish_reason": "stop"
+  }
+}

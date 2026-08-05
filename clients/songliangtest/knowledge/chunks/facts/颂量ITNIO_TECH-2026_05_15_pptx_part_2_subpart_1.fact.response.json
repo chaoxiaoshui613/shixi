@@ -1,0 +1,71 @@
+{
+  "edges": [
+    {
+      "id": "d2876a5d",
+      "source": "营销短信",
+      "relation": "provides",
+      "target": "新品推广触达更广",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "应用颂量营销短信进行新品推广，新品触达范围更广",
+      "category": "capability"
+    },
+    {
+      "id": "9cfe93ce",
+      "source": "短信验证码",
+      "relation": "provides",
+      "target": "回填率提升至80%以上",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "使用颂量短信验证码，东南亚各国回填率提升至80%以上",
+      "category": "capability"
+    },
+    {
+      "id": "2483c517",
+      "source": "短信验证码",
+      "relation": "provides",
+      "target": "用户数据真实性提高60%",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量短信验证码，留存更多真实用户数据和信息，用户数据真实性提高60%",
+      "category": "capability"
+    },
+    {
+      "id": "d8f95de7",
+      "source": "短信验证码",
+      "relation": "used_in",
+      "target": "东南亚地区",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "方案应用 应用区域：东南亚地区 短信验证码",
+      "category": "use_case"
+    },
+    {
+      "id": "ERP--6ebed969",
+      "source": "erp",
+      "relation": "provides",
+      "target": "订单处理进销存管理",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "店小秘旗下专为东南亚卖家打造的本土电商ERP，主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "capability"
+    },
+    {
+      "id": "ERP--6ca425d1",
+      "source": "erp",
+      "relation": "used_in",
+      "target": "东南亚跨境电商",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "店小秘旗下专为东南亚卖家打造的本土电商ERP",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1032,
+    "output_tokens": 3400,
+    "total_tokens": 4432,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 26610
+  }
+}

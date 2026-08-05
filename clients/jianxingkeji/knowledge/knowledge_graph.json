@@ -1,0 +1,1341 @@
+{
+  "meta": {
+    "format_version": "1.0",
+    "generated_at": "2026-08-04",
+    "source_docs": [
+      "见行科技（ACTUSTECH）品牌素材库.md"
+    ],
+    "entity_count": 39,
+    "edge_count": 109
+  },
+  "entities": [
+    {
+      "id": "电涡流位移传感",
+      "name": "电涡流位移传感",
+      "type": "concept",
+      "observations": [
+        "利用电涡流效应测量导体表面与探头间距离的高精度位移测量技术，常用于微小间隙和振动监测。",
+        "变体: Eddy current displacement sensing"
+      ]
+    },
+    {
+      "id": "电容位移传感",
+      "name": "电容位移传感",
+      "type": "concept",
+      "observations": [
+        "通过检测电容变化来测量位移的高精度传感技术，可实现纳米级甚至亚纳米级分辨率。",
+        "变体: Capacitive displacement sensing"
+      ]
+    },
+    {
+      "id": "压电致动",
+      "name": "压电致动",
+      "type": "concept",
+      "observations": [
+        "利用压电材料在电场作用下产生形变的原理驱动机械运动的精密致动技术。",
+        "变体: Piezoelectric actuation"
+      ]
+    },
+    {
+      "id": "柔性铰链台",
+      "name": "柔性铰链台",
+      "type": "concept",
+      "observations": [
+        "采用柔性铰链结构实现无摩擦、无间隙精密导向的微位移平台，常用于纳米定位。",
+        "变体: Flexure hinge stage"
+      ]
+    },
+    {
+      "id": "线性促动器",
+      "name": "线性促动器",
+      "type": "concept",
+      "observations": [
+        "将电信号转换为直线位移的精密执行器件，可在纳米尺度上提供可控运动。",
+        "变体: Linear actuator"
+      ]
+    },
+    {
+      "id": "六足平台",
+      "name": "六足平台",
+      "type": "concept",
+      "observations": [
+        "由六条可独立伸缩的支腿组成的并联运动平台，可实现多自由度、高精度的空间定位。",
+        "变体: Hexapod platform"
+      ]
+    },
+    {
+      "id": "超低温漂",
+      "name": "超低温漂",
+      "type": "concept",
+      "observations": [
+        "指传感器或电路输出随温度变化极小的特性，是精密测量的关键指标。",
+        "变体: Ultra-low temperature drift"
+      ]
+    },
+    {
+      "id": "低噪声电路",
+      "name": "低噪声电路",
+      "type": "concept",
+      "observations": [
+        "自身引入电噪声极低的电路设计，以保证微弱信号的测量精度和分辨率。",
+        "变体: Low-noise circuit"
+      ]
+    },
+    {
+      "id": "内置温度补偿模块",
+      "name": "内置温度补偿模块",
+      "type": "concept",
+      "observations": [
+        "集成在传感器或系统中的温度校准单元，用于实时修正温度变化引起的测量误差。",
+        "变体: Built-in temperature compensation module"
+      ]
+    },
+    {
+      "id": "id芯片即插即用",
+      "name": "ID芯片即插即用",
+      "type": "concept",
+      "observations": [
+        "通过内置身份识别芯片使设备接入后自动识别配置、无需手动设置的功能，提升部署效率。",
+        "变体: ID chip plug-and-play"
+      ]
+    },
+    {
+      "id": "真空/高真空兼容",
+      "name": "真空/高真空兼容",
+      "type": "concept",
+      "observations": [
+        "设备可在真空或高真空环境下正常工作，需要特殊材料、封装和散热设计。",
+        "变体: Vacuum / high-vacuum compatibility"
+      ]
+    },
+    {
+      "id": "极端环境定制",
+      "name": "极端环境定制",
+      "type": "concept",
+      "observations": [
+        "针对高温、低温、辐射、强振动等极端工况进行专门设计和制造的能力。",
+        "变体: Extreme environment customization"
+      ]
+    },
+    {
+      "id": "c202",
+      "name": "C202",
+      "type": "product",
+      "observations": [
+        "见行科技的一款电容位移传感器平台，支持级联扩展以实现多通道同步测量。",
+        "变体: C202 platform"
+      ]
+    },
+    {
+      "id": "ct3001",
+      "name": "CT3001",
+      "type": "product",
+      "observations": [
+        "由3台C202级联组成的电容传感控制器方案，用于更高通道数的同步测量。",
+        "变体: CT3001 controller"
+      ]
+    },
+    {
+      "id": "级联方案",
+      "name": "级联方案",
+      "type": "concept",
+      "observations": [
+        "将多台设备（如传感器或控制器）串联或并联组合，以扩展通道数和系统能力的集成方式。",
+        "变体: Cascade configuration, Daisy-chain setup"
+      ]
+    },
+    {
+      "id": "上位机软件",
+      "name": "上位机软件",
+      "type": "concept",
+      "observations": [
+        "运行在PC等上位设备上的控制与数据处理软件，用于参数设置、波形编辑和数据可视化。",
+        "变体: Host computer software, Upper computer software"
+      ]
+    },
+    {
+      "id": "波形编辑",
+      "name": "波形编辑",
+      "type": "concept",
+      "observations": [
+        "在控制软件中自定义输出波形（如正弦、梯形、自定义轨迹）的功能，用于精密运动控制。",
+        "变体: Waveform editing"
+      ]
+    },
+    {
+      "id": "伺服参数自整定",
+      "name": "伺服参数自整定",
+      "type": "concept",
+      "observations": [
+        "控制系统根据对象特性自动调整伺服回路参数（如PID增益）的功能，简化调试并提高控制性能。",
+        "变体: Servo parameter auto-tuning"
+      ]
+    },
+    {
+      "id": "自动找零",
+      "name": "自动找零",
+      "type": "concept",
+      "observations": [
+        "系统自动定位零点位置并完成偏移校准的功能，是精密测量和控制中的常用初始化操作。",
+        "变体: Auto-zero, Automatic zero adjustment"
+      ]
+    },
+    {
+      "id": "多通道控制",
+      "name": "多通道控制",
+      "type": "concept",
+      "observations": [
+        "对多个传感器或执行器进行同步或独立控制的能力，适用于复杂精密系统。",
+        "变体: Multi-channel control"
+      ]
+    },
+    {
+      "id": "需求对接“四问法”",
+      "name": "需求对接“四问法”",
+      "type": "jargon",
+      "observations": [
+        "销售和技术支持中用于明确客户需求的一组提问框架：为什么现在做、什么环境、怎么接入、什么叫成功。",
+        "变体: Four-question method"
+      ]
+    },
+    {
+      "id": "方案三件套",
+      "name": "方案三件套",
+      "type": "jargon",
+      "observations": [
+        "一套完整的解决方案交付物，包含需求清单、方案路径（A/B选项）及边界与风险说明。",
+        "变体: Three-piece solution package"
+      ]
+    },
+    {
+      "id": "六步走推进",
+      "name": "六步走推进",
+      "type": "jargon",
+      "observations": [
+        "一种标准项目推进流程：需求会→内部评审→方案报价→验收写入计划→进度通报→复盘沉淀。",
+        "变体: Six-step advancement"
+      ]
+    },
+    {
+      "id": "交付透明化",
+      "name": "交付透明化",
+      "type": "jargon",
+      "observations": [
+        "在项目实施过程中公开里程碑、风险和进度，确保客户随时掌握交付状态的做法。",
+        "变体: Delivery transparency"
+      ]
+    },
+    {
+      "id": "探头线圈电阻值",
+      "name": "探头线圈电阻值",
+      "type": "concept",
+      "observations": [
+        "电涡流传感器探头内部线圈的电阻值，随温度呈强相关性，可用于反推温度并进行补偿。",
+        "变体: Probe coil resistance"
+      ]
+    },
+    {
+      "id": "温度补偿",
+      "name": "温度补偿",
+      "type": "concept",
+      "observations": [
+        "通过测量温度并调整测量结果来抵消温度变化对测量精度影响的技术。",
+        "变体: Temperature compensation"
+      ]
+    },
+    {
+      "id": "运放",
+      "name": "运放",
+      "type": "acronym",
+      "observations": [
+        "运算放大器的简称，用于信号调理和放大，在精密测量电路中要求低温漂、低噪声。",
+        "变体: 运算放大器, Operational Amplifier, OP Amp"
+      ]
+    },
+    {
+      "id": "温补晶振",
+      "name": "温补晶振",
+      "type": "acronym",
+      "observations": [
+        "温度补偿晶体振荡器的简称，能在宽温度范围内保持高稳定度的时钟频率，常用于精密电子系统。",
+        "变体: 温度补偿晶体振荡器, TCXO"
+      ]
+    },
+    {
+      "id": "滤波",
+      "name": "滤波",
+      "type": "concept",
+      "observations": [
+        "通过电路或算法滤除信号中不需要的频率分量，以提取有效测量信号的过程。",
+        "变体: Filtering"
+      ]
+    },
+    {
+      "id": "信号处理",
+      "name": "信号处理",
+      "type": "concept",
+      "observations": [
+        "对传感器输出的电信号进行放大、滤波、转换、计算等一系列处理，以获得可用的测量结果。",
+        "变体: Signal processing"
+      ]
+    },
+    {
+      "id": "精密绕线",
+      "name": "精密绕线",
+      "type": "concept",
+      "observations": [
+        "以高精度工艺绕制传感器线圈，保证线圈的电感和电阻特性一致性和稳定性。",
+        "变体: Precision winding"
+      ]
+    },
+    {
+      "id": "温度系数",
+      "name": "温度系数",
+      "type": "concept",
+      "observations": [
+        "衡量物理量随温度变化速率的参数，在传感器中常用于指示温度稳定性，单位通常为%FS/℃。",
+        "变体: Temperature coefficient"
+      ]
+    },
+    {
+      "id": "电路优化",
+      "name": "电路优化",
+      "type": "term",
+      "observations": [
+        "自动从事实抽取创建（作为目标）: 温补晶振 → used_in"
+      ]
+    },
+    {
+      "id": "制造保障",
+      "name": "制造保障",
+      "type": "term",
+      "observations": [
+        "自动从事实抽取创建（作为目标）: 精密绕线 → used_in"
+      ]
+    },
+    {
+      "id": "≤±0.02%fs/℃",
+      "name": "≤±0.02%fs/℃",
+      "type": "term",
+      "observations": [
+        "自动从事实抽取创建（作为目标）: 温度系数 → has_capability"
+      ]
+    },
+    {
+      "id": "明确客户需求",
+      "name": "明确客户需求",
+      "type": "term",
+      "observations": [
+        "自动从事实抽取创建（作为目标）: 需求对接“四问法” → provides"
+      ]
+    },
+    {
+      "id": "需求清单及方案路径",
+      "name": "需求清单及方案路径",
+      "type": "term",
+      "observations": [
+        "自动从事实抽取创建（作为目标）: 方案三件套 → provides"
+      ]
+    },
+    {
+      "id": "标准项目推进流程",
+      "name": "标准项目推进流程",
+      "type": "term",
+      "observations": [
+        "自动从事实抽取创建（作为目标）: 六步走推进 → provides"
+      ]
+    },
+    {
+      "id": "风险预警与进度通报",
+      "name": "风险预警与进度通报",
+      "type": "term",
+      "observations": [
+        "自动从事实抽取创建（作为目标）: 交付透明化 → provides"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "52408aab",
+      "source": "电涡流位移传感",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "利用电涡流效应测量导体表面与探头间距离的高精度位移测量技术，常用于微小间隙和振动监测。"
+    },
+    {
+      "id": "ed97df52",
+      "source": "电涡流位移传感",
+      "relation": "has_variant",
+      "target": "eddy_current_displacement_sensing",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "07680495",
+      "source": "电容位移传感",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "通过检测电容变化来测量位移的高精度传感技术，可实现纳米级甚至亚纳米级分辨率。"
+    },
+    {
+      "id": "11119d8f",
+      "source": "电容位移传感",
+      "relation": "has_variant",
+      "target": "capacitive_displacement_sensing",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "2ea9ba71",
+      "source": "压电致动",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "利用压电材料在电场作用下产生形变的原理驱动机械运动的精密致动技术。"
+    },
+    {
+      "id": "a0754526",
+      "source": "压电致动",
+      "relation": "has_variant",
+      "target": "piezoelectric_actuation",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "d1630e4e",
+      "source": "柔性铰链台",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "采用柔性铰链结构实现无摩擦、无间隙精密导向的微位移平台，常用于纳米定位。"
+    },
+    {
+      "id": "df650ddf",
+      "source": "柔性铰链台",
+      "relation": "has_variant",
+      "target": "flexure_hinge_stage",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "abfde061",
+      "source": "线性促动器",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "将电信号转换为直线位移的精密执行器件，可在纳米尺度上提供可控运动。"
+    },
+    {
+      "id": "ae63eafa",
+      "source": "线性促动器",
+      "relation": "has_variant",
+      "target": "linear_actuator",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "91857d81",
+      "source": "六足平台",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "由六条可独立伸缩的支腿组成的并联运动平台，可实现多自由度、高精度的空间定位。"
+    },
+    {
+      "id": "0761fb8f",
+      "source": "六足平台",
+      "relation": "has_variant",
+      "target": "hexapod_platform",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "bb21018d",
+      "source": "超低温漂",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "指传感器或电路输出随温度变化极小的特性，是精密测量的关键指标。"
+    },
+    {
+      "id": "031b8df1",
+      "source": "超低温漂",
+      "relation": "has_variant",
+      "target": "ultra-low_temperature_drift",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "ebcef521",
+      "source": "低噪声电路",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "自身引入电噪声极低的电路设计，以保证微弱信号的测量精度和分辨率。"
+    },
+    {
+      "id": "99d51be1",
+      "source": "低噪声电路",
+      "relation": "has_variant",
+      "target": "low-noise_circuit",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "c5bab26c",
+      "source": "内置温度补偿模块",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "集成在传感器或系统中的温度校准单元，用于实时修正温度变化引起的测量误差。"
+    },
+    {
+      "id": "74e4a6ac",
+      "source": "内置温度补偿模块",
+      "relation": "has_variant",
+      "target": "built-in_temperature_compensation_module",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "eecaa09e",
+      "source": "id芯片即插即用",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "通过内置身份识别芯片使设备接入后自动识别配置、无需手动设置的功能，提升部署效率。"
+    },
+    {
+      "id": "53ee0c87",
+      "source": "id芯片即插即用",
+      "relation": "has_variant",
+      "target": "id_chip_plug-and-play",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "80f8fd7f",
+      "source": "真空/高真空兼容",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "设备可在真空或高真空环境下正常工作，需要特殊材料、封装和散热设计。"
+    },
+    {
+      "id": "e9008a92",
+      "source": "真空/高真空兼容",
+      "relation": "has_variant",
+      "target": "vacuum_/_high-vacuum_compatibility",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "d1a23325",
+      "source": "极端环境定制",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "针对高温、低温、辐射、强振动等极端工况进行专门设计和制造的能力。"
+    },
+    {
+      "id": "effee1dc",
+      "source": "极端环境定制",
+      "relation": "has_variant",
+      "target": "extreme_environment_customization",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "c202--b524fc48",
+      "source": "c202",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "见行科技的一款电容位移传感器平台，支持级联扩展以实现多通道同步测量。"
+    },
+    {
+      "id": "c202--cbbfabf3",
+      "source": "c202",
+      "relation": "has_variant",
+      "target": "c202_platform",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "ct3001--3e024ee6",
+      "source": "ct3001",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "由3台C202级联组成的电容传感控制器方案，用于更高通道数的同步测量。"
+    },
+    {
+      "id": "ct3001--d76b4310",
+      "source": "ct3001",
+      "relation": "has_variant",
+      "target": "ct3001_controller",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "d7646a71",
+      "source": "级联方案",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "将多台设备（如传感器或控制器）串联或并联组合，以扩展通道数和系统能力的集成方式。"
+    },
+    {
+      "id": "aca4d8b9",
+      "source": "级联方案",
+      "relation": "has_variant",
+      "target": "cascade_configuration",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "1f082922",
+      "source": "级联方案",
+      "relation": "has_variant",
+      "target": "daisy-chain_setup",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "959bb735",
+      "source": "上位机软件",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "运行在PC等上位设备上的控制与数据处理软件，用于参数设置、波形编辑和数据可视化。"
+    },
+    {
+      "id": "1fd5a122",
+      "source": "上位机软件",
+      "relation": "has_variant",
+      "target": "host_computer_software",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "44e2db7e",
+      "source": "上位机软件",
+      "relation": "has_variant",
+      "target": "upper_computer_software",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "08b36e65",
+      "source": "波形编辑",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "在控制软件中自定义输出波形（如正弦、梯形、自定义轨迹）的功能，用于精密运动控制。"
+    },
+    {
+      "id": "f8c3d242",
+      "source": "波形编辑",
+      "relation": "has_variant",
+      "target": "waveform_editing",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "4dd6faad",
+      "source": "伺服参数自整定",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "控制系统根据对象特性自动调整伺服回路参数（如PID增益）的功能，简化调试并提高控制性能。"
+    },
+    {
+      "id": "db59c8c1",
+      "source": "伺服参数自整定",
+      "relation": "has_variant",
+      "target": "servo_parameter_auto-tuning",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "099dcfbe",
+      "source": "自动找零",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "系统自动定位零点位置并完成偏移校准的功能，是精密测量和控制中的常用初始化操作。"
+    },
+    {
+      "id": "4b536de4",
+      "source": "自动找零",
+      "relation": "has_variant",
+      "target": "auto-zero",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "3ae9c355",
+      "source": "自动找零",
+      "relation": "has_variant",
+      "target": "automatic_zero_adjustment",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "1ba590a5",
+      "source": "多通道控制",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "对多个传感器或执行器进行同步或独立控制的能力，适用于复杂精密系统。"
+    },
+    {
+      "id": "7e419001",
+      "source": "多通道控制",
+      "relation": "has_variant",
+      "target": "multi-channel_control",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "3217dc95",
+      "source": "需求对接“四问法”",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "销售和技术支持中用于明确客户需求的一组提问框架：为什么现在做、什么环境、怎么接入、什么叫成功。"
+    },
+    {
+      "id": "f50ff638",
+      "source": "需求对接“四问法”",
+      "relation": "has_variant",
+      "target": "four-question_method",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "25536e34",
+      "source": "方案三件套",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "一套完整的解决方案交付物，包含需求清单、方案路径（A/B选项）及边界与风险说明。"
+    },
+    {
+      "id": "03bb318a",
+      "source": "方案三件套",
+      "relation": "has_variant",
+      "target": "three-piece_solution_package",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "556922d5",
+      "source": "六步走推进",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "一种标准项目推进流程：需求会→内部评审→方案报价→验收写入计划→进度通报→复盘沉淀。"
+    },
+    {
+      "id": "3350cc81",
+      "source": "六步走推进",
+      "relation": "has_variant",
+      "target": "six-step_advancement",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "bd32fc0a",
+      "source": "交付透明化",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "在项目实施过程中公开里程碑、风险和进度，确保客户随时掌握交付状态的做法。"
+    },
+    {
+      "id": "9690d4f1",
+      "source": "交付透明化",
+      "relation": "has_variant",
+      "target": "delivery_transparency",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "5ef256fd",
+      "source": "探头线圈电阻值",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "电涡流传感器探头内部线圈的电阻值，随温度呈强相关性，可用于反推温度并进行补偿。"
+    },
+    {
+      "id": "f4fe2648",
+      "source": "探头线圈电阻值",
+      "relation": "has_variant",
+      "target": "probe_coil_resistance",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "5f13e447",
+      "source": "温度补偿",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "通过测量温度并调整测量结果来抵消温度变化对测量精度影响的技术。"
+    },
+    {
+      "id": "eaa95047",
+      "source": "温度补偿",
+      "relation": "has_variant",
+      "target": "temperature_compensation",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "e0a04fb6",
+      "source": "运放",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "运算放大器的简称，用于信号调理和放大，在精密测量电路中要求低温漂、低噪声。"
+    },
+    {
+      "id": "c942ba3b",
+      "source": "运放",
+      "relation": "has_variant",
+      "target": "运算放大器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "73043309",
+      "source": "运放",
+      "relation": "has_variant",
+      "target": "operational_amplifier",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "79a9a255",
+      "source": "运放",
+      "relation": "has_variant",
+      "target": "op_amp",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "176d328a",
+      "source": "温补晶振",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "温度补偿晶体振荡器的简称，能在宽温度范围内保持高稳定度的时钟频率，常用于精密电子系统。"
+    },
+    {
+      "id": "30f0dc68",
+      "source": "温补晶振",
+      "relation": "has_variant",
+      "target": "温度补偿晶体振荡器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "1dc2ee0a",
+      "source": "温补晶振",
+      "relation": "has_variant",
+      "target": "tcxo",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "eb6ffba9",
+      "source": "滤波",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "通过电路或算法滤除信号中不需要的频率分量，以提取有效测量信号的过程。"
+    },
+    {
+      "id": "7ad9cd9c",
+      "source": "滤波",
+      "relation": "has_variant",
+      "target": "filtering",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "0eba5f23",
+      "source": "信号处理",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "对传感器输出的电信号进行放大、滤波、转换、计算等一系列处理，以获得可用的测量结果。"
+    },
+    {
+      "id": "c4f2829e",
+      "source": "信号处理",
+      "relation": "has_variant",
+      "target": "signal_processing",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "6ab5582a",
+      "source": "精密绕线",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "以高精度工艺绕制传感器线圈，保证线圈的电感和电阻特性一致性和稳定性。"
+    },
+    {
+      "id": "8e948c07",
+      "source": "精密绕线",
+      "relation": "has_variant",
+      "target": "precision_winding",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "eb2c6537",
+      "source": "温度系数",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "衡量物理量随温度变化速率的参数，在传感器中常用于指示温度稳定性，单位通常为%FS/℃。"
+    },
+    {
+      "id": "2ac54bf3",
+      "source": "温度系数",
+      "relation": "has_variant",
+      "target": "temperature_coefficient",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md"
+    },
+    {
+      "id": "CT3001--527572bb",
+      "source": "ct3001",
+      "relation": "uses",
+      "target": "级联方案",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "CT3001为3台C202级联方案",
+      "category": "architecture"
+    },
+    {
+      "id": "CT3001--1a31f2ed",
+      "source": "ct3001",
+      "relation": "provides",
+      "target": "多通道控制",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "实现更高通道数的同步测量需求",
+      "category": "capability"
+    },
+    {
+      "id": "C202--d45d7652",
+      "source": "c202",
+      "relation": "supports",
+      "target": "级联方案",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "展现了C202平台在系统集成中的扩展能力",
+      "category": "architecture"
+    },
+    {
+      "id": "fb05bc04",
+      "source": "上位机软件",
+      "relation": "provides",
+      "target": "波形编辑",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "功能：波形编辑",
+      "category": "capability"
+    },
+    {
+      "id": "14b85ee0",
+      "source": "上位机软件",
+      "relation": "provides",
+      "target": "伺服参数自整定",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "功能：...伺服参数自整定",
+      "category": "capability"
+    },
+    {
+      "id": "dd9db278",
+      "source": "上位机软件",
+      "relation": "provides",
+      "target": "自动找零",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "功能：...自动找零",
+      "category": "capability"
+    },
+    {
+      "id": "72ca90cb",
+      "source": "上位机软件",
+      "relation": "provides",
+      "target": "多通道控制",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "功能：...多通道控制",
+      "category": "capability"
+    },
+    {
+      "id": "7e759504",
+      "source": "探头线圈电阻值",
+      "relation": "used_in",
+      "target": "温度补偿",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "利用探头线圈电阻值（R）与温度（T）的强相关性...进行动态补偿",
+      "category": "architecture"
+    },
+    {
+      "id": "2179ecbd",
+      "source": "运放",
+      "relation": "has_capability",
+      "target": "超低温漂",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "精选低温漂运放",
+      "category": "capability"
+    },
+    {
+      "id": "fca19309",
+      "source": "温补晶振",
+      "relation": "used_in",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "电路优化：精选低温漂运放、温补晶振",
+      "category": "architecture"
+    },
+    {
+      "id": "aa4ed008",
+      "source": "滤波",
+      "relation": "used_in",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "优化滤波与信号处理",
+      "category": "architecture"
+    },
+    {
+      "id": "fb16b8c3",
+      "source": "信号处理",
+      "relation": "used_in",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "优化滤波与信号处理",
+      "category": "architecture"
+    },
+    {
+      "id": "8bcfb72b",
+      "source": "精密绕线",
+      "relation": "used_in",
+      "target": "制造保障",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "制造保障：精密绕线",
+      "category": "architecture"
+    },
+    {
+      "id": "0099fd9e",
+      "source": "温度系数",
+      "relation": "has_capability",
+      "target": "≤±0.02%fs/℃",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "平均温度系数≤±0.02%FS/℃",
+      "category": "capability"
+    },
+    {
+      "id": "d7cbc55c",
+      "source": "柔性铰链台",
+      "relation": "part_of",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "architecture"
+    },
+    {
+      "id": "9aa1df96",
+      "source": "线性促动器",
+      "relation": "part_of",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "architecture"
+    },
+    {
+      "id": "0d13be26",
+      "source": "需求对接“四问法”",
+      "relation": "provides",
+      "target": "明确客户需求",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "需求对接“四问法”：为什么现在做？什么环境？怎么接入？什么叫成功？",
+      "category": "use_case"
+    },
+    {
+      "id": "7f8ebab1",
+      "source": "方案三件套",
+      "relation": "provides",
+      "target": "需求清单及方案路径",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "方案三件套：需求清单（结构化）、方案路径（A/B选项）、边界与风险说明",
+      "category": "use_case"
+    },
+    {
+      "id": "7c838cb7",
+      "source": "六步走推进",
+      "relation": "provides",
+      "target": "标准项目推进流程",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "六步走推进：需求会→内部评审→方案报价→验收写入计划→进度通报→复盘沉淀",
+      "category": "use_case"
+    },
+    {
+      "id": "9382836a",
+      "source": "交付透明化",
+      "relation": "provides",
+      "target": "风险预警与进度通报",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "交付透明化：开工对齐里程碑，提前风险预警，固定频率通报",
+      "category": "use_case"
+    },
+    {
+      "id": "ct3001:is_a:级联方案",
+      "source": "ct3001",
+      "relation": "is_a",
+      "target": "级联方案",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "CT3001为3台C202级联方案",
+      "category": "relation"
+    },
+    {
+      "id": "c202:part_of:ct3001",
+      "source": "c202",
+      "relation": "part_of",
+      "target": "ct3001",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "CT3001为3台C202级联方案",
+      "category": "relation"
+    },
+    {
+      "id": "波形编辑:part_of:上位机软件",
+      "source": "波形编辑",
+      "relation": "part_of",
+      "target": "上位机软件",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "上位机软件...功能：波形编辑、伺服参数自整定、实时传感器数据显示、自动找零、多通道控制等。",
+      "category": "relation"
+    },
+    {
+      "id": "伺服参数自整定:part_of:上位机软件",
+      "source": "伺服参数自整定",
+      "relation": "part_of",
+      "target": "上位机软件",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "上位机软件...功能：波形编辑、伺服参数自整定、实时传感器数据显示、自动找零、多通道控制等。",
+      "category": "relation"
+    },
+    {
+      "id": "自动找零:part_of:上位机软件",
+      "source": "自动找零",
+      "relation": "part_of",
+      "target": "上位机软件",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "上位机软件...功能：波形编辑、伺服参数自整定、实时传感器数据显示、自动找零、多通道控制等。",
+      "category": "relation"
+    },
+    {
+      "id": "多通道控制:part_of:上位机软件",
+      "source": "多通道控制",
+      "relation": "part_of",
+      "target": "上位机软件",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "上位机软件...功能：波形编辑、伺服参数自整定、实时传感器数据显示、自动找零、多通道控制等。",
+      "category": "relation"
+    },
+    {
+      "id": "需求对接“四问法”:enhances:明确客户需求",
+      "source": "需求对接“四问法”",
+      "relation": "enhances",
+      "target": "明确客户需求",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "需求对接“四问法”：为什么现在做？什么环境？怎么接入？什么叫成功？",
+      "category": "relation"
+    },
+    {
+      "id": "方案三件套:enhances:需求清单及方案路径",
+      "source": "方案三件套",
+      "relation": "enhances",
+      "target": "需求清单及方案路径",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "方案三件套：需求清单（结构化）、方案路径（A/B选项）、边界与风险说明",
+      "category": "relation"
+    },
+    {
+      "id": "六步走推进:enhances:标准项目推进流程",
+      "source": "六步走推进",
+      "relation": "enhances",
+      "target": "标准项目推进流程",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "六步走推进：需求会→内部评审→方案报价→验收写入计划→进度通报→复盘沉淀",
+      "category": "relation"
+    },
+    {
+      "id": "交付透明化:enhances:风险预警与进度通报",
+      "source": "交付透明化",
+      "relation": "enhances",
+      "target": "风险预警与进度通报",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "交付透明化：开工对齐里程碑，提前风险预警，固定频率通报",
+      "category": "relation"
+    },
+    {
+      "id": "温度补偿:depends_on:探头线圈电阻值",
+      "source": "温度补偿",
+      "relation": "depends_on",
+      "target": "探头线圈电阻值",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "利用探头线圈电阻值（R）与温度（T）的强相关性，实时监测R值反演温度变化，对原始测量信号（基于电感L）进行动态补偿。",
+      "category": "relation"
+    },
+    {
+      "id": "运放:part_of:电路优化",
+      "source": "运放",
+      "relation": "part_of",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "电路优化：精选低温漂运放、温补晶振，优化滤波与信号处理。",
+      "category": "relation"
+    },
+    {
+      "id": "温补晶振:part_of:电路优化",
+      "source": "温补晶振",
+      "relation": "part_of",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "电路优化：精选低温漂运放、温补晶振，优化滤波与信号处理。",
+      "category": "relation"
+    },
+    {
+      "id": "滤波:part_of:电路优化",
+      "source": "滤波",
+      "relation": "part_of",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "电路优化：精选低温漂运放、温补晶振，优化滤波与信号处理。",
+      "category": "relation"
+    },
+    {
+      "id": "信号处理:part_of:电路优化",
+      "source": "信号处理",
+      "relation": "part_of",
+      "target": "电路优化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "电路优化：精选低温漂运放、温补晶振，优化滤波与信号处理。",
+      "category": "relation"
+    },
+    {
+      "id": "精密绕线:part_of:制造保障",
+      "source": "精密绕线",
+      "relation": "part_of",
+      "target": "制造保障",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "制造保障：精密绕线、特殊封装、环境控制。",
+      "category": "relation"
+    },
+    {
+      "id": "≤±0.02%fs/℃:is_a:温度系数",
+      "source": "≤±0.02%fs/℃",
+      "relation": "is_a",
+      "target": "温度系数",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "平均温度系数≤±0.02%FS/℃。",
+      "category": "relation"
+    },
+    {
+      "id": "柔性铰链台:is_a:压电致动",
+      "source": "柔性铰链台",
+      "relation": "is_a",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "relation"
+    },
+    {
+      "id": "线性促动器:is_a:压电致动",
+      "source": "线性促动器",
+      "relation": "is_a",
+      "target": "压电致动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库.md",
+      "context": "压电致动（柔性铰链台、线性促动器、控制器等）",
+      "category": "relation"
+    }
+  ]
+}

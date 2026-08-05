@@ -1,0 +1,18 @@
+[
+  {
+    "at": "2026-07-30T16:35:58",
+    "event": "agent_started",
+    "command": [
+      "E:\\anaconda\\python.exe",
+      "-m",
+      "ingest.pipeline",
+      "--env-file",
+      "E:\\work\\doc2geo\\.env",
+      "--client-dir",
+      "E:\\work\\doc2geo\\clients\\baishan",
+      "--only",
+      "validate"
+    ],
+    "mode": "observe"
+  }
+]

@@ -1,0 +1,171 @@
+{
+  "edges": [
+    {
+      "id": "614d9bda",
+      "source": "营销短信",
+      "relation": "used_in",
+      "target": "新品推广",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "应用颂量营销短信进行新品推广，新品触达范围更广",
+      "category": "use_case"
+    },
+    {
+      "id": "80ca305e",
+      "source": "短信验证码",
+      "relation": "provides",
+      "target": "提升用户数据真实性",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量短信验证码，留存更多真实用户数据和信息，用户数据真实性提高60%",
+      "category": "capability"
+    },
+    {
+      "id": "1c6bcb99",
+      "source": "短信验证码",
+      "relation": "provides",
+      "target": "东南亚回填率超80%",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "使用颂量短信验证码，东南亚各国回填率提升至80%以上",
+      "category": "capability"
+    },
+    {
+      "id": "ERP--6bb5f688",
+      "source": "erp",
+      "relation": "used_in",
+      "target": "跨境电商",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "BigSeller... 专为东南亚卖家打造的本土电商ERP，主要为卖家提供采集搬家",
+      "category": "use_case"
+    },
+    {
+      "id": "d6fef96a",
+      "source": "跨境电商",
+      "relation": "uses",
+      "target": "erp",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "BigSeller... 行业：跨境电商... 专为东南亚卖家打造的本土电商ERP",
+      "category": "architecture"
+    },
+    {
+      "id": "8fe97d36",
+      "source": "语音验证码",
+      "relation": "provides",
+      "target": "提升验证信息回填率",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "短信+语音结合，验证信息回填率提高至80%",
+      "category": "capability"
+    },
+    {
+      "id": "6a51c9a2",
+      "source": "语音群呼",
+      "relation": "used_in",
+      "target": "催收与营销",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "语音群呼向客户传递营销/通知信息，催收/营销效率提升，节省人工外呼成本",
+      "category": "use_case"
+    },
+    {
+      "id": "99d979ad",
+      "source": "语音群呼",
+      "relation": "prevents",
+      "target": "人工外呼成本",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "语音群呼向客户传递营销/通知信息，催收/营销效率提升，节省人工外呼成本",
+      "category": "capability"
+    },
+    {
+      "id": "58fe259f",
+      "source": "通讯资源",
+      "relation": "provides",
+      "target": "偏远地区通信触达",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "借助颂量通讯资源，信息触达范围更广，满足更多偏远地区通信需求",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--44ced78a",
+      "source": "cpaas",
+      "relation": "uses",
+      "target": "分布式加密存储",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "高效、安全的CPaaS平台 集合短信、语音等服务，多区域多节点分布式加密存储",
+      "category": "architecture"
+    },
+    {
+      "id": "CPaaS--21318057",
+      "source": "cpaas",
+      "relation": "complies_with",
+      "target": "iso27001",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "高效、安全的CPaaS平台... ISO27001信息安全管理体系认证",
+      "category": "compliance"
+    },
+    {
+      "id": "8c0c7d75",
+      "source": "智能验证解决方案",
+      "relation": "provides",
+      "target": "国际短信语音服务",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "值得信赖的国际智能验证解决方案提供商 全球短信语音服务引领者",
+      "category": "capability"
+    },
+    {
+      "id": "b52e9abc",
+      "source": "出海企业",
+      "relation": "uses",
+      "target": "运营商直连通道",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源",
+      "category": "architecture"
+    },
+    {
+      "id": "ccc12894",
+      "source": "云呼叫中心",
+      "relation": "used_in",
+      "target": "金融科技",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "澎贝数科PalmPay 行业：金融科技... 方案应用... 云呼叫中心",
+      "category": "use_case"
+    },
+    {
+      "id": "b5d99a2d",
+      "source": "分布式加密存储",
+      "relation": "prevents",
+      "target": "单点故障和数据泄露",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "高效、安全的CPaaS平台 集合短信、语音等服务，多区域多节点分布式加密存储",
+      "category": "capability"
+    },
+    {
+      "id": "651f8f20",
+      "source": "运营商直连",
+      "relation": "provides",
+      "target": "重点国家直连资源",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "重点国家直连资源 东南亚、中东、南美洲、非洲等热门出海市场100+直连资源",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2521,
+    "output_tokens": 5942,
+    "total_tokens": 8463,
+    "model": "qwen3.7-plus",
+    "latency_ms": 101922
+  }
+}

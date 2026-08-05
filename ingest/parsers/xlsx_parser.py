@@ -40,8 +40,7 @@ def _sheet_rows(ws) -> list[list[str]]:
                 vals.append(str(v).strip())
             else:
                 vals.append(fill.get((row_idx, col_idx), ""))
-        if any(c for c in vals):
-            rows.append(vals)
+        rows.append(vals)
     return rows
 
 

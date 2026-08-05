@@ -31,6 +31,7 @@ class ParsedDoc:
     sections: list[Section]
     tables: list[Table]
     has_native_toc: bool = False
+    parser_backend: str = "builtin"
 
 
 class EnhancedEncoder(json.JSONEncoder):

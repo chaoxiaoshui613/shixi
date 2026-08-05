@@ -87,9 +87,11 @@ def parse(filepath: str) -> ParsedDoc:
         # Determine slide title and heading level
         slide_title = ""
         title_shape = slide.shapes.title
+        title_shape_id = None
         if title_shape and title_shape.has_text_frame:
             slide_title = title_shape.text.strip()
             font_pt = _font_size_pt(title_shape)
+            title_shape_id = title_shape.shape_id
         else:
             font_pt = None
 
@@ -97,6 +99,7 @@ def parse(filepath: str) -> ParsedDoc:
         if not slide_title:
             best_text = ""
             best_size = 0
+            best_shape_id = None
             for shape in _walk_shapes(slide.shapes):
                 if shape.has_text_frame:
                     pt = _font_size_pt(shape)
@@ -104,8 +107,10 @@ def parse(filepath: str) -> ParsedDoc:
                     if pt and pt > best_size and text:
                         best_size = pt
                         best_text = text
+                        best_shape_id = shape.shape_id
             slide_title = best_text or f"（第 {slide_index} 页）"
             font_pt = best_size if best_size > 0 else None
+            title_shape_id = best_shape_id
 
         level = _heading_level_from_text(slide_title, font_pt) or 1
 
@@ -121,7 +126,7 @@ def parse(filepath: str) -> ParsedDoc:
 
             if not shape.has_text_frame:
                 continue
-            if title_shape is not None and shape.shape_id == title_shape.shape_id:
+            if title_shape_id is not None and shape.shape_id == title_shape_id:
                 continue
 
             for para in shape.text_frame.paragraphs:

@@ -1,0 +1,1163 @@
+{
+  "meta": {
+    "generated_at": "2026-07-17",
+    "total_filled": 128,
+    "source": "tavily_search",
+    "missing_definitions_count": 65,
+    "orphan_entities_count": 63
+  },
+  "missing_definitions": [
+    {
+      "entity_id": "uuid",
+      "entity_name": "UUID",
+      "entity_type": "acronym",
+      "gap_type": "missing_definition",
+      "filled_content": "UUID 是通用唯一识别码（Universally Unique Identifier）的缩写，是一种软件建构的标准，亦为开放软件基金会组织在分布式计算环境领域的一部分。其目的，是让分布式系统中",
+      "source_url": "https://baike.baidu.com/item/UUID/5921266"
+    },
+    {
+      "entity_id": "端口转发",
+      "entity_name": "端口转发",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "在电脑网络中，端口转发或端口映射（英语：Port forwarding）是网络地址转换（NAT）的一种应用，当网络数据包穿越网关时，例如路由器或防火墙时，将带有IP地址和端口的连线请求",
+      "source_url": "https://zh.wikipedia.org/zh-hans/%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91"
+    },
+    {
+      "entity_id": "域名+端口转发",
+      "entity_name": "域名+端口转发",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "# 域名. **网域名称**（英语：Domain Name，简称：Domain），简称**域名**、**网域**，是由一串用点分隔的字符组成的互联网上某一台计算机或计算机组的名称，用于在数据传输时标识计算机的电子方位。域名可以说是一个IP地址的代称，目的是为了便于记忆后者。例如，`wikipedia.org`是一个域名。人们可以直接访问`wikipedia.org`来代替IP地址，然后域名系统（D",
+      "source_url": "https://zh.wikipedia.org/zh-hans/%E5%9F%9F%E5%90%8D"
+    },
+    {
+      "entity_id": "负载均衡模式",
+      "entity_name": "负载均衡模式",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "负载均衡(Load Balancing)是一种将网络流量、请求或工作负载分配到多个服务器或计算资源上的技术,旨在优化系统资源使用、最大化吞吐量、最小化响应",
+      "source_url": "https://www.smartx.com/glossary/load-balancer"
+    },
+    {
+      "entity_id": "轮询",
+      "entity_name": "轮询",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "轮询(Polling)是一种CPU决策如何提供周边设备服务的方式,又称“程控输入输出”(Programmed I/O)。轮询法的概念是:由CPU定时发出询问,依序询问",
+      "source_url": "https://baike.baidu.com/item/%E8%BD%AE%E8%AF%A2/6078469"
+    },
+    {
+      "entity_id": "getserveripandport接口",
+      "entity_name": "getServerIPAndPort接口",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "# 什么是API？. 更新时间: 2024-08-02 10:51:49. API（Application Programming Interface，应用程序编程接口）是一组规定和协议，它定义了不同软件应用或组件之间如何相互沟通和交互的方法。API可以视为一个中间件，它允许开发者访问和使用某些功能或数据，而无需了解背后的详细实现。阿里云API则是提供给开发者的一系列应用程序接口，使得开发者可以通",
+      "source_url": "https://www.aliyun.com/getting-started/what-is/what-is-api"
+    },
+    {
+      "entity_id": "本地代理",
+      "entity_name": "本地代理",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "本地代理组是将一个或多个本地代理划分到一个公共的连接池中。HiFlow在通信时会自动将连接内容平均分配给组内的所有可用代理。",
+      "source_url": "/goto?url=CAESbwHuR6pNMHhm4GhpJh_ZzrZG4eGsowrGVh2ESxVB1DMBYm0BkIP0OOm6n_4CDbeyTmV8LSnUFqxRqkEFhQL_uR6Kk0ujbRPBA00FDxKs6EsaTjC15-SVdEmuzhf6FaL_rPHlWfXRa1wu3FOfpr32UQ%3D%3D"
+    },
+    {
+      "entity_id": "x-forwarded-for",
+      "entity_name": "X-Forwarded-For",
+      "entity_type": "acronym",
+      "gap_type": "missing_definition",
+      "filled_content": "X-Forwarded-For （常缩写为XFF）是一个事实标准的HTTP请求头，用于标识通过HTTP代理或负载均衡器连接到Web服务器的客户端的原始IP地址。 名称中的\"X\"含义. 你可能好奇为什么",
+      "source_url": "https://www.fulu.press/card/%E7%BD%91%E7%BB%9C/%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%20X-Forwarded-For%EF%BC%9A%E4%BB%A3%E7%90%86%E8%83%8C%E5%90%8E%E7%9A%84%E7%9C%9F%E5%AE%9EIP%E8%BF%BD%E8%B8%AA"
+    },
+    {
+      "entity_id": "心跳机制",
+      "entity_name": "心跳机制",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "心跳机制是网络通信中用于维持连接有效性的基础技术，通过定期收发心跳包（小型数据包）确认节点在线状态。其核心原理为通信双方设置定时器，若超时未收到响应则判定连接",
+      "source_url": "https://baike.baidu.com/item/%E5%BF%83%E8%B7%B3%E6%9C%BA%E5%88%B6/2817701"
+    },
+    {
+      "entity_id": "tcp转发",
+      "entity_name": "TCP转发",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "什么是TCP 转发. 定义：TCP 转发就是把一个机器上的某个TCP 端口收到的流量，中间件或系统内核直接转发到另一台机器的某个TCP 端口。",
+      "source_url": "https://cloud.tencent.com/developer/article/2608175"
+    },
+    {
+      "entity_id": "灰度测试",
+      "entity_name": "灰度测试",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "最新推荐文章于 2026-07-09 15:13:17 发布. 原创 于 2024-01-02 09:26:02 发布·2.7k 阅读. 本内容遵循CC 4.0 BY-SA版权协议. 版权声明：本文为博主原创文章，遵循CC 4.0 BY-SA版权协议，转载请附上原文出处链接和本声明。. Image 12本文介绍了灰度测试在互联网软件开发中的应用，包括其定义、两种实施方式以及对研究团队的重要性。灰度",
+      "source_url": "https://blog.csdn.net/qq_15821487/article/details/135333101"
+    },
+    {
+      "entity_id": "websocket",
+      "entity_name": "WebSocket",
+      "entity_type": "acronym",
+      "gap_type": "missing_definition",
+      "filled_content": "WebSocket 是一种双向通信协议，在建立连接后，WebSocket 服务器和Browser/Client Agent 都能主动的向对方发送或接收数据，就像Socket 一样；; WebSocket 需要类似TCP 的客户端",
+      "source_url": "https://zhuanlan.zhihu.com/p/160910342"
+    },
+    {
+      "entity_id": "模拟器",
+      "entity_name": "模拟器",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "模拟器（英语：Emulator）是指通过软件虚拟，模拟其他平台硬件处理器的功能与指令集的程序，广义上指主要透过硬件或软件使得一台计算机系统（称作主host）在",
+      "source_url": "https://zh.moegirl.org.cn/%E6%A8%A1%E6%8B%9F%E5%99%A8"
+    },
+    {
+      "entity_id": "framework",
+      "entity_name": "framework",
+      "entity_type": "acronym",
+      "gap_type": "missing_definition",
+      "filled_content": "# Dylan(迪伦). # framework是什么东西？. 刚入程序员这行的同学们，famework是什么？下面一起学习一下这个名词。简单阅读了解大概就好了，网上文字讲解太多，摘取部分收录。. **框架**（framework）是一个基本概念上的结构，用于去解决或者处理复杂的问题。这个广泛的定义使用的十分流行，尤其在软件概念。框架也能用于机械结构。. 框架（Framework）是整个或部分系统",
+      "source_url": "https://www.cnblogs.com/dylanblog/p/3552979.html"
+    },
+    {
+      "entity_id": "libz",
+      "entity_name": "libz",
+      "entity_type": "acronym",
+      "gap_type": "missing_definition",
+      "filled_content": "libz:是编译或者交叉编译生成的函数库,名称为libz.a和libz.so (linux下) zip:ZIP文件格式是一种数据压缩和文档储存的文件格式。",
+      "source_url": "https://blog.csdn.net/mayue_web/article/details/121577226"
+    },
+    {
+      "entity_id": "智能解码引擎",
+      "entity_name": "智能解码引擎",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "一种人工智能(AI)解码方法，包括：获得通过对第一图像执行第一编码而生成的图像数据以及与至少一个原始图像的AI缩小相关的AI数据，其中，所述至少一个原始图像与第一图像",
+      "source_url": "https://patents.google.com/patent/CN114631320A/zh"
+    },
+    {
+      "entity_id": "多模式匹配",
+      "entity_name": "多模式匹配",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "KMP算法是单模式串的字符匹配算法【所谓单模式匹配：给出一个模式串，一个文本串，然后看模式串在文本串中是否存在】，AC自动机是多模式串的字符匹配算法。 二、Trie树构建.",
+      "source_url": "https://zhuanlan.zhihu.com/p/438717260"
+    },
+    {
+      "entity_id": "内容安全模块",
+      "entity_name": "内容安全模块",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "# 什么是内容安全. 内容安全是一款基于AI算法和云计算技术，对多媒体内容的不宜或违规内容提供识别和标注的产品。该产品，支持对各行业及业务场景下的图片、视频、文本、语音等对象进行检测，可以帮助您提高内容审核效率、提高平台内容质量和用户体验。. ## 一、产品概述. 阿里云内容安全是一款**企业级智能内容审核服务**，依托阿里巴巴集团多年积累的内容治理经验和先进的 **大模型**算法， 对文本、图片",
+      "source_url": "https://help.aliyun.com/zh/document_detail/28417.html"
+    },
+    {
+      "entity_id": "网页快照",
+      "entity_name": "网页快照",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "**网页**（英语：web page）是在全球资讯网上，可以用网页浏览器存取的文件。网站一般是由许多同一域名下，以超连结互相连结的网页。因此网页和网站的关系也有些类似书页和书本的关系。. 以服务器端网页布署的角度来看，可将网页分为两种：静态网页（英语：static web page）及动态网页。静态网页可以从网页服务器里的文件系统中读取，不需进行任何修改，而动态网页是由网页服务器依使用者输入直接生",
+      "source_url": "https://zh.wikipedia.org/zh-hans/%E7%B6%B2%E9%A0%81"
+    },
+    {
+      "entity_id": "防盗链",
+      "entity_name": "防盗链",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "防盗链盗链是指服务提供商自己不提供服务的内容,通过技术手段绕过其它有利益的最终用户界面(如广告),直接在自己的网站上向最终用户提供其它",
+      "source_url": "https://blog.csdn.net/dengmengxin/article/details/129247385"
+    },
+    {
+      "entity_id": "源站保护",
+      "entity_name": "源站保护",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "在CDN（内容分发网络）行业中，源站（Origin Server）指的是存放网站或应用程序原始内容的服务器。也就是说，它是CDN缓存的“来源”，所有的静态资源（如HTML文件、",
+      "source_url": "https://www.cdn999.com/blog/view-63.html"
+    },
+    {
+      "entity_id": "防cc攻击",
+      "entity_name": "防CC攻击",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "# 什么是CC攻击，有什么办法防御CC攻击. 本文内容由阿里云实名注册用户自发贡献，版权归原作者所有，阿里云开发者社区不拥有其著作权，亦不承担相应法律责任。具体规则请查看《 阿里云开发者社区用户服务协议》和 《阿里云开发者社区知识产权保护指引》。如果您发现本社区中有涉嫌抄袭的内容，填写 侵权投诉表单进行举报，一经查实，本社区将立刻删除涉嫌侵权内容。. **简介：** CC攻击的前身是一个名为Fat",
+      "source_url": "https://developer.aliyun.com/article/890357"
+    },
+    {
+      "entity_id": "威胁情报库",
+      "entity_name": "威胁情报库",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "威胁情报是有关组织可能面临的潜在攻击以及如何检测和阻止这些攻击的信息。 威胁情报源是指威胁情报数据的外部流。与博客的RSS 源一样,企业可以订阅威胁情报源,为其系统提",
+      "source_url": "https://www.cloudflare.com/zh-cn/learning/security/glossary/what-is-threat-intelligence"
+    },
+    {
+      "entity_id": "安全策略管理系统",
+      "entity_name": "安全策略管理系统",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "網路安全策略管理(NSPM) 是定義和執行保護組織的網路基礎架構和資料的規則和程序的過程。",
+      "source_url": "https://www.checkpoint.com/tw/cyber-hub/network-security/network-security-policy-management-nspm"
+    },
+    {
+      "entity_id": "全网实时下发",
+      "entity_name": "全网实时下发",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "下发执行模块是按流程引擎给的指令，实际履行动作的下发执行。流程. 实例管理模块用于 ... 流编排引擎，支持业务流程的自定义编排，为客户提供自定义网络变更配置下发和.Read more55 pages",
+      "source_url": "https://carrier.huawei.com/~/media/cnbgv2/download/products/networks/IP-ADN-WP.pdf"
+    },
+    {
+      "entity_id": "指纹特征",
+      "entity_name": "指纹特征",
+      "entity_type": "jargon",
+      "gap_type": "missing_definition",
+      "filled_content": "指纹特征是进行指纹识别的重要依据。指纹特征通常分为三个等级。一级特征又称为全局特征,主要有奇异点(包括中心点和三角点两种)和类型特征等",
+      "source_url": "http://www.sca.gov.cn/sca/zxfw/2017-04/25/content_1011728.shtml"
+    },
+    {
+      "entity_id": "cookie粘住",
+      "entity_name": "COOKIE粘住",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "Cookie 就是网页想保存在你浏览器里的一小段信息，这样下次你访问的时候就可以重复做点什么。比如说，你把深色模式设置为偏好设置，它就会把这个保存成 ...Read more",
+      "source_url": "https://www.reddit.com/r/explainlikeimfive/comments/164kxal/eli5_what_are_cookies_on_websites?tl=zh-hans"
+    },
+    {
+      "entity_id": "主备线路",
+      "entity_name": "主备线路",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "概念定义主备(Active-Standby)是一种常见的灾备模式,主系统负责全部业务处理,备系统处于热备或冷备状态,只有在主系统故障时才接管业务。",
+      "source_url": "https://www.oneprocloud.com.cn/blog/popular-science/what-is-active-active-dr-what-is-active-passive-dr"
+    },
+    {
+      "entity_id": "智能人机识别",
+      "entity_name": "智能人机识别",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "人工智能人脸识别是一种生物识别技术，它使用人工智能（AI）算法，根据人的面部特征来识别或验证一个人。该技术分析关键的面部标志，如两眼之间的距离、鼻子的形状和面部",
+      "source_url": "https://www.supermicro.com/zh_cn/glossary/ai-face-recognition"
+    },
+    {
+      "entity_id": "dns",
+      "entity_name": "DNS",
+      "entity_type": "acronym",
+      "gap_type": "missing_definition",
+      "filled_content": "網域名稱系統（英語：Domain Name System，縮寫：DNS）是網際網路的一項服務。它作為將域名和IP位址相互對映的一個分散式資料庫，能夠使人更方便地訪問網際網路。",
+      "source_url": "https://zh.wikipedia.org/wiki/%E5%9F%9F%E5%90%8D%E7%B3%BB%E7%BB%9F"
+    },
+    {
+      "entity_id": "ipv4/ipv6双栈",
+      "entity_name": "IPv4/IPv6双栈",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "意思是你在同一个物理/逻辑网络中同时原生运行IPv4 和IPv6。 也就是说,你没有通过IPv4 网络隧道传输IPv6。 双栈主机连接,它将",
+      "source_url": "https://www.reddit.com/r/networking/comments/3nwere/can_someone_explain_ip4ipv6_dual_stack?tl=zh-hans"
+    },
+    {
+      "entity_id": "web安全防护解决方案",
+      "entity_name": "Web安全防护解决方案",
+      "entity_type": "product",
+      "gap_type": "missing_definition",
+      "filled_content": "1、 核心区防护:利用链路负载在主干网区分互联网使用流量方向,将应用发布的进向流量与互联网… 利用WEB应用层防火墙、Web防篡改以及Web攻击监控等手段,进行不间断安全监测",
+      "source_url": "https://www.tass.com.cn/portal/article/index/cid/13/id/177.html"
+    },
+    {
+      "entity_id": "回源配置",
+      "entity_name": "回源配置",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "Range回源是指源站在收到CDN节点回源请求时，根据http请求头中的Range信息返回指定范围的数据给CDN节点。 ... 开启Range回源的前提是您的源站支持Range请求，否则可能导致回源",
+      "source_url": "https://cloud.yovole.com/help/cdn/html/configuration/back_to_origin.html"
+    },
+    {
+      "entity_id": "回源保持长连接",
+      "entity_name": "回源保持长连接",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "回源长连接保持:通过开启回源长连接保持并设置回源长连接保持超时时间,控制与源站服务器保持长连接的最大等待时间,提升回源连接复用率。",
+      "source_url": "https://www.wangsu.com/document/33954/38919"
+    },
+    {
+      "entity_id": "webp自适应",
+      "entity_name": "WebP自适应",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "WebP 自适应功能是CDN 平台智能判断客户端浏览器是否支持WebP 解码,如支持则返回WebP 格式图片,否则返回原图,客户端以及源站无需任何改动。",
+      "source_url": "https://help.upyun.com/knowledge-base/cdn-auto-webp"
+    },
+    {
+      "entity_id": "永远在线",
+      "entity_name": "永远在线",
+      "entity_type": "product",
+      "gap_type": "missing_definition",
+      "filled_content": "# **永远** 的翻譯 中文(简体)-英語詞典. ## 永远. Your browser doesn't support HTML5 audio. ## 顾客永远有理. ## 会让人永远记住. ## 你永远的朋友. ## 永远不可能成功的. (**永远**在**Cambridge Chinese (Simplified)-English Dictionary**-English Dictiona",
+      "source_url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93-%E8%8B%B1%E8%AF%AD/%E6%B0%B8%E8%BF%9C"
+    },
+    {
+      "entity_id": "ocsp_stapling",
+      "entity_name": "OCSP Stapling",
+      "entity_type": "acronym",
+      "gap_type": "missing_definition",
+      "filled_content": "OCSP Stapling ​. 在线证书状态协议(OCSP) 是一种在线服务和协议，用于获取X509 数字证书的撤销状态，它是维护服务器和其它网络资源安全性的普遍模式之一。",
+      "source_url": "https://docs.emqx.com/zh/emqx/latest/network/ocsp.html"
+    },
+    {
+      "entity_id": "漏洞攻击防护",
+      "entity_name": "漏洞攻击防护",
+      "entity_type": "product",
+      "gap_type": "missing_definition",
+      "filled_content": "漏洞防护页面展示了可被网络侧攻击利用的漏洞（这类漏洞由云安全中心漏洞检测功能自动检测并同步到云防火墙），并提供针对此类漏洞的攻击防御能力。",
+      "source_url": "https://help.aliyun.com/zh/cloud-firewall/cloudfirewall/user-guide/vulnerability-protection"
+    },
+    {
+      "entity_id": "防cc",
+      "entity_name": "防CC",
+      "entity_type": "product",
+      "gap_type": "missing_definition",
+      "filled_content": "防御CC（HTTP连接数过多）攻击是服务器安全保护的重要一环。这种类型的攻击旨在通过大量的HTTP请求或TCP连接来占用服务器的资源，从而导致正常用户无法建立新",
+      "source_url": "https://www.kkidc.com/market/16004.html"
+    },
+    {
+      "entity_id": "防ddos",
+      "entity_name": "防DDoS",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "Skip to content Skip to navigation Skip to footer. # DDoS 攻击防护. ## 什么是 DDoS 攻击防护？. 当恶意互联网流量使 服务器不堪重负时，就会发生分布式拒绝服务 （DDoS） 攻击，以防止合法用户访问应用程序、服务和网络。. DDoS 攻击防护 非常重要，因为如果成功，DDoS 攻击可能会严重损害公司的声誉，甚至损害公司的财务状况。",
+      "source_url": "https://www.fortinet.com/cn/resources/cyberglossary/ddos-protection"
+    },
+    {
+      "entity_id": "http跳转https",
+      "entity_name": "HTTP跳转HTTPS",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "FortiGuard Labs 近日发布的《2026 年全球威胁态势研究报告》，主要围绕攻击者使用的最新战术和技术进行深入剖析，并提供规范性建议以及可操作见解，旨在赋能安全团队，帮助企业基于报告提出的一系列策略先发制敌，高效应对各类新兴网络威胁。. # 什么是超文本传输协议安全 （HTTPS）？. ## 超文本传输协议安全 （HTTPS） 概述. 继续阅读，了解什么是 HTTPS，它与 HTTP ",
+      "source_url": "https://www.fortinet.com/cn/resources/cyberglossary/what-is-https"
+    },
+    {
+      "entity_id": "tcp安全加速网络",
+      "entity_name": "TCP安全加速网络",
+      "entity_type": "product",
+      "gap_type": "missing_definition",
+      "filled_content": "TCP安全加速技术通过连接池、连接复用等机制，对TCP连接进行优化管理。当有新的数据传输请求时，优先从已有的连接池中获取可用连接，避免了重复的连接建立",
+      "source_url": "https://www.zxserver.com/news/details_9_1356.html"
+    },
+    {
+      "entity_id": "融合边缘平台",
+      "entity_name": "融合边缘平台",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "超融合架构是新一代横向扩展的软件定义架构,它由整合了CPU、内存、存储、网络和虚拟化软件平台的通用硬件单元组成,没有固定的中心节点。",
+      "source_url": "https://zhuanlan.zhihu.com/p/102409882"
+    },
+    {
+      "entity_id": "加密隧道",
+      "entity_name": "加密隧道",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "安全隧道技术（Secure Tunneling Technology）是一种网络通信技术，通过将待传输的原始信息进行加密和协议封装处理，嵌套入另一种协议的数据包后送入网络。",
+      "source_url": "https://baike.baidu.com/item/%E5%AE%89%E5%85%A8%E9%9A%A7%E9%81%93%E6%8A%80%E6%9C%AF/10534744"
+    },
+    {
+      "entity_id": "udp多路传输",
+      "entity_name": "UDP多路传输",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "用户数据报协议（UDP） 是一种通信协议，适用于游戏、播放视频或域名系统（DNS） 查找等时间敏感型应用程序。UDP 可实现更快的通信，因为它在传输数据之前不会花时间与目的地",
+      "source_url": "https://www.fortinet.com/cn/resources/cyberglossary/user-datagram-protocol-udp"
+    },
+    {
+      "entity_id": "终端混淆",
+      "entity_name": "终端混淆",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "什么是终端(terminal)。按照百度百科的解释是:“经由通信设施向计算机输入程序和数据或接收计算机输出处理结果的设备。” 最后 控制台、终端、Shell、Bash",
+      "source_url": "https://www.cnblogs.com/jfzhu/p/13040942.html"
+    },
+    {
+      "entity_id": "内部测试",
+      "entity_name": "内部测试",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "内部测试(简称“内测”),网络流行语,是网络游戏或软件在正式发布前的小范围测试阶段,对应软件开发中的“Alpha测试”,主要用于收集用户反馈并优化产品。 需设计完整测试方案",
+      "source_url": "https://baike.baidu.com/item/%E5%86%85%E9%83%A8%E6%B5%8B%E8%AF%95/9125615"
+    },
+    {
+      "entity_id": "外部测试",
+      "entity_name": "外部测试",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "TestFlight的外部测试功能是TestFight内部测试限制更少的一种分发方式,不仅不需要添加设备的UDID甚至连Apple ID都不需要添加,可以邀请",
+      "source_url": "https://blog.csdn.net/weixin_39339407/article/details/142779803"
+    },
+    {
+      "entity_id": "web_shell",
+      "entity_name": "Web Shell",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "WebShell 是一种以ASP、PHP、JSP等网页脚本形式存在的恶意代码执行环境,本质上是黑客通过Web服务端口(如80/443)获取服务器操作权限的工具。",
+      "source_url": "https://blog.csdn.net/lady_killer9/article/details/120286817"
+    },
+    {
+      "entity_id": "应用安全检测",
+      "entity_name": "应用安全检测",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "它是识别和缓解软件应用程序中的安全漏洞的过程。此测试对于确保应用程序保持安全、可靠和抵御网络攻击至关重要。通过进行全面的应用程序安全评估，组织可以检测",
+      "source_url": "https://xygeni.io/zh-CN/sscs-glossary/what-is-application-security-testing"
+    },
+    {
+      "entity_id": "主机安全检测",
+      "entity_name": "主机安全检测",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "主机是指计算机除去输入输出设备输入输出设备I/O设备（输入/输出设备）是计算机系统中实现数据交换的硬件装置，涵盖数据输入、输出及存储功能，由操作系统统一管理。 其核心分类包括字符设备（如键盘、鼠标）、块设备（如硬盘、光盘）和网络通信设备（如网卡），分别对应低速字符流传输、高速数据块存储及远程数据传输场景。https://baike.baidu.com › item › O设备I/O设备_百度百科以",
+      "source_url": "https://baike.baidu.com/item/%E4%B8%BB%E6%9C%BA/455151#:~:text=%E4%B8%BB%E6%9C%BA%E6%98%AF%E6%8C%87%E8%AE%A1%E7%AE%97%E6%9C%BA%E9%99%A4%E5%8E%BB,%E8%BE%93%E5%87%BA%E6%8E%A7%E5%88%B6%E5%99%A8%E5%92%8C%E6%8E%A5%E5%8F%A3%E3%80%82"
+    },
+    {
+      "entity_id": "网络安全检测",
+      "entity_name": "网络安全检测",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "# ​专家解读｜以网络关键设备安全认证和安全检测维护网络安全的基本盘. 2022年02月08日 17:30 来源： 中国网信网. 随着信息和通信技术的进化和全领域的数字化转型，公共机构、企业、个人使用的网络产品和信息服务日益增多，网络设备在政务、通信、卫生、能源、金融和运输等重要部门领域中发挥的核心作用也不断增强。数字化和连接性是万物互联时代的网络设备基本属性，也让整个社会更容易遭受网络安全威胁；",
+      "source_url": "http://www.cac.gov.cn/2022-02/08/c_1645946482053339.htm"
+    },
+    {
+      "entity_id": "数据安全检测",
+      "entity_name": "数据安全检测",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "数据安全评估是指对重要数据、个人信息等数据资产的价值与权益、合规性、威胁、脆弱性、防护等进行分析和判断,以评估数据安全事件发生的",
+      "source_url": "https://www.cti-cert.com/service/22152/25324.html"
+    },
+    {
+      "entity_id": "安全意识检测",
+      "entity_name": "安全意识检测",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "网络安全意识测评系统使用理论+实践的方式对测评人员进行模拟考核和攻击，详细记录人员行为并进行统计分析，生成个人网络安全保密意识行为报告,准确掌握人员安全风险状况，为 ...Read more",
+      "source_url": "https://safety.ichunqiu.com"
+    },
+    {
+      "entity_id": "单次服务",
+      "entity_name": "单次服务",
+      "entity_type": "product",
+      "gap_type": "missing_definition",
+      "filled_content": "一次性服务是一个经济术语，也指代一种具体的商业服务模式。其核心内涵是指服务提供方仅为客户提供单次、非持续性的服务，服务完成后双方义务即告终结。常见的服务包括",
+      "source_url": "https://baike.baidu.com/item/%E4%B8%80%E6%AC%A1%E6%80%A7%E6%9C%8D%E5%8A%A1/50900434"
+    },
+    {
+      "entity_id": "年度服务",
+      "entity_name": "年度服务",
+      "entity_type": "product",
+      "gap_type": "missing_definition",
+      "filled_content": "# 年度. 年度：某个年份的一整年，如2012年的一整年算一个 年度；根据业务性质和需要而规定的有一定起讫日期的十二个月。. ©2026 Baidu使用百度前必读|百科协议|隐私政策|百度百科合作平台|京ICP证030173号Image 4.",
+      "source_url": "https://baike.baidu.com/item/%E5%B9%B4%E5%BA%A6/9094815"
+    },
+    {
+      "entity_id": "威胁建模",
+      "entity_name": "威胁建模",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "威胁建模 是一种结构化的过程,用于从攻击者的角度识别、列举和确定潜在安全威胁的优先级。 通过将威胁建模集成到产品生命周期管理(PLM) 流程",
+      "source_url": "https://visuresolutions.com/zh-CN/plm-%E6%8C%87%E5%8D%97/%E5%A8%81%E8%83%81%E5%BB%BA%E6%A8%A1"
+    },
+    {
+      "entity_id": "零信任sim卡",
+      "entity_name": "零信任SIM卡",
+      "entity_type": "product",
+      "gap_type": "missing_definition",
+      "filled_content": "零信任是一种假设没有任何默认信任的身份和访问管理方法，所有用户、设备和应用都需要进行身份验证。 | 慧与.",
+      "source_url": "https://www.hpe.com/cn/zh/what-is/zero-trust.html"
+    },
+    {
+      "entity_id": "攻击面收敛",
+      "entity_name": "攻击面收敛",
+      "entity_type": "jargon",
+      "gap_type": "missing_definition",
+      "filled_content": "《信息安全技术关键信息基础设施安全保护要求》中的“收敛暴露面”就是攻击面管理的目的之一。 03、什么是外部攻击面管理？ 外部攻击面管理是攻击面管理的",
+      "source_url": "https://zhuanlan.zhihu.com/p/630341950"
+    },
+    {
+      "entity_id": "应用维度授权",
+      "entity_name": "应用维度授权",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "# ¶ 什么是授权. 更新时间: 2026-03-25 09:13:34. ## ¶ 授权的含义. 在**通用领域**内，授权是领导者通过为员工和下属提供更多的自主权，以达到组织目标的过程。. 在**计算机领域**内，授权是由信息系统指定批准机构授予某实体处理、存储或传送信息的权力。. 而在**身份认证领域**内，授权是指当客户端经过身份认证后，能够有限的访问服务端资源的一种机制。. ## ¶ 为",
+      "source_url": "https://docs.authing.cn/v2/concepts/authorization.html"
+    },
+    {
+      "entity_id": "智能路由",
+      "entity_name": "智能路由",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "AI 原生路由是一种由AI 驱动且基于意图的WAN 路由方法,它利用网络控制器实现闭环自动化。它包括一个由全面实时洞察分析支持的AI 引擎",
+      "source_url": "https://www.hpe.com/cn/zh/what-is/ai-native-routing.html"
+    },
+    {
+      "entity_id": "多协议层加速",
+      "entity_name": "多协议层加速",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "四层TCP加速主要通过优化TCP协议的传输过程来提高网络传输速度和性能，包括优化TCP连接的建立、维护和关闭过程，以及调整TCP拥塞控制等方面；而七层CDN加速主要通过在应用层上",
+      "source_url": "https://www.cloudocean.com.hk/03"
+    },
+    {
+      "entity_id": "连接器出向机制",
+      "entity_name": "连接器出向机制",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "HRS site requires JavaScript to render the code and preview areas in this view. Need to know how to enable JavaScript? 我们提供了各种接口连接器的标准产品和定制产品，包括圆形（金属连接器/塑料连接器/防水连接器）、角形（USB/D-Sub/浮动连接器）、光纤、高频同轴、模块化等。圆",
+      "source_url": "https://www.hirose.com/zh/product/pr/Connector_Basic_knowledge_1"
+    },
+    {
+      "entity_id": "跨境应用加速",
+      "entity_name": "跨境应用加速",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "在当今快节奏的数字环境中，应用程序加速是指旨在提高软件应用程序速度和性能的一系列技术。通过优化数据的处理和传输方式，企业可以确保其应用程序更快地响应用户请求、",
+      "source_url": "https://www.solix.com/zh-CN/products/answers/definition-for-application-acceleration-explained"
+    },
+    {
+      "entity_id": "应急响应服务",
+      "entity_name": "应急响应服务",
+      "entity_type": "concept",
+      "gap_type": "missing_definition",
+      "filled_content": "应急响应服务是对客户信息系统中突发的攻击事件作出响应，及时有效的处理，最大程度上减少损失和该事件造成的消极影响。应急响应过程是紧急情况下，启动的多种紧急预案来恢复",
+      "source_url": "http://www.hnbtcp.com/aqfw/yjxy"
+    }
+  ],
+  "orphan_entities": [
+    {
+      "entity_id": "证书校验",
+      "entity_name": "证书校验",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "证书校验: 客户端 通过 服务器证书 中 签发机构信息 ,获取到 中间证书公钥 ;利用 中间证书公钥 进行 服务器证书 的签名验证。",
+        "Certificate Verification用于描述对数字证书真实性和有效性的检查过程，常见于网络安全和身份认证场景 ; Cert Validation技术文档或开发环境中常用缩写形式，指证书有效"
+      ]
+    },
+    {
+      "entity_id": "代码混淆",
+      "entity_name": "代码混淆",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "代码混淆是一种将代码转换成难以阅读和理解，但功能上等效的形式的过程。它主要用于保护软件的知识产权，防止恶意用户通过反编译和分析代码来窃取或修改代码",
+        "佈局混淆是指程式碼混淆領域的一種特定技術，旨在透過改變可執行程式碼的結構和佈局來保護軟體。這種方法包括重新排列指令順序並插入非功能性程式碼，以迷惑和誤導任何試圖對"
+      ]
+    },
+    {
+      "entity_id": "高防节点",
+      "entity_name": "高防节点",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "高防IP是针对互联网服务器在遭受大流量的DDoS ・ 相关协议 服务 ・ 高防节点IP,源IP将不再暴露,彻底阻断针对源IP的攻击,确保源IP安全。",
+        "高防服务器是一种独立单个防御能力超过50G的网络安全维护服务器，专为抵御大规模DDoS与CC攻击设计。其核心功能包括实时防护SYN、UDP、ICMP等协议层攻击，通过硬件防火墙"
+      ]
+    },
+    {
+      "entity_id": "wireshark",
+      "entity_name": "Wireshark",
+      "entity_type": "product",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "用Wireshark 剖析了很多协议,比如DNS、TCP、FTP、 HTTP 和同事咨询各种疑难杂症,那你适合阅读本书。 涉 及复杂概念,结果就更不用说了。",
+        "# 轻风博客. ## 心之所想 皆是过往 目之所及 皆是遗憾. # Wireshark的抓包和分析，看这篇就够了. WireShark是一个网络封包分析软件。网络封包分析软件的功能是撷取网络封包，并尽"
+      ]
+    },
+    {
+      "entity_id": "回源端口",
+      "entity_name": "回源端口",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# 回源配置 ​. 1. http 协议默认开 80、8080 端口，https 协议默认开 443、8443 端口，不可更改使用，开通TCP安全加速可支持其他端口；. 2. 回源到 IP 请填写服务",
+        "# 回源常见问题. 回源指您通过客户端请求访问资源时，如果CDN节点上未缓存该资源，或者您部署预热任务给CDN节点时，CDN节点会回源站获取资源。本文为您介绍关于回源的常见问题。. ## **配置回源"
+      ]
+    },
+    {
+      "entity_id": "ssl加密",
+      "entity_name": "SSL加密",
+      "entity_type": "acronym",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "SSL 加密技术SSL 采用两种加密技术: 公钥加密标准(PKCS),用于在SSL 握手过程中对证书进行加密和解密。 将成对创建加密密钥的专用密钥。",
+        "SSL加密技术，即安全套接层（Secure Sockets Layer），是一种基于公钥密码学的网络安全协议。其主要功能是在客户端与服务器之间建立加密通道，通过握手过程协商密钥，对传输"
+      ]
+    },
+    {
+      "entity_id": "1+3核心防护体系",
+      "entity_name": "1+3核心防护体系",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "| −1 0 1 2 3 4 5 6 7 8 9 → \"10 (number)\")  * List of numbers * Integers  ← 0 10 20 \"20 (number)\") 30",
+        "Theory about the 1\nr/TaylorSwift - 191 upvotes, 33 comments\nIt’s 2am where I am so it makes sense th"
+      ]
+    },
+    {
+      "entity_id": "感兴趣项",
+      "entity_name": "感兴趣项",
+      "entity_type": "jargon",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "技术关联是指生产过程中不同行业之间的技术具有相互影响、相互补充的关联性。 Freeman和Soete(2004)从技术的系统性以及信息技术的作用出发，探讨了技术系统的关联性及其",
+        "概述了关联数椐概念的提出、基本内涵、技术实现和当前国内外的研究应用状况，对. 其在图书馆行业的应用作了简要介绍，点评了国内该领域的研究开发情况，重点阐述了对于"
+      ]
+    },
+    {
+      "entity_id": "事项表",
+      "entity_name": "事项表",
+      "entity_type": "jargon",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "技术关联（Technological Interrelatedness）指不同行业间技术存在的相互影响和补充的关联性。David(1985)通过QWERTY键盘案例指出技术关联是系统兼容性的体现。该概",
+        "技术关联是指生产过程中不同行业之间的技术具有相互影响、相互补充的关联性。 Freeman和Soete(2004)从技术的系统性以及信息技术的作用出发，探讨了技术系统的关联性及其"
+      ]
+    },
+    {
+      "entity_id": "风险决策模块",
+      "entity_name": "风险决策模块",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "模块可以利用关联分析算法,自动对告警进行降噪和聚合,甚至可以结合RPA流程机器人",
+        "by 李哲 · 2025 · Cited by 2 — 依托机器的风险监测与自适应能 力,结合人类在复杂情境中的经验干预,协同形成 技术理性与人类认知互补的闭环"
+      ]
+    },
+    {
+      "entity_id": "风险处置模块",
+      "entity_name": "风险处置模块",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "风险处置是在风险决策结束后进行的评估反馈、风险核查、关联排查、案件协查和损失处置的相关后续活动。风险处置的结果旨在完善现有风险防控的策略、风险",
+        "# 没有期望的分布. # 金融风控架构发展的一些分享. 发表于     更新于     分类于  risk  ，  架构. 本文字数： 4.7k     阅读时长 ≈ 4 分钟. # 一、风控定义. "
+      ]
+    },
+    {
+      "entity_id": "ack_flood",
+      "entity_name": "ACK Flood",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "TCP ACK flood, or 'ACK Flood' for short, is a network DDoS attack comprising TCP ACK packets. The pa",
+        "Jun 12, 2023 — ACK Flood攻击是指攻击者通过使用TCP ACK数据包使服务器过载。像其他DDoS攻击一样,ACK Flood攻击的目的是通过使用垃圾数据来减慢攻击目标的速度或使其"
+      ]
+    },
+    {
+      "entity_id": "tcp反射攻击",
+      "entity_name": "TCP反射攻击",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "TCP反射攻击:黑客伪造目的服务器IP向公网的TCP服务器发起连接请求(SYN),以使得被攻击服务器收到大量SYN/ACK报文,最终造成拒绝服务的手法。",
+        "TCP反射攻击是在现网的DDoS攻防对抗中，逐渐兴起的一种新型攻击方式。攻击者伪造源IP地址为被攻击目标的IP地址向公网上大量的TCP服务器（通常是CDN、WEB站点等）发送"
+      ]
+    },
+    {
+      "entity_id": "乐高松耦合分布式架构",
+      "entity_name": "乐高松耦合分布式架构",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# 乐. 从新开始一下“乐”和“悦”,知其然知其所以然才算真正认字#文字#文字智慧#文以载道#陈朝辉#说文解字. 乐，是汉语一级字，读作lào或liáo、lè、luò、yào、yuè，最早见于甲骨文 ",
+        "# 乐. | |  |  | | --- | --- | | 乐 | U+4E50, 乐 中日韓統一表意文字-4E50 |  |  |  |  | | --- | --- | --- | | [← 乏"
+      ]
+    },
+    {
+      "entity_id": "灾备冗余",
+      "entity_name": "灾备冗余",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "容灾是指,除了生产站点以外,用户另外建立的冗余站点,当灾难发生,生产站点受到破坏时,冗余站点可以接管用户正常的业务,达到业务不间断的目的。",
+        "容灾（Disaster Tolerance）：就是在上述的灾难发生时，在保证生产系统的数据尽量少丢失的情况下，保持生存系统的业务不间断地运行。容灾通常是通过冗余方式来实现的。 举例："
+      ]
+    },
+    {
+      "entity_id": "指定目录诱导",
+      "entity_name": "指定目录诱导",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "工厂中“会思考的”机器 Vishali Ragam APPLIED MATERIALS EXTERNAL 概念 芯片制造是一个复杂的过程，系统性地识别变化诱导源是这个过程中必不可少的一项工作。在所有组",
+        "## 页面主题. ## 什么是数据目录？. 数据目录是一个组织收集和处理的所有数据的清单。法规要求组织从收集到使用的整个过程始终保护并确保其数据的安全。数据目录对数据进行整理和分类，以支持治理和数据发"
+      ]
+    },
+    {
+      "entity_id": "威胁设备诱导",
+      "entity_name": "威胁设备诱导",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "本申请公开了一种威胁情报关联分析方法、系统、设备及计算机介质，确定各个失陷设备出现的威胁情报；对于每个失陷设备，建立失陷设备出现的威胁情报间的关联关系；",
+        "# 什么是威胁检测和响应 (TDR)？. 威胁检测与响应 (TDR) 指企业用于检测、调查及化解网络安全威胁的工具与流程。它整合先进检测方法、自动化响应能力与集成化安全解决方案，助力企业降低风险并适应"
+      ]
+    },
+    {
+      "entity_id": "替身镜像服务",
+      "entity_name": "替身镜像服务",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "云服务发布等核心功能,实现了海量数据承载和高逼真实时渲染,为构建物理与虚拟同步的数字镜像提供了技术支撑。 在人物关联的表达上,也欠缺对相关背景的有效表征。",
+        "镜像服务指服务商提供的CVM 镜像及相关服务。通过将应用软件与云资源结合,实现用户对云服务器即开即用。"
+      ]
+    },
+    {
+      "entity_id": "主被动数据抓取",
+      "entity_name": "主被动数据抓取",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "在官网内部建立核心概念的关联网络：如“自然语言处理” 页面链接至“NLP 技术原理”“预训练模型” 等子页，使用维基百科式的内部链接策略（避免过度优化）。",
+        "被动数据指无需人工主动操作机器人、通过观察或记录获取的非针对性数据，典型来源包括互联网中的人类操作视频（如YouTube烹饪教程、工业装配记录）、家庭/"
+      ]
+    },
+    {
+      "entity_id": "配置集群",
+      "entity_name": "配置集群",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "每个集群网络都关联一个集群网络配置文件,该文件定义了其可连接的组件类型。 集群网络中包含一组基础网络抽象概念,例如实例、接口和子网,为您提供配置高性能工作负载所需",
+        "本文还解释了一些重要的概念，并提供设计、运. 行、维护和管理一个集群交换配置的相关信息。 ... • 将VME接口作为管理接口来配置集群交换技术选项。要了解更多信息，请"
+      ]
+    },
+    {
+      "entity_id": "长连接",
+      "entity_name": "长连接",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "3.   TCP 长连接 (Keep Alive). 5.   TCP Keep Alive 与 HTTP Keep Alive 的关系. Image 10: 点赞Image 11: 点赞 1. 本文",
+        "长连接,也称为持久连接,是指在客户端和服务器之间建立连接后,该连接可以在多次请求之间保持打开状态。具体流程如下"
+      ]
+    },
+    {
+      "entity_id": "语法树",
+      "entity_name": "语法树",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "抽象语法树是一种树状数据结构,用于表示程序源代码的语法结构和语义信息。它通过节点和边的关系,清晰地展示代码中的各个语法元素及其相互关系。",
+        "在计算机科学中，抽象语法树（Abstract Syntax Tree，AST），或简称语法树（Syntax tree），是源代码语法结构的一种抽象表示。它以树状的形式表现编程语言的语法结构，树上的每"
+      ]
+    },
+    {
+      "entity_id": "ns模式",
+      "entity_name": "NS模式",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "本文档中提供的信息包含与产品/解决方案相关的一般说明、技术特性和/或建议。 本文档不应替代详细调研、或运营及场所特定的开发或平面示意图。它不用于判定产品/解决",
+        "... NS構造，不要「為了變化而變化」比較好，而遊戲開發想法也從「透過硬體構造來創造特別玩法」演變成「以軟體技術來創造特別玩法」為主，加上《健身環大"
+      ]
+    },
+    {
+      "entity_id": "负载均衡",
+      "entity_name": "负载均衡",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "1.1.2 网关负载均衡产生背景·· 4. 2.2.1 NAT方式L4服务器负载均衡·· 7. 2.2.3 L7服务器负载均衡·· 10. 2.5.1 Outbound链路负载均衡·· 15. 2.6",
+        "## 目录. # 负载均衡. |  | 此條目**需要补充更多来源**。 *(2025年5月22日)* 请协助補充多方面可靠来源以改善这篇条目，无法查证的内容可能會因為异议提出而被移除。 致使用者：请"
+      ]
+    },
+    {
+      "entity_id": "取源协议",
+      "entity_name": "取源协议",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "开源许可协议（Open Source License，与“开源许可证”概念基本相同，以下又称“开源许可协议”）是规范开源软件使用、修改和分发的法律文件，旨在平衡开发者权益与",
+        "关联数据是建立在w eb技术之上的，w eb技术 主要涉及三个内容：H TTP、U RL和H TM L。 · H TTP是服务器操作的指令，规定了遇到各 种请求( 如G ET／PU T／PO ST／D"
+      ]
+    },
+    {
+      "entity_id": "协议跟随",
+      "entity_name": "协议跟随",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "关联：指就任何实体而言，直接或间接控制或控制或与该实体直接或间接共同控制的任何其他实体;. 协议：指Skype 可能不时续订和/",
+        "靜態協議跟隨回源指DCDN節點回來源站點請求資源時使用的協議。配置該功能後，DCDN節點將根據指定的協議回源到來源站點的80（HTTP）或443（HTTPS）連接埠"
+      ]
+    },
+    {
+      "entity_id": "监听端口",
+      "entity_name": "监听端口",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "端口监听是指对客户端（个人机器）所操作的一种信息记录。端口监听还用于实现对共享目录访问的监测和控制。 中文名. 端口监听. 外文名. Port monitor.",
+        "从每个端口（门）可以独立地发送和接收数据，就像它本身就是一个独立的网络接口，适用于在计算机上运行的每个程序。 每个程序都可以打开和关闭一个端口，如果它"
+      ]
+    },
+    {
+      "entity_id": "http",
+      "entity_name": "HTTP",
+      "entity_type": "acronym",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# java 物联网 相关技术. 2. Java EE核心技术: Java语言核心.Java高级API.JVM及性能优化.Java Security.JDBC.Servlet/JSP.JNDI.JMS",
+        "rdf #leonzhao 图3 采用“ # ” 进行“内容协商” 定位资源描述的示意图 由于关联数据从技术上看只是一种简单的数据 发布规范,规模较小的应用只需要对现有的Web 服 务器软件进行一定的"
+      ]
+    },
+    {
+      "entity_id": "替身攻防",
+      "entity_name": "替身攻防",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# ATT&CK驱动下安全运营数据分析的实用性挑战. ATT&CK（AdversarialTactics, Techniques, and Common Knowledge）是一个攻击行为知识库和威胁",
+        "# 红队实战攻防技术（二）. 发布时间 : 2021-09-30 14:30:38. ##### 译文声明. ## 前言. ​ 大家好，我是风起，相信不少小伙伴都阅过本系列的前作 红队实战攻防技术（一"
+      ]
+    },
+    {
+      "entity_id": "显隐性转发",
+      "entity_name": "显隐性转发",
+      "entity_type": "product",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "URL转发分为两种:隐性URL转发、显性URL转发。 隐性转发:效果为浏览器地址栏输入 http://a.com 回车 … 转收到隐性转发请求,发起代理访问,直接 并将访问的",
+        "1.显性转发：用户访问源域名时，地址栏直接显示目标域名，跳转过程可见。适用于域名更换、品牌升级等需要用户知晓新地址的场景，能正常传递SEO权重。 2.隐性"
+      ]
+    },
+    {
+      "entity_id": "源站设置",
+      "entity_name": "源站设置",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "### 本文导读目录. ### 需要支持? # 如何进行源站设置？. 源站设置主要是对资源文件的回源地址进行管理以及配合源站实际资源情况进行一些更高级的设置，包括主备线路、端口号、轮询权重等。其中，回",
+        "# 修改域名源站配置. 源站是您的网站服务器，是CDN加速分发数据的来源。如果您的源站信息需要修改（源站IP，源站域名、OBS桶域名或回源端口等），您可以通过源站配置页面修改源站信息。. #### C"
+      ]
+    },
+    {
+      "entity_id": "回源host",
+      "entity_name": "回源HOST",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# 指定源站回源HOST. 当您的同一个加速域名配置了多个回源站点并且需要结合HOST头请求不同虚拟站点的资源时，可以使用**指定源站回源HOST**功能，为不同的源站配置不同的回源HOST。. ##",
+        "技术百科首页 >内容分发网络 CDN >什么是 CDN 回源 HOST 配置？. # 什么是 CDN 回源 HOST 配置？. 修改于 2024-08-16 19:32:29. 回源 HOST 是指 "
+      ]
+    },
+    {
+      "entity_id": "range回源",
+      "entity_name": "Range回源",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "Range回源是指源站在收到CDN节点回源请求时，根据HTTP请求头中的Range信息返回指定范围的数据给CDN节点。Range信息的作用是在HTTP请求头中指定返回数据",
+        "Range 回源，是指CDN 节点在回源的请求里面携带了Range 头信息，源站收到回源请求时，根据Range 请求头信息返回指定范围的内容数据给CDN 节点。 Range 回源可有效提高文件"
+      ]
+    },
+    {
+      "entity_id": "回源健康检查",
+      "entity_name": "回源健康检查",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "本文深入讲解阿里云CDN源站健康检查的工作原理，通过剖析其探测方式、判断逻辑与容错机制，助您制定最优回源策略，保障业务持续高可用。",
+        "Google Cloud 为 Google Cloud 负载均衡器后端、Cloud Service Mesh 后端、 和托管式实例组的基于应用的自动修复提供可配置的健康检查。本文档介绍了关键健康检查概"
+      ]
+    },
+    {
+      "entity_id": "高级缓存",
+      "entity_name": "高级缓存",
+      "entity_type": "product",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "要正确理解高级缓存，需要将其放在编程开发领域的大背景下考量。高级缓存不是孤立存在的概念，而是与编程开发领域的其他要素相互关联、相互影响。只有建立系统视角，才能",
+        "对于从直接映射到双向组关联缓存的8MB缓存，可以节省近44％的缓存未命中。 与直接映射的高速缓存相比，处理器可以使用组关联高速缓存将更多工作集保留在高速"
+      ]
+    },
+    {
+      "entity_id": "页面压缩",
+      "entity_name": "页面压缩",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "上下文压缩是解决大语言模型（LLM）上下文窗口限制的关键技术，通过智能算法在保持核心信息完整性的同时，将冗长的文本内容压缩成更简洁的形式。",
+        "这篇综述全面梳理上下文压缩技术，助LLM实现更高效、更精准的生成。 ... 评估标准： 评估上下文压缩效果时，本文引入了几个关键指标，如压缩比、推理时间、上下文相关性和答案"
+      ]
+    },
+    {
+      "entity_id": "异步加载",
+      "entity_name": "异步加载",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "异步数据加载是提升用户体验的关键技术。 :关联的组件销毁时自动清理 :多个Loader同时加载相关数据时可能出现数据不一致。",
+        "异步加载技术已成为提升页面性能和用户体验的核心手段。通过异步加载,浏览器可以在不阻塞主线程的情况下,动态获取资源或数据,从而实现更流畅的交互效果"
+      ]
+    },
+    {
+      "entity_id": "全链路优化",
+      "entity_name": "全链路优化",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "AI全链路优化，又称AI搜索全链路优化，是一项于2025年初提出的营销技术概念。该概念旨在系统性提升消费者问题解决与购买决策效率，覆盖消费者“需求识别-方案探索-评估",
+        "RAG 技术：基于向量数据库来优化对话上下文或者长期记忆，来解决模型应答的幻觉问题，提升回答的实时性以及准确性；; 缓存技术：通过对接缓存服务能够"
+      ]
+    },
+    {
+      "entity_id": "浏览器缓存优化",
+      "entity_name": "浏览器缓存优化",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "内存缓存并无明确的标准规定，它与HTTP 语义下的缓存关联性不大，算是浏览器帮我们实现的优化，很多时候其实我们意识不到。 对内存缓存感兴趣，可以在这篇文章",
+        "本文分为四个部分，文章的递进思路是由整体到局部，由业务概念到技术细节，由主线到分支，由现在到未来： 浏览器缓存设计的思路和策略实现缓存过程中的技术细节缓存"
+      ]
+    },
+    {
+      "entity_id": "自定义http响应头",
+      "entity_name": "自定义HTTP响应头",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# 自定义HTTP响应头. 当您请求加速域名下的资源时，通过配置自定义HTTP响应头，可以在返回的响应消息中添加需要配置的响应头，以实现跨域访问。本文为您介绍配置自定义HTTP响应头的操作步骤。. #",
+        "### 全站加速. # HTTP响应头配置. 最近更新时间: 2026-04-30 16:47:25. HTTP 消息头是指，在超文本传输协议（ Hypertext Transfer Protocol"
+      ]
+    },
+    {
+      "entity_id": "waf拦截页面定制",
+      "entity_name": "WAF拦截页面定制",
+      "entity_type": "product",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "Firewall,简称WAF)后,您可以自定义客户端请求被WAF拦截时返回给客户端的拦截页面的样式和内容,包括状态码、响应头、HTML返回页面。",
+        "Firewall,简称WAF)后,可通过自定义响应功能, 配置客户端请求被拦截或触发滑块验证时返回的响应页面,以匹配业务界面风格并提升用户体验。"
+      ]
+    },
+    {
+      "entity_id": "dns安全流量接管",
+      "entity_name": "DNS安全流量接管",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "Nov 19, 2025 — DNS 安全策略提供在虚拟网络(VNet) 级别筛选和记录DNS 查询的功能。 策略适用于VNet 中的公共和专用DNS 流量。 DNS 安全策略具有以下关联的元素和属性",
+        "# 什么是 DNS 安全？. 了解 DNS、DNS 安全和 DNSSEC 有何不同，以及您的组织如何从 DNS 安全中受益。. 什么是 DNS 安全？域名系统 （DNS） 安全是指防御 DNS 基础设"
+      ]
+    },
+    {
+      "entity_id": "移动端跳转",
+      "entity_name": "移动端跳转",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "竖直方向跳转 (1)如果跳转前后的页面存在比较紧密的强关联性,不想让用户感知到前后页面有明显的隔离感。适合采用“当前页面给出浮层展示新页面”的方式",
+        "# App链接点击跳转怎么做？实现从网页到应用直达的配置方案. Xinstall 分类：增长攻略 时间：2026-02-06 10:55:48 902. 针对App链接点击跳转怎么做这一技术难题，本文"
+      ]
+    },
+    {
+      "entity_id": "域名节点调度",
+      "entity_name": "域名节点调度",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "本文将带你从零开始，系统性地深入剖析DNS的工作机制、解析流程、缓存策略、优化手段以及与CDN、负载均衡等技术的协同关系。 第一章：DNS基本概念. 1.1 什么",
+        "本文为您介绍云解析 DNS 的基础概念，帮助您了解相关知识，以便更好地理解和使用产品功能。. ## **DNS**. DNS（Domain Name System，域名系统）即“域名系统”。DNS是整"
+      ]
+    },
+    {
+      "entity_id": "可信访问",
+      "entity_name": "可信访问",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "## 最近搜索. ## 文档导航. ## 网络安全可信访问（Trusted Access for Cyber）. 说明 OpenAI Codex 在高风险网络安全场景下的能力边界、访问限制与防护策略。",
+        "可信网络. 是指将安全可信技术融入到网络基础设施解决方案中,构筑网络的内生安全能力,实现数字实体信. 任关系的传递和验证,网络流量行为的持续监测和管控,业务访问异常的"
+      ]
+    },
+    {
+      "entity_id": "qps",
+      "entity_name": "QPS",
+      "entity_type": "acronym",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# 如何理解并发、QPS和RT的关系？. * QPS：Query per Second，直接反应应用吞吐能力的指标。. * RT：Response Time，响应时间，表示处理请求快慢的指标。. 如果",
+        "## D10 深入探討 RPS、QPS 和 TPS 的概念與應用. 在上一篇文章中，我們深入探討了性能分析中的4個外部指標：Service Latency、Throughput 和 Resource "
+      ]
+    },
+    {
+      "entity_id": "gbps",
+      "entity_name": "Gbps",
+      "entity_type": "acronym",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "技术融合并不是新概念。该概念推断不同技术随着时间演变为更紧密的关联或整合。 汇聚到224 Gbps PAM4 微型双轴电缆技术支持112 Gbps的PAM4数据速率。 支",
+        "Gbps 是資料傳輸速率的單位。它測量數據通過網路傳輸的速度。它通常用於表示互聯網速度或網路連接的容量。 Gbps 與千兆位元組(Gb) 有何不同？ Gbps 衡量每秒資料傳輸的"
+      ]
+    },
+    {
+      "entity_id": "sdk安全加固",
+      "entity_name": "SDK安全加固",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "首页/前沿观察/专业文章/专业领域/合规. 2020年8月1日，中国互联网金融协会发布《关于防范第三方SDK风险隐患的提示》，指出SDK存在出一些需引起重视的问题，主要包括：隐私政策中未逐一列出第三方",
+        "为了解决对dex文件的代码加固，我们进行了相关技术调研，其实在Android代码安全领域，相关技术一直属于不断攻防演进的过程。如下是业界常用的加固技术方案："
+      ]
+    },
+    {
+      "entity_id": "脆弱性评估",
+      "entity_name": "脆弱性评估",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "脆弱性评估是计算机科学技术领域中用于系统性识别网络或系统安全漏洞的技术方法，其核心目标是通过量化分析潜在威胁，优化安全防护措施。该方法包含定量评估（如统计模型）",
+        "脆弱性评价是对某一自然、人文系统自身的结. 构、功能进行探讨，预测和评价外部胁迫（自然的和. 人为的）对系统可能造成的影响，以及评估系统自. 身对外部胁迫"
+      ]
+    },
+    {
+      "entity_id": "社会工程攻击",
+      "entity_name": "社会工程攻击",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# 什么是社会工程？. 一封看似来自可信同事的电子邮件，要求提供敏感信息；一封自称来自美国国税局的威胁性语音邮件；一份来自外国权贵的财富诱惑，这些只是社会工程的几个示例。由于社会工程学采用心理操纵并利",
+        "SANS网络安全研究所将社会工程定义为“用于描述攻击信息系统的非技术手段的委婉说法，如谎言、欺骗、贿赂、勒索和威胁”。这些定义中完全没有提及计算机甚至"
+      ]
+    },
+    {
+      "entity_id": "osstmm",
+      "entity_name": "OSSTMM",
+      "entity_type": "acronym",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "Home / IT & Computer Science / Cyber Security / Ethical Hacking: An Introduction / Open Source Secur",
+        "# Kali Linux 渗透测试的艺术（中文版）. ### 2.1 渗透测试的种类. #### 2.1.2 白盒测试. ### 2.2 脆弱性评估与渗透测试. ### 2.3 安全测试方法论. 上述"
+      ]
+    },
+    {
+      "entity_id": "ldap注入",
+      "entity_name": "LDAP注入",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# 什么是 LDAP 注入？. 您知道什么是 LDAP 注入吗？它是一种代码注入技术，针对的是那些使用未经过滤的用户输入构建注入查询的应用程序。LDAP（轻量级目录访问协议）通常用于目录查找，例如验证",
+        "0x00 前言 0x01 LDAP出现背景 0x02 LDAP的特性 0x03 LDAP注入攻击剖析 0x04 防御LDAP注入 0x05 本文小结 0x06 参考资料. ## 0x00 前言. 本文"
+      ]
+    },
+    {
+      "entity_id": "xss_worm",
+      "entity_name": "XSS Worm",
+      "entity_type": "jargon",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "XSS蠕虫(XSS Worm)是一种利用Ajax技术通过Web应用程序中的XSS漏洞实现自我传播的恶意脚本程序,需同时结合反射型XSS和存储型XSS漏洞,攻击载体涉及用户",
+        "# XSS worm. An **XSS worm**, sometimes referred to as a cross site scripting virus, is a malicious ("
+      ]
+    },
+    {
+      "entity_id": "xpath注入",
+      "entity_name": "XPath注入",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "而XPath 注入是指利用XPath 解析器的松散输入和容错特性，能够在 URL、表单或其它信息上附带恶意的XPath 查询代码，以获得权限信息的访问权并更改这些信息。",
+        "XPath注入是一种利用应用程序中的XPath表达式来访问或修改数据的攻击技术。攻击者可以通过构造恶意的XPath表达式来绕过身份验证、访问敏感数据或执行"
+      ]
+    },
+    {
+      "entity_id": "siem",
+      "entity_name": "SIEM",
+      "entity_type": "acronym",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "事件关联分析：SIEM系统能够将不同来源的日志信息进行关联分析，识别出单独事件背后可能存在的复杂攻击行为。 报表生成与合规性报告：",
+        "安全事件关联和分析：SIEM系统可以将不同的日志和事件数据进行关联和分析，以便形成更全面的安全事件视图。通过关联不同的事件，SIEM系统可以发现隐藏的攻击模式和威胁。 警报"
+      ]
+    },
+    {
+      "entity_id": "byod",
+      "entity_name": "BYOD",
+      "entity_type": "acronym",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "BYOD(自帶裝置)和MDM(行動裝置管理)是相關概念,但用途不同: BYOD是指允許員工使用其個人設備進行與工作相關的活動的原則或實踐。",
+        "例如，透過BYOD，員工可以使用筆電無線投影簡報至大屏幕，而BYOM 則讓使用者能夠直接透過個人設備主持或參與會議，無需受限於會議室內的固定設備。這些技術的"
+      ]
+    },
+    {
+      "entity_id": "数据安全网关",
+      "entity_name": "数据安全网关",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "数据安全网关. 作为数据统一出口，对数据分发全流程进行数据流转审批、数据流转监控，避免敏感数据泄露. 数据脱敏系统. 采用自主可控的数据评估定级、脱敏算法、大数据",
+        "数据安全要解决的问题与业务关联紧密，分散在各个数据处理活动中，先从业务视角识别这些活动中存在的问题或风险，就是我们本文提到一些具体“小场景”。"
+      ]
+    },
+    {
+      "entity_id": "千人千面",
+      "entity_name": "千人千面",
+      "entity_type": "jargon",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "“千人千面”技术也可以简单理解为“推荐算法”， 是一种基于用户行为的大量样本统计和协同过滤，对用户需求进行预测的技术。由于电商涉及“转化率”，“推荐算法”需要对这个指标负责",
+        "“千人千面”很容易理解,即找到对的人,用对的形式送用户过去一段时间的访问频率路径对功能展示进行排序… 基于算法模型实现的个性化推荐,多用于信息流、相关"
+      ]
+    },
+    {
+      "entity_id": "五维纵深防御",
+      "entity_name": "五维纵深防御",
+      "entity_type": "concept",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "描述:深度防御含义我们可以从以下的几个方面进行了解: 1.军事学上概念:空间与时间纵深防御; 2.网络安全概念:多层屏障、安全技术整合;. 深度防御手段的",
+        "纵深防御法实施多层信息技术安全措施。每一层都有其特殊的安全措施。系统中部署的所有安全机制都必须定期更新。同样重要的是，要遵循系统供应商关于如何配置和使用这些机制的建议。. 应提供其他安全组件，如集成防"
+      ]
+    },
+    {
+      "entity_id": "安全兜底",
+      "entity_name": "安全兜底",
+      "entity_type": "jargon",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "支持多种操作系统和终端类型， 并且支持多种部署模式， 包括线下On Premise、 云端和混合部署。 更多高级能力包括XDR整合联动， 以及部分EPP传统功能的反向整合， 例如安全基线、 漏洞管理等",
+        "比亚迪打破这一惯例，向消费者承诺风险兜底，将商业模式与技术实力紧密捆绑，逼迫竞争对手不得不正视自动驾驶功能的最终责任承担，从而推动整个行业在技术安全"
+      ]
+    },
+    {
+      "entity_id": "安全基座",
+      "entity_name": "安全基座",
+      "entity_type": "jargon",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "# 云原生安全2.X 进化论系列|云原生安全2.X落地实操（3）. 发布时间 : 2023-02-28 17:30:23. ##### 译文声明. 随着云计算技术的蓬勃发展，传统上云实践中的应用升级缓",
+        "安全数据底座工程是整个数字化安全的前提和基础 没有稳固的安全数据底座整个数字化安全工程将成为无源之水,陷入有业务逻辑,无数据支撑的困境。"
+      ]
+    },
+    {
+      "entity_id": "零信任标准推进和测评实验室",
+      "entity_name": "零信任标准推进和测评实验室",
+      "entity_type": "jargon",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "零信任技术（Zero Trust） （2020 年） 2 始，逐步演变成为覆盖云环境、大数据中心、微服务等众多场景的新 一代安全架构。 图1 零信任概念演进历程图 （一）零信任核心原则 《零信任网络：",
+        "许多 IBM 客户想知道零信任安全到底是什么，以及它是否适用于他们。理解零信任概念及其演变方式，这将帮助您和我们的许多客户了解如何以最佳方式实施零信任，以保护公司最宝贵的资产。. ## 什么是零信任？"
+      ]
+    },
+    {
+      "entity_id": "边界资产",
+      "entity_name": "边界资产",
+      "entity_type": "jargon",
+      "gap_type": "orphan_entity",
+      "related_entities": [
+        "EDR资产和设备自动关联 通过EDR资产发送探测报文方式,实现EDR资产、边界防护与响应服务、资产管理服务、EDR服务等服务联动,进行EDR资产与天关设备自动关联",
+        "# 网络边界安全监测技术研究与实践. 岳文博1 李志鹏1 栗红梅2,3 汤宁2,3 吕涛4. 为解决不同网络横向边界链路安全管理中面临的边界底数不清、承载违规业务无法监测、安全风险没有统一监测等技术痛"
+      ]
+    }
+  ]
+}

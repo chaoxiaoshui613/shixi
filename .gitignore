@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .claude/
 .DS_Store
+.env
+knowledge/.pipeline_state.json
+knowledge/.pipeline_logs/
+clients/*/knowledge/.pipeline_state.json
+clients/*/knowledge/.pipeline_logs/

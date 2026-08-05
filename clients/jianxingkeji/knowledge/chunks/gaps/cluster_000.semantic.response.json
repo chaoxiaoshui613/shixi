@@ -1,0 +1,61 @@
+{
+  "cluster": "cluster_000",
+  "entity_count": 2,
+  "questions": [
+    {
+      "id": "semantic_cluster_000_c202_0",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What are the key technical specifications of the C202 platform, including its measurement range, resolution, bandwidth, and base channel count per unit?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'C202' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_c202_1",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What communication interfaces (e.g., EtherCAT, USB, analog) does the C202 support for data output, and what is the physical mechanism or protocol used for cascading multiple units?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'C202' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_c202_2",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What are the primary industrial applications or specific deployment scenarios for the C202 capacitive displacement sensor platform?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'C202' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_ct3001_3",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "What is the exact total channel count and the synchronization precision or latency achieved by the CT3001 when cascading three C202 units?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CT3001' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_ct3001_4",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "How is data aggregated and processed from the three C202 units in the CT3001 solution, and is a dedicated master controller or specific software required?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CT3001' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_ct3001_5",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "Which specific capacitive probes, sensors, or third-party data acquisition systems are officially compatible with the CT3001 controller?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CT3001' in cluster 'cluster_000'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 368,
+    "output_tokens": 1934,
+    "total_tokens": 2302,
+    "model": "qwen3.7-max-preview",
+    "latency_ms": 22562
+  }
+}

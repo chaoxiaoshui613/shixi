@@ -1,0 +1,51 @@
+{
+  "edges": [
+    {
+      "id": "CPaaS--c4b93c44",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全渠道通信能力",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6ac49e78",
+      "source": "cpaas",
+      "relation": "supports",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "颂量ITNIO-国际短信|AI语音|短信验证|一站式全球通讯服务平台",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--ebfb7a28",
+      "source": "cpaas",
+      "relation": "supports",
+      "target": "ai语音",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "颂量ITNIO-国际短信|AI语音|短信验证|一站式全球通讯服务平台",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--f6f2703f",
+      "source": "cpaas",
+      "relation": "supports",
+      "target": "双向消息",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1284,
+    "output_tokens": 4096,
+    "total_tokens": 5380,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 35750
+  }
+}
