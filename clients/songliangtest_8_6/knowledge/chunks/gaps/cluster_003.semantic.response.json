@@ -1,0 +1,61 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 3,
+  "questions": [
+    {
+      "id": "semantic_cluster_003______0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "通信资源的通道和号码支持哪些具体的通信协议（如SMS、MMS、语音RCS）以及最大并发处理能力是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '通信资源' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "通信资源如何与现有的客户服务系统或业务应用进行对接集成，例如通过API或网关？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '通信资源' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______________2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "数据在多个区域和节点间同步时，采用何种一致性模型以及跨区域的数据复制和冲突解决机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多区域多节点分布式加密存储' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______________3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该存储方案支持哪些加密算法和密钥管理方式，以及密钥如何在不同区域节点间进行轮转和权限控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多区域多节点分布式加密存储' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_________4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "顾问式客户服务在哪些典型业务场景中最能发挥作用，如客户续约、产品升级或复杂需求诊断？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '顾问式客户服务' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_________5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "与普通售后支持相比，顾问式客户服务在服务流程、人员资质和绩效评估上有哪些关键差异或标准？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '顾问式客户服务' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 427,
+    "output_tokens": 619,
+    "total_tokens": 1046,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7328
+  }
+}

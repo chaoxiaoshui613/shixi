@@ -1,0 +1,1282 @@
+{
+  "edges": [
+    {
+      "id": "CPaaS--ea5b74c5",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "一站式全渠道通信能力",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "颂量 ITNIO TECH 一站式 CPaaS 平台，整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--2393307e",
+      "source": "cpaas",
+      "relation": "used_in",
+      "target": "出海企业通信服务",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "为出海企业提供智能身份认证、营销推广、全场景信息通知等标准化云通讯解决方案",
+      "category": "use_case"
+    },
+    {
+      "id": "bad7c1fe",
+      "source": "短信验证码",
+      "relation": "provides",
+      "target": "智能优化全球路由",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "智能优化全球路由，身份验证下发高效、回填率高",
+      "category": "capability"
+    },
+    {
+      "id": "04cf4658",
+      "source": "短信验证码",
+      "relation": "used_in",
+      "target": "海外用户注册验证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "海外用户注册、账号身份确认、找回密码、随机安全密码、跨境交易核验",
+      "category": "use_case"
+    },
+    {
+      "id": "db0b6a13",
+      "source": "通知短信",
+      "relation": "provides",
+      "target": "定时批量触发推送",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "定时 / 批量触发，在合适节点向目标客户推送提醒消息",
+      "category": "capability"
+    },
+    {
+      "id": "87cf0933",
+      "source": "通知短信",
+      "relation": "used_in",
+      "target": "物流支付通知场景",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "物流节点通知、支付交易通知、会员活动确认、系统运维通知、会员关怀触达",
+      "category": "use_case"
+    },
+    {
+      "id": "9bda2009",
+      "source": "营销短信",
+      "relation": "provides",
+      "target": "多国家专属通信通道",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "多国家专属通信通道，精准匹配区域客群，合规触达海外用户",
+      "category": "capability"
+    },
+    {
+      "id": "b4c53481",
+      "source": "营销短信",
+      "relation": "used_in",
+      "target": "新品推广与促销",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "新品上市推广、拉新获客、店铺活动促销、存量客户二次营销",
+      "category": "use_case"
+    },
+    {
+      "id": "00bd9ce9",
+      "source": "双向短信",
+      "relation": "provides",
+      "target": "双向消息传输加密",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "支持用户上行 + 企业下行双向消息传输，数据全程加密私密",
+      "category": "capability"
+    },
+    {
+      "id": "ac360ea2",
+      "source": "双向短信",
+      "relation": "used_in",
+      "target": "客户互动反馈场景",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "线下预约确认、用户意见反馈、线上问卷信息收集、客户主动咨询回复",
+      "category": "use_case"
+    },
+    {
+      "id": "b82b6c7d",
+      "source": "云呼叫中心",
+      "relation": "provides",
+      "target": "网页端软电话外呼",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "网页端内置软电话，支持人工主动外呼、系统自动外呼",
+      "category": "capability"
+    },
+    {
+      "id": "a05aebff",
+      "source": "云呼叫中心",
+      "relation": "used_in",
+      "target": "跨境客服与营销",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "跨境客户双向客服沟通、海外营销推广、用户调研回访",
+      "category": "use_case"
+    },
+    {
+      "id": "d109b088",
+      "source": "语音群呼",
+      "relation": "provides",
+      "target": "批量外呼与短信补发",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "企业自主上传录音文件批量外呼，群呼完成后可自动补发短信、一键转接人工坐席",
+      "category": "capability"
+    },
+    {
+      "id": "fed1cabc",
+      "source": "语音群呼",
+      "relation": "used_in",
+      "target": "通知营销催收场景",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "单向消息通知、营销拉新、海外活动推广、账单提醒通知",
+      "category": "use_case"
+    },
+    {
+      "id": "AI__--5d94f965",
+      "source": "ai语音",
+      "relation": "provides",
+      "target": "智能机器人外呼交互",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "智能机器人替代人工外呼，自动和海外客户对话交互，识别客户意向并后台自动生成意向数据",
+      "category": "capability"
+    },
+    {
+      "id": "AI__--dbe2f96c",
+      "source": "ai语音",
+      "relation": "used_in",
+      "target": "智能客服与精准营销",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "智能自动客服、精准电话营销、存量客户回访调研",
+      "category": "use_case"
+    },
+    {
+      "id": "0ca9cff4",
+      "source": "语音验证码",
+      "relation": "provides",
+      "target": "语音播报验证码补充",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "通过境外语音电话播报数字验证码，作为短信验证补充渠道",
+      "category": "capability"
+    },
+    {
+      "id": "eee96d16",
+      "source": "语音验证码",
+      "relation": "used_in",
+      "target": "高安全身份核验",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "海外账号注册、密码找回、高安全等级身份核验",
+      "category": "use_case"
+    },
+    {
+      "id": "24eafcbc",
+      "source": "智能路由",
+      "relation": "provides",
+      "target": "保障高到达率",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "自研智能路由与通道自动切换，保障高到达率",
+      "category": "capability"
+    },
+    {
+      "id": "96ef752f",
+      "source": "通道自动切换",
+      "relation": "provides",
+      "target": "保障服务连续性",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "自研智能路由与通道自动切换，保障高到达率",
+      "category": "capability"
+    },
+    {
+      "id": "909a2568",
+      "source": "反欺诈保护",
+      "relation": "provides",
+      "target": "内建反欺诈机制",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "内建反欺诈保护机制",
+      "category": "capability"
+    },
+    {
+      "id": "96431e09",
+      "source": "防盗刷",
+      "relation": "provides",
+      "target": "风险预警机制",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "防盗刷 + 风险预警机制",
+      "category": "capability"
+    },
+    {
+      "id": "90f6c8d7",
+      "source": "分布式加密存储",
+      "relation": "provides",
+      "target": "数据安全存储",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "分布式加密存储",
+      "category": "capability"
+    },
+    {
+      "id": "SIP--e34b7f77",
+      "source": "sip",
+      "relation": "supports",
+      "target": "标准中继能力",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "SIP 标准中继能力",
+      "category": "capability"
+    },
+    {
+      "id": "API--49690482",
+      "source": "api",
+      "relation": "provides",
+      "target": "开发者集成接口",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "提供完善API与易用SDK，可在短时间内启动并运行我们的服务",
+      "category": "capability"
+    },
+    {
+      "id": "SDK--361f8e8f",
+      "source": "sdk",
+      "relation": "provides",
+      "target": "易用开发工具包",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "提供完善API与易用SDK，可在短时间内启动并运行我们的服务",
+      "category": "capability"
+    },
+    {
+      "id": "HTTP_Basic_Authentic--7b5c8a16",
+      "source": "http_basic_authentication",
+      "relation": "supports",
+      "target": "接口认证方式",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "支持HTTP Basic Authentication",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--f352b41c",
+      "source": "cpaas",
+      "relation": "has_capability",
+      "target": "99.99%系统可用性",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "系统稳定运行保障 99.99% 可用性",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--d1614c8d",
+      "source": "cpaas",
+      "relation": "deployed_in",
+      "target": "aws云平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "底层搭载亚马逊云科技 AWS，系统稳定运行 99.99%",
+      "category": "architecture"
+    },
+    {
+      "id": "CPaaS--21318057",
+      "source": "cpaas",
+      "relation": "complies_with",
+      "target": "iso27001",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "ISO27001 信息安全管理体系",
+      "category": "compliance"
+    },
+    {
+      "id": "CPaaS--def16865",
+      "source": "cpaas",
+      "relation": "complies_with",
+      "target": "iso9001",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "ISO9001 质量管理体系",
+      "category": "compliance"
+    },
+    {
+      "id": "CPaaS--7607ab83",
+      "source": "cpaas",
+      "relation": "complies_with",
+      "target": "gsma",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "2026 年 4 月正式加入 GSMA",
+      "category": "compliance"
+    },
+    {
+      "id": "CPaaS--bf4f4c17",
+      "source": "cpaas",
+      "relation": "certifies",
+      "target": "meta_whatsapp_select_bmp",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "2025 年 1 月成为 Meta WhatsApp Select 等级 BMP",
+      "category": "compliance"
+    },
+    {
+      "id": "CPaaS--eb879f7e",
+      "source": "cpaas",
+      "relation": "certifies",
+      "target": "菲律宾vasp证书",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "菲律宾 VASP 证书",
+      "category": "compliance"
+    },
+    {
+      "id": "CPaaS--32557209",
+      "source": "cpaas",
+      "relation": "certifies",
+      "target": "印尼pse证书",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "印度尼西亚 PSE 证书",
+      "category": "compliance"
+    },
+    {
+      "id": "CPaaS--0ff85398",
+      "source": "cpaas",
+      "relation": "part_of",
+      "target": "云安全联盟大中华区",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "云安全联盟大中华区会员",
+      "category": "compliance"
+    },
+    {
+      "id": "CPaaS--8706456c",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "覆盖200+国家地区",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "覆盖范围：覆盖200+国家和地区",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--94ce3df5",
+      "source": "cpaas",
+      "relation": "uses",
+      "target": "100+家运营商直连",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "运营商资源：拥有100+家运营商直连，整合全球500+优质运营商资源",
+      "category": "architecture"
+    },
+    {
+      "id": "CPaaS--324c2390",
+      "source": "cpaas",
+      "relation": "uses",
+      "target": "近1000家运营商资源",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球优质通讯资源，集合近1000家运营商资源",
+      "category": "architecture"
+    },
+    {
+      "id": "CPaaS--282c9ddc",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "7/24/365客户服务",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "7/24/365+客户服务，全天候专属商务 + 技术顾问对接",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--f7b047c5",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全链路数据加密",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全链路数据加密存储，分布式节点架构，风控预警防盗刷，用户数据真实可追溯",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--e7d22403",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "99%综合送达率",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "短信 / 语音通道综合送达率稳定 99%",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--96717b17",
+      "source": "cpaas",
+      "relation": "used_in",
+      "target": "金融科技行业",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球服务 5000 + 出海企业客户，覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+      "category": "use_case"
+    },
+    {
+      "id": "CPaaS--43ae8f7b",
+      "source": "cpaas",
+      "relation": "used_in",
+      "target": "跨境电商行业",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球服务 5000 + 出海企业客户，覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+      "category": "use_case"
+    },
+    {
+      "id": "CPaaS--36387f3b",
+      "source": "cpaas",
+      "relation": "used_in",
+      "target": "社交泛娱乐行业",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球服务 5000 + 出海企业客户，覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+      "category": "use_case"
+    },
+    {
+      "id": "CPaaS--5e0409f7",
+      "source": "cpaas",
+      "relation": "used_in",
+      "target": "国际物流行业",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球服务 5000 + 出海企业客户，覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+      "category": "use_case"
+    },
+    {
+      "id": "4b9b9e88",
+      "source": "短信验证码",
+      "relation": "used_in",
+      "target": "技威时代东南亚验证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "短信验证服务落地后，东南亚各国用户验证码回填率提升至 80% 以上",
+      "category": "use_case"
+    },
+    {
+      "id": "afbe6d74",
+      "source": "短信验证码",
+      "relation": "used_in",
+      "target": "bigseller用户验证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "短信验证筛选真实海外买家，平台用户数据真实性提升 60%",
+      "category": "use_case"
+    },
+    {
+      "id": "2e59ec03",
+      "source": "短信验证码",
+      "relation": "used_in",
+      "target": "palmpay支付验证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "短信 + 语音双渠道验证结合，支付验证码用户回填率提升至 80%",
+      "category": "use_case"
+    },
+    {
+      "id": "f821b987",
+      "source": "语音群呼",
+      "relation": "used_in",
+      "target": "palmpay催收通知",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "语音群呼批量推送催收、营销通知，大幅减少人工外呼人力成本",
+      "category": "use_case"
+    },
+    {
+      "id": "CPaaS--5cd766f9",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "品牌专属sender-id",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "品牌专属 Sender-ID 下发短信，强化海外用户品牌认知",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--d8c658e9",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "免费产品试用",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "提供免费试用",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--91cfc3a2",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "请求频率控制",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "具备请求频率控制等安全功能",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--86f7a0d2",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "可视化统计报表",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "自动生成可视化统计报表",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--e1db0cca",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "断网自动重连",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "断网自动重连",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--67ff7597",
+      "source": "cpaas",
+      "relation": "has_capability",
+      "target": "多区域多节点部署",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "多区域多节点部署架构，短信、语音业务统一集成",
+      "category": "architecture"
+    },
+    {
+      "id": "CPaaS--aeb90102",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "一对一专属售后",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "一对一售后专属服务",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--e50dc8f1",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "定制报价服务",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "根据企业行业、下发量级、目标国家定制报价",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--4f6e051c",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "多语言api代码示例",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "多语言 API 代码示例、完整 SDK 开发文档、免费产品试用通道",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--68ad95cd",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "行业白皮书发布",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "《2026 金融科技白皮书：AI 驱动下的数字信贷与智能通信新范式》",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6950aae1",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "通信行业术语科普",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "通信行业术语科普（MCC/MNC/SMS/RCS 等）",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--335ab88a",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "出海行业解决方案",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "出海行业解决方案",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--37c10d99",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "产品实操指南",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "产品实操指南",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--85a2390c",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "展会企业动态",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "展会企业动态",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--55f6a3ec",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "权威媒体报道",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "亚马逊云科技官方案例、ChinaDaily、DoNews、亿邦动力、中新社等",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--074c7c47",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "行业荣誉奖项",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "2023 年度金海奖「优质服务商」等多项行业荣誉",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--ca8f6797",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全球分支机构覆盖",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球 10 + 国家与地区设立线下分支",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6891c89e",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "近20年行业经验",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "核心团队拥有近 20 年云通讯行业深耕经验",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--32ca3fdf",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "600+人团队规模",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "员工人数高达600+人，其中研发团队250+人、策略运营团队150+人",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--0162fa4f",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "覆盖五大热门出海赛道",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "聚焦东南亚、非洲、中东、拉美、南亚五大热门出海赛道",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--8a7c430b",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "覆盖欧美成熟市场",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "同步覆盖欧美成熟市场",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6c188344",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "重点国家直连资源",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "东南亚、中东、南美洲、非洲等热门出海市场拥有100+直连资源",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--84c7009b",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "印度市场高回填率",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "以印度市场为例，2024年数据显示金融、社交等行业客户使用颂量短信可达到86%-92%的回填率",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--b4d3107c",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全球5000+企业客户",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球服务 5000 + 出海企业客户",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--e39dd024",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全国咨询热线",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全国咨询热线：400-999-8488",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--09eaa48e",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "技术服务邮箱",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "客户技术服务邮箱：service@itniotech.com",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--d670c572",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "商务合作邮箱",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "商务合作洽谈邮箱：marketing@itniotech.com",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--3eedc2af",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "媒体联络邮箱",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "媒体采访联络邮箱：press@itniotech.com",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--d26dfcd8",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "企业使命服务出海",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "专注服务全球出海企业，打通跨境通信链路",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--127f16a6",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "低成本高稳定触达",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "提供低成本、高稳定、全覆盖的用户触达工具",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--1fc59240",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "助力企业连接全球用户",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "助力企业高效连接全球终端用户",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--59f17fc1",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全球200+国家覆盖",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "业务辐射全球 200 + 国家和地区",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--00b87d04",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "东南亚直连资源",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "东南亚：印尼、越南、菲律宾、泰国",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--2a8c4919",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "中东直连资源",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "中东：沙特、阿联酋、土耳其",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--ab3acd58",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "拉美直连资源",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "拉美：墨西哥、巴西、秘鲁、哥伦比亚",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--e1b30ddd",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "非洲直连资源",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "非洲：尼日利亚、肯尼亚、加纳、埃及",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--a7e0c9d5",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "南亚直连资源",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "南亚：印度、孟加拉、巴基斯坦",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--a9223992",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全球分支机构布局",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "亚洲：深圳、香港（中国）、新加坡、印尼雅加达、越南北宁、菲律宾马尼拉、孟加拉达卡、泰国曼谷、印度",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--b49b1540",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "北美分支机构",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "北美洲：美国洛杉矶",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--1bcff9e5",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "非洲分支机构",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "非洲：肯尼亚内罗毕、尼日利亚拉格斯",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--2715416d",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "拉美分支机构",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "拉美：巴西圣保罗",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--a886ed2f",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "总部位于深圳",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "总部：中国深圳",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--25fb8c9c",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "品牌定位全球出海",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球出海企业一站式云通信 CPaaS 服务商",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--0c13ba72",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "国际短信语音引领者",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "国际短信语音服务引领者",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--caf1e673",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全渠道通信整合",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--fbe2f5cc",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "智能身份认证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "为出海企业提供智能身份认证",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--32c5bbfb",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "营销推广服务",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "营销推广",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--d2e3c32c",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全场景信息通知",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全场景信息通知",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--d7ba14b7",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "标准化云通讯方案",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "标准化云通讯解决方案",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--597b86f4",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "跨境通信链路打通",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "打通跨境通信链路",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--c1fc8278",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全覆盖用户触达",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全覆盖的用户触达工具",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--25479786",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "高效连接全球终端用户",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "助力企业高效连接全球终端用户",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--c49e274e",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "行业洞察能力",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "深刻洞察主流出海市场政策和需求",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--fe6029cf",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "快速匹配资源能力",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "快速匹配需求",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--3c26576f",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "数据加密存储",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "数据加密存储",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--b42611ec",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "内置反欺诈风控体系",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "内置反欺诈风控体系",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--f0d890ed",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "系统稳定运行保障",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "系统稳定运行保障 99.99% 可用性",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--13ffd111",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全天候专属顾问",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全天候专属商务 + 技术顾问对接",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--7ce715f6",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "快速排查业务问题",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "快速排查通道、接口、送达率等各类业务问题",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--fabafa18",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "一对一售后专属服务",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "一对一售后专属服务",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--0f847595",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全球专线保障",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球专线保障通道稳定性",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--2b7c2419",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "风控预警防盗刷",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "风控预警防盗刷",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6203612d",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "用户数据真实可追溯",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "用户数据真实可追溯",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--e50dc8f1",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "定制报价服务",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "根据企业行业、下发量级、目标国家定制报价",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--4f6e051c",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "多语言api代码示例",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "多语言 API 代码示例",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--4d64f50a",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "完整sdk开发文档",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "完整 SDK 开发文档",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--ab105ca6",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "免费产品试用通道",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "免费产品试用通道",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--68ad95cd",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "行业白皮书发布",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "《2026 金融科技白皮书：AI 驱动下的数字信贷与智能通信新范式》",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6950aae1",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "通信行业术语科普",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "通信行业术语科普（MCC/MNC/SMS/RCS 等）",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--335ab88a",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "出海行业解决方案",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "出海行业解决方案",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--37c10d99",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "产品实操指南",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "产品实操指南",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--85a2390c",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "展会企业动态",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "展会企业动态",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--55f6a3ec",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "权威媒体报道",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "亚马逊云科技官方案例、ChinaDaily、DoNews、亿邦动力、中新社等",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--074c7c47",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "行业荣誉奖项",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "2023 年度金海奖「优质服务商」等多项行业荣誉",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--ca8f6797",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "全球分支机构覆盖",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球 10 + 国家与地区设立线下分支",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--6891c89e",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "近20年行业经验",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "核心团队拥有近 20 年云通讯行业深耕经验",
+      "category": "capability"
+    },
+    {
+      "id": "CPaaS--32ca3fdf",
+      "source": "cpaas",
+      "relation": "provides",
+      "target": "600+人团队规模",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "员工人数高达600+人，其中研发团队250+人、策略运营团队150+人",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 5104,
+    "output_tokens": 8192,
+    "total_tokens": 13296,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 37625,
+    "finish_reason": "length"
+  }
+}

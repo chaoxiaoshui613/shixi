@@ -37,7 +37,11 @@ def _edge_id(source: str, relation: str, target: str) -> str:
 
 
 def _try_recover_json(text: str) -> dict | list | None:
-    """Attempt partial recovery of truncated JSON."""
+    """Attempt partial recovery of truncated JSON.
+
+    Handles truncated responses where the LLM ran out of token budget mid-array.
+    Works with any top-level key (e.g. "facts", "questions", "gaps").
+    """
     # Truncated trailing string: "abc → "abc\" (close the quote)
     fixed = re.sub(r'(?<=:")([^"]*)$', r'\1"', text)
     # Truncated trailing number: ,  → remove trailing comma before end
@@ -47,11 +51,12 @@ def _try_recover_json(text: str) -> dict | list | None:
     except json.JSONDecodeError:
         pass
 
-    # Try to salvage partial facts array: find last complete {...} in "facts": [...]
-    m = re.search(r'^\s*\{\s*"facts"\s*:\s*\[', fixed)
+    # Try to salvage partial array: find last complete {...} in "key": [...]
+    # Generic: matches any top-level key, not just "facts"
+    m = re.search(r'^\s*\{\s*"(\w+)"\s*:\s*\[', fixed)
     if not m:
         return None
-    prefix = fixed[:m.end()]
+    key_name = m.group(1)
     rest = fixed[m.end():]
     objects = []
     depth = 0
@@ -71,7 +76,7 @@ def _try_recover_json(text: str) -> dict | list | None:
                 pass
             current = []
     if objects:
-        return {"facts": objects}
+        return {key_name: objects}
     return None
 
 

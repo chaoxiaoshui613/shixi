@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_006",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_006____________0",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "具体支持哪些通信渠道（短信、语音、即时通讯、邮件等）？是否能在单一接口中统一管理各渠道的发送和回执？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一站式全渠道通信能力' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________1",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "覆盖哪些国家和地区的运营商通道？各目标市场的送达率、合规认证和数据驻留要求分别是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出海企业通信服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________2",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "路由优化算法依据哪些实时指标（送达率、延迟、成本、通道健康度）？动态切换路由的响应时间是多短？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能优化全球路由' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________3",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "海外注册验证场景下短信验证码的平均送达时间、成功率是多少？是否有语音验证码或邮件验证码兜底机制？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '海外用户注册验证' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________4",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "定时批量推送支持哪些调度策略（时区适配、固定频率、随机延时、分片发送）？最大并发和单次批量发送量是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '定时批量触发推送' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________5",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "物流和支付通知如何与业务事件对接？是否支持状态变更的实时回调以及失败重试机制？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '物流支付通知场景' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________6",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "如何为不同国家分配和维护专属运营商通道？是否有通道质量监控和故障切换策略？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多国家专属通信通道' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________7",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "营销短信是否支持频次限制、退订管理、敏感词过滤和发送时段控制？如何保证高到达率的同时降低投诉率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新品推广与促销' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________8",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "双向短信采用何种加密协议（如TLS/SSL）？是否支持端到端加密、密钥轮换和消息完整性校验？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双向消息传输加密' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________9",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "双向短信是否支持关键词触发、自动回复、人工介入和多轮交互流程编排？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户互动反馈场景' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________10",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "网页端软电话外呼是否基于WebRTC技术？是否支持通话录音、实时质检、CRM弹出和多方通话？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网页端软电话外呼' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________11",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "云呼叫中心如何支持多语言IVR、海外坐席路由和国际话务线路调度？是否提供跨境号码呼入能力？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨境客服与营销' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________12",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "批量外呼的并发上限和接通率优化策略是什么？当外呼失败时，自动触发短信补发的条件和延时规则是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '批量外呼与短信补发' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________13",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "针对催收场景，系统是否内置合规时段控制、频次限制和录音留痕？是否支持AI外呼与人工坐席无缝转接？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '通知营销催收场景' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________14",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "AI语音外呼机器人支持哪些自然语言处理引擎、多轮对话能力、打断识别和转人工策略？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能机器人外呼交互' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________15",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "AI语音机器人能否与CRM、客户标签和营销自动化平台对接？如何在通话中实时引用客户画像进行个性化推荐？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能客服与精准营销' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________16",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "语音验证码支持多少种语言和TTS音色？从触发到播报的响应延迟是多少？是否支持TTS语速和音量调节？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '语音播报验证码补充' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________17",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "语音验证码如何防止截获、重放和篡改？是否支持动态验证码与设备指纹、IP风险评分联动？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高安全身份核验' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________18",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "智能路由承诺的短信到达率目标是多少？如何实时识别通道拥堵或故障并自动选择备用通道？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '保障高到达率' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________19",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "通道自动切换的检测频率和切换耗时是多少？是否采用主备通道双活模式以保证零感知切换？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '保障服务连续性' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________20",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "反欺诈保护具体识别哪些风险模式（如刷单、恶意注册、验证码轰炸）？触发拦截后采取什么动作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内建反欺诈机制' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________21",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "防盗刷预警的触发阈值和告警方式是什么？是否支持自定义风控规则和与外部风控系统集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险预警机制' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________22",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "分布式加密存储使用哪些加密算法（如AES-256）和密钥管理服务？是否满足GDPR、PIPL等数据本地化合规要求？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据安全存储' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________23",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "SIP中继支持哪些信令协议和音频编解码（如G.711、Opus）？最大并发通话数和认证方式（IP认证/账号密码）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '标准中继能力' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________24",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "API提供哪些认证方式（API Key/OAuth2）、速率限制以及官方支持的语言SDK（如Java、Python、Node.js）？是否有沙箱测试环境？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '开发者集成接口' in cluster 'cluster_006'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1264,
+    "output_tokens": 2763,
+    "total_tokens": 4027,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 23000
+  }
+}

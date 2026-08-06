@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "edge_id": "外显号码--eb125240",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_8afa6e0d78150e6a",
+        "source": "智能路由",
+        "relation": "uses",
+        "target": "外显号码",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "外显号码为智能路由提供号码维度选择依据。",
+        "repair_of": "外显号码--eb125240",
+        "repair_reason": "智能路由根据外显号码等号码维度信息选择发送路径，因此智能路由使用外显号码。",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "外显号码--83aa4e82",
+      "action": "drop",
+      "reason": "外显号码仅标识呼叫来源，证据未表明其直接参与或支持身份认证过程，关系牵强且无明确替代关系。"
+    }
+  ],
+  "created": 1,
+  "dropped": 1
+}

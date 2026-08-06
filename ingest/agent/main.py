@@ -23,6 +23,7 @@ def main() -> None:
     parser.add_argument("--mode", choices=["observe", "safe", "auto"], default=None)
     parser.add_argument("--max-rounds", type=int, default=None)
     parser.add_argument("--retry-delay", type=int, default=None)
+    parser.add_argument("--repair-backend", choices=["claude", "pi"], default=None)
     parser.add_argument("--allow-claude", action="store_true")
     parser.add_argument("--allow-pi", action="store_true", help="Allow Pi Agent to repair uncertain/code failures")
     parser.add_argument("--pi-command", default=None, help="Pi Agent executable, default: pi")
@@ -50,12 +51,13 @@ def main() -> None:
         mode=args.mode or env_value("DOC2GEO_AGENT_MODE", "safe"),
         max_rounds=args.max_rounds if args.max_rounds is not None else int(env_value("DOC2GEO_AGENT_MAX_ROUNDS", "3")),
         retry_delay_s=args.retry_delay if args.retry_delay is not None else int(env_value("DOC2GEO_AGENT_RETRY_DELAY", "30")),
+        repair_backend=(args.repair_backend or env_value("DOC2GEO_AGENT_REPAIR_BACKEND", "pi")).lower(),
         allow_claude=args.allow_claude or env_bool("DOC2GEO_AGENT_ALLOW_CLAUDE"),
         allow_pi=args.allow_pi or env_bool("DOC2GEO_AGENT_ALLOW_PI"),
         pi_command=args.pi_command or env_value("DOC2GEO_AGENT_PI_COMMAND", "pi"),
         pi_args=shlex.split(args.pi_args or env_value("DOC2GEO_AGENT_PI_ARGS", "-p")),
         allow_reset_repairs=args.allow_reset_repairs or env_bool("DOC2GEO_AGENT_ALLOW_RESET_REPAIRS"),
-        use_llm_diagnosis=args.use_llm_diagnosis or env_bool("DOC2GEO_AGENT_USE_LLM_DIAGNOSIS"),
+        use_llm_diagnosis=args.use_llm_diagnosis or env_bool("DOC2GEO_AGENT_USE_LLM_DIAGNOSIS", False),
         llm_diagnosis_always=args.llm_diagnosis_always or env_bool("DOC2GEO_AGENT_LLM_DIAGNOSIS_ALWAYS"),
         pipeline_args=pipeline_args,
     )

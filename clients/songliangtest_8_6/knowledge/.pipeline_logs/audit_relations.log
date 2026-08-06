@@ -1,0 +1,62 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.audit_relations --client-dir E:\work\doc2geo\clients\songliangtest_8_6 --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash
+
+📖 读取: E:\work\doc2geo\clients\songliangtest_8_6\knowledge\knowledge_graph_enhanced.json
+🔍 发现 AI 生成边: 43 条
+
+Batch 1/3 (15 relations)
+   PASS [1] 外显号码 --[part_of]--> cpaas
+   PASS [2] 外显号码 --[part_of]--> 云呼叫中心
+   PASS [3] 外显号码 --[uses]--> did号码
+   PASS [4] 外显号码 --[uses]--> did全球虚拟号码
+   REJECT [5] 外显号码 --[supports]--> 智能路由: 智能路由主要针对短信发送路径优化，与外显号码无直接支持关系，关系不合理。...
+   PASS [6] 外显号码 --[supports]--> 语音群呼
+   PASS [7] 外显号码 --[supports]--> 软电话
+   REJECT [8] 外显号码 --[supports]--> 身份认证: 外显号码主要用于标识呼叫来源，不直接支持身份认证过程，关系牵强。...
+   PASS [9] 外显号码 --[is_a]--> 通信资源
+   PASS [10] 外显号码 --[part_of]--> 云通讯
+   PASS [11] 外显号码 --[part_of]--> 全渠道通信
+   PASS [12] 外显号码 --[depends_on]--> 运营商直连通道
+   PASS [13] 外显号码 --[depends_on]--> sip中继
+   PASS [14] 外显号码 --[requires]--> api接入
+   PASS [15] 外显号码 --[requires]--> 反欺诈保护
+
+Batch 2/3 (15 relations)
+   PASS [1] 外显号码 --[requires]--> 防盗刷
+   PASS [2] 外显号码 --[requires]--> 全链路数据加密
+   PASS [3] 外显号码 --[complies_with]--> iso27001
+   PASS [4] 外显号码 --[supports]--> 国际语音
+   PASS [5] 外显号码 --[supports]--> 出海企业
+   PASS [6] 身份认证 --[uses]--> 短信验证码
+   PASS [7] 身份认证 --[uses]--> 语音验证码
+   PASS [8] 身份认证 --[uses]--> 通知短信
+   PASS [9] 身份认证 --[uses]--> 智能验证
+   PASS [10] 身份认证 --[uses]--> http_basic_authentication
+   PASS [11] 身份认证 --[requires]--> 全链路数据加密
+   PASS [12] 身份认证 --[requires]--> 分布式加密存储
+   PASS [13] 身份认证 --[depends_on]--> 送达率
+   PASS [14] 身份认证 --[depends_on]--> 可用性
+   PASS [15] 身份认证 --[requires]--> api接入
+
+Batch 3/3 (13 relations)
+   PASS [1] 身份认证 --[uses]--> 云通讯
+   PASS [2] 身份认证 --[supports]--> 反欺诈保护
+   PASS [3] 身份认证 --[provides]--> 可追溯
+   PASS [4] 身份认证 --[complies_with]--> iso27001
+   PASS [5] 身份认证 --[depends_on]--> 运营商直连通道
+   PASS [6] 身份认证 --[depends_on]--> 智能路由调度
+   PASS [7] 身份认证 --[depends_on]--> 通道自动切换
+   PASS [8] bmp --[requires]--> api接入
+   PASS [9] bmp --[requires]--> 智能路由
+   PASS [10] bmp --[requires]--> 送达率
+   PASS [11] bmp --[requires]--> 反欺诈保护
+   PASS [12] bmp --[requires]--> 全链路数据加密
+   PASS [13] bmp --[certifies]--> 颂量itnio_tech
+
+==================================================
+📊 审计完成! 标签已写入 enhanced.json
+   总审计: 43 条
+   ✅ 通过: 41
+   ❌ 拒绝: 2
+   通过率: 95.3%
+   文件: E:\work\doc2geo\clients\songliangtest_8_6\knowledge\knowledge_graph_enhanced.json
+==================================================

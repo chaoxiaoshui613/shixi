@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_001",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_001_cpaas_0",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What specific APIs and communication channels (e.g., email, chat, video) does a CPaaS platform typically offer beyond SMS and voice?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cpaas' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______1",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the best practices for ensuring security and deliverability of SMS verification codes, such as expiration duration, retry limits, and code generation rules?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信验证码' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______2",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the key differences in use cases and content between notification SMS and marketing SMS, and how are they handled under anti-spam regulations?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '通知短信' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______3",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the specific regulatory requirements in China for sending marketing SMS, including user consent, message frequency, and opt-out mechanisms?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '营销短信' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______4",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "How is two-way SMS implemented technically (e.g., dedicated long codes, short codes, SMS-MT/SMS-MO), and what are the limitations?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双向短信' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______5",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the core features of a cloud call center (IVR, queue management, call recording) and how do they integrate with CRM systems?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云呼叫中心' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______6",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the typical concurrency limits and maximum call durations for voice broadcasting, and what influencing factors affect those limits?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '语音群呼' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_did___7",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "How are DID numbers provisioned and assigned to an enterprise to enable direct inbound calling, and what is the process for local number selection?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'did号码' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_ai___8",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What speech recognition and natural language understanding capabilities do AI voice bots support, and how can they be configured for different dialogue scenarios?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ai语音' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______9",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "In which user scenarios is voice verification preferred over SMS verification, and what is the typical latency for delivery?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '语音验证码' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______10",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What data points (carrier quality, past delivery rates, cost, time-of-day) are used to calculate the optimal route in real time?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能路由' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001________11",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What detection thresholds and failover mechanisms are used to automatically switch SMS channels without impacting service?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '通道自动切换' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______12",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What specific anti-fraud technologies are used to detect attacks on communication APIs (e.g., brute-force, traffic spikes) and how are alerts generated?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反欺诈保护' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____13",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What mechanisms (e.g., frequency limits, IP-based restrictions, device fingerprinting) are implemented to prevent SMS balance theft?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防盗刷' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______14",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What types of risk events in communication platforms trigger alerts, and what automated mitigation actions can be taken?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险预警' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________15",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Which encryption algorithms (e.g., AES-256, TLS) are used for data at rest and in transit, and how are encryption keys managed and rotated?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分布式加密存储' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_http_basic_authentication_16",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the primary security shortcomings of HTTP Basic Authentication compared to OAuth or API keys, and when is it acceptable to use?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'http_basic_authentication' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____17",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the key factors that affect message delivery rates, and what is a typical benchmark for high-quality SMS delivery rates?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '到达率' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______18",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "How does a VoIP provider display a chosen caller ID (DID) to the recipient, and are there restrictions on using mobile vs. landline caller IDs?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '外显号码' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____19",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What softphone features (call transfer, call recording, presence, integration) are needed for a cloud call center agent desktop?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '软电话' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001____20",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the difference between SIP trunking and traditional PRI lines, and what factors should be considered when choosing capacity?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中继' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____21",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What SLAs (uptime, resolution time) and scalability guarantees do CPaaS platforms typically provide for APIs?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云通讯' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______22",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are common use cases for omnichannel communication where a customer switches from SMS to voice or chat, and how is context preserved?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全渠道通信' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______23",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the primary factors and techniques used in identity authentication, and how does SMS OTP fit into a multi-factor authentication strategy?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '身份认证' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_sender-id_24",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "How is a Sender-ID registered and verified for international SMS delivery to avoid being blocked?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sender-id' in cluster 'cluster_001'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1714,
+    "output_tokens": 3929,
+    "total_tokens": 5643,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 29297
+  }
+}

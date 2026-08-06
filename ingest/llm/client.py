@@ -28,6 +28,30 @@ def _env_int(name: str, default: int) -> int:
         return default
 
 
+def get_reasoning_effort(stage: str, default: str | None = None) -> str | None:
+    """Read the reasoning mode for one pipeline stage from environment."""
+    key = f"DOC2GEO_{stage.upper()}_REASONING_EFFORT"
+    value = os.environ.get(key, os.environ.get("DOC2GEO_LLM_REASONING_EFFORT", default or ""))
+    value = (value or "").strip().lower()
+    if value in {"", "default", "auto"}:
+        return None
+    if value in {"none", "off", "false", "0", "disabled"}:
+        return "none"
+    return value
+
+
+def reasoning_request_options(reasoning_effort: str | None) -> dict:
+    """Build provider-compatible reasoning options for request bodies."""
+    if reasoning_effort == "none":
+        return {"thinking": {"type": "disabled"}}
+    if reasoning_effort:
+        return {
+            "thinking": {"type": "enabled"},
+            "reasoning_effort": reasoning_effort,
+        }
+    return {}
+
+
 @dataclass
 class LLMResponse:
     content: str
@@ -68,8 +92,24 @@ class LLMClient:
         user: str,
         temperature: float = 0.1,
         max_tokens: int = 8192,
+        reasoning_effort: str | None = None,
     ) -> LLMResponse:
-        """Send a chat completion request. Returns parsed response with token counts."""
+        """Send a chat completion request. Returns parsed response with token counts.
+
+        reasoning_effort: control thinking depth for reasoning models (e.g. deepseek-v4-flash).
+            "none"  — disable thinking entirely via thinking.type=disabled
+                      (officially documented way; recommended for structured extraction)
+            "high"  — deep thinking (officially documented)
+            "max"   — maximum thinking (officially documented)
+            None    — model default (thinking enabled, effort=high for V4-Flash)
+
+        Note: deepseek-v4-flash defaults to thinking mode. Thinking shares the
+        max_tokens budget between reasoning_content and content, so reasoning
+        can consume the entire budget and leave content empty. Passing
+        reasoning_effort="none" disables thinking via the official
+        thinking.type=disabled parameter.
+        See: https://api-docs.deepseek.com/guides/thinking_mode
+        """
         # Accept both OpenAI root URLs (http://host:port) and URLs already
         # ending in /v1. This matches article_generation/evaluate.py.
         endpoint = "/chat/completions" if self.base_url.endswith("/v1") else "/v1/chat/completions"
@@ -85,24 +125,22 @@ class LLMClient:
             "max_tokens": max_tokens,
         }
 
-        req = request.Request(
-            url,
-            data=json.dumps(body).encode(),
-            headers={
-                "Content-Type": "application/json",
-                "Authorization": f"Bearer {self.api_key}",
-            },
-            method="POST",
-        )
-
         t0 = time.monotonic()
         try:
-            resp = request.urlopen(req, timeout=self.timeout_s)
-            status = resp.status
+            try:
+                resp = self._open_chat_request(url, body, reasoning_effort)
+            except urllib_error.HTTPError as e:
+                status = e.code
+                raw_error = e.read().decode(errors="replace")
+                if reasoning_effort and status == 400:
+                    print("[WARN] LLM reasoning options rejected; retrying without thinking parameters")
+                    resp = self._open_chat_request(url, body, None)
+                else:
+                    raise RuntimeError(f"LLM API error (HTTP {status}): {raw_error[:500]}")
             raw = resp.read().decode()
         except urllib_error.HTTPError as e:
             status = e.code
-            raw = e.read().decode()
+            raw = e.read().decode(errors="replace")
             raise RuntimeError(
                 f"LLM API error (HTTP {status}): {raw[:500]}"
             )
@@ -127,3 +165,17 @@ class LLMClient:
             finish_reason=choice.get("finish_reason") or "",
             reasoning_content=message.get("reasoning_content") or "",
         )
+
+    def _open_chat_request(self, url: str, body: dict, reasoning_effort: str | None):
+        payload = dict(body)
+        payload.update(reasoning_request_options(reasoning_effort))
+        req = request.Request(
+            url,
+            data=json.dumps(payload).encode(),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {self.api_key}",
+            },
+            method="POST",
+        )
+        return request.urlopen(req, timeout=self.timeout_s)

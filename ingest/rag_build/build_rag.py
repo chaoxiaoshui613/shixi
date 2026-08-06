@@ -4,8 +4,9 @@ import hashlib
 import os
 import re
 from pathlib import Path
-from sentence_transformers import SentenceTransformer
+
 from pymilvus import connections, Collection, CollectionSchema, FieldSchema, DataType, utility
+from sentence_transformers import SentenceTransformer
 
 
 class RAGBuilder:

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from ingest.llm.client import LLMClient
+from ingest.llm.client import LLMClient, get_reasoning_effort
 
 from .diagnostics import _tail
 from .models import Diagnosis
@@ -36,7 +36,10 @@ class LLMDiagnoser:
         context = self._context(rule_diagnosis)
         system = (
             "You are a cautious doc2geo pipeline operations diagnostician. "
-            "Classify the failure and recommend exactly one safe next action. "
+            "Classify the failure into one of these broad categories: "
+            "llm_transient_failure, connection_failure, config_missing, dependency_missing, "
+            "local_resource_resolution_failed, source_temp_file, unknown_code_error, unknown_error. "
+            "Then recommend exactly one safe next action. "
             "You must not suggest deleting raw documents, clearing all Neo4j data, "
             "dropping Milvus collections, installing system packages, or editing secrets. "
             "Return only JSON."
@@ -46,6 +49,12 @@ class LLMDiagnoser:
             f"{json.dumps(_diagnosis_dict(rule_diagnosis), ensure_ascii=False, indent=2)}\n\n"
             "Failure context:\n"
             f"{json.dumps(context, ensure_ascii=False, indent=2)[:24000]}\n\n"
+            "Decision hints:\n"
+            "- If the failure is caused by timeout, empty response, 429, 5xx, or connection reset, prefer retry_step.\n"
+            "- If the failure is caused by missing API key, invalid model name, missing password, or bad config, prefer needs_human_fix or invoke_pi if a local config fix is likely.\n"
+            "- If the failure is caused by a missing local path, cache path, repo-id/path validation issue, or model directory mismatch, prefer invoke_pi.\n"
+            "- If the failure is a clear Python traceback or code bug, prefer invoke_pi.\n"
+            "- If the failure is caused by Office temp files, prefer cleanup_temp_sources.\n"
             "Return JSON with this schema:\n"
             "{\n"
             '  "error_class": "short_snake_case",\n'
@@ -57,7 +66,13 @@ class LLMDiagnoser:
             "}\n"
         )
         try:
-            content = self.llm.chat(system=system, user=user, temperature=0.0, max_tokens=4096).content
+            content = self.llm.chat(
+                system=system,
+                user=user,
+                temperature=0.0,
+                max_tokens=4096,
+                reasoning_effort=get_reasoning_effort("AGENT_DIAGNOSIS", "none"),
+            ).content
             data = _extract_json(content)
         except Exception as exc:
             details = dict(rule_diagnosis.details)

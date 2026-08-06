@@ -24,6 +24,7 @@ from collections import Counter
 from pathlib import Path
 
 from ingest.llm import LLMClient
+from ingest.llm.client import get_reasoning_effort
 from ingest.fact_extraction.service import load_graph
 from ingest.gap_detection.models import GapReport, ClientQuestion
 from ingest.gap_detection.service import (
@@ -94,6 +95,7 @@ def process_gaps(
 
         system_prompt = build_semantic_system_prompt()
         llm = LLMClient(model=model)
+        reasoning_effort = get_reasoning_effort("GAP_DETECTION")
         tok_in, tok_out = 0, 0
 
         for i, cluster in enumerate(clusters):
@@ -130,16 +132,42 @@ def process_gaps(
 
             print(f"  [{i+1}/{len(clusters)}] {cluster_label} ...", end=" ", flush=True)
             try:
-                resp = llm.chat(system=system_prompt, user=user_prompt, max_tokens=8192)
+                resp = llm.chat(
+                    system=system_prompt,
+                    user=user_prompt,
+                    max_tokens=8192,
+                    reasoning_effort=reasoning_effort,
+                )
                 if not resp.content.strip():
                     print("(empty, retry 16K) ", end="", flush=True)
-                    resp = llm.chat(system=system_prompt, user=user_prompt, max_tokens=16384)
+                    resp = llm.chat(
+                        system=system_prompt,
+                        user=user_prompt,
+                        max_tokens=16384,
+                        reasoning_effort=reasoning_effort,
+                    )
 
                 parsed = parse_semantic_questions(
                     resp.content,
                     gap_prefix=f"semantic_{cluster_name}",
                     source_cluster=cluster_name,
                 )
+
+                # If JSON parsing failed for any reason, retry with a larger token budget.
+                if not parsed:
+                    reason = resp.finish_reason or "parse_failure"
+                    print(f"(retry 16K, {reason}) ", end="", flush=True)
+                    resp = llm.chat(
+                        system=system_prompt,
+                        user=user_prompt,
+                        max_tokens=16384,
+                        reasoning_effort=reasoning_effort,
+                    )
+                    parsed = parse_semantic_questions(
+                        resp.content,
+                        gap_prefix=f"semantic_{cluster_name}",
+                        source_cluster=cluster_name,
+                    )
                 semantic_questions.extend(parsed)
                 tok_in += resp.input_tokens
                 tok_out += resp.output_tokens

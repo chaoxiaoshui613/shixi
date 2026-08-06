@@ -24,6 +24,7 @@ import time
 from pathlib import Path
 
 from ingest.llm import LLMClient
+from ingest.llm.client import get_reasoning_effort
 from ingest.section_text import (
     section_body_blocks,
     section_heading_line,
@@ -302,7 +303,12 @@ def _call_relation_llm(llm: LLMClient, job: dict, entities: list[GraphEntity]) -
     last_resp = None
 
     for label, prompt in attempts:
-        resp = llm.chat(system=SYSTEM_PROMPT, user=prompt, max_tokens=8192)
+        resp = llm.chat(
+            system=SYSTEM_PROMPT,
+            user=prompt,
+            max_tokens=8192,
+            reasoning_effort=get_reasoning_effort("RELATION", "none"),
+        )
         last_resp = resp
         if not resp.content.strip():
             last_error = ValueError(f"{label} returned empty content")
@@ -320,6 +326,7 @@ def _call_relation_llm(llm: LLMClient, job: dict, entities: list[GraphEntity]) -
                 "total_tokens": resp.total_tokens,
                 "model": resp.model,
                 "latency_ms": resp.latency_ms,
+                "finish_reason": resp.finish_reason,
             }
             return edges, usage
         except Exception as error:
@@ -462,6 +469,7 @@ def process_relations(
     print(f"\n[2/4] Executing via API (model: {model or 'default'})...")
     llm = LLMClient(model=model)
     all_edges: list[GraphEdge] = []
+    failed_jobs: list[str] = []
     tok_in, tok_out = 0, 0
 
     for i, job in enumerate(jobs):
@@ -477,6 +485,14 @@ def process_relations(
             print(f"{len(edges)} relations{cached_label} ({total_tokens} tok, {latency_ms}ms)")
         except Exception as e:
             print(f"FAILED: {e}")
+            failed_jobs.append(f"{job['source_file']}: {e}")
+
+    if failed_jobs:
+        raise RuntimeError(
+            f"{len(failed_jobs)} relation-extraction LLM task(s) failed; "
+            "relation extraction is incomplete.\n"
+            + "\n".join(failed_jobs)
+        )
 
     print(f"\n  Raw relations: {len(all_edges)}")
     print("\n[3/4] Deduplicating...")

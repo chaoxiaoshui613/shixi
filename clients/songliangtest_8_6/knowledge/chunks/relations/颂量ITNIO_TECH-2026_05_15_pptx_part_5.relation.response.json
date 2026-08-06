@@ -1,0 +1,181 @@
+{
+  "edges": [
+    {
+      "id": "运营商直连通道:part_of:通信资源",
+      "source": "运营商直连通道",
+      "relation": "part_of",
+      "target": "通信资源",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。重点优势资源国家与地区（运营商直连通道）",
+      "category": "relation"
+    },
+    {
+      "id": "运营商直连:synonym_of:运营商直连通道",
+      "source": "运营商直连",
+      "relation": "synonym_of",
+      "target": "运营商直连通道",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "运营商直连通道与电信运营商直接对接的通信线路，相比间接通道具有更高的送达率和稳定性。",
+      "category": "relation"
+    },
+    {
+      "id": "出海企业:depends_on:通信资源",
+      "source": "出海企业",
+      "relation": "depends_on",
+      "target": "通信资源",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。",
+      "category": "relation"
+    },
+    {
+      "id": "出海企业:depends_on:运营商直连通道",
+      "source": "出海企业",
+      "relation": "depends_on",
+      "target": "运营商直连通道",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。重点优势资源国家与地区（运营商直连通道）",
+      "category": "relation"
+    },
+    {
+      "id": "智能验证:depends_on:运营商直连通道",
+      "source": "智能验证",
+      "relation": "depends_on",
+      "target": "运营商直连通道",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "值得信赖的国际智能验证解决方案提供商，全球短信语音服务引领者。",
+      "category": "relation"
+    },
+    {
+      "id": "智能验证解决方案:synonym_of:智能验证",
+      "source": "智能验证解决方案",
+      "relation": "synonym_of",
+      "target": "智能验证",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "值得信赖的国际智能验证解决方案提供商",
+      "category": "relation"
+    },
+    {
+      "id": "全球短信语音服务:depends_on:通信资源",
+      "source": "全球短信语音服务",
+      "relation": "depends_on",
+      "target": "通信资源",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。",
+      "category": "relation"
+    },
+    {
+      "id": "全球短信语音服务:depends_on:运营商直连通道",
+      "source": "全球短信语音服务",
+      "relation": "depends_on",
+      "target": "运营商直连通道",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。重点优势资源国家与地区（运营商直连通道）",
+      "category": "relation"
+    },
+    {
+      "id": "出海:synonym_of:出海企业",
+      "source": "出海",
+      "relation": "synonym_of",
+      "target": "出海企业",
+      "confidence": "low",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。",
+      "category": "relation"
+    },
+    {
+      "id": "vasp证书:synonym_of:菲律宾vasp证书",
+      "source": "vasp证书",
+      "relation": "synonym_of",
+      "target": "菲律宾vasp证书",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "菲律宾VASP证书",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:synonym_of:印度尼西亚pse证书",
+      "source": "pse证书",
+      "relation": "synonym_of",
+      "target": "印度尼西亚pse证书",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "印度尼西亚PSE证书",
+      "category": "relation"
+    },
+    {
+      "id": "iso27001:synonym_of:iso27001信息安全管理体系认证",
+      "source": "iso27001",
+      "relation": "synonym_of",
+      "target": "iso27001信息安全管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "ISO27001信息安全管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso9001:synonym_of:iso9001质量管理体系认证",
+      "source": "iso9001",
+      "relation": "synonym_of",
+      "target": "iso9001质量管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "ISO9001质量管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "云安全联盟:part_of:云安全联盟大中华区",
+      "source": "云安全联盟",
+      "relation": "part_of",
+      "target": "云安全联盟大中华区",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "云安全联盟大中华区会员单位",
+      "category": "relation"
+    },
+    {
+      "id": "云安全联盟大中华区:part_of:云安全联盟大中华区会员单位",
+      "source": "云安全联盟大中华区",
+      "relation": "part_of",
+      "target": "云安全联盟大中华区会员单位",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "云安全联盟大中华区会员单位",
+      "category": "relation"
+    },
+    {
+      "id": "中国通信企业协会:part_of:中国通信企业协会会员单位",
+      "source": "中国通信企业协会",
+      "relation": "part_of",
+      "target": "中国通信企业协会会员单位",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "中国通信企业协会会员单位",
+      "category": "relation"
+    },
+    {
+      "id": "深圳市跨境电子商务协会:part_of:深圳市跨境电子商务协会理事单位",
+      "source": "深圳市跨境电子商务协会",
+      "relation": "part_of",
+      "target": "深圳市跨境电子商务协会理事单位",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "深圳市跨境电子商务协会理事单位",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1433,
+    "output_tokens": 1030,
+    "total_tokens": 2463,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5812
+  }
+}

@@ -76,8 +76,9 @@ pipeline.py 中的 build_steps 函数定义了以下步骤（按顺序）：
    - 优先级顺序：missing_definition > orphan_entity > no_semantic_relations > low_connectivity > missing_variant
 
 7. **fill_gaps**（optional）: 使用 LLM 自动补齐知识图谱缺口
-   - 命令: `python -m ingest.kg_construction.fill_gaps --client-dir <dir> --api-key <key> --base-url <url> --model <model>`
-   - 两阶段处理：Phase 1 (missing_definition + missing_variant) 必须在 Phase 2 (关系缺口) 之前
+   - 命令: `python -m ingest.kg_construction.fill_gaps --client-dir <dir> --api-key <key> --base-url <url> --model <model> --gap-scope core`
+   - 补齐范围：`core` 只处理优先级 0-2（missing_definition、orphan_entity、no_semantic_relations）；`all` 处理优先级 0-4（额外包含 low_connectivity、missing_variant）
+   - 默认推荐 `core`：优先补定义、孤立实体、缺少语义关系；连接度过低和别名缺失属于成本更高、边际收益更低的增强项
    - 每 10 个 gap 保存 checkpoint（knowledge_graph_enhanced_partial.json）
    - 模型回退：支持逗号分隔的模型列表
    - 原始文件只读：knowledge_graph.json 永不修改，所有变更写入 knowledge_graph_enhanced.json
@@ -303,6 +304,20 @@ DOC2GEO_NEO4J_USER=neo4j
 DOC2GEO_FILL_GAPS=false
 # DOC2GEO_GAP_FILL_API_KEY=...
 DOC2GEO_GAP_FILL_MODEL=qwen-plus
+DOC2GEO_GAP_FILL_SCOPE=core
+
+# LLM reasoning control:
+# auto/default = do not send provider-specific thinking options
+# none         = disable thinking, best for JSON extraction
+# high/max     = enable thinking with provider reasoning_effort
+DOC2GEO_TERM_REASONING_EFFORT=none
+DOC2GEO_FACT_REASONING_EFFORT=none
+DOC2GEO_RELATION_REASONING_EFFORT=none
+DOC2GEO_GAP_DETECTION_REASONING_EFFORT=auto
+DOC2GEO_FILL_GAPS_REASONING_EFFORT=auto
+DOC2GEO_AUDIT_RELATIONS_REASONING_EFFORT=auto
+DOC2GEO_REPAIR_RELATIONS_REASONING_EFFORT=none
+
 DOC2GEO_AUDIT_RELATIONS=false
 ```
 

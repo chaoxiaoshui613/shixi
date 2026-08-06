@@ -1,0 +1,48 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.gap_detection.orchestrator --client-dir E:\work\doc2geo\clients\songliangtest_8_6 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Knowledge Gap Detection — songliangtest_8_6
+============================================================
+
+[0] Loaded graph: 259 entities, 573 edges
+
+[1/4] Detecting structural gaps...
+  364 structural gap(s) found
+    low_connectivity              :  181
+    missing_variant               :  180
+    no_semantic_relations         :    3
+    severity=low    :  180
+    severity=medium :  184
+
+[2/4] Generating client questions...
+  364 question(s) from structural gaps
+
+[3/4] Semantic gap analysis via LLM...
+  14 entity cluster(s)
+  [1/14] cluster 1/14 (product, 3 entities) ... cached (12 questions)
+  [2/14] cluster 2/14 (concept, 25 entities) ... cached (25 questions)
+  [3/14] cluster 3/14 (concept, 25 entities) ... cached (18 questions)
+  [4/14] cluster 4/14 (concept, 3 entities) ... cached (6 questions)
+  [5/14] cluster 5/14 (acronym, 14 entities) ... cached (14 questions)
+  [6/14] cluster 6/14 (jargon, 9 entities) ... cached (9 questions)
+  [7/14] cluster 7/14 (term, 25 entities) ... cached (25 questions)
+  [8/14] cluster 8/14 (term, 25 entities) ... cached (25 questions)
+  [9/14] cluster 9/14 (term, 25 entities) ... cached (15 questions)
+  [10/14] cluster 10/14 (term, 25 entities) ... cached (12 questions)
+  [11/14] cluster 11/14 (term, 25 entities) ... cached (20 questions)
+  [12/14] cluster 12/14 (term, 25 entities) ... 15 questions (6788 tok, 52281ms)
+  [13/14] cluster 13/14 (term, 25 entities) ... cached (25 questions)
+  [14/14] cluster 14/14 (term, 5 entities) ... cached (5 questions)
+
+  Total semantic questions: 226
+  Token cost — Input: 16,098, Output: 41,234
+
+[4/4] Building gap report...
+  Saved: E:\work\doc2geo\clients\songliangtest_8_6\knowledge\knowledge_gaps.json
+
+--- Summary ---
+  Structural gaps: 364
+  Client questions: 590
+  High priority: 0
+  Time: 52s
+Done. -> knowledge_gaps.json

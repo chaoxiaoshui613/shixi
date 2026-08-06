@@ -40,6 +40,7 @@ from copy import deepcopy
 from pathlib import Path
 from typing import Any
 import traceback
+from ingest.llm.client import get_reasoning_effort, reasoning_request_options
 
 # 项目根目录（ingest/kg_construction/ 的上一级的上一级的上一级），确保从任意位置运行都能找到文件
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
@@ -70,6 +71,19 @@ VALID_RELATIONS = [
     "deployed_in", "competes_with", "has_variant", "has_definition",
 ]
 
+PRIORITY_ORDER = {
+    "missing_definition": 0,
+    "orphan_entity": 1,
+    "no_semantic_relations": 2,
+    "low_connectivity": 3,
+    "missing_variant": 4,
+}
+
+GAP_SCOPE_TYPES = {
+    "core": {"missing_definition", "orphan_entity", "no_semantic_relations"},
+    "all": set(PRIORITY_ORDER),
+}
+
 
 class KnowledgeGapFiller:
     """Orchestrator for filling structural gaps in a knowledge graph via LLM.
@@ -99,6 +113,7 @@ class KnowledgeGapFiller:
         self.total_prompt_tokens = 0
         self.total_completion_tokens = 0
         self.last_error = ""
+        self.reasoning_effort = get_reasoning_effort("FILL_GAPS")
 
     def _call_single_model(self, model: str, system_prompt: str, user_prompt: str) -> str:
         """Call a single model with exponential-backoff retry.
@@ -109,15 +124,19 @@ class KnowledgeGapFiller:
         """
         for attempt in range(MAX_RETRIES):
             try:
-                resp = self.client.chat.completions.create(
-                    model=model,
-                    messages=[
+                request_kwargs = {
+                    "model": model,
+                    "messages": [
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_prompt},
                     ],
-                    temperature=0.3,
-                    max_tokens=8192,
-                )
+                    "temperature": 0.3,
+                    "max_tokens": 8192,
+                }
+                reasoning_options = reasoning_request_options(self.reasoning_effort)
+                if reasoning_options:
+                    request_kwargs["extra_body"] = reasoning_options
+                resp = self.client.chat.completions.create(**request_kwargs)
                 self.total_prompt_tokens += resp.usage.prompt_tokens if resp.usage else 0
                 self.total_completion_tokens += resp.usage.completion_tokens if resp.usage else 0
                 content = resp.choices[0].message.content or ""
@@ -127,6 +146,13 @@ class KnowledgeGapFiller:
                         f"{getattr(resp.choices[0], 'finish_reason', '')}"
                     )
                     print(f"      [{model}] 尝试 {attempt+1}/{MAX_RETRIES} 失败: {self.last_error}")
+                    if attempt < MAX_RETRIES - 1:
+                        time.sleep(RETRY_DELAY * (attempt + 1))
+                    continue
+                finish_reason = getattr(resp.choices[0], 'finish_reason', '')
+                if finish_reason == "length":
+                    print(f"      [{model}] ⚠️ 响应被截断 (finish_reason=length), 尝试 {attempt+1}/{MAX_RETRIES}")
+                    self.last_error = f"{model} response truncated (finish_reason=length)"
                     if attempt < MAX_RETRIES - 1:
                         time.sleep(RETRY_DELAY * (attempt + 1))
                     continue
@@ -174,6 +200,7 @@ class KnowledgeGapFiller:
         try:
             return json.loads(text)
         except json.JSONDecodeError:
+            print(f"      [WARN] _extract_json: JSON 解析失败 (first 200 chars: {text[:200]})")
             return {}
 
     def _build_context_entities(self, kg: dict, target_entity: dict, max_entities: int = 80) -> str:
@@ -262,6 +289,8 @@ class KnowledgeGapFiller:
 
         result_text = self._call_llm(system_prompt, user_prompt)
         result_text = result_text.strip().strip('"').strip("'")
+        if not result_text:
+            return {}
         return {"definition": result_text}
 
     def fill_missing_variant(self, kg: dict, gap: dict) -> dict:
@@ -284,6 +313,8 @@ class KnowledgeGapFiller:
         )
 
         result_text = self._call_llm(system_prompt, user_prompt)
+        if not result_text:
+            return {}
         data = self._extract_json(result_text)
         return {"variants": data.get("variants", [])}
 
@@ -338,7 +369,11 @@ class KnowledgeGapFiller:
         )
 
         result_text = self._call_llm(system_prompt, user_prompt)
+        if not result_text:
+            return {}
         data = self._extract_json(result_text)
+        if not data:
+            return {}
         return {
             "definition": data.get("definition", ""),
             "relations": data.get("relations", []),
@@ -474,13 +509,23 @@ class KnowledgeGapFiller:
 
         if not result:
             print(f"    ❌ LLM 返回空结果")
+            self.last_error = self.last_error or "LLM returned empty result"
             return {}
 
         changes = self.apply_result(kg, gap, result)
         print(f"    ✅ +{changes['added_observations']} observations, +{changes['added_edges']} edges")
         return changes
 
-    def fill_all(self, client_dir: str, api_key: str, model: str, limit: int = 0, offset: int = 0) -> None:
+    def fill_all(
+        self,
+        client_dir: str,
+        api_key: str,
+        model: str,
+        limit: int = 0,
+        offset: int = 0,
+        gap_scope: str = "core",
+        force: bool = False,
+    ) -> None:
         """Main entry: process all gaps and output enhanced knowledge graph.
 
         Execution flow:
@@ -522,6 +567,10 @@ class KnowledgeGapFiller:
         print(f"   Gaps 总数: {total_gaps}")
         print(f"   模型: {model}")
 
+        gap_scope = (gap_scope or "core").strip().lower()
+        if gap_scope not in GAP_SCOPE_TYPES:
+            raise ValueError(f"unsupported gap scope: {gap_scope}. Use core or all.")
+
         # --- Priority sorting ---
         # Custom priority: definitions first, then isolated entities, then relations,
         # then low-connectivity, finally variants (aliases only affect search recall).
@@ -545,13 +594,20 @@ class KnowledgeGapFiller:
             names = ["定义缺失", "孤立实体", "缺少语义关系", "连接度过低", "缺少别名"]
             print(f"   优先级 {p} ({names[p]}): {count} 个")
 
+        scope_types = GAP_SCOPE_TYPES[gap_scope]
+        gaps_in_scope = [g for g in gaps if g.get("type") in scope_types]
+        skipped_by_scope = len(gaps) - len(gaps_in_scope)
+        print(f"   Gap fill scope: {gap_scope} ({len(gaps_in_scope)} in scope, {skipped_by_scope} skipped by scope)")
+
         # --- Checkpoint / Resume ---
         # Resume priority:
         #   1. knowledge_graph_enhanced_partial.json  (explicit checkpoint)
         #   2. knowledge_graph_enhanced.json         (previous partial run)
         #   3. None → start from scratch
         processed_ids = set()
-        if checkpoint_path.exists():
+        if force:
+            print(f"\n🔄 --force 模式: 忽略检查点和旧结果，从头开始")
+        elif checkpoint_path.exists():
             print(f"\n💾 发现检查点: {checkpoint_path}")
             with open(checkpoint_path, "r", encoding="utf-8") as f:
                 checkpoint = json.load(f)
@@ -577,7 +633,7 @@ class KnowledgeGapFiller:
         #
         # This way --limit 300 always means "process up to 300 NEW gaps",
         # regardless of how many were already done.
-        gaps_to_process = [g for g in gaps if g["id"] not in processed_ids]
+        gaps_to_process = [g for g in gaps_in_scope if g["id"] not in processed_ids]
 
         if offset > 0:
             gaps_to_process = gaps_to_process[offset:]
@@ -618,6 +674,8 @@ class KnowledgeGapFiller:
         kg["meta"]["enhanced_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
         kg["meta"]["enhanced_by"] = f"fill_gaps_v2 ({model})"
         kg["meta"]["total_gaps_processed"] = len(processed_gap_ids)
+        kg["meta"]["gap_fill_scope"] = gap_scope
+        kg["meta"]["total_gaps_in_scope"] = len(gaps_in_scope)
         kg["meta"]["added_observations"] = total_changes["observations"]
         kg["meta"]["added_edges"] = total_changes["edges"]
         kg["meta"]["prompt_tokens"] = self.total_prompt_tokens
@@ -634,12 +692,15 @@ class KnowledgeGapFiller:
         # Complete run: remove processed_gap_ids from final output (clean meta)
         #               and delete checkpoint file.
         # Partial run:  keep processed_gap_ids in both files for next resume.
-        is_complete = len(processed_gap_ids) >= total_gaps
+        in_scope_ids = {g["id"] for g in gaps_in_scope}
+        processed_in_scope = in_scope_ids.intersection(processed_gap_ids)
+        is_complete = len(processed_in_scope) >= len(in_scope_ids)
         if is_complete:
-            del kg["meta"]["processed_gap_ids"]
+            if gap_scope == "all":
+                del kg["meta"]["processed_gap_ids"]
             with open(output_path, "w", encoding="utf-8") as f:
                 json.dump(kg, f, indent=2, ensure_ascii=False)
-            if checkpoint_path.exists():
+            if gap_scope == "all" and checkpoint_path.exists():
                 checkpoint_path.unlink()
             print(f"\n{'='*50}")
             print(f"🎉 全部补齐完成!")
@@ -667,10 +728,17 @@ def main():
     parser.add_argument("--base-url", default=DEFAULT_BASE_URL, help="OpenAI-compatible API URL")
     parser.add_argument("--limit", type=int, default=0, help="Limit number of gaps to process (0 = all)")
     parser.add_argument("--offset", type=int, default=0, help="Offset to start from")
+    parser.add_argument(
+        "--gap-scope",
+        choices=["core", "all"],
+        default="core",
+        help="core = priorities 0-2 only; all = priorities 0-4",
+    )
+    parser.add_argument("--force", action="store_true", help="忽略检查点和旧结果，从原始 knowledge_graph.json 重新开始")
     args = parser.parse_args()
 
     filler = KnowledgeGapFiller(api_key=args.api_key, model=args.model, base_url=args.base_url)
-    filler.fill_all(args.client_dir, args.api_key, args.model, args.limit, args.offset)
+    filler.fill_all(args.client_dir, args.api_key, args.model, args.limit, args.offset, args.gap_scope, force=args.force)
 
 
 if __name__ == "__main__":

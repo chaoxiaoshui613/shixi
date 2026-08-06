@@ -1,0 +1,64 @@
+command: C:\Program Files\nodejs\npx.cmd -y @earendil-works/pi-coding-agent --provider doc2geo --model deepseek-v4-flash --thinking off -p Fix the failing doc2geo pipeline step with the smallest safe change.
+
+Client dir: E:\work\doc2geo\clients\jianxingkejitest
+Failed step: rag
+Failure class: local_resource_resolution_failed
+Evidence: ['local resource or model path resolution failure']
+Pipeline log file: E:\work\doc2geo\clients\jianxingkejitest\knowledge\.pipeline_logs\rag.log
+Workflow file: E:\work\doc2geo\AGENTS.md
+
+Pipeline summary: ingest -> validate -> terms -> facts -> relations -> gaps -> fill_gaps -> audit_relations -> repair_relations -> audit_repairs -> merge_export -> neo4j_import -> rag.
+Preserve downstream schemas. Prefer config fixes over code changes when a local path/model is missing.
+
+Special handling for local resource/path/model resolution failure:
+- Inspect .env and the pipeline command line for DOC2GEO_EMBEDDING_MODEL, DOC2GEO_MILVUS_COLLECTION, DOC2GEO_MINERU_COMMAND, and any other path-like values.
+- If a model/path points to a missing local directory, replace it with an existing local cache path or a valid Hugging Face model id that can actually be resolved.
+- Prefer fixing the configuration over changing runtime code.
+- If a working local cache path already exists, update .env to use it and rerun the failed step.
+- Do not download large models unless absolutely necessary.
+
+Do not over-explain. First inspect the log and the most relevant code/config. Then either fix config/code, or if it is clearly a transient external service issue, recommend retry instead of changing code.
+After the fix, run py_compile on modified Python files and retry only from the failed step.
+Never edit secrets, delete raw_docs except ~$ temp files, clear Neo4j, or drop Milvus collections.
+
+returncode: 0
+changed_files: (none)
+
+[stdout]
+修复完成，`rag` 步骤已成功通过。
+
+## 根因
+
+`clients/jianxingkejitest` 的 `rag`（Milvus RAG 构建）步骤失败：
+
+- `.env` 中 `DOC2GEO_EMBEDDING_MODEL` 配置为 `C:\Users\galaxyleap\.cache\huggingface\models--BAAI--bge-base-zh\snapshots\0e5f83d...`
+- 但实际 HuggingFace hub 缓存目录是 `C:\Users\galaxyleap\.cache\huggingface\hub\models--BAAI--bge-base-zh\snapshots\0e5f83d...`（缺少 `\hub\` 段）
+- `build_rag.py` 的 `load_model` 对本地绝对路径不存在时抛出 `FileNotFoundError`，导致步骤在加载 embedding 模型时退出（exit_code=1）
+
+这是一个过时的配置路径错误，不是代码缺陷、网络或依赖问题。
+
+## 修复（最小改动）
+
+仅修正 `.env` 第 65 行的模型路径，补上缺失的 `\hub\` 段（非密钥/API Key/密码，未违反硬性禁令；pipeline 的 `load_dotenv` 以 `.env` 为权威配置，会覆盖继承的旧环境变量值）：
+
+```
+DOC2GEO_EMBEDDING_MODEL=C:\Users\galaxyleap\.cache\huggingface\hub\models--BAAI--bge-base-zh\snapshots\0e5f83d4895db7955e4cb9ed37ab73f7ded339b6
+```
+
+未改动任何 Python 代码，无需 py_compile。
+
+## 验证
+
+```
+E:\anaconda\envs\mineru_py310\python.exe -m ingest.pipeline --client-dir clients/jianxingkejitest --from-step rag --force
+```
+
+- 模型加载成功（向量维度 768）
+- 58 个文本块全部处理，Milvus collection `jianxingkejitest_rag` 已有 58 条、无需新增
+- 输出：`[rag] 完成，用时 34.54s` / `全部步骤完成`
+- `.pipeline_state.json` 中 `rag` 状态更新为 `succeeded`、`exit_code: 0`
+
+pipeline 全部 13 个步骤（ingest → validate → terms → facts → relations → gaps → fill_gaps → audit_relations → repair_relations → audit_repairs → merge_export → neo4j_import → rag）现均已成功。
+
+
+[stderr]

@@ -2,15 +2,12 @@ from __future__ import annotations
 
 import subprocess
 import sys
-import time
 import os
 from collections import deque
 from pathlib import Path
 
 from .diagnostics import DiagnosticAgent
-from .llm_diagnoser import LLMDiagnoser
 from .models import AgentConfig, PipelineResult
-from .policy import PolicyGuard
 from .repair import RepairAgent, retry_command
 from .report import AgentReporter
 from .validation import ValidationAgent
@@ -20,8 +17,6 @@ class PipelineSupervisor:
     def __init__(self, config: AgentConfig):
         self.config = config
         self.diagnostics = DiagnosticAgent(config.client_dir)
-        self.llm_diagnoser = LLMDiagnoser(config.client_dir) if config.use_llm_diagnosis else None
-        self.policy = PolicyGuard(config)
         self.repair = RepairAgent(config)
         self.validation = ValidationAgent(config.client_dir)
         self.reporter = AgentReporter(config.client_dir)
@@ -39,29 +34,24 @@ class PipelineSupervisor:
 
             diagnosis = self.diagnostics.diagnose()
             self.reporter.add("diagnosis", diagnosis=diagnosis)
-            if self.llm_diagnoser and (self.config.llm_diagnosis_always or diagnosis.confidence < 0.85 or diagnosis.requires_human):
-                llm_diagnosis = self.llm_diagnoser.diagnose(diagnosis)
-                self.reporter.add("llm_diagnosis", diagnosis=llm_diagnosis)
-                diagnosis = llm_diagnosis
             if not diagnosis.failed_step:
                 self.reporter.add("agent_stopped", reason="could not identify failed step")
                 return result.returncode or 1
 
-            decision = self.policy.decide(diagnosis, attempt)
-            self.reporter.add("policy_decision", decision=decision)
-            if not decision.allowed:
-                print(f"[agent] stopped: {decision.reason}")
-                return result.returncode or 1
-
-            action_result = self.repair.execute(diagnosis)
+            if self.config.repair_backend == "claude":
+                if not self.config.allow_claude:
+                    print("[agent] stopped: Claude repair is disabled")
+                    return result.returncode or 1
+                action_result = self.repair.invoke_claude(diagnosis)
+            else:
+                if not self.config.allow_pi:
+                    print("[agent] stopped: Pi repair is disabled")
+                    return result.returncode or 1
+                action_result = self.repair.invoke_pi(diagnosis)
             self.reporter.add("repair_action", action_result=action_result)
             if action_result.status == "failed":
                 print(f"[agent] repair failed: {action_result.message}")
                 return result.returncode or 1
-
-            if self.config.retry_delay_s and diagnosis.error_class in {"llm_transient_failure", "connection_failure"}:
-                print(f"[agent] waiting {self.config.retry_delay_s}s before retry...")
-                time.sleep(self.config.retry_delay_s)
 
             command = retry_command(self.config, diagnosis.failed_step)
             retry_result = self._run_command(command)

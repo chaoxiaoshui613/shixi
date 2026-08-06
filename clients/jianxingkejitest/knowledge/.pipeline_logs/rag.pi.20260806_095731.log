@@ -1,0 +1,31 @@
+command: C:\Program Files\nodejs\npx.cmd -y @earendil-works/pi-coding-agent --provider openai -p Fix the failing doc2geo pipeline step with the smallest safe change.
+
+Client dir: E:\work\doc2geo\clients\jianxingkejitest
+Failed step: rag
+Failure class: local_resource_resolution_failed
+Evidence: ['local resource or model path resolution failure']
+Pipeline log file: E:\work\doc2geo\clients\jianxingkejitest\knowledge\.pipeline_logs\rag.log
+Workflow file: E:\work\doc2geo\AGENTS.md
+
+Pipeline summary: ingest -> validate -> terms -> facts -> relations -> gaps -> fill_gaps -> audit_relations -> repair_relations -> audit_repairs -> merge_export -> neo4j_import -> rag.
+Preserve downstream schemas. Prefer config fixes over code changes when a local path/model is missing.
+
+Special handling for local resource/path/model resolution failure:
+- Inspect .env and the pipeline command line for DOC2GEO_EMBEDDING_MODEL, DOC2GEO_MILVUS_COLLECTION, DOC2GEO_MINERU_COMMAND, and any other path-like values.
+- If a model/path points to a missing local directory, replace it with an existing local cache path or a valid Hugging Face model id that can actually be resolved.
+- Prefer fixing the configuration over changing runtime code.
+- If a working local cache path already exists, update .env to use it and rerun the failed step.
+- Do not download large models unless absolutely necessary.
+
+Do not over-explain. First inspect the log and the most relevant code/config. Then either fix config/code, or if it is clearly a transient external service issue, recommend retry instead of changing code.
+After the fix, run py_compile on modified Python files and retry only from the failed step.
+Never edit secrets, delete raw_docs except ~$ temp files, clear Neo4j, or drop Milvus collections.
+
+returncode: 1
+changed_files: (none)
+
+[stdout]
+
+
+[stderr]
+Request timed out.

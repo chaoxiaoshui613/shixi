@@ -1,0 +1,1256 @@
+{
+  "items": [
+    {
+      "edge_id": "电涡流位移传感--52937472",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_7e4c617b30b85040",
+        "source": "电涡流位移传感",
+        "relation": "used_in",
+        "target": "半导体量检测设备",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "电涡流位移传感是半导体量检测设备中实现晶圆或掩模精密定位的关键测量组件。",
+        "repair_of": "电涡流位移传感--52937472",
+        "repair_reason": "源实体为传感技术而非物理部件，根据上下文'实现...关键测量组件'及审计意见，技术与设备之间应为used_in关系。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "电容位移传感--c64a0f96",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_81083f95a22f0452",
+        "source": "电容位移传感",
+        "relation": "uses",
+        "target": "电容传感器",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "电容位移传感是电容传感器在精密位移测量领域的一种具体应用类型。",
+        "repair_of": "电容位移传感--c64a0f96",
+        "repair_reason": "根据原文语境，电容位移传感是电容传感器在精密位移测量领域的应用类型，即该技术/应用过程使用了电容传感器作为硬件载体，符合uses关系定义。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "电磁电机--5b38871c",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_d706b8c3b7abff1d",
+        "source": "原子力显微镜",
+        "relation": "uses",
+        "target": "电磁电机",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "电磁电机在原子力显微镜中用于驱动探针或样品台进行纳米级的精密扫描与定位。",
+        "repair_of": "电磁电机--5b38871c",
+        "repair_reason": "虽然审计指出AFM纳米级精密扫描核心为压电陶瓷，但原文及工程事实表明电磁电机仍被用于AFM的宏观粗定位或样品台驱动，因此AFM与电磁电机之间存在'uses'关系，而非原边声称的纳米级精密扫描'supports'关系。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "rms--d69949ab",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_c7015b3946a040a8",
+        "source": "rms",
+        "relation": "used_in",
+        "target": "afm",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "RMS（均方根）常用于计算和表征原子力显微镜（AFM）测量的表面粗糙度（RMS粗糙度）。",
+        "repair_of": "rms--d69949ab",
+        "repair_reason": "Evidence states RMS is used to characterize surface roughness measured by AFM, making 'used_in' the appropriate relation for a metric applied within a specific instrumentation context.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "rms--072f2180",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_a4275989dab9b1d2",
+        "source": "电涡流位移传感器",
+        "relation": "uses",
+        "target": "rms",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "RMS值常被用来量化和评估电涡流位移传感器的测量噪声与分辨率指标。",
+        "repair_of": "rms--072f2180",
+        "repair_reason": "Evidence states RMS is used to quantify and evaluate the noise and resolution of eddy current displacement sensors, indicating the sensor uses RMS as a metric.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "rms--b68776c4",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_034d4f6287b6ab88",
+        "source": "电容位移传感器",
+        "relation": "uses",
+        "target": "rms",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "RMS值常被用来量化和评估电容位移传感器的测量噪声与高分辨率性能。",
+        "repair_of": "rms--b68776c4",
+        "repair_reason": "Evidence states RMS is used to quantify and evaluate the measurement noise and performance of capacitive displacement sensors, indicating the sensor uses RMS as a metric.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "rms--163d1e3d",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_4357659201c9bc78",
+        "source": "运放",
+        "relation": "uses",
+        "target": "rms",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "RMS值常用于表征运算放大器（运放）的电压或电流噪声密度及总噪声性能。",
+        "repair_of": "rms--163d1e3d",
+        "repair_reason": "Evidence states RMS is used to characterize op-amp noise performance, indicating the op-amp domain uses RMS as a metric; reversing direction and changing relation from 'supports' to 'uses' accurately reflects this measurement dependency.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "rms--a4996b4d",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_270f4b33e29ca1af",
+        "source": "闭环控制",
+        "relation": "uses",
+        "target": "rms",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "RMS误差是评估闭环控制系统稳态精度和跟踪性能的重要统计指标。",
+        "repair_of": "rms--a4996b4d",
+        "repair_reason": "Evidence states RMS error is a statistical indicator used to evaluate closed-loop control performance, implying closed-loop control uses RMS for assessment.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "带宽--4c32f3d3",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_e5d1134017159821",
+        "source": "模拟带宽",
+        "relation": "is_a",
+        "target": "带宽",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "在传感器和控制系统指标中，带宽通常直接指代模拟带宽。",
+        "repair_of": "带宽--4c32f3d3",
+        "repair_reason": "根据审计意见及定义，模拟带宽是带宽的一种具体类型（下位概念），而非同义词；证据表明带宽为通用上位概念，包含模拟带宽，故修正为is_a关系并调整方向。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "带宽--2b0bae85",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_af103099fda8fe13",
+        "source": "闭环控制",
+        "relation": "depends_on",
+        "target": "带宽",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "高带宽能够提高闭环控制系统的响应频率和动态跟踪性能。",
+        "repair_of": "带宽--2b0bae85",
+        "repair_reason": "根据原文“高带宽能够提高闭环控制系统的响应频率”，表明闭环控制的性能表现依赖于带宽这一指标，故将关系修正为闭环控制depends_on带宽。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "带宽--fa390fc8",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_884148d28d92e089",
+        "source": "伺服",
+        "relation": "depends_on",
+        "target": "带宽",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "带宽决定了伺服系统的动态响应能力，高带宽可显著增强伺服性能。",
+        "repair_of": "带宽--fa390fc8",
+        "repair_reason": "原文明确指出“带宽决定了伺服系统的动态响应能力”，表明伺服系统的性能依赖于带宽这一指标，故将关系修正为depends_on并反转方向以符合逻辑。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "模拟带宽--bf48dcf5",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_1a406cde7e73924e",
+        "source": "数字输出速率",
+        "relation": "supports",
+        "target": "模拟带宽",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "在数字化测量与采集系统中，系统的有效模拟带宽通常受限于数字输出速率。",
+        "repair_of": "模拟带宽--bf48dcf5",
+        "repair_reason": "根据原文语境，系统的有效模拟带宽受限于数字输出速率，即数字输出速率是支撑或限制模拟带宽实现的因素；原关系方向错误且语义不准，修正为数字输出速率supports模拟带宽以反映这种制约/支撑关系。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "模拟带宽--65a6c25b",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_5378caabcbd4c0ba",
+        "source": "电涡流传感器",
+        "relation": "requires",
+        "target": "模拟带宽",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "充足的模拟带宽能够增强电涡流传感器在高频动态位移测量中的信号捕捉能力。",
+        "repair_of": "模拟带宽--65a6c25b",
+        "repair_reason": "根据原文'充足的模拟带宽能够增强...信号捕捉能力'，表明模拟带宽是电涡流传感器实现高频动态测量性能的必要条件或属性要求，故修正为传感器'需要'该带宽指标。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "模拟带宽--ed1584bb",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_db54a608879610bb",
+        "source": "电容传感器",
+        "relation": "requires",
+        "target": "模拟带宽",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "宽模拟带宽可增强电容传感器对快速变化微小位移信号的动态测量性能。",
+        "repair_of": "模拟带宽--ed1584bb",
+        "repair_reason": "原文指出宽模拟带宽可增强电容传感器的动态测量性能，表明电容传感器实现该性能依赖于具备足够的模拟带宽，故将关系修正为电容传感器requires模拟带宽。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "数字输出速率--2bdf8d98",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_0f6891d8aee9505f",
+        "source": "数字输出速率",
+        "relation": "depends_on",
+        "target": "外部触发",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "数字输出速率的采样节拍或输出同步可利用外部触发信号进行精确对齐与控制。",
+        "repair_of": "数字输出速率--2bdf8d98",
+        "repair_reason": "原文明确指出数字输出速率的采样节拍或输出同步'可利用外部触发信号进行精确对齐与控制'，表明该速率参数的实现或同步机制依赖于外部触发信号。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "闭环行程--0e3ddf19",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_9fd1b759cda6ee42",
+        "source": "位移台",
+        "relation": "has_capability",
+        "target": "闭环行程",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "闭环行程是评估位移台等精密运动设备核心性能的关键技术参数之一。",
+        "repair_of": "闭环行程--0e3ddf19",
+        "repair_reason": "Evidence defines '闭环行程' as a key technical parameter/performance metric of '位移台', indicating the stage possesses this capability rather than the travel being a physical part.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "闭环行程--8c40067c",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "空载谐振频率--28bd0254",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_ba39d149ecb35188",
+        "source": "空载谐振频率",
+        "relation": "supports",
+        "target": "闭环控制",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "较高的空载谐振频率能够增强闭环控制系统的稳定性和响应速度。",
+        "repair_of": "空载谐振频率--28bd0254",
+        "repair_reason": "原文指出较高的空载谐振频率能增强闭环控制系统的稳定性和响应速度，表明该频率参数对闭环控制的有效实施起到支撑作用；因目标实体'闭环控制'为方法概念不宜直接被'enhances'修饰，改用'supports'更符合语义逻辑。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "空载谐振频率--6524eed8",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "空载谐振频率--8a17cfa5",
+      "action": "drop",
+      "reason": "The allowed relation set does not include 'attribute_of' or 'property_of'. While the audit correctly identifies that '空载谐振频率' is a property of '柔性铰链', none of the permitted relations (e.g., depends_on, used_in) accurately capture this specific attribute relationship without introducing semantic error."
+    },
+    {
+      "edge_id": "空载谐振频率--02affd1b",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_e6af7c4c4eb045e2",
+        "source": "纳米柔性铰链位移台",
+        "relation": "has_capability",
+        "target": "空载谐振频率",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "空载谐振频率是纳米柔性铰链位移台规格书中的核心动态参数。",
+        "repair_of": "空载谐振频率--02affd1b",
+        "repair_reason": "根据原文，空载谐振频率是纳米柔性铰链位移台的动态参数，表示该设备具备此性能特征，符合has_capability关系定义。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "阻滞力--d1d6f1c1",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "阻滞力--576d2bd3",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "阻滞力--9cdbc654",
+      "action": "drop",
+      "reason": "The evidence defines '阻滞力' as a performance metric/attribute of '压电马达', but the allowed relation list does not contain 'attribute_of' or a suitable inverse property relation (e.g., 'has_attribute'). Existing relations like 'depends_on', 'provides', or 'has_capability' do not accurately represent the semantic link between a specific physical parameter and the device it characterizes without inventing facts or misusing definitions."
+    },
+    {
+      "edge_id": "闭环控制--46b1eb15",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_68ee4efc11b9568e",
+        "source": "闭环控制",
+        "relation": "used_in",
+        "target": "四象限跟踪定位传感器",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "在光束对准等应用中，闭环控制依赖四象限跟踪定位传感器提供光斑位置偏差反馈。",
+        "repair_of": "闭环控制--46b1eb15",
+        "repair_reason": "原语境明确指出在光束对准等应用中，闭环控制依赖该传感器提供反馈，表明该传感器是闭环控制的具体应用场景之一；将通用概念对特定硬件的必然依赖关系修正为应用关系更符合证据。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "闭环控制--c5b80986",
+      "action": "drop",
+      "reason": "Repair candidate failed endpoint, relation, or duplicate validation"
+    },
+    {
+      "edge_id": "闭环控制--b2aa324c",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_daca5ad09c8b589d",
+        "source": "闭环控制",
+        "relation": "enhances",
+        "target": "线性误差",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "闭环控制通过反馈补偿有效防止和消除系统的线性误差与非线性误差。",
+        "repair_of": "闭环控制--b2aa324c",
+        "repair_reason": "Evidence states closed-loop control 'compensates' or 'eliminates' the effect of linearity error via feedback; since 'prevents' is factually incorrect for inherent hardware errors and no 'compensates' relation exists, 'enhances' best captures the improvement/mitigation of the error's impact on system output among allowed relations.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "六自由度平台--d8bd96e0",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_84142b7b1c7463c5",
+        "source": "六自由度平台",
+        "relation": "has_capability",
+        "target": "重复定位精度",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "六自由度平台通过精密驱动和高分辨率反馈提供极高的重复定位精度。",
+        "repair_of": "六自由度平台--d8bd96e0",
+        "repair_reason": "Evidence states the platform 'provides extremely high repeatability', indicating it possesses this performance attribute. Among allowed relations, 'has_capability' best captures that the platform exhibits this specific precision metric as an inherent ability.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "压电泵--0202ccf0",
+      "action": "drop",
+      "reason": "The allowed relation set does not include 'has_property' or 'has_metric'. While the evidence confirms '控制精度' is an attribute of '压电泵', no other allowed relation (e.g., has_capability, provides, supports) accurately models a performance metric without violating semantic constraints."
+    },
+    {
+      "edge_id": "压电泵--c18c2ace",
+      "action": "drop",
+      "reason": "The allowed relation set does not include 'has_property' or 'has_metric'. While the evidence confirms piezoelectric pumps possess resolution as a performance attribute, none of the permitted relations (e.g., has_capability, provides, supports) accurately model an entity-to-metric/attribute relationship without violating the schema constraints."
+    },
+    {
+      "edge_id": "压电驱动器--9adf9767",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_d2d7310de38e4bf8",
+        "source": "压电马达",
+        "relation": "is_a",
+        "target": "压电驱动器",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "压电马达是压电驱动器的一种重要形式，通过摩擦或惯性驱动实现大行程运动。",
+        "repair_of": "压电驱动器--9adf9767",
+        "repair_reason": "原文明确指出“压电马达是压电驱动器的一种重要形式”，且Endpoint A证据列举压电马达为压电驱动器的形式之一，确认压电马达是压电驱动器的子类，需反转原边方向。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "压电驱动器--4ee30380",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_429e042da8ec495d",
+        "source": "尺蠖电机",
+        "relation": "is_a",
+        "target": "压电驱动器",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "尺蠖电机是一种仿生设计的压电驱动器，通过交替夹紧和伸展实现步进运动。",
+        "repair_of": "压电驱动器--4ee30380",
+        "repair_reason": "原文明确指出尺蠖电机是一种仿生设计的压电驱动器，且Endpoint B证据表明其为利用压电陶瓷的电机，符合is_a子类关系方向。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "压电驱动器--2f07ebd4",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_d254f04e83b67a24",
+        "source": "谐振型惯性冲击压电马达",
+        "relation": "is_a",
+        "target": "压电驱动器",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "谐振型惯性冲击压电马达是利用谐振和惯性冲击原理工作的特定类型压电驱动器。",
+        "repair_of": "压电驱动器--2f07ebd4",
+        "repair_reason": "根据证据，谐振型惯性冲击压电马达是利用谐振和惯性冲击原理工作的特定类型压电驱动器，因此应为子类指向父类的is_a关系。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "温漂自校正电路--b52c43b2",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "温漂自校正电路--df4f2e3c",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_60363e1d49cdf554",
+        "source": "温漂自校正电路",
+        "relation": "supports",
+        "target": "线性误差",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "温漂自校正电路能够补偿温度变化导致的非线性特性变化，从而防止线性误差的增大。",
+        "repair_of": "温漂自校正电路--df4f2e3c",
+        "repair_reason": "原文明确指出该电路能补偿温度变化导致的非线性特性变化从而防止线性误差增大，表明其对线性误差有辅助改善作用；但审计意见指出线性误差主要由专门电路补偿，故将绝对化的prevents降级为更保守的supports以反映其辅助性贡献。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "螺纹电机--f4af3c64",
+      "action": "drop",
+      "reason": "The audit correctly identifies that 螺纹电机 relies on a screw mechanism for transmission, contradicting the core definition of 直线电机 which requires no intermediate transmission. Although the original context claims it is a type of linear motor, the provided endpoint evidence definitions are mutually exclusive regarding the transmission mechanism, making the is_a relation factually unsupported by the supplied evidence."
+    },
+    {
+      "edge_id": "定子组件--91c4d4fa",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_c20e3bfbad4eb94c",
+        "source": "定子组件",
+        "relation": "part_of",
+        "target": "无铁芯直线电机",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "定子组件是无铁芯直线电机中提供闭合磁路且不含铁芯的静止部分。",
+        "repair_of": "定子组件--91c4d4fa",
+        "repair_reason": "尽管原始上下文关于定子不含铁芯的描述有误，但定子组件作为静止部分确实是无铁芯直线电机的组成部分；审计意见仅否定了定子的材质描述，未否定其作为电机部件的从属关系。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "定子组件--7ccb8630",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_dcffa73a6accf337",
+        "source": "定子组件",
+        "relation": "part_of",
+        "target": "压电促动器",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "定子组件是压电促动器中固定压电陶瓷并传递微小位移的静止基座部分。",
+        "repair_of": "定子组件--7ccb8630",
+        "repair_reason": "原语境明确定义'定子组件是压电促动器中...的静止基座部分'，直接支持定子组件作为压电促动器组成部分的关系；审计指出的术语误用不影响该结构组成事实。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "定子组件--ed6593d9",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_97015899babe376b",
+        "source": "定子组件",
+        "relation": "used_in",
+        "target": "压电驱动器",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "定子组件是压电驱动器中实现电-机械能量转换并提供结构支撑的静止部件。",
+        "repair_of": "定子组件--ed6593d9",
+        "repair_reason": "Evidence defines 定子组件 as a stationary part in motors or piezoelectric drivers; while 'part_of' was rejected due to terminology issues with actuators, 'used_in' correctly captures that this component is utilized within the broader category of piezoelectric drivers (which includes piezo motors) without asserting strict meronymy for non-motor actuators.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "电子塞尺--10345012",
+      "action": "drop",
+      "reason": "电子塞尺为微米级测量工具，无法增强或支持证据中明确定义为纳米级（±0.2nm）的控制精度，存在量级不匹配的事实错误。"
+    },
+    {
+      "edge_id": "电涡流传感器探头--e50bdbb3",
+      "action": "drop",
+      "reason": "The target entity '分辨率' is defined with a specific value of 0.02nm, which contradicts the physical limits of eddy current sensors (typically ≥0.1nm). The original context only supports generic 'nanometer-level' resolution, not the specific 0.02nm metric attached to this endpoint. No other allowed relation validly connects these specific endpoints given the factual mismatch."
+    },
+    {
+      "edge_id": "闭环线性度--39e47b0d",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "闭环线性度--1c77d209",
+      "action": "drop",
+      "reason": "The allowed relation set does not include 'measures' or 'evaluates'. While the context states closed-loop linearity measures linear motors, reversing to 'uses' or 'depends_on' is not explicitly supported by the provided endpoint evidence definitions, and no other allowed relation accurately captures the metric-to-device assessment relationship."
+    },
+    {
+      "edge_id": "谐振--865ce9a3",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_b596411e1fb22ff0",
+        "source": "空载谐振频率",
+        "relation": "is_a",
+        "target": "谐振",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "系统的谐振特性在无负载条件下具体表现为空载谐振频率这一关键动态指标。",
+        "repair_of": "谐振--865ce9a3",
+        "repair_reason": "Evidence defines '空载谐振频率' as the inherent resonant frequency under no-load conditions, making it a specific type or instance of the general '谐振' phenomenon/concept.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "谐振--07c3fbee",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_ff061d05cb358854",
+        "source": "带宽",
+        "relation": "depends_on",
+        "target": "谐振",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "提高系统的谐振频率能够显著增强运动平台的控制带宽与动态响应能力。",
+        "repair_of": "谐振--07c3fbee",
+        "repair_reason": "根据原文及定义补齐内容，系统的控制带宽取决于谐振频率（即谐振特性），而非谐振现象本身增强带宽，故修正为带宽依赖于谐振。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "行程--fc4ff2b6",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_c888c084791c1241",
+        "source": "位移台",
+        "relation": "has_capability",
+        "target": "行程",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "行程是位移台的核心运动规格参数之一。",
+        "repair_of": "行程--fc4ff2b6",
+        "repair_reason": "Evidence states '行程' is a core motion specification parameter of '位移台', representing the maximum movement distance or angle range, which fits the semantic scope of 'has_capability' better than 'part_of'.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "行程--4cac1b4f",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_95ff509526f70cd3",
+        "source": "压电位移台",
+        "relation": "has_capability",
+        "target": "行程",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "行程是评估压电位移台运动能力的关键指标。",
+        "repair_of": "行程--4cac1b4f",
+        "repair_reason": "Evidence states travel is a key indicator for evaluating the motion capability of the piezo stage; reversing direction to 'piezo stage has_capability travel' correctly models an abstract parameter as a capability rather than a physical part.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "行程--ebe19db9",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_51d8ab5589d2872b",
+        "source": "线性促动器",
+        "relation": "has_definition",
+        "target": "行程",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "行程定义了线性促动器在直线方向上的最大移动距离。",
+        "repair_of": "行程--ebe19db9",
+        "repair_reason": "Evidence states '行程定义了线性促动器在直线方向上的最大移动距离', indicating that stroke serves as a defining parameter/specification for the linear actuator, fitting has_definition better than part_of.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "行程--33605d60",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_11d6dac154d7a6ea",
+        "source": "压电促动器",
+        "relation": "has_definition",
+        "target": "行程",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "行程是压电促动器的重要性能参数，通常与其驱动电压和结构相关。",
+        "repair_of": "行程--33605d60",
+        "repair_reason": "Evidence states '行程是压电促动器的重要性能参数', indicating the actuator is characterized by this parameter. Since 'part_of' is invalid for an abstract parameter, and no specific 'has_parameter' relation exists, 'has_definition' best captures that the actuator's specification includes this metric among allowed relations.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "行程--407f000a",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_42473f236cc94db6",
+        "source": "直线电机",
+        "relation": "has_definition",
+        "target": "行程",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "行程规定了直线电机动子在定子上的最大有效移动范围。",
+        "repair_of": "行程--407f000a",
+        "repair_reason": "Evidence states '行程规定了直线电机动子...范围', indicating stroke is a defining parameter/specification of the linear motor, not a physical part. Reversing direction to link the entity to its defining concept.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "行程--a61cbdc2",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_f19dfbf33d65e6f7",
+        "source": "旋转平台",
+        "relation": "has_definition",
+        "target": "行程",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "在旋转平台中，行程表现为最大旋转角度或连续旋转范围。",
+        "repair_of": "行程--a61cbdc2",
+        "repair_reason": "原文明确指出“在旋转平台中，行程表现为最大旋转角度或连续旋转范围”，表明行程是定义旋转平台运动特性的参数概念，符合has_definition关系，且修正了原part_of的方向和语义错误。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "行程--cfa9c06e",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_967696893117247d",
+        "source": "六足平台",
+        "relation": "has_definition",
+        "target": "行程",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "行程决定了六足平台在各个自由度上的最大运动边界。",
+        "repair_of": "行程--cfa9c06e",
+        "repair_reason": "Evidence states that '行程' determines the maximum motion boundary of the '六足平台'; as an abstract parameter defining performance limits rather than a physical component, it fits 'has_definition' (reversed) better than 'part_of'.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "惯性产品--30f6cfaa",
+      "action": "drop",
+      "reason": "The audit correctly identifies that inertial products (piezo/stick-slip principle) and linear motors (electromagnetic induction principle) are distinct categories based on driving mechanism. Although the original context claims a subclass relationship, the provided evidence for both endpoints defines them by fundamentally different physical principles, making 'is_a' factually incorrect. No other allowed relation (e.g., synonym_of, part_of) is supported by the evidence."
+    },
+    {
+      "edge_id": "亚纳米级--4429f9fa",
+      "action": "drop",
+      "reason": "'亚纳米级' is a measurement level or range (magnitude), while '分辨率' is a physical quantity concept; the evidence defines '亚纳米级' as a level of precision/resolution rather than a subclass of resolution itself, and no other allowed relation accurately captures this 'level-of' relationship between these two specific endpoints."
+    },
+    {
+      "edge_id": "亚纳米级--9204aec7",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_0cd2a38975090fcf",
+        "source": "亚纳米级",
+        "relation": "is_a",
+        "target": "控制精度",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "亚纳米级是控制精度指标的一种极高水平分类。",
+        "repair_of": "亚纳米级--9204aec7",
+        "repair_reason": "Evidence explicitly defines '亚纳米级' as a high-end indicator/level of control precision ('运动控制精度小于1纳米的技术水平'), supporting an is_a relationship where the source is a specific subclass or level of the target concept.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "压电微位移--4f360f16",
+      "action": "drop",
+      "reason": "The original context describes a need for a high-voltage signal source (driver/amplifier), but the target entity '压电驱动器' is defined as a mechanical actuator/output device. Since the system requires an electrical controller rather than the mechanical actuator itself to provide signals, and no allowed relation correctly links these two specific entities based on the provided evidence, the edge must be dropped."
+    },
+    {
+      "edge_id": "皮米级--77121da5",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_c56b4edf0af33ac9",
+        "source": "控制精度",
+        "relation": "has_definition",
+        "target": "皮米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "皮米级技术将控制精度提升至10^-12米量级，实现极限精度的运动控制。",
+        "repair_of": "皮米级--77121da5",
+        "repair_reason": "根据证据，'皮米级'被明确定义为描述极限精度的技术指标（10^-12米量级），而'控制精度'是该指标所度量的对象。原关系'enhances'存在逻辑瑕疵，修正为'控制精度'以'皮米级'作为其特定量级的定义/度量标准，符合概念层级关系。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "皮米级--f57ee010",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_81b9aa30a254e4b0",
+        "source": "分辨率",
+        "relation": "depends_on",
+        "target": "皮米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "皮米级测量或定位能力显著提升了系统的整体分辨率。",
+        "repair_of": "皮米级--f57ee010",
+        "repair_reason": "根据原文语境，系统的整体分辨率依赖于皮米级测量或定位能力才能实现提升；'皮米级'是精度指标而非主动施动者，故将关系修正为分辨率依赖于皮米级精度。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "皮米级--cb5bef20",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_eeb19021ff08bf3f",
+        "source": "电容位移传感",
+        "relation": "supports",
+        "target": "皮米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "实现皮米级位移测量通常需要依赖具有极高分辨率的电容位移传感技术。",
+        "repair_of": "皮米级--cb5bef20",
+        "repair_reason": "原文表明电容位移传感技术用于实现皮米级位移测量，即该技术支撑了该精度指标的达成；原关系方向错误且语义不当，修正为技术支撑指标。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "皮米级--e3a5dc44",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_4389fde20d74630f",
+        "source": "压电致动",
+        "relation": "supports",
+        "target": "皮米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "达到皮米级的微小位移驱动通常需要采用压电致动技术来实现。",
+        "repair_of": "皮米级--e3a5dc44",
+        "repair_reason": "原文表明压电致动技术用于实现皮米级位移驱动，即该技术支撑了该精度指标的达成；原关系方向错误且主语不当，反转后符合证据。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "皮米级--e251ca8b",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_65ccae3eb723076f",
+        "source": "低噪声电路",
+        "relation": "supports",
+        "target": "皮米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "维持皮米级测量和控制的稳定性必须依赖低噪声电路以消除电子干扰。",
+        "repair_of": "皮米级--e251ca8b",
+        "repair_reason": "原文指出维持皮米级稳定性必须依赖低噪声电路，表明低噪声电路是实现或支持皮米级精度的技术手段，修正了原边方向及语义不当问题。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "皮米级--513804df",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "皮米级--ce1c00c9",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_8e19949c8d9a9f95",
+        "source": "原子力显微镜",
+        "relation": "requires",
+        "target": "皮米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "皮米级定位和测量精度是原子力显微镜实现原子级表面形貌表征的关键支撑。",
+        "repair_of": "皮米级--ce1c00c9",
+        "repair_reason": "根据原文'皮米级定位和测量精度是原子力显微镜实现...的关键支撑'，原子力显微镜作为设备依赖于皮米级这一精度指标来实现其功能，故反转方向并使用requires关系表达这种依赖。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "气浮平台--89cbfddd",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "定位精度--e116f100",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "定位精度--d0adf08d",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_e31a649edf7177e7",
+        "source": "压电位移台",
+        "relation": "has_capability",
+        "target": "定位精度",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "定位精度是衡量压电位移台等精密运动设备核心性能的关键指标组成部分。",
+        "repair_of": "定位精度--d0adf08d",
+        "repair_reason": "Evidence defines 定位精度 as a key performance indicator of 压电位移台; reversing direction and using has_capability correctly models the device possessing this performance attribute.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "开环--b10e3c3a",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_560101ec94c7f523",
+        "source": "步进电机",
+        "relation": "supports",
+        "target": "开环",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "开环控制方式常用于支持步进电机的直接驱动与定位。",
+        "repair_of": "开环--b10e3c3a",
+        "repair_reason": "Evidence states stepper motors are commonly used in open-loop control systems, indicating the motor supports this control method; reversing direction corrects the logical mismatch identified in the audit.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "开环--fc49e51d",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_e57a664919402459",
+        "source": "压电位移台",
+        "relation": "supports",
+        "target": "开环",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "开环控制支持压电位移台按设定信号进行基础位移输出。",
+        "repair_of": "开环--fc49e51d",
+        "repair_reason": "根据审计意见及语境，物理设备（压电位移台）支持某种控制方式（开环），原关系方向错误，需反转源和目标以符合语义。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "开环--be6536b7",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_f7315908440c66f6",
+        "source": "压电促动器",
+        "relation": "supports",
+        "target": "开环",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "开环控制支持压电促动器在无反馈情况下的直接驱动。",
+        "repair_of": "开环--be6536b7",
+        "repair_reason": "根据原文'开环控制支持压电促动器在无反馈情况下的直接驱动'及审计意见，物理设备（压电促动器）是被控制方式（开环）所支持/适用的对象，故将supports关系方向反转为压电促动器 supports 开环，表示该设备支持此种控制模式。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "开环--b0f51120",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "低温压电--b33d7c68",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_5504b0af1a67ccef",
+        "source": "低温压电",
+        "relation": "enhances",
+        "target": "温漂",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "低温压电通过特殊的材料配方和结构设计，有效防止了极端温度变化引起的性能温漂和定位误差。",
+        "repair_of": "低温压电--b33d7c68",
+        "repair_reason": "原文称'有效防止了...性能温漂'，但审计指出温漂无法被完全防止。根据allowed relations，'enhances'可表达该装置对温漂问题的改善或抑制作用（即增强了对温漂的控制能力），比绝对化的'prevents'更符合物理事实且保留了原句的正面语义关联。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "sem/fib--d8e5682c",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_ede1be4cbaa5c35e",
+        "source": "sem/fib",
+        "relation": "used_in",
+        "target": "半导体量检测设备",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "SEM/FIB是一种核心的半导体量检测设备，用于纳米级成像与加工。",
+        "repair_of": "sem/fib--d8e5682c",
+        "repair_reason": "Audit correctly rejects 'is_a' as SEM/FIB is primarily for offline failure analysis rather than inline metrology; however, evidence confirms it performs nanoscale imaging and processing relevant to semiconductor inspection contexts, supporting a weaker 'used_in' relation.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "最高闭环分辨率--db04c0c4",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_dcf8e12cbeccd55d",
+        "source": "压电位移台",
+        "relation": "has_capability",
+        "target": "最高闭环分辨率",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "最高闭环分辨率作为核心性能指标，直接增强了压电位移台的纳米级定位能力。",
+        "repair_of": "最高闭环分辨率--db04c0c4",
+        "repair_reason": "The context states that the resolution enhances the stage's positioning ability, indicating the stage possesses this performance metric as a capability. Reversing the direction corrects the logical mismatch where an attribute cannot enhance an entity.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "最高闭环分辨率--961aeb20",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_b3fde287763c2f16",
+        "source": "最高闭环分辨率",
+        "relation": "depends_on",
+        "target": "闭环控制",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "最高闭环分辨率是评估闭环控制系统整体性能的关键参数之一。",
+        "repair_of": "最高闭环分辨率--961aeb20",
+        "repair_reason": "Evidence defines '最高闭环分辨率' as the resolution achievable specifically under closed-loop feedback control, indicating this metric depends on the existence and application of the closed-loop control method.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "卡脖子--52693b8a",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_ad98cf37ea436a68",
+        "source": "产学研",
+        "relation": "prevents",
+        "target": "卡脖子",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "通过产学研协同创新可以有效预防和突破卡脖子技术困境。",
+        "repair_of": "卡脖子--52693b8a",
+        "repair_reason": "原文明确指出'通过产学研协同创新可以有效预防和突破卡脖子技术困境'，即产学研是预防/突破的主体，卡脖子是被预防/突破的对象，故修正方向为产学研 prevents 卡脖子。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "卡脖子--4733eef6",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_69e9e3dbc4389e94",
+        "source": "超精密运动控制",
+        "relation": "supports",
+        "target": "卡脖子",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "突破卡脖子困境需要实现超精密运动控制等核心技术的自主可控。",
+        "repair_of": "卡脖子--4733eef6",
+        "repair_reason": "原文表明实现超精密运动控制是突破卡脖子困境的必要条件，即该技术支撑解决该困境；原关系方向错误且主体不当，反转后语义符合证据。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "卡脖子--144044b2",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "卡脖子--da77a076",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_75a43f3951c08c71",
+        "source": "纳米定位",
+        "relation": "supports",
+        "target": "卡脖子",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "突破卡脖子技术封锁需要掌握纳米定位等底层关键核心技术。",
+        "repair_of": "卡脖子--da77a076",
+        "repair_reason": "原文表明掌握纳米定位技术是突破卡脖子封锁的必要条件，即纳米定位技术支持解决卡脖子问题；原边方向错误且主体不当，反转后符合语义。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "卡脖子--071ea409",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "纳米级--25d8f398",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_2be3e4f2da1ef0d3",
+        "source": "纳米级",
+        "relation": "has_definition",
+        "target": "分辨率",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "纳米级是描述系统分辨率达到10⁻⁹米量级的一种精度概念。",
+        "repair_of": "纳米级--25d8f398",
+        "repair_reason": "Evidence explicitly defines '纳米级' as a concept describing the scale of system resolution ('纳米级是描述系统分辨率...的一种精度概念'), making 'has_definition' the appropriate semantic link rather than 'is_a'.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "纳米级--3abf1737",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_f32e9c6353bb2b48",
+        "source": "纳米级",
+        "relation": "has_definition",
+        "target": "控制精度",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "纳米级是衡量运动控制系统控制精度的一种超高量级标准。",
+        "repair_of": "纳米级--3abf1737",
+        "repair_reason": "原文明确指出“纳米级是衡量运动控制系统控制精度的一种超高量级标准”，表明纳米级在此语境下是对控制精度特定等级或标准的定义/度量描述，而非子类关系。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "纳米级--15a4a65c",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_c06b35c94c5af31a",
+        "source": "原子力显微镜",
+        "relation": "has_capability",
+        "target": "纳米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "纳米级定位与扫描精度支持原子力显微镜实现原子级表面形貌表征。",
+        "repair_of": "纳米级--15a4a65c",
+        "repair_reason": "根据证据，原子力显微镜（AFM）能够实现纳米级形貌测量和定位，即AFM具备纳米级的能力。原关系方向错误且语义不当，修正为AFM has_capability 纳米级符合事实与允许关系列表。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "纳米级--2c475082",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_17e4e7a7b1bf7fb5",
+        "source": "半导体量检测设备",
+        "relation": "requires",
+        "target": "纳米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "纳米级测量精度支持半导体量检测设备进行晶圆关键尺寸的精确检测。",
+        "repair_of": "纳米级--2c475082",
+        "repair_reason": "原语境表明设备依赖纳米级精度进行精确检测，将主体修正为设备、客体修正为所需精度指标符合语义逻辑。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "纳米级--d167e223",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_098f6b3008fb6a5c",
+        "source": "纳米柔性铰链位移台",
+        "relation": "has_capability",
+        "target": "纳米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "纳米级运动指标支持并定义了纳米柔性铰链位移台在超精密加工中的应用。",
+        "repair_of": "纳米级--d167e223",
+        "repair_reason": "Evidence states the stage achieves nanometer-level motion metrics; reversing direction allows the device to be the subject possessing the 'nanometer scale' capability, correcting the original abstract-subject error.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "纳米级--838bca01",
+      "action": "drop",
+      "reason": "The original context states that 'nanometer-scale displacement measurement' depends on capacitive displacement sensing. The supplied endpoint '纳米级' refers only to the scale/precision level, not the measurement task itself. Since no allowed relation validly connects the abstract scale concept to the sensing technology using only the provided endpoints, the edge must be dropped."
+    },
+    {
+      "edge_id": "纳米级--58e2e643",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_fa66c09f1358afe1",
+        "source": "压电位移台",
+        "relation": "supports",
+        "target": "纳米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "实现纳米级精密定位与运动控制通常depends_on压电位移台作为核心执行机构。",
+        "repair_of": "纳米级--58e2e643",
+        "repair_reason": "根据原文语境，压电位移台作为核心执行机构用于实现纳米级精密定位，即硬件设备支持该精度级别的达成；原关系方向错误且主语不当，反转后符合逻辑。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "纳米级--e1a35981",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_de6e66d73d9d67fe",
+        "source": "光栅传感器",
+        "relation": "supports",
+        "target": "纳米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "实现纳米级闭环控制通常depends_on高分辨率光栅传感器进行精确位置反馈。",
+        "repair_of": "纳米级--e1a35981",
+        "repair_reason": "根据原文语境，光栅传感器通过提供精确位置反馈来支持实现纳米级闭环控制/精度，因此将关系修正为光栅传感器supports纳米级，符合语义逻辑。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "纳米级--5f915416",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_0cde2b31d1089a07",
+        "source": "低噪声电路",
+        "relation": "supports",
+        "target": "纳米级",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "维持纳米级静态分辨率requires低噪声电路以抑制电子学噪声干扰。",
+        "repair_of": "纳米级--5f915416",
+        "repair_reason": "原句表明低噪声电路用于抑制噪声以维持纳米级分辨率，即低噪声电路支持实现纳米级精度；原方向因概念层级不匹配被拒，反转后符合逻辑且属于允许关系。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "纳米级--5185ce84",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "oa--7f31cbfc",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_65b64ac6ade2bed9",
+        "source": "oa",
+        "relation": "provides",
+        "target": "sdk",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "OA系统通常使用SDK进行二次开发和第三方系统集成。",
+        "repair_of": "oa--7f31cbfc",
+        "repair_reason": "审计指出OA系统是SDK的提供方而非使用方，且SDK证据明确说明其'提供编程接口供二次开发'，故将关系修正为oa provides sdk以符合主客体逻辑。",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "wms--9ff628cf",
+      "action": "drop",
+      "reason": "审计指出WMS通常依赖ERP而非PLM获取物料主数据，且不需要PLM的工程变更数据；原上下文所述依赖关系不符合标准企业IT架构逻辑，证据不足以支持WMS与PLM之间存在任何允许的关系。"
+    },
+    {
+      "edge_id": "电涡流--cabc3412",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "尺蠖驱动--82d0973a",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_5bd10c6ee0b44590",
+        "source": "尺蠖电机",
+        "relation": "uses",
+        "target": "尺蠖驱动",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "尺蠖驱动是尺蠖电机实现大行程步进式精密运动的核心工作原理与组成部分。",
+        "repair_of": "尺蠖驱动--82d0973a",
+        "repair_reason": "Evidence defines 尺蠖电机 as a motor utilizing inchworm motion (蠕动式运动) to achieve displacement, indicating the physical device uses the abstract drive principle. The original part_of relation was invalid as an abstract concept cannot be a physical part.",
+        "repair_model": "qwen3.7-max-2026-05-20",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "低温漂--6c98532d",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    }
+  ],
+  "created": 65,
+  "dropped": 29
+}

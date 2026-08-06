@@ -122,7 +122,7 @@
       "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\relations.log"
     },
     "gaps": {
-      "status": "running",
+      "status": "succeeded",
       "description": "检测知识缺口并生成 knowledge_gaps.json",
       "command": [
         "E:\\anaconda\\envs\\mineru_py310\\python.exe",
@@ -135,10 +135,202 @@
         "--model",
         "qwen3.7-max-2026-05-20"
       ],
-      "updated_at": "2026-08-05T01:58:28Z",
+      "updated_at": "2026-08-05T02:15:22Z",
       "started_at": "2026-08-05T01:58:28Z",
-      "error": ""
+      "error": "",
+      "ended_at": "2026-08-05T02:15:22Z",
+      "elapsed_s": 1013.98,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\knowledge_gaps.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\gaps.log"
+    },
+    "fill_gaps": {
+      "status": "succeeded",
+      "description": "使用补齐模型填补缺口，生成 knowledge_graph_enhanced.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.fill_gaps",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest",
+        "--api-key",
+        "sk-b6dbf1b34d834724835eb5810fbf3bb2",
+        "--base-url",
+        "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "--model",
+        "qwen3.7-max-2026-05-20",
+        "--gap-scope",
+        "core"
+      ],
+      "updated_at": "2026-08-05T03:29:16Z",
+      "started_at": "2026-08-05T02:38:09Z",
+      "error": "",
+      "ended_at": "2026-08-05T03:29:16Z",
+      "elapsed_s": 3067.32,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\fill_gaps.log"
+    },
+    "audit_relations": {
+      "status": "succeeded",
+      "description": "审核 AI 补齐的关系边，并写回 knowledge_graph_enhanced.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.audit_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest",
+        "--api-key",
+        "sk-b6dbf1b34d834724835eb5810fbf3bb2",
+        "--base-url",
+        "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "--model",
+        "qwen3.7-max-2026-05-20"
+      ],
+      "updated_at": "2026-08-05T04:13:34Z",
+      "started_at": "2026-08-05T03:29:16Z",
+      "error": "",
+      "ended_at": "2026-08-05T04:13:34Z",
+      "elapsed_s": 2657.27,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\audit_relations.log"
+    },
+    "repair_relations": {
+      "status": "succeeded",
+      "description": "为审核拒绝的补齐关系生成受约束的修复候选",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.repair_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest",
+        "--api-key",
+        "sk-b6dbf1b34d834724835eb5810fbf3bb2",
+        "--base-url",
+        "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "--model",
+        "qwen3.7-max-2026-05-20"
+      ],
+      "updated_at": "2026-08-05T04:15:48Z",
+      "started_at": "2026-08-05T04:13:34Z",
+      "error": "",
+      "ended_at": "2026-08-05T04:15:48Z",
+      "elapsed_s": 133.92,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\knowledge_graph_repair_report.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\repair_relations.log"
+    },
+    "audit_repairs": {
+      "status": "succeeded",
+      "description": "二次审核修复候选边，只保留通过的关系",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.audit_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest",
+        "--api-key",
+        "sk-b6dbf1b34d834724835eb5810fbf3bb2",
+        "--base-url",
+        "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "--model",
+        "qwen3.7-max-2026-05-20",
+        "--only-pending"
+      ],
+      "updated_at": "2026-08-05T04:22:31Z",
+      "started_at": "2026-08-05T04:15:48Z",
+      "error": "",
+      "ended_at": "2026-08-05T04:22:31Z",
+      "elapsed_s": 403.07,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\audit_repairs.log"
+    },
+    "merge_export": {
+      "status": "succeeded",
+      "description": "导出 Neo4j/Milvus 外部使用的实体和关系 CSV",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.merge_and_export",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest"
+      ],
+      "updated_at": "2026-08-05T04:22:31Z",
+      "started_at": "2026-08-05T04:22:31Z",
+      "error": "",
+      "ended_at": "2026-08-05T04:22:31Z",
+      "elapsed_s": 0.16,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\import\\entities.csv",
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\import\\edges.csv"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\merge_export.log"
+    },
+    "neo4j_import": {
+      "status": "succeeded",
+      "description": "将知识图谱 CSV 全量导入 Neo4j",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.import_to_neo4j",
+        "--uri",
+        "bolt://192.168.77.187:7687",
+        "--user",
+        "neo4j",
+        "--password",
+        "zhangxun123",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest"
+      ],
+      "updated_at": "2026-08-05T04:24:19Z",
+      "started_at": "2026-08-05T04:22:31Z",
+      "error": "",
+      "ended_at": "2026-08-05T04:24:19Z",
+      "elapsed_s": 107.88,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\neo4j_import.log"
+    },
+    "rag": {
+      "status": "succeeded",
+      "description": "基于 text_sections.json 构建 Milvus RAG collection",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.rag_build.build_rag",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\jianxingkejitest",
+        "--milvus-host",
+        "192.168.77.187",
+        "--milvus-port",
+        "19530",
+        "--skip-test",
+        "--embedding-model",
+        "C:\\Users\\galaxyleap\\.cache\\huggingface\\hub\\models--BAAI--bge-base-zh\\snapshots\\0e5f83d4895db7955e4cb9ed37ab73f7ded339b6"
+      ],
+      "updated_at": "2026-08-06T03:06:35Z",
+      "started_at": "2026-08-06T03:06:08Z",
+      "error": "",
+      "ended_at": "2026-08-06T03:06:35Z",
+      "elapsed_s": 26.6,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\jianxingkejitest\\knowledge\\.pipeline_logs\\rag.log"
     }
   },
-  "last_started_at": "2026-08-05T01:19:41Z"
+  "last_started_at": "2026-08-06T03:06:08Z",
+  "last_finished_at": "2026-08-06T03:06:35Z"
 }

@@ -1,0 +1,261 @@
+{
+  "edges": [
+    {
+      "id": "短信验证码:part_of:国际短信",
+      "source": "短信验证码",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "国际短信 — 跨境发送的短信服务，包括验证码、通知和营销短信",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:part_of:国际短信",
+      "source": "通知短信",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "国际短信 — 跨境发送的短信服务，包括验证码、通知和营销短信",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:part_of:国际短信",
+      "source": "营销短信",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "国际短信 — 跨境发送的短信服务，包括验证码、通知和营销短信",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:depends_on:api",
+      "source": "短信验证码",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "对接方式：API",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:depends_on:api",
+      "source": "通知短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "对接方式：API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:depends_on:api",
+      "source": "营销短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "对接方式：API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "双向短信:depends_on:api",
+      "source": "双向短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "对接方式：API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "智能验证:enhances:短信验证码",
+      "source": "智能验证",
+      "relation": "enhances",
+      "target": "短信验证码",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "智能验证 — 结合短信和语音等多种方式自动切换的验证方案，提升验证效率和稳定性",
+      "category": "relation"
+    },
+    {
+      "id": "智能验证:enhances:语音验证码",
+      "source": "智能验证",
+      "relation": "enhances",
+      "target": "语音验证码",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "智能验证 — 结合短信和语音等多种方式自动切换的验证方案，提升验证效率和稳定性",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:part_of:国际语音",
+      "source": "语音验证码",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "国际语音 — 跨境语音通信服务，包括云呼叫中心、语音群呼、DID号码和AI语音等",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:part_of:国际语音",
+      "source": "云呼叫中心",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "国际语音 — 跨境语音通信服务，包括云呼叫中心、语音群呼、DID号码和AI语音等",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:part_of:国际语音",
+      "source": "语音群呼",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "国际语音 — 跨境语音通信服务，包括云呼叫中心、语音群呼、DID号码和AI语音等",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:part_of:国际语音",
+      "source": "ai语音",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "国际语音 — 跨境语音通信服务，包括云呼叫中心、语音群呼、DID号码和AI语音等",
+      "category": "relation"
+    },
+    {
+      "id": "did全球虚拟号码:part_of:国际语音",
+      "source": "did全球虚拟号码",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "国际语音 — 跨境语音通信服务，包括云呼叫中心、语音群呼、DID号码和AI语音等",
+      "category": "relation"
+    },
+    {
+      "id": "国际短信:part_of:云通讯",
+      "source": "国际短信",
+      "relation": "part_of",
+      "target": "云通讯",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "云通讯 — 基于云计算技术的通信服务，包括短信、语音、视频等",
+      "category": "relation"
+    },
+    {
+      "id": "国际语音:part_of:云通讯",
+      "source": "国际语音",
+      "relation": "part_of",
+      "target": "云通讯",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "云通讯 — 基于云计算技术的通信服务，包括短信、语音、视频等",
+      "category": "relation"
+    },
+    {
+      "id": "出海企业:depends_on:国际短信",
+      "source": "出海企业",
+      "relation": "depends_on",
+      "target": "国际短信",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "专注于为全球出海企业提供一站式多渠道智能验证、营销及通知解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "出海企业:depends_on:国际语音",
+      "source": "出海企业",
+      "relation": "depends_on",
+      "target": "国际语音",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "专注于为全球出海企业提供一站式多渠道智能验证、营销及通知解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "出海企业:depends_on:did全球虚拟号码",
+      "source": "出海企业",
+      "relation": "depends_on",
+      "target": "did全球虚拟号码",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "专注于为全球出海企业提供一站式多渠道智能验证、营销及通知解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "出海企业:depends_on:云呼叫中心",
+      "source": "出海企业",
+      "relation": "depends_on",
+      "target": "云呼叫中心",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "专注于为全球出海企业提供一站式多渠道智能验证、营销及通知解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "跨境电商:depends_on:国际短信",
+      "source": "跨境电商",
+      "relation": "depends_on",
+      "target": "国际短信",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "金融科技:depends_on:国际短信",
+      "source": "金融科技",
+      "relation": "depends_on",
+      "target": "国际短信",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "社交泛娱乐:depends_on:国际短信",
+      "source": "社交泛娱乐",
+      "relation": "depends_on",
+      "target": "国际短信",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "国际物流:depends_on:国际短信",
+      "source": "国际物流",
+      "relation": "depends_on",
+      "target": "国际短信",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "出海:synonym_of:出海企业",
+      "source": "出海",
+      "relation": "synonym_of",
+      "target": "出海企业",
+      "confidence": "low",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "出海 — 指中国企业拓展海外市场的业务行为",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1851,
+    "output_tokens": 1270,
+    "total_tokens": 3121,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6937
+  }
+}

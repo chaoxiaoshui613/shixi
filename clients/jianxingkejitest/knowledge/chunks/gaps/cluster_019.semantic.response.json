@@ -1,0 +1,69 @@
+{
+  "cluster": "cluster_019",
+  "entity_count": 16,
+  "questions": [
+    {
+      "id": "semantic_cluster_019____________0",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "防止数据窃取、破解与篡改的“四层防护”体系具体由哪四个层级的安全架构或技术组件构成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据窃取、破解与篡改' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_____________1",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "行政服务线上申请与采购流程在钉钉中运行时，需要与哪些后端业务系统（如财务、资产或ERP系统）进行API集成与数据同步？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '行政服务线上申请与采购' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019__________2",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "在审批流程优化实验中，衡量敏捷协作效果的核心量化指标（如平均审批耗时缩短比例、流程自动化率）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '审批流程优化实验' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019________3",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "基于压电直驱技术的PJ系列、准静态PL200-6及谐振式PR210产品，主要解决哪些特定行业（如半导体制造、精密光学）中的什么具体工程痛点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电直驱技术' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019________4",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "在液氧泵极端低温测试中，该电涡流传感器除了满足20℃至-190℃误差±4%内，其具体的测量量程、空间分辨率及响应频率指标是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电涡流传感器' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_mes_______5",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "除了不良品追溯，该MES系统的预期价值模型中还包含哪些关键的生产管理维度（如OEE设备综合效率提升、动态排产或物料防错）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'mes系统预期价值' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_________6",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "实现谐振式驱动技术连续旋转与数百°/s速度控制，需要搭配何种架构的闭环控制器及反馈传感器（如高精度编码器）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '谐振式驱动技术' in cluster 'cluster_019'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 949,
+    "output_tokens": 2229,
+    "total_tokens": 3178,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 42670
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "cluster": "cluster_008",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_008________0",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "断网自动重连功能具体支持哪些通信渠道（如短信、语音、WhatsApp等）？重连的触发条件、超时时间和重试策略是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '断网自动重连' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008__________1",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "多区域多节点部署覆盖哪些具体区域？节点间如何实现流量调度和故障转移？可用性SLA是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多区域多节点部署' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_________2",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "一对一专属售后服务承诺的响应时间、支持时段和服务渠道（电话、邮件、IM等）分别是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一对一专属售后' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008________3",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "定制报价基于哪些因素（如消息量、渠道、目的地国家）计算？提供报价需要多长时间？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '定制报价服务' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____api_____4",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "API代码示例支持哪些编程语言（如Java、Python、Node.js、Go）？是否提供配套SDK和沙箱测试环境？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多语言api代码示例' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_________5",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白皮书主要涉及哪些主题？发布频率如何？客户如何获取这些白皮书？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '行业白皮书发布' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008__________6",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "覆盖的五大热门出海赛道具体是哪些行业？每个行业解决方案包含哪些典型通信场景和合作伙伴？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出海行业解决方案' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008__________7",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "全球分支机构分布在哪些国家和城市？这些分支机构的职能是销售、技术支持还是本地合规？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球分支机构覆盖' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008__20______8",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "公司成立于哪一年？近20年经验主要体现在哪些产品或服务里程碑上？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '近20年行业经验' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_600_______9",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "600多人的团队中研发、运营、销售和支持人员占比如何？其中通信技术专家有多少？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '600+人团队规模' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008__________10",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "在欧美成熟市场具体进入哪些国家？是否持有当地通信业务牌照或GDPR等合规认证？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '覆盖欧美成熟市场' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008__________11",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "重点国家直连资源覆盖哪些国家？这些直连是指与当地运营商直接对接还是通过自有网络节点？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重点国家直连资源' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008__________12",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "印度市场的高回填率具体是多少？统计周期和口径（例如短信送达回执）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '印度市场高回填率' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008___5000______13",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "全球5000多家企业客户分布在哪些行业？是否有公开的客户案例或行业标杆？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球5000+企业客户' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008________14",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "全国咨询热线的服务时段、适用地域以及是否可以提供中英文服务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全国咨询热线' in cluster 'cluster_008'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1227,
+    "output_tokens": 2223,
+    "total_tokens": 3450,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 16765
+  }
+}

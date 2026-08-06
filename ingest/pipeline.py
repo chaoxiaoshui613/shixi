@@ -25,7 +25,12 @@ SUPPORTED_DOCS = {".docx", ".pdf", ".pptx", ".xlsx", ".md", ".markdown"}
 
 
 def load_dotenv(path: Path) -> None:
-    """Load simple KEY=VALUE pairs without overriding real environment variables."""
+    """Load simple KEY=VALUE pairs from an explicitly passed config file.
+
+    The file is authoritative: existing environment values are overridden so a
+    stale inherited value (e.g. from an earlier source of the same .env) cannot
+    silently shadow a corrected configuration.
+    """
     if not path.exists():
         return
 
@@ -45,7 +50,7 @@ def load_dotenv(path: Path) -> None:
             raise ValueError(f"empty key in .env line {line_number}")
         if len(value) >= 2 and value[0] == value[-1] and value[0] in {"'", '"'}:
             value = value[1:-1]
-        os.environ.setdefault(key, value)
+        os.environ[key] = value
 
 
 def env_value(name: str, default: str | None = None) -> str | None:
@@ -210,6 +215,10 @@ def build_steps(args: argparse.Namespace, client_dir: Path) -> list[Step]:
     ]
     if args.gap_fill_limit:
         fill_gaps_cmd.extend(["--limit", str(args.gap_fill_limit)])
+    if args.gap_fill_scope:
+        fill_gaps_cmd.extend(["--gap-scope", args.gap_fill_scope])
+    if args.force:
+        fill_gaps_cmd.append("--force")
 
     audit_cmd = [
         py, "-m", "ingest.kg_construction.audit_relations",
@@ -486,6 +495,12 @@ def main() -> None:
     parser.add_argument("--audit-base-url", default=None, help="关系审计 OpenAI 兼容 API 地址")
     parser.add_argument("--audit-model", default=None, help="关系审计模型")
     parser.add_argument("--audit-limit", type=int, default=None, help="本次最多审核多少条关系，默认全部")
+    parser.add_argument(
+        "--gap-fill-scope",
+        choices=["core", "all"],
+        default=None,
+        help="core = only priorities 0-2; all = priorities 0-4",
+    )
     args = parser.parse_args()
 
     try:
@@ -522,6 +537,7 @@ def main() -> None:
         args.gap_fill_limit = args.gap_fill_limit if args.gap_fill_limit is not None else int(
             env_value("DOC2GEO_GAP_FILL_LIMIT", "0")
         )
+        args.gap_fill_scope = args.gap_fill_scope or env_value("DOC2GEO_GAP_FILL_SCOPE", "core")
         args.audit_relations = args.audit_relations or env_bool("DOC2GEO_AUDIT_RELATIONS")
         args.audit_api_key = args.audit_api_key or env_value("DOC2GEO_AUDIT_API_KEY", args.api_key)
         args.audit_base_url = args.audit_base_url or env_value(

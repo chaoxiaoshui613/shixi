@@ -12,6 +12,7 @@ class AgentConfig:
     mode: str = "safe"
     max_rounds: int = 3
     retry_delay_s: int = 30
+    repair_backend: str = "pi"
     allow_claude: bool = False
     allow_auto_patch: bool = False
     allow_pi: bool = False

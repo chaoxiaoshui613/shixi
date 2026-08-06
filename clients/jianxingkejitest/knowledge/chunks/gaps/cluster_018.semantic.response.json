@@ -1,0 +1,77 @@
+{
+  "cluster": "cluster_018",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_018___________0",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "纳米级电涡流传感器在全国产数字化TSI项目中的具体测量范围、探头尺寸以及支持的信号输出协议是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '纳米级电涡流传感器' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018___10___pa____1",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "兼容10⁻⁶_pa高真空的移相器采用何种驱动机制，其相位调节精度、工作波长范围和最大光程差是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '兼容10⁻⁶_pa高真空' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018______8_rad___2",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "实现俯仰偏摆±8μrad以内的内闭环运动模组，其最大负载能力、多轴行程范围以及采用的闭环反馈传感器类型是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '俯仰偏摆±8μrad以内' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_________3",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "见行科技传感器在LAMOST项目中具体部署在哪些子系统，用于实时监测哪些关键物理量？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '见行科技传感器' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018___________4",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "提供秒级不良品追溯能力的MES系统，通过哪些标准工业协议与底层自动化设备及上层ERP系统进行数据集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '秒级不良品追溯能力' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_____________5",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "在二维传感器的灌胶与组装工艺中，灌胶材料的具体选型标准及其对传感器长期温漂和绝缘性能的具体影响是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '线束、焊接、灌胶与组装' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018___________6",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "鼎捷数智提供的信息化建设解决方案包含哪些核心软件模块，主要针对哪些特定制造行业的数字化转型场景？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '信息化建设解决方案' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_____________7",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "TSI系统获得首台套重大技术装备认定后，在电力或石化行业的实际商业化部署中，具体适用哪些政策补贴或保险补偿机制？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '首台_套_重大技术装备' in cluster 'cluster_018'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1340,
+    "output_tokens": 2742,
+    "total_tokens": 4082,
+    "model": "qwen3.7-max-2026-05-20",
+    "latency_ms": 49984
+  }
+}

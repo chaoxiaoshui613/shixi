@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "client_dir": "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+  "steps": {
+    "ingest": {
+      "status": "succeeded",
+      "description": "解析 raw_docs 中的 PDF/DOCX/PPTX/XLSX，生成结构化 JSON",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.cli",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6"
+      ],
+      "updated_at": "2026-08-06T03:38:24Z",
+      "started_at": "2026-08-06T03:38:20Z",
+      "error": "",
+      "ended_at": "2026-08-06T03:38:24Z",
+      "elapsed_s": 4.38,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\document_outline.json",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\ingest_summary.json",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\chunks\\text_sections.json",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\chunks\\parameters.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\ingest.log"
+    },
+    "validate": {
+      "status": "succeeded",
+      "description": "校验解析结果质量",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.cli",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--validate"
+      ],
+      "updated_at": "2026-08-06T03:38:24Z",
+      "started_at": "2026-08-06T03:38:24Z",
+      "error": "",
+      "ended_at": "2026-08-06T03:38:24Z",
+      "elapsed_s": 0.17,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\validate.log"
+    },
+    "terms": {
+      "status": "succeeded",
+      "description": "抽取术语表 term_glossary.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.term_extraction.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-06T03:39:15Z",
+      "started_at": "2026-08-06T03:38:24Z",
+      "error": "",
+      "ended_at": "2026-08-06T03:39:15Z",
+      "elapsed_s": 50.75,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\term_glossary.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\terms.log"
+    },
+    "facts": {
+      "status": "succeeded",
+      "description": "抽取事实三元组并生成 knowledge_graph.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.fact_extraction.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-06T03:40:30Z",
+      "started_at": "2026-08-06T03:39:15Z",
+      "error": "",
+      "ended_at": "2026-08-06T03:40:30Z",
+      "elapsed_s": 75.28,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\knowledge_graph.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\facts.log"
+    },
+    "relations": {
+      "status": "succeeded",
+      "description": "抽取概念关系并合并进 knowledge_graph.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.relation_extraction.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-06T03:41:26Z",
+      "started_at": "2026-08-06T03:40:30Z",
+      "error": "",
+      "ended_at": "2026-08-06T03:41:26Z",
+      "elapsed_s": 56.01,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\knowledge_graph.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\relations.log"
+    },
+    "gaps": {
+      "status": "succeeded",
+      "description": "检测知识缺口并生成 knowledge_gaps.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.gap_detection.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-06T05:48:05Z",
+      "started_at": "2026-08-06T05:47:12Z",
+      "error": "",
+      "ended_at": "2026-08-06T05:48:05Z",
+      "elapsed_s": 52.56,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\knowledge_gaps.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\gaps.log"
+    },
+    "fill_gaps": {
+      "status": "succeeded",
+      "description": "使用补齐模型填补缺口，生成 knowledge_graph_enhanced.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.fill_gaps",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--api-key",
+        "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "--base-url",
+        "http://192.168.77.99:3000",
+        "--model",
+        "deepseek-v4-flash",
+        "--gap-scope",
+        "core",
+        "--force"
+      ],
+      "updated_at": "2026-08-06T06:10:46Z",
+      "started_at": "2026-08-06T06:07:30Z",
+      "error": "",
+      "ended_at": "2026-08-06T06:10:46Z",
+      "elapsed_s": 196.54,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\fill_gaps.log"
+    },
+    "audit_relations": {
+      "status": "succeeded",
+      "description": "审核 AI 补齐的关系边，并写回 knowledge_graph_enhanced.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.audit_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--api-key",
+        "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "--base-url",
+        "http://192.168.77.99:3000",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-06T06:10:58Z",
+      "started_at": "2026-08-06T06:10:46Z",
+      "error": "",
+      "ended_at": "2026-08-06T06:10:58Z",
+      "elapsed_s": 11.34,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\audit_relations.log"
+    },
+    "repair_relations": {
+      "status": "succeeded",
+      "description": "为审核拒绝的补齐关系生成受约束的修复候选",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.repair_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--api-key",
+        "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "--base-url",
+        "http://192.168.77.99:3000",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-06T06:11:02Z",
+      "started_at": "2026-08-06T06:10:58Z",
+      "error": "",
+      "ended_at": "2026-08-06T06:11:02Z",
+      "elapsed_s": 4.63,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\knowledge_graph_repair_report.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\repair_relations.log"
+    },
+    "audit_repairs": {
+      "status": "succeeded",
+      "description": "二次审核修复候选边，只保留通过的关系",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.audit_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--api-key",
+        "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "--base-url",
+        "http://192.168.77.99:3000",
+        "--model",
+        "deepseek-v4-flash",
+        "--only-pending"
+      ],
+      "updated_at": "2026-08-06T06:11:05Z",
+      "started_at": "2026-08-06T06:11:02Z",
+      "error": "",
+      "ended_at": "2026-08-06T06:11:05Z",
+      "elapsed_s": 2.72,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\audit_repairs.log"
+    },
+    "merge_export": {
+      "status": "succeeded",
+      "description": "导出 Neo4j/Milvus 外部使用的实体和关系 CSV",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.merge_and_export",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6"
+      ],
+      "updated_at": "2026-08-06T06:11:05Z",
+      "started_at": "2026-08-06T06:11:05Z",
+      "error": "",
+      "ended_at": "2026-08-06T06:11:05Z",
+      "elapsed_s": 0.16,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\import\\entities.csv",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\import\\edges.csv"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\merge_export.log"
+    },
+    "neo4j_import": {
+      "status": "succeeded",
+      "description": "将知识图谱 CSV 全量导入 Neo4j",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.import_to_neo4j",
+        "--uri",
+        "bolt://192.168.77.187:7687",
+        "--user",
+        "neo4j",
+        "--password",
+        "zhangxun123",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6"
+      ],
+      "updated_at": "2026-08-06T06:11:51Z",
+      "started_at": "2026-08-06T06:11:05Z",
+      "error": "",
+      "ended_at": "2026-08-06T06:11:51Z",
+      "elapsed_s": 45.52,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\neo4j_import.log"
+    },
+    "rag": {
+      "status": "succeeded",
+      "description": "基于 text_sections.json 构建 Milvus RAG collection",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.rag_build.build_rag",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\songliangtest_8_6",
+        "--milvus-host",
+        "192.168.77.187",
+        "--milvus-port",
+        "19530",
+        "--skip-test",
+        "--embedding-model",
+        "C:\\Users\\galaxyleap\\.cache\\huggingface\\hub\\models--BAAI--bge-base-zh\\snapshots\\0e5f83d4895db7955e4cb9ed37ab73f7ded339b6"
+      ],
+      "updated_at": "2026-08-06T06:12:23Z",
+      "started_at": "2026-08-06T06:11:51Z",
+      "error": "",
+      "ended_at": "2026-08-06T06:12:23Z",
+      "elapsed_s": 32.39,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\songliangtest_8_6\\knowledge\\.pipeline_logs\\rag.log"
+    }
+  },
+  "last_started_at": "2026-08-06T06:07:30Z",
+  "last_finished_at": "2026-08-06T06:12:23Z"
+}

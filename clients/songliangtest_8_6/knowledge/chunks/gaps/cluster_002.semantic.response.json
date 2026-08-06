@@ -1,0 +1,157 @@
+{
+  "cluster": "cluster_002",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_002______0",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "直连资源具体覆盖哪些国家和运营商，接入采用哪些协议（如SMPP/CMPP），开通条件和计费模式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '直连资源' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________1",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "反欺诈风控体系采用哪些具体识别技术（如频率检测、设备指纹、机器学习）来防范刷量和盗用，误杀率和响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反欺诈风控体系' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____2",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "可用性99.99%是通过哪些高可用架构和冗余机制实现的，故障切换的目标RTO/RPO分别是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可用性' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______3",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "跨境电商场景下国际短信主要用于哪些环节（验证码、物流通知、营销），各环节对送达率和时延的具体要求是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨境电商' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______4",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "金融科技企业在使用国际短信和数字化营销服务时，需要满足哪些金融监管合规要求（如数据本地化、客户通知留痕）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '金融科技' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________5",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "直连运营商专线支持的最大并发和吞吐量是多少，开通周期、覆盖运营商数量以及SLA保障水平如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '直连运营商专线' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______6",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "第三方通道与直连运营商专线相比，在价格、送达率、稳定性上的量化差异有哪些，分别在什么场景下更适用？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '第三方通道' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____7",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "送达率的具体统计口径是什么（按API受理回执还是运营商状态回执），国际短信的行业基准送达率和SLA承诺值是多少？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '送达率' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________8",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "全链路数据加密采用哪些加密标准和协议（TLS版本、AES密钥长度），密钥如何轮换和管理，是否满足等保或ISO27001要求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路数据加密' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________9",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "分布式节点架构在全球部署了多少个节点、覆盖哪些区域，节点间如何实现负载均衡、数据同步和故障自动转移？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分布式节点架构' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______10",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "国际短信覆盖多少个国家/地区，各主要地区的送达率、价格和时延差异如何，是否支持营销短信的内容预审核？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国际短信' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______11",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "国际语音支持哪些具体功能（云呼叫中心、语音群呼、DID、AI语音），并发通话能力和按分钟计费的价格区间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国际语音' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002________12",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "智能路由调度基于哪些实时指标（送达率、成本、时延、通道健康度）做决策，通道故障时自动切换的响应时间目标是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能路由调度' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_sip___13",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "SIP中继支持的最大并发会话数、编解码协议（G.711/G.729）和协议版本是什么，能否与主流企业PBX无缝对接？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SIP中继' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_api___14",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "API接入提供哪些语言SDK和接口能力（发送、状态回执、余额查询），鉴权方式以及每秒调用速率限制是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'API接入' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________15",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "防盗刷机制如何设定异常流量阈值（如同号码频率、同IP并发、设备指纹），触发后是自动拦截还是转入人工审核？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防盗刷和预警机制' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______16",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "智能验证在短信通道异常时如何自动切换到语音或其他验证方式，切换触发条件和用户平均验证耗时是多少？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能验证' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______17",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "云安全联盟的哪些标准或认证（如CSA STAR、CCM）与当前通信服务相关，产品是否已通过或计划通过其评估？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云安全联盟' in cluster 'cluster_002'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1615,
+    "output_tokens": 3918,
+    "total_tokens": 5533,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 35390
+  }
+}

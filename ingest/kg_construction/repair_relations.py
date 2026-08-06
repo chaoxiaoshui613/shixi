@@ -12,7 +12,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from ingest.llm.client import LLMClient
+from ingest.llm.client import LLMClient, get_reasoning_effort
 
 
 VALID_RELATIONS = {
@@ -33,10 +33,12 @@ def _extract_json(text: str) -> dict[str, Any]:
     except json.JSONDecodeError:
         start, end = text.find("{"), text.rfind("}")
         if start < 0 or end <= start:
+            print(f"  [WARN] _extract_json: JSON 解析失败 (first 200 chars: {text[:200]})")
             return {}
         try:
             data = json.loads(text[start:end + 1])
         except json.JSONDecodeError:
+            print(f"  [WARN] _extract_json: JSON 恢复失败 (first 200 chars: {text[:200]})")
             return {}
     return data if isinstance(data, dict) else {}
 
@@ -78,6 +80,7 @@ def repair_rejected_relations(
 
     print(f"Repair candidates: {len(rejected)} rejected edge(s)")
     llm = LLMClient(model=model, base_url=base_url, api_key=api_key)
+    reasoning_effort = get_reasoning_effort("REPAIR_RELATIONS", "none")
     existing = {
         (edge.get("source"), edge.get("relation"), edge.get("target"))
         for edge in kg.get("edges", [])
@@ -121,7 +124,22 @@ For action=replace, source and target must be the two supplied endpoint IDs,
 each used once. For action=drop, omit the other fields."""
         print(f"  [{index}/{len(rejected)}] {source} --[{edge.get('relation', '')}]--> {target} ...", end=" ", flush=True)
         try:
-            response = llm.chat(system=system, user=prompt, max_tokens=512).content
+            llm_resp = llm.chat(
+                system=system,
+                user=prompt,
+                max_tokens=512,
+                reasoning_effort=reasoning_effort,
+            )
+            response = llm_resp.content
+            if not response.strip():
+                print("(empty, retry 2K) ", end="", flush=True)
+                llm_resp = llm.chat(
+                    system=system,
+                    user=prompt,
+                    max_tokens=2048,
+                    reasoning_effort=reasoning_effort,
+                )
+                response = llm_resp.content
             decision = _extract_json(response)
         except Exception as exc:
             edge["repair_status"] = "failed"

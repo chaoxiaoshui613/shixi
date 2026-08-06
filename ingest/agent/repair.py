@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import shlex
 import shutil
 import subprocess
 import sys
@@ -9,6 +10,7 @@ from datetime import datetime
 from pathlib import Path
 
 from .models import ActionResult, AgentConfig, Diagnosis
+from .diagnostics import _tail
 
 
 class RepairAgent:
@@ -71,82 +73,205 @@ class RepairAgent:
             [str(path), str(backup)],
         )
 
-    def invoke_claude(self, diagnosis: Diagnosis) -> ActionResult:
-        log_path = self.knowledge / ".pipeline_logs" / f"{diagnosis.failed_step}.log"
-        prompt = (
-            "You are fixing a doc2geo pipeline failure.\n"
-            f"Client dir: {self.client_dir}\n"
-            f"Failed step: {diagnosis.failed_step}\n"
-            f"Log file: {log_path}\n"
-            "Rules: make the smallest code change, do not edit secrets, do not delete raw_docs, "
-            "do not clear Neo4j or Milvus, run py_compile and a targeted retry.\n"
-        )
-        cmd = ["claude", "-p", prompt]
-        try:
-            result = subprocess.run(cmd, cwd=Path.cwd(), text=True, timeout=1800)
-        except FileNotFoundError:
-            return ActionResult("invoke_claude", "failed", "claude CLI not found")
-        return ActionResult("invoke_claude", "completed" if result.returncode == 0 else "failed", f"claude exited {result.returncode}", commands_run=[cmd])
-
-    def invoke_pi(self, diagnosis: Diagnosis) -> ActionResult:
+    def _build_repair_prompt(self, diagnosis: Diagnosis) -> str:
+        """Shared prompt builder for both Claude and Pi."""
         log_path = self.knowledge / ".pipeline_logs" / f"{diagnosis.failed_step}.log"
         workflow_path = Path.cwd() / "AGENTS.md"
-        pipeline_context = (
-            "Pipeline context:\n"
-            "1. ingest: parse client raw_docs into knowledge/chunks/text_sections.json, "
-            "knowledge/chunks/parameters.json, document_outline.json, and ingest_summary.json. "
-            "MinerU may be used for PDF/PPT/DOC/Excel extraction and must preserve the project section/table schema.\n"
-            "2. validate: check parsed sections/tables are usable before LLM extraction.\n"
-            "3. terms: extract a client term glossary from parsed material; these terms become the main KG entity pool.\n"
-            "4. facts: extract factual triples and add missing source/target entities when the material supports them.\n"
-            "5. relations: extract concept relations and merge them into knowledge_graph.json.\n"
-            "6. gaps: analyze semantic/structural KG gaps and write knowledge_gaps.json.\n"
-            "7. fill_gaps: use the gap-fill model to create candidate observations/edges in knowledge_graph_enhanced.json.\n"
-            "8. audit_relations: audit AI-generated gap-fill edges and mark pass/reject/pending.\n"
-            "9. repair_relations: generate constrained repair candidates for rejected AI edges.\n"
-            "10. audit_repairs: final-audit repair candidates; only passed edges may be exported.\n"
-            "11. merge_export: export entities.csv and edges.csv; reject/pending edges must not be exported.\n"
-            "12. neo4j_import: import only the current client_id data into Neo4j without deleting other clients.\n"
-            "13. rag: build the current client's Milvus collection from text_sections.json.\n"
-        )
+
+        # Embed the last part of the failed step's log directly in the prompt
+        # so the agent doesn't need to waste time finding and reading it.
+        log_tail = ""
+        if log_path.exists():
+            log_tail = _tail(log_path, 4000)
+
         prompt = (
-            "Strictly follow the doc2geo pipeline repair workflow.\n\n"
+            "Fix the failing doc2geo pipeline step with the smallest safe change.\n\n"
             f"Client dir: {self.client_dir}\n"
             f"Failed step: {diagnosis.failed_step}\n"
             f"Failure class: {diagnosis.error_class}\n"
             f"Evidence: {diagnosis.evidence}\n"
             f"Pipeline log file: {log_path}\n"
             f"Workflow file: {workflow_path}\n\n"
-            f"{pipeline_context}\n"
-            "Goal: make the current failed pipeline step pass with the smallest safe change.\n"
-            "When fixing a step, preserve the downstream contract described above. Do not silence the current error "
-            "by producing empty or schema-incompatible artifacts that will break later KG, Neo4j, or RAG steps.\n"
-            "Required process: read the pipeline state and failed-step log, inspect only relevant code/data, "
-            "apply the smallest fix, run py_compile for changed Python files, and run a targeted pipeline retry "
-            f"from step {diagnosis.failed_step}.\n"
-            "Hard bans: do not edit secrets, do not delete raw_docs except ~$ temporary files, do not clear Neo4j, "
-            "do not drop Milvus collections, do not reinstall torch/CUDA/Docker, and do not run git reset/checkout.\n"
-            "If the issue is external service/network only, do not modify code; report that retry is appropriate.\n"
+            "Pipeline summary: ingest -> validate -> terms -> facts -> relations -> gaps -> "
+            "fill_gaps -> audit_relations -> repair_relations -> audit_repairs -> merge_export -> "
+            "neo4j_import -> rag. Preserve downstream schemas.\n\n"
         )
+        if log_tail:
+            prompt += (
+                f"--- FAILED STEP LOG (tail) ---\n{log_tail}\n--- END LOG ---\n\n"
+            )
+        prompt += (
+            "Read the log above FIRST. The error is in the traceback. "
+            "Do NOT look at other clients or other steps — focus on THIS step and THIS client.\n"
+            "Do not over-explain. Inspect the relevant code/config, apply the smallest fix, "
+            "run py_compile on modified Python files, and retry only from the failed step.\n"
+            "If it is clearly a transient external service issue (network, timeout, 429, 5xx), "
+            "recommend retry instead of changing code.\n"
+            "Never edit secrets, delete raw_docs except ~$ temp files, clear Neo4j, or drop Milvus collections.\n"
+        )
+        return prompt
+
+    def invoke_claude(self, diagnosis: Diagnosis) -> ActionResult:
+        run_log = self._tool_run_log_path("claude", diagnosis.failed_step)
+        before_files = self._git_status_snapshot()
+        prompt = self._build_repair_prompt(diagnosis)
+        env = os.environ.copy()
+        env["PYTHONIOENCODING"] = "utf-8"
+        env["PYTHONUTF8"] = "1"
+        command = self._resolve_claude_command(env)
+        claude_args = shlex.split(env.get("DOC2GEO_AGENT_CLAUDE_ARGS", "-p"))
+        cmd = [command, *claude_args, prompt]
+        print(f"[agent] invoking Claude: {' '.join(cmd[:-1])} <prompt>")
+        print(f"[agent] Claude log: {run_log}")
+        try:
+            timeout_s = int(env.get("DOC2GEO_AGENT_CLAUDE_TIMEOUT_S", "1800"))
+            result = subprocess.run(
+                cmd,
+                cwd=Path.cwd(),
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                timeout=timeout_s,
+                env=env,
+                capture_output=True,
+            )
+        except FileNotFoundError:
+            return ActionResult("invoke_claude", "failed", "claude CLI not found")
+        except subprocess.TimeoutExpired:
+            return ActionResult("invoke_claude", "failed", "claude timed out while repairing")
+        after_files = self._git_status_snapshot()
+        changed_files = self._diff_git_status(before_files, after_files)
+        self._write_tool_run_log(run_log, cmd, result.returncode, result.stdout, result.stderr, changed_files)
+        if result.stdout:
+            print("[agent] Claude stdout:")
+            print(result.stdout)
+        if result.stderr:
+            print("[agent] Claude stderr:")
+            print(result.stderr)
+        if changed_files:
+            print(f"[agent] Claude changed files: {', '.join(changed_files)}")
+        print(f"[agent] Claude output saved to: {run_log}")
+        if result.returncode == 0 and not changed_files and not (result.stdout or "").strip() and not (result.stderr or "").strip():
+            return ActionResult(
+                "invoke_claude",
+                "failed",
+                "claude exited 0 but produced no output and changed no files",
+                commands_run=[cmd],
+            )
+        message = f"claude exited {result.returncode}"
+        if changed_files:
+            message += f"; changed {len(changed_files)} file(s)"
+        return ActionResult("invoke_claude", "completed" if result.returncode == 0 else "failed", message, files_changed=changed_files, commands_run=[cmd])
+
+    def invoke_pi(self, diagnosis: Diagnosis) -> ActionResult:
+        run_log = self._tool_run_log_path("pi", diagnosis.failed_step)
+        before_files = self._git_status_snapshot()
+        prompt = self._build_repair_prompt(diagnosis)
         env = self._pi_env()
         command = self._resolve_pi_command(env)
-        cmd = [command, *self.config.pi_args, prompt]
+
+        # Inject --thinking off if not already specified by the user.
+        # Thinking models (qwen3.7-max, deepseek-v4-flash) waste time and
+        # tokens on reasoning_content, causing pi's internal HTTP timeout.
+        pi_args = list(self.config.pi_args)
+        if "--thinking" not in pi_args:
+            # Insert before "-p" so the prompt stays as the last argument.
+            if "-p" in pi_args:
+                idx = pi_args.index("-p")
+                pi_args[idx:idx] = ["--thinking", "off"]
+            else:
+                pi_args.extend(["--thinking", "off"])
+
+        cmd = [command, *pi_args, prompt]
+        print(f"[agent] invoking Pi: {' '.join(cmd[:-1])} <prompt>")
+        print(f"[agent] Pi log: {run_log}")
         try:
-            result = subprocess.run(cmd, cwd=Path.cwd(), text=True, timeout=1800, env=env)
+            timeout_s = int(env.get("DOC2GEO_AGENT_PI_TIMEOUT_S", "1800"))
+            result = subprocess.run(
+                cmd,
+                cwd=Path.cwd(),
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                timeout=timeout_s,
+                env=env,
+                capture_output=True,
+            )
         except FileNotFoundError:
             return ActionResult("invoke_pi", "failed", f"Pi Agent command not found: {self.config.pi_command}")
+        except subprocess.TimeoutExpired:
+            return ActionResult("invoke_pi", "failed", "pi timed out while repairing")
+        after_files = self._git_status_snapshot()
+        changed_files = self._diff_git_status(before_files, after_files)
+        self._write_tool_run_log(run_log, cmd, result.returncode, result.stdout, result.stderr, changed_files)
+        if result.stdout:
+            print("[agent] Pi stdout:")
+            print(result.stdout)
+        if result.stderr:
+            print("[agent] Pi stderr:")
+            print(result.stderr)
+        if changed_files:
+            print(f"[agent] Pi changed files: {', '.join(changed_files)}")
+        print(f"[agent] Pi output saved to: {run_log}")
+        if result.returncode == 0 and not changed_files and not (result.stdout or "").strip() and not (result.stderr or "").strip():
+            return ActionResult(
+                "invoke_pi",
+                "failed",
+                "pi exited 0 but produced no output and changed no files",
+                commands_run=[cmd],
+            )
         return ActionResult(
             "invoke_pi",
             "completed" if result.returncode == 0 else "failed",
             f"pi exited {result.returncode}",
+            files_changed=changed_files,
             commands_run=[cmd],
         )
 
     def _pi_env(self) -> dict[str, str]:
+        """Build environment for pi-coding-agent.
+
+        Pi has its own provider config in ~/.pi/agent/models.json.
+        When pi_args already specifies a --provider (e.g. --provider doc2geo),
+        we must NOT inject OPENAI_* env vars — they override pi's own config
+        and cause HTTP timeout with incompatible endpoints (e.g. dashscope).
+
+        Only inject when pi is using the generic "openai" provider AND
+        no pi-specific config exists.
+        """
         env = os.environ.copy()
-        api_key = env.get("DOC2GEO_API_KEY") or env.get("LLM_API_KEY")
-        base_url = env.get("DOC2GEO_API_URL") or env.get("LLM_BASE_URL")
-        model = env.get("DOC2GEO_MODEL") or env.get("DOC2GEO_LLM_MODEL") or env.get("LLM_MODEL")
+        env["PYTHONIOENCODING"] = "utf-8"
+        env["PYTHONUTF8"] = "1"
+
+        # Check if pi has its own provider config (models.json)
+        pi_models_path = Path(env.get("USERPROFILE", "")) / ".pi" / "agent" / "models.json"
+        pi_has_own_config = pi_models_path.exists()
+
+        # Check if pi_args already specifies a provider
+        pi_args_str = " ".join(self.config.pi_args)
+        uses_custom_provider = "--provider" in pi_args_str and "--provider openai" not in pi_args_str
+
+        if pi_has_own_config or uses_custom_provider:
+            # Pi will use its own provider config; don't override with env vars.
+            return env
+
+        # Fall back to injecting OPENAI_* env vars for the generic openai provider.
+        api_key = (
+            env.get("DOC2GEO_AGENT_PI_API_KEY")
+            or env.get("DOC2GEO_API_KEY")
+            or env.get("LLM_API_KEY")
+        )
+        base_url = (
+            env.get("DOC2GEO_AGENT_PI_API_URL")
+            or env.get("DOC2GEO_API_URL")
+            or env.get("LLM_BASE_URL")
+        )
+        model = (
+            env.get("DOC2GEO_AGENT_PI_MODEL")
+            or env.get("DOC2GEO_MODEL")
+            or env.get("DOC2GEO_LLM_MODEL")
+            or env.get("LLM_MODEL")
+        )
 
         if api_key:
             env.setdefault("OPENAI_API_KEY", api_key)
@@ -162,7 +287,44 @@ class RepairAgent:
 
     def _resolve_pi_command(self, env: dict[str, str]) -> str:
         configured = self.config.pi_command
-        if configured.lower() != "pi":
+
+        # Collect all possible Node/npm installation directories so that
+        # "pi", "npx", and "node" can be found by subprocess.run.
+        npm_dir = Path(env.get("APPDATA", "")) / "npm"
+        traeforge_node_dir = Path(env.get("LOCALAPPDATA", "")) / "TRAE SOLO CN" / "ModularData" / "ai-agent" / "vm" / "tools" / "node"
+        node_dirs = [
+            str(npm_dir),
+            r"C:\Program Files\nodejs",
+            str(traeforge_node_dir),
+        ]
+        existing_path = env.get("PATH") or env.get("Path") or ""
+        env["PATH"] = os.pathsep.join([*node_dirs, existing_path])
+
+        def _find_in_dirs(name: str, dirs: list[str]) -> str | None:
+            for d in dirs:
+                for ext in (".cmd", ".ps1", ""):
+                    candidate = Path(d) / f"{name}{ext}"
+                    if candidate.exists():
+                        return str(candidate)
+            return None
+
+        if configured.lower() == "pi":
+            found = _find_in_dirs("pi", node_dirs)
+            if found:
+                return found
+            return configured
+
+        # For "npx", "node", or other commands, try to resolve via known
+        # Node directories; fall back to the name as-is.
+        found = _find_in_dirs(configured, node_dirs)
+        if found:
+            return found
+
+        return configured
+
+    def _resolve_claude_command(self, env: dict[str, str]) -> str:
+        configured = env.get("DOC2GEO_AGENT_CLAUDE_COMMAND", "claude")
+        if configured.lower() != "claude":
             return configured
 
         npm_dir = Path(env.get("APPDATA", "")) / "npm"
@@ -170,10 +332,61 @@ class RepairAgent:
         existing_path = env.get("PATH") or env.get("Path") or ""
         env["PATH"] = os.pathsep.join([*path_parts, existing_path])
 
-        for candidate in (npm_dir / "pi.cmd", npm_dir / "pi.ps1", npm_dir / "pi"):
+        for candidate in (npm_dir / "claude.cmd", npm_dir / "claude.ps1", npm_dir / "claude"):
             if candidate.exists():
                 return str(candidate)
         return configured
+
+    def _tool_run_log_path(self, tool: str, step: str) -> Path:
+        log_dir = self.knowledge / ".pipeline_logs"
+        log_dir.mkdir(parents=True, exist_ok=True)
+        stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        return log_dir / f"{step}.{tool}.{stamp}.log"
+
+    def _write_tool_run_log(
+        self,
+        path: Path,
+        cmd: list[str],
+        returncode: int,
+        stdout: str | None,
+        stderr: str | None,
+        changed_files: list[str] | None = None,
+    ) -> None:
+        lines = [
+            f"command: {' '.join(cmd)}",
+            f"returncode: {returncode}",
+            f"changed_files: {', '.join(changed_files or []) or '(none)'}",
+            "",
+            "[stdout]",
+            stdout or "",
+            "",
+            "[stderr]",
+            stderr or "",
+        ]
+        path.write_text("\n".join(lines), encoding="utf-8")
+
+    def _git_status_snapshot(self) -> list[str]:
+        try:
+            result = subprocess.run(
+                ["git", "status", "--porcelain"],
+                cwd=Path.cwd(),
+                text=True,
+                capture_output=True,
+                check=False,
+            )
+        except FileNotFoundError:
+            return []
+        if result.returncode != 0 or not result.stdout:
+            return []
+        items: list[str] = []
+        for line in result.stdout.splitlines():
+            if len(line) >= 4:
+                items.append(line[3:].strip())
+        return items
+
+    @staticmethod
+    def _diff_git_status(before: list[str], after: list[str]) -> list[str]:
+        return sorted(set(after) - set(before))
 
 
 def retry_command(config: AgentConfig, from_step: str) -> list[str]:

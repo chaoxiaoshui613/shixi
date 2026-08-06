@@ -15,6 +15,7 @@ from ingest.fact_extraction.service import (
     derive_term_glossary,
     load_graph,
     save_graph,
+    _try_recover_json,
 )
 
 
@@ -112,7 +113,14 @@ def parse_concept_relations(
     try:
         data = json.loads(raw)
     except json.JSONDecodeError:
-        return []
+        recovered = _try_recover_json(raw)
+        if recovered is not None:
+            data = recovered
+        else:
+            raise json.JSONDecodeError(
+                f"Failed to parse relation JSON (first 200 chars: {raw[:200]})",
+                raw, 0,
+            )
 
     if isinstance(data, dict):
         items = data.get("relations", data.get("facts", []))
@@ -122,21 +130,26 @@ def parse_concept_relations(
         return []
 
     edges: list[GraphEdge] = []
+    skipped = 0
     for item in items:
         if not isinstance(item, dict):
+            skipped += 1
             continue
         sub = (item.get("subject") or "").strip()
         rel = (item.get("relation") or item.get("predicate") or "").strip()
         obj = (item.get("object") or "").strip()
         if not sub or not rel or not obj:
+            skipped += 1
             continue
 
         sub_id = resolve_entity(sub, entities or [])
         obj_id = resolve_entity(obj, entities or [])
 
         if not sub_id or not obj_id:
+            skipped += 1
             continue
         if sub_id == obj_id:
+            skipped += 1
             continue
 
         edge_id = f"{sub_id}:{rel}:{obj_id}"
@@ -150,5 +163,8 @@ def parse_concept_relations(
             context=item.get("context", ""),
             category=item.get("category", "relation"),
         ))
+
+    if skipped:
+        print(f"  [WARN] {skipped} relation item(s) skipped (missing fields, unresolved entity, or self-loop)")
 
     return edges

@@ -1,4 +1,4 @@
-"""
+﻿"""
 Audit AI-generated relations in knowledge_graph_enhanced.json.
 
 Purpose:
@@ -43,6 +43,7 @@ import urllib.request
 import urllib.error
 from pathlib import Path
 from typing import Any
+from ingest.llm.client import get_reasoning_effort, reasoning_request_options
 
 
 DEFAULT_BASE_URL = "http://192.168.77.99:3000"
@@ -59,6 +60,7 @@ class RelationAuditor:
         self.base_url = base_url.rstrip("/")
         self.total_prompt_tokens = 0
         self.total_completion_tokens = 0
+        self.reasoning_effort = get_reasoning_effort("AUDIT_RELATIONS")
 
     def _call_llm(self, system_prompt: str, user_prompt: str) -> str:
         endpoint = "/chat/completions" if self.base_url.endswith("/v1") else "/v1/chat/completions"
@@ -67,7 +69,7 @@ class RelationAuditor:
             "Content-Type": "application/json",
             "Authorization": f"Bearer {self.api_key}",
         }
-        body = json.dumps({
+        body_data = {
             "model": self.model,
             "messages": [
                 {"role": "system", "content": system_prompt},
@@ -75,17 +77,32 @@ class RelationAuditor:
             ],
             "temperature": 0.2,
             "max_tokens": 8192,
-        }).encode("utf-8")
+        }
+        body_data.update(reasoning_request_options(self.reasoning_effort))
+        body = json.dumps(body_data).encode("utf-8")
 
         for attempt in range(MAX_RETRIES):
             try:
+                # Use larger token budget on retry to handle truncation
+                retry_body = dict(body_data)
+                if attempt > 0:
+                    retry_body["max_tokens"] = 16384
+                body = json.dumps(retry_body).encode("utf-8")
                 req = urllib.request.Request(url, data=body, headers=headers, method="POST")
                 with urllib.request.urlopen(req, timeout=120) as resp:
                     result = json.loads(resp.read())
                     content = result["choices"][0]["message"]["content"]
+                    finish_reason = result["choices"][0].get("finish_reason", "")
                     usage = result.get("usage", {})
                     self.total_prompt_tokens += usage.get("prompt_tokens", 0)
                     self.total_completion_tokens += usage.get("completion_tokens", 0)
+                    if not content:
+                        print(f"      ⚠️ LLM 返回空 content (finish_reason={finish_reason}, completion_tokens={usage.get('completion_tokens', 0)})")
+                    elif finish_reason == "length":
+                        print(f"      ⚠️ 响应被截断 (finish_reason=length), 重试中...")
+                        if attempt < MAX_RETRIES - 1:
+                            time.sleep(RETRY_DELAY * (attempt + 1))
+                            continue
                     return content or ""
             except urllib.error.HTTPError as e:
                 err_body = e.read().decode(errors="replace")
@@ -224,7 +241,8 @@ class RelationAuditor:
         else:
             ai_edges = [
                 e for e in kg.get("edges", [])
-                if e.get("confidence") == "ai_generated" and not e.get("audit_verdict")
+                if e.get("confidence") == "ai_generated"
+                and (not e.get("audit_verdict") or e.get("audit_verdict") == "unknown")
             ]
         total = len(ai_edges)
         print(f"🔍 发现 AI 生成边: {total} 条")
@@ -249,12 +267,13 @@ class RelationAuditor:
 
         passed = 0
         rejected = 0
+        unknown = 0
 
         for batch_start in range(0, len(ai_edges), BATCH_SIZE):
             batch = ai_edges[batch_start:batch_start + BATCH_SIZE]
             batch_num = batch_start // BATCH_SIZE + 1
             total_batches = (len(ai_edges) + BATCH_SIZE - 1) // BATCH_SIZE
-            print(f"\n📦 批次 {batch_num}/{total_batches} ({len(batch)} 条关系)")
+            print(f"\nBatch {batch_num}/{total_batches} ({len(batch)} relations)")
 
             audit_results = self.audit_batch(
                 batch,
@@ -264,33 +283,35 @@ class RelationAuditor:
             )
 
             for i, edge in enumerate(batch):
-                # Find matching audit result
-                verdict = "reject"
+                verdict = "unknown"
                 reason = "审核未返回有效结果"
                 for ar in audit_results:
                     if isinstance(ar, dict) and ar.get("index") == i:
-                        verdict = ar.get("verdict", "reject").lower()
-                        reason = ar.get("reason", "")
+                        verdict = str(ar.get("verdict", "unknown")).lower()
+                        reason = ar.get("reason", "") or reason
                         break
 
-                # Tag the edge directly in the enhanced kg
                 edge["audit_verdict"] = verdict
                 edge["audit_reason"] = reason
                 edge["audit_model"] = self.model
 
                 if verdict == "pass":
                     passed += 1
-                    print(f"   ✅ [{i+1}] {edge['source']} --[{edge['relation']}]--> {edge['target']}: pass")
-                else:
+                    print(f"   PASS [{i+1}] {edge['source']} --[{edge['relation']}]--> {edge['target']}")
+                elif verdict == "reject":
                     rejected += 1
-                    print(f"   ❌ [{i+1}] {edge['source']} --[{edge['relation']}]--> {edge['target']}: reject ({reason[:60]}...)")
+                    print(f"   REJECT [{i+1}] {edge['source']} --[{edge['relation']}]--> {edge['target']}: {reason[:60]}...")
+                else:
+                    unknown += 1
+                    print(f"   UNKNOWN [{i+1}] {edge['source']} --[{edge['relation']}]--> {edge['target']}: {reason[:60]}...")
 
         # Write back to enhanced.json (with audit tags on edges)
         kg["meta"]["audited_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
         kg["meta"]["audit_model"] = self.model
         kg["meta"]["audit_edges_passed"] = passed
         kg["meta"]["audit_edges_rejected"] = rejected
-        kg["meta"]["audit_edges_total"] = passed + rejected
+        kg["meta"]["audit_edges_unknown"] = unknown
+        kg["meta"]["audit_edges_total"] = passed + rejected + unknown
         kg["meta"]["audit_pass_rate"] = f"{(passed / (passed + rejected) * 100):.1f}%" if (passed + rejected) > 0 else "N/A"
 
         with open(enhanced_path, "w", encoding="utf-8") as f:
@@ -322,3 +343,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+
+

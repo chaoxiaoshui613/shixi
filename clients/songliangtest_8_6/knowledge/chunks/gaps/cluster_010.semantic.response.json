@@ -1,0 +1,173 @@
+{
+  "cluster": "cluster_010",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_010________0",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "数据加密存储采用哪些加密算法（如AES-256、RSA）和密钥管理方案，是否满足等保、GDPR或PIPL等合规要求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据加密存储' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010___________1",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "反欺诈风控体系基于哪些规则或模型识别风险行为，是否支持用户自定义风控阈值和实时拦截？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内置反欺诈风控体系' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010__________2",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "系统稳定运行保障的SLA可用性承诺是多少，采用怎样的容灾和多活架构来防止服务中断？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '系统稳定运行保障' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_________3",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "全天候专属顾问的响应时效SLA是多少，覆盖哪些服务渠道（电话、邮件、IM），是否提供7x24小时人工支持？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全天候专属顾问' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010__________4",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "平台提供哪些排障能力（如调用链追踪、日志检索、消息详情查询），平均故障定位耗时是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '快速排查业务问题' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________5",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "全球专线保障覆盖哪些运营商和地区，专线的平均时延、丢包率和SLA保障值是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球专线保障' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_________6",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "风控预警防盗刷的告警通知方式有哪些（回调、短信、邮件），告警频率和敏感度是否可以由客户配置？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风控预警防盗刷' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010___________7",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "用户数据真实性核验采用哪些技术手段（如运营商三要素、活体检测），数据存证是否提供区块链或日志审计接口？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户数据真实可追溯' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010___sdk_____8",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "SDK支持哪些开发语言和平台（Java、PHP、iOS、Android、H5），是否提供示例代码、在线调试工具和版本兼容说明？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '完整sdk开发文档' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010__________9",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "免费产品试用通道的试用额度是多少（短信条数、通话分钟数），试用时长和功能限制是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '免费产品试用通道' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_api_____10",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "API接入采用RESTful还是其他协议，支持哪些认证方式（AK/SK、OAuth2.0），接口限流策略和重试机制如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'api接入方式' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______11",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "加密存储是否区分静态数据和传输数据加密，传输层使用TLS哪个版本，数据存储是否支持客户自带密钥（BYOK）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加密存储' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010__________12",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "自动生成统计报表支持哪些统计维度（发送量、送达率、失败原因、费用明细），可导出哪些格式并支持定时推送？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自动生成统计报表' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______13",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "断网期间消息是否持久化到本地队列，重连后采用什么重发策略和幂等机制来避免消息重复？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '断网重连' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_______14",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "短信验证码的国内三网及国际通道到达率分别是多少，验证码发送延迟和自动重试策略是否有SLA承诺？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信验证码' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______15",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "通知短信模板审核时效是多久，是否支持定时发送、变量渲染和状态回调，对行业通知类短信有无特殊限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '通知短信' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______16",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "营销短信通道如何满足用户订阅和退订合规要求（如回复TD退订、关键字拦截），是否提供黑名单管理功能？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '营销短信' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______17",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "双向短信使用P2P还是A2P通道，用户回复的消息如何通过回调推送给客户系统，是否支持国际双向短信？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双向短信' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_______18",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "云呼叫中心支持哪些接入方式（SIP软电话、网页话机、API），最大并发呼叫数、录音存储时长和外呼号码显隐功能如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云呼叫中心' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________________19",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "这三大场景在CPaaS平台上是否共享同一个控制台和计费账户，还是需要分别开通不同的服务模块？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能认证、营销推广和信息通知' in cluster 'cluster_010'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1375,
+    "output_tokens": 2104,
+    "total_tokens": 3479,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 20172
+  }
+}

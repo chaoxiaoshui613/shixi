@@ -28,6 +28,7 @@ import time
 from pathlib import Path
 
 from ingest.llm import LLMClient
+from ingest.llm.client import get_reasoning_effort
 from ingest.section_text import (
     section_body_blocks,
     section_heading_line,
@@ -333,7 +334,13 @@ def _call_fact_llm(llm: LLMClient, prompt: str, source_file: str) -> tuple[list[
         if delay_s:
             print(f"({label}, wait {delay_s}s) ", end="", flush=True)
             time.sleep(delay_s)
-        resp = llm.chat(system=SYSTEM_PROMPT, user=user_prompt, max_tokens=8192)
+        retry_max = 16384 if label == "strict JSON retry" else 8192
+        resp = llm.chat(
+            system=SYSTEM_PROMPT,
+            user=user_prompt,
+            max_tokens=retry_max,
+            reasoning_effort=get_reasoning_effort("FACT", "none"),
+        )
         last_resp = resp
         if not resp.content.strip():
             details = [f"{label} returned empty content"]
@@ -353,8 +360,15 @@ def _call_fact_llm(llm: LLMClient, prompt: str, source_file: str) -> tuple[list[
                 "latency_ms": resp.latency_ms,
                 "finish_reason": resp.finish_reason,
             }
+            # If response was truncated but yielded partial results, warn.
+            if resp.finish_reason == "length":
+                print(f"(truncated, {len(edges)} facts recovered) ", end="", flush=True)
             return edges, usage
         except Exception as error:
+            # If JSON parsing failed due to truncation, retry with larger budget.
+            if resp.finish_reason == "length" and label == "initial":
+                print("(truncated JSON, retry 16K) ", end="", flush=True)
+                continue
             last_error = error
 
     if last_resp is not None:

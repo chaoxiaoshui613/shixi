@@ -23,7 +23,7 @@ import time
 from pathlib import Path
 from dataclasses import dataclass, field
 
-from ingest.llm.client import LLMClient
+from ingest.llm.client import LLMClient, get_reasoning_effort
 from ingest.section_text import section_to_text as render_section_to_text
 from ingest.term_extraction.service import build_and_save_glossary, parse_llm_terms, dedup_and_merge
 
@@ -195,14 +195,18 @@ def execute_prompt(prompt: str, claude_cmd: str = "claude", model: str | None = 
     return result.stdout.strip()
 
 
-def execute_api_prompt(prompt: str, model: str | None = None, max_tokens: int = 8192) -> str:
-    """Execute a prompt with the project's OpenAI-compatible LLM client."""
+def execute_api_prompt(prompt: str, model: str | None = None, max_tokens: int = 8192) -> tuple[str, str]:
+    """Execute a prompt with the project's OpenAI-compatible LLM client.
+
+    Returns (content, finish_reason) so callers can detect truncated responses.
+    """
     response = LLMClient(model=model).chat(
         system=SYSTEM_PROMPT,
         user=prompt,
         max_tokens=max_tokens,
+        reasoning_effort=get_reasoning_effort("TERM", "none"),
     )
-    return response.content.strip()
+    return response.content.strip(), response.finish_reason
 
 
 def compact_retry_prompt(prompt: str, reason: str) -> str:
@@ -271,31 +275,41 @@ def _execute_term_job(
         return json.loads(cached.read_text(encoding="utf-8"))
 
     try:
-        response = (
+        response, finish_reason = (
             execute_api_prompt(job.prompt_text, model=model)
             if provider == "api"
-            else execute_prompt(job.prompt_text, claude_cmd=claude_cmd, model=model)
+            else (execute_prompt(job.prompt_text, claude_cmd=claude_cmd, model=model), "")
         )
         if provider == "api" and not response.strip():
-            response = execute_api_prompt(
+            response, finish_reason = execute_api_prompt(
                 compact_retry_prompt(job.prompt_text, "empty completion"),
                 model=model,
                 max_tokens=4096,
+            )
+        if provider == "api" and finish_reason == "length" and not response.strip():
+            response, finish_reason = execute_api_prompt(
+                compact_retry_prompt(job.prompt_text, f"truncated (finish_reason={finish_reason})"),
+                model=model,
+                max_tokens=16384,
             )
         try:
             wrapper = _parse_terms_response(response)
         except json.JSONDecodeError as parse_error:
             if provider != "api":
                 raise
-            response = execute_api_prompt(
+            retry_max = 16384 if finish_reason == "length" else 4096
+            response, finish_reason = execute_api_prompt(
                 compact_retry_prompt(job.prompt_text, str(parse_error)),
                 model=model,
-                max_tokens=4096,
+                max_tokens=retry_max,
             )
             wrapper = _parse_terms_response(response)
 
         base_source = job.base_source or _base_source_name(job.source_file)
-        for term in wrapper.get("terms", []):
+        terms = wrapper.get("terms", [])
+        if not terms:
+            print(f"[WARN] {job.source_file}: extracted 0 terms (finish_reason={finish_reason})")
+        for term in terms:
             term["source"] = base_source
         cached.write_text(json.dumps(wrapper, ensure_ascii=False), encoding="utf-8")
         return wrapper

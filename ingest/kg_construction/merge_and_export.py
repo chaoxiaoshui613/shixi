@@ -1,4 +1,4 @@
-"""
+﻿"""
 Merge enhanced knowledge graph and export to Neo4j-importable CSV.
 
 Pipeline:
@@ -94,7 +94,7 @@ def merge_and_export(client_dir: str, kg_file: str = "", filter_reject: bool = T
             verdict = e.get("audit_verdict")
             # Rejected source edges and pending repair candidates are unsafe for
             # downstream Neo4j/RAG use until a second audit has passed them.
-            if filter_reject and verdict in {"reject", "pending"}:
+            if filter_reject and verdict in {"reject", "pending", "unknown"}:
                 filtered += 1
                 continue
             writer.writerow([
@@ -134,3 +134,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

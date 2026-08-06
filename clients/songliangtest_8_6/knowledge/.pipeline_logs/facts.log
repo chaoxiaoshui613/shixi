@@ -1,0 +1,215 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.fact_extraction.orchestrator --client-dir E:\work\doc2geo\clients\songliangtest_8_6 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Fact Extraction — songliangtest_8_6
+============================================================
+
+[0] Importing from term_glossary.json...
+  → 79 entities, 200 edges
+
+[1/4] Building prompts...
+  2 prompt(s)
+     4,385 chars |  65 terms | 颂量 ITNIO TECH 一站式 CPaaS 平台.md
+     3,967 chars |  50 terms | 颂量ITNIO TECH-2026.05.15.pptx
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/2] 颂量 ITNIO TECH 一站式 CPaaS 平台.md ... 127 facts (13296 tok, 37625ms)
+  [2/2] 颂量ITNIO TECH-2026.05.15.pptx ... 112 facts (12395 tok, 37359ms)
+
+  Raw edges: 239
+
+[3/4] Deduplicating...
+  239 → 225
+
+[4/4] Merging into graph...
+  + auto-create entity: 一站式全渠道通信能力
+  + auto-create entity: 出海企业通信服务
+  + auto-create entity: 智能优化全球路由
+  + auto-create entity: 海外用户注册验证
+  + auto-create entity: 定时批量触发推送
+  + auto-create entity: 物流支付通知场景
+  + auto-create entity: 多国家专属通信通道
+  + auto-create entity: 新品推广与促销
+  + auto-create entity: 双向消息传输加密
+  + auto-create entity: 客户互动反馈场景
+  + auto-create entity: 网页端软电话外呼
+  + auto-create entity: 跨境客服与营销
+  + auto-create entity: 批量外呼与短信补发
+  + auto-create entity: 通知营销催收场景
+  + auto-create entity: 智能机器人外呼交互
+  + auto-create entity: 智能客服与精准营销
+  + auto-create entity: 语音播报验证码补充
+  + auto-create entity: 高安全身份核验
+  + auto-create entity: 保障高到达率
+  + auto-create entity: 保障服务连续性
+  + auto-create entity: 内建反欺诈机制
+  + auto-create entity: 风险预警机制
+  + auto-create entity: 数据安全存储
+  + auto-create entity: 标准中继能力
+  + auto-create entity: 开发者集成接口
+  + auto-create entity: 易用开发工具包
+  + auto-create entity: 接口认证方式
+  + auto-create entity: 99.99%系统可用性
+  + auto-create entity: aws云平台
+  + auto-create entity: meta_whatsapp_select_bmp
+  + auto-create entity: 菲律宾vasp证书
+  + auto-create entity: 印尼pse证书
+  + auto-create entity: 云安全联盟大中华区
+  + auto-create entity: 覆盖200+国家地区
+  + auto-create entity: 100+家运营商直连
+  + auto-create entity: 近1000家运营商资源
+  + auto-create entity: 7/24/365客户服务
+  + auto-create entity: 99%综合送达率
+  + auto-create entity: 金融科技行业
+  + auto-create entity: 跨境电商行业
+  + auto-create entity: 社交泛娱乐行业
+  + auto-create entity: 国际物流行业
+  + auto-create entity: 技威时代东南亚验证
+  + auto-create entity: bigseller用户验证
+  + auto-create entity: palmpay支付验证
+  + auto-create entity: palmpay催收通知
+  + auto-create entity: 品牌专属sender-id
+  + auto-create entity: 免费产品试用
+  + auto-create entity: 请求频率控制
+  + auto-create entity: 可视化统计报表
+  + auto-create entity: 断网自动重连
+  + auto-create entity: 多区域多节点部署
+  + auto-create entity: 一对一专属售后
+  + auto-create entity: 定制报价服务
+  + auto-create entity: 多语言api代码示例
+  + auto-create entity: 行业白皮书发布
+  + auto-create entity: 通信行业术语科普
+  + auto-create entity: 出海行业解决方案
+  + auto-create entity: 产品实操指南
+  + auto-create entity: 展会企业动态
+  + auto-create entity: 权威媒体报道
+  + auto-create entity: 行业荣誉奖项
+  + auto-create entity: 全球分支机构覆盖
+  + auto-create entity: 近20年行业经验
+  + auto-create entity: 600+人团队规模
+  + auto-create entity: 覆盖五大热门出海赛道
+  + auto-create entity: 覆盖欧美成熟市场
+  + auto-create entity: 重点国家直连资源
+  + auto-create entity: 印度市场高回填率
+  + auto-create entity: 全球5000+企业客户
+  + auto-create entity: 全国咨询热线
+  + auto-create entity: 技术服务邮箱
+  + auto-create entity: 商务合作邮箱
+  + auto-create entity: 媒体联络邮箱
+  + auto-create entity: 企业使命服务出海
+  + auto-create entity: 低成本高稳定触达
+  + auto-create entity: 助力企业连接全球用户
+  + auto-create entity: 全球200+国家覆盖
+  + auto-create entity: 东南亚直连资源
+  + auto-create entity: 中东直连资源
+  + auto-create entity: 拉美直连资源
+  + auto-create entity: 非洲直连资源
+  + auto-create entity: 南亚直连资源
+  + auto-create entity: 全球分支机构布局
+  + auto-create entity: 北美分支机构
+  + auto-create entity: 非洲分支机构
+  + auto-create entity: 拉美分支机构
+  + auto-create entity: 总部位于深圳
+  + auto-create entity: 品牌定位全球出海
+  + auto-create entity: 国际短信语音引领者
+  + auto-create entity: 全渠道通信整合
+  + auto-create entity: 智能身份认证
+  + auto-create entity: 营销推广服务
+  + auto-create entity: 全场景信息通知
+  + auto-create entity: 标准化云通讯方案
+  + auto-create entity: 跨境通信链路打通
+  + auto-create entity: 全覆盖用户触达
+  + auto-create entity: 高效连接全球终端用户
+  + auto-create entity: 行业洞察能力
+  + auto-create entity: 快速匹配资源能力
+  + auto-create entity: 数据加密存储
+  + auto-create entity: 内置反欺诈风控体系
+  + auto-create entity: 系统稳定运行保障
+  + auto-create entity: 全天候专属顾问
+  + auto-create entity: 快速排查业务问题
+  + auto-create entity: 一对一售后专属服务
+  + auto-create entity: 全球专线保障
+  + auto-create entity: 风控预警防盗刷
+  + auto-create entity: 用户数据真实可追溯
+  + auto-create entity: 完整sdk开发文档
+  + auto-create entity: 免费产品试用通道
+  + auto-create entity: 智能认证、营销推广和信息通知
+  + auto-create entity: api接入方式
+  + auto-create entity: 加密存储
+  + auto-create entity: 自动生成统计报表
+  + auto-create entity: 断网重连
+  + auto-create entity: 优化路由设置，身份验证更高效
+  + auto-create entity: 用户注册/身份确认/找回密码/随机密码/交易确认
+  + auto-create entity: 在恰当时间发送短信通知提醒
+  + auto-create entity: 服务通知/物流通知/支付通知/活动确认/系统通知/会员关怀
+  + auto-create entity: 多种通道精准触达目标客户群体
+  + auto-create entity: 推广获客/新品上市/活动促销/二次营销
+  + auto-create entity: 双向消息传递，安全私密建立客户联系
+  + auto-create entity: 预约确认/客户反馈/信息收集
+  + auto-create entity: 网页端话机，人工拨打电话或系统自动外呼
+  + auto-create entity: 客户服务/营销推广/客服调研
+  + auto-create entity: 批量外呼，支持群呼后发送短信和转接人工
+  + auto-create entity: 营销拉新/活动推广/消息通知
+  + auto-create entity: 指定固定号码作为外显和接听号码，支持主/被叫
+  + auto-create entity: 营销推广/售后_技术咨询与客诉
+  + auto-create entity: 机器人代替人工打电话，形成意向数据
+  + auto-create entity: 智能客服/精准营销/客户回访
+  + auto-create entity: 通过语音电话形式播报验证码
+  + auto-create entity: 身份验证、注册/密码找回
+  + auto-create entity: 短信、语音智能切换验证方式
+  + auto-create entity: 注册/登录/信息认证/身份验证/支付确认
+  + auto-create entity: 颂量itnio_tech
+  + auto-create entity: 一站式多渠道智能验证、营销及通知解决方案
+  + auto-create entity: 国际短信、国际语音、did全球虚拟号码、云呼叫中心
+  + auto-create entity: 服务200+国家和地区
+  + auto-create entity: 服务5000+企业
+  + auto-create entity: 600+团队，产研占比40%
+  + auto-create entity: 10+全球分支机构
+  + auto-create entity: 7*24*365专业客户服务
+  + auto-create entity: 20年云通讯行业沉淀
+  + auto-create entity: 集合近1000家运营商资源
+  + auto-create entity: 印度尼西亚pse证书
+  + auto-create entity: iso27001信息安全管理体系认证
+  + auto-create entity: iso9001质量管理体系认证
+  + auto-create entity: 中国通信企业协会会员单位
+  + auto-create entity: 云安全联盟大中华区会员单位
+  + auto-create entity: 深圳市跨境电子商务协会理事单位
+  + auto-create entity: 深圳、香港、新加坡、雅加达、北宁、马尼拉、达卡、曼谷、印度、洛杉矶、圣保罗、内罗毕、拉格斯
+  + auto-create entity: 跨境电商、金融科技、社交娱乐、国际物流
+  + auto-create entity: 技威时代产品
+  + auto-create entity: 提升品牌影响力
+  + auto-create entity: 东南亚各国回填率提升至80%以上
+  + auto-create entity: 新品触达范围更广
+  + auto-create entity: 用户数据真实性提高60%
+  + auto-create entity: 二次沟通成功率提高至80%
+  + auto-create entity: 验证信息回填率提高至80%
+  + auto-create entity: 催收/营销效率提升，节省人工外呼成本
+  + auto-create entity: 满足偏远地区通信需求
+  + auto-create entity: 更高送达率和稳定性
+  + auto-create entity: 中国通信企业协会
+  + auto-create entity: 深圳市跨境电子商务协会
+  + auto-create entity: 智能验证解决方案
+  + auto-create entity: 全球短信语音服务
+  + auto-create entity: 出海游戏、出海教育、手机终端制造
+  + auto-create entity: 银行金融
+  + auto-create entity: 国际物流
+  + auto-create entity: 出海游戏
+  + auto-create entity: 终端制造
+  + auto-create entity: 东南亚地区
+  + auto-create entity: 非洲全区域
+  + auto-create entity: 东南亚、中东、南美洲、非洲
+  + auto-create entity: 印尼、越南、菲律宾、泰国、沙特、阿联酋、土耳其、墨西哥、巴西、秘鲁、哥伦比亚、尼日利亚、肯尼亚、加纳、埃及、印度、孟加拉、巴基斯坦
+  + auto-create entity: 智能摄像头、可视门铃、智能泛光灯
+  + auto-create entity: bigseller_erp
+  + auto-create entity: palmpay电子支付平台
+
+  Graph: 259 entities, 425 edges (+225 new)
+
+── Token / Cost ──
+  Input:     9,307
+  Output:   16,384
+  Total:    25,691
+  Cost:   ¥0.07  (DeepSeek Flash ¥1/¥4 per M)
+  Time:   75s
+
+Done. → knowledge_graph.json
