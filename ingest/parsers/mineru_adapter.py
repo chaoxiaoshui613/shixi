@@ -53,6 +53,17 @@ def mineru_required() -> bool:
     return mineru_mode() == "required"
 
 
+_IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg"}
+
+
+def parse(filepath: str) -> ParsedDoc:
+    """Entry point used by parsers.parse_one fallback for image files."""
+    parsed = parse_with_mineru(filepath)
+    if parsed is None:
+        raise RuntimeError(f"MinerU produced no usable content for {filepath}")
+    return parsed
+
+
 def parse_with_mineru(filepath: str) -> Optional[ParsedDoc]:
     path = Path(filepath).resolve()
     output_dir = _output_dir_for(path)
@@ -223,7 +234,11 @@ def _ensure_mineru_output(path: Path, output_dir: Path) -> Optional[Path]:
     # MinerU's VLM or hybrid image-analysis backends for this text-first flow.
     backend = os.environ.get("DOC2GEO_MINERU_BACKEND", "pipeline").strip()
     cmd.extend(["-b", backend])
-    parse_method = os.environ.get("DOC2GEO_MINERU_METHOD", "txt").strip()
+    # Image files must use OCR mode; text mode cannot extract text from images.
+    if path.suffix.lower() in _IMAGE_EXTENSIONS:
+        parse_method = os.environ.get("DOC2GEO_MINERU_METHOD", "ocr").strip()
+    else:
+        parse_method = os.environ.get("DOC2GEO_MINERU_METHOD", "txt").strip()
     table_enabled = os.environ.get("DOC2GEO_MINERU_TABLE", "true").strip().lower()
     formula_enabled = os.environ.get("DOC2GEO_MINERU_FORMULA", "false").strip().lower()
     cmd.extend([
@@ -341,6 +356,8 @@ def _ensure_mineru_api_output(path: Path, output_dir: Path, api_url: str) -> Opt
         endpoint = f"{endpoint}/file_parse"
 
     parse_method = os.environ.get("DOC2GEO_MINERU_METHOD", "txt").strip()
+    if path.suffix.lower() in _IMAGE_EXTENSIONS:
+        parse_method = os.environ.get("DOC2GEO_MINERU_METHOD", "ocr").strip()
     table_enabled = os.environ.get("DOC2GEO_MINERU_TABLE", "true").strip().lower()
     formula_enabled = os.environ.get("DOC2GEO_MINERU_FORMULA", "false").strip().lower()
     timeout_s = int(os.environ.get("DOC2GEO_MINERU_TIMEOUT", "1800"))

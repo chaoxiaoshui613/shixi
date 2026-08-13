@@ -71,6 +71,8 @@ VALID_RELATIONS = [
     "deployed_in", "competes_with", "has_variant", "has_definition",
 ]
 
+MAX_RELATIONS_PER_GAP = 5
+
 PRIORITY_ORDER = {
     "missing_definition": 0,
     "orphan_entity": 1,
@@ -130,7 +132,7 @@ class KnowledgeGapFiller:
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_prompt},
                     ],
-                    "temperature": 0.3,
+                    "temperature": 0.0,
                     "max_tokens": 8192,
                 }
                 reasoning_options = reasoning_request_options(self.reasoning_effort)
@@ -241,7 +243,11 @@ class KnowledgeGapFiller:
 
         lines = []
         for e in context_entities:
-            lines.append(f"- {e.get('name', '')} ({e.get('type', '')})")
+            evidence = [str(obs).strip() for obs in (e.get("observations", []) or []) if str(obs).strip()]
+            line = f"- {e.get('name', '')} ({e.get('type', '')})"
+            if evidence:
+                line += f" | evidence: {self._shorten('；'.join(evidence[:2]), 160)}"
+            lines.append(line)
         return "\n".join(lines)
 
     def _get_existing_relations(self, kg: dict, entity_id: str) -> list[dict]:
@@ -253,18 +259,54 @@ class KnowledgeGapFiller:
                     "direction": "out",
                     "relation": edge.get("relation", ""),
                     "target": edge.get("target", ""),
+                    "context": edge.get("context", ""),
                 })
             elif edge.get("target") == entity_id and edge.get("source") != "__text__":
                 relations.append({
                     "direction": "in",
                     "relation": edge.get("relation", ""),
                     "source": edge.get("source", ""),
+                    "context": edge.get("context", ""),
                 })
         return relations
 
     def _get_existing_observations(self, entity: dict) -> list[str]:
         """Get existing observations for an entity."""
         return entity.get("observations", []) or []
+
+    def _shorten(self, text: str, limit: int = 180) -> str:
+        value = " ".join(str(text or "").split())
+        if len(value) <= limit:
+            return value
+        return value[: max(0, limit - 1)] + "…"
+
+    def _entity_evidence_block(self, entity: dict | None, obs_limit: int = 3) -> str:
+        if not entity:
+            return "(entity not found)"
+        lines = [f"id={entity.get('id', '')}; name={entity.get('name', '')}; type={entity.get('type', '')}"]
+        observations = [str(obs).strip() for obs in (entity.get("observations", []) or []) if str(obs).strip()]
+        if observations:
+            lines.append("observations:")
+            for obs in observations[:obs_limit]:
+                lines.append(f"  - {self._shorten(obs)}")
+        return "\n".join(lines)
+
+    def _relation_evidence_block(self, kg: dict, entity_id: str, max_relations: int = 6) -> str:
+        lines = []
+        for edge in kg.get("edges", []):
+            if edge.get("source") == entity_id and edge.get("target") != "__text__":
+                other = self._find_entity(kg, edge.get("target", "")) or {}
+                other_name = other.get("name", "") or other.get("id", "")
+                lines.append(
+                    f"  - out {edge.get('relation', '')} -> {other_name}; context={self._shorten(edge.get('context', ''), 140)}"
+                )
+            elif edge.get("target") == entity_id and edge.get("source") != "__text__":
+                other = self._find_entity(kg, edge.get("source", "")) or {}
+                other_name = other.get("name", "") or other.get("id", "")
+                lines.append(
+                    f"  - in {edge.get('relation', '')} <- {other_name}; context={self._shorten(edge.get('context', ''), 140)}"
+                )
+        return "\n".join(lines[:max_relations]) if lines else "(no existing relations)"
 
     def fill_missing_definition(self, kg: dict, gap: dict) -> dict:
         """Fill missing definition for an entity."""
@@ -274,17 +316,17 @@ class KnowledgeGapFiller:
         existing_obs = self._get_existing_observations(entity) if entity else []
 
         system_prompt = (
-            "你是一个网络安全领域知识图谱专家。你的任务是为给定的技术实体提供简洁、准确的定义。"
+            "你是一个知识图谱领域专家。你的任务是为给定的技术实体提供简洁、准确的定义。"
+            "只能基于实体名称、类型和已有证据来写定义；如果证据不足，不要靠常识补写，直接返回空字符串。"
             "只输出定义文本，不要有任何解释、前缀或格式化标记。"
         )
 
         user_prompt = (
             f"实体名称: {entity_name}\n"
             f"实体类型: {entity_type}\n"
-            f"领域: 网络安全、Web安全、云安全\n"
         )
-        if existing_obs:
-            user_prompt += f"已有描述: {existing_obs[0][:100]}...\n"
+        if entity:
+            user_prompt += f"已有证据:\n{self._entity_evidence_block(entity)}\n"
         user_prompt += "\n请用1-2句话给出这个实体的精确定义。"
 
         result_text = self._call_llm(system_prompt, user_prompt)
@@ -299,15 +341,16 @@ class KnowledgeGapFiller:
         entity_type = gap["entity_type"]
 
         system_prompt = (
-            "你是一个网络安全领域知识图谱专家。请为给定的技术实体列出常见的别名、缩写或变体写法。"
-            "只输出 JSON 格式，不要其他内容。"
+            "你是一个知识图谱领域专家。请只列出在已有证据中明确出现过的别名、缩写或变体写法。"
+            "不要根据常识猜测常见别名。只输出 JSON 格式，不要其他内容。"
         )
 
         user_prompt = (
             f"实体名称: {entity_name}\n"
             f"实体类型: {entity_type}\n\n"
-            "请列出这个实体的常见别名、缩写或变体写法（如有）。"
-            "如果该实体没有常见变体，返回空数组。\n\n"
+            f"已有证据:\n{self._entity_evidence_block(self._find_entity(kg, gap['entity_id']))}\n\n"
+            "请列出这个实体在证据中明确出现过的别名、缩写或变体写法（如有）。"
+            "如果证据里没有明确变体，返回空数组。\n\n"
             "输出格式（严格 JSON）:\n"
             '{"variants": ["变体1", "变体2"]}'
         )
@@ -334,18 +377,24 @@ class KnowledgeGapFiller:
             rel_lines = []
             for r in existing_rels[:10]:
                 if r.get("direction") == "out":
-                    rel_lines.append(f"  - {entity_name} --[{r['relation']}]--> {r['target']}")
+                    rel_lines.append(
+                        f"  - {entity_name} --[{r['relation']}]--> {r['target']}; context={self._shorten(r.get('context', ''), 140)}"
+                    )
                 else:
-                    rel_lines.append(f"  - {r['source']} --[{r['relation']}]--> {entity_name}")
+                    rel_lines.append(
+                        f"  - {r['source']} --[{r['relation']}]--> {entity_name}; context={self._shorten(r.get('context', ''), 140)}"
+                    )
             rel_summary = "\n".join(rel_lines)
 
         system_prompt = (
-            "你是一个网络安全领域知识图谱专家。请分析给定的技术实体与现有实体之间可能存在的技术关系。"
-            "关系必须准确、有逻辑。只输出 JSON 格式，不要其他内容。"
+            "你是一个知识图谱领域专家。请只根据给定证据分析目标实体与现有实体之间是否存在直接支持的技术关系。"
+            "不要根据领域常识、行业联想或名字相似度自行扩展关系。"
+            "如果证据不直接支持，就返回空关系列表。只输出 JSON 格式，不要其他内容。"
         )
 
         user_prompt = (
             f"目标实体: {entity_name} (类型: {entity_type})\n\n"
+            f"目标实体证据:\n{self._entity_evidence_block(entity)}\n\n"
             f"现有相关实体:\n{context_entities}\n\n"
         )
         if existing_obs:
@@ -355,10 +404,11 @@ class KnowledgeGapFiller:
 
         user_prompt += (
             "请完成以下任务:\n"
-            "1. 如果该实体缺少定义，请生成1句话定义\n"
-            "2. 分析该实体与'现有相关实体'中哪些实体存在技术关系\n"
-            "3. 使用以下关系类型之一: depends_on, provides, part_of, is_a, uses, supports, "
-            "has_capability, enhances, prevents, requires, certifies, complies_with, synonym_of\n\n"
+            "1. 如果该实体缺少定义，只在现有观察或上下文能直接支撑时生成1句话定义；否则留空\n"
+            "2. 只分析该实体与'现有相关实体'中哪些实体存在直接支持的技术关系\n"
+            "3. 只使用以下关系类型之一: depends_on, provides, part_of, is_a, uses, supports, "
+            "has_capability, enhances, prevents, requires, certifies, complies_with, synonym_of\n"
+            "4. 最多返回5条关系；如果没有直接证据支持，返回空数组\n\n"
             "输出格式（严格 JSON）:\n"
             '{\n'
             '  "definition": "定义文本（如已有定义可留空）",\n'
@@ -434,7 +484,7 @@ class KnowledgeGapFiller:
                 changes["added_observations"] += 1
 
         # Apply relations
-        relations = result.get("relations", [])
+        relations = result.get("relations", [])[:MAX_RELATIONS_PER_GAP]
         for rel in relations:
             target_name = rel.get("target", "").strip()
             relation_type = rel.get("relation", "").strip()

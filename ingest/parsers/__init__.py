@@ -7,10 +7,14 @@ SUPPORTED = {
     ".xlsx": "ingest.parsers.xlsx_parser",
     ".md": "ingest.parsers.md_parser",
     ".markdown": "ingest.parsers.md_parser",
+    ".png": "ingest.parsers.mineru_adapter",
+    ".jpg": "ingest.parsers.mineru_adapter",
+    ".jpeg": "ingest.parsers.mineru_adapter",
 }
 # MinerU emits the same content_list schema for supported Office formats, and
 # mineru_adapter.py normalizes that schema into this project's ParsedDoc.
-MINERU_SUPPORTED = {".pdf", ".docx", ".pptx", ".xlsx"}
+# Images (PNG/JPG/JPEG) are also routed through MinerU which runs OCR on them.
+MINERU_SUPPORTED = {".pdf", ".docx", ".pptx", ".xlsx", ".png", ".jpg", ".jpeg"}
 
 
 def parse_one(filepath: str):

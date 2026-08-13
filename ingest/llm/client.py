@@ -90,7 +90,7 @@ class LLMClient:
         self,
         system: str,
         user: str,
-        temperature: float = 0.1,
+        temperature: float = 0.0,
         max_tokens: int = 8192,
         reasoning_effort: str | None = None,
     ) -> LLMResponse:

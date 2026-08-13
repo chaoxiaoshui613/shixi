@@ -75,7 +75,7 @@ class RelationAuditor:
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-            "temperature": 0.2,
+            "temperature": 0.0,
             "max_tokens": 8192,
         }
         body_data.update(reasoning_request_options(self.reasoning_effort))

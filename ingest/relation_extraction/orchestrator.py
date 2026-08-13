@@ -37,11 +37,11 @@ from ingest.fact_extraction.models import (
 )
 from ingest.fact_extraction.service import (
     dedup_edges,
-    derive_term_glossary,
     load_graph,
     save_graph,
 )
 from ingest.relation_extraction.service import parse_concept_relations
+from ingest.entity_resolution import aliases_from_observations
 
 
 def _build_system_prompt() -> str:
@@ -245,8 +245,8 @@ def _matching_entities_for_chunk(entities: list[GraphEntity], doc_text: str) -> 
     matches = []
     seen = set()
     for entity in entities:
-        name = entity.name.strip()
-        if not name or name.lower() not in text_lower:
+        names = [entity.name.strip(), *aliases_from_observations(entity.observations)]
+        if not any(name and name.lower() in text_lower for name in names):
             continue
         if entity.id in seen:
             continue
@@ -259,7 +259,9 @@ def _entities_text(entities: list[GraphEntity]) -> str:
     lines = []
     for entity in entities:
         obs = (entity.observations[0][:100] if entity.observations else "")
-        lines.append(f"  - {entity.name} — [{entity.type}] {obs}")
+        aliases = aliases_from_observations(entity.observations)
+        alias_text = f" aliases={','.join(sorted(aliases))}" if aliases else ""
+        lines.append(f"  - {entity.name} — [{entity.type}]{alias_text} {obs}")
     return "\n".join(lines)
 
 
@@ -438,14 +440,13 @@ def process_relations(
     print(f"\n[0] Loaded graph: {len(graph.entities)} entities, {len(graph.edges)} edges")
 
     if derive_only:
-        derive_term_glossary(graph, client_dir)
         save_graph(graph, client_dir)
-        print("Derived views regenerated.")
+        print("Graph saved. term_glossary.json was preserved as the terms-stage entity pool.")
         return {"derived": True}
 
     print("\n[1/4] Building prompts...")
     if max_chars is None:
-        max_chars = int(os.environ.get("DOC2GEO_RELATION_MAX_CHARS", "1000"))
+        max_chars = int(os.environ.get("DOC2GEO_RELATION_MAX_CHARS", "4000"))
     overlap_chars = int(os.environ.get("DOC2GEO_RELATION_OVERLAP_CHARS", "80"))
     jobs = build_relation_prompts(
         str(text_sections_path), graph.entities, max_chars=max_chars, overlap_chars=overlap_chars
@@ -507,7 +508,6 @@ def process_relations(
 
     try:
         save_graph(graph, client_dir)
-        derive_term_glossary(graph, client_dir)
     except Exception as e:
         fallback = tempfile.mktemp(suffix="_knowledge_graph_fallback.json")
         with open(fallback, "w", encoding="utf-8") as f:

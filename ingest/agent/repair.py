@@ -185,35 +185,62 @@ class RepairAgent:
         cmd = [command, *pi_args, prompt]
         print(f"[agent] invoking Pi: {' '.join(cmd[:-1])} <prompt>")
         print(f"[agent] Pi log: {run_log}")
+        timeout_s = int(env.get("DOC2GEO_AGENT_PI_TIMEOUT_S", "1800"))
+        env["PYTHONIOENCODING"] = "utf-8"
+        env["PYTHONUTF8"] = "1"
+        env["PYTHONUNBUFFERED"] = "1"
         try:
-            timeout_s = int(env.get("DOC2GEO_AGENT_PI_TIMEOUT_S", "1800"))
-            result = subprocess.run(
+            proc = subprocess.Popen(
                 cmd,
                 cwd=Path.cwd(),
                 text=True,
                 encoding="utf-8",
                 errors="replace",
-                timeout=timeout_s,
                 env=env,
-                capture_output=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                bufsize=1,
             )
         except FileNotFoundError:
             return ActionResult("invoke_pi", "failed", f"Pi Agent command not found: {self.config.pi_command}")
-        except subprocess.TimeoutExpired:
-            return ActionResult("invoke_pi", "failed", "pi timed out while repairing")
+
+        stdout_lines: list[str] = []
+        stderr_lines: list[str] = []
+        import threading
+        import time as _time
+
+        def _read_stderr():
+            assert proc.stderr is not None
+            for line in proc.stderr:
+                stderr_lines.append(line)
+                print(line, end="", flush=True)
+
+        stderr_thread = threading.Thread(target=_read_stderr, daemon=True)
+        stderr_thread.start()
+
+        start_time = _time.monotonic()
+        assert proc.stdout is not None
+        for line in proc.stdout:
+            stdout_lines.append(line)
+            print(line, end="", flush=True)
+            elapsed = _time.monotonic() - start_time
+            if elapsed > timeout_s:
+                proc.kill()
+                return ActionResult("invoke_pi", "failed", "pi timed out while repairing")
+
+        proc.wait()
+        stderr_thread.join(timeout=5)
+        returncode = proc.returncode
+        stdout_text = "".join(stdout_lines)
+        stderr_text = "".join(stderr_lines)
+
         after_files = self._git_status_snapshot()
         changed_files = self._diff_git_status(before_files, after_files)
-        self._write_tool_run_log(run_log, cmd, result.returncode, result.stdout, result.stderr, changed_files)
-        if result.stdout:
-            print("[agent] Pi stdout:")
-            print(result.stdout)
-        if result.stderr:
-            print("[agent] Pi stderr:")
-            print(result.stderr)
+        self._write_tool_run_log(run_log, cmd, returncode, stdout_text, stderr_text, changed_files)
         if changed_files:
             print(f"[agent] Pi changed files: {', '.join(changed_files)}")
         print(f"[agent] Pi output saved to: {run_log}")
-        if result.returncode == 0 and not changed_files and not (result.stdout or "").strip() and not (result.stderr or "").strip():
+        if returncode == 0 and not changed_files and not stdout_text.strip() and not stderr_text.strip():
             return ActionResult(
                 "invoke_pi",
                 "failed",
@@ -222,8 +249,8 @@ class RepairAgent:
             )
         return ActionResult(
             "invoke_pi",
-            "completed" if result.returncode == 0 else "failed",
-            f"pi exited {result.returncode}",
+            "completed" if returncode == 0 else "failed",
+            f"pi exited {returncode}",
             files_changed=changed_files,
             commands_run=[cmd],
         )

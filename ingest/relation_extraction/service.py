@@ -10,6 +10,7 @@ import json
 import re
 
 from ingest.fact_extraction.models import GraphEdge, GraphEntity
+from ingest.entity_resolution import resolve_entity_reference
 from ingest.fact_extraction.service import (
     dedup_edges,
     derive_term_glossary,
@@ -38,6 +39,10 @@ def resolve_entity(
     target = name.strip()
     if not target:
         return None
+
+    resolved = resolve_entity_reference(target, entities)
+    if resolved:
+        return resolved
 
     # Level 1: exact match on name or id
     for e in entities:

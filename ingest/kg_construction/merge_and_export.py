@@ -28,6 +28,9 @@ import csv
 import argparse
 from pathlib import Path
 
+from ingest.entity_resolution import append_resolution_report, resolve_graph
+from ingest.pipeline import load_dotenv
+
 
 def merge_and_export(client_dir: str, kg_file: str = "", filter_reject: bool = True) -> None:
     """Merge knowledge graph (with optional legacy fills) and export to CSV."""
@@ -69,6 +72,20 @@ def merge_and_export(client_dir: str, kg_file: str = "", filter_reject: bool = T
                         entity["observations"].append(obs_text)
                     break
         filled_count = filled["meta"]["total_filled"]
+
+    # Resolve duplicate nodes and aliases before writing external artifacts.
+    # Keep the audited/enhanced source graph untouched and persist a resolved
+    # snapshot for traceability.
+    kg, resolution_report = resolve_graph(
+        kg,
+        model=None,
+    )
+    resolved_path = Path(client_dir) / "knowledge" / "knowledge_graph_resolved.json"
+    resolved_path.write_text(
+        json.dumps(kg, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    append_resolution_report(client_dir, resolution_report)
 
     # --- Export to CSV ---
     import_dir.mkdir(exist_ok=True)
@@ -129,6 +146,7 @@ def main():
     parser.add_argument("--include-rejected", action="store_true", help="诊断用：导出 reject/pending 审计边")
     args = parser.parse_args()
 
+    load_dotenv(Path(".env").resolve())
     merge_and_export(args.client_dir, args.kg_file, filter_reject=not args.include_rejected)
 
 

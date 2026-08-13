@@ -58,8 +58,9 @@ class GraphEdge:
 class KnowledgeGraph:
     """Canonical knowledge graph — the single source of truth.
 
-    All extracted knowledge lives here. term_glossary.json, fact_cards.json
-    etc. are derived views generated from this graph.
+    All extracted knowledge lives here after the terms stage. term_glossary.json
+    remains the frozen entity pool produced by that stage; facts and relations
+    add evidence and edges to this graph without rewriting the term pool.
     """
     format_version: str = "1.0"
     generated_at: str = ""
@@ -127,6 +128,7 @@ FACT_PREDICATES = {
     "part_of":        "是某系统的组成部分",
     "deployed_in":    "部署在某个环境中",
     "uses":           "使用某种技术、工具或引擎",
+    "has_contact":    "公开联系方式或联络入口",
 }
 
 # Phase 2c: Concept relation types

@@ -1,0 +1,213 @@
+﻿# ==================== 客户端与输入材料 ====================
+# 当前客户目录；最后一级目录名也是默认 client_id、Milvus collection 前缀。
+# 例如 clients/baishan 会使用 client_id=baishan、默认 Milvus collection=baishan_rag。
+DOC2GEO_CLIENT_DIR=clients/songliangtest_8_10_prompt_compare_newapi
+
+# 可选：外部原始材料目录。设置后 pipeline 会把 PDF/DOCX/PPTX/XLSX 同步到
+# DOC2GEO_CLIENT_DIR/raw_docs。若材料已放在 raw_docs，注释掉本行即可。
+# DOC2GEO_INPUT_DIR=E:\materials\new_client        new api
+
+# ==================== 通用 LLM 接口 ====================
+# 事实三元组、概念关系、语义缺口分析默认复用这一组 OpenAI-compatible 接口。
+# 地址填服务根地址，不需要带 /v1，例如 http://192.168.77.99:3000。
+DOC2GEO_API_URL=https://api.deepseek.com
+
+# 上方模型服务的 API Key。不要把真实 Key 提交到 Git。
+DOC2GEO_API_KEY=sk-d5063dbe1d00429a94c933a43ab6d1c1
+
+# 上方接口默认使用的模型名；也作为事实/关系/缺口阶段的默认模型。
+DOC2GEO_MODEL=deepseek-v4-flash
+
+# 单次 LLM API 请求超时时间，单位秒。模型服务慢时可以调大；
+# 测试阶段建议 60-90，避免长时间看起来没动静。
+DOC2GEO_LLM_TIMEOUT=600
+
+
+# 可选：术语抽取阶段使用 Claude CLI；不设置则使用当前 Claude CLI 默认模型。
+# DOC2GEO_CLAUDE_MODEL=
+
+# 可选：仅覆盖事实三元组、概念关系、知识缺口阶段的模型。
+# 不设置时复用 DOC2GEO_MODEL。
+# DOC2GEO_LLM_MODEL=
+
+# ==================== MinerU PDF 解析 ====================
+# PDF 的解析后端：
+# required = 必须使用 MinerU，失败时 pipeline 停止；
+# auto = MinerU 失败后回退旧 pdf_parser；
+# false = 不使用 MinerU，直接使用旧 pdf_parser。
+DOC2GEO_USE_MINERU=required
+
+# MinerU CLI 命令名。使用 conda 环境时，运行 pipeline 前先 conda activate 对应环境。
+DOC2GEO_MINERU_COMMAND=mineru
+
+# MinerU 后端。pipeline 为本地 OCR/版面分析后端，不使用远程 VLM 服务。
+DOC2GEO_MINERU_BACKEND=pipeline
+DOC2GEO_MINERU_API_URL=http://192.168.77.99:8000
+# PDF 解析方式：txt 优先读取 PDF 原生文字层；扫描件或无文字层 PDF 改为 ocr。
+DOC2GEO_MINERU_METHOD=auto
+
+# 是否识别标准行列表格；true 时表格会写入 chunks/parameters.json 和 section.tables。
+DOC2GEO_MINERU_TABLE=true
+
+# 是否识别数学公式；企业方案/PPT 转 PDF 通常不需要，设 false 可减少耗时。
+DOC2GEO_MINERU_FORMULA=false
+
+# 是否强制重新运行 MinerU。false 时复用 knowledge/mineru 下已有 content_list 输出；
+# 修改 MinerU 配置或原 PDF 后，临时设为 true 重跑一次，完成后改回 false。
+DOC2GEO_MINERU_REBUILD=true
+
+DOC2GEO_MINERU_TIMEOUT=1800
+
+
+# ==================== Milvus RAG ====================
+# Milvus 服务地址与端口。
+DOC2GEO_MILVUS_HOST=192.168.77.187
+DOC2GEO_MILVUS_PORT=19530
+DOC2GEO_EMBEDDING_MODEL=/home/wuchao/models--BAAI--bge-base-zh/snapshots/0e5f83d4895db7955e4cb9ed37ab73f7ded339b6
+# 可选：自定义 collection 名；不设置时自动使用 {client_dir最后一级}_rag。
+# DOC2GEO_MILVUS_COLLECTION=new_client_rag
+
+# true = 删除当前 collection 后重新生成全部向量；
+# false = 保留已有向量，只插入新的 chunk。首次应用新的 chunk/embedding 策略时设 true。
+DOC2GEO_RAG_REBUILD=true
+
+# ==================== Neo4j 知识图谱 ====================
+# 是否将导出的 entities.csv / edges.csv 导入 Neo4j。
+DOC2GEO_IMPORT_NEO4J=true
+
+# Neo4j Community 使用同一个数据库，通过 client_id 做逻辑隔离。
+# client_id 自动取 DOC2GEO_CLIENT_DIR 最后一级目录名；导入时只清除当前客户数据。
+DOC2GEO_NEO4J_URI=bolt://192.168.77.187:7687
+DOC2GEO_NEO4J_USER=neo4j
+DOC2GEO_NEO4J_PASSWORD=zhangxun123
+
+# ==================== 可选：知识缺口补齐 ====================
+# true 时读取 knowledge_gaps.json，用 LLM 生成 knowledge_graph_enhanced.json；
+# 每处理 10 个 gap 保存 partial 检查点，可在中断后继续。默认关闭以控制费用。
+DOC2GEO_FILL_GAPS=true
+
+# 可选：单独覆盖缺口补齐阶段的接口；不设置时复用通用 DOC2GEO_API_* / DOC2GEO_MODEL。
+# DOC2GEO_GAP_FILL_API_URL=http://your-openai-compatible-host:3000
+# DOC2GEO_GAP_FILL_API_KEY=replace-with-your-api-key
+# DOC2GEO_GAP_FILL_MODEL=your-gap-fill-model
+
+
+DOC2GEO_GAP_FILL_API_URL=https://api.deepseek.com
+DOC2GEO_GAP_FILL_API_KEY=sk-d5063dbe1d00429a94c933a43ab6d1c1
+DOC2GEO_GAP_FILL_MODEL=deepseek-v4-flash
+
+DOC2GEO_AUDIT_BASE_URL=https://api.deepseek.com
+DOC2GEO_AUDIT_API_KEY=sk-d5063dbe1d00429a94c933a43ab6d1c1
+DOC2GEO_AUDIT_MODEL=deepseek-v4-flash
+
+# ==================== LLM 思考模式控制 ====================
+# 可选值：
+# default/auto/空 = 不发送 thinking 参数，使用模型服务默认行为
+# none            = 发送 {"thinking": {"type": "disabled"}}，关闭深度思考
+# high/max        = 发送 {"thinking": {"type": "enabled"}, "reasoning_effort": "..."}
+#
+# 抽取类任务只需要稳定 JSON，默认关闭思考以节省 token 并减少空 content。
+DOC2GEO_TERM_REASONING_EFFORT=none
+DOC2GEO_FACT_REASONING_EFFORT=none
+DOC2GEO_RELATION_REASONING_EFFORT=none
+
+# 判断类任务是否需要思考可按需调整。默认 auto 表示交给模型服务默认。
+DOC2GEO_GAP_DETECTION_REASONING_EFFORT=none
+DOC2GEO_FILL_GAPS_REASONING_EFFORT=none
+DOC2GEO_AUDIT_RELATIONS_REASONING_EFFORT=none
+DOC2GEO_REPAIR_RELATIONS_REASONING_EFFORT=none
+DOC2GEO_AGENT_DIAGNOSIS_REASONING_EFFORT=none
+
+
+# 单次最多补齐的 gap 数；0 表示全部处理。
+DOC2GEO_GAP_FILL_LIMIT=0
+
+# 知识缺口补齐范围：
+# core = 只补优先级 0-2：
+#        missing_definition（定义缺失）
+#        orphan_entity（孤立实体）
+#        no_semantic_relations（缺少语义关系）
+# all  = 补全部优先级 0-4，会额外处理：
+#        low_connectivity（连接度过低）
+#        missing_variant（缺少别名）
+DOC2GEO_GAP_FILL_SCOPE=core
+
+# ==================== 可选：AI 关系审计 ====================
+# true 时审核 Phase 4 自动补齐产生的关系边，并写入 audit_verdict/audit_reason。
+# 建议使用与补齐阶段不同的模型，降低同模型幻觉的重复风险。
+DOC2GEO_AUDIT_RELATIONS=true
+
+# 可选：单独覆盖关系审计阶段的接口；不设置时复用通用 DOC2GEO_API_* / DOC2GEO_MODEL。
+# DOC2GEO_AUDIT_API_KEY=replace-with-your-api-key
+# DOC2GEO_AUDIT_BASE_URL=http://your-openai-compatible-host:3000
+# DOC2GEO_AUDIT_MODEL=your-audit-model
+
+# 单次最多审核的 AI 关系数；0 表示全部处理。
+DOC2GEO_AUDIT_LIMIT=0
+
+
+# ==================== Pipeline Agent 自动诊断/修复 ====================
+# 这一组只在运行 `python -m ingest.agent ...` 时生效。
+# 如果你直接运行 `python -m ingest.pipeline`，下面这些 agent 配置不会参与。
+
+# agent 运行模式：
+# observe = 只运行 pipeline 并记录诊断，不自动重试、不调用外部修复工具。
+# safe    = 推荐默认值。允许安全重试、清理 Office 临时文件，并可在显式授权后调用 Pi/Claude。
+# auto    = 更激进，允许更多自动修复动作；仍不得删除 raw_docs、清空 Neo4j/Milvus 或改 secrets。
+DOC2GEO_AGENT_MODE=auto
+
+# 失败后交给哪个外部代码智能体处理：
+# pi     = 使用 Pi Agent，适合 OpenAI-compatible API key 场景。
+# claude = 使用 Claude Code CLI，要求本机 `claude` 命令已安装并登录。
+DOC2GEO_AGENT_REPAIR_BACKEND=pi
+
+# 是否允许调用 Pi / Claude。
+# 只有被选中的 backend 且对应 allow=true 时，agent 才会真正调用外部工具。
+# 想用 Pi：    REPAIR_BACKEND=pi     + ALLOW_PI=true     + ALLOW_CLAUDE=false
+# 想用 Claude：REPAIR_BACKEND=claude + ALLOW_CLAUDE=true + ALLOW_PI=false
+DOC2GEO_AGENT_ALLOW_PI=true
+DOC2GEO_AGENT_ALLOW_CLAUDE=false
+
+# agent 最多尝试几轮：
+# 每一轮大致是：运行 pipeline -> 读取失败步骤日志 -> 调用 Pi/Claude 或重试 -> 从失败步骤继续。
+DOC2GEO_AGENT_MAX_ROUNDS=3
+
+# 遇到临时网络/服务错误时，下一次重试前等待多少秒。
+# 典型场景：模型 API timeout/429/5xx、MinerU API 短暂不可用、Milvus/Neo4j 短暂连接失败。
+DOC2GEO_AGENT_RETRY_DELAY=30
+
+# ==================== Pi Agent 配置 ====================
+# Pi Agent 的启动命令。
+# 本机已经全局安装并能运行 `pi --version` 时，可以写 pi。
+# 没有全局安装但能运行 npx 时，推荐写 npx。
+DOC2GEO_AGENT_PI_COMMAND=npx
+
+# 传给 Pi 的固定参数；agent 会自动把修复提示词追加到最后。
+# npx 写法会自动拉起 @earendil-works/pi-coding-agent。
+# 使用 pi 自身 models.json 中配置的 "doc2geo" provider，避免 env 注入导致的超时。
+DOC2GEO_AGENT_PI_ARGS=-y @earendil-works/pi-coding-agent --provider doc2geo --model deepseek-v4-flash -p
+
+# Pi 单次修复最长等待秒数。
+# 复杂代码修复可能超过几分钟；如果经常 Request timed out，可适当调大。
+DOC2GEO_AGENT_PI_TIMEOUT_S=3600
+
+# Pi 使用的 OpenAI-compatible 接口。
+# 这组只给 Pi Agent 用；不会影响主 pipeline 的 terms/facts/relations/gaps 模型调用。
+# 如果不配置，repair.py 会尝试复用 DOC2GEO_API_URL / DOC2GEO_API_KEY / DOC2GEO_MODEL。
+DOC2GEO_AGENT_PI_API_URL=https://api.deepseek.com
+DOC2GEO_AGENT_PI_API_KEY=sk-d5063dbe1d00429a94c933a43ab6d1c1
+DOC2GEO_AGENT_PI_MODEL=deepseek-v4-flash
+
+# ==================== Claude Code CLI 配置 ====================
+# 只有 DOC2GEO_AGENT_REPAIR_BACKEND=claude 且 DOC2GEO_AGENT_ALLOW_CLAUDE=true 时才会使用。
+# 要求本机能运行 `claude -p "hello"`。
+DOC2GEO_AGENT_CLAUDE_COMMAND=claude
+
+# Claude 非交互调用参数：
+# -p                 = print 模式，执行一次提示词后退出。
+# --permission-mode auto = 允许 Claude 自动执行较安全的编辑/命令。
+# --verbose          = 输出更详细，方便查看它分析了什么、改了什么。
+DOC2GEO_AGENT_CLAUDE_ARGS=-p --permission-mode auto --verbose
+
+# Claude 单次修复最长等待秒数。
+DOC2GEO_AGENT_CLAUDE_TIMEOUT_S=1800

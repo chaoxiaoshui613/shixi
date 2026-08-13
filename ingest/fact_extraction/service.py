@@ -16,6 +16,7 @@ import re
 from datetime import date
 from pathlib import Path
 
+from ingest.entity_resolution import normalize_entity_id
 from ingest.fact_extraction.models import (
     GraphEdge,
     GraphEntity,
@@ -150,12 +151,7 @@ def parse_llm_facts(raw_json: str, source_file: str = "") -> list[GraphEdge]:
 
 def _normalize_entity_id(raw: str) -> str:
     """Normalize a name into a consistent entity ID for dedup."""
-    s = raw.strip().lower()
-    s = re.sub(r"[()（）]", "_", s)
-    s = re.sub(r"\s+", "_", s)
-    s = re.sub(r"_+", "_", s)
-    s = s.strip("_")
-    return s if s else raw
+    return normalize_entity_id(raw)
 
 
 def dedup_edges(edges: list[GraphEdge]) -> list[GraphEdge]:
@@ -262,17 +258,6 @@ def import_from_glossary(client_dir: str) -> KnowledgeGraph | None:
                 source_file=t.get("source", ""),
             ))
 
-        for v in variants:
-            vid = _normalize_entity_id(v)
-            if vid and vid != eid:
-                graph.add_edge(GraphEdge(
-                    id=_edge_id(eid, HAS_VARIANT, vid),
-                    source=eid,
-                    relation=HAS_VARIANT,
-                    target=vid,
-                    source_file=t.get("source", ""),
-                ))
-
     return graph
 
 
@@ -283,7 +268,7 @@ def derive_term_glossary(graph: KnowledgeGraph, client_dir: str) -> str:
     terms = []
 
     for entity in graph.entities:
-        if entity.type not in ("term", "concept", "product", "jargon", "acronym"):
+        if entity.type not in ("term", "concept", "product", "jargon", "acronym", "contact"):
             continue
 
         definition = ""
@@ -305,12 +290,20 @@ def derive_term_glossary(graph: KnowledgeGraph, client_dir: str) -> str:
             if edge.source_file:
                 source_files.add(edge.source_file)
 
+        variants.extend(
+            alias
+            for observation in entity.observations
+            if observation.startswith("变体:")
+            for alias in re.split(r"[,，;；/|]\s*", observation.removeprefix("变体:").strip())
+            if alias.strip()
+        )
+
         terms.append({
             "term": entity.name,
             "plain": definition or (entity.observations[0] if entity.observations else ""),
             "category": entity.type,
             "source": ", ".join(sorted(source_files)),
-            "variants": variants,
+            "variants": list(dict.fromkeys(variants)),
         })
 
     out = {

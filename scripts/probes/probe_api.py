@@ -28,7 +28,7 @@ def call(label: str, extra: dict) -> None:
             {"role": "system", "content": system},
             {"role": "user", "content": user},
         ],
-        "temperature": 0.1,
+        "temperature": 0.0,
         "max_tokens": 8192,
     }
     body.update(extra)

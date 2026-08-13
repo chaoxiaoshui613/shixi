@@ -25,6 +25,7 @@ import re
 import sys
 import tempfile
 import time
+import unicodedata
 from pathlib import Path
 
 from ingest.llm import LLMClient
@@ -35,11 +36,18 @@ from ingest.section_text import (
 )
 from ingest.fact_extraction.service import (
     dedup_edges,
-    derive_term_glossary,
     import_from_glossary,
     load_graph,
     parse_llm_facts,
     save_graph,
+    _edge_id,
+    _normalize_entity_id,
+)
+from ingest.entity_resolution import (
+    aliases_from_observations,
+    build_entity_resolution_index,
+    normalize_entity_id,
+    resolve_entity_reference,
 )
 from ingest.fact_extraction.models import (
     GraphEdge, GraphEntity, KnowledgeGraph,
@@ -53,23 +61,34 @@ def _build_system_prompt() -> str:
         for k, v in FACT_PREDICATES.items()
     )
     return (
-        "You are a security domain fact extraction expert. Extract factual assertions "
-        "from the document as structured fact cards (subject-predicate-object triples).\n\n"
+        "You are a fact extraction expert. Extract factual assertions "
+        "from the document as structured fact cards (subject-predicate-object triples). "
+        "Adapt to whatever domain the document covers.\n\n"
         "Use these predicate types:\n"
         f"{pred_lines}\n\n"
         "Rules:\n"
-        "1. subject MUST exactly match a term from the provided list — do not modify, combine, or invent terms\n"
-        "2. object can be a glossary term OR a short free-text description (max 30 chars)\n"
+        "1. subject MUST resolve to a term from the provided list — do not modify, combine, or invent terms. "
+        "If it does not, omit the fact.\n"
+        "2. Treat the provided glossary as a closed entity pool. Use an existing glossary term as object when "
+        "the fact links two entities. Otherwise keep the object as a short literal evidence phrase (max 30 chars). "
+        "Do not introduce a new entity merely because an object is short or noun-like.\n"
         "3. confidence: high = explicitly stated, medium = clearly implied, low = inferred\n"
         "4. context: quote the exact sentence(s) supporting this fact (Chinese, 10-100 chars)\n"
-        "5. Only extract facts with clear supporting text — don't invent\n"
-        "6. Prioritize non-obvious facts that add knowledge beyond term definitions\n\n"
+        "5. For an explicit public contact endpoint written as 'label: value', emit a has_contact fact. "
+        "Keep the label and exact value together as the object; contact endpoints may become entities.\n"
+        "   Only an explicit public contact endpoint written as 'label: value' may be a new object entity. "
+        "Awards/honors, article/report titles, slogans, KPI targets, coverage/result claims, numeric "
+        "scale/coverage/staffing/resource claims, locations in a list, scenarios, outcomes, and short functional "
+        "phrases must stay as literal evidence text instead of becoming new entities\n"
+        "   if a list contains reusable concepts such as products/services/standards, emit one fact per item instead of one combined object\n"
+        "6. Only extract facts with clear supporting text — don't invent\n"
+        "7. Prioritize non-obvious facts that add knowledge beyond term definitions\n\n"
         "Return ONLY valid JSON. No explanations, no markdown fences, no preamble — "
         'start directly with {"facts":\n'
         '{"facts": [\n'
         '  {"subject": "...", "predicate": "provides", "object": "...",\n'
         '   "confidence": "high", "context": "原文证据...",\n'
-        '   "category": "capability|requirement|architecture|compliance|use_case|competitive"}\n]}'
+        '   "category": "capability|requirement|architecture|compliance|use_case|competitive|contact"}\n]}'
     )
 
 
@@ -94,41 +113,139 @@ def build_fact_prompts(
     if exclude:
         doc_map = {k: v for k, v in doc_map.items() if k not in exclude}
 
+    # Build source-file → text map for primary entity detection
+    doc_texts_map: dict[str, str] = {}
+    for sf, secs in doc_map.items():
+        parts = []
+        for sec in secs:
+            for p in sec.get("paragraphs", []):
+                parts.append(p)
+            for t in sec.get("tables", []):
+                parts.append(str(t))
+        doc_texts_map[sf] = "\n".join(parts)
+
+    primary_entity = _detect_primary_entity(entities, doc_texts_map)
+
     jobs = []
     for source_file, secs in doc_map.items():
         doc_chunks = _build_doc_chunks(secs, max_chars, overlap_chars)
         total_parts = len(doc_chunks)
         for i, chunk in enumerate(doc_chunks, start=1):
             sf = f"{source_file} [part {i}]" if total_parts > 1 else source_file
-            jobs.append(_build_job_for_chunk(sf, source_file, chunk, entities))
+            jobs.append(_build_job_for_chunk(sf, source_file, chunk, entities, primary_entity))
     return [j for j in jobs if j["char_count"] > 0 and j.get("entity_count", 0) > 0]
 
 
-def _matching_entities_for_chunk(entities: list[GraphEntity], doc_text: str) -> list[GraphEntity]:
+_COMPANY_KEYWORDS = ("公司", "科技", "集团", "有限", "实业", "Corp", "Ltd", "Inc", "LLC", "Co.", "Technologies")
+
+# Names matching these patterns are contact endpoints, not organization names.
+_CONTACT_PATTERNS = ("电话", "地址", "邮箱", "网址", ":", "@", " hotline", "tel")
+
+
+def _detect_primary_entity(
+    entities: list[GraphEntity],
+    doc_texts_map: dict[str, str] | None = None,
+) -> GraphEntity | None:
+    """Auto-detect the client's primary entity (company) from the glossary.
+
+    Scoring:
+      - Document frequency (how many source files mention the entity): ×5
+      - Name contains "公司" (Chinese company suffix): +10
+      - Name is in Chinese (CJK characters present): +3
+      - Each observation: +2
+      - Name length (longer = more specific): +0.1 per char
+    Picks the highest-scoring entity among company-like names.
+    Falls back to the entity with the most observations.
+    """
+    import unicodedata
+
+    def _has_cjk(text: str) -> bool:
+        return any(unicodedata.category(ch).startswith("Lo") for ch in text)
+
+    def _is_contact(name: str) -> bool:
+        lower = name.lower()
+        return any(p in lower for p in _CONTACT_PATTERNS)
+
+    def _doc_frequency(entity: GraphEntity) -> int:
+        if not doc_texts_map:
+            return 0
+        names = [entity.name.strip().lower(), *aliases_from_observations(entity.observations)]
+        names = [n for n in names if n]
+        count = 0
+        for text in doc_texts_map.values():
+            text_lower = text.lower()
+            if any(n in text_lower for n in names):
+                count += 1
+        return count
+
+    candidates = []
+    for entity in entities:
+        name = entity.name.strip()
+        if not any(kw.lower() in name.lower() for kw in _COMPANY_KEYWORDS):
+            continue
+        if _is_contact(name):
+            continue
+        score = 0.0
+        score += _doc_frequency(entity) * 5
+        if "公司" in name:
+            score += 10
+        if _has_cjk(name):
+            score += 3
+        score += len(entity.observations) * 2
+        score += len(name) * 0.1
+        candidates.append((score, entity))
+
+    if candidates:
+        candidates.sort(key=lambda x: x[0], reverse=True)
+        return candidates[0][1]
+
+    if entities:
+        return max(entities, key=lambda e: len(e.observations))
+    return None
+
+
+def _matching_entities_for_chunk(
+    entities: list[GraphEntity],
+    doc_text: str,
+    primary_entity: GraphEntity | None = None,
+) -> list[GraphEntity]:
     text_lower = doc_text.lower()
     matches = []
     seen = set()
     for entity in entities:
-        name = entity.name.strip()
-        if not name or name.lower() not in text_lower:
+        names = [entity.name.strip(), *aliases_from_observations(entity.observations)]
+        if not any(name and name.lower() in text_lower for name in names):
             continue
         if entity.id in seen:
             continue
         seen.add(entity.id)
         matches.append(entity)
+    # Always include the primary entity so documents that don't mention the
+    # company name can still be linked to it.
+    if primary_entity and primary_entity.id not in seen:
+        matches.append(primary_entity)
     return matches
 
 
-def _entities_text(entities: list[GraphEntity]) -> str:
+def _entities_text(entities: list[GraphEntity], primary_entity: GraphEntity | None = None) -> str:
     lines = []
     for entity in entities:
         obs = (entity.observations[0][:100] if entity.observations else "")
-        lines.append(f"  - {entity.name} — [{entity.type}] {obs}")
+        aliases = aliases_from_observations(entity.observations)
+        alias_text = f" aliases={','.join(sorted(aliases))}" if aliases else ""
+        is_primary = primary_entity and entity.id == primary_entity.id
+        primary_tag = " (primary)" if is_primary else ""
+        lines.append(f"  - {entity.name}{primary_tag} — [{entity.type}]{alias_text} {obs}")
     return "\n".join(lines) if lines else "(no glossary terms appear in this chunk)"
 
 
-def _entities_text_for_chunk(entities: list[GraphEntity], doc_text: str) -> str:
-    return _entities_text(_matching_entities_for_chunk(entities, doc_text))
+def _entities_text_for_chunk(
+    entities: list[GraphEntity],
+    doc_text: str,
+    primary_entity: GraphEntity | None = None,
+) -> str:
+    matched = _matching_entities_for_chunk(entities, doc_text, primary_entity)
+    return _entities_text(matched, primary_entity)
 
 
 def _build_job_for_chunk(
@@ -136,8 +253,9 @@ def _build_job_for_chunk(
     base_source: str,
     doc_text: str,
     entities: list[GraphEntity],
+    primary_entity: GraphEntity | None = None,
 ) -> dict:
-    entities_text = _entities_text_for_chunk(entities, doc_text)
+    entities_text = _entities_text_for_chunk(entities, doc_text, primary_entity)
     return {
         "source_file": source_file,
         "base_source": base_source,
@@ -155,9 +273,19 @@ def _count_entity_lines(entities_text: str) -> int:
 
 
 def _make_user_prompt(source_file: str, entities_text: str, doc_text: str) -> str:
+    primary_hint = ""
+    if "(primary)" in entities_text:
+        primary_hint = (
+            "\nNote: The entity marked (primary) is the client's main organization. "
+            "Document content may implicitly describe its attributes, capabilities, or business "
+            "even when the entity name is not explicitly mentioned in the text. "
+            "If the document describes a mission, vision, value, slogan, certification, "
+            "achievement, or any organizational attribute, link it to the (primary) entity.\n"
+        )
     return (
         f"Document: {source_file}\n\n"
         f"Known glossary terms (reference these as subjects):\n{entities_text}\n\n"
+        f"{primary_hint}"
         f"---BEGIN DOCUMENT---\n{doc_text}\n---END DOCUMENT---\n\n"
         f"Extract fact cards. Return ONLY valid JSON per the schema."
     )
@@ -305,6 +433,349 @@ def _base_source_name(source_file: str) -> str:
     return re.sub(r"\s+\[(?:part|subpart)\s+\d+\]", "", source_file).strip()
 
 
+_ENTITY_HINT_RE = re.compile(
+    r"(?:api|sdk|sip|http|smpp|cpaas|ccaas|did|erp|crm|saas|paas|"
+    r"iso\d{3,5}|pse|vasp|app|"
+    r"云呼叫中心|国际短信|国际语音|短信验证码|语音验证码|"
+    r"公司|协会|平台|系统|中心|协议|标准|认证|证书|产品|服务)$",
+    re.IGNORECASE,
+)
+
+_LITERAL_VERB_RE = re.compile(
+    r"^(提供|支持|覆盖|提升|提高|降低|减少|达到|超过|实现|满足|识别|生成|自动|优化|保障|"
+    r"服务|应用|适用|部署|触达|转接|发送|回填|验证)",
+)
+
+_LITERAL_METRIC_RE = re.compile(
+    r"(?:\d|%|％|万|亿|家|人|个|年|月|日|天|小时|分钟|次|倍|国家|地区|用户|企业|团队|员工|订单|交易额|"
+    r"成本|回填率|送达率|可用性|成功率|真实性|效率|规模|范围|数量|分支机构)"
+)
+
+_CONTACT_VALUE_PATTERN = (
+    r"(?:[A-Z0-9._%+\-]+@[A-Z0-9.\-]+\.[A-Z]{2,}"
+    r"|(?:https?://|www\.)[^\s,;]+"
+    r"|\+?\d(?:[\s().\-]*\d){5,})"
+)
+_CONTACT_ENDPOINT_RE = re.compile(
+    rf"^[^:\n]{{1,48}}[\uFF1A:]\s*{_CONTACT_VALUE_PATTERN}$",
+    re.IGNORECASE,
+)
+_LITERAL_HONOR_RE = re.compile(r"(?:奖|奖项|荣誉|奖章)$")
+_LITERAL_DOC_LABEL_RE = re.compile(
+    r"(?:指南|白皮书|报告|新闻|资讯|动态|活动|展会|案例|手册|清单|合集|资料|目录|简介|介绍|报道)$"
+)
+_LITERAL_PROMO_RE = re.compile(r"(?:开箱即用|即插即用|一站式|零代码|免配置|免安装)$")
+_LITERAL_TASK_RE = re.compile(r"(?:预约确认|客户反馈|信息收集)$")
+_NUMERIC_EVIDENCE_NOUN_RE = re.compile(
+    r"(?:家|人|名|个|户|台|套|条|次|年|月|日|天|小时|分钟|秒|"
+    r"用户|客户|企业|员工|团队|人员|资源|运营商|国家|地区|市场|分支机构|"
+    r"通道|节点|线路|专线|订单|账号|设备|终端|门店|城市|站点|服务|覆盖|"
+    r"回填率|到达率|可用性|成功率|真实性|投诉率|处理量|交易额|规模|范围|数量|成本|效率)"
+)
+
+
+def _is_observation_only_phrase(text: str) -> bool:
+    raw = (text or "").strip()
+    if not raw or raw == "__text__":
+        return True
+    if _CONTACT_ENDPOINT_RE.fullmatch(raw):
+        return False
+    if re.search(r"[、，,;/|]", raw):
+        if "/" in raw:
+            safe = re.sub(
+                r"\b(?:ISO/IEC|TCP/IP|HTTP/\d(?:\.\d+)?|SIP/2\.0)\b",
+                "",
+                raw,
+                flags=re.IGNORECASE,
+            )
+            if "/" not in safe:
+                return False
+        return True
+    if _LITERAL_HONOR_RE.search(raw):
+        return True
+    if _LITERAL_DOC_LABEL_RE.search(raw):
+        return True
+    if _LITERAL_PROMO_RE.search(raw):
+        return True
+    if _LITERAL_TASK_RE.search(raw):
+        return True
+    if _is_numeric_evidence_phrase(raw):
+        return True
+    if re.search(r"(?:及|和|与)", raw) and not _ENTITY_HINT_RE.search(raw):
+        return True
+    return False
+
+
+_LIST_SPLIT_RE = re.compile(r"[、，,;/|]+")
+
+
+def _split_list_like_text(text: str) -> list[str]:
+    raw = (text or "").strip().strip("。；;，,")
+    if not raw:
+        return []
+    if "等" in raw:
+        head = raw.split("等", 1)[0].strip()
+        if head and re.search(r"[、，,;/|]", head):
+            raw = head
+    if not re.search(r"[、，,;/|]", raw):
+        return [raw]
+    parts = [p.strip(" 。；;，,") for p in _LIST_SPLIT_RE.split(raw)]
+    cleaned = []
+    for part in parts:
+        part = " ".join(part.split()).strip()
+        if not part or part in {"及", "和", "与", "以及"}:
+            continue
+        cleaned.append(part)
+    return cleaned or [raw]
+
+
+def _is_numeric_evidence_phrase(text: str) -> bool:
+    raw = unicodedata.normalize("NFKC", str(text or "")).strip()
+    if not raw or not re.search(r"\d", raw):
+        return False
+    if re.fullmatch(r"[\d,\.]+(?:%|％|以上|以下|以内|左右|至|到)?", raw):
+        return True
+    if re.search(r"\d[\d,\.]*\s*[+＋]", raw) and _NUMERIC_EVIDENCE_NOUN_RE.search(raw):
+        return True
+    if re.search(r"\d+\s*[xX×*]\s*\d+", raw) and _NUMERIC_EVIDENCE_NOUN_RE.search(raw):
+        return True
+    if re.search(r"\d[\d,\.]*\s*(?:万|亿)\b", raw) and _NUMERIC_EVIDENCE_NOUN_RE.search(raw):
+        return True
+    if re.search(r"\d[\d,\.]*\s*(?:%|％|以上|以下|以内|左右|至|到)", raw) and _NUMERIC_EVIDENCE_NOUN_RE.search(raw):
+        return True
+    return False
+
+
+def _pretty_entity_name(entity_id: str) -> str:
+    name = entity_id.replace("_", " ").strip()
+    if name.isascii() and re.fullmatch(r"[A-Za-z][A-Za-z0-9._+\-/]*", name) and len(re.sub(r"[^A-Za-z]", "", name)) <= 6 and name == name.lower():
+        return name.upper()
+    return name
+
+
+def _is_literal_fact_object(text: str) -> bool:
+    raw = (text or "").strip()
+    if _is_observation_only_phrase(raw):
+        return True
+    if re.search(r"(等|等等|等类|相关|相关的|类等)$", raw):
+        return True
+    if _is_numeric_evidence_phrase(raw):
+        return True
+    if _LITERAL_VERB_RE.search(raw) and _LITERAL_METRIC_RE.search(raw):
+        return True
+    if re.search(r"\d", raw) and re.search(r"(覆盖|提升|提高|降低|减少|达到|超过|回填率|送达率|可用性|成功率|真实性|成本|效率|国家|地区|企业|用户|团队|员工|规模|范围|数量|分支机构)", raw):
+        return True
+    if len(raw) > 24 and not _looks_like_entity_candidate(raw):
+        return True
+    return False
+
+
+def _looks_like_entity_candidate(text: str) -> bool:
+    raw = (text or "").strip()
+    if not raw:
+        return False
+    if _CONTACT_ENDPOINT_RE.fullmatch(raw):
+        return True
+    if _is_observation_only_phrase(raw):
+        return False
+    if _is_numeric_evidence_phrase(raw):
+        return False
+    if re.fullmatch(r"(?:[A-Za-z]{2,}/\d+(?:\.\d+)?|[A-Za-z]{2,}/[A-Za-z]{2,}(?:/\d+(?:\.\d+)?)?)", raw):
+        return True
+    if re.fullmatch(r"[A-Za-z]{2,}/[A-Za-z]{2,}\s*\d+(?:\.\d+)?", raw):
+        return True
+    if _ENTITY_HINT_RE.search(raw):
+        return True
+    if len(raw) <= 12 and not re.search(r"[、，,;/|]", raw):
+        if not _LITERAL_VERB_RE.search(raw):
+            return True
+    if len(raw) <= 20 and re.search(r"(解决方案|管理体系|会员单位|研究院|平台|系统|中心)$", raw):
+        return True
+    return False
+
+
+def _expand_list_like_fact_edges(
+    edges: list[GraphEdge],
+    entity_index: dict[str, str],
+    entity_by_id: dict[str, GraphEntity],
+) -> list[GraphEdge]:
+    expanded: list[GraphEdge] = []
+    for edge in edges:
+        expanded.append(edge)
+        pieces = _split_list_like_text(edge.target)
+        if len(pieces) <= 1:
+            continue
+
+        resolved_targets: list[str] = []
+        for piece in pieces:
+            if _is_literal_fact_object(piece):
+                continue
+            norm = _normalize_entity_id(piece)
+            if not norm:
+                continue
+            resolved = entity_index.get(norm) or (norm if norm in entity_by_id else "")
+            if resolved:
+                resolved_targets.append(resolved)
+
+        for target_id in dict.fromkeys(resolved_targets):
+            expanded.append(
+                GraphEdge(
+                    id=_edge_id(edge.source, edge.relation, target_id),
+                    source=edge.source,
+                    relation=edge.relation,
+                    target=target_id,
+                    confidence=edge.confidence,
+                    source_file=edge.source_file,
+                    context=edge.context,
+                    category=edge.category,
+                )
+            )
+    return expanded
+
+
+def _build_entity_resolution_index(graph: KnowledgeGraph) -> dict[str, str]:
+    return build_entity_resolution_index(graph.entities)
+
+
+def _resolve_fact_entity(
+    graph: KnowledgeGraph,
+    entity_ref: str,
+    entity_index: dict[str, str],
+    entity_by_id: dict[str, GraphEntity],
+    *,
+    allow_contact_creation: bool = False,
+) -> tuple[str | None, bool]:
+    """Resolve against the frozen term pool; only materialize contact endpoints."""
+    resolved_existing = resolve_entity_reference(
+        entity_ref,
+        list(entity_by_id.values()),
+    )
+    if resolved_existing:
+        return resolved_existing, False
+
+    entity_id = normalize_entity_id(entity_ref)
+    if entity_id in entity_by_id:
+        return entity_id, False
+    if not entity_id:
+        return None, False
+
+    resolved = entity_index.get(entity_id)
+    if resolved:
+        return resolved, False
+    if not allow_contact_creation or not _CONTACT_ENDPOINT_RE.fullmatch(entity_ref.strip()):
+        return None, False
+
+    entity = GraphEntity(
+        id=entity_id,
+        name=_pretty_entity_name(entity_id),
+        type="contact" if _CONTACT_ENDPOINT_RE.fullmatch(entity_ref.strip()) else "term",
+        observations=[f"自动从事实抽取创建: {entity_ref}"],
+    )
+    graph.add_entity(entity)
+    entity_by_id[entity.id] = entity
+    entity_index[entity_id] = entity.id
+    entity_index[_normalize_entity_id(entity.name)] = entity.id
+    return entity.id, True
+
+
+def _infer_document_subject(
+    doc_text: str,
+    entities: list[GraphEntity],
+    source_file: str = "",
+) -> GraphEntity | None:
+    """Choose the most likely primary entity for document-level contact facts."""
+    text = _compact_match_text(doc_text)
+    source_name = _compact_match_text(Path(source_file).stem)
+    primary_candidates: list[tuple[float, GraphEntity]] = []
+    fallback_candidates: list[tuple[float, GraphEntity]] = []
+    for entity in entities:
+        if entity.type in {"contact", "acronym"}:
+            continue
+        name = entity.name.strip()
+        compact_name = _compact_match_text(name)
+        if len(compact_name) < 2 or compact_name not in text:
+            continue
+        occurrences = text.count(compact_name)
+        first_pos = text.find(compact_name)
+        is_primary_type = entity.type in {"product", "organization"}
+        type_bonus = 100 if is_primary_type else 0
+        title_bonus = 500 if compact_name in source_name else 0
+        short_penalty = 80 if len(compact_name) <= 4 else 0
+        length_bonus = min(len(compact_name), 30) / 10
+        early_bonus = 10 if first_pos >= 0 and first_pos < 1000 else 0
+        score = (
+            title_bonus
+            + type_bonus
+            + min(occurrences, 5) * 10
+            + length_bonus
+            + early_bonus
+            - short_penalty
+        )
+        (primary_candidates if is_primary_type else fallback_candidates).append((score, entity))
+    candidates = primary_candidates or fallback_candidates
+    if not candidates:
+        return None
+    return max(candidates, key=lambda item: (item[0], len(item[1].name)))[1]
+
+
+def _compact_match_text(value: str) -> str:
+    """Normalize harmless source/name formatting differences for matching."""
+    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", str(value or "")).lower())
+
+
+def _add_deterministic_contact_edges(
+    graph: KnowledgeGraph,
+    jobs: list[dict],
+    entity_index: dict[str, str],
+    entity_by_id: dict[str, GraphEntity],
+) -> int:
+    """Connect recovered contact entities to each document's primary entity."""
+    contacts = [entity for entity in graph.entities if entity.type == "contact"]
+    if not contacts:
+        return 0
+    added = 0
+    existing = {(edge.source, edge.relation, edge.target) for edge in graph.edges}
+    documents: dict[str, list[str]] = {}
+    for job in jobs:
+        source = job.get("base_source") or job.get("source_file", "")
+        documents.setdefault(source, []).append(job.get("doc_text", ""))
+
+    for source_file, chunks in documents.items():
+        document_text = "\n".join(chunks)
+        subject = _infer_document_subject(document_text, graph.entities, source_file)
+        if not subject:
+            continue
+        text = document_text
+        compact_text = _compact_match_text(text)
+        for contact in contacts:
+            if _compact_match_text(contact.name) not in compact_text:
+                continue
+            key = (subject.id, "has_contact", contact.id)
+            if key in existing:
+                continue
+            graph.add_edge(GraphEdge(
+                id=_edge_id(subject.id, "has_contact", contact.id),
+                source=subject.id,
+                relation="has_contact",
+                target=contact.id,
+                confidence="high",
+                source_file=source_file,
+                context=f"原文明确列出：{contact.name}",
+                category="contact",
+            ))
+            existing.add(key)
+            added += 1
+    return added
+
+
+def _append_fact_observation(entity: GraphEntity, relation: str, target: str, context: str) -> None:
+    snippet = f"事实证据({relation}): {_pretty_entity_name(target)}"
+    if context:
+        snippet += f"；证据: {context}"
+    if snippet not in entity.observations:
+        entity.observations.append(snippet)
+
+
 def _fact_retry_prompt(prompt: str, reason: str) -> str:
     return (
         f"{prompt}\n\n"
@@ -314,6 +785,10 @@ def _fact_retry_prompt(prompt: str, reason: str) -> str:
         "- Return ONLY valid JSON.\n"
         "- Keep each context between 10 and 60 Chinese characters.\n"
         "- Keep object under 30 characters.\n"
+        "- Subject must resolve to a provided glossary term; omit unsupported subjects.\n"
+        "- Use existing glossary terms as entity objects. Keep other objects as literal evidence, "
+        "except an explicit contact endpoint written as label:value.\n"
+        "- If one object contains multiple reusable concepts, split them into separate facts.\n"
         "- Do not include markdown, explanations, comments, or trailing commas.\n"
         "- If no supported facts exist, return {\"facts\": []}.\n"
         'Schema: {"facts":[{"subject":"...","predicate":"provides","object":"...",'
@@ -470,7 +945,9 @@ def process_facts(
     print("=" * 60)
 
     # Step 0: Load or init graph
-    graph = load_graph(client_dir)
+    # A forced facts run is a fresh materialization from the current term pool.
+    # Otherwise stale fact-created nodes would survive even after terms changed.
+    graph = None if force else load_graph(client_dir)
     if graph:
         print(f"\n[0] Loaded graph: {len(graph.entities)} entities, {len(graph.edges)} edges")
     else:
@@ -490,15 +967,14 @@ def process_facts(
     entities_text = "\n".join(entity_lines) if entity_lines else "(no terms yet)"
 
     if derive_only:
-        derive_term_glossary(graph, client_dir)
         save_graph(graph, client_dir)
-        print(f"\nDerived views regenerated.")
+        print("\nGraph saved. term_glossary.json was preserved as the terms-stage entity pool.")
         return {"derived": True}
 
     # Step 1: Build prompts
     print(f"\n[1/4] Building prompts...")
     if max_chars is None:
-        max_chars = int(os.environ.get("DOC2GEO_FACT_MAX_CHARS", "5000"))
+        max_chars = int(os.environ.get("DOC2GEO_FACT_MAX_CHARS", "4000"))
     overlap_chars = int(os.environ.get("DOC2GEO_FACT_OVERLAP_CHARS", "80"))
     jobs = build_fact_prompts(
         str(text_sections_path),
@@ -557,38 +1033,74 @@ def process_facts(
     # Step 3: Dedup
     print(f"\n[3/4] Deduplicating...")
     deduped = dedup_edges(all_edges)
-    print(f"  {len(all_edges)} → {len(deduped)}")
+    print(f"  {len(all_edges)} -> {len(deduped)}")
+
+    entity_index = _build_entity_resolution_index(graph)
+    entity_by_id = {e.id: e for e in graph.entities}
+    expanded = _expand_list_like_fact_edges(deduped, entity_index, entity_by_id)
+    if len(expanded) != len(deduped):
+        print(f"  [INFO] expanded list-like fact objects: {len(deduped)} -> {len(expanded)}")
+    deduped = dedup_edges(expanded)
 
     # Step 4: Merge and save
     print(f"\n[4/4] Merging into graph...")
-    existing_ids = {e.id for e in graph.entities}
+    created_entities = 0
+    skipped_text_objects = 0
+    skipped_unresolved_sources = 0
     for e in deduped:
-        # A graph edge is only valid when both endpoints are nodes. Fact
-        # extraction may introduce a previously unseen object, so materialize
-        # both source and target instead of leaving an unresolvable edge for
-        # Neo4j import. __text__ remains a deliberate virtual definition node.
-        endpoints = (
-            (e.source, f"自动从事实抽取创建（作为源）: {e.relation} → {e.target}"),
-            (e.target, f"自动从事实抽取创建（作为目标）: {e.source} → {e.relation}"),
+        source_id, source_created = _resolve_fact_entity(
+            graph,
+            e.source,
+            entity_index,
+            entity_by_id,
         )
-        for entity_id, observation in endpoints:
-            if entity_id == "__text__" or entity_id in existing_ids:
-                continue
-            print(f"  + auto-create entity: {entity_id}")
-            graph.add_entity(GraphEntity(
-                id=entity_id,
-                name=entity_id,
-                type="term",
-                observations=[observation],
-            ))
-            existing_ids.add(entity_id)
+        if not source_id:
+            skipped_unresolved_sources += 1
+            continue
+
+        target_id, target_created = _resolve_fact_entity(
+            graph,
+            e.target,
+            entity_index,
+            entity_by_id,
+            allow_contact_creation=True,
+        )
+        if not target_id:
+            skipped_text_objects += 1
+            src_entity = entity_by_id.get(source_id)
+            if src_entity:
+                _append_fact_observation(src_entity, e.relation, e.target, e.context)
+            continue
+
+        if source_id == target_id:
+            continue
+
+        if source_created:
+            created_entities += 1
+            print(f"  + auto-create entity: {source_id}")
+        if target_created:
+            created_entities += 1
+            print(f"  + auto-create entity: {target_id}")
+
+        e.source = source_id
+        e.target = target_id
+        e.id = _edge_id(source_id, e.relation, target_id)
         graph.add_edge(e)
+
+    contact_edges_added = _add_deterministic_contact_edges(
+        graph,
+        jobs,
+        entity_index,
+        entity_by_id,
+    )
+    if contact_edges_added:
+        print(f"  [INFO] added {contact_edges_added} deterministic contact edge(s)")
+
     sources = set(graph.source_docs)
     sources.update(_base_source_name(j["source_file"]) for j in jobs)
     graph.source_docs = sorted(sources)
     try:
         save_graph(graph, client_dir)
-        derive_term_glossary(graph, client_dir)
     except Exception as e:
         fallback = tempfile.mktemp(suffix="_knowledge_graph_fallback.json")
         with open(fallback, "w", encoding="utf-8") as f:
@@ -600,6 +1112,12 @@ def process_facts(
     elapsed = time.time() - t0
     cost_cny = (tok_in / 1_000_000 * 1.0) + (tok_out / 1_000_000 * 4.0)
 
+    if skipped_text_objects:
+        print(f"  [INFO] {skipped_text_objects} literal fact object(s) stored as observations")
+    if skipped_unresolved_sources:
+        print(f"  [INFO] {skipped_unresolved_sources} fact row(s) skipped due to unresolved source entity")
+    if created_entities:
+        print(f"  [INFO] {created_entities} new entity(ies) materialized from fact objects")
     print(f"\n  Graph: {len(graph.entities)} entities, {len(graph.edges)} edges (+{len(deduped)} new)")
     print(f"\n── Token / Cost ──")
     print(f"  Input:  {tok_in:>8,}")
@@ -613,6 +1131,7 @@ def process_facts(
         "client": client_path.name,
         "prompts": len(jobs),
         "new_edges": len(deduped),
+        "contact_edges": contact_edges_added,
         "total_edges": len(graph.edges),
         "total_entities": len(graph.entities),
         "input_tokens": tok_in,

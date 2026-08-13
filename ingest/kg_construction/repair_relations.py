@@ -53,6 +53,55 @@ def _candidate_id(original_id: str, source: str, relation: str, target: str) -> 
     return f"repair_{hashlib.sha1(raw).hexdigest()[:16]}"
 
 
+def _shorten(text: str, limit: int = 180) -> str:
+    value = " ".join(str(text or "").split())
+    if len(value) <= limit:
+        return value
+    return value[: max(0, limit - 1)] + "…"
+
+
+def _entity_context_block(
+    kg: dict[str, Any],
+    entity_map: dict[str, dict[str, Any]],
+    entity_id: str,
+    max_observations: int = 4,
+    max_relations: int = 4,
+) -> str:
+    entity = entity_map.get(entity_id, {})
+    if not entity:
+        return f"id={entity_id}; name=; type="
+
+    name = entity.get("name", "")
+    entity_type = entity.get("type", "")
+    lines = [f"id={entity.get('id', '')}; name={name}; type={entity_type}"]
+
+    observations = [str(obs).strip() for obs in (entity.get("observations", []) or []) if str(obs).strip()]
+    if observations:
+        lines.append("observations:")
+        for obs in observations[:max_observations]:
+            lines.append(f"  - {_shorten(obs)}")
+
+    relations: list[str] = []
+    for edge in kg.get("edges", []):
+        if edge.get("source") == entity_id and edge.get("target") != "__text__":
+            other = entity_map.get(edge.get("target", ""), {})
+            other_name = other.get("name", "") or other.get("id", "")
+            relations.append(
+                f"  - out {edge.get('relation', '')} -> {other_name}; context={_shorten(edge.get('context', ''), 140)}"
+            )
+        elif edge.get("target") == entity_id and edge.get("source") != "__text__":
+            other = entity_map.get(edge.get("source", ""), {})
+            other_name = other.get("name", "") or other.get("id", "")
+            relations.append(
+                f"  - in {edge.get('relation', '')} <- {other_name}; context={_shorten(edge.get('context', ''), 140)}"
+            )
+    if relations:
+        lines.append("local_relations:")
+        lines.extend(relations[:max_relations])
+
+    return "\n".join(lines)
+
+
 def repair_rejected_relations(
     client_dir: str,
     model: str | None = None,
@@ -92,9 +141,11 @@ def repair_rejected_relations(
 
     system = """You repair rejected knowledge-graph relations conservatively.
 Use only the two existing endpoint IDs supplied by the user. You may reverse
-their direction and/or choose a different allowed relation. If the evidence
-does not clearly support a corrected relation, choose drop. Never invent a
-new entity, fact, or relation not supported by the supplied evidence.
+their direction and/or choose a different allowed relation. Base your decision
+only on the evidence blocks in the prompt: source entity evidence, target entity
+evidence, original rejected context, and audit reason. If the evidence does not
+directly support a corrected relation, choose drop. Never infer a relation from
+general domain knowledge, product category, or loose co-occurrence.
 Return only JSON."""
 
     for index, edge in enumerate(rejected, start=1):
@@ -107,13 +158,14 @@ Return only JSON."""
 source={source}
 relation={edge.get("relation", "")}
 target={target}
-audit_reason={edge.get("audit_reason", "")}
-original_context={edge.get("context", "")}
+audit_reason={_shorten(edge.get("audit_reason", ""), 240)}
+original_context={_shorten(edge.get("context", ""), 240)}
 
-Endpoint A:
-{_entity_summary(source_entity)}
-Endpoint B:
-{_entity_summary(target_entity)}
+Source entity evidence:
+{_entity_context_block(kg, entity_map, source)}
+
+Target entity evidence:
+{_entity_context_block(kg, entity_map, target)}
 
 Allowed relations: {", ".join(sorted(VALID_RELATIONS))}
 

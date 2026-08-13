@@ -60,8 +60,14 @@ def _semantic_edge_count_for(
     return count
 
 
-def _has_variant_edge(entity_id: str, edges: list[GraphEdge]) -> bool:
-    return any(e.source == entity_id and e.relation == "has_variant" for e in edges)
+def _has_variant(entity: GraphEntity, edges: list[GraphEdge]) -> bool:
+    """Accept both legacy alias edges and current alias observations."""
+    if any(e.source == entity.id and e.relation == "has_variant" for e in edges):
+        return True
+    return any(
+        re.match(r"^(?:变体|别名)(?:\([^)]*\))?\s*[:：]\s*\S+", observation)
+        for observation in entity.observations
+    )
 
 
 def _has_definition_observation(entity: GraphEntity) -> bool:
@@ -92,7 +98,7 @@ def detect_structural_gaps(graph: KnowledgeGraph) -> list[KnowledgeGap]:
         total_edges = edge_count_cache[eid]
         semantic_edges = semantic_count_cache[eid]
         has_obs = _has_definition_observation(entity)
-        has_var = _has_variant_edge(eid, graph.edges)
+        has_var = _has_variant(entity, graph.edges)
 
         # Rule 1: Orphan — entity with no edges AND no definition
         if total_edges == 0 and not has_obs:

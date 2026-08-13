@@ -8,8 +8,8 @@
 
 纯 Python 解析管道，无 LLM 参与。将原始文档转化为结构化 JSON。
 
-- 支持格式：.docx, .pdf, .pptx, .xlsx, .md
-- MinerU 可作为 PDF/PPT/DOC/Excel 的可选后端解析器
+- 支持格式：.docx, .pdf, .pptx, .xlsx, .md, .png, .jpg, .jpeg
+- MinerU 可作为 PDF/DOCX/PPTX/XLSX/图片 的后端解析器；图片（PNG/JPG/JPEG）自动使用 OCR 模式
 - 输出：text_sections.json, parameters.json, document_outline.json, ingest_summary.json
 
 ### Layer 2: LLM 编排层
@@ -24,7 +24,7 @@
 - 修复终审：二次审核修复候选边
 - CSV 导出与 Neo4j 导入
 - Milvus RAG 构建
-- 文章生成与评估
+- 文章生成与评估（生成文章中禁止暴露知识图谱结构表述，需将关系内化为自然语言技术描述）
 
 ### Layer 3: Web Service（规划中）
 
@@ -57,12 +57,13 @@ pipeline.py 中的 build_steps 函数定义了以下步骤（按顺序）：
    - 关键设计：
      - 直接 LLM API 调用（ingest/llm/client.py，零依赖 stdlib only，OpenAI 兼容）
      - 先按 source_file 聚合，渲染 section/paragraph/table 为连续文本
-     - 按 max_chars（默认 1000）粗切为大块
+     - 按 max_chars 粗切为大块
      - 每个 chunk 只匹配当前片段中出现的术语作为 subject 候选
+     - **主体实体自动注入**：`_detect_primary_entity()` 通过文档频率×5 + 中文名含"公司"+10 等评分自动识别客户公司实体，即使文档未显式提及公司名也强制注入到实体列表中，使使命/愿景/价值观等隐含属性能关联到公司
+     - **实体池锁定**：术语阶段为唯一实体入口；事实阶段不可创建新实体，仅允许为显式联系方式（如"咨询热线:400-999-8488"）创建 contact 实体
+     - `term_glossary.json` 作为纯术语快照保留，事实/关系阶段不覆写
      - 失败的 chunk 递归拆小重试（深度限制 3 层）
      - 断点续跑：.fact.response.json 缓存，--resume 跳过已处理
-     - 事实抽取可能引入新实体（自动创建 source/target 实体）
-     - 双向同步：save_graph() + derive_term_glossary() 保持图谱与术语表一致
 
 5. **relations**: 抽取概念关系并合并进 knowledge_graph.json
    - 命令: `python -m ingest.relation_extraction.orchestrator --client-dir <dir> --execute --resume`
@@ -138,6 +139,7 @@ python -m ingest.agent --client-dir <dir> --mode safe
 - 可识别的失败类型：依赖缺失、配置缺失、编码错误、临时文件、LLM 瞬态失败、连接失败、嵌入模型缺失、修复状态过期、Neo4j 未解析边、代码错误
 - 可选的 LLM 诊断器：作为规则诊断的第二意见
 - 可选的外部修复：--allow-claude（Claude CLI）、--allow-pi（Pi Agent）
+- Pi Agent 实时输出：invoke_pi 使用 Popen + 独立线程逐行流式输出 stdout/stderr，运行过程中可实时查看流水线进度
 
 ## 项目结构
 
@@ -150,6 +152,7 @@ ingest/
 ├── quality.py                  # 解析质量评估
 ├── validate.py                 # 输出校验
 ├── section_text.py             # section/表格渲染为文本的辅助函数
+├── entity_resolution.py        # 实体解析（别名提取、ID规范化、引用解析）
 ├── pipeline.py                 # 端到端 pipeline 编排器
 ├── parsers/
 │   ├── __init__.py             # 解析器注册 + MinerU 集成
@@ -181,6 +184,7 @@ ingest/
 │   ├── audit_relations.py      # AI 关系审计（支持 --only-pending）
 │   ├── repair_relations.py     # 受约束的关系修复
 │   ├── merge_and_export.py     # 合并导出 CSV
+│   ├── merge_runs.py           # 多轮运行结果合并
 │   ├── import_to_neo4j.py      # Neo4j 导入
 │   ├── visualization.py        # FastAPI 可视化后端
 │   ├── kg_viewer.html          # D3.js 可视化前端
@@ -345,7 +349,7 @@ python -m ingest.pipeline --no-execute-ai
 - `--skip-rag`：不构建 Milvus RAG
 - `--skip-gaps`：不生成知识缺口报告
 - `--structural-gaps-only`：只做零成本的结构性缺口检测
-- `DOC2GEO_USE_MINERU=required`：PDF 必须使用 MinerU 的 pipeline 后端解析；DOCX/PPTX/XLSX 继续使用内置 parser
+- `DOC2GEO_USE_MINERU=required`：PDF/DOCX/PPTX/XLSX/图片优先使用 MinerU 后端解析（图片自动 OCR 模式）；MD 继续使用内置 parser
 - `--collection my_collection`：覆盖默认的 `{client}_rag` Milvus collection 名称
 - `--rag-rebuild`：删除已有 Milvus Collection 后从零构建
 - `DOC2GEO_IMPORT_NEO4J=true`：启用 Neo4j 导入
@@ -426,11 +430,19 @@ python -m ingest.rag_build.test_rag
 
 ## 重要约束
 
+- 实体池锁定：术语抽取阶段为唯一实体入口；事实/关系阶段不可创建新实体，仅允许为显式联系方式（如"咨询热线:400-999-8488"）创建 contact 实体
+- `term_glossary.json` 作为纯术语快照保留，事实/关系阶段不覆写
+- 主体实体自动检测：事实抽取时通过文档频率+名称评分自动识别客户公司实体，即使文档未提公司名也注入实体列表
+- 缺口处理优先级：missing_definition > orphan_entity > no_semantic_relations > low_connectivity > missing_variant
+- 禁止关联扩展：只能使用原文中明确提到的概念查找知识图谱实体，不可因图谱中 A 与 B 有关联就引入 B 的内容
+- 生成文章中禁止出现暴露知识图谱结构的表述（如 `--[relation]-->`、`正如知识图谱中...`），需将关系内化为自然语言
 - 原始 `knowledge_graph.json` 文件只读，所有变更写入 `knowledge_graph_enhanced.json`
 - AI 生成的观察用 `定义(补齐):` 或 `变体(补齐):` 前缀区分
 - AI 生成的边必须包含 `confidence: "ai_generated"` 区分原始边的 `confidence: "medium"`
 - 审计结果直接写入边对象的 `audit_verdict` ("pass"/"reject") 和 `audit_reason` 字段
 - `reject` 和 `pending` 的边不会导出到 CSV
+- 所有结构化抽取的 LLM 调用禁用 thinking 模式（`thinking: {"type": "disabled"}`），防止 JSON 截断
+- 术语抽取使用单次 LLM 调用（非双调用取并集）
 - Neo4j 按客户隔离，只清空当前客户的数据
 - 不编辑 `.env` 密钥、API key 或密码
 - 不删除 `clients/*/raw_docs` 文件（除 `~$` Office 临时文件）

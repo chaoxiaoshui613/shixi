@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Iterable
 
 
-SUPPORTED_DOCS = {".docx", ".pdf", ".pptx", ".xlsx", ".md", ".markdown"}
+SUPPORTED_DOCS = {".docx", ".pdf", ".pptx", ".xlsx", ".md", ".markdown", ".png", ".jpg", ".jpeg"}
 
 
 def load_dotenv(path: Path) -> None:

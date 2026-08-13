@@ -9,7 +9,7 @@ class Term:
     """A single term entry in the glossary."""
     term: str
     plain: str
-    category: str  # acronym | jargon | concept | product
+    category: str  # acronym | jargon | concept | product | contact
     source: str = ""
     variants: list[str] = field(default_factory=list)
 
