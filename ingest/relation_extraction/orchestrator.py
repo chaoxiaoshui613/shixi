@@ -25,6 +25,7 @@ from pathlib import Path
 
 from ingest.llm import LLMClient
 from ingest.llm.client import get_reasoning_effort
+from ingest.extraction_input import extraction_sections_path
 from ingest.section_text import (
     section_body_blocks,
     section_heading_line,
@@ -41,7 +42,7 @@ from ingest.fact_extraction.service import (
     save_graph,
 )
 from ingest.relation_extraction.service import parse_concept_relations
-from ingest.entity_resolution import aliases_from_observations
+from ingest.entity_resolution import aliases_from_observations, normalize_entity_key
 
 
 def _build_system_prompt() -> str:
@@ -60,7 +61,11 @@ def _build_system_prompt() -> str:
         "3. confidence: high = explicitly stated, medium = clearly implied, low = inferred\n"
         "4. context: quote the exact sentence(s) supporting this relation (Chinese, 10-100 chars)\n"
         "5. Only extract relations with clear supporting text — don't invent\n"
-        "6. Prioritize non-obvious relations that add knowledge beyond term definitions\n\n"
+        "6. A dated statement, timeline item, sequential log, or table row may mention multiple terms "
+        "without asserting a relationship between them. Never infer depends_on, part_of, is_a, or any "
+        "other relation from co-occurrence in such a record. Extract only when the same evidence explicitly "
+        "states the relation.\n"
+        "7. Prioritize non-obvious relations that add knowledge beyond term definitions\n\n"
         "Return ONLY valid JSON. No explanations, no markdown fences, no preamble — "
         'start directly with {"relations":\n'
         '{"relations": [\n'
@@ -70,6 +75,30 @@ def _build_system_prompt() -> str:
 
 
 SYSTEM_PROMPT = _build_system_prompt()
+
+_TEMPORAL_MARKER_RE = re.compile(
+    r"(?<!\d)(?:19|20)\d{2}"
+    r"(?:\s*(?:年|[./-])\s*\d{1,2}"
+    r"(?:\s*(?:月|[./-])\s*\d{1,2}(?:日)?)?)?"
+    r"(?!\d)|\bQ[1-4]\b",
+    re.IGNORECASE,
+)
+_RELATION_EVIDENCE_CUES: dict[str, re.Pattern] = {
+    "is_a": re.compile(r"(?:是|属于|一种|类别|类型|为)"),
+    "part_of": re.compile(r"(?:组成|构成|部件|部分|包含|由.+组成)"),
+    "depends_on": re.compile(r"(?:依赖|依靠|前提|需要|基于)"),
+    "enhances": re.compile(r"(?:提升|增强|改善|优化)"),
+    "competes_with": re.compile(r"(?:竞品|竞争|对标)"),
+    "synonym_of": re.compile(r"(?:又称|也称|简称|别名|即)"),
+}
+
+
+def _is_temporal_cooccurrence_relation(edge: GraphEdge) -> bool:
+    context = str(edge.context or "")
+    if not _TEMPORAL_MARKER_RE.search(context):
+        return False
+    cue = _RELATION_EVIDENCE_CUES.get(edge.relation)
+    return bool(cue and not cue.search(context))
 
 
 def build_relation_prompts(
@@ -241,12 +270,17 @@ def _split_text(text: str, max_chars: int) -> list[str]:
 
 
 def _matching_entities_for_chunk(entities: list[GraphEntity], doc_text: str) -> list[GraphEntity]:
-    text_lower = doc_text.lower()
+    text_key = normalize_entity_key(doc_text)
     matches = []
     seen = set()
     for entity in entities:
+        if entity.type == "event":
+            continue
         names = [entity.name.strip(), *aliases_from_observations(entity.observations)]
-        if not any(name and name.lower() in text_lower for name in names):
+        if not any(
+            (name_key := normalize_entity_key(name)) and name_key in text_key
+            for name in names
+        ):
             continue
         if entity.id in seen:
             continue
@@ -284,6 +318,7 @@ def _relation_retry_prompt(prompt: str, reason: str) -> str:
         "- Return ONLY valid JSON.\n"
         "- Use only the listed glossary terms as subject and object.\n"
         "- Include only relations directly supported by the document text.\n"
+        "- Never infer a relation from terms that only co-occur in a dated record or chronological list.\n"
         "- If no relation is supported, return {\"relations\": []}.\n"
         "- Do not include markdown, comments, or trailing commas.\n"
         'Schema: {"relations":[{"subject":"...","relation":"uses","object":"...",'
@@ -423,14 +458,15 @@ def process_relations(
     client_path = Path(client_dir)
     chunks_dir = client_path / "knowledge" / "chunks"
     prompts_dir = chunks_dir / "relations"
-    text_sections_path = chunks_dir / "text_sections.json"
+    text_sections_path = extraction_sections_path(client_path)
 
     if not text_sections_path.exists():
-        raise FileNotFoundError(f"text_sections.json not found: {text_sections_path}")
+        raise FileNotFoundError(f"extraction sections not found: {text_sections_path}")
 
     print("=" * 60)
     print(f"Relation Extraction — {client_path.name}")
     print("=" * 60)
+    print(f"  Extraction input: {text_sections_path.name}")
 
     graph = load_graph(client_dir)
     if not graph or not graph.entities:
@@ -499,6 +535,13 @@ def process_relations(
     print("\n[3/4] Deduplicating...")
     deduped = dedup_edges(all_edges)
     print(f"  {len(all_edges)} -> {len(deduped)}")
+    temporal_filtered = [
+        edge for edge in deduped
+        if not _is_temporal_cooccurrence_relation(edge)
+    ]
+    if len(temporal_filtered) != len(deduped):
+        print(f"  [INFO] dropped {len(deduped) - len(temporal_filtered)} dated co-occurrence relation(s)")
+    deduped = temporal_filtered
     print("\n[4/4] Merging into graph...")
     for e in deduped:
         graph.add_edge(e)

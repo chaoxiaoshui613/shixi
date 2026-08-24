@@ -48,6 +48,7 @@ class GraphEdge:
     source_file: str = ""
     context: str = ""  #原文证据片段
     category: str = ""  # capability | requirement | architecture | ...
+    raw_target: str = ""  # Fact-stage literal object before ID normalization
 
     def to_dict(self) -> dict:
         d = asdict(self)
@@ -117,6 +118,8 @@ HAS_VARIANT = "has_variant"         # term → alternative name/alias
 
 # Phase 2b: Fact card predicates
 FACT_PREDICATES = {
+    "has_attribute":  "具有静态属性、指标或描述",
+    "has_event":      "发生带时间锚点的事件或状态变化",
     "provides":       "提供某项能力或功能",
     "requires":       "需要前置条件或依赖",
     "prevents":       "防御某种攻击或威胁",

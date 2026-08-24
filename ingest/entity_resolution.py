@@ -179,6 +179,10 @@ def _record_names(record: _Record) -> set[str]:
 def _type_compatible(a: str, b: str) -> bool:
     a = (a or "term").lower()
     b = (b or "term").lower()
+    if "event" in {a, b}:
+        # Event identity includes its evidence and time anchor; same labels in
+        # different records must never be collapsed by name similarity.
+        return False
     if a == b or "term" in {a, b}:
         return True
     if "contact" in {a, b}:
@@ -560,8 +564,12 @@ def resolve_graph(
     for key, canonical in alias_index.items():
         if canonical not in records:
             continue
+        if records[canonical].entity_type == "event":
+            continue
         for entity_id, record in records.items():
             if entity_id == canonical:
+                continue
+            if record.entity_type == "event":
                 continue
             if key == normalize_entity_key(record.name):
                 candidates.append({"a_id": canonical, "b_id": entity_id, "reason": "explicit-alias", "auto": False, "score": 1.0})

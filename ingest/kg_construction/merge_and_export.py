@@ -35,17 +35,22 @@ from ingest.pipeline import load_dotenv
 def merge_and_export(client_dir: str, kg_file: str = "", filter_reject: bool = True) -> None:
     """Merge knowledge graph (with optional legacy fills) and export to CSV."""
     # --- Resolve input file ---
-    # Priority: explicit --kg-file > knowledge_graph_enhanced.json > knowledge_graph.json
+    # Priority: explicit --kg-file > current enhanced graph > current raw graph.
     # Rationale: fill_gaps.py always writes to _enhanced.json, and audit_relations.py tags
     # edges in-place on _enhanced.json. So the canonical post-fill/audit file is enhanced.
     if kg_file:
         kg_path = Path(kg_file)
     else:
-        kg_path = Path(client_dir) / "knowledge" / "knowledge_graph_enhanced.json"
-        if not kg_path.exists():
-            kg_path = Path(client_dir) / "knowledge" / "knowledge_graph.json"
+        raw_path = Path(client_dir) / "knowledge" / "knowledge_graph.json"
+        enhanced_path = Path(client_dir) / "knowledge" / "knowledge_graph_enhanced.json"
+        if not enhanced_path.exists():
+            kg_path = raw_path
             print(f"增强版不存在，回退到原始知识图谱: {kg_path}")
+        elif raw_path.exists() and raw_path.stat().st_mtime > enhanced_path.stat().st_mtime:
+            kg_path = raw_path
+            print(f"增强版早于当前原始图谱，回退到原始知识图谱: {kg_path}")
         else:
+            kg_path = enhanced_path
             print(f"使用增强版知识图谱: {kg_path}")
 
     import_dir = Path(client_dir) / "knowledge" / "import"

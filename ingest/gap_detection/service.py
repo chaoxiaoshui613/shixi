@@ -89,6 +89,10 @@ def detect_structural_gaps(graph: KnowledgeGraph) -> list[KnowledgeGap]:
     semantic_count_cache: dict[str, int] = {}
 
     for entity in graph.entities:
+        # Events are closed evidence records. Their intentionally small local
+        # neighborhoods are not missing-knowledge signals.
+        if entity.type == "event":
+            continue
         eid = entity.id
         if eid not in edge_count_cache:
             edge_count_cache[eid] = _edge_count_for(eid, graph.edges)
@@ -186,6 +190,8 @@ def cluster_entities(
     type_order = ["product", "concept", "acronym", "jargon", "term"]
     by_type: dict[str, list[GraphEntity]] = {}
     for e in entities:
+        if e.type == "event":
+            continue
         by_type.setdefault(e.type, []).append(e)
 
     clusters: list[list[GraphEntity]] = []

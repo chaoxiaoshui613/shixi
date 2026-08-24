@@ -36,7 +36,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, Query
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from neo4j import GraphDatabase
 
 from ingest.pipeline import load_dotenv
@@ -72,6 +72,27 @@ def _client_id(client_id: str | None = None) -> str:
     return client_id or getattr(app.state, "client_id", "")
 
 
+def _matching_observation(raw_observations: str | None, query: str) -> str:
+    """Return the first observation containing the query for search-result context."""
+    if not query or not raw_observations:
+        return ""
+
+    try:
+        observations = json.loads(raw_observations)
+    except (TypeError, json.JSONDecodeError):
+        observations = [raw_observations]
+
+    if not isinstance(observations, list):
+        observations = [observations]
+
+    needle = query.casefold()
+    for observation in observations:
+        text = str(observation).strip()
+        if needle in text.casefold():
+            return text
+    return ""
+
+
 @app.get("/", response_class=HTMLResponse)
 async def index():
     """Serve the D3.js frontend (kg_viewer.html)."""
@@ -92,6 +113,39 @@ async def get_clients():
         )
         clients = [{"clientId": r["client_id"], "entityCount": r["entity_count"]} for r in rows]
     return {"defaultClientId": default_client_id, "clients": clients}
+
+
+@app.delete("/api/clients/{client_id}")
+async def delete_client(client_id: str):
+    """Delete all entities and relations for a given client_id."""
+    if not client_id:
+        return JSONResponse(status_code=400, content={"error": "client_id is required"})
+
+    with neo4j_session() as session:
+        ent_count = session.run(
+            "MATCH (n:Entity {client_id: $cid}) RETURN count(n) AS c",
+            {"cid": client_id},
+        ).single()["c"]
+        rel_count = session.run(
+            "MATCH ()-[r]->() WHERE r.client_id = $cid RETURN count(r) AS c",
+            {"cid": client_id},
+        ).single()["c"]
+
+        session.run(
+            "MATCH ()-[r]->() WHERE r.client_id = $cid DELETE r",
+            {"cid": client_id},
+        )
+        session.run(
+            "MATCH (n:Entity {client_id: $cid}) DELETE n",
+            {"cid": client_id},
+        )
+
+    return {
+        "deleted": True,
+        "client_id": client_id,
+        "entities_removed": ent_count,
+        "relations_removed": rel_count,
+    }
 
 
 @app.get("/api/stats")
@@ -119,19 +173,22 @@ async def get_stats(client_id: str = Query("", description="Client ID override")
 
 @app.get("/api/entities")
 async def search_entities(
-    q: str = Query("", description="Search query for entity name"),
+    q: str = Query("", description="Search entity name, ID, type, or observations"),
     type_filter: str = Query("", description="Filter by entity type"),
     limit: int = Query(50, description="Max results"),
     offset: int = Query(0, description="Offset for pagination"),
     client_id: str = Query("", description="Client ID override"),
 ):
-    """Search entities with optional type filter."""
+    """Search entities and their stored observations with an optional type filter."""
     cid = _client_id(client_id)
     with neo4j_session() as session:
         if q:
             query = (
                 "MATCH (n:Entity {client_id: $client_id}) "
-                "WHERE (n.name CONTAINS $q OR n.id CONTAINS $q) "
+                "WHERE (toLower(coalesce(n.name, '')) CONTAINS toLower($q) "
+                "OR toLower(coalesce(n.id, '')) CONTAINS toLower($q) "
+                "OR toLower(coalesce(n.type, '')) CONTAINS toLower($q) "
+                "OR toLower(coalesce(n.observations, '')) CONTAINS toLower($q)) "
             )
             params = {"q": q, "client_id": cid}
             if type_filter:
@@ -156,11 +213,25 @@ async def search_entities(
         entities = []
         for r in results:
             obs = r["observations"] or "[]"
+            matched_fields = []
+            needle = q.casefold()
+            if needle:
+                if needle in str(r["name"] or "").casefold():
+                    matched_fields.append("name")
+                if needle in str(r["id"] or "").casefold():
+                    matched_fields.append("id")
+                if needle in str(r["type"] or "").casefold():
+                    matched_fields.append("type")
+            matched_observation = _matching_observation(obs, q)
+            if matched_observation:
+                matched_fields.append("observation")
             entities.append({
                 "id": r["id"],
                 "name": r["name"],
                 "type": r["type"],
                 "observations": obs,
+                "matchedFields": matched_fields,
+                "matchedObservation": matched_observation,
             })
     return {"entities": entities, "total": len(entities)}
 

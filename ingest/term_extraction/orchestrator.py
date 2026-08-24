@@ -25,6 +25,7 @@ from dataclasses import dataclass, field
 
 from ingest.llm.client import LLMClient, get_reasoning_effort
 from ingest.entity_resolution import append_resolution_report, resolve_terms
+from ingest.extraction_input import extraction_sections_path
 from ingest.section_text import section_to_text as render_section_to_text
 from ingest.term_extraction.service import (
     build_and_save_glossary,
@@ -487,18 +488,23 @@ def process_all(
     client_path = Path(client_dir)
     chunks_dir = client_path / "knowledge" / "chunks"
     prompts_dir = chunks_dir / "prompts"
-    text_sections_path = chunks_dir / "text_sections.json"
+    text_sections_path = extraction_sections_path(client_path)
 
     if not text_sections_path.exists():
-        raise FileNotFoundError(f"text_sections.json not found: {text_sections_path}")
+        raise FileNotFoundError(f"extraction sections not found: {text_sections_path}")
 
     print("=" * 60)
     print(f"Orchestrator: {client_path.name}")
     print("=" * 60)
+    print(f"  Extraction input: {text_sections_path.name}")
 
-    # Completion guard: skip if term_glossary.json already has terms
+    # Completion guard: rerun whenever the selected extraction input is newer.
     glossary_path = client_path / "knowledge" / "term_glossary.json"
-    if glossary_path.exists() and not force:
+    input_is_newer = (
+        glossary_path.exists()
+        and text_sections_path.stat().st_mtime > glossary_path.stat().st_mtime
+    )
+    if glossary_path.exists() and not force and not input_is_newer:
         try:
             existing = json.loads(glossary_path.read_text(encoding="utf-8"))
             existing_terms = existing.get("terms", []) if isinstance(existing, dict) else []
@@ -508,6 +514,8 @@ def process_all(
                 return {"skipped": True, "reason": "already_exists", "term_count": len(existing_terms)}
         except Exception:
             pass  # Corrupted or empty, re-run
+    elif input_is_newer and not force:
+        print("  Extraction input is newer than term_glossary.json; rebuilding terms.")
 
     # Step 1: Build prompts
     print("\n[1/3] Building extraction prompts...")
@@ -537,8 +545,9 @@ def process_all(
         all_llm_outputs: list[dict] = []
         failed_jobs: list[str] = []
 
+        use_cache = resume and not force
         for i, job in enumerate(jobs):
-            if resume:
+            if use_cache:
                 cached = prompts_dir / f"{_safe_name(job.source_file)}.response.json"
                 if cached.exists():
                     try:
@@ -551,7 +560,7 @@ def process_all(
 
             print(f"  [{i + 1}/{len(jobs)}] {job.source_file} ...", end=" ", flush=True)
             try:
-                wrapper = _execute_term_job(job, prompts_dir, provider, model, claude_cmd, resume)
+                wrapper = _execute_term_job(job, prompts_dir, provider, model, claude_cmd, use_cache)
                 terms = wrapper.get("terms", [])
                 all_llm_outputs.append(wrapper)
                 print(f"{len(terms)} terms OK")

@@ -161,6 +161,33 @@ _CONTACT_LABEL_RE = re.compile(
     re.IGNORECASE,
 )
 
+_IDENTIFIER_CONTEXT_RE = re.compile(
+    r"(?:\u4e13\u5229(?:\u53f7|\u7f16\u53f7|\u7533\u8bf7\u53f7|\u516c\u544a\u53f7)|"
+    r"\u8bc1\u4e66(?:\u53f7|\u7f16\u53f7)|"
+    r"\u62a5\u544a(?:\u53f7|\u7f16\u53f7)|"
+    r"\u767b\u8bb0\u53f7|\u6ce8\u518c\u53f7|\u8bb8\u53ef\u8bc1\u53f7|\u6587\u4ef6\u7f16\u53f7|"
+    r"patent\s*(?:no|number)|certificate\s*(?:no|number)|"
+    r"report\s*(?:no|number)|serial\s*(?:no|number)|"
+    r"registration\s*(?:no|number)|license\s*(?:no|number))",
+    re.IGNORECASE,
+)
+_PATENT_IDENTIFIER_RE = re.compile(
+    r"^(?:ZL|CN|US|EP|WO|PCT)\s*\d{4,}(?:[\s._-]*[A-Z0-9]+){1,}$",
+    re.IGNORECASE,
+)
+_DOCUMENT_IDENTIFIER_RE = re.compile(
+    r"^(?=.*\d)[A-Z][A-Z0-9._/-]{5,}$",
+    re.IGNORECASE,
+)
+_RECORD_WRAPPER_RE = re.compile(
+    r"^(?P<base>.+?)(?:"
+    r"\u8bc1\u4e66|\u8bc1\u660e|\u62a5\u544a|\u68c0\u6d4b\u62a5\u544a|"
+    r"\u6d4b\u8bd5\u62a5\u544a|\u8bc4\u4f30\u62a5\u544a|"
+    r"certificate|attestation|report|testreport|assessmentreport"
+    r")$",
+    re.IGNORECASE,
+)
+
 _HONOR_TERM_RE = re.compile(r"(?:奖|奖项|荣誉|奖章)$")
 
 _DOCUMENT_LABEL_TERM_RE = re.compile(
@@ -310,7 +337,12 @@ def _is_numeric_evidence_phrase(text: str) -> bool:
 
 def _is_contact_endpoint(text: str) -> bool:
     raw = unicodedata.normalize("NFKC", str(text or "")).strip()
-    return bool(_CONTACT_ENDPOINT_RE.fullmatch(raw))
+    return _parse_contact_endpoint(raw) is not None
+
+
+def is_public_contact_endpoint(text: str) -> bool:
+    """Return whether text is a labelled public contact endpoint."""
+    return _is_contact_endpoint(text)
 
 
 def _parse_contact_endpoint(text: str) -> tuple[str, str] | None:
@@ -328,7 +360,35 @@ def _parse_contact_endpoint(text: str) -> tuple[str, str] | None:
     value = match.group("value").strip().rstrip("，,；;。")
     if not label or not value:
         return None
+    if not _CONTACT_LABEL_RE.search(label):
+        return None
     return _display_term_text(label), value
+
+
+def _is_document_identifier(
+    text: str,
+    source_span: str = "",
+    plain: str = "",
+) -> bool:
+    """Identify record IDs that should remain searchable evidence, not graph nodes."""
+    raw = unicodedata.normalize("NFKC", str(text or "")).strip()
+    compact = re.sub(r"\s+", "", raw)
+    if _PATENT_IDENTIFIER_RE.fullmatch(raw):
+        return True
+    context = f"{source_span} {plain}"
+    return bool(
+        _IDENTIFIER_CONTEXT_RE.search(context)
+        and _DOCUMENT_IDENTIFIER_RE.fullmatch(compact)
+    )
+
+
+def _record_wrapper_base(text: str) -> str:
+    """Return the reusable subject inside a certificate/report-style label."""
+    normalized = _normalize_term_text(text)
+    match = _RECORD_WRAPPER_RE.fullmatch(normalized)
+    if not match:
+        return ""
+    return _display_term_text(match.group("base"))
 
 
 def _normalize_contact_value(value: str) -> str:
@@ -364,7 +424,7 @@ def _is_contact_label(text: str, category: str = "") -> bool:
         return False
     if re.search(r"[@]", raw) or re.match(r"(?i)(?:https?://|www\.)", raw):
         return False
-    return _normalize_category(category) == "contact" or bool(_CONTACT_LABEL_RE.search(raw))
+    return bool(_CONTACT_LABEL_RE.search(raw))
 
 
 def _contact_identity(text: str, category: str = "") -> tuple[str, str, str] | None:
@@ -519,6 +579,10 @@ def extract_contact_terms_from_sections(
                 value = match.group("value").strip().rstrip("，,；;。")
                 if not label or not value:
                     continue
+                endpoint = _parse_contact_endpoint(f"{label}:{value}")
+                if not endpoint:
+                    continue
+                label, value = endpoint
                 term = f"{label}:{value}"
                 key = (_normalize_term_key(term), source)
                 if key in seen:
@@ -535,7 +599,12 @@ def extract_contact_terms_from_sections(
     return recovered
 
 
-def _should_reject_term(text: str, source_span: str = "", category: str = "") -> bool:
+def _should_reject_term(
+    text: str,
+    source_span: str = "",
+    category: str = "",
+    plain: str = "",
+) -> bool:
     raw = unicodedata.normalize("NFKC", str(text or "")).strip()
     normalized = _normalize_term_text(raw)
     if not normalized or normalized.lower() == "unknown":
@@ -549,6 +618,8 @@ def _should_reject_term(text: str, source_span: str = "", category: str = "") ->
         return True
     if _is_contact_endpoint(raw):
         return False
+    if _is_document_identifier(raw, source_span, plain):
+        return True
     # A list-only mention is not enough unless the candidate itself has a
     # strong naming signal, such as a product name or a standard/version.
     if _source_span_is_example_list(source_span) and not _has_list_entity_signal(
@@ -673,8 +744,14 @@ def parse_llm_terms(raw_json: str) -> list[Term]:
     for e in entries:
         category = e.get("category", "")
         source_span = e.get("source_span", "")
+        plain = e.get("plain", "")
         variants = e.get("variants", [])
-        if _should_reject_term(e.get("term", ""), source_span=source_span, category=category):
+        if _should_reject_term(
+            e.get("term", ""),
+            source_span=source_span,
+            category=category,
+            plain=plain,
+        ):
             continue
         if not _has_literal_source_support(
             e.get("term", ""),
@@ -683,15 +760,20 @@ def parse_llm_terms(raw_json: str) -> list[Term]:
         ):
             continue
         raw_term = e.get("term", "unknown")
-        term_text = _canonical_contact_name(raw_term) if _contact_identity(
-            raw_term,
-            category,
-        ) else _display_term_text(raw_term)
+        contact_identity = _contact_identity(raw_term, category)
+        term_text = (
+            _canonical_contact_name(raw_term)
+            if contact_identity
+            else _display_term_text(raw_term)
+        )
         term_key = _normalize_term_key(term_text)
+        term_category = _normalize_category(category)
+        if term_category == "contact" and not contact_identity:
+            term_category = "concept"
         terms.append(Term(
             term=term_text or "unknown",
-            plain=e.get("plain", ""),
-            category=_normalize_category(e.get("category", "")),
+            plain=plain,
+            category=term_category,
             source=e.get("source", ""),
             variants=_normalize_variants(variants, term_key),
         ))
@@ -707,7 +789,12 @@ def dedup_and_merge(terms: list[Term]) -> list[Term]:
     regular_terms: list[Term] = []
     contact_terms: list[Term] = []
     for t in terms:
-        if _should_reject_term(t.term, category=t.category):
+        if _normalize_category(t.category) == "contact" and not _contact_identity(
+            t.term,
+            t.category,
+        ):
+            t.category = "concept"
+        if _should_reject_term(t.term, category=t.category, plain=t.plain):
             continue
         contact_identity = _contact_identity(t.term, t.category)
         if contact_identity:
@@ -734,6 +821,21 @@ def dedup_and_merge(terms: list[Term]) -> list[Term]:
                 _merge_term_entry(existing, t)
 
     # Canonicalize aliases in a second pass so newly merged variants are deduped.
+    # A record title such as "CE certificate" is evidence of the reusable
+    # "CE" concept when that base term already exists; keep it as an alias
+    # instead of exporting another definition-only node.
+    for key, term in list(best.items()):
+        base = _record_wrapper_base(term.term)
+        base_key = _normalize_term_key(base)
+        target = best.get(base_key)
+        if not base_key or not target or target is term:
+            continue
+        _merge_term_entry(target, term)
+        existing_variant_keys = {_normalize_term_key(item) for item in target.variants}
+        if key not in existing_variant_keys and key != _normalize_term_key(target.term):
+            target.variants.append(term.term)
+        del best[key]
+
     for term in best.values():
         term.variants = _normalize_variants(term.variants, _normalize_term_key(term.term))
     return list(best.values()) + _dedup_contact_terms(contact_terms)

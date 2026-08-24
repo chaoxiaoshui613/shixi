@@ -50,6 +50,88 @@
             outline: none;
         }
         .client-select:focus { border-color: #58a6ff; }
+        .delete-btn {
+            height: 30px;
+            padding: 0 10px;
+            background: #21262d;
+            border: 1px solid #f85149;
+            border-radius: 6px;
+            color: #f85149;
+            font-size: 12px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s;
+        }
+        .delete-btn:hover { background: rgba(248,81,73,0.15); }
+        .delete-btn.confirming {
+            background: #f85149;
+            color: #fff;
+            border-color: #f85149;
+        }
+        /* Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.6);
+            z-index: 200;
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-overlay.show { display: flex; }
+        .modal-box {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 24px 28px;
+            max-width: 420px;
+            width: 90%;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+        }
+        .modal-box h3 {
+            font-size: 15px;
+            color: #f85149;
+            margin-bottom: 12px;
+        }
+        .modal-box p {
+            font-size: 13px;
+            color: #8b949e;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+        .modal-box .modal-stats {
+            font-size: 13px;
+            color: #e1e4e8;
+            margin: 12px 0 20px;
+            padding: 10px 14px;
+            background: #0d1117;
+            border-radius: 6px;
+            border: 1px solid #30363d;
+        }
+        .modal-actions {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+        }
+        .modal-btn {
+            height: 34px;
+            padding: 0 16px;
+            border-radius: 6px;
+            font-size: 13px;
+            cursor: pointer;
+            border: 1px solid #30363d;
+            background: #21262d;
+            color: #e1e4e8;
+            transition: all 0.15s;
+        }
+        .modal-btn:hover { border-color: #58a6ff; }
+        .modal-btn.danger {
+            background: #f85149;
+            border-color: #f85149;
+            color: #fff;
+        }
+        .modal-btn.danger:hover { opacity: 0.85; }
+        .modal-btn:disabled { opacity: 0.4; cursor: not-allowed; }
         /* Search */
         .search-bar {
             display: flex;
@@ -148,6 +230,20 @@
         .entity-item .name {
             font-size: 13px;
             color: #e1e4e8;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .entity-item .entity-content {
+            min-width: 0;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        .entity-item .property-match {
+            color: #8b949e;
+            font-size: 11px;
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
@@ -402,13 +498,14 @@
     <div class="header">
         <h1>Knowledge Graph</h1>
         <select id="clientSelect" class="client-select" title="Client"></select>
+        <button id="deleteClientBtn" class="delete-btn" title="删除当前客户数据">&#128465; 删除</button>
         <div class="stats" id="stats">
             <span>Loading...</span>
         </div>
         <div class="type-filters" id="typeFilters"></div>
         <div class="search-bar">
             <span class="icon">&#128269;</span>
-            <input type="text" id="searchInput" placeholder="Search entities..." />
+            <input type="text" id="searchInput" placeholder="Search entities, types, or properties..." />
         </div>
     </div>
     <div class="main">
@@ -443,6 +540,20 @@
             <div class="panel-title">Entity Detail</div>
             <div class="detail-content" id="detailContent">
                 <div class="empty-state">Click an entity to view details</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div class="modal-overlay" id="deleteModal">
+        <div class="modal-box">
+            <h3>&#9888; 删除客户数据</h3>
+            <p>即将删除以下客户的所有实体和关系：</p>
+            <div class="modal-stats" id="deleteModalStats">加载中...</div>
+            <p style="color: #f85149;">此操作不可撤销，删除后数据无法恢复。</p>
+            <div class="modal-actions">
+                <button class="modal-btn" id="deleteCancelBtn">取消</button>
+                <button class="modal-btn danger" id="deleteConfirmBtn">确认删除</button>
             </div>
         </div>
     </div>
@@ -649,6 +760,13 @@
             tooltip.style.display = 'none';
         }
 
+        // ===== DELETE CLIENT — 变量声明（必须在 loadClients 之前） =====
+        const deleteBtn = document.getElementById('deleteClientBtn');
+        const deleteModal = document.getElementById('deleteModal');
+        const deleteModalStats = document.getElementById('deleteModalStats');
+        const deleteConfirmBtn = document.getElementById('deleteConfirmBtn');
+        const deleteCancelBtn = document.getElementById('deleteCancelBtn');
+
         // ===== LOAD STATS =====
         async function loadClients() {
             const select = document.getElementById('clientSelect');
@@ -681,6 +799,61 @@
                 select.disabled = true;
             }
         }
+
+        // ===== DELETE CLIENT — 事件绑定 =====
+        deleteBtn.onclick = async () => {
+            if (!currentClientId) return;
+            // 先获取当前客户的统计信息
+            try {
+                const resp = await fetch(apiUrl('/api/stats'));
+                const data = await resp.json();
+                deleteModalStats.innerHTML =
+                    `<b style="color:#58a6ff;">${escapeHtml(currentClientId)}</b><br>` +
+                    `实体: ${data.entityCount}  |  关系: ${data.relationCount}`;
+            } catch {
+                deleteModalStats.innerHTML = `<b style="color:#58a6ff;">${escapeHtml(currentClientId)}</b>`;
+            }
+            deleteModal.classList.add('show');
+            deleteConfirmBtn.disabled = false;
+            deleteConfirmBtn.textContent = '确认删除';
+        };
+
+        deleteCancelBtn.onclick = () => {
+            deleteModal.classList.remove('show');
+        };
+
+        deleteModal.onclick = (e) => {
+            if (e.target === deleteModal) deleteModal.classList.remove('show');
+        };
+
+        deleteConfirmBtn.onclick = async () => {
+            deleteConfirmBtn.disabled = true;
+            deleteConfirmBtn.textContent = '删除中...';
+            try {
+                const resp = await fetch(`/api/clients/${encodeURIComponent(currentClientId)}`, {
+                    method: 'DELETE',
+                });
+                const data = await resp.json();
+                if (resp.ok && data.deleted) {
+                    deleteModal.classList.remove('show');
+                    alert(`已删除 ${data.client_id}\n实体: ${data.entities_removed}\n关系: ${data.relations_removed}`);
+                    // 重新加载客户列表
+                    currentClientId = '';
+                    await loadClients();
+                    await loadStats();
+                    await searchEntities();
+                    await loadGraph('');
+                } else {
+                    alert('删除失败: ' + (data.error || '未知错误'));
+                    deleteConfirmBtn.disabled = false;
+                    deleteConfirmBtn.textContent = '确认删除';
+                }
+            } catch (e) {
+                alert('删除失败: ' + e.message);
+                deleteConfirmBtn.disabled = false;
+                deleteConfirmBtn.textContent = '确认删除';
+            }
+        };
 
         async function loadStats() {
             try {
@@ -737,7 +910,10 @@
                 <div class="entity-item ${e.id === selectedEntity ? 'active' : ''}" 
                      data-id="${escapeAttr(e.id)}" data-name="${escapeAttr(e.name)}">
                     <span class="dot" style="background:${getColor(e.type)}"></span>
-                    <span class="name">${escapeHtml(e.name)}</span>
+                    <span class="entity-content">
+                        <span class="name">${escapeHtml(e.name)}</span>
+                        ${e.matchedObservation ? `<span class="property-match" title="${escapeAttr(e.matchedObservation)}">${escapeHtml(e.matchedObservation)}</span>` : ''}
+                    </span>
                     <span class="type-label">${escapeHtml(e.type)}</span>
                 </div>
             `).join('');

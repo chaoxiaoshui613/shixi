@@ -19,6 +19,7 @@ Usage:
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -30,6 +31,7 @@ from pathlib import Path
 
 from ingest.llm import LLMClient
 from ingest.llm.client import get_reasoning_effort
+from ingest.extraction_input import extraction_sections_path
 from ingest.section_text import (
     section_body_blocks,
     section_heading_line,
@@ -43,10 +45,12 @@ from ingest.fact_extraction.service import (
     _edge_id,
     _normalize_entity_id,
 )
+from ingest.term_extraction.service import is_public_contact_endpoint
 from ingest.entity_resolution import (
     aliases_from_observations,
     build_entity_resolution_index,
     normalize_entity_id,
+    normalize_entity_key,
     resolve_entity_reference,
 )
 from ingest.fact_extraction.models import (
@@ -71,24 +75,42 @@ def _build_system_prompt() -> str:
         "If it does not, omit the fact.\n"
         "2. Treat the provided glossary as a closed entity pool. Use an existing glossary term as object when "
         "the fact links two entities. Otherwise keep the object as a short literal evidence phrase (max 30 chars). "
-        "Do not introduce a new entity merely because an object is short or noun-like.\n"
-        "3. confidence: high = explicitly stated, medium = clearly implied, low = inferred\n"
-        "4. context: quote the exact sentence(s) supporting this fact (Chinese, 10-100 chars)\n"
-        "5. For an explicit public contact endpoint written as 'label: value', emit a has_contact fact. "
-        "Keep the label and exact value together as the object; contact endpoints may become entities.\n"
-        "   Only an explicit public contact endpoint written as 'label: value' may be a new object entity. "
+        "Do not introduce a new entity merely because an object is short or noun-like. "
+        "The only exception is has_event: its object is a concise event name and the pipeline will materialize "
+        "an event node after validating the evidence.\n"
+        "3. Choose the representation that matches the assertion, not the document title or domain:\n"
+        "   - has_event: a real action, state transition, achievement, release, approval, failure, or other "
+        "occurrence with an explicit temporal anchor. The object is the short event name WITHOUT the date; "
+        "the context must retain the exact date/period and event wording.\n"
+        "   - has_attribute: a static property, metric, literal value, description, contact detail, or other "
+        "fact that should remain attached to the subject rather than becoming a node.\n"
+        "   - Other predicates: a supported semantic relation. Do not select part_of, depends_on, uses, or "
+        "has_capability merely because entities occur in the same dated list or table row.\n"
+        "   - Record metadata alone (certificate number, patent number, application/issue/expiry date, model "
+        "number, report field) is not an event. Keep it as has_attribute evidence unless the source explicitly "
+        "states a real change or achievement.\n"
+        "4. confidence: high = explicitly stated, medium = clearly implied, low = inferred\n"
+        "5. context: quote the exact sentence(s) supporting this fact (Chinese, 10-100 chars)\n"
+        "6. Use has_contact only for a real public contact endpoint: a phone, email, website, "
+        "or similar reachable entry paired with a contact label such as phone, hotline, email, "
+        "website, or customer service. Keep the label and exact value together as the object; "
+        "contact endpoints may become entities. A generic 'label: value' pattern is not contact. "
+        "Dates, people, certificate/patent/report numbers, model numbers, addresses in records, "
+        "and arbitrary table fields must never use has_contact.\n"
+        "   Only a real explicit public contact endpoint may be a new object entity. "
         "Awards/honors, article/report titles, slogans, KPI targets, coverage/result claims, numeric "
         "scale/coverage/staffing/resource claims, locations in a list, scenarios, outcomes, and short functional "
-        "phrases must stay as literal evidence text instead of becoming new entities\n"
+        "phrases must stay as literal evidence text instead of becoming new entities. "
+        "A dated achievement is still allowed as has_event; the metric belongs in that event's evidence.\n"
         "   if a list contains reusable concepts such as products/services/standards, emit one fact per item instead of one combined object\n"
-        "6. Only extract facts with clear supporting text — don't invent\n"
-        "7. Prioritize non-obvious facts that add knowledge beyond term definitions\n\n"
+        "7. Only extract facts with clear supporting text — don't invent\n"
+        "8. Prioritize non-obvious facts that add knowledge beyond term definitions\n\n"
         "Return ONLY valid JSON. No explanations, no markdown fences, no preamble — "
         'start directly with {"facts":\n'
         '{"facts": [\n'
-        '  {"subject": "...", "predicate": "provides", "object": "...",\n'
+        '  {"subject": "...", "predicate": "has_event|has_attribute|provides", "object": "...",\n'
         '   "confidence": "high", "context": "原文证据...",\n'
-        '   "category": "capability|requirement|architecture|compliance|use_case|competitive|contact"}\n]}'
+        '   "category": "event|attribute|capability|requirement|architecture|compliance|use_case|competitive|contact"}\n]}'
     )
 
 
@@ -132,7 +154,13 @@ def build_fact_prompts(
         total_parts = len(doc_chunks)
         for i, chunk in enumerate(doc_chunks, start=1):
             sf = f"{source_file} [part {i}]" if total_parts > 1 else source_file
-            jobs.append(_build_job_for_chunk(sf, source_file, chunk, entities, primary_entity))
+            jobs.append(_build_job_for_chunk(
+                sf,
+                source_file,
+                chunk,
+                entities,
+                primary_entity,
+            ))
     return [j for j in jobs if j["char_count"] > 0 and j.get("entity_count", 0) > 0]
 
 
@@ -209,12 +237,15 @@ def _matching_entities_for_chunk(
     doc_text: str,
     primary_entity: GraphEntity | None = None,
 ) -> list[GraphEntity]:
-    text_lower = doc_text.lower()
+    text_key = normalize_entity_key(doc_text)
     matches = []
     seen = set()
     for entity in entities:
         names = [entity.name.strip(), *aliases_from_observations(entity.observations)]
-        if not any(name and name.lower() in text_lower for name in names):
+        if not any(
+            (name_key := normalize_entity_key(name)) and name_key in text_key
+            for name in names
+        ):
             continue
         if entity.id in seen:
             continue
@@ -260,7 +291,11 @@ def _build_job_for_chunk(
         "source_file": source_file,
         "base_source": base_source,
         "doc_text": doc_text,
-        "prompt_text": _make_user_prompt(source_file, entities_text, doc_text),
+        "prompt_text": _make_user_prompt(
+            source_file,
+            entities_text,
+            doc_text,
+        ),
         "char_count": len(doc_text),
         "entity_count": _count_entity_lines(entities_text),
     }
@@ -272,15 +307,20 @@ def _count_entity_lines(entities_text: str) -> int:
     return sum(1 for line in entities_text.splitlines() if line.strip().startswith("-"))
 
 
-def _make_user_prompt(source_file: str, entities_text: str, doc_text: str) -> str:
+def _make_user_prompt(
+    source_file: str,
+    entities_text: str,
+    doc_text: str,
+) -> str:
     primary_hint = ""
     if "(primary)" in entities_text:
         primary_hint = (
             "\nNote: The entity marked (primary) is the client's main organization. "
-            "Document content may implicitly describe its attributes, capabilities, or business "
-            "even when the entity name is not explicitly mentioned in the text. "
-            "If the document describes a mission, vision, value, slogan, certification, "
-            "achievement, or any organizational attribute, link it to the (primary) entity.\n"
+            "All supplied documents belong to this client. Document content may implicitly "
+            "describe its attributes, capabilities, or business even when the entity name "
+            "is not explicitly mentioned in the text. Link such claims to the (primary) "
+            "entity, but keep people, identifiers, dates, and contact values as evidence "
+            "unless the document explicitly states a semantic relationship.\n"
         )
     return (
         f"Document: {source_file}\n\n"
@@ -473,12 +513,86 @@ _NUMERIC_EVIDENCE_NOUN_RE = re.compile(
     r"回填率|到达率|可用性|成功率|真实性|投诉率|处理量|交易额|规模|范围|数量|成本|效率)"
 )
 
+_TEMPORAL_MARKER_RE = re.compile(
+    r"(?<!\d)(?:19|20)\d{2}"
+    r"(?:\s*(?:年|[./-])\s*\d{1,2}"
+    r"(?:\s*(?:月|[./-])\s*\d{1,2}(?:日)?)?)?"
+    r"(?!\d)|\bQ[1-4]\b",
+    re.IGNORECASE,
+)
+_EVENT_ACTION_RE = re.compile(
+    r"(?:成立|启动|发布|推出|上线|投产|签约|获得|取得|认定|通过|达成|突破|完成|"
+    r"建成|开业|交付|研发成功|获批|获奖|融资|并购|停产|下线|故障|事故|迁移|"
+    r"launched?|released?|approved?|achieved?|completed?|signed?|deployed?|"
+    r"founded?|acquired?|merged?|raised|failed?)",
+    re.IGNORECASE,
+)
+_RECORD_METADATA_RE = re.compile(
+    r"(?:证书编号|证书号|报告编号|专利号|申请日|授权公告日|有效期|到期日|"
+    r"issue\s*date|expiry|expiration|certificate\s*(?:no|number)|"
+    r"patent\s*(?:no|number)|report\s*(?:no|number))",
+    re.IGNORECASE,
+)
+_TEMPORAL_RELATION_CUES: dict[str, re.Pattern] = {
+    "part_of": re.compile(r"(?:组成|构成|部件|部分|包含|由.+组成)"),
+    "requires": re.compile(r"(?:需要|依赖|前置|前提|必须|基于)"),
+    "uses": re.compile(r"(?:使用|采用|搭载|运用)"),
+    "supports": re.compile(r"(?:支持|兼容)"),
+    "provides": re.compile(r"(?:提供|服务于|面向)"),
+    "complies_with": re.compile(r"(?:符合|遵循|满足)"),
+    "certifies": re.compile(r"(?:获得|取得|通过|认证|认定|证书)"),
+    "deployed_in": re.compile(r"(?:部署|落地于|应用于)"),
+    "used_in": re.compile(r"(?:用于|应用于|适用于)"),
+    "prevents": re.compile(r"(?:防止|避免|降低|抑制|预防)"),
+    "has_capability": re.compile(r"(?:具备|拥有|能够|可实现|能力)"),
+}
+
+
+def _literal_fact_target(edge: GraphEdge) -> str:
+    return (edge.raw_target or edge.target or "").strip()
+
+
+def _extract_temporal_marker(text: str) -> str:
+    match = _TEMPORAL_MARKER_RE.search(unicodedata.normalize("NFKC", str(text or "")))
+    return match.group(0).strip() if match else ""
+
+
+def _clean_event_name(text: str) -> str:
+    value = unicodedata.normalize("NFKC", str(text or "")).strip()
+    value = _TEMPORAL_MARKER_RE.sub("", value, count=1)
+    value = re.sub(r"^[\s:：,，;；—\-]+", "", value)
+    return value.strip(" 。；;，,")[:80]
+
+
+def _is_materializable_event(edge: GraphEdge) -> bool:
+    if edge.relation != "has_event":
+        return False
+    context = str(edge.context or "")
+    target = _literal_fact_target(edge)
+    if not _extract_temporal_marker(context):
+        return False
+    if len(_clean_event_name(target)) < 2:
+        return False
+    if _RECORD_METADATA_RE.search(f"{target} {context}") and not _EVENT_ACTION_RE.search(target):
+        return False
+    return True
+
+
+def _temporal_relation_lacks_evidence(edge: GraphEdge) -> bool:
+    """Reject co-occurrence relations inferred from a dated statement."""
+    if edge.relation in {"has_event", "has_attribute", "has_contact"}:
+        return False
+    if not _extract_temporal_marker(edge.context):
+        return False
+    cue = _TEMPORAL_RELATION_CUES.get(edge.relation)
+    return bool(cue and not cue.search(str(edge.context or "")))
+
 
 def _is_observation_only_phrase(text: str) -> bool:
     raw = (text or "").strip()
     if not raw or raw == "__text__":
         return True
-    if _CONTACT_ENDPOINT_RE.fullmatch(raw):
+    if is_public_contact_endpoint(raw):
         return False
     if re.search(r"[、，,;/|]", raw):
         if "/" in raw:
@@ -574,7 +688,7 @@ def _looks_like_entity_candidate(text: str) -> bool:
     raw = (text or "").strip()
     if not raw:
         return False
-    if _CONTACT_ENDPOINT_RE.fullmatch(raw):
+    if is_public_contact_endpoint(raw):
         return True
     if _is_observation_only_phrase(raw):
         return False
@@ -602,7 +716,10 @@ def _expand_list_like_fact_edges(
     expanded: list[GraphEdge] = []
     for edge in edges:
         expanded.append(edge)
-        pieces = _split_list_like_text(edge.target)
+        if edge.relation == "has_event":
+            continue
+        raw_target = _literal_fact_target(edge)
+        pieces = _split_list_like_text(raw_target)
         if len(pieces) <= 1:
             continue
 
@@ -628,6 +745,7 @@ def _expand_list_like_fact_edges(
                     source_file=edge.source_file,
                     context=edge.context,
                     category=edge.category,
+                    raw_target=piece,
                 )
             )
     return expanded
@@ -662,13 +780,13 @@ def _resolve_fact_entity(
     resolved = entity_index.get(entity_id)
     if resolved:
         return resolved, False
-    if not allow_contact_creation or not _CONTACT_ENDPOINT_RE.fullmatch(entity_ref.strip()):
+    if not allow_contact_creation or not is_public_contact_endpoint(entity_ref):
         return None, False
 
     entity = GraphEntity(
         id=entity_id,
         name=_pretty_entity_name(entity_id),
-        type="contact" if _CONTACT_ENDPOINT_RE.fullmatch(entity_ref.strip()) else "term",
+        type="contact" if is_public_contact_endpoint(entity_ref) else "term",
         observations=[f"自动从事实抽取创建: {entity_ref}"],
     )
     graph.add_entity(entity)
@@ -776,6 +894,98 @@ def _append_fact_observation(entity: GraphEntity, relation: str, target: str, co
         entity.observations.append(snippet)
 
 
+def _event_id(source_id: str, time_marker: str, event_name: str) -> str:
+    raw = f"{source_id}|{time_marker}|{event_name}".encode("utf-8")
+    return f"event_{hashlib.sha1(raw).hexdigest()[:16]}"
+
+
+def _related_entities_for_event(
+    event_text: str,
+    source_id: str,
+    entities: list[GraphEntity],
+) -> list[GraphEntity]:
+    text_key = normalize_entity_key(event_text)
+    related = []
+    for entity in entities:
+        if entity.id == source_id or entity.type in {"event", "contact"}:
+            continue
+        names = [entity.name, *aliases_from_observations(entity.observations)]
+        if any(
+            (name_key := normalize_entity_key(name))
+            and len(name_key) >= 2
+            and name_key in text_key
+            for name in names
+        ):
+            related.append(entity)
+    return related
+
+
+def _materialize_event_fact(
+    graph: KnowledgeGraph,
+    edge: GraphEdge,
+    source_id: str,
+    entity_by_id: dict[str, GraphEntity],
+) -> tuple[int, int]:
+    """Create a compact event node and connect evidence-mentioned entities."""
+    event_name = _clean_event_name(_literal_fact_target(edge))
+    time_marker = _extract_temporal_marker(edge.context)
+    if not event_name or not time_marker:
+        return 0, 0
+
+    event_id = _event_id(source_id, time_marker, event_name)
+    event = entity_by_id.get(event_id)
+    created = 0
+    if not event:
+        event = GraphEntity(
+            id=event_id,
+            name=event_name,
+            type="event",
+            observations=[
+                f"事件时间: {time_marker}",
+                f"原文证据: {edge.context}",
+            ],
+        )
+        graph.add_entity(event)
+        entity_by_id[event_id] = event
+        created = 1
+    else:
+        for observation in (f"事件时间: {time_marker}", f"原文证据: {edge.context}"):
+            if observation not in event.observations:
+                event.observations.append(observation)
+
+    graph.add_edge(GraphEdge(
+        id=_edge_id(source_id, "has_event", event_id),
+        source=source_id,
+        relation="has_event",
+        target=event_id,
+        confidence=edge.confidence,
+        source_file=edge.source_file,
+        context=edge.context,
+        category="event",
+        raw_target=event_name,
+    ))
+
+    related_count = 0
+    for related in _related_entities_for_event(
+        f"{event_name}\n{edge.context}",
+        source_id,
+        list(entity_by_id.values()),
+    ):
+        graph.add_edge(GraphEdge(
+            id=_edge_id(event_id, "involves", related.id),
+            source=event_id,
+            relation="involves",
+            target=related.id,
+            confidence=edge.confidence,
+            source_file=edge.source_file,
+            context=edge.context,
+            category="event",
+        ))
+        related_count += 1
+
+    return created, related_count
+
+
 def _fact_retry_prompt(prompt: str, reason: str) -> str:
     return (
         f"{prompt}\n\n"
@@ -788,11 +998,12 @@ def _fact_retry_prompt(prompt: str, reason: str) -> str:
         "- Subject must resolve to a provided glossary term; omit unsupported subjects.\n"
         "- Use existing glossary terms as entity objects. Keep other objects as literal evidence, "
         "except an explicit contact endpoint written as label:value.\n"
+        "- Use has_event only for a dated action or state change. Put the date in context, not object.\n"
+        "- Use has_attribute for static values and record metadata.\n"
         "- If one object contains multiple reusable concepts, split them into separate facts.\n"
         "- Do not include markdown, explanations, comments, or trailing commas.\n"
         "- If no supported facts exist, return {\"facts\": []}.\n"
-        'Schema: {"facts":[{"subject":"...","predicate":"provides","object":"...",'
-        '"confidence":"high","context":"...","category":"capability"}]}\n'
+        'Schema: {"facts":[{"subject":"...","predicate":"has_event","object":"...","confidence":"high","context":"...","category":"event"}]}\n'
     )
 
 
@@ -935,19 +1146,28 @@ def process_facts(
     client_path = Path(client_dir)
     chunks_dir = client_path / "knowledge" / "chunks"
     prompts_dir = chunks_dir / "facts"
-    text_sections_path = chunks_dir / "text_sections.json"
+    text_sections_path = extraction_sections_path(client_path)
 
     if not text_sections_path.exists():
-        raise FileNotFoundError(f"text_sections.json not found: {text_sections_path}")
+        raise FileNotFoundError(f"extraction sections not found: {text_sections_path}")
 
     print("=" * 60)
     print(f"Fact Extraction — {client_path.name}")
     print("=" * 60)
+    print(f"  Extraction input: {text_sections_path.name}")
 
     # Step 0: Load or init graph
-    # A forced facts run is a fresh materialization from the current term pool.
-    # Otherwise stale fact-created nodes would survive even after terms changed.
-    graph = None if force else load_graph(client_dir)
+    # Rebuild when the selected extraction input changed, so fact-created nodes
+    # from an older document route cannot survive in the current graph.
+    graph_path = client_path / "knowledge" / "knowledge_graph.json"
+    input_is_newer = (
+        graph_path.exists()
+        and text_sections_path.stat().st_mtime > graph_path.stat().st_mtime
+    )
+    rebuild_graph = force or input_is_newer
+    graph = None if rebuild_graph else load_graph(client_dir)
+    if input_is_newer and not force:
+        print("  Extraction input is newer than knowledge_graph.json; rebuilding facts.")
     if graph:
         print(f"\n[0] Loaded graph: {len(graph.entities)} entities, {len(graph.edges)} edges")
     else:
@@ -1047,6 +1267,8 @@ def process_facts(
     created_entities = 0
     skipped_text_objects = 0
     skipped_unresolved_sources = 0
+    materialized_events = 0
+    event_entity_links = 0
     for e in deduped:
         source_id, source_created = _resolve_fact_entity(
             graph,
@@ -1058,18 +1280,60 @@ def process_facts(
             skipped_unresolved_sources += 1
             continue
 
+        src_entity = entity_by_id.get(source_id)
+        literal_target = _literal_fact_target(e)
+        if _is_materializable_event(e):
+            created, linked = _materialize_event_fact(
+                graph,
+                e,
+                source_id,
+                entity_by_id,
+            )
+            materialized_events += created
+            event_entity_links += linked
+            continue
+
+        if e.relation == "has_event":
+            skipped_text_objects += 1
+            if src_entity:
+                _append_fact_observation(src_entity, "has_attribute", literal_target, e.context)
+            continue
+
+        if _temporal_relation_lacks_evidence(e):
+            skipped_text_objects += 1
+            if src_entity:
+                _append_fact_observation(src_entity, "has_attribute", literal_target, e.context)
+            continue
+
+        known_target_id = resolve_entity_reference(
+            literal_target,
+            list(entity_by_id.values()),
+        )
+        known_contact_target = bool(
+            known_target_id
+            and entity_by_id.get(known_target_id)
+            and entity_by_id[known_target_id].type == "contact"
+        )
+        if (
+            e.relation == "has_contact"
+            and not is_public_contact_endpoint(literal_target)
+            and not known_contact_target
+        ):
+            if src_entity:
+                _append_fact_observation(src_entity, "evidence", literal_target, e.context)
+            continue
+
         target_id, target_created = _resolve_fact_entity(
             graph,
-            e.target,
+            literal_target,
             entity_index,
             entity_by_id,
             allow_contact_creation=True,
         )
         if not target_id:
             skipped_text_objects += 1
-            src_entity = entity_by_id.get(source_id)
             if src_entity:
-                _append_fact_observation(src_entity, e.relation, e.target, e.context)
+                _append_fact_observation(src_entity, e.relation, literal_target, e.context)
             continue
 
         if source_id == target_id:
@@ -1118,6 +1382,8 @@ def process_facts(
         print(f"  [INFO] {skipped_unresolved_sources} fact row(s) skipped due to unresolved source entity")
     if created_entities:
         print(f"  [INFO] {created_entities} new entity(ies) materialized from fact objects")
+    if materialized_events:
+        print(f"  [INFO] {materialized_events} event node(s) materialized ({event_entity_links} related entity link(s))")
     print(f"\n  Graph: {len(graph.entities)} entities, {len(graph.edges)} edges (+{len(deduped)} new)")
     print(f"\n── Token / Cost ──")
     print(f"  Input:  {tok_in:>8,}")
@@ -1132,6 +1398,7 @@ def process_facts(
         "prompts": len(jobs),
         "new_edges": len(deduped),
         "contact_edges": contact_edges_added,
+        "event_nodes": materialized_events,
         "total_edges": len(graph.edges),
         "total_entities": len(graph.entities),
         "input_tokens": tok_in,

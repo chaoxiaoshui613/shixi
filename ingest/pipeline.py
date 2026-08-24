@@ -180,12 +180,14 @@ def build_steps(args: argparse.Namespace, client_dir: Path) -> list[Step]:
     chunks = knowledge / "chunks"
 
     ai_execute = not args.no_execute_ai
+    routing_cmd = [py, "-m", "ingest.document_routing.orchestrator", "--client-dir", str(client_dir), "--resume"]
     term_cmd = [py, "-m", "ingest.term_extraction.orchestrator", "--client-dir", str(client_dir), "--resume"]
     fact_cmd = [py, "-m", "ingest.fact_extraction.orchestrator", "--client-dir", str(client_dir), "--resume"]
     rel_cmd = [py, "-m", "ingest.relation_extraction.orchestrator", "--client-dir", str(client_dir), "--resume"]
     gap_cmd = [py, "-m", "ingest.gap_detection.orchestrator", "--client-dir", str(client_dir), "--resume"]
 
     if ai_execute:
+        routing_cmd.append("--execute")
         term_cmd.append("--execute")
         fact_cmd.append("--execute")
         rel_cmd.append("--execute")
@@ -196,10 +198,12 @@ def build_steps(args: argparse.Namespace, client_dir: Path) -> list[Step]:
     if term_model:
         term_cmd.extend(["--model", term_model])
     if args.force:
+        routing_cmd.append("--force")
         term_cmd.append("--force")
         fact_cmd.append("--force")
         rel_cmd.append("--force")
     if args.llm_model:
+        routing_cmd.extend(["--model", args.llm_model])
         fact_cmd.extend(["--model", args.llm_model])
         rel_cmd.extend(["--model", args.llm_model])
         gap_cmd.extend(["--model", args.llm_model])
@@ -294,6 +298,12 @@ def build_steps(args: argparse.Namespace, client_dir: Path) -> list[Step]:
             [],
             optional=True,
         ),
+        Step(
+            "document_routing",
+            "将低叙述材料压缩为可追溯摘要，其余材料保留全文",
+            routing_cmd,
+            [knowledge / "document_routing.json", chunks / "routed_text_sections.json"],
+        ),
         Step("terms", "抽取术语表 term_glossary.json", term_cmd, [knowledge / "term_glossary.json"]),
         Step("facts", "抽取事实三元组并生成 knowledge_graph.json", fact_cmd, [knowledge / "knowledge_graph.json"]),
         Step("relations", "抽取概念关系并合并进 knowledge_graph.json", rel_cmd, [knowledge / "knowledge_graph.json"]),
@@ -366,6 +376,42 @@ def select_steps(steps: list[Step], from_step: str | None) -> list[Step]:
     return steps[names.index(from_step):]
 
 
+_ROUTING_DOWNSTREAM_STEPS = {
+    "terms",
+    "facts",
+    "relations",
+    "gaps",
+    "fill_gaps",
+    "audit_relations",
+    "repair_relations",
+    "audit_repairs",
+    "merge_export",
+    "neo4j_import",
+}
+
+
+def invalidate_downstream_after_routing(
+    state: dict,
+    steps: list[Step],
+    routing_index: int,
+) -> list[str]:
+    """Ensure a newly routed input cannot reuse graph artifacts from raw text."""
+    invalidated: list[str] = []
+    for step in steps[routing_index + 1:]:
+        if step.name not in _ROUTING_DOWNSTREAM_STEPS:
+            continue
+        state.setdefault("steps", {}).pop(step.name, None)
+        invalidated.append(step.name)
+
+        if step.name in {"terms", "facts", "relations", "fill_gaps"} and "--force" not in step.command:
+            step.command.append("--force")
+        if step.name == "gaps":
+            # Semantic gap cache keys depend on entity clusters, which may have
+            # changed after terms/facts were rebuilt from routed sections.
+            step.command = [part for part in step.command if part != "--resume"]
+    return invalidated
+
+
 def run_pipeline(args: argparse.Namespace) -> int:
     client_dir = Path(args.client_dir).resolve()
     client_dir.mkdir(parents=True, exist_ok=True)
@@ -395,7 +441,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
     print(f"日志目录: {logs_dir(client_dir)}")
     print("=" * 72)
 
-    for step in steps:
+    for step_index, step in enumerate(steps):
         entry = state.get("steps", {}).get(step.name, {})
         already_done = entry.get("status") == "succeeded" and outputs_exist(step.outputs)
         if already_done and args.resume and not args.force:
@@ -441,6 +487,11 @@ def run_pipeline(args: argparse.Namespace) -> int:
             outputs=[str(p) for p in step.outputs],
             log=str(logs_dir(client_dir) / f"{step.name}.log"),
         )
+        if step.name == "document_routing":
+            invalidated = invalidate_downstream_after_routing(state, steps, step_index)
+            if invalidated:
+                save_state(client_dir, state)
+                print(f"[document_routing] downstream artifacts invalidated: {', '.join(invalidated)}")
         print(f"[{step.name}] 完成，用时 {elapsed}s")
 
     state = load_state(client_dir)
@@ -462,7 +513,7 @@ def main() -> None:
     parser.add_argument("--input-dir", default=None, help="原始材料目录；会复制支持的文档到 client-dir/raw_docs")
     parser.add_argument("--resume", action="store_true", default=True, help="跳过已成功且输出存在的步骤")
     parser.add_argument("--force", action="store_true", help="不跳过已成功步骤，强制重跑所选范围")
-    pipeline_steps = ["ingest", "validate", "terms", "facts", "relations", "gaps", "fill_gaps", "audit_relations", "repair_relations", "audit_repairs", "merge_export", "neo4j_import", "rag"]
+    pipeline_steps = ["ingest", "validate", "document_routing", "terms", "facts", "relations", "gaps", "fill_gaps", "audit_relations", "repair_relations", "audit_repairs", "merge_export", "neo4j_import", "rag"]
     parser.add_argument("--from-step", choices=pipeline_steps, help="从指定步骤开始执行")
     parser.add_argument("--only", nargs="+", choices=pipeline_steps, help="只执行指定步骤")
     parser.add_argument("--no-execute-ai", action="store_true", help="只执行确定性解析和校验，不调用 LLM")

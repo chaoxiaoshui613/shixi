@@ -21,8 +21,17 @@ from ingest.fact_extraction.models import (
     GraphEdge,
     GraphEntity,
     KnowledgeGraph,
+    FACT_PREDICATES,
     HAS_DEFINITION,
     HAS_VARIANT,
+)
+
+_EVENT_TIME_KEY_RE = re.compile(
+    r"(?<!\d)(?:19|20)\d{2}"
+    r"(?:\s*(?:年|[./-])\s*\d{1,2}"
+    r"(?:\s*(?:月|[./-])\s*\d{1,2}(?:日)?)?)?"
+    r"(?!\d)|\bQ[1-4]\b",
+    re.IGNORECASE,
 )
 
 
@@ -132,7 +141,7 @@ def parse_llm_facts(raw_json: str, source_file: str = "") -> list[GraphEdge]:
         source = item.get("subject", "").strip()
         relation = item.get("predicate", "").strip()
         target = item.get("object", "").strip()
-        if not source or not relation or not target:
+        if not source or not relation or not target or relation not in FACT_PREDICATES:
             continue
 
         edges.append(GraphEdge(
@@ -144,6 +153,7 @@ def parse_llm_facts(raw_json: str, source_file: str = "") -> list[GraphEdge]:
             source_file=source_file,
             context=item.get("context", ""),
             category=item.get("category", ""),
+            raw_target=target,
         ))
 
     return edges
@@ -162,12 +172,18 @@ def dedup_edges(edges: list[GraphEdge]) -> list[GraphEdge]:
     best: dict[str, GraphEdge] = {}
     for e in edges:
         key = f"{e.source}|{e.relation}|{e.target}"
+        if e.relation == "has_event":
+            time_match = _EVENT_TIME_KEY_RE.search(str(e.context or ""))
+            if time_match:
+                key = f"{key}|{time_match.group(0)}"
         if key not in best:
             best[key] = e
         else:
             existing = best[key]
             if len(e.context) > len(existing.context):
                 existing.context = e.context
+            if len(e.raw_target) > len(existing.raw_target):
+                existing.raw_target = e.raw_target
             if e.source_file and e.source_file not in existing.source_file:
                 existing.source_file = (existing.source_file + ", " + e.source_file) if existing.source_file else e.source_file
             if _confidence_rank(e.confidence) > _confidence_rank(existing.confidence):
