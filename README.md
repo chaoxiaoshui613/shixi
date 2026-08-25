@@ -26,9 +26,11 @@
 - Milvus RAG 构建
 - 文章生成与评估（生成文章中禁止暴露知识图谱结构表述，需将关系内化为自然语言技术描述）
 
-### Layer 3: Web Service（规划中）
+### Layer 3: 文章生成与 MCP 服务
 
-FastAPI 桥接层，subprocess 调用 claude --goal。
+- **文章生成**：`article_generator/generate.py`，读取 .md 提示词 + MCP 知识图谱工具（read-cypher），通过 DeepSeek API 自主调用知识图谱生成文章
+- **MCP 服务层**：独立于 pipeline，提供知识图谱 Cypher 查询、RAG 向量检索、爬取数据混合检索等工具，供 WorkBuddy/Codex 等客户端连接使用
+- **可视化**：FastAPI + D3.js 知识图谱可视化界面
 
 ## Pipeline 步骤（完整 13 步）
 
@@ -153,7 +155,9 @@ ingest/
 ├── validate.py                 # 输出校验
 ├── section_text.py             # section/表格渲染为文本的辅助函数
 ├── entity_resolution.py        # 实体解析（别名提取、ID规范化、引用解析）
+├── extraction_input.py         # 抽取输入准备
 ├── pipeline.py                 # 端到端 pipeline 编排器
+├── document_routing/           # 文档路由分发
 ├── parsers/
 │   ├── __init__.py             # 解析器注册 + MinerU 集成
 │   ├── docx_parser.py          # .docx 解析（python-docx）
@@ -250,6 +254,39 @@ scripts/                         # 辅助脚本与数据
 ├── export_enhanced.py           # 精简版导出（支持 --filter-reject）
 └── export_neo4j.py              # 备用 Neo4j 导出工具
 
+article_generator/               # 文章生成（DeepSeek + MCP 知识图谱）
+├── generate.py                  # 提示词 + MCP 工具，DeepSeek 自主调用生成文章
+├── prompt_example.md            # 提示词示例
+└── requirements.txt
+
+mcp_server/                      # doc2geo MCP 服务（RAG + KG 查询）
+├── server.py                    # FastMCP 服务端（search_rag, query_kg, list_clients）
+└── requirements.txt
+
+crawl_mcp_server.py              # 爬取数据 MCP 服务（混合检索：向量 + BM25）
+import_crawl.py                  # 爬取数据导入 Milvus 向量数据库
+test_crawl_mcp.py                # 爬取数据 MCP 本地测试脚本
+delete_clients.py                # 交互式 Neo4j client_id 管理工具（列出/删除）
+compare_kg.py                    # 两个知识图谱的定量对比
+compare_terms.py                 # 两次术语抽取结果的对比
+merge_kg.py                      # 合并两个知识图谱
+
+crawl_web/                       # 网页爬取与报告生成
+├── crawl_report.py              # 爬取报告生成器
+└── reports_md/                  # 爬取报告 Markdown 输出
+
+docker/                          # Docker 容器化部署
+├── neo4j-mcp/                   # 官方 Neo4j MCP 容器
+├── doc2geo-mcp/                 # doc2geo MCP 容器
+├── crawl-mcp/                   # 爬取数据 MCP 容器
+├── visualization/               # 可视化服务容器
+├── attu/                        # Attu 容器（使用官方镜像）
+├── docker-compose.yml           # 统一编排
+└── README.md                    # Docker 部署说明
+
+configs/                         # 配置文件
+docs/                            # 项目文档
+knowledge-gap-assessment/        # 知识缺口评估工具
 sources/                         # 原始材料源目录
 ```
 
@@ -401,7 +438,7 @@ python -m ingest.rag_build.test_rag
 | `repair_relations.py` | 为被审核拒绝的关系生成受约束的修复候选（只能反转端点或改变关系类型） | `python -m ingest.kg_construction.repair_relations --client-dir clients/baishan --api-key <key> --base-url <url>` |
 | `merge_and_export.py` | 合并增强后的知识图谱并导出为 CSV，自动过滤审计拒绝的边 | `python -m ingest.kg_construction.merge_and_export --client-dir clients/baishan` |
 | `import_to_neo4j.py` | 将 entities.csv 和 edges.csv 导入 Neo4j 图数据库，按 client_id 隔离 | `python -m ingest.kg_construction.import_to_neo4j --uri <uri> --password <pwd>` |
-| `visualization.py` | FastAPI 可视化后端，开放 6 个 REST API 端点 | `python -m ingest.kg_construction.visualization --password <pwd>` |
+| `visualization.py` | FastAPI 可视化后端，开放 6 个 REST API 端点（`--client-id` 可选，网页下拉菜单可切换） | `python -m ingest.kg_construction.visualization --password <pwd>` |
 | `kg_viewer.html` | D3.js 力导向图可视化前端 | 由 visualization.py 自动托管 |
 | `query.py` | 查询 Neo4j 中知识图谱的综合统计信息 | `python -m ingest.kg_construction.query --uri <uri> --password <pwd>` |
 
@@ -428,6 +465,38 @@ python -m ingest.rag_build.test_rag
 | `article_output.txt` | 知识图谱生成的文章 | 项目根目录 |
 | `evaluation.txt` | 评估报告 | 项目根目录 |
 
+### 根目录工具脚本
+
+| 脚本 | 说明 | 运行方式 |
+|------|------|----------|
+| `article_generator/generate.py` | 提示词 + MCP 知识图谱工具，DeepSeek 自主调用生成文章 | `python article_generator/generate.py -p prompt.md --client-id <cid>` |
+| `mcp_server/server.py` | doc2geo MCP 服务端（RAG + KG 查询） | `python mcp_server/server.py --transport sse --port 8244` |
+| `crawl_mcp_server.py` | 爬取数据 MCP 服务（混合检索：向量 + BM25） | `python crawl_mcp_server.py --transport sse --port 8266` |
+| `import_crawl.py` | 爬取数据导入 Milvus 向量数据库 | `python import_crawl.py import --base-dir <dir> --company <name>` |
+| `test_crawl_mcp.py` | 爬取数据 MCP 本地测试脚本 | `python test_crawl_mcp.py` |
+| `delete_clients.py` | 交互式 Neo4j client_id 管理（列出/删除） | `python delete_clients.py` |
+| `compare_kg.py` | 两个知识图谱的定量对比（Jaccard、唯一边等） | `python compare_kg.py --client-a <dir> --client-b <dir>` |
+| `compare_terms.py` | 两次术语抽取结果的对比 | `python compare_terms.py --client-dir <dir>` |
+| `merge_kg.py` | 合并两个知识图谱 | `python merge_kg.py --client-a <dir> --client-b <dir> --output-dir <dir>` |
+
+### Docker 部署
+
+所有 MCP 服务和可视化工具已封装为 Docker 容器，配置在 `docker/` 目录下：
+
+```bash
+# 构建并启动全部服务
+docker compose -f docker/docker-compose.yml build
+docker compose -f docker/docker-compose.yml up -d
+
+# 查看日志
+docker compose -f docker/docker-compose.yml logs -f
+
+# 停止
+docker compose -f docker/docker-compose.yml down
+```
+
+详见 [docker/README.md](docker/README.md)。
+
 ## 重要约束
 
 - 实体池锁定：术语抽取阶段为唯一实体入口；事实/关系阶段不可创建新实体，仅允许为显式联系方式（如"咨询热线:400-999-8488"）创建 contact 实体
@@ -448,3 +517,56 @@ python -m ingest.rag_build.test_rag
 - 不删除 `clients/*/raw_docs` 文件（除 `~$` Office 临时文件）
 - 不清空所有 Neo4j 数据
 - 不重装 Torch、CUDA、Docker 或系统包
+
+### 服务器端 MCP 服务
+
+服务器端运行以下 MCP 服务和工具，供 WorkBuddy/Codex 等客户端连接使用。
+
+| 服务 | 端口 | 传输方式 | 端点 URL | 说明 | 启动命令 |
+|------|------|----------|----------|------|----------|
+| 官方 Neo4j MCP | 8234 | HTTP | `http://192.168.77.187:8234/mcp` | 知识图谱 Cypher 查询（`read-cypher` 工具） | `NEO4J_TRANSPORT_MODE=http NEO4J_MCP_HTTP_HOST=0.0.0.0 NEO4J_MCP_HTTP_PORT=8234 python -m neo4j_mcp_server --neo4j-uri bolt://192.168.77.187:7687` |
+| doc2geo MCP | 8244 | SSE | `http://192.168.77.187:8244/sse` | 原始文档 RAG 向量检索 + 知识图谱关键词查询（`search_rag`、`query_kg`、`list_clients` 工具） | `python server.py --transport sse --port 8244` |
+| 爬取数据 MCP | 8266 | SSE | `http://192.168.77.187:8266/sse` | AI 模型爬取数据混合检索（`search_crawl`、`list_crawl` 工具） | `python crawl_mcp_server.py --transport sse --port 8266` |
+| 可视化 | 8222 | HTTP | `http://192.168.77.187:8222` | 知识图谱 D3.js 可视化界面（支持网页选择/删除 client） | `python -m ingest.kg_construction.visualization --password <pwd>` |
+| Attu | 8250 | HTTP | `http://192.168.77.187:8250` | Milvus 可视化管理界面 | `HOST=0.0.0.0 PORT=8250 ATTU_DATA_DIR=$(pwd)/attu_data ./bin/attu-server` |
+
+#### MCP 客户端配置示例
+
+在 WorkBuddy/Codex 中配置多 MCP 连接：
+
+```json
+{
+  "mcpServers": {
+    "neo4j": {
+      "transport": "http",
+      "url": "http://192.168.77.187:8234/mcp",
+      "headers": {
+        "Authorization": "Basic <base64编码>"
+      }
+    },
+    "doc2geo": {
+      "transport": "sse",
+      "url": "http://192.168.77.187:8244/sse"
+    },
+    "crawl-search": {
+      "transport": "sse",
+      "url": "http://192.168.77.187:8266/sse"
+    }
+  }
+}
+```
+
+#### 各 MCP 可用工具
+
+| MCP 服务 | 工具 | 说明 |
+|----------|------|------|
+| 官方 Neo4j MCP | `read-cypher` | 直接执行 Cypher 查询语句 |
+| doc2geo MCP | `search_rag` | 语义搜索原始文档向量库 |
+| doc2geo MCP | `query_kg` | 关键词查询知识图谱实体和关系 |
+| doc2geo MCP | `list_clients` | 列出所有客户及图谱统计 |
+| doc2geo MCP | `get_client_summary` | 查看某客户的图谱概况 |
+| 爬取数据 MCP | `search_crawl` | 混合检索（向量+BM25）爬取数据，支持按模型/日期过滤 |
+| 爬取数据 MCP | `list_crawl` | 列出爬取数据的日期、模型、事实类型分布 |
+| 可视化 | `GET /api/clients` | 列出所有 client_id 及实体数 |
+| 可视化 | `DELETE /api/clients/{client_id}` | 删除指定 client 的全部数据 |
+| 可视化 | `GET /api/graph` | 获取知识图谱节点和边（支持 center/depth/limit 参数） |

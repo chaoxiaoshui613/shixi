@@ -519,8 +519,6 @@ def main():
     app.state.client_id = args.client_id or (Path(client_dir).name if client_dir else "")
     if not app.state.neo4j_password:
         raise ValueError("set DOC2GEO_NEO4J_PASSWORD in .env or pass --password")
-    if not app.state.client_id:
-        raise ValueError("set DOC2GEO_CLIENT_DIR in .env or pass --client-dir/--client-id")
 
     import uvicorn
     print(f"🚀 Knowledge Graph Viewer starting at http://localhost:{args.port}")

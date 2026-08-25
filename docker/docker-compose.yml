@@ -1,0 +1,91 @@
+# ===========================================================================
+# doc2geo Docker Compose — MCP services + visualization + Attu
+# ===========================================================================
+# Build:  docker compose -f docker/docker-compose.yml build
+# Up:     docker compose -f docker/docker-compose.yml up -d
+# Down:   docker compose -f docker/docker-compose.yml down
+#
+# Prerequisites on the host:
+#   - Neo4j running at 192.168.77.187:7687
+#   - Milvus running at 192.168.77.187:19530
+#   - BGE embedding model at /home/wuchao/models--BAAI--bge-base-zh
+#
+# All credentials are hardcoded in the Dockerfiles / compose file.
+# Just build and run — no .env needed.
+# ===========================================================================
+
+services:
+
+  # ---- 1. Official Neo4j MCP (Cypher query) ----
+  neo4j-mcp:
+    build:
+      context: ../
+      dockerfile: docker/neo4j-mcp/Dockerfile
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      NEO4J_TRANSPORT_MODE: http
+      NEO4J_MCP_HTTP_HOST: 0.0.0.0
+      NEO4J_MCP_HTTP_PORT: "8234"
+      NEO4J_URI: bolt://192.168.77.187:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASSWORD: zhangxun123
+
+  # ---- 2. doc2geo MCP (RAG + KG keyword query) ----
+  doc2geo-mcp:
+    build:
+      context: ../
+      dockerfile: docker/doc2geo-mcp/Dockerfile
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      # Mount the BGE embedding model from the host (read-only)
+      - /home/wuchao/models--BAAI--bge-base-zh:/models/bge-base-zh:ro
+    environment:
+      DOC2GEO_NEO4J_URI: bolt://192.168.77.187:7687
+      DOC2GEO_NEO4J_USER: neo4j
+      DOC2GEO_NEO4J_PASSWORD: zhangxun123
+      DOC2GEO_MILVUS_HOST: 192.168.77.187
+      DOC2GEO_MILVUS_PORT: "19530"
+      DOC2GEO_EMBEDDING_MODEL: /models/bge-base-zh/snapshots/0e5f83d4895db7955e4cb9ed37ab73f7ded339b6
+
+  # ---- 3. Crawl data MCP (hybrid vector + BM25 retrieval) ----
+  crawl-mcp:
+    build:
+      context: ../
+      dockerfile: docker/crawl-mcp/Dockerfile
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - /home/wuchao/models--BAAI--bge-base-zh:/models/bge-base-zh:ro
+    environment:
+      DOC2GEO_MILVUS_HOST: 192.168.77.187
+      DOC2GEO_MILVUS_PORT: "19530"
+      DOC2GEO_EMBEDDING_MODEL: /models/bge-base-zh/snapshots/0e5f83d4895db7955e4cb9ed37ab73f7ded339b6
+
+  # ---- 4. Knowledge Graph Visualization ----
+  visualization:
+    build:
+      context: ../
+      dockerfile: docker/visualization/Dockerfile
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      DOC2GEO_NEO4J_URI: bolt://192.168.77.187:7687
+      DOC2GEO_NEO4J_USER: neo4j
+      DOC2GEO_NEO4J_PASSWORD: zhangxun123
+
+  # ---- 5. Attu (Milvus visual management) ----
+  attu:
+    image: zilliztech/attu:latest
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      HOST: 0.0.0.0
+      PORT: "8250"
+      ATTU_DATA_DIR: /app/attu_data
+    volumes:
+      - attu_data:/app/attu_data
+
+volumes:
+  attu_data:

@@ -1,0 +1,16 @@
+# Exclude files not needed by Docker builds
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.git/
+.gitignore
+.env
+clients/
+knowledge/
+*.log
+# Exclude large data files that no Docker build needs
+*.json
+*.csv
+# article_generator is not used by any Docker service
+article_generator/
