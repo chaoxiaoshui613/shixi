@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "数字大脑:depends_on:环卫指挥棒",
+      "source": "数字大脑",
+      "relation": "depends_on",
+      "target": "环卫指挥棒",
+      "confidence": "medium",
+      "source_file": "胡灿讲解视频1(1).txt [part 2]",
+      "context": "当环卫打造数字大脑，充当环卫指挥棒",
+      "category": "relation"
+    },
+    {
+      "id": "数字大脑:enhances:绿水青山",
+      "source": "数字大脑",
+      "relation": "enhances",
+      "target": "绿水青山",
+      "confidence": "medium",
+      "source_file": "胡灿讲解视频1(1).txt [part 2]",
+      "context": "把科技创新势能转化为打造绿水青山",
+      "category": "relation"
+    },
+    {
+      "id": "数字大脑:enhances:最干净城市",
+      "source": "数字大脑",
+      "relation": "enhances",
+      "target": "最干净城市",
+      "confidence": "medium",
+      "source_file": "胡灿讲解视频1(1).txt [part 2]",
+      "context": "把科技创新势能转化为打造绿水青山，打造最干净城市的不竭动力",
+      "category": "relation"
+    },
+    {
+      "id": "环卫指挥棒:enhances:绿水青山",
+      "source": "环卫指挥棒",
+      "relation": "enhances",
+      "target": "绿水青山",
+      "confidence": "medium",
+      "source_file": "胡灿讲解视频1(1).txt [part 2]",
+      "context": "充当环卫指挥棒，把科技创新势能转化为打造绿水青山",
+      "category": "relation"
+    },
+    {
+      "id": "环卫指挥棒:enhances:最干净城市",
+      "source": "环卫指挥棒",
+      "relation": "enhances",
+      "target": "最干净城市",
+      "confidence": "medium",
+      "source_file": "胡灿讲解视频1(1).txt [part 2]",
+      "context": "充当环卫指挥棒，把科技创新势能转化为打造绿水青山，打造最干净城市的不竭动力",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 568,
+    "output_tokens": 240,
+    "total_tokens": 808,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1266,
+    "finish_reason": "stop"
+  }
+}

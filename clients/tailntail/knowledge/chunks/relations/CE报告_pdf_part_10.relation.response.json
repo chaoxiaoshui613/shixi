@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "ce:depends_on:electromagneticcompatibility",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 10]",
+      "context": "EMC Test Report EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity",
+      "category": "relation"
+    },
+    {
+      "id": "emission:part_of:electromagneticcompatibility",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 10]",
+      "context": "EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:part_of:electromagneticcompatibility",
+      "source": "immunity",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 10]",
+      "context": "EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 10]",
+      "context": "上文：ces,electric tools and similar apparatus-Part 2:Immunity-为Result..；第2列为Positive。",
+      "category": "relation"
+    },
+    {
+      "id": "positive:is_a:testresult",
+      "source": "positive",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 10]",
+      "context": "第2列为Positive。",
+      "category": "relation"
+    },
+    {
+      "id": "hut:depends_on:test",
+      "source": "hut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 10]",
+      "context": "第2列为HUT。",
+      "category": "relation"
+    },
+    {
+      "id": "arya:depends_on:test",
+      "source": "arya",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 10]",
+      "context": "EMC Test Report ... 为Approved by (name+ Signature) .....:arya；第2列为HUT。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1261,
+    "output_tokens": 465,
+    "total_tokens": 1726,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2906,
+    "finish_reason": "stop"
+  }
+}

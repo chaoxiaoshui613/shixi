@@ -1,0 +1,222 @@
+{
+  "edges": [
+    {
+      "id": "反网络钓鱼安全服务:part_of:安全服务",
+      "source": "反网络钓鱼安全服务",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务",
+      "category": "relation"
+    },
+    {
+      "id": "钓鱼网站发现服务:part_of:反网络钓鱼安全服务",
+      "source": "钓鱼网站发现服务",
+      "relation": "part_of",
+      "target": "反网络钓鱼安全服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务",
+      "category": "relation"
+    },
+    {
+      "id": "钓鱼网站关停服务:part_of:反网络钓鱼安全服务",
+      "source": "钓鱼网站关停服务",
+      "relation": "part_of",
+      "target": "反网络钓鱼安全服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务",
+      "category": "relation"
+    },
+    {
+      "id": "仿冒app发现服务:part_of:反网络钓鱼安全服务",
+      "source": "仿冒app发现服务",
+      "relation": "part_of",
+      "target": "反网络钓鱼安全服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务",
+      "category": "relation"
+    },
+    {
+      "id": "仿冒app下架服务:part_of:反网络钓鱼安全服务",
+      "source": "仿冒app下架服务",
+      "relation": "part_of",
+      "target": "反网络钓鱼安全服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务",
+      "category": "relation"
+    },
+    {
+      "id": "ip侦测:part_of:钓鱼网站发现服务",
+      "source": "ip侦测",
+      "relation": "part_of",
+      "target": "钓鱼网站发现服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：IP侦测、反查侦测、搜索侦测、域名侦测、举报侦测、衍生侦测等",
+      "category": "relation"
+    },
+    {
+      "id": "域名侦测:part_of:钓鱼网站发现服务",
+      "source": "域名侦测",
+      "relation": "part_of",
+      "target": "钓鱼网站发现服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：IP侦测、反查侦测、搜索侦测、域名侦测、举报侦测、衍生侦测等",
+      "category": "relation"
+    },
+    {
+      "id": "举报侦测:part_of:钓鱼网站发现服务",
+      "source": "举报侦测",
+      "relation": "part_of",
+      "target": "钓鱼网站发现服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：IP侦测、反查侦测、搜索侦测、域名侦测、举报侦测、衍生侦测等",
+      "category": "relation"
+    },
+    {
+      "id": "域名冻结:part_of:钓鱼网站关停服务",
+      "source": "域名冻结",
+      "relation": "part_of",
+      "target": "钓鱼网站关停服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "关停手段：域名冻结、停止解析、删除托管、页面替换等",
+      "category": "relation"
+    },
+    {
+      "id": "停止解析:part_of:钓鱼网站关停服务",
+      "source": "停止解析",
+      "relation": "part_of",
+      "target": "钓鱼网站关停服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "关停手段：域名冻结、停止解析、删除托管、页面替换等",
+      "category": "relation"
+    },
+    {
+      "id": "删除托管:part_of:钓鱼网站关停服务",
+      "source": "删除托管",
+      "relation": "part_of",
+      "target": "钓鱼网站关停服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "关停手段：域名冻结、停止解析、删除托管、页面替换等",
+      "category": "relation"
+    },
+    {
+      "id": "页面替换:part_of:钓鱼网站关停服务",
+      "source": "页面替换",
+      "relation": "part_of",
+      "target": "钓鱼网站关停服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "关停手段：域名冻结、停止解析、删除托管、页面替换等",
+      "category": "relation"
+    },
+    {
+      "id": "爬虫侦测:part_of:仿冒app发现服务",
+      "source": "爬虫侦测",
+      "relation": "part_of",
+      "target": "仿冒app发现服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：搜索侦测、爬虫侦测、举报侦测、协查侦测等",
+      "category": "relation"
+    },
+    {
+      "id": "举报侦测:part_of:仿冒app发现服务",
+      "source": "举报侦测",
+      "relation": "part_of",
+      "target": "仿冒app发现服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：搜索侦测、爬虫侦测、举报侦测、协查侦测等",
+      "category": "relation"
+    },
+    {
+      "id": "爬虫侦测:part_of:钓鱼公众号监测服务",
+      "source": "爬虫侦测",
+      "relation": "part_of",
+      "target": "钓鱼公众号监测服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：搜索侦测、爬虫侦测、举报侦测、协查侦测等",
+      "category": "relation"
+    },
+    {
+      "id": "举报侦测:part_of:钓鱼公众号监测服务",
+      "source": "举报侦测",
+      "relation": "part_of",
+      "target": "钓鱼公众号监测服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：搜索侦测、爬虫侦测、举报侦测、协查侦测等",
+      "category": "relation"
+    },
+    {
+      "id": "账号冻结:part_of:钓鱼公众号冻结服务",
+      "source": "账号冻结",
+      "relation": "part_of",
+      "target": "钓鱼公众号冻结服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "冻结手段：账号冻结、账号更正、内容删除、内容替换等",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:part_of:钓鱼公众号冻结服务",
+      "source": "内容替换",
+      "relation": "part_of",
+      "target": "钓鱼公众号冻结服务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "冻结手段：账号冻结、账号更正、内容删除、内容替换等",
+      "category": "relation"
+    },
+    {
+      "id": "爬虫侦测:depends_on:爬虫程序",
+      "source": "爬虫侦测",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：搜索侦测、爬虫侦测、举报侦测、协查侦测等（爬虫侦测使用爬虫技术）",
+      "category": "relation"
+    },
+    {
+      "id": "ip侦测:depends_on:ip",
+      "source": "ip侦测",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：IP侦测、反查侦测、搜索侦测、域名侦测、举报侦测、衍生侦测等（IP侦测通过IP地址侦测）",
+      "category": "relation"
+    },
+    {
+      "id": "域名侦测:depends_on:域名",
+      "source": "域名侦测",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 4]",
+      "context": "发现手段：IP侦测、反查侦测、搜索侦测、域名侦测、举报侦测、衍生侦测等（域名侦测通过域名侦测）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1598,
+    "output_tokens": 1240,
+    "total_tokens": 2838,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5436,
+    "finish_reason": "stop"
+  }
+}

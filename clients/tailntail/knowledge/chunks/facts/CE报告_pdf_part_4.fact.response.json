@@ -1,0 +1,312 @@
+{
+  "edges": [
+    {
+      "id": "Conducted_disturbanc--220cac84",
+      "source": "conducted_disturbanceat_mains_terminals",
+      "relation": "complies_with",
+      "target": "en_55014-1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Conducted disturbanceat mains terminals EN 55014-1: 2017 PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Conducted_disturbanc--c8caa62a",
+      "source": "conducted_disturbanceat_mains_terminals",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Conducted disturbanceat mains terminals EN 55014-1: 2017 PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Disturbance_Power--d4037a3b",
+      "source": "disturbance_power",
+      "relation": "complies_with",
+      "target": "en_55014-1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Disturbance Power EN 55014-1: 2017 PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Disturbance_Power--a76109c1",
+      "source": "disturbance_power",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Disturbance Power EN 55014-1: 2017 PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Radiated_disturbance--7fcf4255",
+      "source": "radiated_disturbance",
+      "relation": "complies_with",
+      "target": "en_55014-1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Radiated disturbance EN 55014-1: 2017 N/A",
+      "category": "compliance"
+    },
+    {
+      "id": "Radiated_disturbance--738a4dfd",
+      "source": "radiated_disturbance",
+      "relation": "certifies",
+      "target": "n/a",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Radiated disturbance EN 55014-1: 2017 N/A",
+      "category": "compliance"
+    },
+    {
+      "id": "Harmonic_current_emi--4897dd22",
+      "source": "harmonic_current_emissions",
+      "relation": "complies_with",
+      "target": "en_iec_61000-3-2:2019",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Harmonic current emissions EN IEC 61000-3-2: 2019 Class A N/A",
+      "category": "compliance"
+    },
+    {
+      "id": "Harmonic_current_emi--4d49fef3",
+      "source": "harmonic_current_emissions",
+      "relation": "certifies",
+      "target": "n/a",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Harmonic current emissions EN IEC 61000-3-2: 2019 Class A N/A",
+      "category": "compliance"
+    },
+    {
+      "id": "Voltage_fluctuations--c1b28be7",
+      "source": "voltage_fluctuations_&_flicker",
+      "relation": "complies_with",
+      "target": "en_61000-3-3:2013+a1:2019",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage fluctuations & flicker EN 61000-3-3:2013+A1: 2019 PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Voltage_fluctuations--d429f501",
+      "source": "voltage_fluctuations_&_flicker",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage fluctuations & flicker EN 61000-3-3:2013+A1: 2019 PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Electrostaticdischar--868beef4",
+      "source": "electrostaticdischargeesd",
+      "relation": "complies_with",
+      "target": "en_61000-4-2:2009",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic discharge (ESD) EN 61000-4-2: 2009 B PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Electrostaticdischar--952d10b9",
+      "source": "electrostaticdischargeesd",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic discharge (ESD) EN 61000-4-2: 2009 B PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Radio-frequency_Cont--d1fc98aa",
+      "source": "radio-frequency,continuous_radiated_disturbance",
+      "relation": "complies_with",
+      "target": "en_61000-4-3:2006+a2:2010",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Radio-frequency,Continuous radiated disturbance EN 61000-4-3: 2006+A2: 2010 A N/A",
+      "category": "compliance"
+    },
+    {
+      "id": "Radio-frequency_Cont--8b6fd767",
+      "source": "radio-frequency,continuous_radiated_disturbance",
+      "relation": "certifies",
+      "target": "n/a",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Radio-frequency,Continuous radiated disturbance EN 61000-4-3: 2006+A2: 2010 A N/A",
+      "category": "compliance"
+    },
+    {
+      "id": "Electricalfasttransi--54bf74e2",
+      "source": "electricalfasttransienteft",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Electricalfasttransi--a0e2ab4e",
+      "source": "electricalfasttransienteft",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "SurgeInputa_c_powerp--f96ab33a",
+      "source": "surgeinputa.c.powerports",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Surge (Input a.c. power ports) EN 61000-4-5: 2014+A1：2017 B PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "SurgeInputa_c_powerp--eab1ba9e",
+      "source": "surgeinputa.c.powerports",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Surge (Input a.c. power ports) EN 61000-4-5: 2014+A1：2017 B PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Radio-frequency_Cont--514efd40",
+      "source": "radio-frequency,continuous_conducted_disturbance",
+      "relation": "complies_with",
+      "target": "en_61000-4-6:2014",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Radio-frequency,Continuous conducted disturbance EN 61000-4-6: 2014 A PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Radio-frequency_Cont--5be6e1e9",
+      "source": "radio-frequency,continuous_conducted_disturbance",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Radio-frequency,Continuous conducted disturbance EN 61000-4-6: 2014 A PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Power_frequency_magn--3f23a832",
+      "source": "power_frequency_magnetic_field",
+      "relation": "complies_with",
+      "target": "en_61000-4-8:2010",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Power frequency magnetic field EN 61000-4-8: 2010 A N/A",
+      "category": "compliance"
+    },
+    {
+      "id": "Power_frequency_magn--6dfc5aca",
+      "source": "power_frequency_magnetic_field",
+      "relation": "certifies",
+      "target": "n/a",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Power frequency magnetic field EN 61000-4-8: 2010 A N/A",
+      "category": "compliance"
+    },
+    {
+      "id": "Voltage_dips__60__re--3db9befd",
+      "source": "voltage_dips,_60%_reduction",
+      "relation": "complies_with",
+      "target": "en_61000-4-11:2004+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage dips, 60% reduction EN 61000-4-11:2004+A1：2017 C PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Voltage_dips__60__re--5b6b2e9a",
+      "source": "voltage_dips,_60%_reduction",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage dips, 60% reduction EN 61000-4-11:2004+A1：2017 C PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Voltage_dips__30__re--9309b8dd",
+      "source": "voltage_dips,_30%_reduction",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage dips, 30% reduction C PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "Voltage_interruption--2e0037a0",
+      "source": "voltage_interruptions",
+      "relation": "certifies",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage interruptions C PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "PerformanceCriteria--84f56c31",
+      "source": "performancecriteria",
+      "relation": "provides",
+      "target": "评估设备在电磁兼容测试中的性能等级",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "PerformanceCriteria 性能判据，用于评估设备在电磁兼容测试中的性能等级",
+      "category": "capability"
+    },
+    {
+      "id": "Performance_criterio--ca8b0fc7",
+      "source": "performance_criterion_a",
+      "relation": "requires",
+      "target": "设备持续运行且无性能降低",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The equipment shall continue to operate as intended without operator intervention. No degradation of performance or loss of function is allowed",
+      "category": "requirement"
+    },
+    {
+      "id": "Performance_criterio--3ea84cf0",
+      "source": "performance_criterion_b",
+      "relation": "requires",
+      "target": "测试后设备持续运行且无性能降低",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "After the test, the equipment shall continue to operate as intended without operator intervention. No degradation of performance or loss of function is allowed",
+      "category": "requirement"
+    },
+    {
+      "id": "Performance_criterio--61f2aa53",
+      "source": "performance_criterion_b",
+      "relation": "allows",
+      "target": "测试期间性能降低",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "During the test, degradation of performance is allowed. However, no change of operation state or stored data is allowed to persist after the test.",
+      "category": "requirement"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 3517,
+    "output_tokens": 2093,
+    "total_tokens": 5610,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9687,
+    "finish_reason": "stop"
+  }
+}

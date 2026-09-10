@@ -1,0 +1,331 @@
+{
+  "edges": [
+    {
+      "id": "1d6d95b1",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "实现一套数据一个平台多方联动",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "通过智慧化环卫平台，纵观全局，实时掌握数据，实现一套数据一个平台多方联动。",
+      "category": "capability",
+      "raw_target": "实现一套数据一个平台多方联动"
+    },
+    {
+      "id": "4a8265b1",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "作业完成率查看功能",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "首先，我们点开作业完成率，可以看见每一条道路的名称、额定趟数、实际完成趟数以及它最终的完成率。",
+      "category": "capability",
+      "raw_target": "作业完成率查看功能"
+    },
+    {
+      "id": "ebe8cc99",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "作业效果图查看功能",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击作业效果图，可以看见系统每隔3分钟就会进行抓拍。",
+      "category": "capability",
+      "raw_target": "作业效果图查看功能"
+    },
+    {
+      "id": "aa5514ff",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "系统每隔3分钟抓拍",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击作业效果图，可以看见系统每隔3分钟就会进行抓拍。",
+      "category": "attribute",
+      "raw_target": "系统每隔3分钟抓拍"
+    },
+    {
+      "id": "405d6ff7",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "作业统计报表功能",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "各项作业统计报表可以看见，酷蛙和艾瑞特两家公司的作业清扫完成率。",
+      "category": "capability",
+      "raw_target": "作业统计报表功能"
+    },
+    {
+      "id": "427975ef",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "每月形成报表",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "平台每月还会形成一张报表。",
+      "category": "attribute",
+      "raw_target": "每月形成报表"
+    },
+    {
+      "id": "c8d13af0",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "数据直接在终端形成",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "那么现在我们的数据直接在终端形成，方便督查人员进行月度考核。",
+      "category": "attribute",
+      "raw_target": "数据直接在终端形成"
+    },
+    {
+      "id": "736eb2a5",
+      "source": "云平台",
+      "relation": "uses",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "平台采取软硬件结合的三维一体工作模式，车辆加装探测器、传感器、摄像头，实时收集一线数据。",
+      "category": "architecture",
+      "raw_target": "三位一体工作模式"
+    },
+    {
+      "id": "e895e6d8",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "云图模块",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "云图模块正是这种工作模式的集中体现。",
+      "category": "capability",
+      "raw_target": "云图模块"
+    },
+    {
+      "id": "7459dc4f",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "车辆围栏功能",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击车辆围栏按钮，能够自动框定作业范围，显示不同标段，划分并及时显示车辆点位。",
+      "category": "capability",
+      "raw_target": "车辆围栏功能"
+    },
+    {
+      "id": "6a41836d",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "作业云图功能",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "通过读取云图，我们能够整体了解各保洁路段的完成趟数以及保洁趟数情况",
+      "category": "capability",
+      "raw_target": "作业云图功能"
+    },
+    {
+      "id": "5f32e573",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "细分模块分析功能",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "当我们借助作业云图整体研判后，我们就能够对症下药，通过各项细分模块进行分析数据背后所反映的问题",
+      "category": "capability",
+      "raw_target": "细分模块分析功能"
+    },
+    {
+      "id": "91f70ac0",
+      "source": "作业完成率",
+      "relation": "has_attribute",
+      "target": "显示道路名称、额定趟数、实际完成趟数、完成率",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "我们点开作业完成率，可以看见每一条道路的名称、额定趟数、实际完成趟数以及它最终的完成率。",
+      "category": "attribute",
+      "raw_target": "显示道路名称、额定趟数、实际完成趟数、完成率"
+    },
+    {
+      "id": "6b8af677",
+      "source": "作业效果图",
+      "relation": "has_attribute",
+      "target": "显示洒水车和道路清扫车的水条及扫盘状态",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "通过左右侧的抓拍照片可以看见洒水车以及道路清扫车，它的水条以及扫盘的状态。",
+      "category": "attribute",
+      "raw_target": "显示洒水车和道路清扫车的水条及扫盘状态"
+    },
+    {
+      "id": "6bc46ad8",
+      "source": "作业统计报表",
+      "relation": "has_attribute",
+      "target": "包含酷蛙和艾瑞特两家公司的作业清扫完成率",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "各项作业统计报表可以看见，酷蛙和艾瑞特两家公司的作业清扫完成率。",
+      "category": "attribute",
+      "raw_target": "包含酷蛙和艾瑞特两家公司的作业清扫完成率"
+    },
+    {
+      "id": "a2312df5",
+      "source": "作业统计报表",
+      "relation": "has_attribute",
+      "target": "包含日期、覆盖率、时间、额定次数、额定趟数、实际完成情况",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "可以看到它的上面有日期、覆盖率、时间、额定次数、额定趟数以及实际完成情况。",
+      "category": "attribute",
+      "raw_target": "包含日期、覆盖率、时间、额定次数、额定趟数、实际完成情况"
+    },
+    {
+      "id": "cbacbd8e",
+      "source": "三位一体工作模式",
+      "relation": "has_attribute",
+      "target": "软硬件结合,包括车辆端、云计算后台和智慧化大屏",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "平台采取软硬件结合的三维一体工作模式，车辆加装探测器、传感器、摄像头，实时收集一线数据。",
+      "category": "architecture",
+      "raw_target": "软硬件结合，包括车辆端、云计算后台和智慧化大屏"
+    },
+    {
+      "id": "d5202f61",
+      "source": "探测器",
+      "relation": "used_in",
+      "target": "车辆数据收集",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "车辆加装探测器、传感器、摄像头，实时收集一线数据。",
+      "category": "use_case",
+      "raw_target": "车辆数据收集"
+    },
+    {
+      "id": "164f5046",
+      "source": "传感器",
+      "relation": "used_in",
+      "target": "车辆数据收集",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "车辆加装探测器、传感器、摄像头，实时收集一线数据。",
+      "category": "use_case",
+      "raw_target": "车辆数据收集"
+    },
+    {
+      "id": "4959e97e",
+      "source": "摄像头",
+      "relation": "used_in",
+      "target": "车辆数据收集",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "车辆加装探测器、传感器、摄像头，实时收集一线数据。",
+      "category": "use_case",
+      "raw_target": "车辆数据收集"
+    },
+    {
+      "id": "12910222",
+      "source": "智慧化大屏",
+      "relation": "has_attribute",
+      "target": "实时呈现各项指标作业",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "智慧化大屏实时呈现各项指标作业",
+      "category": "attribute",
+      "raw_target": "实时呈现各项指标作业"
+    },
+    {
+      "id": "b7d95882",
+      "source": "云图模块",
+      "relation": "has_attribute",
+      "target": "三位一体工作模式的集中体现",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "云图模块正是这种工作模式的集中体现。",
+      "category": "attribute",
+      "raw_target": "三位一体工作模式的集中体现"
+    },
+    {
+      "id": "ab94d8d0",
+      "source": "车辆围栏",
+      "relation": "has_capability",
+      "target": "自动框定作业范围、显示标段和车辆点位",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击车辆围栏按钮，能够自动框定作业范围，显示不同标段，划分并及时显示车辆点位。",
+      "category": "capability",
+      "raw_target": "自动框定作业范围、显示标段和车辆点位"
+    },
+    {
+      "id": "f96437b7",
+      "source": "作业云图",
+      "relation": "has_capability",
+      "target": "显示保洁路段完成趟数及状态",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "通过读取云图，我们能够整体了解各保洁路段的完成趟数以及保洁趟数情况，绿色为已经完成当天的额定趟次，橙色为已开展作业但尚未跑完的额定趟次，灰色的为当天尚未开展作业的路段。",
+      "category": "capability",
+      "raw_target": "显示保洁路段完成趟数及状态"
+    },
+    {
+      "id": "d54b53b7",
+      "source": "作业云图",
+      "relation": "has_capability",
+      "target": "查看路段作业详情和车辆信息",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击选机路段，我们还能够查看一天的作业详情，追踪道路具体情况，具体显示不同时段的作业趟数、完成率，显示当天已经前往该区域作业的车辆等等。",
+      "category": "capability",
+      "raw_target": "查看路段作业详情和车辆信息"
+    },
+    {
+      "id": "83e7a768",
+      "source": "细分模块",
+      "relation": "has_capability",
+      "target": "分析数据背后反映的问题",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "通过各项细分模块进行分析数据背后所反映的问题",
+      "category": "capability",
+      "raw_target": "分析数据背后反映的问题"
+    },
+    {
+      "id": "70f072ae",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "提高督查考核效率和数据准确性",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "提高了督查人员在考核中的效率和数据的准确性，让我们的督查行为形成各位科学的管理模式。",
+      "category": "attribute",
+      "raw_target": "提高督查考核效率和数据准确性"
+    },
+    {
+      "id": "cfa9e120",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "数据可保存到电脑",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "所有的数据都可以保存到我们的电脑上。",
+      "category": "attribute",
+      "raw_target": "数据可保存到电脑"
+    },
+    {
+      "id": "d23a7502",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "传统人工制作表格需两到三天",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "传统人工制作表格的话，我们需要两到三天。",
+      "category": "attribute",
+      "raw_target": "传统人工制作表格需两到三天"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2145,
+    "output_tokens": 2172,
+    "total_tokens": 4317,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8983,
+    "finish_reason": "stop"
+  }
+}

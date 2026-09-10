@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_051",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_051________0",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "访问策略引擎支持哪些策略类型（如基于角色的访问控制、基于属性的访问控制）以及如何配置和评估这些策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访问策略引擎' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051____access_____1",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "白山云Access产品架构包含哪些核心组件（如网关、控制台、数据平面）以及它们之间如何交互？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云Access产品架构' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051____access_____2",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "白山云Access支持哪些具体使用场景（如远程办公、多云接入、混合云环境）以及每种场景下的架构部署方式？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云Access场景架构' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051____access_____3",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "白山云Access安全体系包含哪些安全功能（如零信任、数据防泄漏、威胁检测）以及它们如何协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云Access安全体系' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051______4",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "内网隐身具体如何实现（如通过代理、隧道或防火墙规则）以及它支持哪些协议和应用类型？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内网隐身' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051________5",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "可信身份体系支持哪些身份认证方式（如多因素认证、单点登录）以及如何与现有身份提供商（如Okta、Azure AD）集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可信身份体系' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051__________6",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "最小粒度动态授权支持哪些属性维度（如用户、设备、位置、时间）以及如何实时调整访问权限？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '最小粒度动态授权' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051______7",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "策略引擎如何与身份认证、设备管理和其他安全组件集成，以及它支持哪些策略语言或格式（如XACML、Rego）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '策略引擎' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051________8",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "访问基线设定支持哪些安全条件（如设备合规、地理位置、网络环境）以及如何为不同敏感级别的应用配置基线？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访问基线设定' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051__________9",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "链路安全加固保护采用哪些加密协议（如TLS、IPsec）以及如何确保全球链路的低延迟和高可用性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '链路安全加固保护' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051________10",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "数据安全可控的AI能力具体包括哪些（如行为分析、异常检测）以及如何实现数据加密和访问控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据安全可控' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051_______11",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "数据可视化支持哪些自定义报表和告警功能，以及如何导出日志数据用于外部SIEM集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据可视化' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051__________12",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "活跃数据分布总览提供哪些关键指标（如活跃用户数、应用使用频率）以及如何筛选和钻取数据？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '活跃数据分布总览' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051______13",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "登录日志记录哪些字段（如设备指纹、地理位置）以及如何支持安全审计和异常检测？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '登录日志' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051______14",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "操作日志覆盖哪些操作类型（如文件访问、配置更改）以及如何与用户行为分析集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '操作日志' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051______15",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "访问日志记录哪些信息（如源IP、目标资源、响应时间）以及如何用于性能监控和安全分析？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访问日志' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051__ad_16",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "云AD支持哪些身份同步方式（如SCIM、LDAP）以及如何与本地Active Directory或Azure AD集成？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云AD' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051______17",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "撤销令牌的触发条件有哪些（如用户注销、设备丢失）以及撤销后如何确保所有会话立即失效？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '撤销令牌' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051________18",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "身份认证方式支持哪些方法（如密码、生物识别、硬件令牌）以及如何配置多因素认证策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '身份认证方式' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051_____19",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "边缘云在全球部署了多少节点，以及如何实现智能路由和负载均衡以优化访问性能？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘云' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051______20",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "统一门户支持哪些单点登录协议（如SAML、OIDC）以及如何自定义门户界面和品牌？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统一门户' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051_______21",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "自托管应用支持哪些部署环境（如本地数据中心、私有云）以及如何通过Access安全发布？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自托管应用' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051______22",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "协议应用支持哪些远程连接协议（如SSH、RDP、VNC）以及如何管理会话和权限？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '协议应用' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051____23",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "多云环境支持哪些云提供商（如AWS、Azure、GCP）以及如何统一管理跨云访问策略？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多云' in cluster 'cluster_051'"
+    },
+    {
+      "id": "semantic_cluster_051_____24",
+      "gap_id": "semantic_cluster_051_cluster_051",
+      "question": "混合云架构如何实现本地数据中心与公有云之间的安全连接和统一身份管理？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '混合云' in cluster 'cluster_051'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1355,
+    "output_tokens": 1304,
+    "total_tokens": 2659,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10047
+  }
+}

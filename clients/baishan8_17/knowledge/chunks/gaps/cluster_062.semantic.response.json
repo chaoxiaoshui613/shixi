@@ -1,0 +1,205 @@
+{
+  "cluster": "cluster_062",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_062_____web_____0",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "白山云盾Web安全加速具体支持哪些防护功能（如WAF、DDoS防护、CC防护）和加速特性（如CDN、智能路由）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云盾Web安全加速' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_webshell___1",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "WebShell检测支持哪些类型的WebShell（如PHP、JSP、ASPX）？检测的准确率和误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WebShell检测' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_____web___2",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "自有定制Web蜜网支持哪些自定义配置选项（如蜜罐类型、诱饵页面、攻击诱捕策略）？适用于哪些部署场景？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自有定制Web蜜网' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_tcp_sdk________3",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "Web/TCP/SDK多业务形态防护分别针对Web、TCP和SDK业务提供哪些具体的防护能力（如协议解析、流量清洗、API安全）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Web/TCP/SDK多业务形态防护' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_______4",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "Web应用安全模块在整体安全架构中如何部署（如串联、旁路）？它与其他安全模块（如WAF、DDoS防护）如何协同工作？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Web应用安全模块' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062___websec_5",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "云端WebSec提供哪些核心安全功能（如WAF、Bot防护、API安全）？支持哪些云平台（如AWS、阿里云）和混合云部署？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云端WebSec' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_______6",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "Web安全防护系统支持哪些部署模式（如硬件、虚拟化、云原生）？其性能指标（如吞吐量、并发连接数）是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Web安全防护系统' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_______________7",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "Web安全防护系统公安部销售许可证的认证等级（如三级、四级）是什么？该许可证对产品销售和合规有哪些具体要求？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Web安全防护系统公安部销售许可证' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062__________-web_____8",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "应用与基础设施保护-Web安全加速主要面向哪些客户场景（如电商、金融、政府）？它如何与基础设施保护的其他组件（如DDoS防护、DNS安全）集成？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '应用与基础设施保护-Web安全加速' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062______9",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "等保咨询服务覆盖哪些等级（如二级、三级）？服务流程包括哪些阶段（如差距分析、整改指导、测评辅助）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '等保咨询' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062______10",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "暴露邮箱的检测方法有哪些（如扫描互联网、监控暗网）？如何评估暴露邮箱的风险等级并给出修复建议？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '暴露邮箱' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_____________11",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "WEB安全网络应用集成科技产品集成了哪些安全组件（如WAF、CDN、DDoS防护）？其集成架构和部署方式（如API网关、SDK）是怎样的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WEB安全网络应用集成科技产品' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_______12",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "WEB漏洞挖掘工具支持哪些漏洞类型（如SQL注入、XSS、CSRF）？其扫描速度和准确性如何？是否支持自定义扫描策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WEB漏洞挖掘工具' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_osstmm_web_app_alpha_13",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "OSSTMM_Web_App_Alpha具体包含哪些测试步骤和方法？它与其他Web应用测试标准（如OWASP）有何区别？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OSSTMM_Web_App_Alpha' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web___14",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "WEB程序通常采用哪些技术栈（如Java、PHP、Node.js）？在安全防护方面有哪些常见弱点和最佳实践？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WEB程序' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_weblogic_15",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "Weblogic服务器支持哪些版本（如12c、14c）？其安全配置基线（如端口、权限、加密）有哪些要求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Weblogic' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_____16",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "WEB服务信息通常包含哪些关键字段（如版本号、框架、操作系统）？如何利用这些信息进行安全评估？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WEB服务信息' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web____17",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "WEB扫描器支持哪些扫描模式（如被动、主动）？其爬虫能力（如JavaScript渲染、表单处理）如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WEB扫描器' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_____18",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "WEB漏洞技术涵盖哪些攻击手法（如注入、文件上传、反序列化）？如何防御这些攻击？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WEB漏洞技术' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web_xml_______19",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "WEB.XML配置文件泄露通常发生在哪些场景（如错误配置、备份文件暴露）？如何检测和修复此类泄露？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WEB.XML配置文件泄露' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_________20",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "邮件验证码安全面临哪些风险（如暴力破解、拦截、重放）？有哪些加固措施（如有效期、次数限制、加密传输）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '邮件验证码安全' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062____web____21",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "白山云Web扫描器支持哪些OWASP Top 10漏洞检测？其扫描性能（如每分钟请求数）和报告格式（如PDF、HTML）如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云Web扫描器' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_oracleweblogicserver_________22",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "OracleWebLogicServer远程代码执行漏洞（如CVE-2020-14882）的利用条件和影响范围是什么？有哪些有效的修复和缓解措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OracleWebLogicServer远程代码执行漏洞' in cluster 'cluster_062'"
+    },
+    {
+      "id": "semantic_cluster_062_web___23",
+      "gap_id": "semantic_cluster_062_cluster_062",
+      "question": "Web应用通常包括哪些类型（如单页应用、微服务）？在安全防护方面有哪些特殊考虑（如API安全、会话管理）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Web应用' in cluster 'cluster_062'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1091,
+    "output_tokens": 1443,
+    "total_tokens": 2534,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11061
+  }
+}

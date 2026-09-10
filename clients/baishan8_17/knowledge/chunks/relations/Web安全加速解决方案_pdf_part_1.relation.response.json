@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "白山云:is_a:边缘云服务提供商",
+      "source": "白山云",
+      "relation": "is_a",
+      "target": "边缘云服务提供商",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "白山云成立于2015年，作为创新的独立边缘云服务提供商",
+      "category": "relation"
+    },
+    {
+      "id": "白山边缘云平台:depends_on:全球异构资源调度",
+      "source": "白山边缘云平台",
+      "relation": "depends_on",
+      "target": "全球异构资源调度",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "白山边缘云平台依托全球异构资源调度、全球高性能网络、边缘云原生技术和边缘安全技术四大核心技术",
+      "category": "relation"
+    },
+    {
+      "id": "白山边缘云平台:depends_on:全球高性能网络",
+      "source": "白山边缘云平台",
+      "relation": "depends_on",
+      "target": "全球高性能网络",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "白山边缘云平台依托全球异构资源调度、全球高性能网络、边缘云原生技术和边缘安全技术四大核心技术",
+      "category": "relation"
+    },
+    {
+      "id": "白山边缘云平台:depends_on:边缘云原生技术",
+      "source": "白山边缘云平台",
+      "relation": "depends_on",
+      "target": "边缘云原生技术",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "白山边缘云平台依托全球异构资源调度、全球高性能网络、边缘云原生技术和边缘安全技术四大核心技术",
+      "category": "relation"
+    },
+    {
+      "id": "白山边缘云平台:depends_on:边缘安全技术",
+      "source": "白山边缘云平台",
+      "relation": "depends_on",
+      "target": "边缘安全技术",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "白山边缘云平台依托全球异构资源调度、全球高性能网络、边缘云原生技术和边缘安全技术四大核心技术",
+      "category": "relation"
+    },
+    {
+      "id": "白山边缘云平台:part_of:边缘云",
+      "source": "白山边缘云平台",
+      "relation": "part_of",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "构建全球网络、安全、算力三位一体的边缘云平台",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:depends_on:节点",
+      "source": "cdn",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "通过CDN形成云资源的全国性布局",
+      "category": "relation"
+    },
+    {
+      "id": "云盾安全:part_of:白山云",
+      "source": "云盾安全",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "全资收购云盾安全，形成完整安全产品线",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:is_a:边缘云服务提供商",
+      "source": "白山云",
+      "relation": "is_a",
+      "target": "边缘云服务提供商",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 1]",
+      "context": "作为创新的独立边缘云服务提供商",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1640,
+    "output_tokens": 513,
+    "total_tokens": 2153,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3438,
+    "finish_reason": "stop"
+  }
+}

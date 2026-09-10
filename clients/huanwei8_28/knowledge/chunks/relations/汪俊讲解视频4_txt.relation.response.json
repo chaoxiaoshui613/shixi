@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "id": "抓拍:part_of:实时视频",
+      "source": "抓拍",
+      "relation": "part_of",
+      "target": "实时视频",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "实时视频这个功能，这个功能主要有三个特点，用于我们日常监管。一抓拍。",
+      "category": "relation"
+    },
+    {
+      "id": "对讲:part_of:实时视频",
+      "source": "对讲",
+      "relation": "part_of",
+      "target": "实时视频",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "实时视频这个功能，这个功能主要有三个特点，用于我们日常监管。...二兑奖。顾名思义，就是可以和驾驶员实时沟通",
+      "category": "relation"
+    },
+    {
+      "id": "驾驶行为分析:part_of:实时视频",
+      "source": "驾驶行为分析",
+      "relation": "part_of",
+      "target": "实时视频",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "实时视频这个功能，这个功能主要有三个特点，用于我们日常监管。...三驾驶行为分析",
+      "category": "relation"
+    },
+    {
+      "id": "摄像头:depends_on:驾驶行为分析",
+      "source": "摄像头",
+      "relation": "depends_on",
+      "target": "驾驶行为分析",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "我们在每辆车的驾驶室都安装了摄像头，可以实时观看驾驶员的工作状态。",
+      "category": "relation"
+    },
+    {
+      "id": "对讲:enhances:驾驶行为分析",
+      "source": "对讲",
+      "relation": "enhances",
+      "target": "驾驶行为分析",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "我们可以通过对讲功能及时提醒驾驶员规范作业，避免安全事故的发生。",
+      "category": "relation"
+    },
+    {
+      "id": "作业云图:depends_on:道路保洁",
+      "source": "作业云图",
+      "relation": "depends_on",
+      "target": "道路保洁",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "通过作业云图的分析，我们可以直观的看到南北标段作业区域、车辆分布以及道路保洁的作业进度。",
+      "category": "relation"
+    },
+    {
+      "id": "作业进度:part_of:作业云图",
+      "source": "作业进度",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "通过作业云图的分析，我们可以直观的看到南北标段作业区域、车辆分布以及道路保洁的作业进度。",
+      "category": "relation"
+    },
+    {
+      "id": "南北标段:is_a:标段",
+      "source": "南北标段",
+      "relation": "is_a",
+      "target": "标段",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "南北标段作业区域",
+      "category": "relation"
+    },
+    {
+      "id": "道路基本信息:part_of:作业云图",
+      "source": "道路基本信息",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击右侧，我们可以查看道路基本信息以及作业要求、当日额定趟数、实际趟数以及完整的覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "作业要求:part_of:作业云图",
+      "source": "作业要求",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击右侧，我们可以查看道路基本信息以及作业要求、当日额定趟数、实际趟数以及完整的覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "当日额定趟数:part_of:作业云图",
+      "source": "当日额定趟数",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击右侧，我们可以查看道路基本信息以及作业要求、当日额定趟数、实际趟数以及完整的覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "实际趟数:part_of:作业云图",
+      "source": "实际趟数",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击右侧，我们可以查看道路基本信息以及作业要求、当日额定趟数、实际趟数以及完整的覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "覆盖率:part_of:作业云图",
+      "source": "覆盖率",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击右侧，我们可以查看道路基本信息以及作业要求、当日额定趟数、实际趟数以及完整的覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "作业路线:part_of:作业车辆",
+      "source": "作业路线",
+      "relation": "part_of",
+      "target": "作业车辆",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击作业车辆，查看作业路线。",
+      "category": "relation"
+    },
+    {
+      "id": "自动识别:depends_on:作业车辆",
+      "source": "自动识别",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "系统对车辆进行自动识别，每5秒更新一次轨迹。",
+      "category": "relation"
+    },
+    {
+      "id": "轨迹:depends_on:作业车辆",
+      "source": "轨迹",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "系统对车辆进行自动识别，每5秒更新一次轨迹。",
+      "category": "relation"
+    },
+    {
+      "id": "抓拍:depends_on:作业车辆",
+      "source": "抓拍",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "车辆在作业过程中，系统会每3分钟进行一次抓拍，并对抓拍的图片进行分析",
+      "category": "relation"
+    },
+    {
+      "id": "质量不达标:depends_on:抓拍",
+      "source": "质量不达标",
+      "relation": "depends_on",
+      "target": "抓拍",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "比对是否有空或者质量不达标的情。",
+      "category": "relation"
+    },
+    {
+      "id": "电子工牌:enhances:督查考核",
+      "source": "电子工牌",
+      "relation": "enhances",
+      "target": "督查考核",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "现在利用电子工牌，车载等设备采集信息，我们可以对路段上的每辆车，每个驾驶员进行线上监管，从他们的作业量、作业质量、作业行为进行实时监控，然后报警处理。通过提高我们的监管时效性，这对于传统的督查考核来说都是质的变化与提升。",
+      "category": "relation"
+    },
+    {
+      "id": "作业量:part_of:督查考核",
+      "source": "作业量",
+      "relation": "part_of",
+      "target": "督查考核",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "从他们的作业量、作业质量、作业行为进行实时监控，然后报警处理。",
+      "category": "relation"
+    },
+    {
+      "id": "作业质量:part_of:督查考核",
+      "source": "作业质量",
+      "relation": "part_of",
+      "target": "督查考核",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "从他们的作业量、作业质量、作业行为进行实时监控，然后报警处理。",
+      "category": "relation"
+    },
+    {
+      "id": "作业行为:part_of:督查考核",
+      "source": "作业行为",
+      "relation": "part_of",
+      "target": "督查考核",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "从他们的作业量、作业质量、作业行为进行实时监控，然后报警处理。",
+      "category": "relation"
+    },
+    {
+      "id": "报警处理:depends_on:督查考核",
+      "source": "报警处理",
+      "relation": "depends_on",
+      "target": "督查考核",
+      "confidence": "medium",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "从他们的作业量、作业质量、作业行为进行实时监控，然后报警处理。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧环卫:enhances:督查考核",
+      "source": "智慧环卫",
+      "relation": "enhances",
+      "target": "督查考核",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "利用我们精细化、智慧化的平台，更好的辅助我们的工作",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1411,
+    "output_tokens": 1273,
+    "total_tokens": 2684,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5766,
+    "finish_reason": "stop"
+  }
+}

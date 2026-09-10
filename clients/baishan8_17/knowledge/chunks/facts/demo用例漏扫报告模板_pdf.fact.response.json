@@ -1,0 +1,89 @@
+{
+  "edges": [
+    {
+      "id": "37bd9b5f",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "provides",
+      "target": "yundun_web漏洞扫描报告",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "该报告为上海云盾信息技术有限公司生成的YUNDUN Web漏洞扫描报告",
+      "category": "capability",
+      "raw_target": "YUNDUN Web漏洞扫描报告"
+    },
+    {
+      "id": "c4836be9",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_event",
+      "target": "生成yundun_web漏洞扫描报告",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "该报告为上海云盾信息技术有限公司生成的YUNDUN Web漏洞扫描报告",
+      "category": "event",
+      "raw_target": "生成YUNDUN Web漏洞扫描报告"
+    },
+    {
+      "id": "3a2334d6",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "扫描目标站点rsbot.lvluoyun.com",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "针对目标站点rsbot.lvluoyun.com进行扫描",
+      "category": "attribute",
+      "raw_target": "扫描目标站点rsbot.lvluoyun.com"
+    },
+    {
+      "id": "4798d241",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "发现10个漏洞",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "共发现10个漏洞（高危1个、中危1个、低危6个、信息2个）",
+      "category": "attribute",
+      "raw_target": "发现10个漏洞"
+    },
+    {
+      "id": "223319ab",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "高危1个、中危1个、低危6个、信息2个",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "共发现10个漏洞（高危1个、中危1个、低危6个、信息2个）",
+      "category": "attribute",
+      "raw_target": "高危1个、中危1个、低危6个、信息2个"
+    },
+    {
+      "id": "d4947bd8",
+      "source": "web全面扫描",
+      "relation": "used_in",
+      "target": "扫描目标站点rsbot.lvluoyun.com",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "扫描模式为web全面扫描",
+      "category": "use_case",
+      "raw_target": "扫描目标站点rsbot.lvluoyun.com"
+    },
+    {
+      "id": "3b43898d",
+      "source": "立即扫描",
+      "relation": "used_in",
+      "target": "扫描目标站点rsbot.lvluoyun.com",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "执行方式为立即扫描",
+      "category": "use_case",
+      "raw_target": "扫描目标站点rsbot.lvluoyun.com"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1356,
+    "output_tokens": 457,
+    "total_tokens": 1813,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3375,
+    "finish_reason": "stop"
+  }
+}

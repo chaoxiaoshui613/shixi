@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "cname接入:depends_on:dns解析",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "审核通过后点击复制别名按钮，复制后转到该域名的DNS下修改解析记录，解析生效后，复制业务列表域名接入模式中CNAME旁边小图标；修改DNS解析记录。",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:回源配置",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "回源配置",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "设置回源。在控制台的回源配置中对源站进行设置",
+      "category": "relation"
+    },
+    {
+      "id": "回源配置:depends_on:源站",
+      "source": "回源配置",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "设置回源。在控制台的回源配置中对源站进行设置",
+      "category": "relation"
+    },
+    {
+      "id": "回源配置:depends_on:ssl&tls",
+      "source": "回源配置",
+      "relation": "depends_on",
+      "target": "ssl&tls",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "使用HTTPS协议请上传 SSL&TLS 并开启 HTTPS，否则将影响站点正常访问",
+      "category": "relation"
+    },
+    {
+      "id": "回源配置:depends_on:非标端口",
+      "source": "回源配置",
+      "relation": "depends_on",
+      "target": "非标端口",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "除 80、8080 和 443、8443 端口指定协议外，其他允许使用的非标端口具有优先占用原则",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:cname",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "cname",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "复制业务列表域名接入模式中CNAME旁边小图标；修改DNS解析记录。",
+      "category": "relation"
+    },
+    {
+      "id": "dnspod:depends_on:解析记录",
+      "source": "dnspod",
+      "relation": "depends_on",
+      "target": "解析记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "DNSpod的DNS：第一步，登陆自己域名的DNS账号，点击域名。第二步.添加解析记录",
+      "category": "relation"
+    },
+    {
+      "id": "新网dns:depends_on:别名解析",
+      "source": "新网dns",
+      "relation": "depends_on",
+      "target": "别名解析",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "新网DNS：第一步，登陆http://dcp.xinnet.com，点击mydns ,点击添加别名解析记录。",
+      "category": "relation"
+    },
+    {
+      "id": "主域名:part_of:域名",
+      "source": "主域名",
+      "relation": "part_of",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "支持添加主域名、子域名和泛域名",
+      "category": "relation"
+    },
+    {
+      "id": "子域名:part_of:域名",
+      "source": "子域名",
+      "relation": "part_of",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "支持添加主域名、子域名和泛域名",
+      "category": "relation"
+    },
+    {
+      "id": "泛域名:part_of:域名",
+      "source": "泛域名",
+      "relation": "part_of",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "支持添加主域名、子域名和泛域名",
+      "category": "relation"
+    },
+    {
+      "id": "a记录:competes_with:cname",
+      "source": "a记录",
+      "relation": "competes_with",
+      "target": "cname",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "只需删除www和@（@代表顶级域名test.com）的A记录，然后添加www和@的cname解析记录。",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:控制台",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "设置回源。在控制台的回源配置中对源站进行设置",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:业务列表",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 27]",
+      "context": "在Web安全加速的业务列表中选择“添加域名”",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1760,
+    "output_tokens": 746,
+    "total_tokens": 2506,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4842,
+    "finish_reason": "stop"
+  }
+}

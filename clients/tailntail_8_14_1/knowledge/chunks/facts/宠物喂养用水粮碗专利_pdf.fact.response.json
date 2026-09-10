@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "efa1e435",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "持有宠物喂养用水粮碗外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂养用水粮碗专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司持有的宠物喂养用水粮碗外观设计专利证书",
+      "category": "attribute",
+      "raw_target": "持有宠物喂养用水粮碗外观设计专利"
+    },
+    {
+      "id": "5214d9a8",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利号zl_2020_3_0565695.4",
+      "confidence": "high",
+      "source_file": "宠物喂养用水粮碗专利.pdf",
+      "context": "专利号ZL 2020 3 0565695.4",
+      "category": "attribute",
+      "raw_target": "专利号ZL 2020 3 0565695.4"
+    },
+    {
+      "id": "04e3dddc",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "宠物喂养用水粮碗外观设计专利授权公告",
+      "confidence": "high",
+      "source_file": "宠物喂养用水粮碗专利.pdf",
+      "context": "授权公告日2021年02月26日",
+      "category": "event",
+      "raw_target": "宠物喂养用水粮碗外观设计专利授权公告"
+    },
+    {
+      "id": "e735e14a",
+      "source": "宠物喂养用水粮碗",
+      "relation": "has_attribute",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂养用水粮碗专利.pdf",
+      "context": "宠物喂养用水粮碗外观设计专利证书",
+      "category": "attribute",
+      "raw_target": "外观设计专利"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1233,
+    "output_tokens": 296,
+    "total_tokens": 1529,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2562,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,45 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.fill_gaps --client-dir E:\work\doc2geo\clients\huanwei8_28 --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash --gap-scope core --force
+
+📖 读取知识图谱: E:\work\doc2geo\clients\huanwei8_28\knowledge\knowledge_graph.json
+📖 读取 gaps: E:\work\doc2geo\clients\huanwei8_28\knowledge\knowledge_gaps.json
+
+📊 统计:
+   实体总数: 246
+   关系总数: 732
+   Gaps 总数: 339
+   模型: deepseek-v4-flash
+   优先级 0 (定义缺失): 0 个
+   优先级 1 (孤立实体): 0 个
+   优先级 2 (缺少语义关系): 4 个
+   优先级 3 (连接度过低): 133 个
+   优先级 4 (缺少别名): 202 个
+   Gap fill scope: core (4 in scope, 335 skipped by scope)
+
+🔄 --force 模式: 忽略检查点和旧结果，从头开始
+
+🚀 待处理 gaps: 4
+
+[1/339] 零投资效益分享降本增效合作方案 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[2/339] 餐厨垃圾称重技术 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[3/339] 地址 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[4/339] 备案 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+==================================================
+🎉 全部补齐完成!
+   输出文件: E:\work\doc2geo\clients\huanwei8_28\knowledge\knowledge_graph_enhanced.json
+   新增 observations: 0
+   新增 edges: 0
+   Prompt tokens: 11829
+   Completion tokens: 48
+==================================================

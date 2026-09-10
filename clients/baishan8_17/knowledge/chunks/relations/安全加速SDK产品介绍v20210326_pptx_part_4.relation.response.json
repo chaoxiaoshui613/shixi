@@ -1,0 +1,1272 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:part_of:专用安全客户端",
+      "source": "安全加速sdk",
+      "relation": "part_of",
+      "target": "专用安全客户端",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "专用安全客户端&SDK 客户端/浏览器",
+      "category": "relation"
+    },
+    {
+      "id": "ai安全大脑:depends_on:设备信誉",
+      "source": "ai安全大脑",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑实时分析设备信誉，链路质量，根据节点负载、可用性等进行攻击调度、拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "ai安全大脑:depends_on:拥塞调度",
+      "source": "ai安全大脑",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑实时分析设备信誉，链路质量，根据节点负载、可用性等进行攻击调度、拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "调度系统:depends_on:节点",
+      "source": "调度系统",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:is_a:调度系统",
+      "source": "智能调度模块",
+      "relation": "is_a",
+      "target": "调度系统",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "从分布式节点中就近调度，保证防护速度及链路质量最高，有效提升APP访问速度，提升访客体验",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:设备信誉等级",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "设备信誉等级",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离，实战成功抵御超大型DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:分组",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离，实战成功抵御超大型DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:一体架构",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "一体架构",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "创新的端边云一体架构将传统单一的硬件+硬性资源对抗 转移到了 多维度软件+弹性资源对抗",
+      "category": "relation"
+    },
+    {
+      "id": "替身+隐身:is_a:双路安全",
+      "source": "替身+隐身",
+      "relation": "is_a",
+      "target": "双路安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "替身+隐身双路安全",
+      "category": "relation"
+    },
+    {
+      "id": "双栈防护:is_a:双路安全",
+      "source": "双栈防护",
+      "relation": "is_a",
+      "target": "双路安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "应用+网络双栈防护",
+      "category": "relation"
+    },
+    {
+      "id": "一体架构:is_a:双路安全",
+      "source": "一体架构",
+      "relation": "is_a",
+      "target": "双路安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "终端+边缘一体架构",
+      "category": "relation"
+    },
+    {
+      "id": "一站护航:is_a:双路安全",
+      "source": "一站护航",
+      "relation": "is_a",
+      "target": "双路安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "安全+业务一站护航",
+      "category": "relation"
+    },
+    {
+      "id": "离线挖掘:depends_on:ai安全大脑",
+      "source": "离线挖掘",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "决策优化:depends_on:ai安全大脑",
+      "source": "决策优化",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "专家研判:depends_on:ai安全大脑",
+      "source": "专家研判",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "策略下发:depends_on:ai安全大脑",
+      "source": "策略下发",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "实时决策:depends_on:ai安全大脑",
+      "source": "实时决策",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "实时决策 二次验证 应用身份",
+      "category": "relation"
+    },
+    {
+      "id": "二次验证:depends_on:ai安全大脑",
+      "source": "二次验证",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "实时决策 二次验证 应用身份",
+      "category": "relation"
+    },
+    {
+      "id": "链接加签加密:part_of:链路防护",
+      "source": "链接加签加密",
+      "relation": "part_of",
+      "target": "链路防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "链路防护 链接加签加密",
+      "category": "relation"
+    },
+    {
+      "id": "设备指纹:depends_on:攻击溯源",
+      "source": "设备指纹",
+      "relation": "depends_on",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "设备指纹唯一，可实现攻击设备回溯，攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "设备信誉等级:is_a:设备信誉",
+      "source": "设备信誉等级",
+      "relation": "is_a",
+      "target": "设备信誉",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:is_a:拒绝服务攻击",
+      "source": "ddos攻击",
+      "relation": "is_a",
+      "target": "拒绝服务攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "DDoS 分布式拒绝服务攻击，一种常见的网络攻击类型",
+      "category": "relation"
+    },
+    {
+      "id": "cc:is_a:ddos攻击",
+      "source": "cc",
+      "relation": "is_a",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "CC 挑战黑洞攻击，一种应用层DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "高防流量清洗:part_of:边缘安全加速节点",
+      "source": "高防流量清洗",
+      "relation": "part_of",
+      "target": "边缘安全加速节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "全网加速:part_of:边缘安全加速节点",
+      "source": "全网加速",
+      "relation": "part_of",
+      "target": "边缘安全加速节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:part_of:边缘安全加速节点",
+      "source": "智能调度模块",
+      "relation": "part_of",
+      "target": "边缘安全加速节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全运营中心:part_of:ai安全大脑",
+      "source": "安全运营中心",
+      "relation": "part_of",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑 安全运营中心",
+      "category": "relation"
+    },
+    {
+      "id": "高防:is_a:高防流量清洗",
+      "source": "高防",
+      "relation": "is_a",
+      "target": "高防流量清洗",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "撞库:is_a:暴力破解",
+      "source": "撞库",
+      "relation": "is_a",
+      "target": "暴力破解",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "暴力破解 撞库",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:高防流量清洗",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "高防流量清洗",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "调度系统",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ai安全大脑",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑实时分析设备信誉，链路质量，根据节点负载、可用性等进行攻击调度、拥塞调度，节点切换秒级生效",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备指纹",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "设备指纹唯一，可实现攻击设备回溯，攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "设备指纹唯一，可实现攻击设备回溯，攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防流量清洗",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防流量清洗",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘安全加速节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘安全加速节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全网加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全网加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全运营中心",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全运营中心",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑 安全运营中心",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:离线挖掘",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "离线挖掘",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:决策优化",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "决策优化",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:专家研判",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "专家研判",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:策略下发",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "策略下发",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:实时决策",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "实时决策",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "实时决策 二次验证 应用身份",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:二次验证",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "二次验证",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "实时决策 二次验证 应用身份",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链接加签加密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链接加签加密",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "链路防护 链接加签加密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链路防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链路防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "链路防护 链接加签加密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:端防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "端防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "端防护 风险识别埋点 引流接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉等级",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉等级",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:分组",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一体架构",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一体架构",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "创新的端边云一体架构将传统单一的硬件+硬性资源对抗 转移到了 多维度软件+弹性资源对抗",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:替身+隐身",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "替身+隐身",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "替身+隐身双路安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:双路安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "双路安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "替身+隐身双路安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:双栈防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "双栈防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "应用+网络双栈防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一站护航",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一站护航",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "安全+业务一站护航",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "DDoS防护 智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离，实战成功抵御超大型DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击目标",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击目标",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "隐藏攻击目标 SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全链路纵深对抗",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全链路纵深对抗",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "全链路纵深对抗防御思路",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端设备",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端设备",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "客户端 调试/注入/Hook/DUMP 设备篡改 系统Root 网络环境异常 App篡改 模拟器/多开/群控",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:源站",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:统计报表",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "统计报表",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:操作记录",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "操作记录",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "操作记录",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "安全加速服务，一种产品方向",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击目标",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击目标",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "隐藏攻击目标",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑实时分析设备信誉，链路质量，根据节点负载、可用性等进行攻击调度、拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拥塞调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑实时分析设备信誉，链路质量，根据节点负载、可用性等进行攻击调度、拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "DDoS防护 智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离，实战成功抵御超大型DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "威胁攻击 服务端 0DAY/NDAY DDoS CC Bot",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bot",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "威胁攻击 服务端 0DAY/NDAY DDoS CC Bot",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:0day",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "0day",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "威胁攻击 服务端 0DAY/NDAY DDoS CC Bot",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:暴力破解",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "暴力破解",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "业务风险 卡慢掉线 渠道刷量网络套利 仿冒钓鱼外挂辅助 恶意注册 暴力破解 撞库",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:撞库",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "撞库",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "业务风险 卡慢掉线 渠道刷量网络套利 仿冒钓鱼外挂辅助 恶意注册 暴力破解 撞库",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "DDoS 分布式拒绝服务攻击，一种常见的网络攻击类型",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "HTTP2 一种网络传输协议，HTTP协议的第二个主要版本",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:.a",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": ".a iOS静态库文件格式",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防流量清洗",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防流量清洗",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘安全加速节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘安全加速节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全网加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全网加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘安全加速节点 高防流量清洗 应用安全网关 全网加速 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全运营中心",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全运营中心",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑 安全运营中心",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:离线挖掘",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "离线挖掘",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:决策优化",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "决策优化",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:专家研判",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "专家研判",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:策略下发",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "策略下发",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "离线挖掘 决策优化 专家研判 策略下发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:实时决策",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "实时决策",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "实时决策 二次验证 应用身份",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:二次验证",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "二次验证",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "实时决策 二次验证 应用身份",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链接加签加密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链接加签加密",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "链路防护 链接加签加密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链路防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链路防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "链路防护 链接加签加密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:端防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "端防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "端防护 风险识别埋点 引流接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉等级",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉等级",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:分组",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一体架构",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一体架构",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "创新的端边云一体架构将传统单一的硬件+硬性资源对抗 转移到了 多维度软件+弹性资源对抗",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:替身+隐身",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "替身+隐身",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "替身+隐身双路安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:双路安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "双路安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "替身+隐身双路安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:双栈防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "双栈防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "应用+网络双栈防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一站护航",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一站护航",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "安全+业务一站护航",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "DDoS防护 智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离，实战成功抵御超大型DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击目标",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击目标",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "隐藏攻击目标 SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全链路纵深对抗",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全链路纵深对抗",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "全链路纵深对抗防御思路",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "边缘防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端设备",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端设备",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "客户端 调试/注入/Hook/DUMP 设备篡改 系统Root 网络环境异常 App篡改 模拟器/多开/群控",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:源站",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "SDK内置默认代理IP，通过调度系统分配节点，同时隐藏节点和源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:统计报表",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "统计报表",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:操作记录",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "操作记录",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "操作记录",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "安全加速服务，一种产品方向",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击目标",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击目标",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "隐藏攻击目标",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑实时分析设备信誉，链路质量，根据节点负载、可用性等进行攻击调度、拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拥塞调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "AI安全大脑实时分析设备信誉，链路质量，根据节点负载、可用性等进行攻击调度、拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "DDoS防护 智能识别终端设备信誉等级，自动分组调度，有效识别风险设备并隔离，实战成功抵御超大型DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "威胁攻击 服务端 0DAY/NDAY DDoS CC Bot",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bot",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "威胁攻击 服务端 0DAY/NDAY DDoS CC Bot",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:0day",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "0day",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "威胁攻击 服务端 0DAY/NDAY DDoS CC Bot",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:暴力破解",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "暴力破解",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "业务风险 卡慢掉线 渠道刷量网络套利 仿冒钓鱼外挂辅助 恶意注册 暴力破解 撞库",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:撞库",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "撞库",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "业务风险 卡慢掉线 渠道刷量网络套利 仿冒钓鱼外挂辅助 恶意注册 暴力破解 撞库",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "DDoS 分布式拒绝服务攻击，一种常见的网络攻击类型",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": "HTTP2 一种网络传输协议，HTTP协议的第二个主要版本",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:.a",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 4]",
+      "context": ".a iOS静态库文件格式",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2011,
+    "output_tokens": 6813,
+    "total_tokens": 8824,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 28296,
+    "finish_reason": "stop"
+  }
+}

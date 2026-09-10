@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "57636a91",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司。",
+      "category": "compliance"
+    },
+    {
+      "id": "1093a926",
+      "source": "用于拾取器的伸缩管",
+      "relation": "part_of",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "该文件为一份实用新型专利证书，专利名称为“用于拾取器的伸缩管”",
+      "category": "architecture"
+    },
+    {
+      "id": "4e260ab1",
+      "source": "用于拾取器的伸缩管",
+      "relation": "has_capability",
+      "target": "用于拾取器",
+      "confidence": "medium",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利名称为“用于拾取器的伸缩管”",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1018,
+    "output_tokens": 180,
+    "total_tokens": 1198,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2155,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "白山云web扫描器:is_a:web扫描器",
+      "source": "白山云web扫描器",
+      "relation": "is_a",
+      "target": "web扫描器",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 29]",
+      "context": "白山云自研OWASP 标准web 扫描器",
+      "category": "relation"
+    },
+    {
+      "id": "白山云web扫描器:depends_on:owasp",
+      "source": "白山云web扫描器",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 29]",
+      "context": "白山云自研OWASP 标准web 扫描器",
+      "category": "relation"
+    },
+    {
+      "id": "burpsuite:is_a:web漏洞挖掘工具",
+      "source": "burpsuite",
+      "relation": "is_a",
+      "target": "web漏洞挖掘工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 29]",
+      "context": "表格：工具名称 官方地址 BurpSuite http://portswigger.net/burp/",
+      "category": "relation"
+    },
+    {
+      "id": "owaspzap:is_a:web漏洞挖掘工具",
+      "source": "owaspzap",
+      "relation": "is_a",
+      "target": "web漏洞挖掘工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 29]",
+      "context": "表格：工具名称 官方地址 OWASP ZAP https://github.com/zaproxy/zaproxy/wiki/Downloads",
+      "category": "relation"
+    },
+    {
+      "id": "fiddler:is_a:web漏洞挖掘工具",
+      "source": "fiddler",
+      "relation": "is_a",
+      "target": "web漏洞挖掘工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 29]",
+      "context": "表格：工具名称 官方地址 Fiddler http://www.fiddler2.com/fiddler2/",
+      "category": "relation"
+    },
+    {
+      "id": "perl:is_a:web漏洞挖掘工具",
+      "source": "perl",
+      "relation": "is_a",
+      "target": "web漏洞挖掘工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 29]",
+      "context": "表格：工具名称 官方地址 Perl http://www.perl.org/",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1095,
+    "output_tokens": 324,
+    "total_tokens": 1419,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2342,
+    "finish_reason": "stop"
+  }
+}

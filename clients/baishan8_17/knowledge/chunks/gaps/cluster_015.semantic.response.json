@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_015",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_015________0",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "响应处理引擎在检测到Webshell标识后，具体执行哪些处理动作（如阻断、告警、记录）？其处理性能指标（如吞吐量、延迟）是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '响应处理引擎' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_______1",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "向量化模块使用词袋文件进行向量化转换时，采用的具体算法（如TF-IDF、Word2Vec）和维度是多少？如何处理未知词汇或新出现的Webshell特征？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '向量化模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______2",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "词袋文件的生成过程是怎样的？其更新频率和版本管理机制是什么？如何保证其覆盖最新的Webshell变种？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '词袋文件' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015________3",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "日志收集模块支持哪些数据源和传输协议（如Kafka、Syslog）？数据传输的可靠性保障机制（如重试、缓冲）是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '日志收集模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_______4",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "大数据中心的数据存储周期是多久？支持哪些数据分析和报表功能？如何利用存储的数据进行训练和策略优化？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大数据中心' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015________5",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "全网实时下发机制如何保证2-5分钟内完成策略更新？其网络拓扑和分发协议是什么？在部分节点失败时如何处理？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全网实时下发' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015__________6",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "安全策略管理系统各模块之间的交互流程是怎样的？如何确保策略在测试验证后安全发布？支持哪些策略类型（如IP黑名单、URL过滤）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全策略管理系统' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______________7",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "在应急响应场景下，自定义策略的典型使用案例有哪些？如何快速构建和部署这些策略？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全策略的自定义制定模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_____________8",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "测试验证模块支持哪些测试方法（如模拟攻击、灰度发布）？如何评估策略的有效性和误报率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全策略的测试验证模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_____________9",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "管理功能模块提供哪些操作（如启用、禁用、编辑、删除策略）？是否支持策略版本控制和回滚？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全策略的管理功能模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_____________10",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "发布功能模块如何与配置集群交互？发布过程中如何保证策略的一致性和原子性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全策略的发布功能模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_______________11",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "运行情况查询模块提供哪些查询维度（如策略命中次数、拦截率）？是否支持实时监控和告警？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全策略的运行情况查询模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015________12",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "用户管理模块支持哪些角色和权限控制？是否支持多租户和审计日志？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户管理模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______13",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "配置集群的架构是怎样的？如何保证高可用性和数据一致性？其存储策略和容量规划如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '配置集群' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015____timer_14",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "定时器timer的轮询间隔是多少？如何避免频繁请求导致配置集群过载？是否支持动态调整轮询频率？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '定时器timer' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015__waf_______15",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "云WAF检测防御模块的检测性能指标（如QPS、误报率）是多少？AI模型和规则双引擎如何协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云WAF检测防御模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______16",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "诱导模块在哪些攻击场景下最有效？如何配置指定目录诱导和威胁设备诱导？诱导过程中如何避免影响正常用户？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '诱导模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015________17",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "指定目录诱导如何识别黑客扫描行为？预设目录的配置规则和更新机制是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '指定目录诱导' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015________18",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "威胁设备诱导如何识别恶意终端设备？诱导到蜜罐后如何收集和分析攻击数据？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '威胁设备诱导' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_________19",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "大数据分析模块支持哪些统计分析算法？如何自动生成防御规则？其分析结果如何反馈到其他模块？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大数据分析模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_ai___20",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "AI模型的具体类型（如CNN、RNN）和训练数据来源是什么？模型的更新频率和评估指标（如准确率、召回率）如何？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI模型' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_______21",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "规则双引擎中规则和AI模型如何协同决策？规则库的维护和更新机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '规则双引擎' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015________22",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "内容安全模块支持哪些内容类型（如HTML、图片）？分时分区的替身镜像服务如何实现？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内容安全模块' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______23",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "网页快照的保存频率和存储策略是什么？如何保证快照的完整性和一致性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网页快照' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______24",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "内容替换如何抓取源站内容？敏感内容分析的具体规则和修复流程是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内容替换' in cluster 'cluster_015'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1675,
+    "output_tokens": 1337,
+    "total_tokens": 3012,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10139
+  }
+}

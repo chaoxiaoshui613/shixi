@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "eut:part_of:turntable",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "turntable",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "EUT and its simulators are placed on a turntable",
+      "category": "relation"
+    },
+    {
+      "id": "simulator:part_of:turntable",
+      "source": "simulator",
+      "relation": "part_of",
+      "target": "turntable",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "EUT and its simulators are placed on a turntable",
+      "category": "relation"
+    },
+    {
+      "id": "turntable:depends_on:eut",
+      "source": "turntable",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "The turntable can rotate 360 degrees to determine the position of the maximum emission level.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:turntable",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "turntable",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "The turntable can rotate 360 degrees to determine the position of the maximum emission level.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:vertical",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "vertical",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "Both horizontal and vertical polarization of the antenna is set on measurement. In order to find the maximum emission levels",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:horizontal",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "horizontal",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "Both horizontal and vertical polarization of the antenna is set on measurement. In order to find the maximum emission levels",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:bandwidth",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "The bandwidth of the EMI test receiver is set at 120kHz, 300kHz.",
+      "category": "relation"
+    },
+    {
+      "id": "freq:depends_on:mhz",
+      "source": "freq",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "The frequency range from 30MHz to 1000MHz is checked.",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:eut",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "EUT and its simulators are placed on a turntable",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:simulator",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "simulator",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "EUT and its simulators are placed on a turntable",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:turntable",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "turntable",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "EUT and its simulators are placed on a turntable",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:vertical",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "vertical",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "Both horizontal and vertical polarization of the antenna is set on measurement.",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:horizontal",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "horizontal",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "Both horizontal and vertical polarization of the antenna is set on measurement.",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:bandwidth",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "The bandwidth of the EMI test receiver is set at 120kHz, 300kHz.",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:freq",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "The frequency range from 30MHz to 1000MHz is checked.",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:mhz",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "The frequency range from 30MHz to 1000MHz is checked.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:procedure",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "procedure",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 31]",
+      "context": "Test Procedure",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1524,
+    "output_tokens": 808,
+    "total_tokens": 2332,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4656,
+    "finish_reason": "stop"
+  }
+}

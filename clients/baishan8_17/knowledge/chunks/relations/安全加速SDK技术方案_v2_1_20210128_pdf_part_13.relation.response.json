@@ -1,0 +1,412 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:dau计费",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dau计费",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为性价比更高，按DAU计费。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为全国大量防护节点，1000个以上，极具性价比；玩家就近接入保证低延迟；自建多个高防机房加多云厂商混合资源，结合设备信誉分级，不同玩家调度到不同节点。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "自建多个高防机房加多云厂商混合资源，结合设备信誉分级，不同玩家调度到不同节点。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "自建多个高防机房加多云厂商混合资源，结合设备信誉分级，不同玩家调度到不同节点。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:弹性扩容",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "弹性扩容",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持弹性扩容，秒级生效。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc攻击防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc攻击防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为不需单独购买，支持无上限的CC防护。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:转发规则",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "转发规则",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为转发规则无限制。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持 TCP、HTTP、HTTPS、H5等业务，非常灵活。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持 TCP、HTTP、HTTPS、H5等业务，非常灵活。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:https",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "https",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持 TCP、HTTP、HTTPS、H5等业务，非常灵活。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:h5",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "h5",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持 TCP、HTTP、HTTPS、H5等业务，非常灵活。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:运营数据",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "运营数据",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为多维度的游戏运营数据，如日活、在线时长、端分布、地域分布、玩家活跃度、留存度，受攻击大小、时间、类型等，全景数据统计。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:玩家活跃度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "玩家活跃度",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为多维度的游戏运营数据，如日活、在线时长、端分布、地域分布、玩家活跃度、留存度，受攻击大小、时间、类型等，全景数据统计。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http/https",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http/https",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为完美支持HTTP/HTTPS。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cdn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持和CDN联合，全应用防护，支持缓存等CDN功能，全业务加速。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:缓存",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持和CDN联合，全应用防护，支持缓存等CDN功能，全业务加速。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点监控",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点监控",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为全方位节点监控能力，全方位监控节点状况，自动关联剥离不稳定节点。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点池分级",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点池分级",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为精细化的用户信誉模型，将风险用户隔离，高风险用户分配到的节点抗攻击能力强。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:用户信誉模型",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "用户信誉模型",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为精细化的用户信誉模型，将风险用户隔离，高风险用户分配到的节点抗攻击能力强。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:抗攻击能力",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "抗攻击能力",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为精细化的用户信誉模型，将风险用户隔离，高风险用户分配到的节点抗攻击能力强。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "自建多个高防机房加多云厂商混合资源，结合设备信誉分级，不同玩家调度到不同节点。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "基本上是云厂商自己的BGP和高防，无法保证玩家就近接入；安全加速SDK为全国大量防护节点，1000个以上，极具性价比；玩家就近接入保证低延迟。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "某云厂商为需搭配高防IP使用（额外收费），高防IP只有300G防护能力，有黑洞风险；安全加速SDK为无上限的防护能力，稳定性更高。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:qps",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "qps",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "某云厂商为需单独购买，最多支持到100万QPS；安全加速SDK为不需单独购买，支持无上限的CC防护。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:端口",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "某云厂商为一个套餐只有50条规则(只支持50个端口)；安全加速SDK为转发规则无限制。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为多维度的游戏运营数据，如日活、在线时长、端分布、地域分布、玩家活跃度、留存度，受攻击大小、时间、类型等，全景数据统计。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全专家",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "提供7*24小时售后技术支持，专属安全专家第一时间响应。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:技术支持",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "技术支持",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "提供7*24小时售后技术支持，专属安全专家第一时间响应。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:售后服务",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "售后服务",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "售后服务 基本走工单，响应慢 提供7*24小时售后技术支持，专属安全专家第一时间响应。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:waf",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "除抗D场景，在WAF、可信网络等方面有多次成功实施经验。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:waf",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "除抗D场景，在WAF、可信网络等方面有多次成功实施经验。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cdn加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cdn加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持和CDN联合，全应用防护，支持缓存等CDN功能，全业务加速。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持和CDN联合，全应用防护，支持缓存等CDN功能，全业务加速。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为全国大量防护节点，1000个以上，极具性价比；玩家就近接入保证低延迟。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点池",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为精细化的用户信誉模型，将风险用户隔离，高风险用户分配到的节点抗攻击能力强。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为不需单独购买，支持无上限的CC防护。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "antiddos-sdk",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK中嵌入到APP的SDK组件，用于终端环境检测和应用安全管控。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "某云厂商为需搭配高防IP使用（额外收费），高防IP只有300G防护能力，有黑洞风险；安全加速SDK为无上限的防护能力，稳定性更高。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持 TCP、HTTP、HTTPS、H5等业务，非常灵活。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:.a",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 13]",
+      "context": "安全加速SDK为支持 TCP、HTTP、HTTPS、H5等业务，非常灵活。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1874,
+    "output_tokens": 2496,
+    "total_tokens": 4370,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11233,
+    "finish_reason": "stop"
+  }
+}

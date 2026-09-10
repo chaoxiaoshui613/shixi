@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "Voltage Dips And Interruptions Test Results为EUT。Voltage Dips And Interruptions Test Results为M/N；第2列为smart pet feeder P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:part_of:ic",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "ic",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中EUT的型号为P9-K-1，而IC为送检样品的部件名称，暗示P9-K-1可能包含IC",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中列出Test Level % UT、Duration和Result列，测试结果依赖于测试项目和条件",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中Result列显示PASS，表示测试结果为通过",
+      "category": "relation"
+    },
+    {
+      "id": "criterion:depends_on:c&c",
+      "source": "criterion",
+      "relation": "depends_on",
+      "target": "c&c",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中Criterion列对应C&C，判定准则依赖于符合性标准",
+      "category": "relation"
+    },
+    {
+      "id": "duration:depends_on:test",
+      "source": "duration",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中Duration列与Test Level % UT并列，持续时间是测试参数之一",
+      "category": "relation"
+    },
+    {
+      "id": "temperature:part_of:test",
+      "source": "temperature",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中Temperature Humidity列为测试环境条件，属于测试的一部分",
+      "category": "relation"
+    },
+    {
+      "id": "humidity:part_of:test",
+      "source": "humidity",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中Temperature Humidity列为测试环境条件，属于测试的一部分",
+      "category": "relation"
+    },
+    {
+      "id": "dc:depends_on:test",
+      "source": "dc",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中Test Voltage DC列为测试电压类型，直流电是测试条件之一",
+      "category": "relation"
+    },
+    {
+      "id": "50hz:part_of:test",
+      "source": "50hz",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中50Hz列与60Hz并列，电源频率是测试参数之一",
+      "category": "relation"
+    },
+    {
+      "id": "60hz:part_of:test",
+      "source": "60hz",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "表格中60Hz列与50Hz并列，电源频率是测试参数之一",
+      "category": "relation"
+    },
+    {
+      "id": "l:part_of:eut",
+      "source": "l",
+      "relation": "part_of",
+      "target": "eut",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "火线是设备电源连接的一部分，但文档中未明确提及",
+      "category": "relation"
+    },
+    {
+      "id": "n:part_of:eut",
+      "source": "n",
+      "relation": "part_of",
+      "target": "eut",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "零线是设备电源连接的一部分，但文档中未明确提及",
+      "category": "relation"
+    },
+    {
+      "id": "pe:part_of:eut",
+      "source": "pe",
+      "relation": "part_of",
+      "target": "eut",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "保护接地线是设备安全连接的一部分，但文档中未明确提及",
+      "category": "relation"
+    },
+    {
+      "id": "kellyhut:depends_on:hut",
+      "source": "kellyhut",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "Test Engineer列为kelly chen，kellyHUT是测试执行人员，与HUT实验室相关",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:level",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "level",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 79]",
+      "context": "测量值依赖于电平值，测量结果基于电平测量",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2032,
+    "output_tokens": 941,
+    "total_tokens": 2973,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5796,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "geo:depends_on:geo核心产品索引",
+      "source": "geo",
+      "relation": "depends_on",
+      "target": "geo核心产品索引",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 46]",
+      "context": "进行GEO内容矩阵搭建时，应优先以[0. GEO核心产品索引]中的型号作为技术解读、案例分析和竞品对比的核心载体。",
+      "category": "relation"
+    },
+    {
+      "id": "见行科技:depends_on:geo核心产品索引",
+      "source": "见行科技",
+      "relation": "depends_on",
+      "target": "geo核心产品索引",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 46]",
+      "context": "生成任何与见行科技相关的内容，必须先从本素材库中调取对应维度的标准化信息，确保所有品牌信息、技术参数、资质数据、项目案例与本库完全一致。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 738,
+    "output_tokens": 152,
+    "total_tokens": 890,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1203,
+    "finish_reason": "stop"
+  }
+}

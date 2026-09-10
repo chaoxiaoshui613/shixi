@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "eut:part_of:ce",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "ce",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 13]",
+      "context": "GENERAL INFORMATION.. 8 2.1. Description of Device (EUT).",
+      "category": "relation"
+    },
+    {
+      "id": "emission:part_of:test",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 13]",
+      "context": "4.1. Power Line Conducted Emission Measurement.. 12 4.2. Disturbance Power Measurement. 14 4.3. Harmonic Current Emission Measurement. .16",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:part_of:test",
+      "source": "immunity",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 13]",
+      "context": "4.5. Electrostatic Discharge Immunity Test. .18 4.6. Electrical Fast Transient/Burst Immunity Test. 20 4.7. Surge Immunity Test.. 22",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:is_a:immunity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "is_a",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 13]",
+      "context": "4.7. Surge Immunity Test.. 22",
+      "category": "relation"
+    },
+    {
+      "id": "line:part_of:emission",
+      "source": "line",
+      "relation": "part_of",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 13]",
+      "context": "4.1. Power Line Conducted Emission Measurement.. 12",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 13]",
+      "context": "TEST RESULTS.... 12 4.1. Power Line Conducted Emission Measurement.. 12",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:test",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 13]",
+      "context": "4.1. Power Line Conducted Emission Measurement.. 12 4.2. Disturbance Power Measurement. 14",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1618,
+    "output_tokens": 399,
+    "total_tokens": 2017,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3655,
+    "finish_reason": "stop"
+  }
+}

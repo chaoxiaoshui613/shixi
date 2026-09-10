@@ -1,0 +1,22 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.audit_relations --client-dir E:\work\doc2geo\clients\tailntail_8_14_1 --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash
+
+📖 读取: E:\work\doc2geo\clients\tailntail_8_14_1\knowledge\knowledge_graph_enhanced.json
+🔍 发现 AI 生成边: 7 条
+
+Batch 1/1 (7 relations)
+   PASS [1] 铅 --[complies_with]--> rohs
+   PASS [2] 汞 --[complies_with]--> rohs
+   PASS [3] 镉 --[complies_with]--> rohs
+   PASS [4] 六价铬 --[complies_with]--> rohs
+   PASS [5] pbbs --[complies_with]--> rohs
+   PASS [6] pbdes --[complies_with]--> rohs
+   PASS [7] 邻苯二甲酸酯 --[complies_with]--> rohs
+
+==================================================
+📊 审计完成! 标签已写入 enhanced.json
+   总审计: 7 条
+   ✅ 通过: 7
+   ❌ 拒绝: 0
+   通过率: 100.0%
+   文件: E:\work\doc2geo\clients\tailntail_8_14_1\knowledge\knowledge_graph_enhanced.json
+==================================================

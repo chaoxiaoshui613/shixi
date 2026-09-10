@@ -1,0 +1,155 @@
+{
+  "edges": [
+    {
+      "id": "c8f03384",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "保密申明:文档为内部学习使用,禁止外部传播",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "本文为上海云盾信息技术有限公司Web安全加速产品核心技术秘密和商业秘密，文中出现的任何文字叙述、文档格式、插图、照片、方法、过程等内容，除另有特别注明，仅供内部学习使用，禁止外部传播。",
+      "category": "attribute",
+      "raw_target": "保密申明：文档为内部学习使用，禁止外部传播"
+    },
+    {
+      "id": "755fa201",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "有权追究泄密方法律责任",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "任何个人、机构在履行商业合作过程中，以任何方式获知了本文，均对本文负有保密义务，不得向任何第三方透露或泄露其中部分或全部内容。否则，我方有权追究泄密方法律责任，并且由此产生的一切后果由泄密方承担。",
+      "category": "attribute",
+      "raw_target": "有权追究泄密方法律责任"
+    },
+    {
+      "id": "1a00cad3",
+      "source": "漏洞入侵模块",
+      "relation": "uses",
+      "target": "自动机算法",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "漏洞入侵模块由自动机算法驱动，基于语义分析引擎、规则引擎和机器学习引擎三大部分，面向针对Web系统脆弱性造成的入侵行为进行检测和处置。",
+      "category": "architecture",
+      "raw_target": "自动机算法"
+    },
+    {
+      "id": "76e6e132",
+      "source": "漏洞入侵模块",
+      "relation": "uses",
+      "target": "语义分析引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "漏洞入侵模块由自动机算法驱动，基于语义分析引擎、规则引擎和机器学习引擎三大部分，面向针对Web系统脆弱性造成的入侵行为进行检测和处置。",
+      "category": "architecture",
+      "raw_target": "语义分析引擎"
+    },
+    {
+      "id": "c2c8c2c5",
+      "source": "漏洞入侵模块",
+      "relation": "uses",
+      "target": "规则引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "漏洞入侵模块由自动机算法驱动，基于语义分析引擎、规则引擎和机器学习引擎三大部分，面向针对Web系统脆弱性造成的入侵行为进行检测和处置。",
+      "category": "architecture",
+      "raw_target": "规则引擎"
+    },
+    {
+      "id": "9eae7a0d",
+      "source": "漏洞入侵模块",
+      "relation": "uses",
+      "target": "机器学习引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "漏洞入侵模块由自动机算法驱动，基于语义分析引擎、规则引擎和机器学习引擎三大部分，面向针对Web系统脆弱性造成的入侵行为进行检测和处置。",
+      "category": "architecture",
+      "raw_target": "机器学习引擎"
+    },
+    {
+      "id": "e856d4ba",
+      "source": "漏洞入侵模块",
+      "relation": "has_capability",
+      "target": "灵活调配三大核心检测引擎对威胁进行检测",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "自动机算法驱动引擎可灵活调配三大核心检测引擎对威胁进行检测，三大核心检测引擎极大程度地提升了漏洞检测的准确率和召回率，具有很强的抗干扰性",
+      "category": "capability",
+      "raw_target": "灵活调配三大核心检测引擎对威胁进行检测"
+    },
+    {
+      "id": "99392ad5",
+      "source": "漏洞入侵模块",
+      "relation": "has_attribute",
+      "target": "提升漏洞检测准确率和召回率,抗干扰性强",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "三大核心检测引擎极大程度地提升了漏洞检测的准确率和召回率，具有很强的抗干扰性",
+      "category": "attribute",
+      "raw_target": "提升漏洞检测准确率和召回率，抗干扰性强"
+    },
+    {
+      "id": "78a5c730",
+      "source": "漏洞入侵模块",
+      "relation": "uses",
+      "target": "风险决策模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "风险决策模块和风险处置模块可以依据检测结果进行决策和处置，使整个威胁防御过程更灵活，更贴合用户需求。",
+      "category": "architecture",
+      "raw_target": "风险决策模块"
+    },
+    {
+      "id": "d2687558",
+      "source": "漏洞入侵模块",
+      "relation": "uses",
+      "target": "风险处置模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "风险决策模块和风险处置模块可以依据检测结果进行决策和处置，使整个威胁防御过程更灵活，更贴合用户需求。",
+      "category": "architecture",
+      "raw_target": "风险处置模块"
+    },
+    {
+      "id": "597ebd37",
+      "source": "漏洞入侵模块",
+      "relation": "provides",
+      "target": "针对webshell的完全基于机器学习的检测引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "针对Webshell，该模块提供了专门的完全基于机器学习的检测引擎，以确保精确识别真正的Webshell。",
+      "category": "capability",
+      "raw_target": "针对Webshell的完全基于机器学习的检测引擎"
+    },
+    {
+      "id": "407ef8c1",
+      "source": "漏洞入侵模块",
+      "relation": "has_capability",
+      "target": "识别变形及加密的webshell",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "这种检测方式无需考虑Webshell源文件进行如何的变形及加密，亦无需考虑请求通信中是否含有特征，只要黑客攻击者尝试访问Webshell时，均可被识别。",
+      "category": "capability",
+      "raw_target": "识别变形及加密的Webshell"
+    },
+    {
+      "id": "fcb06d51",
+      "source": "漏洞入侵模块",
+      "relation": "prevents",
+      "target": "黑客攻击者访问webshell",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "只要黑客攻击者尝试访问Webshell时，均可被识别。",
+      "category": "use_case",
+      "raw_target": "黑客攻击者访问Webshell"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2010,
+    "output_tokens": 1029,
+    "total_tokens": 3039,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6172,
+    "finish_reason": "stop"
+  }
+}

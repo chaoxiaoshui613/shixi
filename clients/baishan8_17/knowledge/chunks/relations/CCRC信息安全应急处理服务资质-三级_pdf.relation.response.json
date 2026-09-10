@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "上海云盾信息技术有限公司:is_a:云盾信息",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "is_a",
+      "target": "云盾信息",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的CCRC信息安全应急处理服务资质三级认证",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc信息安全应急处理服务资质:is_a:三级",
+      "source": "ccrc信息安全应急处理服务资质",
+      "relation": "is_a",
+      "target": "三级",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "获得CCRC信息安全应急处理服务资质三级认证",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc信息安全应急处理服务资质:depends_on:ccrc",
+      "source": "ccrc信息安全应急处理服务资质",
+      "relation": "depends_on",
+      "target": "ccrc",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "中国网络安全审查认证和市场监管大数据中心颁发的CCRC信息安全应急处理服务资质三级认证",
+      "category": "relation"
+    },
+    {
+      "id": "ccrc:is_a:大数据中心",
+      "source": "ccrc",
+      "relation": "is_a",
+      "target": "大数据中心",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "中国网络安全审查认证和市场监管大数据中心颁发的CCRC信息安全应急处理服务资质三级认证",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 735,
+    "output_tokens": 218,
+    "total_tokens": 953,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2327,
+    "finish_reason": "stop"
+  }
+}

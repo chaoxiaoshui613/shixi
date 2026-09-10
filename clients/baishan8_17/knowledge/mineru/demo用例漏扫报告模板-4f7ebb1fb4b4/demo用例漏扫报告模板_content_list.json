@@ -1,0 +1,1563 @@
+[
+  {
+    "type": "text",
+    "text": "扫描对象",
+    "text_level": 2,
+    "bbox": [
+      117,
+      369,
+      365,
+      417
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "rsbot.lvluoyun.com",
+    "bbox": [
+      122,
+      437,
+      503,
+      469
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "2023-04-06 15:15:18",
+    "bbox": [
+      124,
+      478,
+      469,
+      505
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "text_level": 2,
+    "bbox": [
+      126,
+      762,
+      612,
+      793
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      127,
+      841,
+      436,
+      864
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "本报告由上海云盾信息技术有限公司生成，如果您对报告有任何疑问，可联系：021-60310101",
+    "bbox": [
+      126,
+      890,
+      865,
+      909
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN",
+    "bbox": [
+      153,
+      128,
+      343,
+      172
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "page_number",
+    "text": "1",
+    "bbox": [
+      493,
+      969,
+      506,
+      982
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "目录",
+    "text_level": 2,
+    "bbox": [
+      190,
+      166,
+      284,
+      204
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "1. 安全概况  \n2. 漏洞统计  \n3. 漏洞详情  \n3.1. 高危漏洞  \n3.2. 中危漏洞  \n3.3. 低危漏洞  \n3.4. 信息收集  \n4. 附录: 漏洞定义",
+    "bbox": [
+      185,
+      300,
+      429,
+      524
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "page_number",
+    "text": "2",
+    "bbox": [
+      493,
+      969,
+      506,
+      982
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "table",
+    "img_path": "images/bb89efc7008dda531b9905d5acf290ed6d2561a03fa39910de5a2427ef680257.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td>账号</td><td>1208010487@qq.com</td></tr><tr><td>目标站点</td><td>http:// rsbot.lvluoyun.com</td></tr><tr><td>起始URL</td><td>http://rsbot.lvluoyun.com</td></tr><tr><td rowspan=\"5\">漏洞类型</td><td>高危：1</td></tr><tr><td>中危：1</td></tr><tr><td>低危：6</td></tr><tr><td>信息：2</td></tr><tr><td>合计：10</td></tr><tr><td>OWASP漏洞个数</td><td>36</td></tr><tr><td>漏洞数量</td><td>43</td></tr><tr><td>扫描模式</td><td>web全面扫描</td></tr><tr><td>执行方式</td><td>立即扫描</td></tr><tr><td rowspan=\"2\">时间统计</td><td>开始：2023-04-06 15:15:18</td></tr><tr><td>结束： 历时：</td></tr></table>",
+    "bbox": [
+      131,
+      133,
+      863,
+      793
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "header",
+    "text": "1. 安全概况",
+    "bbox": [
+      129,
+      85,
+      269,
+      107
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN",
+    "bbox": [
+      730,
+      84,
+      863,
+      115
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "page_number",
+    "text": "3",
+    "bbox": [
+      493,
+      969,
+      508,
+      983
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "chart",
+    "img_path": "images/8710010719b1ca7cb96e975eb0cfdc5fe9821d6a13aebdfe5e4d0d61ddba12da.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      244,
+      225,
+      865,
+      444
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "漏洞等级风险分布：",
+    "text_level": 2,
+    "bbox": [
+      126,
+      135,
+      345,
+      155
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "chart",
+    "img_path": "images/e5309c546d957fc8a32cfa73a8e356f3d6d236567dd46b76f78cf507a3cce0d6.jpg",
+    "content": "",
+    "chart_caption": [
+      "OWASP Top 10 占比分布："
+    ],
+    "chart_footnote": [],
+    "bbox": [
+      185,
+      545,
+      860,
+      883
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "header",
+    "text": "2. 漏洞统计",
+    "bbox": [
+      127,
+      85,
+      269,
+      107
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN",
+    "bbox": [
+      732,
+      85,
+      860,
+      115
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "page_number",
+    "text": "4",
+    "bbox": [
+      493,
+      970,
+      508,
+      982
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "漏洞列表：",
+    "text_level": 2,
+    "bbox": [
+      127,
+      85,
+      247,
+      104
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "table",
+    "img_path": "images/bccf8671093193965a09f7e552445ec028ef809db1fee218268808fe451239d9.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=2>漏洞名称                                                类型                  数量</td><td rowspan=1 colspan=1>漏洞等级</td></tr><tr><td rowspan=1 colspan=1>Spring Framework 远程命令执行漏洞</td><td rowspan=1 colspan=1>命令注入              1</td><td rowspan=1 colspan=1>高危</td></tr><tr><td rowspan=1 colspan=1>表单CSRF攻击</td><td rowspan=1 colspan=1>跨站腳本攻击     31</td><td rowspan=1 colspan=1>中危</td></tr><tr><td rowspan=1 colspan=1>响应头X-Frame-Options字段检测</td><td rowspan=1 colspan=1>点击劫持              1</td><td rowspan=1 colspan=1>低危</td></tr><tr><td rowspan=1 colspan=1>发现电子邮件地址模式</td><td rowspan=1 colspan=1>信息泄露             1</td><td rowspan=1 colspan=1>低危</td></tr><tr><td rowspan=1 colspan=1>登录验证码检测</td><td rowspan=1 colspan=1>逻辑错误             1</td><td rowspan=1 colspan=1>低危</td></tr><tr><td rowspan=1 colspan=1>响应头Server字段检测</td><td rowspan=1 colspan=1>信息泄露              1</td><td rowspan=1 colspan=1>低危</td></tr><tr><td rowspan=1 colspan=1>启用TRACE 和 TRACK HTTP方法</td><td rowspan=1 colspan=1>命令注入             1</td><td rowspan=1 colspan=1>低危</td></tr><tr><td rowspan=1 colspan=1>危险的HTTP请求方法</td><td rowspan=1 colspan=1>命令注入              1</td><td rowspan=1 colspan=1>低危</td></tr><tr><td rowspan=1 colspan=1>恶意链接检测</td><td rowspan=1 colspan=1>外链                    4</td><td rowspan=1 colspan=1>信息</td></tr><tr><td rowspan=1 colspan=1>响应头X-XSS-Protection字段检测</td><td rowspan=1 colspan=1>跨站腳本攻击       1</td><td rowspan=1 colspan=1>信息</td></tr></table>",
+    "bbox": [
+      131,
+      121,
+      863,
+      579
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      33
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "page_number",
+    "text": "5",
+    "bbox": [
+      493,
+      969,
+      508,
+      983
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "3.1 高危漏洞",
+    "text_level": 2,
+    "bbox": [
+      127,
+      236,
+      286,
+      256
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "table",
+    "img_path": "images/b79118e9f56d6b5a776438ee71f138f162ff17fc9b3832b2f61b81ae44302303.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"2\">Spring Framework 远程命令执行漏洞</td><td>高危</td><td>收起详情 ▲</td></tr><tr><td>漏洞描述</td><td colspan=\"2\">Spring core 是Spring系列产品中用来负责发现、创建并处理b ean之间的关系的一个工具包，是一个包含Spring 框架基本的核 心工具包，Spring其他组件都要使用到这个包。 未经身份验证的攻击者可以使用此漏洞进行远程任意代码执行。 该漏洞广泛存在于Spring 框架以及衍生的框架中，JDK 9.0及</td><td></td></tr><tr><td>URL</td><td colspan=\"2\">以上版本会受到影响。 http://rsbot.lvluoyun.com</td><td></td></tr><tr><td>解决方案</td><td colspan=\"2\">1、建议受影响的用户暂时采用WAF防护，可参考： https://blog.csdn.net/feeltouch/article/details/12384 5063 2、目前厂商暂未发布修复措施解决此安全问题，建议使用此软件 的用户随时关注厂商主页或参考网址以获取解决办法：</td><td></td></tr><tr><td rowspan=\"4\">漏洞验证</td><td>https://spring.io/ 详情</td><td>Spring Framework 远程命令执行</td><td></td></tr><tr><td>请求</td><td>GET http://rsbot.lvluoyun.com Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows</td><td></td></tr><tr><td>0x/3.5</td><td>NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef HTTP/1.1 200 OK</td><td></td></tr><tr><td>响应</td><td>content-type:text/html;charset=utf-8 Riversecurity-Revol</td><td></td></tr></table>",
+    "bbox": [
+      131,
+      278,
+      863,
+      907
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "header",
+    "text": "3. 漏洞详情",
+    "bbox": [
+      127,
+      185,
+      269,
+      208
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN",
+    "bbox": [
+      730,
+      186,
+      863,
+      217
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "page_number",
+    "text": "6",
+    "bbox": [
+      493,
+      970,
+      508,
+      983
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "3.2 中危漏洞",
+    "text_level": 2,
+    "bbox": [
+      126,
+      42,
+      287,
+      61
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "table",
+    "img_path": "images/a6d2775878a67099fca4ac14dcc82ad1cb974b77eeb450989ab80da9cacc64a7.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"2\">表单CSRF攻击 中危 收起详情 ▲</td></tr><tr><td>漏洞描述</td><td>所谓的CSRF(跨站请求伪造)攻击，就是攻击者盗用了被攻击者的 身份，以被攻击者的名义发送恶意请求。CSRF漏洞可能会危及最 终用户的数据和操作，如果被攻击对象是管理员，可能会危及整个 Web应用程序。</td></tr><tr><td>URL</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less- 59</td></tr><tr><td>57</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>64</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>60</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>11</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>20</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>12</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>24</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>62</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>61</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>22</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td></td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>14</td><td></td></tr><tr><td>44</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>16 18</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td></td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>43</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>65</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td>15</td><td>http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td colspan=\"2\">http://rsbot.lvluoyun.com/sqli-labs-master/Less- 37 http://rsbot.lvluoyun.com/sqli-labs-master/Less- 56 http://rsbot.lvluoyun.com/sqli-labs-master/Less- 45</td></tr><tr><td colspan=\"2\">http://rsbot.lvluoyun.com/sqli-labs-master/Less- 19 http://rsbot.lvluoyun.com/sqli-labs-master/Less- 21</td></tr><tr><td colspan=\"2\">http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td colspan=\"2\">58</td></tr><tr><td colspan=\"2\">http://rsbot.lvluoyun.com/sqli-labs-master/Less- 34</td></tr><tr><td colspan=\"2\">http://rsbot.lvluoyun.com/sqli-labs-master/Less- 63</td></tr><tr><td colspan=\"2\">http://rsbot.lvluoyun.com/sqli-labs-master/Less- 13</td></tr><tr><td colspan=\"2\">http://rsbot.lvluoyun.com/sqli-labs-master/Less- 42</td></tr><tr><td colspan=\"2\">http://rsbot.lvluoyun.com/sqli-labs-master/Less- 17 http://rsbot.lvluoyun.com/sqli-labs-master/Less-</td></tr><tr><td colspan=\"2\">54 http://rsbot.lvluoyun.com/sqli-labs-master/Less- 55</td></tr><tr><td colspan=\"2\">详细检查该页面表单是否需要CSRF防护。 解决方案 如果需要，解决方法如下： 1.使用token，增加一隐藏表单项，服务器校验该token合法性。</td></tr><tr><td colspan=\"2\">漏洞验证 该页面表单容易受到CSRF攻击，请检查该页面所有表 详情 单。 GET http://rsbot.lvluoyun.com/sqli-labs-maste</td></tr><tr><td colspan=\"2\">r/Less-59 Host: rsbot.lvluoyun.com Connection: Keep-alive 请求 Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr></table>",
+    "bbox": [
+      129,
+      80,
+      865,
+      936
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "page_number",
+    "text": "7",
+    "bbox": [
+      493,
+      969,
+      508,
+      982
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      129,
+      40,
+      865,
+      938
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "page_number",
+    "text": "8",
+    "bbox": [
+      493,
+      970,
+      508,
+      983
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "table",
+    "img_path": "images/85dc1cf578e52a5cd30956f675cc11b6ef3d23f4cc8b0fc22c23109695456cc3.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=\"3\">详情</td><td>x-powered-by:PHP/5.6.40 set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07:</td></tr><tr><td>48:41 GMT; Max-Age=2592000 vary:Accept-Encoding server:***** connection:close date:Thu, 06 Apr 2023 07:48:41 GMT</td></tr><tr><td>content-type:text/html; charset=UTF-8</td></tr><tr><td rowspan=\"6\">请求</td><td>该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td>单。</td></tr><tr><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-57</td></tr><tr><td>Host: rsbot.lvluoyun.com Connection: Keep-alive</td></tr><tr><td>Accept: text/plain</td></tr><tr><td></td></tr><tr><td rowspan=\"7\">响应</td><td>User-Agent: Mozilla/5.0 (Windows; U; Windows</td></tr><tr><td>NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr><tr><td>0x/3.5</td></tr><tr><td>HTTP/1.1 200 OK</td></tr><tr><td></td></tr><tr><td>x-powered-by:PHP/5.6.40</td></tr><tr><td></td></tr><tr><td rowspan=\"7\"></td><td>content-location:http://rsbot.lvluoyun.com/sql</td></tr><tr><td>i-labs-master/Less-57/</td></tr><tr><td>set-cookie:challenge=7077dcdb25617c33f5b3</td></tr><tr><td>497451c6807f; expires=Sat, 06-May-2023 07:</td></tr><tr><td>48:40 GMT; Max-Age=2592000</td></tr><tr><td>vary:Accept-Encoding server:*****</td></tr><tr><td>connection:close date:Thu, 06 Apr 2023 07:48:40 GMT</td></tr><tr><td></td><td>content-type:text/html; charset=UTF-8</td></tr><tr><td>详情 单。</td><td></td></tr><tr><td>请求</td><td>该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td>r/Less-64</td><td></td></tr><tr><td></td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste</td></tr><tr><td>Connection: Keep-alive</td><td>Host: rsbot.lvluoyun.com</td></tr><tr><td>响应</td><td>HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-64/ x-powered-by:PHP/5.6.40 set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07: 48:42 GMT; Max-Age=2592000 vary:Accept-Encoding</td></tr><tr><td>详情</td><td>server:***** connection:close date:Thu, 06 Apr 2023 07:48:42 GMT content-type:text/html; charset=UTF-8 该页面表单容易受到CSRF攻击，请检查该页面所有表 单。 GET http://rsbot.lvluoyun.com/sqli-labs-maste</td></tr><tr><td>请求</td><td>r/Less-60 Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef ox/3.5</td></tr><tr><td>响应</td><td>content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-60/ x-powered-by:PHP/5.6.40 set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07: 48:41 GMT; Max-Age=2592000 vary:Accept-Encoding server:*****</td></tr><tr><td>详情 请求</td><td>connection:close date:Thu, 06 Apr 2023 07:48:41 GMT content-type:text/html; charset=UTF-8 该页面表单容易受到CSRF攻击，请检查该页面所有表 单。</td></tr><tr><td colspan=\"1\" rowspan=\"7\">响应详情请求响应详情请求</td><td colspan=\"1\" rowspan=\"1\">Connection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firefox/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-11/x-powered-by:PHP/5.6.40vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:31 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-20Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-20/x-powered-by:PHP/5.6.40vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:34 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-12Host: rsbot.lvluoyun.com</td></tr><tr><td colspan=\"1\" rowspan=\"6\">响应详情请求响应详情</td><td colspan=\"1\" rowspan=\"1\">Connection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.Ivluoyun.com/sqli-labs-master/Less-12/x-powered-by:PHP/5.6.40vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:31 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-24Host: rsbot.lvluoyun.comConnection:Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-24/x-powered-by:PHP/5.6.40set-cookie:PHPSESSID=o43qr712jj2i9qknb2re72ied7; path=/expires:Thu, 19 Nov 1981 08:52:00 GMTvary:Accept-Encodingserver:*****connection:closepragma:no-cachecache-control:no-store, no-cache, must-revalidate, post-check=0, pre-check=0date:Thu, 06 Apr 2023 07:48:35 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td rowspan=\"2\">请求 响应</td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-62 Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef 0x/3.5</td></tr><tr><td>HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-62/ x-powered-by:PHP/5.6.40 set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07: 48:41 GMT; Max-Age=2592000 vary:Accept-Encoding</td></tr><tr><td>详情 单。</td><td>server:***** connection:close date:Thu, 06 Apr 2023 07:48:41 GMT content-type:text/html; charset=UTF-8 该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td>请求 响应</td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-61 Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef 0x/3.5</td></tr><tr><td></td><td>HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-61/ x-powered-by:PHP/5.6.40 set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07: 48:41 GMT; Max-Age=2592000</td></tr><tr><td rowspan=\"3\">详情 请求</td><td>vary:Accept-Encoding server:***** connection:close</td></tr><tr><td>date:Thu, 06 Apr 2023 07:48:41 GMT content-type:text/html; charset=UTF-8</td></tr><tr><td>该页面表单容易受到CSRF攻击，请检查该页面所有表 单。 GET http://rsbot.lvluoyun.com/sqli-labs-maste</td></tr><tr><td></td><td>r/Less-22 Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef ox/3.5 HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql</td></tr><tr><td>响应 详情 请求 响应</td><td>i-labs-master/Less-22/ x-powered-by:PHP/5.6.40 vary:Accept-Encoding server:***** connection:close date:Thu, 06 Apr 2023 07:48:35 GMT content-type:text/html; charset=UTF-8 该页面表单容易受到CSRF攻击，请检查该页面所有表 单。</td></tr><tr><td></td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-14 Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef ox/3.5 HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-14/ x-powered-by:PHP/5.6.40</td></tr><tr><td colspan=\"1\" rowspan=\"7\">详情请求响应详情请求</td><td colspan=\"1\" rowspan=\"1\">vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:31 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-44Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-44/x-powered-by:PHP/5.6.40set-cookie:PHPSESSID=t1kjnpkd7i71guq7tsn9fosdh0; path=/expires:Thu, 19 Nov 1981 08:52:00 GMTvary:Accept-Encodingserver:*****connection:closepragma:no-cachecache-control:no-store, no-cache, must-revalidate, post-check=0, pre-check=0date:Thu, 06 Apr 2023 07:48:38 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-16Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td>响应</td><td>HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-16/</td></tr><tr><td rowspan=\"8\">详情</td><td>x-powered-by:PHP/5.6.40</td></tr><tr><td>vary:Accept-Encoding</td></tr><tr><td>server:*****</td></tr><tr><td>connection:close</td></tr><tr><td>date:Thu, 06 Apr 2023 07:48:32 GMT</td></tr><tr><td>content-type:text/html; charset=UTF-8</td></tr><tr><td>该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td>单。</td></tr><tr><td rowspan=\"7\">请求</td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste</td></tr><tr><td>r/Less-18 Host: rsbot.lvluoyun.com</td></tr><tr><td>Connection: Keep-alive Accept: text/plain</td></tr><tr><td>User-Agent: Mozilla/5.0 (Windows; U;Windows</td></tr><tr><td>NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr><tr><td>0x/3.5</td></tr><tr><td></td></tr><tr><td rowspan=\"8\">响应</td><td></td></tr><tr><td></td></tr><tr><td>HTTP/1.1 200 OK</td></tr><tr><td>content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-18/</td></tr><tr><td>x-powered-by:PHP/5.6.40</td></tr><tr><td>vary:Accept-Encoding server:*****</td></tr><tr><td></td></tr><tr><td>connection:close</td></tr><tr><td rowspan=\"5\">详情</td><td>date:Thu, 06 Apr 2023 07:48:33 GMT</td></tr><tr><td></td></tr><tr><td>content-type:text/html; charset=UTF-8</td></tr><tr><td>该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td>单。</td></tr><tr><td rowspan=\"4\">请求</td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste</td></tr><tr><td>r/Less-43 Host: rsbot.lvluoyun.com</td></tr><tr><td>Connection: Keep-alive</td></tr><tr><td>Accept: text/plain</td></tr><tr><td rowspan=\"2\">响应</td><td>User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr><tr><td>0x/3.5 HTTP/1.1 200 OK</td></tr><tr><td colspan=\"1\" rowspan=\"6\">详情请求响应详情请求</td><td colspan=\"1\" rowspan=\"1\">i-labs-master/Less-43/x-powered-by:PHP/5.6.40set-cookie:PHPSESSID=dibue01855gm7fphstm1aclqh3; path=/expires:Thu, 19 Nov 1981 08:52:00 GMTvary:Accept-Encodingserver:*****connection:closepragma:no-cachecache-control:no-store, no-cache, must-revalidate, post-check=0, pre-check=0date:Thu, 06 Apr 2023 07:48:38 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-65Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-65/x-powered-by:PHP/5.6.40set-cookie:challenge=7077dcdb25617c33f5b3497451c6807f; expires=Sat, 06-May-2023 07:48:41 GMT; Max-Age=2592000vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:41 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-15Host: rsbot.lvluoyun.com</td></tr><tr><td colspan=\"1\" rowspan=\"7\">响应详情请求响应详情请求</td><td colspan=\"1\" rowspan=\"1\">Connection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-15/x-powered-by:PHP/5.6.40vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:32 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-37Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-37/x-powered-by:PHP/5.6.40vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:37 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-56Host: rsbot.lvluoyun.com</td></tr><tr><td>0x/3.5 x-powered-by:PHP/5.6.40</td><td>Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-56/</td></tr><tr><td>响应 详情</td><td>set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07: 48:41 GMT; Max-Age=2592000 vary:Accept-Encoding server:***** connection:close date:Thu, 06 Apr 2023 07:48:41 GMT content-type:text/html; charset=UTF-8 该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td>请求</td><td>单。 GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-45 Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain</td></tr><tr><td>响应</td><td>User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef 0x/3.5 HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-45/ x-powered-by:PHP/5.6.40 set-cookie:PHPSESSID=jolfnrv1j91d4si1udep8 mo7r0; path=/</td></tr><tr><td>详情 单。</td><td>该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td>请求</td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-19</td></tr><tr><td></td><td>Host: rsbot.lvluoyun.com Connection: Keep-alive</td></tr><tr><td></td><td>Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows</td></tr><tr><td>0x/3.5</td><td>NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr><tr><td></td><td></td></tr><tr><td></td><td>HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql</td></tr><tr><td></td><td>i-labs-master/Less-19/</td></tr><tr><td>响应</td><td>x-powered-by:PHP/5.6.40</td></tr><tr><td></td><td>vary:Accept-Encoding</td></tr><tr><td></td><td>server:*****</td></tr><tr><td></td><td>connection:close</td></tr><tr><td></td><td>date:Thu, 06 Apr 2023 07:48:34 GMT content-type:text/html; charset=UTF-8</td></tr><tr><td>详情</td><td>该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td></td><td>单。</td></tr><tr><td>请求</td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-21</td></tr><tr><td></td><td>Host: rsbot.lvluoyun.com Connection: Keep-alive</td></tr><tr><td></td><td>Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows</td></tr><tr><td></td><td>NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr><tr><td></td><td>0x/3.5</td></tr><tr><td></td><td>HTTP/1.1 200 OK</td></tr><tr><td></td><td>content-location:http://rsbot.lvluoyun.com/sql</td></tr><tr><td></td><td></td></tr><tr><td></td><td>i-labs-master/Less-21/</td></tr><tr><td></td><td>x-powered-by:PHP/5.6.40</td></tr><tr><td>响应</td><td></td></tr><tr><td></td><td>vary:Accept-Encoding</td></tr><tr><td></td><td>server:*****</td></tr><tr><td></td><td>connection:close</td></tr><tr><td></td><td>date:Thu, 06 Apr 2023 07:48:35 GMT</td></tr><tr><td></td><td>content-type:text/html; charset=UTF-8</td></tr><tr><td>详情</td><td>该页面表单容易受到CSRF攻击，请检查该页面所有表</td></tr><tr><td rowspan=\"3\">请求</td><td>单。</td></tr><tr><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-58 Host: rsbot.lvluoyun.com</td></tr><tr><td>Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U;Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef 0x/3.5 HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql</td></tr><tr><td>响应 详情</td><td>i-labs-master/Less-58/ x-powered-by:PHP/5.6.40 set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07: 48:41 GMT; Max-Age=2592000 vary:Accept-Encoding server:***** connection:close date:Thu, 06 Apr 2023 07:48:41 GMT content-type:text/html; charset=UTF-8 该页面表单容易受到CSRF攻击，请检查该页面所有表 单。</td></tr><tr><td>请求</td><td>GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-34 Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef 0x/3.5</td></tr><tr><td>响应</td><td>HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-34/ x-powered-by:PHP/5.6.40 vary:Accept-Encoding server:***** connection:close date:Thu, 06 Apr 2023 07:48:36 GMT content-type:text/html; charset=UTF-8</td></tr><tr><td>详情 请求</td><td>该页面表单容易受到CSRF攻击，请检查该页面所有表 单。 GET http://rsbot.Ivluoyun.com/sqli-labs-maste r/Less-63</td></tr><tr><td></td><td>Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef 0x/3.5 HTTP/1.1 200 OK</td></tr><tr><td>响应</td><td>content-location:http://rsbot.lvluoyun.com/sql i-labs-master/Less-63/ x-powered-by:PHP/5.6.40 set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07: 48:41 GMT; Max-Age=2592000 vary:Accept-Encoding server:*****</td></tr><tr><td>详情 请求 响应</td><td>connection:close date:Thu, 06 Apr 2023 07:48:41 GMT content-type:text/html; charset=UTF-8 该页面表单容易受到CSRF攻击，请检查该页面所有表 单。 GET http://rsbot.lvluoyun.com/sqli-labs-maste r/Less-13 Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain</td></tr><tr><td colspan=\"1\" rowspan=\"6\">详情请求响应详情请求响应</td><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-42Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-42/x-powered-by:PHP/5.6.40set-cookie:PHPSESSID=svpjr9pftj2hgn238av1varef4; path=/expires:Thu, 19 Nov 1981 08:52:00 GMTvary:Accept-Encodingserver:*****connection:closepragma:no-cachecache-control:no-store, no-cache, must-revalidate, post-check=0, pre-check=0date:Thu, 06 Apr 2023 07:48:38 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-17Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-17/x-powered-by:PHP/5.6.40</td></tr><tr><td colspan=\"1\" rowspan=\"7\">详情请求响应详情请求响应</td><td colspan=\"1\" rowspan=\"1\">vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:33 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-54Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.lvluoyun.com/sqli-labs-master/Less-54/x-powered-by:PHP/5.6.40set-cookie:challenge=7077dcdb25617c33f5b3497451c6807f; expires=Sat, 06-May-2023 07:48:40 GMT; Max-Age=2592000vary:Accept-Encodingserver:*****connection:closedate:Thu, 06 Apr 2023 07:48:40 GMTcontent-type:text/html; charset=UTF-8</td></tr><tr><td colspan=\"1\" rowspan=\"1\">该页面表单容易受到CSRF攻击，请检查该页面所有表单。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">GET http://rsbot.lvluoyun.com/sqli-labs-master/Less-55Host: rsbot.lvluoyun.comConnection: Keep-aliveAccept: text/plainUser-Agent: Mozilla/5.0 (Windows; U; WindowsNT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef0x/3.5</td></tr><tr><td colspan=\"1\" rowspan=\"1\">HTTP/1.1 200 OKcontent-location:http://rsbot.Ivluoyun.com/sqli-labs-master/Less-55/</td></tr></table>",
+    "bbox": [
+      228,
+      40,
+      865,
+      936
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "page_number",
+    "text": "9",
+    "bbox": [
+      493,
+      969,
+      508,
+      982
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      43,
+      865,
+      938
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "page_number",
+    "text": "10",
+    "bbox": [
+      488,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      41,
+      865,
+      939
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "page_number",
+    "text": "11",
+    "bbox": [
+      488,
+      969,
+      511,
+      982
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      41,
+      865,
+      938
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "page_number",
+    "text": "12",
+    "bbox": [
+      488,
+      969,
+      513,
+      982
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      45,
+      865,
+      940
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "page_number",
+    "text": "13",
+    "bbox": [
+      488,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      42,
+      867,
+      913
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "page_number",
+    "text": "14",
+    "bbox": [
+      488,
+      969,
+      513,
+      982
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      42,
+      865,
+      933
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "page_number",
+    "text": "15",
+    "bbox": [
+      488,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      41,
+      865,
+      935
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "page_number",
+    "text": "16",
+    "bbox": [
+      488,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      41,
+      867,
+      933
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "page_number",
+    "text": "17",
+    "bbox": [
+      488,
+      969,
+      513,
+      982
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      41,
+      865,
+      940
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "page_number",
+    "text": "18",
+    "bbox": [
+      488,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      230,
+      41,
+      865,
+      939
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "page_number",
+    "text": "19",
+    "bbox": [
+      488,
+      969,
+      513,
+      982
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      43,
+      865,
+      934
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "page_number",
+    "text": "20",
+    "bbox": [
+      486,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      41,
+      865,
+      938
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "page_number",
+    "text": "21",
+    "bbox": [
+      486,
+      969,
+      511,
+      982
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      41,
+      865,
+      938
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "page_number",
+    "text": "22",
+    "bbox": [
+      486,
+      969,
+      513,
+      982
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      42,
+      865,
+      929
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "page_number",
+    "text": "23",
+    "bbox": [
+      486,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      228,
+      41,
+      865,
+      935
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "page_number",
+    "text": "24",
+    "bbox": [
+      486,
+      969,
+      513,
+      982
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "table",
+    "img_path": "images/e6ba36a3e1be0b707ca9c253c5eae80c959d7a2fe1642380db5d6b3d45c78d9e.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td></td><td>server:*****</td><td>x-powered-by:PHP/5.6.40 set-cookie:challenge=7077dcdb25617c33f5b3 497451c6807f; expires=Sat, 06-May-2023 07: 48:40 GMT; Max-Age=2592000 vary:Accept-Encoding connection:close date:Thu, 06 Apr 2023 07:48:40 GMT content-type:text/html; charset=UTF-8</td></tr></table>",
+    "bbox": [
+      129,
+      40,
+      863,
+      228
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "3.3 低危漏洞",
+    "text_level": 2,
+    "bbox": [
+      127,
+      243,
+      286,
+      263
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "table",
+    "img_path": "images/aab7d3ec29e20a655e1532dee5b6746c5b3f6cf064510bf2c4b2f49ccd2d4db4.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"3\">响应头X-Frame-Options字段检测</td></tr><tr><td>漏洞描述</td><td colspan=\"2\">检测到响应头X-Frame-Options字段缺失或具有不安全值，可能 会造成跨站脚本攻击。攻击者会引诱用户点击界面上不可见的链 接，从而泄露机密信息或执行恶意操作。</td></tr><tr><td>URL</td><td colspan=\"2\">http://rsbot.lvluoyun.com/</td></tr><tr><td>解决方案</td><td colspan=\"2\">修改Web服务器配置，添加X-Frame-Options响应头。赋值有 以下三种： 1. DENY：不能被嵌入到任何iframe或frame中。 2. SAMEORIGIN：页面只能被本站页面嵌入到iframe或者fra me中。 3. ALLOW-FROM http://www.example.com :只能被嵌入</td></tr><tr><td>漏洞验证</td><td>到指定域名的框架中。 详情 字段 Host: rsbot.lvluoyun.com</td><td>响应头未检测到X-Frame-Options或Frame-Options</td></tr><tr><td colspan=\"2\">请求 响应</td><td>GET http://rsbot.lvluoyun.com/ Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr><tr><td colspan=\"2\"></td><td>last-modified:Thu, 20 Oct 2022 02:51:30 GMT connection:close etag:\"44b-5eb6e66fe1f63\"</td></tr></table>",
+    "bbox": [
+      129,
+      280,
+      865,
+      939
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "page_number",
+    "text": "25",
+    "bbox": [
+      486,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      129,
+      40,
+      863,
+      149
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "table",
+    "img_path": "images/bbed8b1a31cb7d86f9691ebd4be0bc96542b3ba77648c503ba7486e7ca710eef.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"2\">发现电子邮件地址模式 低危</td></tr><tr><td>漏洞描述</td><td>发现页面上存在电子邮箱地址，可能存在敏感信息泄露。</td></tr><tr><td>URL</td><td>http://rsbot.lvluoyun.com/pikachu</td></tr><tr><td>解决方案</td><td>建议删除页面上不必要存在的电子邮箱地址。</td></tr><tr><td>详情 请求</td><td>检测到邮件信息，可能导致信息泄露：1061321987@q q.com GET http://rsbot.lvluoyun.com/pikachu Host: rsbot.lvluoyun.com</td></tr><tr><td>漏洞验证</td><td>Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef 0x/3.5 HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/pik</td></tr><tr><td>响应</td><td>achu/ x-powered-by:PHP/5.6.40 set-cookie:PHPSESSID=ocbhhtdm4ta64ipm9ch 590g950; path=/ expires:Thu, 19 Nov 1981 08:52:00 GMT vary:Accept-Encoding server:***** connection:close pragma:no-cache cache-control:no-store, no-cache, must-revali date, post-check=0, pre-check=0 date:Thu, 06 Apr 2023 07:52:05 GMT content-type:text/html;charset=utf-8</td></tr></table>",
+    "bbox": [
+      127,
+      166,
+      865,
+      843
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "table",
+    "img_path": "images/baffbf0479c961d02f3256a6ec6a1fd1bc3227c0e059e2e84e1e7d03b1621ba9.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"2\">登录验证码检测</td><td>低危收起详情▲</td><td></td></tr><tr><td>漏洞描述</td><td>登录页面未发现验证码验证环节，攻击者可能锁定指定的用户名遍</td><td></td><td></td></tr></table>",
+    "bbox": [
+      129,
+      857,
+      863,
+      932
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "page_number",
+    "text": "26",
+    "bbox": [
+      486,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "table",
+    "img_path": "images/c0412fbcd6e388671bdd59f9a731c7efd17410a6d02bc3d0805cf8991fef8ea7.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"2\">历密码字典，也可以锁定指定弱密码遍历用户名，将存在弱密码爆 破风险。即使攻击者无法成功爆破，也可以通过遍历大量随机用户 名和密码，消耗数据库性能资源，达到类似CC攻击的效果。如果 网站已采用拖动滑块或其他验证方式，或者限制了接口访问频率，</td></tr><tr><td>URL</td><td>将会降低这一风险。 http://rsbot.lvluoyun.com/dvwa/login.php</td></tr><tr><td>解决方案</td><td>使用图形验证码或滑块拖动等其他验证方式，阻止程序或脚本的暴 力登录行为。在反向代理服务器层面对同一IP对登录接口的访问频 率限制也可以在一定程度上降低风险。</td></tr><tr><td>漏洞验证 详情</td><td>登录页面未设置验证码校验</td></tr><tr><td></td><td>GET http://rsbot.lvluoyun.com/dvwa/login.php Host: rsbot.lvluoyun.com Connection: Keep-alive</td></tr><tr><td>请求</td><td>Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef 0x/3.5</td></tr><tr><td>响应</td><td>HTTP/1.1 200 OK</td></tr><tr><td></td><td>content-location:http://rsbot.lvluoyun.com/dv wa/login.php</td></tr><tr><td></td><td>x-powered-by:PHP/5.6.40 set-cookie:PHPSESSID=km3lf9usvekovj5lgpjh1 of0k3; path=/, PHPSESSID=km3lf9usvekovj5lg</td></tr><tr><td></td><td></td></tr><tr><td></td><td>pjh1of0k3; path=/; httponly, security=impossi</td></tr><tr><td></td><td>ble; httponly</td></tr><tr><td></td><td>expires:Tue, 23 Jun 2009 12:00:00 GMT</td></tr><tr><td></td><td>vary:Accept-Encoding</td></tr><tr><td></td><td>server:*****</td></tr><tr><td></td><td>connection:close</td></tr><tr><td></td><td>pragma:no-cache</td></tr><tr><td></td><td>cache-control:no-cache, must-revalidate</td></tr><tr><td></td><td></td></tr><tr><td></td><td>date:Thu, 06 Apr 2023 07:48:46 GMT</td></tr><tr><td></td><td>content-type:text/html;charset=utf-8</td></tr><tr><td></td><td>&lt;!DOCTYPE html&gt;</td></tr><tr><td></td><td></td></tr><tr><td></td><td>&lt;html lang=&quot;en-GB&quot;&gt;</td></tr><tr><td></td><td>&lt;head&gt;</td></tr><tr><td></td><td>&lt;meta http-equiv=&quot;Content-Type&quot; co</td></tr></table>",
+    "bbox": [
+      127,
+      42,
+      863,
+      940
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "page_number",
+    "text": "27",
+    "bbox": [
+      486,
+      969,
+      513,
+      982
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "```html\nntent=\"text/htm l; char set=UTF-8\" />\n<title>Login :: Damn Vulnerable Web\nApplication (DVWA) v1.10 *Development*</ti\ntle >\n<link r e l=\"style she e t\" type =\"te xt/c s\ns\" hr e f=\"dvwa /c ss/lo gin.c ss\" />\n</head>\n<body>\n<div id=\"wrapper\">\n<div id=\"header\">\n<br />\n<p><img src=\"dvwa/images/login_logo.p\nng\" /></p>\n<br />\n</div> <!--<div id=\"header\">-->\n<div id=\"content\">\n<form action=\"login.php\" method=\"pos\nt\">\n<fieldset>\n<label for=\"user\">Username</la\nbel> <input type=\"text\" class=\"loginInput\" si\nze=\"20\" name=\"username\"><br />\n<label for=\"pass\">Password</lab\nel> <input type=\"passwor d\" c lass=\"loginInpu\nt\" AUTOCOMPLETE=\"off\" size=\"20\" name=\"pa\nssword\"><br />\n<br />\n```",
+    "bbox": [
+      309,
+      23,
+      868,
+      941
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告 YUNDUN Web漏",
+    "bbox": [
+      734,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "page_number",
+    "text": "28",
+    "bbox": [
+      486,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "```html\n<p class=\"submit\"><input type\n=\"submit\" value=\"Login\" name=\"Login\"></p>\n</fie ldse t>\n<input type='hidden' name='user_token\nvalue='8c173371d7d84844f0cf0f5495eeda74\n/>\n</form>\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />\n<!-- <img src=\"dvwa/images/RandomStor\nm.png\" /> -->\n</div > <!--<div id=\"content\">-->\n<div id=\"footer \">\n<p><a href=\"https://github.com/digininj\na/DVWA/\" target=\"_blank\">Damn Vulnerable\nWeb Application (DVWA)</a></p>\n</div> <!--<div id=\"footer \"> -->\n</div> <!--<div id=\"wr apper \"> -->\n</body>\n</htm l><sc r ipt type =\"te xt/ja va sc r ipt\" da ta - r\nevo l sr c =\"https://detec to r.r iver yun.c o m /4h2u\nWW2S/p7MTTJpD.js? version=1.5.4&tenant_id=\nrevol94856632&host=rsbot.lvluoyun.com\"></\nsc r ipt>\n```",
+    "bbox": [
+      301,
+      32,
+      865,
+      932
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "page_number",
+    "text": "29",
+    "bbox": [
+      486,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "table",
+    "img_path": "images/5ef558f77ab8ed7a3ee90ba61df1095d27b1ab9d2492c8ad899846e843159177.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"2\">响应头Server字段检测 低危</td></tr><tr><td>漏洞描述</td><td>响应头部的Server字段包含服务器信息，攻击者可通过获取服务 器版本信息，收集相关漏洞，进行特定的攻击。</td></tr><tr><td>URL</td><td>http://rsbot.lvluoyun.com/</td></tr><tr><td>解决方案</td><td>建议不要在HTTP响应头部返回Server字段。</td></tr><tr><td>详情</td><td>响应头检测到Server字段，可能泄露敏感信息：***** {&#x27;Accept-Language&#x27;: &#x27;zh-cn,zh;q=0.8,en-us;q=</td></tr><tr><td>请求</td><td>0.5,en;q=0.3&#x27;, &#x27;Accept-Encoding&#x27;: &#x27;identity&#x27;, &#x27;User-Agent&#x27;: &#x27;Mozilla/5.0 (Macintosh; Intel M ac OS X 10.11; rv:47.0) Gecko/20100101 Firef ox/47.0&#x27;, &#x27;Host&#x27;: &#x27;rsbot.lvluoyun.com&#x27;, &#x27;Cooki e&#x27;: &quot;, &#x27;Content-Type&#x27;: &#x27;application/x-www-form -urlencoded&#x27;} http://rsbot.Ivluoyun.com/ Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows</td></tr><tr><td>漏洞验证</td><td>NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef ox/3.5 HTTP/1.1 200 OK date:Thu, 06 Apr 2023 07:47:47 GMT</td></tr><tr><td>响应 content-type:text/html</td><td>content-location:http://rsbot.lvluoyun.com/ accept-ranges:bytes vary:Accept-Encoding server:***** last-modified:Thu, 20 Oct 2022 02:51:30 GMT connection:close etag:&quot;44b-5eb6e66fe1f63&quot;</td></tr></table>",
+    "bbox": [
+      129,
+      43,
+      865,
+      738
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "table",
+    "img_path": "images/e549ac4646e4bd05e65bb91acf8fe83e8ce0b585e8e6f3f72f8c187d5c68695c.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"2\">启用TRACE 和 TRACK HTTP方法 低危 收起详情</td></tr><tr><td>漏洞描述</td><td>TRACE可让客户端查看在请求链的另一端收到什么，并将这项数 据用于测试或诊断信息。</td></tr><tr><td>URL</td><td>http://rsbot.lvluoyun.com/</td></tr><tr><td>解决方案</td><td>建议关闭HTTP的TRACE方法。</td></tr></table>",
+    "bbox": [
+      129,
+      752,
+      865,
+      938
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "page_number",
+    "text": "30",
+    "bbox": [
+      488,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "table",
+    "img_path": "images/aeaef5524311499971c45d43757fa1f53b91260308bb078f39ac520ec8917615.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td>漏洞验证</td><td>详情</td><td>该域名支持TRACE请求类型</td></tr><tr><td></td><td></td><td>OPTIONS http://rsbot.Ivluoyun.com/</td></tr><tr><td></td><td></td><td>Host: rsbot.lvluoyun.com</td></tr><tr><td></td><td></td><td>Connection: Keep-alive</td></tr><tr><td></td><td>请求</td><td>Accept: text/plain</td></tr><tr><td></td><td></td><td>User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr><tr><td></td><td>0x/3.5</td><td></td></tr><tr><td></td><td>HTTP/1.1 200 OK</td><td></td></tr><tr><td></td><td>server:*****</td><td></td></tr><tr><td>响应</td><td>connection:close</td><td></td></tr><tr><td></td><td></td><td>alloW:POST,OPTIONS,HEAD,GET,TRACE</td></tr><tr><td></td><td></td><td>date:Thu, 06 Apr 2023 07:49:17 GMT</td></tr><tr><td></td><td>content-type:text/html</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>危险的HTTP请求方法</td><td></td><td>低危 收起详情▲</td></tr><tr><td>漏洞描述</td><td>Y等。其中最常见的为TRACE方法可以回显服务器收到的请求， 主要用于测试或诊断，攻击者可利用该方法进行跨站跟踪攻击（即</td><td>不安全的HTTP方法一般包括：TRACE、PUT、DELETE、COP</td></tr><tr><td></td><td>XST攻击），从而进行网站钓鱼、窃取cookie等。</td><td></td></tr><tr><td>URL</td><td>http://rsbot.lvluoyun.com/</td><td></td></tr><tr><td>解决方案</td><td>的HTTP方法，只留GET、POST方法。</td><td>如果服务器不需要支持WebDAV，请务必禁用它，或禁止不必要</td></tr><tr><td></td><td>详情</td><td>该域名危险的HTTP请求类型：OPTIONS，TRACE</td></tr><tr><td></td><td></td><td>OPTIONS http://rsbot.Ivluoyun.com/</td></tr><tr><td></td><td></td><td>Host: rsbot.lvluoyun.com</td></tr><tr><td></td><td></td><td>Connection: Keep-alive</td></tr><tr><td></td><td>请求 Accept: text/plain</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>漏洞验证</td><td></td><td>User-Agent: Mozilla/5.0 (Windows; U; Windows</td></tr><tr><td></td><td>0x/3.5</td><td>NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td>HTTP/1.1 200 OK</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td>server:*****</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>响应</td><td>connection:close</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td>alloW:POST,OPTIONS,HEAD,GET,TRACE</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td>date:Thu, 06 Apr 2023 07:45:07 GMT</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td>content-type:text/html</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>",
+    "bbox": [
+      129,
+      40,
+      865,
+      933
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "page_number",
+    "text": "31",
+    "bbox": [
+      488,
+      969,
+      511,
+      982
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "3.4 信息",
+    "text_level": 2,
+    "bbox": [
+      127,
+      42,
+      237,
+      63
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "table",
+    "img_path": "images/88c0c5eceac2425a2bd219f79c6e73de3f67e2874026b45d2ad3c0af94016ccd.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"3\">恶意链接检测</td></tr><tr><td>漏洞描述</td><td colspan=\"2\">恶意链接是指攻击者通过入侵或者其他方式控制了网站的权限，修 改网站源代码，加入指向自己网站的反向链接代码。其目的是优化</td></tr><tr><td></td><td colspan=\"2\">自己网站中的一些关键字在搜索引擎中的排名，或是提高自己网站 的搜索引擎权重。</td></tr><tr><td></td><td colspan=\"2\">https://github.com/digininja/DVWA/</td></tr><tr><td>URL</td><td colspan=\"2\">http://120.76.55.186:3000 http://120.76.55.186:3000/</td></tr><tr><td></td><td colspan=\"2\">https://github.com/zhuifengshaonianhanlu</td></tr><tr><td>解决方案</td><td colspan=\"2\"></td></tr><tr><td></td><td colspan=\"2\">网站上出现恶意链接，网站可能已经被挂马，恢复措施如下： 1. 整站被挂马，最快速的恢复方法是，除开数据库、上传目录之 外，替换掉其他所有文件。 2. 仔细检查网站上传目录存放的文件，很多木马伪装成图片保存</td></tr><tr><td></td><td colspan=\"2\">在上传目录，你直接把上传文件夹下载到本地，用缩略图的形式， 查看是不是图片，如果不显示，则一律删除。 3. 数据库里面存在木马，则把数据库的木马代码清除！可以采用 查找替换。</td></tr><tr><td></td><td colspan=\"2\">4. 如果网站源文件没有，则需要FTP下载网站文件，然后再DW 里面，用替换清除的方式一个个清除，注意网站的木马数，如果被 挂了很多不同的，必须多多检查！</td></tr><tr><td></td><td colspan=\"2\">预防措施：</td></tr><tr><td>序。</td><td colspan=\"2\">1. 建议用户通过ftp来上传、维护网页，尽量不安装asp的上传程</td></tr><tr><td></td><td colspan=\"2\">2. 对asp上传程序的调用一定要进行身份认证，并只允许信任的</td></tr><tr><td></td><td colspan=\"2\">人使用上传程序。</td></tr><tr><td></td><td colspan=\"2\">这其中包括各种新闻发布、商城及论坛程序，只要可以上传文件的 asp都要进行身份认证！</td></tr><tr><td>4. 到正规网站下载asp程序，下载后要对其数据库名称和存放路</td><td colspan=\"2\">3. asp程序管理员的用户名和密码要有一定复杂性，不能过于简 单，还要注意定期更换。</td></tr><tr><td rowspan=\"11\">除所有文件。</td><td colspan=\"2\">8. 要时常备份数据库等重要文件。 9. 日常要多维护，并注意空间中是否有来历不明的asp文件。 10. 一旦发现被入侵，除非自己能识别出所有木马文件，否则要删</td></tr><tr><td>详情</td><td>11. 定期对网站进行安全的检测，具体可以利用网上一些工具。 检测到外站链接，如果不是友情链接或其他已知来源，则</td></tr><tr><td>请求</td><td>可能是暗链黑链等恶意链接</td></tr><tr><td>响应</td><td>https://github.com/digininja/DVWA/</td></tr><tr><td></td><td>暂无 检测到外站链接，如果不是友情链接或其他已知来源，则</td></tr><tr><td>详情</td><td>可能是暗链黑链等恶意链接</td></tr><tr><td>请求 响应</td><td>http://120.76.55.186:3000</td></tr><tr><td>漏洞验证</td><td>暂无</td></tr><tr><td>详情</td><td>检测到外站链接，如果不是友情链接或其他已知来源，则 可能是暗链黑链等恶意链接</td></tr><tr><td>请求 响应</td><td>http://120.76.55.186:3000/</td></tr><tr><td>详情</td><td>暂无 检测到外站链接，如果不是友情链接或其他已知来源，则</td></tr><tr><td>请求</td><td>可能是暗链黑链等恶意链接</td></tr><tr><td></td><td>https://github.com/zhuifengshaonianhanlu</td></tr><tr><td>响应</td><td>暂无</td></tr></table>",
+    "bbox": [
+      127,
+      83,
+      865,
+      941
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "page_number",
+    "text": "32",
+    "bbox": [
+      488,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      129,
+      40,
+      865,
+      670
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "table",
+    "img_path": "images/f4d615ddabf9b29eb4711c6281f99e9fc14f37a8e9141b168a1683cfe3bd039c.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"3\">响应头X-XSS-Protection字段检测 信息收起详情</td></tr><tr><td>漏洞描述</td><td colspan=\"2\">检测到响应头X-XSS-Protection字段缺失或具有不安全值，可 能会造成跨站脚本攻击。攻击者会引诱用户点击界面上不可见的链 接，从而泄露机密信息或执行恶意操作。</td></tr><tr><td rowspan=\"2\">URL 解决方案</td><td colspan=\"2\">http://rsbot.lvluoyun.com/</td></tr><tr><td colspan=\"2\">修改Web服务器配置，添加X-XSS-Protection响应头。赋值有 以下三种：</td></tr><tr><td rowspan=\"3\">1. 0：关闭对浏览器的xss防护。</td><td colspan=\"2\">2. 1：开启xss防护。 3. 1；mode=block：开启xss防护并通知浏览器阻止而不是过 滤用户注入的脚本。</td></tr><tr><td>详情</td><td>响应头未检测到X-XSS-Protection字段 GET http://rsbot.lvluoyun.com/</td></tr><tr><td>请求</td><td>Host: rsbot.lvluoyun.com Connection: Keep-alive Accept: text/plain User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; zh-CN; rv:1.9.1) Gecko/20090624 Firef ox/3.5</td></tr><tr><td rowspan=\"2\"></td><td>响应 date:Thu, 06 Apr 2023 07:52:50 GMT content-type:text/html</td><td>HTTP/1.1 200 OK content-location:http://rsbot.lvluoyun.com/ accept-ranges:bytes vary:Accept-Encoding server:***** last-modified:Thu, 20 Oct 2022 02:51:30 GMT connection:close etag:\"44b-5eb6e66fe1f63\"</td></tr></table>",
+    "bbox": [
+      129,
+      684,
+      865,
+      940
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      734,
+      16,
+      952,
+      32
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "page_number",
+    "text": "33",
+    "bbox": [
+      488,
+      969,
+      513,
+      983
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      129,
+      43,
+      863,
+      536
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      951,
+      32
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "page_number",
+    "text": "34",
+    "bbox": [
+      488,
+      969,
+      513,
+      982
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "table",
+    "img_path": "images/0caa79967a6ee0eea66808d2b10ef696d5a97ba5e55420f4f1cca3f790a8e665.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=1>高危</td><td rowspan=1 colspan=1>漏洞在这个级别通常被披露与安全相关的信息，这可能导致误用或利用。例子包括源代码披露或传播身份验证凭证没有加密的通道。</td></tr><tr><td rowspan=1 colspan=1>中危</td><td rowspan=1 colspan=1>入侵者可以收集敏感信息应用平台，如准确版本的软件使用。根据这些信息，入侵者可以很容易地利用已知的漏洞特定软件版本。其他类型的敏感信息可能会被披露几行源代码或隐藏目录。</td></tr><tr><td rowspan=1 colspan=1>低危</td><td rowspan=1 colspan=1>基本信息披露（如web服务器类似，编程语言）可能会使入侵者发现其他漏洞。但缺乏这些信息并不使漏洞难找到。</td></tr><tr><td rowspan=1 colspan=1>信息</td><td rowspan=1 colspan=1>信息收集的问题包括可见的web应用程序的平台，信息代码，或者架构。它也可以包括web应用程序的用户信息。</td></tr></table>",
+    "bbox": [
+      129,
+      134,
+      863,
+      429
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN Web漏洞扫描报告",
+    "bbox": [
+      735,
+      16,
+      952,
+      33
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "header",
+    "text": "4 . 附录： 漏洞定义",
+    "bbox": [
+      127,
+      84,
+      363,
+      107
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "header",
+    "text": "YUNDUN",
+    "bbox": [
+      727,
+      84,
+      863,
+      116
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "page_number",
+    "text": "35",
+    "bbox": [
+      488,
+      969,
+      511,
+      983
+    ],
+    "page_idx": 34
+  }
+]

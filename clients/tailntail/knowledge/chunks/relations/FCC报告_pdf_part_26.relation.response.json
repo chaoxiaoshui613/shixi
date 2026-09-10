@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "e3:part_of:audix",
+      "source": "e3",
+      "relation": "part_of",
+      "target": "audix",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 26]",
+      "context": "Equipment为EMI Test Software；Manufacturer为AUDIX；Model No.为E3",
+      "category": "relation"
+    },
+    {
+      "id": "sac-3m:part_of:sidtfrankonia",
+      "source": "sac-3m",
+      "relation": "part_of",
+      "target": "sidtfrankonia",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 26]",
+      "context": "Equipment为3m Semi Anechoic Chamber；Manufacturer为SIDTFRANKONIA；Model No.为SAC-3M",
+      "category": "relation"
+    },
+    {
+      "id": "mf-7082:part_of:mf",
+      "source": "mf-7082",
+      "relation": "part_of",
+      "target": "mf",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 26]",
+      "context": "Equipment为Positioning Controller；Manufacturer为MF；Model No.为MF-7082",
+      "category": "relation"
+    },
+    {
+      "id": "vulb9163:part_of:schwarzbeck",
+      "source": "vulb9163",
+      "relation": "part_of",
+      "target": "schwarzbeck",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 26]",
+      "context": "Equipment为By-log Antenna；Manufacturer为SCHWARZBECK；Model No.为VULB9163",
+      "category": "relation"
+    },
+    {
+      "id": "vulb9163:is_a:test",
+      "source": "vulb9163",
+      "relation": "is_a",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 26]",
+      "context": "Equipment为By-log Antenna；Manufacturer为SCHWARZBECK；Model No.为VULB9163",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2054,
+    "output_tokens": 304,
+    "total_tokens": 2358,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2453,
+    "finish_reason": "stop"
+  }
+}

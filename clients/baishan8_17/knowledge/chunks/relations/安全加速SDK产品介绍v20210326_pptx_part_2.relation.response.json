@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "高防saas:depends_on:边缘防护节点",
+      "source": "高防saas",
+      "relation": "depends_on",
+      "target": "边缘防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "基于SAAS云平台，防护前置到边缘防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "高防saas:depends_on:反向代理",
+      "source": "高防saas",
+      "relation": "depends_on",
+      "target": "反向代理",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "通过反向代理方式，隐藏被保护对象，进攻方无法获知攻击目标，实现了替身式云防护",
+      "category": "relation"
+    },
+    {
+      "id": "高防saas:depends_on:节点池",
+      "source": "高防saas",
+      "relation": "depends_on",
+      "target": "节点池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "攻击全部牵引到防御节点，依赖于节点池、调度系统、人机识别算法",
+      "category": "relation"
+    },
+    {
+      "id": "高防saas:depends_on:调度系统",
+      "source": "高防saas",
+      "relation": "depends_on",
+      "target": "调度系统",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "攻击全部牵引到防御节点，依赖于节点池、调度系统、人机识别算法",
+      "category": "relation"
+    },
+    {
+      "id": "高防saas:depends_on:人机识别算法",
+      "source": "高防saas",
+      "relation": "depends_on",
+      "target": "人机识别算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "攻击全部牵引到防御节点，依赖于节点池、调度系统、人机识别算法",
+      "category": "relation"
+    },
+    {
+      "id": "反向代理:enhances:攻击目标",
+      "source": "反向代理",
+      "relation": "enhances",
+      "target": "攻击目标",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "通过反向代理方式，隐藏被保护对象，进攻方无法获知攻击目标",
+      "category": "relation"
+    },
+    {
+      "id": "防护策略:depends_on:cc",
+      "source": "防护策略",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "CC粗颗粒度防护，依赖人工设置防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "dns解析:depends_on:缓存",
+      "source": "dns解析",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "DNS解析生效慢，缓存机制下节点切换延迟高",
+      "category": "relation"
+    },
+    {
+      "id": "dns解析:depends_on:dns解析劫持",
+      "source": "dns解析",
+      "relation": "depends_on",
+      "target": "dns解析劫持",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 2]",
+      "context": "通过DNS解析，节点被暴露，更有DNS解析劫持、查询攻击风险",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1028,
+    "output_tokens": 507,
+    "total_tokens": 1535,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2936,
+    "finish_reason": "stop"
+  }
+}

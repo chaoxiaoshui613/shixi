@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "内容安全模块:part_of:内容安全",
+      "source": "内容安全模块",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 10]",
+      "context": "内容安全模块包含网页快照和内容替换两部分。",
+      "category": "relation"
+    },
+    {
+      "id": "网页快照:part_of:内容安全模块",
+      "source": "网页快照",
+      "relation": "part_of",
+      "target": "内容安全模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 10]",
+      "context": "内容安全模块包含网页快照和内容替换两部分。",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:part_of:内容安全模块",
+      "source": "内容替换",
+      "relation": "part_of",
+      "target": "内容安全模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 10]",
+      "context": "内容安全模块包含网页快照和内容替换两部分。",
+      "category": "relation"
+    },
+    {
+      "id": "网页快照:depends_on:源站",
+      "source": "网页快照",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 10]",
+      "context": "网页快照针对源服务器内容被篡改、破坏、甚至宕机的情况，代替源服务器向方可提供业务系统备份数据",
+      "category": "relation"
+    },
+    {
+      "id": "网页快照:enhances:永远在线",
+      "source": "网页快照",
+      "relation": "enhances",
+      "target": "永远在线",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 10]",
+      "context": "防止被篡改页面流出，保证业务系统永远在线。",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:depends_on:源站",
+      "source": "内容替换",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 10]",
+      "context": "内容替换可保证源站服务器中内容的持续一致性。可利用内容抓取定时抓取源站内容进行敏感内容分析",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:depends_on:边缘防护节点",
+      "source": "内容替换",
+      "relation": "depends_on",
+      "target": "边缘防护节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 10]",
+      "context": "并利用边缘防护节点修复敏感内容，达到保障业务系统信誉的效果。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 788,
+    "output_tokens": 358,
+    "total_tokens": 1146,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2313,
+    "finish_reason": "stop"
+  }
+}

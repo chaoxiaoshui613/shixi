@@ -1,0 +1,1442 @@
+{
+  "edges": [
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "EN 55014-2: 2015(EN 61000-4-6: 2014, Severity Level: 3V (rms), (0.15MHz \\~ 230MHz))",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--6f627aed",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-6:2014",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "EN 55014-2: 2015(EN 61000-4-6: 2014, Severity Level: 3V (rms), (0.15MHz \\~ 230MHz))",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--483d1d47",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-11:2004+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "EN 55014-2: 2015 (EN 61000-4-11: 2004+A1： 2017)",
+      "category": "compliance"
+    },
+    {
+      "id": "EUT--28d42e78",
+      "source": "eut",
+      "relation": "used_in",
+      "target": "surge_immunity_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "provide a 1.0 KV 1.2/50us voltage surge (at open-circuit condition) and 8/20us current surge to EUT selected points",
+      "category": "use_case"
+    },
+    {
+      "id": "EUT--65d6639c",
+      "source": "eut",
+      "relation": "used_in",
+      "target": "injected_currents_susceptibility_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The disturbance signal described below is injected to EUT through CDN",
+      "category": "use_case"
+    },
+    {
+      "id": "EUT--a5a6cd92",
+      "source": "eut",
+      "relation": "used_in",
+      "target": "voltage_dips_and_interruptions_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The interruptions is introduced at selected phase angles with specified duration",
+      "category": "use_case"
+    },
+    {
+      "id": "CDN--e571b83f",
+      "source": "cdn",
+      "relation": "used_in",
+      "target": "injected_currents_susceptibility_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Set up the EUT, CDN and test generators as shown on Section 4.8.1",
+      "category": "use_case"
+    },
+    {
+      "id": "CDN--fe59ca18",
+      "source": "cdn",
+      "relation": "provides",
+      "target": "coupling_and_decoupling_of_disturbance_signals",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "CDN (coupling and decoupling device) is placed on the ground plane about 0.3m from EUT",
+      "category": "capability"
+    },
+    {
+      "id": "TestResult--a8aa3817",
+      "source": "testresult",
+      "relation": "provides",
+      "target": "pass_for_surge_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.7. Test Results PASS. Refer to attached Annex A.7",
+      "category": "capability"
+    },
+    {
+      "id": "TestResult--bf095f77",
+      "source": "testresult",
+      "relation": "provides",
+      "target": "pass_for_injected_currents_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.8.7. Test Results PASS. Refer to attached Annex A.8",
+      "category": "capability"
+    },
+    {
+      "id": "TestResult--dc698f29",
+      "source": "testresult",
+      "relation": "provides",
+      "target": "pass_for_voltage_dips_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.9.7. Test Results PASS. Refer to attached Annex A.9",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--8a54616a",
+      "source": "eut",
+      "relation": "requires",
+      "target": "insulating_support_0.1m_high",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The EUT are placed on an insulating support 0.1m high above a ground reference plane",
+      "category": "requirement"
+    },
+    {
+      "id": "CDN--d827bb7a",
+      "source": "cdn",
+      "relation": "requires",
+      "target": "ground_plane_placement",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "CDN (coupling and decoupling device) is placed on the ground plane about 0.3m from EUT",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--f1094602",
+      "source": "eut",
+      "relation": "requires",
+      "target": "cables_30-50mm_above_ground",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Cables between CDN and EUT are as short as possible, and their height above the ground reference plane shall be between 30 and 50 mm",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--a9d9ee1a",
+      "source": "eut",
+      "relation": "requires",
+      "target": "operational_mode_under_intended_climatic_conditions",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The EUT operates within its operational mode(s) under intended climatic conditions after power on",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--3a23c10a",
+      "source": "eut",
+      "relation": "requires",
+      "target": "maximum_1/min_repetition_rate",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "At least 5 positive and 5 negative (polarity) tests with a maximum 1/min repetition rate are conducted during test",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--7693b05f",
+      "source": "eut",
+      "relation": "requires",
+      "target": "different_phase_angles_individually",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Different phase angles are done individually",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--36eb1f1e",
+      "source": "eut",
+      "relation": "requires",
+      "target": "frequency_sweep_150khz_to_230mhz",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The frequency range is swept from 150kHz to 230MHz using 3V signal level",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--d2a856b0",
+      "source": "eut",
+      "relation": "requires",
+      "target": "80%_amplitude_modulation_with_1khz_sine_wave",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "with the disturbance signal 80% amplitude modulated with a 1kHz sine wave",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--4eb414c4",
+      "source": "eut",
+      "relation": "requires",
+      "target": "sweep_rate_not_exceed_1.5*10-3_decades/s",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The rate of sweep shall not exceed 1.5\\*10-3 decades/s",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ea1eda1a",
+      "source": "eut",
+      "relation": "requires",
+      "target": "step_size_not_exceed_1%_of_preceding_frequency",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "the step size shall not exceed 1% of the start and thereafter 1% of the preceding frequency value",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--de3e1402",
+      "source": "eut",
+      "relation": "requires",
+      "target": "interruptions_at_selected_phase_angles",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The interruptions is introduced at selected phase angles with specified duration",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--94537bd3",
+      "source": "eut",
+      "relation": "requires",
+      "target": "recording_of_degradation_of_performance",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Record any degradation of performance",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--5e0bcdd6",
+      "source": "eut",
+      "relation": "requires",
+      "target": "recording_of_operating_situation",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Recording the EUT operating situation during compliance testing and decide the EUT immunity criterion",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--fb30a170",
+      "source": "eut",
+      "relation": "requires",
+      "target": "decide_immunity_criterion",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Record the EUT operating situation during compliance test and decide the EUT immunity criterion for above each test",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--3601e79f",
+      "source": "eut",
+      "relation": "requires",
+      "target": "power_on_of_all_equipments",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Turn on the power of all equipments",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--f974eee5",
+      "source": "eut",
+      "relation": "requires",
+      "target": "setup_as_per_section_4.7.1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Setup the EUT as shown in Section 4.7.1",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--d752266f",
+      "source": "eut",
+      "relation": "requires",
+      "target": "setup_as_per_section_4.8.1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Setup the EUT as shown in Section 4.8.1",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--64653ad0",
+      "source": "eut",
+      "relation": "requires",
+      "target": "setup_as_per_section_4.9.1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Setup the EUT as shown in Section 4.9.1",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--c0ba788a",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_generator_setup",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Set up the EUT and test generator as shown on Section 4.7.1",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--6d1ae3e2",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_generator_setup_for_dips",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Set up the EUT and test generator as shown on Section 4.9.1",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--fe9c6d76",
+      "source": "eut",
+      "relation": "requires",
+      "target": "cdn_and_test_generators_setup",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Set up the EUT, CDN and test generators as shown on Section 4.8.1",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--5dfd34ea",
+      "source": "eut",
+      "relation": "requires",
+      "target": "line_to_line_coupling_mode",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "For line to line coupling mode, provide a 1.0 KV 1.2/50us voltage surge",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--54b1b445",
+      "source": "eut",
+      "relation": "requires",
+      "target": "1.0_kv_1.2/50us_voltage_surge",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "provide a 1.0 KV 1.2/50us voltage surge (at open-circuit condition)",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--6fef783a",
+      "source": "eut",
+      "relation": "requires",
+      "target": "8/20us_current_surge",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "and 8/20us current surge to EUT selected points",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--d533342c",
+      "source": "eut",
+      "relation": "requires",
+      "target": "3v_signal_level",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "using 3V signal level",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--0024538e",
+      "source": "eut",
+      "relation": "requires",
+      "target": "frequency_range_150khz_to_230mhz",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The frequency range is swept from 150kHz to 230MHz",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--53636120",
+      "source": "eut",
+      "relation": "requires",
+      "target": "disturbance_signal_injection",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The disturbance signal described below is injected to EUT through CDN",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--5df74fb7",
+      "source": "eut",
+      "relation": "requires",
+      "target": "specified_duration_for_interruptions",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The interruptions is introduced at selected phase angles with specified duration",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--01c1343e",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1_for_measurement",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--f58ad3a4",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_for_measurement",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test mode and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--a9d9ee1a",
+      "source": "eut",
+      "relation": "requires",
+      "target": "operational_mode_under_intended_climatic_conditions",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The EUT operates within its operational mode(s) under intended climatic conditions after power on",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--a545a0b0",
+      "source": "eut",
+      "relation": "requires",
+      "target": "recording_of_eut_operating_situation",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Recording the EUT operating situation during compliance testing",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--4faec2df",
+      "source": "eut",
+      "relation": "requires",
+      "target": "decide_eut_immunity_criterion",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "decide the EUT immunity criterion",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--89d62400",
+      "source": "eut",
+      "relation": "requires",
+      "target": "record_degradation_of_performance",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Record any degradation of performance",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it",
+      "category": "requirement"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 3775,
+    "output_tokens": 8192,
+    "total_tokens": 11967,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 31375,
+    "finish_reason": "length"
+  }
+}

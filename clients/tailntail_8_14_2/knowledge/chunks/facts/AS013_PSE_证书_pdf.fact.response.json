@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "DENANStatementofConf--34178255",
+      "source": "denanstatementofconformityassessment",
+      "relation": "certifies",
+      "target": "dc_power_supply_unit_compliance_with_japanese_electrical_appliance_safety_standards",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "This document is a DENAN Statement of Conformity Assessment (PSE certificate) issued by UL Japan for a DC Power Supply Unit manufactured by Shenzhen Andsmps Electronic Technology Co., Ltd., confirming compliance with Japanese electrical appliance safety standards.",
+      "category": "compliance"
+    },
+    {
+      "id": "ULJapan--9275afb5",
+      "source": "uljapan",
+      "relation": "certifies",
+      "target": "denanstatementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "This document is a DENAN Statement of Conformity Assessment (PSE certificate) issued by UL Japan for a DC Power Supply Unit manufactured by Shenzhen Andsmps Electronic Technology Co., Ltd., confirming compliance with Japanese electrical appliance safety standards.",
+      "category": "compliance"
+    },
+    {
+      "id": "DCPowerSupplyUnit--a8201004",
+      "source": "dcpowersupplyunit",
+      "relation": "complies_with",
+      "target": "japaneseelectricalappliancesafetystandards",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "This document is a DENAN Statement of Conformity Assessment (PSE certificate) issued by UL Japan for a DC Power Supply Unit manufactured by Shenzhen Andsmps Electronic Technology Co., Ltd., confirming compliance with Japanese electrical appliance safety standards.",
+      "category": "compliance"
+    },
+    {
+      "id": "DCPowerSupplyUnit--bdda4aa8",
+      "source": "dcpowersupplyunit",
+      "relation": "part_of",
+      "target": "pse",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "This document is a DENAN Statement of Conformity Assessment (PSE certificate) issued by UL Japan for a DC Power Supply Unit manufactured by Shenzhen Andsmps Electronic Technology Co., Ltd., confirming compliance with Japanese electrical appliance safety standards.",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1028,
+    "output_tokens": 436,
+    "total_tokens": 1464,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2921,
+    "finish_reason": "stop"
+  }
+}

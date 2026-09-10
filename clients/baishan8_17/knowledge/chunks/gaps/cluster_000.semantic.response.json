@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_000",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_000______________0",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "上海云盾信息技术有限公司提供的云安全服务具体包括哪些功能模块，例如DDoS防护、WAF、CDN加速等，以及这些服务的技术指标（如防护峰值、可用性SLA）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '上海云盾信息技术有限公司' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000__________1",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "智能边缘安全平台的技术架构是怎样的，包括边缘节点的分布、调度机制、以及与YUNDUN其他产品（如云安全服务平台）的集成方式？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能边缘安全平台' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_________2",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "云安全服务平台提供哪些具体的安全服务（如DDoS防护、WAF、Bot管理等），以及这些服务的部署模式和计费方式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云安全服务平台' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_yundunv6_0_3",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "YUNDUN V6.0相比V5.0新增了哪些核心功能或性能提升，例如在AI防护、自动化响应或边缘计算方面有哪些改进？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNV6.0' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_yundunv4_0_4",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "YUNDUN V4.0的主要功能特性是什么，以及它与其他版本（如V3.0和V5.0）在架构或服务能力上的主要区别？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNV4.0' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000____d_5",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "太极抗D产品提供哪些DDoS防护能力，例如防护类型（如SYN Flood、UDP Flood）、最大防护带宽、以及是否支持弹性防护和自定义防护策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '太极抗D' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_yundunv2_0_6",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "YUNDUN V2.0的核心功能是什么，以及它在当时解决了哪些安全痛点，为后续版本奠定了哪些基础？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNV2.0' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_yundunv5_0_7",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "YUNDUN V5.0引入了哪些新技术或服务模式，例如是否支持多云接入、零信任架构或API安全防护？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNV5.0' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_yundunv3_0_8",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "YUNDUN V3.0的主要功能特性是什么，以及它在版本演进中扮演了什么角色？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNV3.0' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000______9",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "红网卫士云WAF产品支持哪些防护功能（如SQL注入、XSS、CC攻击防护），以及它的部署方式（如云原生、混合部署）和性能指标（如QPS处理能力）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '红网卫士' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_________10",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "云盾防火墙软件适用于哪些场景（如中小企业、个人开发者），它的系统要求（如操作系统、硬件配置）和主要功能（如访问控制、日志审计）是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云盾防火墙软件' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_yundunv1_0_11",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "YUNDUN V1.0的初始功能定位是什么，以及它如何奠定了YUNDUN云平台的基础？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNV1.0' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000________12",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "全站动态加速服务具体加速哪些动态内容（如API请求、数据库查询），以及它的加速原理（如智能路由、缓存策略）和性能提升效果（如延迟降低百分比）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全站动态加速' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000____ddos___13",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "无计量DDoS防御服务的具体防护机制是什么，例如是否采用流量清洗、黑洞路由，以及如何实现不限制流量的承诺，是否有隐藏的带宽或时长限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无计量DDoS防御' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_tcp_____14",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "TCP安全加速服务提供哪些安全防护（如DDoS、CC攻击）和加速功能（如TCP优化、协议加速），以及它的适用场景（如游戏、金融）和性能指标（如连接数、吞吐量）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'tcp安全加速' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_tcp___15",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "TCP套餐包含哪些具体配置（如节点数量、转发规则、带宽限制），以及它的定价模式和适用场景（如高并发业务）是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'tcp套餐' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____sdk_16",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "安全加速SDK的集成流程是怎样的，包括支持哪些平台（iOS、Android）、所需权限、以及它如何实现流量接管和智能风控调度？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全加速SDK' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_sdk_jar__17",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "SDK的jar包包含哪些核心类或模块，以及它的版本兼容性（如Java版本、Android API级别）和依赖项是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SDK的jar包' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_iossdk_18",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "iOS SDK的集成要求是什么，包括最低iOS版本、支持的架构（如arm64）、以及它如何与Xcode项目集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IOSSDK' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_xcode_19",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "XCode的哪个版本与iOS SDK兼容，以及集成iOS SDK时是否需要特定的Xcode配置（如Bitcode、签名设置）？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'XCode' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_appvest_framework_20",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "appvest_framework与libappvest.a在功能和使用方式上有何区别，以及开发者应如何选择使用framework还是静态库？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'appvest_framework' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_libappvest_a_21",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "libappvest.a静态库的编译要求是什么（如支持的架构、链接选项），以及它是否包含所有必要的依赖？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'libappvest.a' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_libz_22",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "LIBZ（zlib压缩库）在iOS SDK中扮演什么角色，以及开发者是否需要手动链接或配置该库？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LIBZ' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_appvest_23",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "AppVest作为SDK的类名或产品名，它的主要功能是什么，以及它与其他SDK组件（如安全加速SDK）的关系？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AppVest' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_appvest_jar_24",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "appvest.jar的集成方式是什么，包括所需的Android权限、混淆规则、以及它如何与Android应用的其他模块协同工作？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'appvest.jar' in cluster 'cluster_000'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1184,
+    "output_tokens": 1529,
+    "total_tokens": 2713,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10969
+  }
+}

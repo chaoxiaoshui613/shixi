@@ -1,0 +1,362 @@
+{
+  "edges": [
+    {
+      "id": "vtn:is_a:可信接入",
+      "source": "vtn",
+      "relation": "is_a",
+      "target": "可信接入",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "产品/服务为VTN / 极速可信访问；定位为全球办公访问加速与可信接入方案",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:全球网络加速",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "全球网络加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "核心功能/能力为承接跨国企业全球办公加速、全球网络加速、安全接入等问题方向",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:安全接入",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "安全接入",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "核心功能/能力为承接跨国企业全球办公加速、全球网络加速、安全接入等问题方向",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:sase",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "选填项（如可以提供）为产品边界、节点覆盖、SLA、与SASE关系待填写",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:is_a:海外低延迟云主机",
+      "source": "海外云主机",
+      "relation": "is_a",
+      "target": "海外低延迟云主机",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "产品/服务为出海云主机(ECS)；定位为出海业务海外低延迟云主机资源",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:depends_on:海外低延迟服务器",
+      "source": "海外云主机",
+      "relation": "depends_on",
+      "target": "海外低延迟服务器",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "核心功能/能力为承接东南亚、中东、中亚等海外部署、海外低延迟服务器、出海云主机等问题方向",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速与抗d模块:depends_on:ddos攻击",
+      "source": "安全加速与抗d模块",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全加速与抗D模块 DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速与抗d模块:depends_on:cc",
+      "source": "安全加速与抗d模块",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全加速与抗D模块 DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速与抗d模块:depends_on:高防cdn",
+      "source": "安全加速与抗d模块",
+      "relation": "depends_on",
+      "target": "高防cdn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全加速与抗D模块 DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速与抗d模块:depends_on:高防ip",
+      "source": "安全加速与抗d模块",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全加速与抗D模块 DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速与抗d模块:depends_on:web/tcp/sdk多业务形态防护",
+      "source": "安全加速与抗d模块",
+      "relation": "depends_on",
+      "target": "web/tcp/sdk多业务形态防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全加速与抗D模块 DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:waf",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "Web应用安全模块 WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:api防护",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "api防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "Web应用安全模块 WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:网页防篡改",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "网页防篡改",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "Web应用安全模块 WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:bot",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "Web应用安全模块 WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:sql注入",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "承接Web应用层攻击、SQL注入/XSS、恶意爬虫、API滥用等问题",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:跨站脚本",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "跨站脚本",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "承接Web应用层攻击、SQL注入/XSS、恶意爬虫、API滥用等问题",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:爬虫程序",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "承接Web应用层攻击、SQL注入/XSS、恶意爬虫、API滥用等问题",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:渗透测试",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全专家服务模块 渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:漏洞扫描",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全专家服务模块 渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:暴露面检测",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "暴露面检测",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全专家服务模块 渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:等保合规",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "等保合规",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全专家服务模块 渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:攻防演练",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "攻防演练",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全专家服务模块 渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:重保",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "重保",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全专家服务模块 渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:应急响应",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "安全专家服务模块 渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:海外云主机",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "海外云主机",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "出海业务保障模块 海外云主机、边缘节点、海外访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:边缘节点",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "出海业务保障模块 海外云主机、边缘节点、海外访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:访问加速",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "出海业务保障模块 海外云主机、边缘节点、海外访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:sla",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "sla",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "节点/区域、SLA、价格、合规要求待填写",
+      "category": "relation"
+    },
+    {
+      "id": "安全远程办公方案:depends_on:vpn",
+      "source": "安全远程办公方案",
+      "relation": "depends_on",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "核心功能/能力为承接替代VPN、零信任、远程办公安全、安全接入等问题方向",
+      "category": "relation"
+    },
+    {
+      "id": "安全远程办公方案:depends_on:零信任安全",
+      "source": "安全远程办公方案",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "核心功能/能力为承接替代VPN、零信任、远程办公安全、安全接入等问题方向",
+      "category": "relation"
+    },
+    {
+      "id": "安全远程办公方案:depends_on:远程办公安全",
+      "source": "安全远程办公方案",
+      "relation": "depends_on",
+      "target": "远程办公安全",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "核心功能/能力为承接替代VPN、零信任、远程办公安全、安全接入等问题方向",
+      "category": "relation"
+    },
+    {
+      "id": "安全远程办公方案:depends_on:安全接入",
+      "source": "安全远程办公方案",
+      "relation": "depends_on",
+      "target": "安全接入",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "核心功能/能力为承接替代VPN、零信任、远程办公安全、安全接入等问题方向",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:is_a:cdn",
+      "source": "高防cdn",
+      "relation": "is_a",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "适合做“高防CDN/高防IP/游戏盾怎么选”内容",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:is_a:ip",
+      "source": "高防ip",
+      "relation": "is_a",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]",
+      "context": "传统高防服务中使用的IP资源，用于抵御DDoS攻击",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2498,
+    "output_tokens": 2388,
+    "total_tokens": 4886,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10327,
+    "finish_reason": "stop"
+  }
+}

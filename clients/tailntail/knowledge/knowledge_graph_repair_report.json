@@ -1,0 +1,226 @@
+{
+  "items": [
+    {
+      "edge_id": "emitestreceiver--18b4055e",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_6e0543b5828d8a7d",
+        "source": "espi",
+        "relation": "is_a",
+        "target": "emitestreceiver",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "ESPI是R&S公司生产的EMI测试接收机型号，与EMITestReceiver同属EMI测试接收机类别。",
+        "repair_of": "emitestreceiver--18b4055e",
+        "repair_reason": "ESPI is a specific model of EMI test receiver, so ESPI is_a EMITestReceiver.",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "emitestreceiver--6da47db8",
+      "action": "drop",
+      "reason": "Repair candidate failed endpoint, relation, or duplicate validation"
+    },
+    {
+      "edge_id": "artificialmains--cb847cae",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_928b68ee55fadf1f",
+        "source": "env216",
+        "relation": "is_a",
+        "target": "artificialmains",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "ENV216是R&S公司生产的人工电源网络型号，与ArtificialMains直接对应。",
+        "repair_of": "artificialmains--cb847cae",
+        "repair_reason": "ENV216 is a specific model of ArtificialMains, so the correct direction is ENV216 is_a ArtificialMains.",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "10dbattenuator--369da887",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_210b6d58caa5d0cc",
+        "source": "mts-imp-136",
+        "relation": "is_a",
+        "target": "10dbattenuator",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "MTS-IMP-136是SCHWARZBECK公司生产的10dB衰减器型号，与目标实体10dBAttenuator直接对应。",
+        "repair_of": "10dbattenuator--369da887",
+        "repair_reason": "Evidence shows MTS-IMP-136 is a specific model of 10dB attenuator, so the is_a relation should be from the model to the general category.",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "6dbattenuator--011eaa6c",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_421a52935b7f6639",
+        "source": "50fp-006-h3b",
+        "relation": "is_a",
+        "target": "6dbattenuator",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "50FP-006-H3B是6dB衰减器的具体型号",
+        "repair_of": "6dbattenuator--011eaa6c",
+        "repair_reason": "Evidence states 50FP-006-H3B is a specific model of 6dB attenuator, so the correct direction is 50FP-006-H3B is_a 6dBAttenuator.",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "6dbattenuator--8f02e1ba",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_cc88313301b16441",
+        "source": "dam25w",
+        "relation": "is_a",
+        "target": "6dbattenuator",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "DAM25W是FRANKONIA公司生产的6dB衰减器型号",
+        "repair_of": "6dbattenuator--8f02e1ba",
+        "repair_reason": "Evidence states DAM25W is a specific model of 6dB attenuator, so the correct direction is DAM25W is_a 6dBAttenuator.",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "poweranalyzertestsystem--538495fa",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_1ccf42087020c1db",
+        "source": "pm6000",
+        "relation": "is_a",
+        "target": "poweranalyzertestsystem",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "PM6000是Voltech公司生产的功率分析仪测试系统型号，属于PowerAnalyzerTestSystem的具体实现。",
+        "repair_of": "poweranalyzertestsystem--538495fa",
+        "repair_reason": "Target evidence identifies PM6000 as a specific model of PowerAnalyzerTestSystem, and audit reason states PM6000 is_a PowerAnalyzerTestSystem.",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "sesd230--c8348206",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_a4d26c1e62104d01",
+        "source": "sesd230",
+        "relation": "is_a",
+        "target": "esdsimulator",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "SESD230是静电放电模拟器的一种型号。",
+        "repair_of": "sesd230--c8348206",
+        "repair_reason": "Source evidence states SESD230 is a specific model of electrostatic discharge simulator, and target evidence confirms ESDSimulator is the general category, so the is_a direction is correct.",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "sesd230--683925e6",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_923be2f19ea9c3fe",
+        "source": "sesd230",
+        "relation": "provides",
+        "target": "schloder",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "SESD230由SCHLODER公司生产。",
+        "repair_of": "sesd230--683925e6",
+        "repair_reason": "Evidence states SESD230 is a product model produced by SCHLODER, but 'produced_by' is not allowed. The closest allowed relation indicating a product's origin from a manufacturer is 'provides' (manufacturer provides the product).",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "householdandsimilarappliances--f0254398",
+      "action": "drop",
+      "reason": "No safe repair candidate"
+    },
+    {
+      "edge_id": "householdandsimilarappliances--ee86d43f",
+      "action": "drop",
+      "reason": "Evidence shows householdandsimilarappliances is a device category whose EMC test results are recorded in the report, but this does not establish a part_of relation. The report is a document, not a component of the appliance category. No other allowed relation is directly supported by the evidence."
+    },
+    {
+      "edge_id": "emissionandimmunitytestresults--3ca01b53",
+      "action": "drop",
+      "reason": "Evidence shows emission is an aspect of the test results, not a component; no allowed relation directly fits the corrected direction."
+    },
+    {
+      "edge_id": "emissionandimmunitytestresults--3068dd6a",
+      "action": "drop",
+      "reason": "Evidence shows immunity is a part of the test results, but the original relation direction (test results part_of immunity) is incorrect. Reversing to immunity part_of test results is not supported by the evidence, as immunity is an aspect, not a component, and no allowed relation directly fits the evidence."
+    },
+    {
+      "edge_id": "result+--72097117",
+      "action": "drop",
+      "reason": "Evidence shows Result+ is a positive polarity test result, but TestResult is a general concept for test conclusions. No evidence directly supports a specific allowed relation between them; the original is_a claim is unsupported."
+    },
+    {
+      "edge_id": "fccpart15--7a2f0f35",
+      "action": "drop",
+      "reason": "目标实体'N'为'零线'概念，与FCC Part 15测试标准无直接逻辑关联，证据不支持任何修正关系。"
+    },
+    {
+      "edge_id": "3msemianechoicchamber--653acc8b",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_1c88e63ad07607f5",
+        "source": "3msemianechoicchamber",
+        "relation": "part_of",
+        "target": "sidtfrankonia",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "SIDTFRANKONIA是半电波暗室制造商，证据中显示Manufacturer为SIDTFRANKONIA。",
+        "repair_of": "3msemianechoicchamber--653acc8b",
+        "repair_reason": "Evidence shows SIDTFRANKONIA is the manufacturer of the 3m Semi Anechoic Chamber, indicating the chamber is part of SIDTFRANKONIA's product line.",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "rfcable-r03m--d68b34ad",
+      "action": "replace",
+      "candidate": {
+        "id": "repair_374bb9e72ed433d3",
+        "source": "rfcable-r03m",
+        "relation": "provides",
+        "target": "jyebao",
+        "confidence": "ai_repaired",
+        "source_file": "audit_repair",
+        "context": "RFCable-R03m由Jye Bao制造。",
+        "repair_of": "rfcable-r03m--d68b34ad",
+        "repair_reason": "Evidence states RFCable-R03m is manufactured by Jye Bao, but 'manufactured_by' is not allowed. The closest allowed relation indicating a product from a manufacturer is 'provides' (Jye Bao provides the cable).",
+        "repair_model": "deepseek-v4-flash",
+        "audit_verdict": "pending"
+      }
+    },
+    {
+      "edge_id": "iec62321-3-1:2013--6c5a36f5",
+      "action": "drop",
+      "reason": "Evidence only shows both standards belong to the same IEC 62321 series; no direct compositional relationship is supported."
+    },
+    {
+      "edge_id": "iec62321-3-1:2013--6c2125ea",
+      "action": "drop",
+      "reason": "证据仅表明两者同属IEC62321系列标准，未直接支持任何允许的关系，故删除。"
+    },
+    {
+      "edge_id": "iec62321-3-1:2013--5c1f6119",
+      "action": "drop",
+      "reason": "Evidence only shows both are IEC62321 series standards; no direct compositional relationship is supported."
+    }
+  ],
+  "created": 10,
+  "dropped": 10
+}

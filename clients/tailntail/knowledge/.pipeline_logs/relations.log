@@ -1,0 +1,402 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\tailntail --resume --execute --model deepseek-v4-flash
+
+============================================================
+Relation Extraction — tailntail
+============================================================
+
+[0] Loaded graph: 759 entities, 1479 edges
+
+[1/4] Building prompts...
+  182 prompt(s)
+       441 chars |  37 entities | AS013 PSE 证书.pdf [part 1]
+       782 chars |  35 entities | AS013 PSE 证书.pdf [part 2]
+       492 chars |  37 entities | AS013 PSE 证书.pdf [part 3]
+       779 chars |  25 entities | AS013 PSE 证书.pdf [part 4]
+     1,024 chars |  23 entities | AS013 PSE 证书.pdf [part 5]
+       655 chars |  39 entities | AS013 PSE 证书.pdf [part 6]
+       675 chars |  46 entities | AS013 PSE 证书.pdf [part 7]
+       677 chars |  19 entities | AS013 PSE 证书.pdf [part 8]
+     1,076 chars |  38 entities | AS013 PSE 证书.pdf [part 9]
+       745 chars |  15 entities | AS013 PSE 证书.pdf [part 10]
+       550 chars |  40 entities | C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx [part 1]
+       822 chars |  40 entities | C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx [part 2]
+       965 chars |  46 entities | CE 证书.pdf [part 1]
+       748 chars |  40 entities | CE 证书.pdf [part 2]
+       704 chars |  41 entities | CE报告.pdf [part 1]
+     1,075 chars |  53 entities | CE报告.pdf [part 2]
+       534 chars |  45 entities | CE报告.pdf [part 3]
+     1,070 chars |  46 entities | CE报告.pdf [part 4]
+     1,041 chars |  39 entities | CE报告.pdf [part 5]
+       834 chars |  29 entities | CE报告.pdf [part 6]
+     1,019 chars |  34 entities | CE报告.pdf [part 7]
+       962 chars |  37 entities | CE报告.pdf [part 8]
+       954 chars |  41 entities | CE报告.pdf [part 9]
+       947 chars |  28 entities | CE报告.pdf [part 10]
+     1,071 chars |  43 entities | CE报告.pdf [part 11]
+       403 chars |  23 entities | CE报告.pdf [part 12]
+       815 chars |  40 entities | CE报告.pdf [part 13]
+       704 chars |  43 entities | CE报告.pdf [part 14]
+       640 chars |  38 entities | CE报告.pdf [part 15]
+       932 chars |  35 entities | CE报告.pdf [part 16]
+       982 chars |  42 entities | CE报告.pdf [part 17]
+       599 chars |  24 entities | CE报告.pdf [part 18]
+       621 chars |  12 entities | CE报告.pdf [part 19]
+       836 chars |  15 entities | CE报告.pdf [part 20]
+       552 chars |  32 entities | CE报告.pdf [part 21]
+       744 chars |  28 entities | CE报告.pdf [part 22]
+       646 chars |  34 entities | CE报告.pdf [part 23]
+     1,017 chars |  64 entities | CE报告.pdf [part 24]
+       912 chars |  38 entities | CE报告.pdf [part 25]
+       669 chars |  51 entities | CE报告.pdf [part 26]
+       945 chars |  45 entities | CE报告.pdf [part 27]
+       482 chars |  30 entities | CE报告.pdf [part 28]
+     1,015 chars |  59 entities | CE报告.pdf [part 29]
+     1,016 chars |  42 entities | CE报告.pdf [part 30]
+     1,014 chars |  37 entities | CE报告.pdf [part 31]
+     1,062 chars |  54 entities | CE报告.pdf [part 32]
+       947 chars |  48 entities | CE报告.pdf [part 33]
+       439 chars |  20 entities | CE报告.pdf [part 34]
+       771 chars |  35 entities | CE报告.pdf [part 35]
+       984 chars |  41 entities | CE报告.pdf [part 36]
+       338 chars |  25 entities | CE报告.pdf [part 37]
+     1,046 chars |  38 entities | CE报告.pdf [part 38]
+       924 chars |  31 entities | CE报告.pdf [part 39]
+       809 chars |  33 entities | CE报告.pdf [part 40]
+       908 chars |  23 entities | CE报告.pdf [part 41]
+       637 chars |  20 entities | CE报告.pdf [part 42]
+       939 chars |  33 entities | CE报告.pdf [part 43]
+       946 chars |  35 entities | CE报告.pdf [part 44]
+       279 chars |  18 entities | CE报告.pdf [part 45]
+       988 chars |  35 entities | CE报告.pdf [part 46]
+       710 chars |  21 entities | CE报告.pdf [part 47]
+       807 chars |  43 entities | CE报告.pdf [part 48]
+       542 chars |  24 entities | CE报告.pdf [part 49]
+       838 chars |  30 entities | CE报告.pdf [part 50]
+       633 chars |  39 entities | CE报告.pdf [part 51]
+       787 chars |  33 entities | CE报告.pdf [part 52]
+       337 chars |  29 entities | CE报告.pdf [part 53]
+       898 chars |  57 entities | CE报告.pdf [part 54]
+       981 chars |  61 entities | CE报告.pdf [part 55]
+     1,013 chars |  64 entities | CE报告.pdf [part 56]
+     1,001 chars |  52 entities | CE报告.pdf [part 57]
+     1,038 chars |  42 entities | CE报告.pdf [part 58]
+     1,006 chars |  60 entities | CE报告.pdf [part 59]
+     1,027 chars |  42 entities | CE报告.pdf [part 60]
+     1,068 chars |  62 entities | CE报告.pdf [part 61]
+       942 chars |  42 entities | CE报告.pdf [part 62]
+       785 chars |  48 entities | CE报告.pdf [part 63]
+       967 chars |  44 entities | CE报告.pdf [part 64]
+     1,065 chars |  56 entities | CE报告.pdf [part 65]
+       879 chars |  57 entities | CE报告.pdf [part 66]
+       820 chars |  55 entities | CE报告.pdf [part 67]
+       559 chars |  36 entities | CE报告.pdf [part 68]
+     1,076 chars |  52 entities | CE报告.pdf [part 69]
+     1,044 chars |  41 entities | CE报告.pdf [part 70]
+     1,009 chars |  48 entities | CE报告.pdf [part 71]
+       516 chars |  32 entities | CE报告.pdf [part 72]
+     1,047 chars |  38 entities | CE报告.pdf [part 73]
+       603 chars |  25 entities | CE报告.pdf [part 74]
+     1,073 chars |  48 entities | CE报告.pdf [part 75]
+       190 chars |  21 entities | CE报告.pdf [part 76]
+       968 chars |  46 entities | CE报告.pdf [part 77]
+       585 chars |  36 entities | CE报告.pdf [part 78]
+     1,033 chars |  53 entities | CE报告.pdf [part 79]
+       651 chars |  34 entities | CE报告.pdf [part 80]
+       976 chars |  53 entities | FCC报告.pdf [part 1]
+       305 chars |  38 entities | FCC报告.pdf [part 2]
+     1,032 chars |  44 entities | FCC报告.pdf [part 3]
+       663 chars |  38 entities | FCC报告.pdf [part 4]
+       979 chars |  53 entities | FCC报告.pdf [part 5]
+       305 chars |  38 entities | FCC报告.pdf [part 6]
+     1,018 chars |  44 entities | FCC报告.pdf [part 7]
+     1,076 chars |  43 entities | FCC报告.pdf [part 8]
+     1,021 chars |  52 entities | FCC报告.pdf [part 9]
+       987 chars |  45 entities | FCC报告.pdf [part 10]
+       672 chars |  35 entities | FCC报告.pdf [part 11]
+       958 chars |  34 entities | FCC报告.pdf [part 12]
+       748 chars |  28 entities | FCC报告.pdf [part 13]
+       664 chars |  37 entities | FCC报告.pdf [part 14]
+     1,079 chars |  37 entities | FCC报告.pdf [part 15]
+       419 chars |  28 entities | FCC报告.pdf [part 16]
+       915 chars |  44 entities | FCC报告.pdf [part 17]
+       835 chars |  30 entities | FCC报告.pdf [part 18]
+       461 chars |  21 entities | FCC报告.pdf [part 19]
+       695 chars |  35 entities | FCC报告.pdf [part 20]
+       981 chars |  60 entities | FCC报告.pdf [part 21]
+       310 chars |  44 entities | FCC报告.pdf [part 22]
+     1,001 chars |  59 entities | FCC报告.pdf [part 23]
+       795 chars |  54 entities | FCC报告.pdf [part 24]
+       728 chars |  62 entities | FCC报告.pdf [part 25]
+       970 chars |  52 entities | FCC报告.pdf [part 26]
+       696 chars |  48 entities | FCC报告.pdf [part 27]
+       672 chars |  41 entities | FCC报告.pdf [part 28]
+     1,069 chars |  41 entities | FCC报告.pdf [part 29]
+       683 chars |  35 entities | FCC报告.pdf [part 30]
+       838 chars |  42 entities | FCC报告.pdf [part 31]
+       701 chars |  63 entities | FCC报告.pdf [part 32]
+       721 chars |  66 entities | FCC报告.pdf [part 33]
+       953 chars |  57 entities | FCC报告.pdf [part 34]
+       350 chars |  37 entities | FCC报告.pdf [part 35]
+       957 chars |  59 entities | FCC报告.pdf [part 36]
+        68 chars |   7 entities | FCC报告.pdf [part 37]
+       491 chars |  33 entities | ROHS 证书.pdf [part 1]
+       966 chars |  45 entities | ROHS 证书.pdf [part 2]
+       184 chars |  16 entities | ROHS报告.pdf [part 1]
+       885 chars |  55 entities | ROHS报告.pdf [part 2]
+       547 chars |  26 entities | ROHS报告.pdf [part 3]
+       912 chars |  41 entities | ROHS报告.pdf [part 4]
+       992 chars |  46 entities | ROHS报告.pdf [part 5]
+       476 chars |  10 entities | ROHS报告.pdf [part 6]
+       957 chars |  29 entities | ROHS报告.pdf [part 7]
+       902 chars |  29 entities | ROHS报告.pdf [part 8]
+       503 chars |  69 entities | 一种可伸缩调节的夹取器.pdf
+       502 chars |  70 entities | 一种可旋转排污的宠物饮水器.pdf
+       537 chars |  63 entities | 一种宠物投食器用倾倒警报装置专利.pdf
+       529 chars |  70 entities | 一种宠物烘干箱专利.pdf
+       516 chars |  60 entities | 一种宠物脚踏智能饮水机专利.pdf
+       514 chars |  70 entities | 一种感应式宠物饮水机.pdf
+       535 chars |  59 entities | 一种打翻后不溢水的宠物喂水装置.pdf
+       479 chars |  65 entities | 一种拾取器的夹头装置新型专利.pdf
+       509 chars |  67 entities | 一种新型宠物喂食器专利.pdf
+       528 chars |  59 entities | 一种逗猫棒专利.pdf
+       495 chars |  28 entities | 公司简介.docx
+       598 chars |  35 entities | 典型合作客户画像&地域分布.xlsx [part 1]
+       864 chars |  30 entities | 典型合作客户画像&地域分布.xlsx [part 2]
+       455 chars |  23 entities | 典型合作客户画像&地域分布.xlsx [part 3]
+        86 chars |   4 entities | 品牌愿景.docx
+       229 chars |  17 entities | 实验室测试数据摘要.xlsx
+       514 chars |  62 entities | 宠物喂养用水粮碗专利.pdf
+       529 chars |  64 entities | 宠物喂水器专利.pdf
+       501 chars |  63 entities | 宠物喂食器专利.pdf
+       533 chars |  65 entities | 宠物喂食器（B）专利.pdf
+       485 chars |  61 entities | 宠物饮水机专利.pdf
+       483 chars |  65 entities | 宠物饮水机新型专利.pdf
+       870 chars |  25 entities | 客户成功故事素材.xlsx
+       328 chars |  43 entities | 智造实力.docx
+       644 chars |  60 entities | 核心优势.docx
+       255 chars |  16 entities | 海外仓布局&交货周期&售后框架.xlsx
+       481 chars |  59 entities | 滤盒专利.pdf
+       251 chars |  10 entities | 现有国际认证清单.xlsx
+       464 chars |  60 entities | 用于拾取器的伸缩管专利.pdf
+       494 chars |  65 entities | 电源盒专利.pdf
+       637 chars |  37 entities | 简述&里程碑&故事.xlsx [part 1]
+       924 chars |  35 entities | 简述&里程碑&故事.xlsx [part 2]
+       483 chars |  17 entities | 简述&里程碑&故事.xlsx [part 3]
+       172 chars |  37 entities | 联系方式.docx
+       997 chars |  84 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 1]
+       510 chars |  51 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 2]
+     1,044 chars |  71 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 3]
+     1,048 chars |  61 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 4]
+       346 chars |  38 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 5]
+       527 chars |  60 entities | 除臭盒可充电专利.pdf
+       512 chars |  60 entities | 饮水机（旋涡式）专利.pdf
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/182] AS013 PSE 证书.pdf [part 1] ... 11 relations (2123 tok, 3842ms)
+  [2/182] AS013 PSE 证书.pdf [part 2] ... 3 relations (1686 tok, 1391ms)
+  [3/182] AS013 PSE 证书.pdf [part 3] ... 9 relations (2070 tok, 4328ms)
+  [4/182] AS013 PSE 证书.pdf [part 4] ... 8 relations (1703 tok, 3578ms)
+  [5/182] AS013 PSE 证书.pdf [part 5] ... 5 relations (1614 tok, 2983ms)
+  [6/182] AS013 PSE 证书.pdf [part 6] ... 9 relations (2181 tok, 4172ms)
+  [7/182] AS013 PSE 证书.pdf [part 7] ... 14 relations (2873 tok, 6328ms)
+  [8/182] AS013 PSE 证书.pdf [part 8] ... 9 relations (1677 tok, 3578ms)
+  [9/182] AS013 PSE 证书.pdf [part 9] ... 15 relations (2832 tok, 6452ms)
+  [10/182] AS013 PSE 证书.pdf [part 10] ... 8 relations (1519 tok, 3875ms)
+  [11/182] C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx [part 1] ... 78 relations (6082 tok, 21593ms)
+  [12/182] C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx [part 2] ... 36 relations (4205 tok, 11468ms)
+  [13/182] CE 证书.pdf [part 1] ... 17 relations (3250 tok, 7531ms)
+  [14/182] CE 证书.pdf [part 2] ... 4 relations (2029 tok, 2250ms)
+  [15/182] CE报告.pdf [part 1] ... 11 relations (2492 tok, 5578ms)
+  [16/182] CE报告.pdf [part 2] ... 10 relations (2458 tok, 3391ms)
+  [17/182] CE报告.pdf [part 3] ... 72 relations (9823 tok, 35531ms)
+  [18/182] CE报告.pdf [part 4] ... 11 relations (2395 tok, 3500ms)
+  [19/182] CE报告.pdf [part 5] ... 6 relations (2032 tok, 3342ms)
+  [20/182] CE报告.pdf [part 6] ... 5 relations (1510 tok, 2702ms)
+  [21/182] CE报告.pdf [part 7] ... 4 relations (1729 tok, 2516ms)
+  [22/182] CE报告.pdf [part 8] ... 4 relations (1722 tok, 2452ms)
+  [23/182] CE报告.pdf [part 9] ... 15 relations (2961 tok, 6719ms)
+  [24/182] CE报告.pdf [part 10] ... 7 relations (1726 tok, 2906ms)
+  [25/182] CE报告.pdf [part 11] ... 17 relations (3009 tok, 6108ms)
+  [26/182] CE报告.pdf [part 12] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+0 relations (1076 tok, 922ms)
+  [27/182] CE报告.pdf [part 13] ... 7 relations (2017 tok, 3655ms)
+  [28/182] CE报告.pdf [part 14] ... 20 relations (2782 tok, 5687ms)
+  [29/182] CE报告.pdf [part 15] ... 6 relations (1881 tok, 1952ms)
+  [30/182] CE报告.pdf [part 16] ... 9 relations (2091 tok, 3532ms)
+  [31/182] CE报告.pdf [part 17] ... 9 relations (2517 tok, 3639ms)
+  [32/182] CE报告.pdf [part 18] ... 5 relations (1309 tok, 2297ms)
+  [33/182] CE报告.pdf [part 19] ... 1 relations (778 tok, 1546ms)
+  [34/182] CE报告.pdf [part 20] ... 1 relations (890 tok, 1875ms)
+  [35/182] CE报告.pdf [part 21] ... 11 relations (1842 tok, 4078ms)
+  [36/182] CE报告.pdf [part 22] ... 3 relations (1308 tok, 1781ms)
+  [37/182] CE报告.pdf [part 23] ... 7 relations (1843 tok, 3656ms)
+  [38/182] CE报告.pdf [part 24] ... 9 relations (3100 tok, 4141ms)
+  [39/182] CE报告.pdf [part 25] ... 3 relations (1802 tok, 2156ms)
+  [40/182] CE报告.pdf [part 26] ... 8 relations (2402 tok, 2983ms)
+  [41/182] CE报告.pdf [part 27] ... 8 relations (2564 tok, 3921ms)
+  [42/182] CE报告.pdf [part 28] ... 7 relations (1824 tok, 3530ms)
+  [43/182] CE报告.pdf [part 29] ... 11 relations (3006 tok, 4578ms)
+  [44/182] CE报告.pdf [part 30] ... 6 relations (2633 tok, 4608ms)
+  [45/182] CE报告.pdf [part 31] ... 3 relations (1898 tok, 2406ms)
+  [46/182] CE报告.pdf [part 32] ... 10 relations (3030 tok, 4687ms)
+  [47/182] CE报告.pdf [part 33] ... 15 relations (3034 tok, 5343ms)
+  [48/182] CE报告.pdf [part 34] ... 3 relations (1068 tok, 1562ms)
+  [49/182] CE报告.pdf [part 35] ... 7 relations (1832 tok, 3375ms)
+  [50/182] CE报告.pdf [part 36] ... 7 relations (2210 tok, 3797ms)
+  [51/182] CE报告.pdf [part 37] ... 4 relations (1268 tok, 2437ms)
+  [52/182] CE报告.pdf [part 38] ... 8 relations (2064 tok, 3672ms)
+  [53/182] CE报告.pdf [part 39] ... 7 relations (1754 tok, 3187ms)
+  [54/182] CE报告.pdf [part 40] ... 10 relations (2092 tok, 4202ms)
+  [55/182] CE报告.pdf [part 41] ... 2 relations (1346 tok, 1907ms)
+  [56/182] CE报告.pdf [part 42] ... 2 relations (1108 tok, 2047ms)
+  [57/182] CE报告.pdf [part 43] ... 6 relations (1731 tok, 2968ms)
+  [58/182] CE报告.pdf [part 44] ... 5 relations (1835 tok, 2406ms)
+  [59/182] CE报告.pdf [part 45] ... 0 relations (888 tok, 1342ms)
+  [60/182] CE报告.pdf [part 46] ... 8 relations (1926 tok, 3735ms)
+  [61/182] CE报告.pdf [part 47] ... 2 relations (1248 tok, 1936ms)
+  [62/182] CE报告.pdf [part 48] ... 12 relations (2235 tok, 4203ms)
+  [63/182] CE报告.pdf [part 49] ... 3 relations (1351 tok, 1781ms)
+  [64/182] CE报告.pdf [part 50] ... 6 relations (1616 tok, 2718ms)
+  [65/182] CE报告.pdf [part 51] ... 5 relations (1783 tok, 2516ms)
+  [66/182] CE报告.pdf [part 52] ... 3 relations (1720 tok, 2266ms)
+  [67/182] CE报告.pdf [part 53] ... 6 relations (1376 tok, 2562ms)
+  [68/182] CE报告.pdf [part 54] ... 23 relations (3474 tok, 6343ms)
+  [69/182] CE报告.pdf [part 55] ... 14 relations (3222 tok, 4546ms)
+  [70/182] CE报告.pdf [part 56] ... 26 relations (3963 tok, 7827ms)
+  [71/182] CE报告.pdf [part 57] ... 11 relations (2751 tok, 3562ms)
+  [72/182] CE报告.pdf [part 58] ... 6 relations (2886 tok, 3750ms)
+  [73/182] CE报告.pdf [part 59] ... 19 relations (3535 tok, 6967ms)
+  [74/182] CE报告.pdf [part 60] ... 7 relations (2613 tok, 3516ms)
+  [75/182] CE报告.pdf [part 61] ... 21 relations (3869 tok, 7093ms)
+  [76/182] CE报告.pdf [part 62] ... 0 relations (2173 tok, 843ms)
+  [77/182] CE报告.pdf [part 63] ... 16 relations (2694 tok, 5796ms)
+  [78/182] CE报告.pdf [part 64] ... 13 relations (2446 tok, 4469ms)
+  [79/182] CE报告.pdf [part 65] ... 55 relations (4904 tok, 13516ms)
+  [80/182] CE报告.pdf [part 66] ... 29 relations (3375 tok, 7016ms)
+  [81/182] CE报告.pdf [part 67] ... 14 relations (2654 tok, 3327ms)
+  [82/182] CE报告.pdf [part 68] ... 12 relations (2057 tok, 4203ms)
+  [83/182] CE报告.pdf [part 69] ... 13 relations (2911 tok, 4750ms)
+  [84/182] CE报告.pdf [part 70] ... 5 relations (2168 tok, 2625ms)
+  [85/182] CE报告.pdf [part 71] ... 0 relations (1949 tok, 1437ms)
+  [86/182] CE报告.pdf [part 72] ... 6 relations (1693 tok, 3187ms)
+  [87/182] CE报告.pdf [part 73] ... 9 relations (2330 tok, 3828ms)
+  [88/182] CE报告.pdf [part 74] ... 16 relations (2049 tok, 4875ms)
+  [89/182] CE报告.pdf [part 75] ... 13 relations (2819 tok, 5235ms)
+  [90/182] CE报告.pdf [part 76] ... 0 relations (865 tok, 733ms)
+  [91/182] CE报告.pdf [part 77] ... 15 relations (2970 tok, 6406ms)
+  [92/182] CE报告.pdf [part 78] ... 7 relations (1775 tok, 2062ms)
+  [93/182] CE报告.pdf [part 79] ... 16 relations (2973 tok, 5796ms)
+  [94/182] CE报告.pdf [part 80] ... 0 relations (1512 tok, 702ms)
+  [95/182] FCC报告.pdf [part 1] ... 143 relations (10117 tok, 34359ms)
+  [96/182] FCC报告.pdf [part 2] ... 14 relations (2314 tok, 4389ms)
+  [97/182] FCC报告.pdf [part 3] ... 10 relations (2201 tok, 3078ms)
+  [98/182] FCC报告.pdf [part 4] ... 12 relations (2414 tok, 4483ms)
+  [99/182] FCC报告.pdf [part 5] ... 28 relations (3666 tok, 7985ms)
+  [100/182] FCC报告.pdf [part 6] ... 17 relations (2641 tok, 5625ms)
+  [101/182] FCC报告.pdf [part 7] ... 10 relations (2305 tok, 3171ms)
+  [102/182] FCC报告.pdf [part 8] ... 42 relations (4420 tok, 11468ms)
+  [103/182] FCC报告.pdf [part 9] ... 21 relations (4032 tok, 8797ms)
+  [104/182] FCC报告.pdf [part 10] ... 8 relations (2308 tok, 2843ms)
+  [105/182] FCC报告.pdf [part 11] ... 8 relations (1791 tok, 3360ms)
+  [106/182] FCC报告.pdf [part 12] ... 20 relations (2329 tok, 5093ms)
+  [107/182] FCC报告.pdf [part 13] ... 3 relations (1267 tok, 1343ms)
+  [108/182] FCC报告.pdf [part 14] ... 7 relations (1908 tok, 3156ms)
+  [109/182] FCC报告.pdf [part 15] ... 6 relations (2073 tok, 4342ms)
+  [110/182] FCC报告.pdf [part 16] ... 0 relations (1192 tok, 1328ms)
+  [111/182] FCC报告.pdf [part 17] ... 4 relations (2128 tok, 3062ms)
+  [112/182] FCC报告.pdf [part 18] ... 16 relations (2516 tok, 8140ms)
+  [113/182] FCC报告.pdf [part 19] ... 4 relations (1154 tok, 4046ms)
+  [114/182] FCC报告.pdf [part 20] ... 10 relations (1865 tok, 3625ms)
+  [115/182] FCC报告.pdf [part 21] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+25 relations (3514 tok, 7186ms)
+  [116/182] FCC报告.pdf [part 22] ... 17 relations (2629 tok, 5046ms)
+  [117/182] FCC报告.pdf [part 23] ... 21 relations (3550 tok, 6641ms)
+  [118/182] FCC报告.pdf [part 24] ... 0 relations (2152 tok, 797ms)
+  [119/182] FCC报告.pdf [part 25] ... 9 relations (2843 tok, 5750ms)
+  [120/182] FCC报告.pdf [part 26] ... 5 relations (2358 tok, 2453ms)
+  [121/182] FCC报告.pdf [part 27] ... 4 relations (2106 tok, 3311ms)
+  [122/182] FCC报告.pdf [part 28] ... 10 relations (2047 tok, 5391ms)
+  [123/182] FCC报告.pdf [part 29] ... 10 relations (2275 tok, 4264ms)
+  [124/182] FCC报告.pdf [part 30] ... 6 relations (1829 tok, 3250ms)
+  [125/182] FCC报告.pdf [part 31] ... 17 relations (2332 tok, 4656ms)
+  [126/182] FCC报告.pdf [part 32] ... 18 relations (3056 tok, 4108ms)
+  [127/182] FCC报告.pdf [part 33] ... 8 relations (2766 tok, 3110ms)
+  [128/182] FCC报告.pdf [part 34] ... 10 relations (2853 tok, 3672ms)
+  [129/182] FCC报告.pdf [part 35] ... 5 relations (1666 tok, 2781ms)
+  [130/182] FCC报告.pdf [part 36] ... 14 relations (3197 tok, 4969ms)
+  [131/182] FCC报告.pdf [part 37] ... 0 relations (483 tok, 719ms)
+  [132/182] ROHS 证书.pdf [part 1] ... 2 relations (1426 tok, 2000ms)
+  [133/182] ROHS 证书.pdf [part 2] ... 4 relations (2093 tok, 2593ms)
+  [134/182] ROHS报告.pdf [part 1] ... 0 relations (749 tok, 937ms)
+  [135/182] ROHS报告.pdf [part 2] ... 32 relations (5498 tok, 15625ms)
+  [136/182] ROHS报告.pdf [part 3] ... 0 relations (1081 tok, 812ms)
+  [137/182] ROHS报告.pdf [part 4] ... 3 relations (2025 tok, 2250ms)
+  [138/182] ROHS报告.pdf [part 5] ... 16 relations (3136 tok, 5500ms)
+  [139/182] ROHS报告.pdf [part 6] ... 2 relations (707 tok, 1032ms)
+  [140/182] ROHS报告.pdf [part 7] ... 31 relations (3531 tok, 8781ms)
+  [141/182] ROHS报告.pdf [part 8] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+10 relations (3219 tok, 6921ms)
+  [142/182] 一种可伸缩调节的夹取器.pdf ... 162 relations (10552 tok, 34593ms)
+  [143/182] 一种可旋转排污的宠物饮水器.pdf ... 157 relations (10585 tok, 34031ms)
+  [144/182] 一种宠物投食器用倾倒警报装置专利.pdf ... 164 relations (10411 tok, 34983ms)
+  [145/182] 一种宠物烘干箱专利.pdf ... 183 relations (10587 tok, 33639ms)
+  [146/182] 一种宠物脚踏智能饮水机专利.pdf ... 154 relations (10299 tok, 34203ms)
+  [147/182] 一种感应式宠物饮水机.pdf ... 52 relations (5088 tok, 12264ms)
+  [148/182] 一种打翻后不溢水的宠物喂水装置.pdf ... 152 relations (10305 tok, 34483ms)
+  [149/182] 一种拾取器的夹头装置新型专利.pdf ... 163 relations (10423 tok, 34235ms)
+  [150/182] 一种新型宠物喂食器专利.pdf ... 42 relations (4757 tok, 10967ms)
+  [151/182] 一种逗猫棒专利.pdf ... 151 relations (10260 tok, 32953ms)
+  [152/182] 公司简介.docx ... 14 relations (2027 tok, 3452ms)
+  [153/182] 典型合作客户画像&地域分布.xlsx [part 1] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+9 relations (2215 tok, 3453ms)
+  [154/182] 典型合作客户画像&地域分布.xlsx [part 2] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+6 relations (2155 tok, 2625ms)
+  [155/182] 典型合作客户画像&地域分布.xlsx [part 3] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+6 relations (1714 tok, 2766ms)
+  [156/182] 品牌愿景.docx ... 0 relations (440 tok, 843ms)
+  [157/182] 实验室测试数据摘要.xlsx ... 3 relations (1067 tok, 1843ms)
+  [158/182] 宠物喂养用水粮碗专利.pdf ... 154 relations (10363 tok, 31421ms)
+  [159/182] 宠物喂水器专利.pdf ... 53 relations (5346 tok, 12922ms)
+  [160/182] 宠物喂食器专利.pdf ... 139 relations (10380 tok, 31218ms)
+  [161/182] 宠物喂食器（B）专利.pdf ... 158 relations (10433 tok, 37343ms)
+  [162/182] 宠物饮水机专利.pdf ... 34 relations (3837 tok, 10468ms)
+  [163/182] 宠物饮水机新型专利.pdf ... 158 relations (10434 tok, 35938ms)
+  [164/182] 客户成功故事素材.xlsx ... 8 relations (1934 tok, 2514ms)
+  [165/182] 智造实力.docx ... 21 relations (2755 tok, 6188ms)
+  [166/182] 核心优势.docx ... 31 relations (3865 tok, 8360ms)
+  [167/182] 海外仓布局&交货周期&售后框架.xlsx ... 5 relations (1125 tok, 1718ms)
+  [168/182] 滤盒专利.pdf ... 39 relations (4050 tok, 11312ms)
+  [169/182] 现有国际认证清单.xlsx ... 0 relations (750 tok, 765ms)
+  [170/182] 用于拾取器的伸缩管专利.pdf ... 159 relations (10286 tok, 35859ms)
+  [171/182] 电源盒专利.pdf ... 167 relations (10429 tok, 36406ms)
+  [172/182] 简述&里程碑&故事.xlsx [part 1] ... 8 relations (2146 tok, 2656ms)
+  [173/182] 简述&里程碑&故事.xlsx [part 2] ... 5 relations (2183 tok, 2296ms)
+  [174/182] 简述&里程碑&故事.xlsx [part 3] ... 2 relations (1216 tok, 1703ms)
+  [175/182] 联系方式.docx ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+4 relations (1669 tok, 2593ms)
+  [176/182] 部分专利与产品对应表（可对外展示）.xlsx [part 1] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+52 relations (5951 tok, 14327ms)
+  [177/182] 部分专利与产品对应表（可对外展示）.xlsx [part 2] ... 12 relations (2813 tok, 4593ms)
+  [178/182] 部分专利与产品对应表（可对外展示）.xlsx [part 3] ... 52 relations (6414 tok, 17203ms)
+  [179/182] 部分专利与产品对应表（可对外展示）.xlsx [part 4] ... 32 relations (4472 tok, 9610ms)
+  [180/182] 部分专利与产品对应表（可对外展示）.xlsx [part 5] ...   [WARN] 3 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+3 relations (1951 tok, 2171ms)
+  [181/182] 除臭盒可充电专利.pdf ... 136 relations (10289 tok, 36702ms)
+  [182/182] 饮水机（旋涡式）专利.pdf ... 72 relations (6655 tok, 20515ms)
+
+  Raw relations: 4603
+
+[3/4] Deduplicating...
+  4603 -> 1431
+
+[4/4] Merging into graph...
+
+  Graph: 759 entities, 2910 edges (+1431 new)
+
+--- Token / Cost ---
+  Input:   307,579
+  Output:  265,223
+  Total:   572,802
+  Cost:   1.37 (DeepSeek Flash 1/4 per M)
+  Time:   1542s
+Done. -> knowledge_graph.json

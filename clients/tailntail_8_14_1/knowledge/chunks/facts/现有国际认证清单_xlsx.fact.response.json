@@ -1,0 +1,89 @@
+{
+  "edges": [
+    {
+      "id": "66ec9506",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "fcc",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为FCC；是否支持为已支持。",
+      "category": "capability",
+      "raw_target": "FCC"
+    },
+    {
+      "id": "3f0fa03b",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "ce",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为CE；是否支持为已支持。",
+      "category": "capability",
+      "raw_target": "CE"
+    },
+    {
+      "id": "2f6755ec",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "ukca",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为UKCA；是否支持为已支持。",
+      "category": "capability",
+      "raw_target": "UKCA"
+    },
+    {
+      "id": "27bd970f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为RoHS；是否支持为已支持。",
+      "category": "capability",
+      "raw_target": "RoHS"
+    },
+    {
+      "id": "8ddb2005",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "pse",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为PSE；是否支持为已支持。",
+      "category": "capability",
+      "raw_target": "PSE"
+    },
+    {
+      "id": "ac9fb640",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "reach",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为Reach；是否支持为可支持。",
+      "category": "capability",
+      "raw_target": "Reach"
+    },
+    {
+      "id": "f166bc65",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "weee",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为WEEE；是否支持为可支持。",
+      "category": "capability",
+      "raw_target": "WEEE"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1402,
+    "output_tokens": 396,
+    "total_tokens": 1798,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2782,
+    "finish_reason": "stop"
+  }
+}

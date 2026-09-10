@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "杨友明:depends_on:素洁饮水机",
+      "source": "杨友明",
+      "relation": "depends_on",
+      "target": "素洁饮水机",
+      "confidence": "medium",
+      "source_file": "简述&里程碑&故事.xlsx [part 3]",
+      "context": "创始人杨友明先生和团队，一起到客户处解释情况，争取时间完善产品，最终产品成功上线后，也给我们的客户带来了一个不错的市场反响",
+      "category": "relation"
+    },
+    {
+      "id": "素洁饮水机:enhances:用户体验",
+      "source": "素洁饮水机",
+      "relation": "enhances",
+      "target": "用户体验",
+      "confidence": "medium",
+      "source_file": "简述&里程碑&故事.xlsx [part 3]",
+      "context": "为了将产品完善好，创始人杨友明先生和团队，一起到客户处解释情况，争取时间完善产品，最终产品成功上线后，也给我们的客户带来了一个不错的市场反响",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 706,
+    "output_tokens": 149,
+    "total_tokens": 855,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4937,
+    "finish_reason": "stop"
+  }
+}

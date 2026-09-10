@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "智能作业工牌:depends_on:gps",
+      "source": "智能作业工牌",
+      "relation": "depends_on",
+      "target": "gps",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "智能作业工牌：支持GPS/北斗定位，具备一键求救、跌倒报警、语音对讲功能",
+      "category": "relation"
+    },
+    {
+      "id": "智能作业工牌:depends_on:北斗定位",
+      "source": "智能作业工牌",
+      "relation": "depends_on",
+      "target": "北斗定位",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "智能作业工牌：支持GPS/北斗定位，具备一键求救、跌倒报警、语音对讲功能",
+      "category": "relation"
+    },
+    {
+      "id": "一线人员智能化考勤:depends_on:智能作业工牌",
+      "source": "一线人员智能化考勤",
+      "relation": "depends_on",
+      "target": "智能作业工牌",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "一线人员智能化考勤：利用智能工牌与AI轨迹核验，保洁员在不在岗、有没有去指定区域一目了然，实现无感考勤",
+      "category": "relation"
+    },
+    {
+      "id": "一线人员智能化考勤:depends_on:视觉识别算法",
+      "source": "一线人员智能化考勤",
+      "relation": "depends_on",
+      "target": "视觉识别算法",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 2]",
+      "context": "一线人员智能化考勤：利用智能工牌与AI轨迹核验，保洁员在不在岗、有没有去指定区域一目了然，实现无感考勤",
+      "category": "relation"
+    },
+    {
+      "id": "城市管家综合解决方案:part_of:道路保洁",
+      "source": "城市管家综合解决方案",
+      "relation": "part_of",
+      "target": "道路保洁",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "将道路保洁、垃圾收转运、绿化养护、公厕管护——四个原本分散割裂的业务，统一接",
+      "category": "relation"
+    },
+    {
+      "id": "城市管家综合解决方案:part_of:垃圾收转运",
+      "source": "城市管家综合解决方案",
+      "relation": "part_of",
+      "target": "垃圾收转运",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "将道路保洁、垃圾收转运、绿化养护、公厕管护——四个原本分散割裂的业务，统一接",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:人工智能",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "人工智能",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "环卫超脑通过人工智能大数据算法，自我学习、自动分析洒水车作业情况",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:大模型",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "大模型正让环卫数字化从“看板”进化为“大脑”。AI Agent可以根据实时路",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:aiagent",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "aiagent",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 2]",
+      "context": "大模型正让环卫数字化从“看板”进化为“大脑”。AI Agent可以根据实时路",
+      "category": "relation"
+    },
+    {
+      "id": "环卫数字化:depends_on:大模型",
+      "source": "环卫数字化",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "大模型正让环卫数字化从“看板”进化为“大脑”",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:智能调度与路径优化算法",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "智能调度与路径优化算法",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 2]",
+      "context": "环卫超脑的爆发————从监控到“协同”",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:视觉识别算法",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "视觉识别算法",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 2]",
+      "context": "环卫超脑的爆发————从监控到“协同”",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:运营数据预测算法",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "运营数据预测算法",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 2]",
+      "context": "环卫超脑的爆发————从监控到“协同”",
+      "category": "relation"
+    },
+    {
+      "id": "收运作业智慧监管:depends_on:环卫超脑",
+      "source": "收运作业智慧监管",
+      "relation": "depends_on",
+      "target": "环卫超脑",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "环卫超脑，完善解决环卫智能收运作业的智慧环卫管理系统，根据区域地理特性、环卫车辆历史作业、投放时段等各种数据，通过AI算",
+      "category": "relation"
+    },
+    {
+      "id": "收运作业智慧监管:depends_on:人工智能",
+      "source": "收运作业智慧监管",
+      "relation": "depends_on",
+      "target": "人工智能",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "根据区域地理特性、环卫车辆历史作业、投放时段等各种数据，通过AI算",
+      "category": "relation"
+    },
+    {
+      "id": "电动保洁车作业管理:depends_on:轨迹",
+      "source": "电动保洁车作业管理",
+      "relation": "depends_on",
+      "target": "轨迹",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "全面监控快速保洁车、三轮保洁车的行驶轨迹与停留时长",
+      "category": "relation"
+    },
+    {
+      "id": "智能作业工牌:part_of:对讲",
+      "source": "智能作业工牌",
+      "relation": "part_of",
+      "target": "对讲",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 2]",
+      "context": "具备一键求救、跌倒报警、语音对讲功能",
+      "category": "relation"
+    },
+    {
+      "id": "智能作业工牌:enhances:环卫工人",
+      "source": "智能作业工牌",
+      "relation": "enhances",
+      "target": "环卫工人",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 2]",
+      "context": "专为一线环卫工人设计",
+      "category": "relation"
+    },
+    {
+      "id": "智慧环卫:is_a:环卫数字化",
+      "source": "智慧环卫",
+      "relation": "is_a",
+      "target": "环卫数字化",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 2]",
+      "context": "智慧环卫产品总览（22 项）",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:is_a:智慧环卫",
+      "source": "环卫超脑",
+      "relation": "is_a",
+      "target": "智慧环卫",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 2]",
+      "context": "环卫超脑，完善解决环卫智能收运作业的智慧环卫管理系统",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1615,
+    "output_tokens": 1085,
+    "total_tokens": 2700,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5047,
+    "finish_reason": "stop"
+  }
+}

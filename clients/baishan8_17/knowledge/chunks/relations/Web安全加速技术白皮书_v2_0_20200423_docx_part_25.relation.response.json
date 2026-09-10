@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "ns方式:depends_on:dns解析",
+      "source": "ns方式",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "修改NS服务器。添加域名后请到您的域名解析服务商那里，将域名修改为YUNDUN提供的NS地址。等待DNS解析生效。",
+      "category": "relation"
+    },
+    {
+      "id": "ns方式:depends_on:域名",
+      "source": "ns方式",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "添加域名。登录YUNDUN账号，在DNS安全加速的域名列表中选择“添加域名”或“批量添加域名”。添加业务系统主域名。",
+      "category": "relation"
+    },
+    {
+      "id": "ns方式:depends_on:解析记录",
+      "source": "ns方式",
+      "relation": "depends_on",
+      "target": "解析记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "配置域名解析记录。点击添加记录按钮，可以添加解析记录，如添加A记录如下图。",
+      "category": "relation"
+    },
+    {
+      "id": "a记录:part_of:解析记录",
+      "source": "a记录",
+      "relation": "part_of",
+      "target": "解析记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "记录类型YUNDUN支持A记录、CNAME记录、MX记录、TXT记录，NS记录、AAAA记录以及SRV记录。",
+      "category": "relation"
+    },
+    {
+      "id": "cname记录:part_of:解析记录",
+      "source": "cname记录",
+      "relation": "part_of",
+      "target": "解析记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "记录类型YUNDUN支持A记录、CNAME记录、MX记录、TXT记录，NS记录、AAAA记录以及SRV记录。",
+      "category": "relation"
+    },
+    {
+      "id": "mx记录:part_of:解析记录",
+      "source": "mx记录",
+      "relation": "part_of",
+      "target": "解析记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "记录类型YUNDUN支持A记录、CNAME记录、MX记录、TXT记录，NS记录、AAAA记录以及SRV记录。",
+      "category": "relation"
+    },
+    {
+      "id": "txt记录:part_of:解析记录",
+      "source": "txt记录",
+      "relation": "part_of",
+      "target": "解析记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "记录类型YUNDUN支持A记录、CNAME记录、MX记录、TXT记录，NS记录、AAAA记录以及SRV记录。",
+      "category": "relation"
+    },
+    {
+      "id": "a记录:depends_on:ip",
+      "source": "a记录",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "A记录记录值填写服务器IP地址",
+      "category": "relation"
+    },
+    {
+      "id": "cname记录:depends_on:域名",
+      "source": "cname记录",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "CNAME记录记录值填写别名。",
+      "category": "relation"
+    },
+    {
+      "id": "mx记录:depends_on:域名",
+      "source": "mx记录",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "MX记录记录值填写域名或IP。",
+      "category": "relation"
+    },
+    {
+      "id": "mx记录:depends_on:ip",
+      "source": "mx记录",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "MX记录记录值填写域名或IP。",
+      "category": "relation"
+    },
+    {
+      "id": "a记录:depends_on:ipv6",
+      "source": "a记录",
+      "relation": "depends_on",
+      "target": "ipv6",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "AAAA记录记录值为IPV6",
+      "category": "relation"
+    },
+    {
+      "id": "ns方式:depends_on:yundundns",
+      "source": "ns方式",
+      "relation": "depends_on",
+      "target": "yundundns",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "修改DNS服务器为YUNDUNDNS：ns1.hwws.cn，ns2.hwws.cn",
+      "category": "relation"
+    },
+    {
+      "id": "ns方式:depends_on:主域名",
+      "source": "ns方式",
+      "relation": "depends_on",
+      "target": "主域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "添加业务系统主域名，如添加example.com",
+      "category": "relation"
+    },
+    {
+      "id": "ns方式:depends_on:子域名",
+      "source": "ns方式",
+      "relation": "depends_on",
+      "target": "子域名",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "提供搜索功能，可以对知道的子域名进行搜索。",
+      "category": "relation"
+    },
+    {
+      "id": "ns方式:depends_on:web安全加速",
+      "source": "ns方式",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "审核通过后，在Web安全加速页面业务列表中添加主域名下的特定域名，选择NS方式接入。",
+      "category": "relation"
+    },
+    {
+      "id": "ns方式:depends_on:业务列表",
+      "source": "ns方式",
+      "relation": "depends_on",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "在Web安全加速页面业务列表中添加主域名下的特定域名，选择NS方式接入。",
+      "category": "relation"
+    },
+    {
+      "id": "域名管理:depends_on:域名",
+      "source": "域名管理",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "到域名管理，点击域名。",
+      "category": "relation"
+    },
+    {
+      "id": "yundundns:part_of:yundundns安全加速",
+      "source": "yundundns",
+      "relation": "part_of",
+      "target": "yundundns安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "在DNS安全加速的域名列表中选择“添加域名”或“批量添加域名”。",
+      "category": "relation"
+    },
+    {
+      "id": "红网卫士:synonym_of:yundundns",
+      "source": "红网卫士",
+      "relation": "synonym_of",
+      "target": "yundundns",
+      "confidence": "low",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 25]",
+      "context": "只需要将红网卫士的ns地址填写在前两个输入框即可。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1548,
+    "output_tokens": 1041,
+    "total_tokens": 2589,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5750,
+    "finish_reason": "stop"
+  }
+}

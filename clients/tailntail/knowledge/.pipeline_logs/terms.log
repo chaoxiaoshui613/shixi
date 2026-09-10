@@ -1,0 +1,202 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.term_extraction.orchestrator --client-dir E:\work\doc2geo\clients\tailntail --resume --execute --model deepseek-v4-flash
+
+============================================================
+Orchestrator: tailntail
+============================================================
+
+[1/3] Building extraction prompts...
+  91 prompt(s) generated
+  Saved to E:\work\doc2geo\clients\tailntail\knowledge\chunks\prompts/
+  Total content: 122,715 chars
+     1,429 chars | AS013 PSE 证书.pdf [part 1]
+     1,985 chars | AS013 PSE 证书.pdf [part 2]
+     1,938 chars | AS013 PSE 证书.pdf [part 3]
+       703 chars | AS013 PSE 证书.pdf [part 4]
+     1,283 chars | C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx
+     1,604 chars | CE 证书.pdf
+       704 chars | CE报告.pdf [part 1]
+     1,414 chars | CE报告.pdf [part 2]
+     1,855 chars | CE报告.pdf [part 3]
+     1,980 chars | CE报告.pdf [part 4]
+     1,954 chars | CE报告.pdf [part 5]
+     1,962 chars | CE报告.pdf [part 6]
+     1,975 chars | CE报告.pdf [part 7]
+     1,722 chars | CE报告.pdf [part 8]
+     1,982 chars | CE报告.pdf [part 9]
+     1,392 chars | CE报告.pdf [part 10]
+     2,232 chars | CE报告.pdf [part 11]
+     1,974 chars | CE报告.pdf [part 12]
+     1,922 chars | CE报告.pdf [part 13]
+     1,817 chars | CE报告.pdf [part 14]
+     1,541 chars | CE报告.pdf [part 15]
+     1,810 chars | CE报告.pdf [part 16]
+     1,945 chars | CE报告.pdf [part 17]
+     1,778 chars | CE报告.pdf [part 18]
+     1,734 chars | CE报告.pdf [part 19]
+     1,776 chars | CE报告.pdf [part 20]
+     1,938 chars | CE报告.pdf [part 21]
+     1,869 chars | CE报告.pdf [part 22]
+     1,698 chars | CE报告.pdf [part 23]
+     1,927 chars | CE报告.pdf [part 24]
+     1,958 chars | CE报告.pdf [part 25]
+     1,922 chars | CE报告.pdf [part 26]
+     1,844 chars | CE报告.pdf [part 27]
+     1,675 chars | CE报告.pdf [part 28]
+     1,969 chars | CE报告.pdf [part 29]
+     1,966 chars | CE报告.pdf [part 30]
+     1,957 chars | CE报告.pdf [part 31]
+     1,781 chars | CE报告.pdf [part 32]
+     1,648 chars | CE报告.pdf [part 33]
+     1,900 chars | FCC报告.pdf [part 1]
+     1,986 chars | FCC报告.pdf [part 2]
+     1,853 chars | FCC报告.pdf [part 3]
+     1,980 chars | FCC报告.pdf [part 4]
+     1,360 chars | FCC报告.pdf [part 5]
+     1,917 chars | FCC报告.pdf [part 6]
+     1,975 chars | FCC报告.pdf [part 7]
+     1,655 chars | FCC报告.pdf [part 8]
+     1,974 chars | FCC报告.pdf [part 9]
+     1,893 chars | FCC报告.pdf [part 10]
+     1,983 chars | FCC报告.pdf [part 11]
+     1,968 chars | FCC报告.pdf [part 12]
+     1,912 chars | FCC报告.pdf [part 13]
+     1,527 chars | FCC报告.pdf [part 14]
+     1,461 chars | ROHS 证书.pdf
+     1,990 chars | ROHS报告.pdf [part 1]
+     1,881 chars | ROHS报告.pdf [part 2]
+     1,539 chars | ROHS报告.pdf [part 3]
+       504 chars | 一种可伸缩调节的夹取器.pdf
+       504 chars | 一种可旋转排污的宠物饮水器.pdf
+       539 chars | 一种宠物投食器用倾倒警报装置专利.pdf
+       531 chars | 一种宠物烘干箱专利.pdf
+       518 chars | 一种宠物脚踏智能饮水机专利.pdf
+       516 chars | 一种感应式宠物饮水机.pdf
+       537 chars | 一种打翻后不溢水的宠物喂水装置.pdf
+       481 chars | 一种拾取器的夹头装置新型专利.pdf
+       512 chars | 一种新型宠物喂食器专利.pdf
+       530 chars | 一种逗猫棒专利.pdf
+       496 chars | 公司简介.docx
+     1,738 chars | 典型合作客户画像&地域分布.xlsx
+        87 chars | 品牌愿景.docx
+       230 chars | 实验室测试数据摘要.xlsx
+       516 chars | 宠物喂养用水粮碗专利.pdf
+       532 chars | 宠物喂水器专利.pdf
+       503 chars | 宠物喂食器专利.pdf
+       536 chars | 宠物喂食器（B）专利.pdf
+       487 chars | 宠物饮水机专利.pdf
+       485 chars | 宠物饮水机新型专利.pdf
+       871 chars | 客户成功故事素材.xlsx
+       329 chars | 智造实力.docx
+       645 chars | 核心优势.docx
+       256 chars | 海外仓布局&交货周期&售后框架.xlsx
+       482 chars | 滤盒专利.pdf
+       252 chars | 现有国际认证清单.xlsx
+       466 chars | 用于拾取器的伸缩管专利.pdf
+       496 chars | 电源盒专利.pdf
+     1,865 chars | 简述&里程碑&故事.xlsx
+       173 chars | 联系方式.docx
+     1,989 chars | 部分专利与产品对应表（可对外展示）.xlsx [part 1]
+     1,749 chars | 部分专利与产品对应表（可对外展示）.xlsx [part 2]
+       529 chars | 除臭盒可充电专利.pdf
+       514 chars | 饮水机（旋涡式）专利.pdf
+
+[2/3] Executing via OpenAI-compatible API (model: deepseek-v4-flash)...
+  [1/91] AS013 PSE 证书.pdf [part 1] ... 30 terms OK
+  [2/91] AS013 PSE 证书.pdf [part 2] ... 11 terms OK
+  [3/91] AS013 PSE 证书.pdf [part 3] ... 16 terms OK
+  [4/91] AS013 PSE 证书.pdf [part 4] ... 8 terms OK
+  [5/91] C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx ... 15 terms OK
+  [6/91] CE 证书.pdf ... 25 terms OK
+  [7/91] CE报告.pdf [part 1] ... 15 terms OK
+  [8/91] CE报告.pdf [part 2] ... 29 terms OK
+  [9/91] CE报告.pdf [part 3] ... 15 terms OK
+  [10/91] CE报告.pdf [part 4] ... 16 terms OK
+  [11/91] CE报告.pdf [part 5] ... 19 terms OK
+  [12/91] CE报告.pdf [part 6] ... 38 terms OK
+  [13/91] CE报告.pdf [part 7] ... 28 terms OK
+  [14/91] CE报告.pdf [part 8] ... 24 terms OK
+  [15/91] CE报告.pdf [part 9] ... 14 terms OK
+  [16/91] CE报告.pdf [part 10] ... 11 terms OK
+  [17/91] CE报告.pdf [part 11] ... 27 terms OK
+  [18/91] CE报告.pdf [part 12] ... 30 terms OK
+  [19/91] CE报告.pdf [part 13] ... 31 terms OK
+  [20/91] CE报告.pdf [part 14] ... 30 terms OK
+  [21/91] CE报告.pdf [part 15] ... 10 terms OK
+  [22/91] CE报告.pdf [part 16] ... 11 terms OK
+  [23/91] CE报告.pdf [part 17] ... 16 terms OK
+  [24/91] CE报告.pdf [part 18] ... 11 terms OK
+  [25/91] CE报告.pdf [part 19] ... 12 terms OK
+  [26/91] CE报告.pdf [part 20] ... 12 terms OK
+  [27/91] CE报告.pdf [part 21] ... 11 terms OK
+  [28/91] CE报告.pdf [part 22] ... 10 terms OK
+  [29/91] CE报告.pdf [part 23] ... 17 terms OK
+  [30/91] CE报告.pdf [part 24] ... 21 terms OK
+  [31/91] CE报告.pdf [part 25] ... 20 terms OK
+  [32/91] CE报告.pdf [part 26] ... 29 terms OK
+  [33/91] CE报告.pdf [part 27] ... 30 terms OK
+  [34/91] CE报告.pdf [part 28] ... 30 terms OK
+  [35/91] CE报告.pdf [part 29] ... (split retry 3) 52 terms OK
+  [36/91] CE报告.pdf [part 30] ... 13 terms OK
+  [37/91] CE报告.pdf [part 31] ... 26 terms OK
+  [38/91] CE报告.pdf [part 32] ... 31 terms OK
+  [39/91] CE报告.pdf [part 33] ... 24 terms OK
+  [40/91] FCC报告.pdf [part 1] ... 30 terms OK
+  [41/91] FCC报告.pdf [part 2] ... 18 terms OK
+  [42/91] FCC报告.pdf [part 3] ... 12 terms OK
+  [43/91] FCC报告.pdf [part 4] ... 30 terms OK
+  [44/91] FCC报告.pdf [part 5] ... 16 terms OK
+  [45/91] FCC报告.pdf [part 6] ... 12 terms OK
+  [46/91] FCC报告.pdf [part 7] ... 20 terms OK
+  [47/91] FCC报告.pdf [part 8] ... 20 terms OK
+  [48/91] FCC报告.pdf [part 9] ... 29 terms OK
+  [49/91] FCC报告.pdf [part 10] ... 30 terms OK
+  [50/91] FCC报告.pdf [part 11] ... 23 terms OK
+  [51/91] FCC报告.pdf [part 12] ... 18 terms OK
+  [52/91] FCC报告.pdf [part 13] ... 24 terms OK
+  [53/91] FCC报告.pdf [part 14] ... 28 terms OK
+  [54/91] ROHS 证书.pdf ... 14 terms OK
+  [55/91] ROHS报告.pdf [part 1] ... 25 terms OK
+  [56/91] ROHS报告.pdf [part 2] ... 30 terms OK
+  [57/91] ROHS报告.pdf [part 3] ... 14 terms OK
+  [58/91] 一种可伸缩调节的夹取器.pdf ... 20 terms OK
+  [59/91] 一种可旋转排污的宠物饮水器.pdf ... 25 terms OK
+  [60/91] 一种宠物投食器用倾倒警报装置专利.pdf ... 13 terms OK
+  [61/91] 一种宠物烘干箱专利.pdf ... 26 terms OK
+  [62/91] 一种宠物脚踏智能饮水机专利.pdf ... 7 terms OK
+  [63/91] 一种感应式宠物饮水机.pdf ... 29 terms OK
+  [64/91] 一种打翻后不溢水的宠物喂水装置.pdf ... 20 terms OK
+  [65/91] 一种拾取器的夹头装置新型专利.pdf ... 20 terms OK
+  [66/91] 一种新型宠物喂食器专利.pdf ... 7 terms OK
+  [67/91] 一种逗猫棒专利.pdf ... 8 terms OK
+  [68/91] 公司简介.docx ... 14 terms OK
+  [69/91] 典型合作客户画像&地域分布.xlsx ... 30 terms OK
+  [70/91] 品牌愿景.docx ... 1 terms OK
+  [71/91] 实验室测试数据摘要.xlsx ... 3 terms OK
+  [72/91] 宠物喂养用水粮碗专利.pdf ... 11 terms OK
+  [73/91] 宠物喂水器专利.pdf ... 30 terms OK
+  [74/91] 宠物喂食器专利.pdf ... 13 terms OK
+  [75/91] 宠物喂食器（B）专利.pdf ... 10 terms OK
+  [76/91] 宠物饮水机专利.pdf ... 17 terms OK
+  [77/91] 宠物饮水机新型专利.pdf ... 13 terms OK
+  [78/91] 客户成功故事素材.xlsx ... 11 terms OK
+  [79/91] 智造实力.docx ... 14 terms OK
+  [80/91] 核心优势.docx ... 31 terms OK
+  [81/91] 海外仓布局&交货周期&售后框架.xlsx ... 8 terms OK
+  [82/91] 滤盒专利.pdf ... 8 terms OK
+  [83/91] 现有国际认证清单.xlsx ... 7 terms OK
+  [84/91] 用于拾取器的伸缩管专利.pdf ... 8 terms OK
+  [85/91] 电源盒专利.pdf ... 30 terms OK
+  [86/91] 简述&里程碑&故事.xlsx ... 6 terms OK
+  [87/91] 联系方式.docx ... 6 terms OK
+  [88/91] 部分专利与产品对应表（可对外展示）.xlsx [part 1] ... 10 terms OK
+  [89/91] 部分专利与产品对应表（可对外展示）.xlsx [part 2] ... 30 terms OK
+  [90/91] 除臭盒可充电专利.pdf ... 6 terms OK
+  [91/91] 饮水机（旋涡式）专利.pdf ... 10 terms OK
+
+  Merging 91 LLM outputs...
+  Recovered 102 explicit contact endpoint(s) from source text
+
+[3/3] Dedup and save...
+  767 terms saved to term_glossary.json
+
+Done. 91 prompt(s) in E:\work\doc2geo\clients\tailntail\knowledge\chunks\prompts

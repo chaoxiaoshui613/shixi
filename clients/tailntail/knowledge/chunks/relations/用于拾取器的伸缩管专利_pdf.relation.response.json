@@ -1,0 +1,1602 @@
+{
+  "edges": [
+    {
+      "id": "用于拾取器的伸缩管:is_a:实用新型专利",
+      "source": "用于拾取器的伸缩管",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "实用新型名称：用于拾取器的伸缩管",
+      "category": "relation"
+    },
+    {
+      "id": "用于拾取器的伸缩管:depends_on:实用新型专利证书",
+      "source": "用于拾取器的伸缩管",
+      "relation": "depends_on",
+      "target": "实用新型专利证书",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:国家知识产权局",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "国家知识产权局",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:专利法",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:初步审查",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:专利登记",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "颁发实用新型专利证书并在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "专利登记:depends_on:专利登记簿",
+      "source": "专利登记",
+      "relation": "depends_on",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "颁发实用新型专利证书并在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:授权公告日",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权自授权公告之日起生效",
+      "category": "relation"
+    },
+    {
+      "id": "专利权期限:depends_on:专利申请日",
+      "source": "专利权期限",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权期限为十年，自申请日起算",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:is_a:实用新型专利证书",
+      "source": "专利证书",
+      "relation": "is_a",
+      "target": "实用新型专利证书",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书记载专利权登记时的法律状况:depends_on:专利登记簿",
+      "source": "专利证书记载专利权登记时的法律状况",
+      "relation": "depends_on",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权的转移:part_of:专利登记簿",
+      "source": "专利权的转移",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "质押:part_of:专利登记簿",
+      "source": "质押",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "无效:part_of:专利登记簿",
+      "source": "无效",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "终止:part_of:专利登记簿",
+      "source": "终止",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "恢复:part_of:专利登记簿",
+      "source": "恢复",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权人的姓名或名称:part_of:专利登记簿",
+      "source": "专利权人的姓名或名称",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "国籍:part_of:专利登记簿",
+      "source": "国籍",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "地址变更:part_of:专利登记簿",
+      "source": "地址变更",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利年费:depends_on:专利法",
+      "source": "专利年费",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "专利年费:depends_on:实施细则",
+      "source": "专利年费",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "终止:depends_on:专利年费",
+      "source": "终止",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "未按照规定缴纳年费的，专利权自应当缴纳年费期满之日起终止。",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:is_a:申请人",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "is_a",
+      "target": "申请人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:is_a:专利权人",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "is_a",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "班尉翔:is_a:发明人",
+      "source": "班尉翔",
+      "relation": "is_a",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "用于拾取器的伸缩管:depends_on:专利号",
+      "source": "用于拾取器的伸缩管",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利号：ZL 2022 2 0625279.2",
+      "category": "relation"
+    },
+    {
+      "id": "用于拾取器的伸缩管:depends_on:专利申请日",
+      "source": "用于拾取器的伸缩管",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利申请日：2022年03月21日",
+      "category": "relation"
+    },
+    {
+      "id": "用于拾取器的伸缩管:depends_on:授权公告日",
+      "source": "用于拾取器的伸缩管",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告日：2022年07月22日",
+      "category": "relation"
+    },
+    {
+      "id": "用于拾取器的伸缩管:depends_on:授权公告号",
+      "source": "用于拾取器的伸缩管",
+      "relation": "depends_on",
+      "target": "授权公告号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:is_a:实用新型",
+      "source": "实用新型专利",
+      "relation": "is_a",
+      "target": "实用新型",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "实用新型名称：用于拾取器的伸缩管",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利法",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:初步审查",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利登记",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "颁发实用新型专利证书并在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利年费",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权期限",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利登记簿",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权的转移",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:质押",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:无效",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:终止",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:恢复",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人的姓名或名称",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国籍",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:地址变更",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:实施细则",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:申请人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "申请人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "申请日时本专利记载的申请人、发明人信息如下：申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:发明人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞市优普宠爱电子科技有限公司",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:班尉翔",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "班尉翔",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "地址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:cn217012290u",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "cn217012290u",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国家知识产权局",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国家知识产权局",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利登记",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利号",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利号：ZL 2022 2 0625279.2",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利申请日",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利申请日：2022年03月21日",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:授权公告日",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告日：2022年07月22日",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:授权公告号",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "授权公告号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权的转移",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:质押",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:无效",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:终止",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:恢复",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人的姓名或名称",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国籍",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:地址变更",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利年费",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利法",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:初步审查",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:实施细则",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:申请人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "申请人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "申请日时本专利记载的申请人、发明人信息如下：申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:发明人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞市优普宠爱电子科技有限公司",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:班尉翔",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "班尉翔",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "地址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:cn217012290u",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "cn217012290u",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国家知识产权局",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国家知识产权局",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利登记",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利号",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利号：ZL 2022 2 0625279.2",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利申请日",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利申请日：2022年03月21日",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:授权公告日",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告日：2022年07月22日",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:授权公告号",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "授权公告号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权的转移",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:质押",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:无效",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:终止",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:恢复",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人的姓名或名称",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国籍",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:地址变更",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利年费",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利法",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:初步审查",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:实施细则",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:申请人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "申请人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "申请日时本专利记载的申请人、发明人信息如下：申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:发明人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞市优普宠爱电子科技有限公司",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:班尉翔",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "班尉翔",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "地址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:cn217012290u",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "cn217012290u",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国家知识产权局",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国家知识产权局",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利登记",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利号",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利号：ZL 2022 2 0625279.2",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利申请日",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利申请日：2022年03月21日",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:授权公告日",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告日：2022年07月22日",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:授权公告号",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "授权公告号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权的转移",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:质押",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:无效",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:终止",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:恢复",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人的姓名或名称",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国籍",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:地址变更",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利年费",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利法",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:初步审查",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:实施细则",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:申请人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "申请人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "申请日时本专利记载的申请人、发明人信息如下：申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:发明人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞市优普宠爱电子科技有限公司",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:班尉翔",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "班尉翔",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "地址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:cn217012290u",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "cn217012290u",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国家知识产权局",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国家知识产权局",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利登记",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利证书",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利号",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利号：ZL 2022 2 0625279.2",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利申请日",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利申请日：2022年03月21日",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:授权公告日",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告日：2022年07月22日",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:授权公告号",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "授权公告号",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "授权公告号：CN217012290U",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权的转移",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:质押",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:无效",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:终止",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:恢复",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利权人的姓名或名称",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:国籍",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:地址变更",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利年费",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:专利法",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:初步审查",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:实施细则",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:申请人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "申请人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "申请日时本专利记载的申请人、发明人信息如下：申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:发明人",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:东莞市优普宠爱电子科技有限公司",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:depends_on:班尉翔",
+      "source": "实用新型专利",
+      "relation": "depends_on",
+      "target": "班尉翔",
+      "confidence": "high",
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "context": "发明人：班尉翔",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2094,
+    "output_tokens": 8192,
+    "total_tokens": 10286,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 35859,
+    "finish_reason": "length"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "一种可旋转排污的宠物饮水器:is_a:实用新型专利",
+      "source": "一种可旋转排污的宠物饮水器",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种可旋转排污的宠物饮水器”",
+      "category": "relation"
+    },
+    {
+      "id": "一种可旋转排污的宠物饮水器:is_a:宠物喂水器",
+      "source": "一种可旋转排污的宠物饮水器",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "context": "专利名称为“一种可旋转排污的宠物饮水器”",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:一种可旋转排污的宠物饮水器",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "一种可旋转排污的宠物饮水器",
+      "confidence": "high",
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "班尉翔:depends_on:一种可旋转排污的宠物饮水器",
+      "source": "班尉翔",
+      "relation": "depends_on",
+      "target": "一种可旋转排污的宠物饮水器",
+      "confidence": "high",
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "context": "发明人为班尉翔",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 659,
+    "output_tokens": 213,
+    "total_tokens": 872,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2187,
+    "finish_reason": "stop"
+  }
+}

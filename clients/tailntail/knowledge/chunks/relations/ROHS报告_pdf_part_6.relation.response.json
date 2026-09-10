@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "disclaimer:part_of:hut",
+      "source": "disclaimer",
+      "relation": "part_of",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 6]",
+      "context": "If this disclaimer contradicts any other terms and conditions of HUT, this disclaimer will prevail.",
+      "category": "relation"
+    },
+    {
+      "id": "applicant:depends_on:hut",
+      "source": "applicant",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "medium",
+      "source_file": "ROHS报告.pdf [part 6]",
+      "context": "HUTdoes not shoulder responsibility for the authenticity of all the test data listed in integration report, which are submitted by the applicants.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 594,
+    "output_tokens": 113,
+    "total_tokens": 707,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1032,
+    "finish_reason": "stop"
+  }
+}

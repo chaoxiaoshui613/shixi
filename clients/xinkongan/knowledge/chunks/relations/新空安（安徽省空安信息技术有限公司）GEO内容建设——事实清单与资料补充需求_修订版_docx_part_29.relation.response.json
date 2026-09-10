@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "市级警用无人机指挥中心:part_of:一网统飞",
+      "source": "市级警用无人机指挥中心",
+      "relation": "part_of",
+      "target": "一网统飞",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 29]",
+      "context": "依托广东省“一网统飞”总体部署，建成市级警用无人机指挥中心，统筹全市低空警务资源",
+      "category": "relation"
+    },
+    {
+      "id": "一屏调度、多警联动、空地协同:part_of:立体化巡防体系",
+      "source": "一屏调度、多警联动、空地协同",
+      "relation": "part_of",
+      "target": "立体化巡防体系",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 29]",
+      "context": "形成“一屏调度、多警联动、空地协同”立体化巡防体系",
+      "category": "relation"
+    },
+    {
+      "id": "空地协同:part_of:一屏调度、多警联动、空地协同",
+      "source": "空地协同",
+      "relation": "part_of",
+      "target": "一屏调度、多警联动、空地协同",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 29]",
+      "context": "形成“一屏调度、多警联动、空地协同”立体化巡防体系",
+      "category": "relation"
+    },
+    {
+      "id": "市级警用无人机指挥中心:depends_on:无人机",
+      "source": "市级警用无人机指挥中心",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 29]",
+      "context": "平台统一接入、调度全市警用无人机，实现飞行审批、任务调度、实时回传、AI分析、闭环处置全流程管理",
+      "category": "relation"
+    },
+    {
+      "id": "森林防火:part_of:市级警用无人机指挥中心",
+      "source": "森林防火",
+      "relation": "part_of",
+      "target": "市级警用无人机指挥中心",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 29]",
+      "context": "常态化开展治安巡逻、交通违法抓拍、大型安保、禁放管控、森林防火、搜救寻人",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 889,
+    "output_tokens": 313,
+    "total_tokens": 1202,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2828,
+    "finish_reason": "stop"
+  }
+}

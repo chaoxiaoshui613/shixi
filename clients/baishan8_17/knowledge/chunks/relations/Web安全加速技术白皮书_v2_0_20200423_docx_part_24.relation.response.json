@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "web安全加速:depends_on:接入方式",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "接入方式",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 24]",
+      "context": "Web安全加速提供两种接入方式NS方式和CNAME方式",
+      "category": "relation"
+    },
+    {
+      "id": "接入方式:is_a:ns方式",
+      "source": "接入方式",
+      "relation": "is_a",
+      "target": "ns方式",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 24]",
+      "context": "Web安全加速提供两种接入方式NS方式和CNAME方式",
+      "category": "relation"
+    },
+    {
+      "id": "接入方式:is_a:cname方式",
+      "source": "接入方式",
+      "relation": "is_a",
+      "target": "cname方式",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 24]",
+      "context": "Web安全加速提供两种接入方式NS方式和CNAME方式",
+      "category": "relation"
+    },
+    {
+      "id": "ns方式:enhances:yundundns安全加速",
+      "source": "ns方式",
+      "relation": "enhances",
+      "target": "yundundns安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 24]",
+      "context": "使用NS方式接入的域名可以额外免费享受DNS安全加速服务",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 835,
+    "output_tokens": 191,
+    "total_tokens": 1026,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1266,
+    "finish_reason": "stop"
+  }
+}

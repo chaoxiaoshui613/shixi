@@ -1,0 +1,1542 @@
+{
+  "edges": [
+    {
+      "id": "重保服务:part_of:安全服务产品",
+      "source": "重保服务",
+      "relation": "part_of",
+      "target": "安全服务产品",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "四大服务类别，十款安全服务产品，覆盖安全服务全生命周期「应急重保类」重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-应急响应服务:part_of:安全服务产品",
+      "source": "安全专家服务-应急响应服务",
+      "relation": "part_of",
+      "target": "安全服务产品",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "四大服务类别，十款安全服务产品，覆盖安全服务全生命周期「应急重保类」重保服务...应急响应服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识培训:part_of:安全服务产品",
+      "source": "安全意识培训",
+      "relation": "part_of",
+      "target": "安全服务产品",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "四大服务类别，十款安全服务产品，覆盖安全服务全生命周期「培训类」安全意识培训",
+      "category": "relation"
+    },
+    {
+      "id": "等保一体化服务:part_of:安全服务产品",
+      "source": "等保一体化服务",
+      "relation": "part_of",
+      "target": "安全服务产品",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "四大服务类别，十款安全服务产品，覆盖安全服务全生命周期「咨询规划类」等保一体化服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "四大服务类别，十款安全服务产品，覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "模拟钓鱼:enhances:安全意识培训",
+      "source": "模拟钓鱼",
+      "relation": "enhances",
+      "target": "安全意识培训",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "「培训类」安全意识培训 个性化方案输出 沉浸式、互动式培训 ✓ 模拟钓鱼检验培训效果",
+      "category": "relation"
+    },
+    {
+      "id": "等保一体化服务:depends_on:等保测评",
+      "source": "等保一体化服务",
+      "relation": "depends_on",
+      "target": "等保测评",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "等保一体化服务 ✓定级、备案辅导 一体化等保二级、等保三级套餐 协调等保测评 整改加固指导",
+      "category": "relation"
+    },
+    {
+      "id": "等保一体化服务:depends_on:整改加固",
+      "source": "等保一体化服务",
+      "relation": "depends_on",
+      "target": "整改加固",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "等保一体化服务 ✓定级、备案辅导 一体化等保二级、等保三级套餐 协调等保测评 整改加固指导",
+      "category": "relation"
+    },
+    {
+      "id": "等保二级:is_a:国家等级保护测评",
+      "source": "等保二级",
+      "relation": "is_a",
+      "target": "国家等级保护测评",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "一体化等保二级、等保三级套餐",
+      "category": "relation"
+    },
+    {
+      "id": "等保三级:is_a:国家等级保护测评",
+      "source": "等保三级",
+      "relation": "is_a",
+      "target": "国家等级保护测评",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "一体化等保二级、等保三级套餐",
+      "category": "relation"
+    },
+    {
+      "id": "攻防研究室:is_a:安全专家团队",
+      "source": "攻防研究室",
+      "relation": "is_a",
+      "target": "安全专家团队",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "白山云“攻防研究室”安全专家团队基于10年+安全服务经验",
+      "category": "relation"
+    },
+    {
+      "id": "攻防研究室:depends_on:安全专家",
+      "source": "攻防研究室",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "白山云“攻防研究室”安全专家团队基于10年+安全服务经验",
+      "category": "relation"
+    },
+    {
+      "id": "风险预警:part_of:安全服务",
+      "source": "风险预警",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "为客户提供丰富的风险预警与检测方案",
+      "category": "relation"
+    },
+    {
+      "id": "威胁事件溯源:part_of:安全服务",
+      "source": "威胁事件溯源",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "帮助客户深度分析、威胁事件溯源，并提供专业、及时、高效的安全解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "安全事件管理:part_of:安全服务",
+      "source": "安全事件管理",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "实现小时级的安全事件管理",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期，为客户提供多元化的安全服务策略",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全架构:depends_on:安全服务",
+      "source": "网络安全架构",
+      "relation": "depends_on",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "助力客户构建稳健的网络安全架构",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:攻防实战演练",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "攻防实战演练",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "安全需求：为保障攻防实战演练，需在事前进行官网及政务系统的安全检查",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:安全评估",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "安全评估",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "需在事前进行官网及政务系统的安全检查，主动发现并修复加固安全问题",
+      "category": "relation"
+    },
+    {
+      "id": "越权漏洞:is_a:信息泄露",
+      "source": "越权漏洞",
+      "relation": "is_a",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "挖掘到越权漏洞，有效避免身份敏感信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行漏洞:is_a:远程代码执行",
+      "source": "远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "挖掘到远程代码执行漏洞，有效避免服务器权限泄露",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:应急响应",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "为确保重大会议期间网络及关键平台安全稳定，需要全程始终处于“在线”状态，实时监控并做好各项应急准备",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:enhances:安全意识",
+      "source": "重保服务",
+      "relation": "enhances",
+      "target": "安全意识",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "有效提升员工安全意识",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:part_of:暴露面检测",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "part_of",
+      "target": "暴露面检测",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "互联网暴露面检测服务 － 某综合性教育上市集团",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:enhances:资产收敛",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "enhances",
+      "target": "资产收敛",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "输出《互联网暴露面检测服务报告》作为整改指导方案帮助企业进行资产收敛",
+      "category": "relation"
+    },
+    {
+      "id": "常态化互联网暴露面检测机制:depends_on:月检策略",
+      "source": "常态化互联网暴露面检测机制",
+      "relation": "depends_on",
+      "target": "月检策略",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "构建常态化互联网暴露面检测机制，执行月检策略，及时发现并收敛新增暴露点",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:常态化互联网暴露面检测机制",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "常态化互联网暴露面检测机制",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "构建常态化互联网暴露面检测机制，执行月检策略",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:enhances:互联网暴露面",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "enhances",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "快速帮助客户对互联网暴露情况进行全方位的摸底自查",
+      "category": "relation"
+    },
+    {
+      "id": "重保:synonym_of:重保服务",
+      "source": "重保",
+      "relation": "synonym_of",
+      "target": "重保服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "等保测评:synonym_of:国家等级保护测评",
+      "source": "等保测评",
+      "relation": "synonym_of",
+      "target": "国家等级保护测评",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "协调等保测评",
+      "category": "relation"
+    },
+    {
+      "id": "等保二级:is_a:三级",
+      "source": "等保二级",
+      "relation": "is_a",
+      "target": "三级",
+      "confidence": "low",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "一体化等保二级、等保三级套餐",
+      "category": "relation"
+    },
+    {
+      "id": "等保三级:is_a:三级",
+      "source": "等保三级",
+      "relation": "is_a",
+      "target": "三级",
+      "confidence": "low",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "一体化等保二级、等保三级套餐",
+      "category": "relation"
+    },
+    {
+      "id": "安全评估:part_of:重保服务",
+      "source": "安全评估",
+      "relation": "part_of",
+      "target": "重保服务",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "重保服务 事前安全评估 事中检测防御",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御:part_of:重保服务",
+      "source": "检测防御",
+      "relation": "part_of",
+      "target": "重保服务",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "重保服务 事前安全评估 事中检测防御",
+      "category": "relation"
+    },
+    {
+      "id": "应急响应:part_of:安全专家服务-应急响应服务",
+      "source": "应急响应",
+      "relation": "part_of",
+      "target": "安全专家服务-应急响应服务",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "应急响应服务 潜在风险事前预案 紧急事件响应及处理",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家:part_of:安全专家团队",
+      "source": "安全专家",
+      "relation": "part_of",
+      "target": "安全专家团队",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "白山云“攻防研究室”安全专家团队",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家团队:part_of:白山云",
+      "source": "安全专家团队",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "白山云“攻防研究室”安全专家团队",
+      "category": "relation"
+    },
+    {
+      "id": "攻防研究室:part_of:白山云",
+      "source": "攻防研究室",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "白山云“攻防研究室”安全专家团队",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务产品",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务产品",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "四大服务类别，十款安全服务产品，覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:synonym_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "synonym_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "互联网暴露面:part_of:互联网",
+      "source": "互联网暴露面",
+      "relation": "part_of",
+      "target": "互联网",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "互联网暴露情况",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息泄露:synonym_of:信息泄露",
+      "source": "敏感信息泄露",
+      "relation": "synonym_of",
+      "target": "信息泄露",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "身份敏感信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行:synonym_of:远程代码执行漏洞",
+      "source": "远程代码执行",
+      "relation": "synonym_of",
+      "target": "远程代码执行漏洞",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "安全评估:part_of:安全服务",
+      "source": "安全评估",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "事前安全评估",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御:part_of:安全服务",
+      "source": "检测防御",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "事中检测防御",
+      "category": "relation"
+    },
+    {
+      "id": "风险预警:part_of:安全服务产品",
+      "source": "风险预警",
+      "relation": "part_of",
+      "target": "安全服务产品",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "提供丰富的风险预警与检测方案",
+      "category": "relation"
+    },
+    {
+      "id": "威胁事件溯源:part_of:安全服务产品",
+      "source": "威胁事件溯源",
+      "relation": "part_of",
+      "target": "安全服务产品",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "威胁事件溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全事件管理:part_of:安全服务产品",
+      "source": "安全事件管理",
+      "relation": "part_of",
+      "target": "安全服务产品",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "安全事件管理",
+      "category": "relation"
+    },
+    {
+      "id": "整改加固:part_of:等保一体化服务",
+      "source": "整改加固",
+      "relation": "part_of",
+      "target": "等保一体化服务",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "整改加固指导",
+      "category": "relation"
+    },
+    {
+      "id": "等保测评:part_of:等保一体化服务",
+      "source": "等保测评",
+      "relation": "part_of",
+      "target": "等保一体化服务",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "协调等保测评",
+      "category": "relation"
+    },
+    {
+      "id": "资产收敛:part_of:整改加固",
+      "source": "资产收敛",
+      "relation": "part_of",
+      "target": "整改加固",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "帮助企业进行资产收敛",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:part_of:安全评估",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "安全评估",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "渗透测试 － 某部委客户 安全需求：为保障攻防实战演练，需在事前进行官网及政务系统的安全检查",
+      "category": "relation"
+    },
+    {
+      "id": "攻防实战演练:depends_on:渗透测试",
+      "source": "攻防实战演练",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "为保障攻防实战演练，需在事前进行官网及政务系统的安全检查",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家:part_of:攻防研究室",
+      "source": "安全专家",
+      "relation": "part_of",
+      "target": "攻防研究室",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "白山云“攻防研究室”安全专家团队",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家团队:part_of:攻防研究室",
+      "source": "安全专家团队",
+      "relation": "part_of",
+      "target": "攻防研究室",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "白山云“攻防研究室”安全专家团队",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:安全专家",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "专家+规范化服务流程相结合",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:安全专家团队",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "安全专家团队",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "专家+规范化服务流程相结合",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:enhances:网络安全架构",
+      "source": "安全服务",
+      "relation": "enhances",
+      "target": "网络安全架构",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "助力客户构建稳健的网络安全架构",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期，为客户提供多元化的安全服务策略",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "四大服务类别，十款安全服务产品，覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全治理全周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全服务",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务全生命周期:part_of:安全治理全周期",
+      "source": "安全服务全生命周期",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全治理全周期:part_of:安全服务全生命周期",
+      "source": "安全治理全周期",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期...覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全服务全生命周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "medium",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:安全治理全周期",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "安全治理全周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全治理全周期",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务产品:part_of:安全服务全生命周期",
+      "source": "安全服务产品",
+      "relation": "part_of",
+      "target": "安全服务全生命周期",
+      "confidence": "high",
+      "source_file": "安全服务一页纸.pdf",
+      "context": "覆盖安全服务全生命周期",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1952,
+    "output_tokens": 8192,
+    "total_tokens": 10144,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33266,
+    "finish_reason": "length"
+  }
+}

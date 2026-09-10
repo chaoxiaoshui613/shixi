@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "四层业务:depends_on:tcp安全加速",
+      "source": "四层业务",
+      "relation": "depends_on",
+      "target": "tcp安全加速",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "只有在app内，api接口调用，或者软件内部，直接针对 ip+端口发起网络请求的业务，属于四层业务，比如在代码中：socket（1.1.1.2,80），这种业务可以接入，通过tcp安全加速来接入",
+      "category": "relation"
+    },
+    {
+      "id": "四层业务:is_a:四层转发",
+      "source": "四层业务",
+      "relation": "is_a",
+      "target": "四层转发",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "而用户的实际业务是通过：ip+端口 这种形式访问的，属于四层业务",
+      "category": "relation"
+    },
+    {
+      "id": "七层业务:is_a:七层转发",
+      "source": "七层业务",
+      "relation": "is_a",
+      "target": "七层转发",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "一般的域名业务为七层转发，在web安全加速那边添加配置接入",
+      "category": "relation"
+    },
+    {
+      "id": "tcp套餐:depends_on:节点",
+      "source": "tcp套餐",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "第一步，开通tcp套餐，分配节点，根据用户业务形态，分配海外或者国内节点",
+      "category": "relation"
+    },
+    {
+      "id": "tcp套餐:depends_on:转发规则",
+      "source": "tcp套餐",
+      "relation": "depends_on",
+      "target": "转发规则",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "套餐默认转发规则为50条，扩容50条一组起步",
+      "category": "relation"
+    },
+    {
+      "id": "tcp套餐:depends_on:cname值",
+      "source": "tcp套餐",
+      "relation": "depends_on",
+      "target": "cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "每个tcp套餐都有一个cname值，将此cname值提供给客户，需要客户在代码中进行代码的调整",
+      "category": "relation"
+    },
+    {
+      "id": "cname值:depends_on:高防ip",
+      "source": "cname值",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "先在代码中，通过代码将cname值解析出来高防ip，接着在原本发起网络请求的地方，对解析出来的高防ip+端口发起网络请求",
+      "category": "relation"
+    },
+    {
+      "id": "四层业务:depends_on:cname值",
+      "source": "四层业务",
+      "relation": "depends_on",
+      "target": "cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "在代码中原本直接发起网络请求的地方，将原本对源ip+端口发起网络请求的代码，改成对 cname值 +端口发起网络请求",
+      "category": "relation"
+    },
+    {
+      "id": "四层业务:depends_on:端口",
+      "source": "四层业务",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "在代码中原本直接发起网络请求的地方，将原本对源ip+端口发起网络请求的代码，改成对 cname值 +端口发起网络请求",
+      "category": "relation"
+    },
+    {
+      "id": "四层业务:depends_on:源ip",
+      "source": "四层业务",
+      "relation": "depends_on",
+      "target": "源ip",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "在代码中原本直接发起网络请求的地方，将原本对源ip+端口发起网络请求的代码，改成对 cname值 +端口发起网络请求",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1480,
+    "output_tokens": 631,
+    "total_tokens": 2111,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3297,
+    "finish_reason": "stop"
+  }
+}

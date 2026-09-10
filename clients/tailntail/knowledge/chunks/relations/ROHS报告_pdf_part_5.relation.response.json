@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "n.d:depends_on:mdl",
+      "source": "n.d",
+      "relation": "depends_on",
+      "target": "mdl",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "N.D. = Not detected (<MDL)",
+      "category": "relation"
+    },
+    {
+      "id": "ppm:synonym_of:mg/kg",
+      "source": "ppm",
+      "relation": "synonym_of",
+      "target": "mg/kg",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "ppm = mg/kg",
+      "category": "relation"
+    },
+    {
+      "id": "negative:depends_on:mdl",
+      "source": "negative",
+      "relation": "depends_on",
+      "target": "mdl",
+      "confidence": "medium",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "Negative = the concentration of Hexavalent Chromium extracted from 50cm2 sample is less than the detection limit.",
+      "category": "relation"
+    },
+    {
+      "id": "testitems:part_of:rohs",
+      "source": "testitems",
+      "relation": "part_of",
+      "target": "rohs",
+      "confidence": "medium",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "leadpb:part_of:testitems",
+      "source": "leadpb",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "cadmiumcd:part_of:testitems",
+      "source": "cadmiumcd",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "mercuryhg:part_of:testitems",
+      "source": "mercuryhg",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "polybrominatedbiphenyispbbs:part_of:testitems",
+      "source": "polybrominatedbiphenyispbbs",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "polybrominateddiphenyletherspbdes:part_of:testitems",
+      "source": "polybrominateddiphenyletherspbdes",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "butylbenzylphthalatebbp:part_of:testitems",
+      "source": "butylbenzylphthalatebbp",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "dibutylphthalatedbp:part_of:testitems",
+      "source": "dibutylphthalatedbp",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "bis2-ethylhexylphthalatedehp:part_of:testitems",
+      "source": "bis2-ethylhexylphthalatedehp",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "diisobutylphthalatedibp:part_of:testitems",
+      "source": "diisobutylphthalatedibp",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "relation"
+    },
+    {
+      "id": "unit:part_of:testitems",
+      "source": "unit",
+      "relation": "part_of",
+      "target": "testitems",
+      "confidence": "medium",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP Unit ppm ppm ppm ppm ppm ppm ppm ppm ppm ppm",
+      "category": "relation"
+    },
+    {
+      "id": "remark:depends_on:rohs",
+      "source": "remark",
+      "relation": "depends_on",
+      "target": "rohs",
+      "confidence": "medium",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "Remark: Lead in electronic components, which are exempted from (RoHS) the requirements.",
+      "category": "relation"
+    },
+    {
+      "id": "disclaimer:depends_on:test",
+      "source": "disclaimer",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "low",
+      "source_file": "ROHS报告.pdf [part 5]",
+      "context": "Disclaimer: The integration report is not equivalent to the test report.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2039,
+    "output_tokens": 1097,
+    "total_tokens": 3136,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5500,
+    "finish_reason": "stop"
+  }
+}

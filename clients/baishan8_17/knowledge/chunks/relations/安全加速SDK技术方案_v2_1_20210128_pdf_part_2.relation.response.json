@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:智能调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度系统",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "安全加速SDK不再单纯依靠高防IP死扛的方式抗DDoS攻击，而是通过智能调度系统为每个终端提供不同服务节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "antiddos-sdk",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "在使用时用户需要在自身APP中嵌入AntiDDoS-SDK",
+      "category": "relation"
+    },
+    {
+      "id": "antiddos-sdk:part_of:安全加速sdk",
+      "source": "antiddos-sdk",
+      "relation": "part_of",
+      "target": "安全加速sdk",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "安全加速SDK是专门为原生APP应用开发的集防护加速为一体的安全产品，在使用时用户需要在自身APP中嵌入AntiDDoS-SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:is_a:安全加速",
+      "source": "安全加速sdk",
+      "relation": "is_a",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "安全加速SDK是专门为原生APP应用开发的集防护加速为一体的安全产品",
+      "category": "relation"
+    },
+    {
+      "id": "环境安全检测:part_of:antiddos-sdk",
+      "source": "环境安全检测",
+      "relation": "part_of",
+      "target": "antiddos-sdk",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "通过SDK可以精准识别每个终端当前运行环境风险...通过设备信誉模型智能评估设备风险等级",
+      "category": "relation"
+    },
+    {
+      "id": "设备信誉模型:depends_on:环境安全检测",
+      "source": "设备信誉模型",
+      "relation": "depends_on",
+      "target": "环境安全检测",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "通过设备信誉模型智能评估设备风险等级，为智能调度、身份可信识别提供多维度参考数据",
+      "category": "relation"
+    },
+    {
+      "id": "设备信誉模型:enhances:精细化访问控制",
+      "source": "设备信誉模型",
+      "relation": "enhances",
+      "target": "精细化访问控制",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "通过设备信誉模型智能评估设备风险等级，为智能调度、身份可信识别提供多维度参考数据，同时辅以智能入侵检测引擎，标记检测到的风险设备，结合精准访问控制可精准拦截识别出的可疑设备",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度系统:depends_on:设备信誉模型",
+      "source": "智能调度系统",
+      "relation": "depends_on",
+      "target": "设备信誉模型",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "通过设备信誉模型智能评估设备风险等级，为智能调度、身份可信识别提供多维度参考数据",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:融合边缘平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "融合边缘平台",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "整个防护体系包含四大模块，分别是SDK、融合边缘平台、智能分析及云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云端管理平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云端管理平台",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "整个防护体系包含四大模块，分别是SDK、融合边缘平台、智能分析及云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:competes_with:高防ip",
+      "source": "安全加速sdk",
+      "relation": "competes_with",
+      "target": "高防ip",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "安全加速SDK不再单纯依靠高防IP死扛的方式抗DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:competes_with:高防",
+      "source": "安全加速sdk",
+      "relation": "competes_with",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "安全加速SDK不再单纯依靠高防IP死扛的方式抗DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:抗ddos",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "抗ddos",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "安全加速SDK不再单纯依靠高防IP死扛的方式抗DDoS攻击，而是通过智能调度系统为每个终端提供不同服务节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "传统防护...依赖DNS进行域名解析和调度，节点调度生效时间缓慢，缓存机制引起域名解析异常；高防节点资源有限，应对大规模攻击时防护不稳定",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sase",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "基于SASE架构，隐藏业务真实主机，黑客无法在互联网上发起扫描和定向入侵",
+      "category": "relation"
+    },
+    {
+      "id": "antiddos-sdk:is_a:安全加速sdk",
+      "source": "antiddos-sdk",
+      "relation": "is_a",
+      "target": "安全加速sdk",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 2]",
+      "context": "安全加速SDK中嵌入到APP的SDK组件",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1620,
+    "output_tokens": 954,
+    "total_tokens": 2574,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5186,
+    "finish_reason": "stop"
+  }
+}

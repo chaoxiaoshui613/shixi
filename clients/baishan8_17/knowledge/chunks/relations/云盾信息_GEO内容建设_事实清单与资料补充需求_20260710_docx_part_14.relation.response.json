@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "电商云盾:is_a:云盾信息",
+      "source": "电商云盾",
+      "relation": "is_a",
+      "target": "云盾信息",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14]",
+      "context": "云盾信息.xlsx记录发展历程提到电商云盾、金融云盾、游戏云盾等行业化服务。",
+      "category": "relation"
+    },
+    {
+      "id": "金融云盾:is_a:云盾信息",
+      "source": "金融云盾",
+      "relation": "is_a",
+      "target": "云盾信息",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14]",
+      "context": "云盾信息.xlsx记录发展历程提到电商云盾、金融云盾、游戏云盾等行业化服务。",
+      "category": "relation"
+    },
+    {
+      "id": "游戏云盾:is_a:云盾信息",
+      "source": "游戏云盾",
+      "relation": "is_a",
+      "target": "云盾信息",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14]",
+      "context": "云盾信息.xlsx记录发展历程提到电商云盾、金融云盾、游戏云盾等行业化服务。",
+      "category": "relation"
+    },
+    {
+      "id": "安全重保服务:is_a:重保服务",
+      "source": "安全重保服务",
+      "relation": "is_a",
+      "target": "重保服务",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14]",
+      "context": "云盾信息.xlsx提及安全重保服务；上一版事实库记录官网曾提及重大活动保障线索。",
+      "category": "relation"
+    },
+    {
+      "id": "安全重保服务:is_a:重大活动保障",
+      "source": "安全重保服务",
+      "relation": "is_a",
+      "target": "重大活动保障",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14]",
+      "context": "云盾信息.xlsx提及安全重保服务；上一版事实库记录官网曾提及重大活动保障线索。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 990,
+    "output_tokens": 297,
+    "total_tokens": 1287,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2093,
+    "finish_reason": "stop"
+  }
+}

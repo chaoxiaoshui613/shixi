@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_014",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_014_mhz_0",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "In the context of EMC testing, what is the typical frequency range (in MHz) for radiated emission measurements, and how does the unit MHz relate to the test standards?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MHz' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_eutconfigurationontest_1",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the standard configurations for an EUT during EMC testing, and how do they vary across different test types (e.g., radiated emission, ESD, EFT)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EUTConfigurationonTest' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_radiatedemissionmeasurement_2",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the key parameters (e.g., frequency range, measurement distance, antenna types) for radiated emission measurement, and what are the typical pass/fail criteria?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'radiatedemissionmeasurement' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_absorberclamp_3",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What is the operating principle of an absorber clamp, and what frequency range is it designed for measuring conducted emissions on power lines?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'absorberclamp' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_fieldstrengthmeter_4",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the typical specifications (e.g., frequency range, dynamic range, accuracy) of a field strength meter used in EMC testing, and how is it calibrated?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'fieldstrengthmeter' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_voltagefluctuationandflickerme_5",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the standard measurement methods and limits for voltage fluctuation and flicker, and which equipment (e.g., flicker meter) is used?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VoltageFluctuationAndFlickerMeasurement' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_severitylevel_6",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the standard severity levels (e.g., 1, 2, 3, 4) for EMC immunity tests, and how are they defined in terms of test voltage or current?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SeverityLevel' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_airdischarge_7",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the typical test voltages for air discharge ESD testing, and what is the recommended approach speed and distance for the discharge electrode?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AirDischarge' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_contactdischarge_8",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the typical test voltages for contact discharge ESD testing, and what is the required contact pressure and discharge electrode shape?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ContactDischarge' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_testvoltagecontactdischarge_9",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the standard test voltage levels (in kV) for contact discharge in ESD immunity testing, and how do they correspond to severity levels?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestVoltageContactDischarge' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_testvoltageairdischarge_10",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the standard test voltage levels (in kV) for air discharge in ESD immunity testing, and how do they differ from contact discharge levels?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestVoltageAirDischarge' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_operatingconditionofeut_11",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the typical operating conditions (e.g., normal load, standby, full function) for an EUT during EMC testing, and how do they affect test results?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OperatingConditionofEUT' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_dischargetohorizontalcouplingp_12",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What is the purpose of discharging to a horizontal coupling plane, and what are the recommended test setup and discharge points?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DischargeToHorizontalCouplingPlane' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_indirectdischargeforverticalco_13",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What is the purpose of indirect discharge to a vertical coupling plane, and what are the recommended test setup and discharge points?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IndirectDischargeForVerticalCouplingPlane' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_dischargeelectrode_14",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the physical specifications (e.g., tip shape, material, size) of a discharge electrode used in ESD testing, and how do they influence discharge characteristics?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'dischargeelectrode' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_horizontalcouplingplane_15",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the standard dimensions and material of a horizontal coupling plane, and how is it positioned relative to the EUT and ground reference plane?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HorizontalCouplingPlane' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_opencircuitoutputtestvoltage_16",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "How is the open-circuit output test voltage defined and measured in EMC immunity tests, and what is its relationship to the actual voltage applied to the EUT?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OpenCircuitOutputTestVoltage' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_onpowersupplylines_17",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the typical test setups for applying EFT or surge voltages on power supply lines, and what are the coupling/decoupling network requirements?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OnPowerSupplyLines' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_couplingplane_18",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the different types of coupling planes (e.g., horizontal, vertical) used in ESD testing, and what are their specific functions?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'couplingplane' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_singledischarges_19",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What is the recommended number of single discharges per test point in ESD testing, and what is the time interval between discharges?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'singledischarges' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_testmode1_20",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What does Test Mode 1 typically represent in EMC testing (e.g., normal operation, specific function), and how is it selected for different EUT types?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestMode1' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_groundreferenceplane_21",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the standard dimensions, material, and grounding requirements for a ground reference plane in EMC testing, and how does it affect test reproducibility?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'groundreferenceplane' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_acpowerports_22",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the typical EMC tests applied to AC power ports (e.g., ESD, EFT, surge, conducted immunity), and what are the specific test setups and limits?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ACpowerports' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_eftinterferencesignal_23",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the characteristics of an EFT interference signal (e.g., rise time, duration, repetition rate), and how is it generated in test equipment?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EFTinterferencesignal' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_signalline_24",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "What are the typical EMC tests applied to signal lines (e.g., ESD, EFT, surge), and what are the coupling methods and test levels?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SignalLine' in cluster 'cluster_014'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1114,
+    "output_tokens": 1458,
+    "total_tokens": 2572,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11078
+  }
+}

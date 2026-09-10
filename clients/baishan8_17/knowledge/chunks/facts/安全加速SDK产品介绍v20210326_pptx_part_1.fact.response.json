@@ -1,0 +1,254 @@
+{
+  "edges": [
+    {
+      "id": "551acde6",
+      "source": "安全加速sdk",
+      "relation": "has_attribute",
+      "target": "产品介绍文档",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "安全加速SDK产品介绍",
+      "category": "attribute",
+      "raw_target": "产品介绍文档"
+    },
+    {
+      "id": "8253fc41",
+      "source": "安全加速sdk",
+      "relation": "has_attribute",
+      "target": "产品背景、功能架构、应用场景、产品优势、客户案例",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "目录：产品背景、功能&架构、应用场景、产品优势、客户案例",
+      "category": "attribute",
+      "raw_target": "产品背景、功能架构、应用场景、产品优势、客户案例"
+    },
+    {
+      "id": "MemcachedDDoS__--e4c5df94",
+      "source": "memcachedddos攻击",
+      "relation": "has_event",
+      "target": "memcached_ddos攻击峰值达1.7tbps",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "2018年3月一起Memcached DDoS攻击，峰值达1.7 Tbps标志着DDoS攻击T级时代已经来临。",
+      "category": "event",
+      "raw_target": "Memcached DDoS攻击峰值达1.7Tbps"
+    },
+    {
+      "id": "DDoS__--7a5b016f",
+      "source": "ddos攻击",
+      "relation": "has_attribute",
+      "target": "大流量攻击常态化",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "大流量攻击常态化",
+      "category": "attribute",
+      "raw_target": "大流量攻击常态化"
+    },
+    {
+      "id": "CC__--dc897cd4",
+      "source": "cc攻击",
+      "relation": "has_attribute",
+      "target": "攻击精细化",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "CC攻击越来越精细化",
+      "category": "attribute",
+      "raw_target": "攻击精细化"
+    },
+    {
+      "id": "CC__--f6b9dc07",
+      "source": "cc攻击",
+      "relation": "uses",
+      "target": "业务数据",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "IDC、PC、IoT、移动端，深度模拟业务数据发起攻击",
+      "category": "use_case",
+      "raw_target": "业务数据"
+    },
+    {
+      "id": "1b759aa8",
+      "source": "游戏",
+      "relation": "has_attribute",
+      "target": "ddos攻击首选对象",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "游戏行业依然是DDoS攻击的首选对象，其中手机游戏是主要攻击目标。",
+      "category": "attribute",
+      "raw_target": "DDoS攻击首选对象"
+    },
+    {
+      "id": "DDoS__--c414a3e1",
+      "source": "ddos攻击",
+      "relation": "has_attribute",
+      "target": "攻击服务高度自动化",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "DDOS黑色产业链快速演进，攻击服务平台化、自助化，几秒内可实现超大流量攻击。",
+      "category": "attribute",
+      "raw_target": "攻击服务高度自动化"
+    },
+    {
+      "id": "__IDC--7339fd0c",
+      "source": "高防idc",
+      "relation": "has_attribute",
+      "target": "以idc为中心,单点服务能力有上限",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "基于高防IDC防护方案，以IDC为中心，单点服务能力有上限",
+      "category": "attribute",
+      "raw_target": "以IDC为中心，单点服务能力有上限"
+    },
+    {
+      "id": "__IDC--e14357c7",
+      "source": "高防idc",
+      "relation": "has_attribute",
+      "target": "防守方通过肉搏方式对抗",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "防守方通过肉搏的方式对抗，攻击有多大，就储备多大的带宽资源。",
+      "category": "attribute",
+      "raw_target": "防守方通过肉搏方式对抗"
+    },
+    {
+      "id": "__SAAS--019d5ce9",
+      "source": "高防saas",
+      "relation": "has_attribute",
+      "target": "防护前置到边缘防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "基于SAAS云平台，防护前置到边缘防护节点",
+      "category": "attribute",
+      "raw_target": "防护前置到边缘防护节点"
+    },
+    {
+      "id": "__SAAS--5340a2c9",
+      "source": "高防saas",
+      "relation": "uses",
+      "target": "反向代理",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "通过反向代理方式，隐藏被保护对象，进攻方无法获知攻击目标，实现了替身式云防护",
+      "category": "architecture",
+      "raw_target": "反向代理"
+    },
+    {
+      "id": "__SAAS--4e269aa3",
+      "source": "高防saas",
+      "relation": "uses",
+      "target": "节点池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "攻击全部牵引到防御节点，依赖于节点池、调度系统、人机识别算法。",
+      "category": "architecture",
+      "raw_target": "节点池"
+    },
+    {
+      "id": "__SAAS--4db63a1a",
+      "source": "高防saas",
+      "relation": "uses",
+      "target": "调度系统",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "攻击全部牵引到防御节点，依赖于节点池、调度系统、人机识别算法。",
+      "category": "architecture",
+      "raw_target": "调度系统"
+    },
+    {
+      "id": "__SAAS--b33cffda",
+      "source": "高防saas",
+      "relation": "uses",
+      "target": "人机识别算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "攻击全部牵引到防御节点，依赖于节点池、调度系统、人机识别算法。",
+      "category": "architecture",
+      "raw_target": "人机识别算法"
+    },
+    {
+      "id": "d5e9028e",
+      "source": "防护节点",
+      "relation": "has_attribute",
+      "target": "数量有限,单节点防护能力有限",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "防护节点数量有限，攻防资源严重不对等",
+      "category": "attribute",
+      "raw_target": "数量有限，单节点防护能力有限"
+    },
+    {
+      "id": "0a231395",
+      "source": "防护节点",
+      "relation": "has_attribute",
+      "target": "大攻击下节点稳定性差",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "抗海量攻击能力有限，大攻击情况下，节点稳定性差",
+      "category": "attribute",
+      "raw_target": "大攻击下节点稳定性差"
+    },
+    {
+      "id": "ca70645a",
+      "source": "调度系统",
+      "relation": "has_attribute",
+      "target": "节点调度分配集中化,宕机切换延迟高",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "节点调度分配集中化，节点宕机切换延迟高，对客户业务影响面大",
+      "category": "attribute",
+      "raw_target": "节点调度分配集中化，宕机切换延迟高"
+    },
+    {
+      "id": "c18f8780",
+      "source": "防护策略",
+      "relation": "has_attribute",
+      "target": "依赖人工设置,漏防误防严重",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "CC粗颗粒度防护，依赖人工设置防护策略，漏防、误防严重",
+      "category": "attribute",
+      "raw_target": "依赖人工设置，漏防误防严重"
+    },
+    {
+      "id": "86928e2d",
+      "source": "清洗能力",
+      "relation": "has_attribute",
+      "target": "防护能力依赖带宽大小和清洗能力,成本高",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "防护能力依赖带宽大小和清洗能力，防护成本高",
+      "category": "attribute",
+      "raw_target": "防护能力依赖带宽大小和清洗能力，成本高"
+    },
+    {
+      "id": "DNS__--dae7713e",
+      "source": "dns解析",
+      "relation": "has_attribute",
+      "target": "生效慢,缓存机制下节点切换延迟高",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "DNS解析生效慢，缓存机制下节点切换延迟高",
+      "category": "attribute",
+      "raw_target": "生效慢，缓存机制下节点切换延迟高"
+    },
+    {
+      "id": "DNS__--f337fd2f",
+      "source": "dns解析",
+      "relation": "has_attribute",
+      "target": "节点被暴露,有劫持和查询攻击风险",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "context": "通过DNS解析，节点被暴露，更有DNS解析劫持、查询攻击风险",
+      "category": "attribute",
+      "raw_target": "节点被暴露，有劫持和查询攻击风险"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2336,
+    "output_tokens": 1335,
+    "total_tokens": 3671,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7233,
+    "finish_reason": "stop"
+  }
+}

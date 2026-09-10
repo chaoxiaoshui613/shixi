@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_007",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_007_sybase_0",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Sybase数据库支持哪些高级功能（如分区、压缩、内存计算）以及其最新版本和许可模式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sybase' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_db2_1",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "DB2在云环境（如IBM Cloud）中的部署选项有哪些，以及其与主流分析工具（如SAP、Tableau）的集成能力如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'db2' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_informix_2",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Informix在物联网或嵌入式场景中的典型应用案例有哪些，以及其与IBM其他数据库产品（如DB2）的迁移路径是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'informix' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_apache_3",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Apache HTTP Server的模块化架构中，哪些模块（如mod_ssl、mod_proxy）对安全性和性能至关重要，以及如何配置反向代理？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'apache' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_iis_4",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "IIS支持哪些版本（如IIS 10）以及其与Windows Server的集成特性（如ARR、Web Deploy）有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iis' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_tomcat_5",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Tomcat的线程池和连接器配置（如NIO、APR）如何影响高并发性能，以及其与Spring Boot的嵌入式部署有何区别？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'tomcat' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007__net_6",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": ".NET框架与.NET Core/.NET 5+在跨平台支持和性能上的关键差异是什么，以及如何选择适合的版本？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '.net' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_perl_7",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Perl在渗透测试中除了编写脚本外，还有哪些常用模块（如LWP、Net::RawIP）用于网络攻击模拟？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'perl' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_python_8",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Python在安全自动化中常用的库（如Scapy、Requests）有哪些，以及其与渗透测试框架（如Metasploit）的集成方式？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'python' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_yundun______9",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "YUNDUN盾眼实验室与白山云其他安全产品（如零信任Access）如何协同工作，以及其最新研究成果有哪些？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'yundun盾眼实验室' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_nc_10",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "nc（Netcat）在渗透测试中除了端口扫描和反弹shell外，还有哪些高级用法（如加密传输、代理）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'nc' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_sqlmap_11",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Sqlmap支持哪些数据库类型（如MySQL、Oracle）以及如何绕过WAF进行SQL注入测试？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sqlmap' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_metasploit_12",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Metasploit的模块化架构（如exploit、payload、post）如何组织，以及其与CVE漏洞库的更新机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'metasploit' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_powersploit_13",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "PowerSploit在Windows渗透测试中的典型攻击链（如权限提升、横向移动）有哪些，以及如何检测其活动？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powersploit' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_hydra_14",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Hydra支持哪些协议（如SSH、RDP、HTTP）以及如何配置多线程和代理以提高破解效率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'hydra' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_johntheripper_15",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "John the Ripper支持哪些哈希类型（如MD5、bcrypt）以及如何利用规则和字典进行高效破解？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'johntheripper' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_mimikatz_16",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "mimikatz在Windows凭据提取中的常见攻击场景（如Pass-the-Hash）有哪些，以及如何防御此类攻击？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'mimikatz' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_burpsuite_17",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Burp Suite的专业版和社区版在功能上有哪些差异，以及其扩展插件（如BApp Store）如何增强测试能力？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'burpsuite' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_owaspzap_18",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "OWASP ZAP的主动扫描和被动扫描的区别是什么，以及如何配置其与CI/CD流程集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'owaspzap' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_fiddler_19",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Fiddler如何捕获HTTPS流量（如证书安装）以及其脚本（FiddlerScript）如何自定义请求修改？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'fiddler' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_______access2_0_20",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "白山云零信任Access 2.0相比1.0版本新增了哪些功能（如设备合规检查、动态访问控制）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云零信任access2.0' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_gartner_21",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Gartner在零信任网络访问（ZTNA）领域的魔力象限报告中，白山云等厂商的定位如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'gartner' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_idc_22",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "IDC关于中国零信任安全市场的预测数据中，白山云的市场份额和增长趋势如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'idc' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_forresterresearch_23",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Forrester提出的零信任模型（如ZTA）与白山云零信任Access的架构有何对应关系？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'forresterresearch' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007____access_24",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "白山云零信任Access的部署架构（如网关模式、客户端模式）有哪些，以及其与现有网络（如VPN）的集成方式？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云access' in cluster 'cluster_007'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 957,
+    "output_tokens": 1376,
+    "total_tokens": 2333,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11155
+  }
+}

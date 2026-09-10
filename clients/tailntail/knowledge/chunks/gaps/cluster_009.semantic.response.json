@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_009",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_009________0",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "器体スイッチの定格電流・電圧、および耐久回数（機械的・電気的寿命）はどのような仕様ですか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '器体スイッチ' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______________1",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "器体スイッチの操作方式には具体的にどのような種類（例：押しボタン、レバー、タッチ式）があり、それぞれの特徴や用途は何ですか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '器体スイッチの操作の方式' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______________2",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "接点材料（例：銀合金、金メッキ）の選択基準は何ですか？また、材料ごとの導電性、耐摩耗性、コストの違いはどのように評価されますか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '器体スイッチの接点の材料' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______3",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "外郭材料（例：ABS樹脂、ステンレス鋼）の選定基準は何ですか？また、材料ごとの耐熱性、耐衝撃性、防水性などの特性はどのように異なりますか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '外郭の材料' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009____4",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "この製品の主な用途（例：家庭用、業務用、屋外使用）は何ですか？また、用途に応じて必要な規格や性能要件はどのように変わりますか？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用途' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009________________5",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "電源電線と器体との接続方式（例：コネクタ、端子台、直結）にはどのような種類があり、それぞれの利点・欠点（防水性、メンテナンス性、コスト）は何ですか？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '電源電線と器体との接続の方式' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______6",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "二重絶縁の具体的な構造（例：基本絶縁と補助絶縁の組み合わせ）と、それによって達成される保護等級（例：クラスII）は何ですか？また、関連する安全規格（例：IEC 60335-1）は何ですか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '二重絶縁' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009________7",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "このモーターの定格出力、回転数範囲、効率、騒音レベル、および寿命はどのような仕様ですか？また、ブラシ付きモーターと比較した場合の利点は何ですか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无刷直流电机' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______8",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "減震構造の具体的な設計（例：防振ゴム、バネ、質量ダンパー）はどのようなものですか？また、その効果をどのように測定・評価していますか？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '减震结构' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______9",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "外巻き縁加工の具体的な工程、必要な設備、および品質管理方法は何ですか？また、内巻き縁加工と比較した場合の強度、耐久性、コストの違いは何ですか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '外卷边工艺' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______10",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "内巻き縁加工の具体的な工程、必要な設備、および品質管理方法は何ですか？また、外巻き縁加工と比較した場合の強度、耐久性、コストの違いは何ですか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内卷边工艺' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______11",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "余塩素除去率の測定方法（例：JIS規格）と、製品の公称値（例：90%以上）は何ですか？また、除去率に影響する要因（水温、流量、使用期間）は何ですか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '余氯去除率' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______12",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "濾材の具体的な種類（例：活性炭、セラミック、中空糸膜）とその配合比はどのように決定されますか？また、配合比が濾過性能（除去率、流量）に与える影響は何ですか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '滤材配比' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______13",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "流路設計の具体的な構造（例：配管径、曲がり、バッフル）はどのようなものですか？また、流路設計が流量、圧力損失、騒音に与える影響は何ですか？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '流道设计' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______14",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "浄水と汚水を分離する具体的なメカニズム（例：隔壁、弁、重力分離）はどのようなものですか？また、分離効率をどのようにテスト・検証していますか？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '净污分离' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_____15",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "汚水タンクの容量、材質、および清掃方法は何ですか？また、タンクの交換や廃棄に関する要件はありますか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '污水箱' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_____16",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "浄水タンクの容量、材質、および衛生管理（例：抗菌処理）はどのようなものですか？また、タンクの交換やメンテナンスの頻度はどのくらいですか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '净水箱' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009________17",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "物理構造フィルターの具体的な種類（例：メッシュ、不織布、セラミック）と、その孔径や除去対象（例：濁り、細菌）は何ですか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '物理结构过滤' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_ce_18",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "CEマーキングを取得するために適用されるEU指令（例：低電圧指令、EMC指令、RoHS指令）は具体的にどれですか？また、適合性評価手順（モジュール）はどのようなものですか？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CE' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_attestationofcompliance_19",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "この製品の適合証明書（Attestation of Compliance）はどの機関が発行し、どのような試験項目（例：安全性、EMC）が含まれていますか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AttestationofCompliance' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_electromagneticcompatibility_20",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "この製品のEMC性能（放射エミッション、イミュニティ）はどのような試験規格（例：EN 55014-1、EN 61000-4-2）に適合していますか？また、具体的な試験結果（例：放射レベル）はありますか？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ElectromagneticCompatibility' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_emcdirective_21",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "EMC指令2014/30/EUの適用範囲と、この製品が該当するクラス（例：クラスB）は何ですか？また、指令への適合を証明するために必要な書類は何ですか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EMCdirective' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_hut2012522-1ec_22",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "テストレポートHUT2012522-1ECはどの試験機関が発行し、どのような試験項目（例：安全性、EMC）が含まれていますか？また、レポートの有効期限や更新条件はありますか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HUT2012522-1EC' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_ecconformitydeclaration_23",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "EC適合宣言書にはどのような情報（製品名、指令、規格、製造者情報）が含まれ、誰が署名する必要がありますか？また、宣言書の保管期間はどのくらいですか？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ECconformitydeclaration' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_cemarking_24",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "CEマーキングのサイズ、位置、および表示方法（例：レーザー刻印、ラベル）に関する要件は何ですか？また、マーキングを貼付する前に必要な手続きは何ですか？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CEmarking' in cluster 'cluster_009'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1483,
+    "output_tokens": 1930,
+    "total_tokens": 3413,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 18093
+  }
+}

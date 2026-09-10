@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_020",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_020_____0",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "大数据技术具体用于哪些安全分析场景，例如威胁检测、行为分析或日志关联分析？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大数据' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_ai___1",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "AI技术具体应用于哪些安全防护功能，例如入侵检测、恶意流量识别或自动化响应？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI技术' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______2",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "性能优化功能具体包括哪些前端优化和链路优化措施，例如缓存策略、压缩算法或路由优化？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '性能优化' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______3",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "添加网站时，用户需要准备哪些前置条件，例如域名备案、源站可达性验证或SSL证书？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '添加网站' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______4",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "加速域名支持泛域名，具体支持哪些通配符规则，以及泛域名与具体域名在配置上有何区别？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加速域名' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______5",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "业务列表支持哪些批量操作，例如批量启用、禁用或删除多个网站业务？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '业务列表' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______6",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "技术支持团队提供哪些服务渠道（如工单、电话、在线聊天）以及响应时间SLA是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '技术支持' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______7",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "源站配置中，如何设置多个源站IP或域名，以及是否支持源站健康检查或自动故障转移？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源站配置' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______8",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "网站加速支持哪些协议类型（如HTTP、HTTPS、WebSocket），以及是否支持HTTP/2或QUIC？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '协议类型' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______9",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "监听端口支持哪些自定义端口范围，以及是否支持非标准端口（如8080、8443）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '监听端口' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______10",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "取源协议支持哪些选项（如HTTP、HTTPS），以及如何配置源站SSL证书验证？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '取源协议' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020________11",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "负载均衡方式支持哪些策略（如轮询、加权轮询、最少连接），以及如何配置权重？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '负载均衡方式' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_cookie___12",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "COOKIE粘住功能如何配置，例如Cookie名称、过期时间，以及是否支持基于会话的粘性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'COOKIE粘住' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______13",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "回源设置中，如何配置回源超时、重试次数以及回源失败时的降级策略？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源设置' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______14",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "源站类型支持IP和域名，两者在配置和性能上有何区别，以及是否支持IPv6源站？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源站类型' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020________15",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "源站线路类型支持哪些主备模式（如单主、多主、主备切换），以及如何配置故障切换条件？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源站线路类型' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______16",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "主备线路的切换机制是什么，例如自动探测源站健康状态并切换，还是需要手动干预？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '主备线路' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______17",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "域名审核的流程和时长是怎样的，以及审核不通过时用户如何修改并重新提交？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '域名审核' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______18",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "接入方式除了CNAME和NS模式，是否还有其他模式（如API接入或代理接入）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '接入方式' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_cname___19",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "CNAME模式下，用户需要如何配置DNS记录，以及CNAME解析生效时间通常为多久？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CNAME模式' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_cname___20",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "CNAME域名是否支持自定义别名，以及是否提供多个CNAME域名用于负载均衡或容灾？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CNAME域名' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_ns___21",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "NS模式下，用户需要将域名的NS记录指向哪些DNS服务器，以及是否支持DNSSEC？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'NS模式' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_______22",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "显隐性转发支持哪些重定向类型（如301、302），以及是否支持路径级转发或URL重写？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '显隐性转发' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020______23",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "源站设置中，如何配置多个源站地址和端口，以及是否支持源站权重或优先级？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源站设置' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020___host_24",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "回源HOST的默认值是什么，以及如何自定义回源HOST以匹配源站虚拟主机配置？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源HOST' in cluster 'cluster_020'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1380,
+    "output_tokens": 1240,
+    "total_tokens": 2620,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9484
+  }
+}

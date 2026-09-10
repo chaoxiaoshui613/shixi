@@ -1,0 +1,222 @@
+{
+  "edges": [
+    {
+      "id": "cors跨域共享设置不严:is_a:不安全的配置",
+      "source": "cors跨域共享设置不严",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为CORS跨域共享设置不严",
+      "category": "relation"
+    },
+    {
+      "id": "jquery版本漏洞:is_a:不安全的配置",
+      "source": "jquery版本漏洞",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为jQuery 版本漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "robots文件配置:is_a:不安全的配置",
+      "source": "robots文件配置",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为Robots文件配置（互联网应用）",
+      "category": "relation"
+    },
+    {
+      "id": "会话管理:is_a:不安全的配置",
+      "source": "会话管理",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为会话管理",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息直接写入cookie:is_a:不安全的配置",
+      "source": "登录信息直接写入cookie",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为登录信息直接写入cookie",
+      "category": "relation"
+    },
+    {
+      "id": "会话固定:is_a:不安全的配置",
+      "source": "会话固定",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为会话固定",
+      "category": "relation"
+    },
+    {
+      "id": "账号可同时登陆:is_a:不安全的配置",
+      "source": "账号可同时登陆",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为账号可同时登陆",
+      "category": "relation"
+    },
+    {
+      "id": "未启用会话超时功能:is_a:不安全的配置",
+      "source": "未启用会话超时功能",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为未启用会话超时功能",
+      "category": "relation"
+    },
+    {
+      "id": "cookie属性安全:is_a:不安全的配置",
+      "source": "cookie属性安全",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为cookie属性安全",
+      "category": "relation"
+    },
+    {
+      "id": "会话标识未更新:is_a:会话管理",
+      "source": "会话标识未更新",
+      "relation": "is_a",
+      "target": "会话管理",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为会话管理；反序列化漏洞为会话标识未更新",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-032任意代码执行:is_a:不安全的配置",
+      "source": "struts2s2-032任意代码执行",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为Struts2 S2-032任意代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-019远程代码执行:is_a:不安全的配置",
+      "source": "struts2s2-019远程代码执行",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为Struts2 S2-019 远程代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:is_a:不安全的配置",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "不安全的配置为Oracle WebLogic Server远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "用户账户可重复:is_a:逻辑权限",
+      "source": "用户账户可重复",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "逻辑权限为用户账户可重复",
+      "category": "relation"
+    },
+    {
+      "id": "弱口令:is_a:逻辑权限",
+      "source": "弱口令",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "逻辑权限为弱口令",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的错误提示:is_a:逻辑权限",
+      "source": "不安全的错误提示",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "逻辑权限为不安全的错误提示（单独提示账户、密码错误等）",
+      "category": "relation"
+    },
+    {
+      "id": "垂直越权访问:is_a:垂直越权",
+      "source": "垂直越权访问",
+      "relation": "is_a",
+      "target": "垂直越权",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "垂直越权访问为中",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-032任意代码执行:is_a:远程代码执行",
+      "source": "struts2s2-032任意代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "Struts2 S2-032任意代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-019远程代码执行:is_a:远程代码执行",
+      "source": "struts2s2-019远程代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "Struts2 S2-019 远程代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:is_a:远程代码执行",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "Oracle WebLogic Server远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "会话固定:depends_on:会话标识未更新",
+      "source": "会话固定",
+      "relation": "depends_on",
+      "target": "会话标识未更新",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 6]",
+      "context": "会话固定攻击通常利用会话标识未更新",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1457,
+    "output_tokens": 1163,
+    "total_tokens": 2620,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5452,
+    "finish_reason": "stop"
+  }
+}

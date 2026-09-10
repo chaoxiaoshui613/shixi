@@ -1,0 +1,131 @@
+[
+  {
+    "type": "text",
+    "text": "一般的域名业务为七层转发，在web安全加速那边添加配置接入",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "而用户的实际业务是通过：ip+端口 这种形式访问的，属于四层业务",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "如： 1.1.1.1:80",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "**Q:所有ip+端口形式访问的都是四层业务吗？**",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "A：不是的，如果用户的ip+端口的访问形式是直接在浏览器中输入的，那么也是属于七层的，比如在浏览器中输入：[http://1.1.1.2:80/index.html](http://1.1.1.2:80/index.html) 这种，属于七层业务，且无法接入我司防护",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "只有在app内，api接口调用，或者软件内部，直接针对 ip+端口发起网络请求的业务，属于四层业务，比如在代码中：socket（1.1.1.2,80），这种业务可以接入，通过tcp安全加速来接入",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "**Q:什么样的四层业务客户可以接入我们？**",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "A:业务可以修改代码，本身具有一定的代码修改能力的客户才行，因为四层转发要修改软件内部代码",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "**Q:代码中如何修改？**",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "A:有两种方式：",
+    "page_idx": 0
+  },
+  {
+    "type": "list",
+    "list_items": [
+      "- 在代码中原本直接发起网络请求的地方，将原本对源ip+端口发起网络请求的代码，改成对 cname值 +端口发起网络请求",
+      "- 先在代码中，通过代码将cname值解析出来高防ip，接着在原本发起网络请求的地方，对解析出来的高防ip+端口发起网络请求，此方法，要新增监听代码，来实时判断cname值解析的ip是否有变动"
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "**Q:如何接入四层业务？**",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "A:",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "第一步，开通tcp套餐，分配节点，根据用户业务形态，分配海外或者国内节点，套餐默认转发规则为50条，扩容50条一组起步",
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/5bf47fd13b189dd4bfae7801656319de02e773aef1c8e6fdbf6e33a6d1112393.jpg",
+    "image_caption": [],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "第二步，添加转发规则",
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/0db491882c23a143a12acffc73ce7ba35caeea3850c664690506053dbd70be68.jpg",
+    "image_caption": [],
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/6a5eb052f06ecab567bad6d362cc24c71f38a3df354aebbef063c219e54ada66.jpg",
+    "image_caption": [],
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/fc8bd6956772cf08db899c46e2092d391b7cd6bc97f6e9459e60c21e7a2a7271.jpg",
+    "image_caption": [],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "第三步，解析，每个tcp套餐都有一个cname值，将此cname值提供给客户，需要客户在代码中进行代码的调整",
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/9f1b9569147761319cfc65fbe711ae09af80c134204ee9f937178ca5d17a37ab.jpg",
+    "image_caption": [],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "第四步，测试，我们能做的是测试节点到源端口是否通，通的即可，业务需要用户自行测试，可以通过日志来联调，排查用户转发是否正常",
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "日志：tcp-access-xxxx-xx-xx",
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/50ef7a9233be16ea1710d78ad600a2fae9b05229b0131c07c73d5cdcddf81b8b.jpg",
+    "image_caption": [],
+    "page_idx": 0
+  }
+]

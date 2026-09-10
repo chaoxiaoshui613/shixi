@@ -1,0 +1,563 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\baishan8_17 --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Relation Extraction — baishan8_17
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Loaded graph: 1610 entities, 2898 edges
+
+[1/4] Building prompts...
+  241 prompt(s)
+       918 chars |  38 entities | 08-云盾Web安全加速.pptx [part 1]
+       885 chars |  51 entities | 08-云盾Web安全加速.pptx [part 2]
+       994 chars |  75 entities | 08-云盾Web安全加速.pptx [part 3]
+       994 chars |  35 entities | 08-云盾Web安全加速.pptx [part 4]
+       479 chars |  50 entities | 08-云盾Web安全加速.pptx [part 5]
+       830 chars |  28 entities | 4层业务接入操作手册.docx
+       160 chars |  14 entities | CCRC信息安全安全运维服务资质-三级.pdf
+       147 chars |  12 entities | CCRC信息安全应急处理服务资质-三级.pdf
+       160 chars |  15 entities | CCRC信息安全风险评估服务资质-三级.pdf
+       158 chars |  10 entities | demo用例漏扫报告模板.pdf
+       911 chars |  31 entities | SDK接入流程v2.3.pdf [part 1]
+       456 chars |  22 entities | SDK接入流程v2.3.pdf [part 2]
+       920 chars |  36 entities | SDK接入流程v2.3.pdf [part 3]
+       879 chars |  32 entities | SDK接入流程v2.3.pdf [part 4]
+       820 chars |  29 entities | SDK接入流程v2.3.pdf [part 5]
+       764 chars |  21 entities | SDK接入流程v2.3.pdf [part 6]
+       278 chars |  10 entities | SDK接入流程v2.3.pdf [part 7]
+       784 chars |  21 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 1]
+       878 chars |  17 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 2]
+       987 chars |  22 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 3]
+     1,059 chars |  17 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 4]
+       906 chars |  15 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 5]
+     1,063 chars |  21 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 6]
+       876 chars |  29 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 7]
+       984 chars |  28 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 8]
+       753 chars |  19 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 9]
+       310 chars |  10 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 10]
+       734 chars |  18 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 11]
+       839 chars |  15 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 12]
+       792 chars |  12 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 13]
+       529 chars |  28 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 14]
+       626 chars |  19 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 15]
+       641 chars |  25 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 16]
+     1,021 chars |  24 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 17]
+       587 chars |  23 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 18]
+       465 chars |  20 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 19]
+       994 chars |  34 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 20]
+       704 chars |  17 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 21]
+       986 chars |  41 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 22]
+       993 chars |  48 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 23]
+       206 chars |  15 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 24]
+       995 chars |  29 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 25]
+       406 chars |  20 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 26]
+       996 chars |  38 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 27]
+       497 chars |  23 entities | Web安全加速技术白皮书 v2.0 20200423.docx [part 28]
+        51 chars |   8 entities | Web安全加速操作手册.pdf [part 1]
+       972 chars |  33 entities | Web安全加速操作手册.pdf [part 2]
+       951 chars |  51 entities | Web安全加速操作手册.pdf [part 3]
+       725 chars |  27 entities | Web安全加速操作手册.pdf [part 4]
+       806 chars |  19 entities | Web安全加速操作手册.pdf [part 5]
+       775 chars |  39 entities | Web安全加速操作手册.pdf [part 6]
+       969 chars |  32 entities | Web安全加速操作手册.pdf [part 7]
+       950 chars |  49 entities | Web安全加速操作手册.pdf [part 8]
+       904 chars |  37 entities | Web安全加速操作手册.pdf [part 9]
+       958 chars |  43 entities | Web安全加速操作手册.pdf [part 10]
+       318 chars |  20 entities | Web安全加速操作手册.pdf [part 11]
+       835 chars |  27 entities | Web安全加速操作手册.pdf [part 12]
+       994 chars |  35 entities | Web安全加速操作手册.pdf [part 13]
+       986 chars |  36 entities | Web安全加速操作手册.pdf [part 14]
+        53 chars |   7 entities | Web安全加速操作手册.pdf [part 15]
+       999 chars |  35 entities | Web安全加速操作手册.pdf [part 16]
+       193 chars |   8 entities | Web安全加速操作手册.pdf [part 17]
+     1,068 chars |  28 entities | Web安全加速操作手册.pdf [part 18]
+       848 chars |  37 entities | Web安全加速操作手册.pdf [part 19]
+       700 chars |  29 entities | Web安全加速操作手册.pdf [part 20]
+       980 chars |  38 entities | Web安全加速操作手册.pdf [part 21]
+       658 chars |  20 entities | Web安全加速操作手册.pdf [part 22]
+       869 chars |  30 entities | Web安全加速操作手册.pdf [part 23]
+       995 chars |  44 entities | Web安全加速操作手册.pdf [part 24]
+       928 chars |  22 entities | Web安全加速操作手册.pdf [part 25]
+       744 chars |  60 entities | Web安全加速操作手册.pdf [part 26]
+       938 chars |  52 entities | Web安全加速操作手册.pdf [part 27]
+        64 chars |   5 entities | Web安全加速操作手册.pdf [part 28]
+       804 chars |  32 entities | Web安全加速解决方案.pdf [part 1]
+       867 chars |  32 entities | Web安全加速解决方案.pdf [part 2]
+       904 chars |  47 entities | Web安全加速解决方案.pdf [part 3]
+       982 chars |  63 entities | Web安全加速解决方案.pdf [part 4]
+       914 chars |  57 entities | Web安全加速解决方案.pdf [part 5]
+       640 chars |  36 entities | Web安全加速解决方案.pdf [part 6]
+       692 chars |  19 entities | Web安全加速解决方案.pdf [part 7]
+       878 chars |  40 entities | Web安全加速解决方案.pdf [part 8]
+       102 chars |   9 entities | XXX公司互联网暴露面检测报告模版.docx
+       146 chars |   3 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 1]
+       951 chars |  34 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 2]
+       459 chars |  27 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 3]
+     1,034 chars |  35 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 4]
+       454 chars |  16 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]
+       574 chars |  78 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 6]
+       890 chars |  77 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 7]
+       998 chars |  85 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 8]
+     1,055 chars |  74 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 9]
+       948 chars |  65 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]
+       788 chars |  56 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]
+       701 chars |  56 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 12]
+     1,032 chars |  56 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]
+       450 chars |  15 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14]
+       681 chars |  15 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 15]
+       470 chars |  41 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]
+       661 chars |  41 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 17]
+       906 chars |  21 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 18]
+       710 chars |  59 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 19]
+       767 chars |  58 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 20]
+       594 chars |  60 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]
+       815 chars |  60 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22]
+       974 chars |  61 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 23]
+     1,080 chars |  72 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 24]
+       974 chars |  67 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]
+     1,011 chars |  78 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]
+     1,066 chars |  67 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]
+     1,011 chars |  52 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]
+       944 chars |  56 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]
+     1,010 chars |  57 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]
+       979 chars |  69 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 31]
+       254 chars |  24 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]
+     1,000 chars |  73 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 33]
+     1,083 chars |  94 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 34]
+       167 chars |  28 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 35]
+     1,005 chars |  59 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 36]
+     1,049 chars |  71 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 37]
+     1,050 chars |  73 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 38]
+       396 chars |  36 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 39]
+       727 chars |  36 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 40]
+       871 chars |  36 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]
+       961 chars |  35 entities | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 42]
+       560 chars |  17 entities | 安全加速SDK产品介绍v20210326.pptx [part 1]
+       441 chars |  20 entities | 安全加速SDK产品介绍v20210326.pptx [part 2]
+       984 chars |  52 entities | 安全加速SDK产品介绍v20210326.pptx [part 3]
+     1,068 chars |  50 entities | 安全加速SDK产品介绍v20210326.pptx [part 4]
+     1,059 chars |  45 entities | 安全加速SDK产品介绍v20210326.pptx [part 5]
+     1,069 chars |  54 entities | 安全加速SDK产品介绍v20210326.pptx [part 6]
+       919 chars |  27 entities | 安全加速SDK产品介绍v20210326.pptx [part 7]
+       747 chars |  38 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 1]
+       876 chars |  32 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 2]
+       929 chars |  46 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 3]
+       978 chars |  38 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 4]
+       392 chars |  23 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 5]
+       820 chars |  27 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 6]
+       464 chars |   3 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 7]
+       824 chars |  49 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 8]
+     1,081 chars |  42 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 9]
+       388 chars |  21 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 10]
+       849 chars |  37 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 11]
+       508 chars |  28 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 12]
+     1,056 chars |  41 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 13]
+       962 chars |  44 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 14]
+       821 chars |  39 entities | 安全加速SDK技术方案 v2.1 20210128.pdf [part 15]
+       907 chars |  45 entities | 安全服务一页纸.pdf
+       793 chars |  56 entities | 白山YUNDUN安全服务整体介绍.pdf [part 1]
+       935 chars |  55 entities | 白山YUNDUN安全服务整体介绍.pdf [part 2]
+       856 chars |  37 entities | 白山YUNDUN安全服务整体介绍.pdf [part 3]
+       939 chars |  28 entities | 白山YUNDUN安全服务整体介绍.pdf [part 4]
+       967 chars |  45 entities | 白山YUNDUN安全服务整体介绍.pdf [part 5]
+       759 chars |  27 entities | 白山YUNDUN安全服务整体介绍.pdf [part 6]
+       894 chars |  19 entities | 白山YUNDUN安全服务整体介绍.pdf [part 7]
+       984 chars |  29 entities | 白山YUNDUN安全服务整体介绍.pdf [part 8]
+       729 chars |  47 entities | 白山YUNDUN安全服务整体介绍.pdf [part 9]
+       594 chars |  34 entities | 白山YUNDUN安全服务整体介绍.pdf [part 10]
+       943 chars |  28 entities | 白山YUNDUN安全服务整体介绍.pdf [part 11]
+       842 chars |  24 entities | 白山YUNDUN安全服务整体介绍.pdf [part 12]
+       525 chars |  14 entities | 白山YUNDUN安全服务整体介绍.pdf [part 13]
+       122 chars |   9 entities | 白山云渗透测试报告模板（demo）.pdf
+        49 chars |   5 entities | 白山云渗透测试服务技术白皮书.pdf [part 1]
+       956 chars |  13 entities | 白山云渗透测试服务技术白皮书.pdf [part 2]
+     1,045 chars |  15 entities | 白山云渗透测试服务技术白皮书.pdf [part 3]
+       562 chars |  13 entities | 白山云渗透测试服务技术白皮书.pdf [part 4]
+       956 chars |  13 entities | 白山云渗透测试服务技术白皮书.pdf [part 5]
+     1,045 chars |  15 entities | 白山云渗透测试服务技术白皮书.pdf [part 6]
+       911 chars |  23 entities | 白山云渗透测试服务技术白皮书.pdf [part 7]
+       820 chars |  16 entities | 白山云渗透测试服务技术白皮书.pdf [part 8]
+       967 chars |  26 entities | 白山云渗透测试服务技术白皮书.pdf [part 9]
+       944 chars |  15 entities | 白山云渗透测试服务技术白皮书.pdf [part 10]
+       897 chars |  42 entities | 白山云渗透测试服务技术白皮书.pdf [part 11]
+       935 chars |  17 entities | 白山云渗透测试服务技术白皮书.pdf [part 12]
+       952 chars |  20 entities | 白山云渗透测试服务技术白皮书.pdf [part 13]
+       906 chars |  20 entities | 白山云渗透测试服务技术白皮书.pdf [part 14]
+       912 chars |  26 entities | 白山云渗透测试服务技术白皮书.pdf [part 15]
+       779 chars |  24 entities | 白山云渗透测试服务技术白皮书.pdf [part 16]
+       751 chars |  16 entities | 白山云渗透测试服务技术白皮书.pdf [part 17]
+       962 chars |  77 entities | 白山云渗透测试服务技术白皮书.pdf [part 18]
+       367 chars |  36 entities | 白山云渗透测试服务技术白皮书.pdf [part 19]
+     1,083 chars |  91 entities | 白山云渗透测试服务技术白皮书.pdf [part 20]
+       240 chars |  19 entities | 白山云渗透测试服务技术白皮书.pdf [part 21]
+     1,077 chars |  57 entities | 白山云渗透测试服务技术白皮书.pdf [part 22]
+       511 chars |  27 entities | 白山云渗透测试服务技术白皮书.pdf [part 23]
+     1,041 chars |  49 entities | 白山云渗透测试服务技术白皮书.pdf [part 24]
+     1,029 chars |  51 entities | 白山云渗透测试服务技术白皮书.pdf [part 25]
+       788 chars |  44 entities | 白山云渗透测试服务技术白皮书.pdf [part 26]
+       651 chars |   9 entities | 白山云渗透测试服务技术白皮书.pdf [part 27]
+       586 chars |  13 entities | 白山云渗透测试服务技术白皮书.pdf [part 28]
+       612 chars |  19 entities | 白山云渗透测试服务技术白皮书.pdf [part 29]
+       807 chars |  23 entities | 白山云渗透测试服务方案.pptx [part 1]
+       880 chars |  74 entities | 白山云渗透测试服务方案.pptx [part 2]
+       916 chars |  69 entities | 白山云渗透测试服务方案.pptx [part 3]
+       902 chars |  52 entities | 白山云渗透测试服务方案.pptx [part 4]
+       963 chars |  45 entities | 白山云渗透测试服务方案.pptx [part 5]
+       591 chars |  31 entities | 白山云渗透测试服务方案.pptx [part 6]
+       571 chars |  39 entities | 白山云渗透测试服务方案.pptx [part 7]
+       745 chars |  57 entities | 白山云渗透测试服务方案.pptx [part 8]
+       609 chars |  53 entities | 白山云渗透测试服务方案.pptx [part 9]
+     1,075 chars |  40 entities | 白山云渗透测试服务方案.pptx [part 10]
+       222 chars |  16 entities | 白山云渗透测试服务方案.pptx [part 11]
+     1,076 chars |  48 entities | 白山云渗透测试服务方案.pptx [part 12]
+       285 chars |  17 entities | 白山云渗透测试服务方案.pptx [part 13]
+     1,033 chars |  53 entities | 白山云渗透测试服务方案.pptx [part 14]
+       967 chars |  27 entities | 白山云渗透测试服务方案.pptx [part 15]
+       949 chars |  27 entities | 白山云渗透测试服务方案.pptx [part 16]
+       830 chars |  22 entities | 白山云渗透测试服务方案.pptx [part 17]
+       815 chars |  26 entities | 白山云零信任Access2.0.pdf [part 1]
+       757 chars |  23 entities | 白山云零信任Access2.0.pdf [part 2]
+       865 chars |   8 entities | 白山云零信任Access2.0.pdf [part 3]
+       999 chars |  45 entities | 白山云零信任Access2.0.pdf [part 4]
+       973 chars |  44 entities | 白山云零信任Access2.0.pdf [part 5]
+     1,024 chars |  12 entities | 白山云零信任Access2.0.pdf [part 7]
+       263 chars |   6 entities | 白山云零信任Access2.0.pdf [part 8]
+     1,058 chars |  12 entities | 白山云零信任Access2.0.pdf [part 9]
+       958 chars |  26 entities | 白山云零信任Access2.0.pdf [part 10]
+       659 chars |  49 entities | 白山云零信任Access2.0.pdf [part 11]
+       795 chars |  22 entities | 白山云零信任Access2.0.pdf [part 12]
+       938 chars |  37 entities | 白山云零信任Access2.0.pdf [part 13]
+     1,076 chars |  24 entities | 白山云零信任Access2.0.pdf [part 14]
+       149 chars |   8 entities | 白山云零信任Access2.0.pdf [part 15]
+     1,000 chars |  34 entities | 白山云零信任Access2.0.pdf [part 16]
+       953 chars |  37 entities | 白山云零信任Access2.0.pdf [part 17]
+       994 chars |  41 entities | 白山云零信任Access2.0.pdf [part 18]
+       838 chars |  22 entities | 白山云零信任Access2.0.pdf [part 19]
+       991 chars |  54 entities | 白山云零信任Access2.0.pdf [part 20]
+       257 chars |   6 entities | 白山云零信任Access2.0.pdf [part 21]
+       116 chars |  14 entities | 白山云零信任Access2.0竞品比对.pdf
+       943 chars |  17 entities | 白山云零信任客户案例概览-20221205.pdf [part 1]
+       958 chars |  37 entities | 白山云零信任客户案例概览-20221205.pdf [part 2]
+       905 chars |  44 entities | 白山云零信任客户案例概览-20221205.pdf [part 3]
+       841 chars |  39 entities | 白山云零信任客户案例概览-20221205.pdf [part 4]
+       800 chars |  57 entities | 白山互联网暴露面检测服务.pdf [part 1]
+       939 chars |  56 entities | 白山互联网暴露面检测服务.pdf [part 2]
+       673 chars |  18 entities | 白山互联网暴露面检测服务.pdf [part 3]
+       926 chars |  28 entities | 白山互联网暴露面检测服务.pdf [part 4]
+       884 chars |  44 entities | 白山互联网暴露面检测服务.pdf [part 5]
+       595 chars |  32 entities | 白山互联网暴露面检测服务.pdf [part 6]
+       978 chars |  32 entities | 白山互联网暴露面检测服务.pdf [part 7]
+       976 chars |  26 entities | 白山互联网暴露面检测服务.pdf [part 8]
+       181 chars |  11 entities | 白山互联网暴露面检测服务.pdf [part 9]
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/241] 08-云盾Web安全加速.pptx [part 1] ... 37 relations (3583 tok, 8656ms)
+  [2/241] 08-云盾Web安全加速.pptx [part 2] ... 14 relations (2774 tok, 3967ms)
+  [3/241] 08-云盾Web安全加速.pptx [part 3] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+167 relations (10777 tok, 34454ms)
+  [4/241] 08-云盾Web安全加速.pptx [part 4] ... 20 relations (2748 tok, 5608ms)
+  [5/241] 08-云盾Web安全加速.pptx [part 5] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+31 relations (4481 tok, 11218ms)
+  [6/241] 4层业务接入操作手册.docx ... 10 relations (2111 tok, 3297ms)
+  [7/241] CCRC信息安全安全运维服务资质-三级.pdf ... 4 relations (1001 tok, 1469ms)
+  [8/241] CCRC信息安全应急处理服务资质-三级.pdf ... 4 relations (953 tok, 2327ms)
+  [9/241] CCRC信息安全风险评估服务资质-三级.pdf ... 6 relations (1125 tok, 2639ms)
+  [10/241] demo用例漏扫报告模板.pdf ... 2 relations (796 tok, 1250ms)
+  [11/241] SDK接入流程v2.3.pdf [part 1] ... 15 relations (2311 tok, 5047ms)
+  [12/241] SDK接入流程v2.3.pdf [part 2] ... 13 relations (1808 tok, 3844ms)
+  [13/241] SDK接入流程v2.3.pdf [part 3] ... 40 relations (3707 tok, 10327ms)
+  [14/241] SDK接入流程v2.3.pdf [part 4] ... 19 relations (2338 tok, 4516ms)
+  [15/241] SDK接入流程v2.3.pdf [part 5] ... 11 relations (1836 tok, 2702ms)
+  [16/241] SDK接入流程v2.3.pdf [part 6] ... 7 relations (1578 tok, 2454ms)
+  [17/241] SDK接入流程v2.3.pdf [part 7] ... 4 relations (961 tok, 1750ms)
+  [18/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 1] ... 11 relations (1916 tok, 3500ms)
+  [19/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 2] ...   [WARN] 3 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+8 relations (2015 tok, 3750ms)
+  [20/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 3] ... 18 relations (2567 tok, 5297ms)
+  [21/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 4] ... 17 relations (2369 tok, 5422ms)
+  [22/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 5] ... 9 relations (1803 tok, 3093ms)
+  [23/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 6] ... 10 relations (1979 tok, 3375ms)
+  [24/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 7] ... 18 relations (2803 tok, 5969ms)
+  [25/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 8] ... 14 relations (2298 tok, 3516ms)
+  [26/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 9] ... 8 relations (1774 tok, 3235ms)
+  [27/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 10] ... 7 relations (1146 tok, 2313ms)
+  [28/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 11] ... 13 relations (1842 tok, 3391ms)
+  [29/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 12] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+7 relations (1784 tok, 3032ms)
+  [30/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 13] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+11 relations (1857 tok, 4125ms)
+  [31/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 14] ... 17 relations (2481 tok, 5484ms)
+  [32/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 15] ... 12 relations (1889 tok, 3969ms)
+  [33/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 16] ... 0 relations (1287 tok, 625ms)
+  [34/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 17] ... 16 relations (2776 tok, 6702ms)
+  [35/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 18] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+9 relations (1797 tok, 3000ms)
+  [36/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 19] ... 9 relations (1603 tok, 3452ms)
+  [37/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 20] ... 22 relations (2881 tok, 6156ms)
+  [38/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 21] ... 14 relations (2082 tok, 4813ms)
+  [39/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 22] ... 18 relations (2944 tok, 5187ms)
+  [40/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 23] ... 24 relations (3388 tok, 6733ms)
+  [41/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 24] ... 4 relations (1026 tok, 1266ms)
+  [42/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 25] ... 20 relations (2589 tok, 5750ms)
+  [43/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 26] ... 4 relations (1273 tok, 1733ms)
+  [44/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 27] ... 14 relations (2506 tok, 4842ms)
+  [45/241] Web安全加速技术白皮书 v2.0 20200423.docx [part 28] ... 36 relations (2747 tok, 7812ms)
+  [46/241] Web安全加速操作手册.pdf [part 1] ... 5 relations (981 tok, 2297ms)
+  [47/241] Web安全加速操作手册.pdf [part 2] ... 34 relations (3632 tok, 9250ms)
+  [48/241] Web安全加速操作手册.pdf [part 3] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+31 relations (3787 tok, 8015ms)
+  [49/241] Web安全加速操作手册.pdf [part 4] ... 6 relations (1657 tok, 2125ms)
+  [50/241] Web安全加速操作手册.pdf [part 5] ... 11 relations (2046 tok, 4170ms)
+  [51/241] Web安全加速操作手册.pdf [part 6] ... 22 relations (3147 tok, 6766ms)
+  [52/241] Web安全加速操作手册.pdf [part 7] ... 14 relations (2346 tok, 3670ms)
+  [53/241] Web安全加速操作手册.pdf [part 8] ... 18 relations (3294 tok, 6516ms)
+  [54/241] Web安全加速操作手册.pdf [part 9] ... 11 relations (2335 tok, 3172ms)
+  [55/241] Web安全加速操作手册.pdf [part 10] ...   [WARN] 3 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+11 relations (2678 tok, 4234ms)
+  [56/241] Web安全加速操作手册.pdf [part 11] ... 6 relations (1367 tok, 2000ms)
+  [57/241] Web安全加速操作手册.pdf [part 12] ... 16 relations (2442 tok, 5218ms)
+  [58/241] Web安全加速操作手册.pdf [part 13] ... 17 relations (2798 tok, 4858ms)
+  [59/241] Web安全加速操作手册.pdf [part 14] ... 18 relations (2749 tok, 4875ms)
+  [60/241] Web安全加速操作手册.pdf [part 15] ... 3 relations (747 tok, 1452ms)
+  [61/241] Web安全加速操作手册.pdf [part 16] ... 26 relations (3292 tok, 8187ms)
+  [62/241] Web安全加速操作手册.pdf [part 17] ... 6 relations (991 tok, 1875ms)
+  [63/241] Web安全加速操作手册.pdf [part 18] ... 22 relations (2687 tok, 5733ms)
+  [64/241] Web安全加速操作手册.pdf [part 19] ... 20 relations (2787 tok, 5108ms)
+  [65/241] Web安全加速操作手册.pdf [part 20] ... 16 relations (2263 tok, 4156ms)
+  [66/241] Web安全加速操作手册.pdf [part 21] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+17 relations (2869 tok, 5313ms)
+  [67/241] Web安全加速操作手册.pdf [part 22] ... 7 relations (1702 tok, 2390ms)
+  [68/241] Web安全加速操作手册.pdf [part 23] ... 8 relations (2057 tok, 3577ms)
+  [69/241] Web安全加速操作手册.pdf [part 24] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+33 relations (4205 tok, 10780ms)
+  [70/241] Web安全加速操作手册.pdf [part 25] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+7 relations (1902 tok, 2389ms)
+  [71/241] Web安全加速操作手册.pdf [part 26] ... 40 relations (4544 tok, 11000ms)
+  [72/241] Web安全加速操作手册.pdf [part 27] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+41 relations (4634 tok, 11454ms)
+  [73/241] Web安全加速操作手册.pdf [part 28] ... 1 relations (581 tok, 672ms)
+  [74/241] Web安全加速解决方案.pdf [part 1] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+9 relations (2153 tok, 3438ms)
+  [75/241] Web安全加速解决方案.pdf [part 2] ... 19 relations (2605 tok, 5610ms)
+  [76/241] Web安全加速解决方案.pdf [part 3] ... 14 relations (2817 tok, 3640ms)
+  [77/241] Web安全加速解决方案.pdf [part 4] ... 49 relations (4779 tok, 10875ms)
+  [78/241] Web安全加速解决方案.pdf [part 5] ... 25 relations (3481 tok, 5625ms)
+  [79/241] Web安全加速解决方案.pdf [part 6] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+12 relations (2337 tok, 4170ms)
+  [80/241] Web安全加速解决方案.pdf [part 7] ... 26 relations (2929 tok, 7907ms)
+  [81/241] Web安全加速解决方案.pdf [part 8] ... 22 relations (3050 tok, 6156ms)
+  [82/241] XXX公司互联网暴露面检测报告模版.docx ... 4 relations (804 tok, 1750ms)
+  [83/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 1] ... 0 relations (550 tok, 1077ms)
+  [84/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 2] ...   [WARN] 172 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+2 relations (9846 tok, 33704ms)
+  [85/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 3] ... 11 relations (1963 tok, 3390ms)
+  [86/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 4] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+5 relations (2186 tok, 2391ms)
+  [87/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5] ... 9 relations (1571 tok, 3905ms)
+  [88/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 6] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+40 relations (5514 tok, 12406ms)
+  [89/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 7] ... 37 relations (6021 tok, 14079ms)
+  [90/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 8] ... 38 relations (5364 tok, 10156ms)
+  [91/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 9] ... 34 relations (5375 tok, 11000ms)
+  [92/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10] ...   [WARN] 6 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+35 relations (4886 tok, 10327ms)
+  [93/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11] ...   [WARN] 9 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+155 relations (10406 tok, 34266ms)
+  [94/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 12] ... 28 relations (4527 tok, 9827ms)
+  [95/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13] ... 88 relations (10584 tok, 33233ms)
+  [96/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14] ... 5 relations (1287 tok, 2093ms)
+  [97/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 15] ... 5 relations (1434 tok, 2547ms)
+  [98/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16] ... 12 relations (2313 tok, 4266ms)
+  [99/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 17] ... 10 relations (2280 tok, 3327ms)
+  [100/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 18] ... 0 relations (1365 tok, 1109ms)
+  [101/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 19] ... 18 relations (3330 tok, 6358ms)
+  [102/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 20] ... 96 relations (10295 tok, 33593ms)
+  [103/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21] ...   [WARN] 27 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+22 relations (5467 tok, 14358ms)
+  [104/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22] ...   [WARN] 32 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+7 relations (4830 tok, 10797ms)
+  [105/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 23] ... 0 relations (2380 tok, 547ms)
+  [106/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 24] ... 0 relations (2662 tok, 1781ms)
+  [107/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25] ... 12 relations (3227 tok, 4421ms)
+  [108/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26] ... 10 relations (3249 tok, 3219ms)
+  [109/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27] ... 10 relations (3151 tok, 3061ms)
+  [110/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28] ... 9 relations (2652 tok, 2905ms)
+  [111/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29] ... 10 relations (2729 tok, 2891ms)
+  [112/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30] ... 11 relations (2850 tok, 3141ms)
+  [113/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 31] ... 8 relations (2899 tok, 2391ms)
+  [114/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32] ... 10 relations (1598 tok, 3390ms)
+  [115/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 33] ... 0 relations (2611 tok, 1030ms)
+  [116/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 34] ...   [WARN] 6 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+26 relations (5004 tok, 8233ms)
+  [117/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 35] ... 0 relations (1113 tok, 561ms)
+  [118/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 36] ... 55 relations (5793 tok, 15016ms)
+  [119/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 37] ... 0 relations (2695 tok, 610ms)
+  [120/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 38] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+42 relations (6687 tok, 17452ms)
+  [121/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 39] ... 0 relations (1604 tok, 562ms)
+  [122/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 40] ... 0 relations (1796 tok, 1422ms)
+  [123/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41] ... 9 relations (2616 tok, 4545ms)
+  [124/241] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 42] ... 22 relations (4110 tok, 9734ms)
+  [125/241] 安全加速SDK产品介绍v20210326.pptx [part 1] ... 5 relations (1346 tok, 1766ms)
+  [126/241] 安全加速SDK产品介绍v20210326.pptx [part 2] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+9 relations (1535 tok, 2936ms)
+  [127/241] 安全加速SDK产品介绍v20210326.pptx [part 3] ...   [WARN] 3 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+109 relations (7993 tok, 26561ms)
+  [128/241] 安全加速SDK产品介绍v20210326.pptx [part 4] ...   [WARN] 12 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+126 relations (8824 tok, 28296ms)
+  [129/241] 安全加速SDK产品介绍v20210326.pptx [part 5] ... 201 relations (10037 tok, 32202ms)
+  [130/241] 安全加速SDK产品介绍v20210326.pptx [part 6] ... 94 relations (7710 tok, 23031ms)
+  [131/241] 安全加速SDK产品介绍v20210326.pptx [part 7] ... 19 relations (2563 tok, 5500ms)
+  [132/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 1] ... 208 relations (9886 tok, 33047ms)
+  [133/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 2] ... 16 relations (2574 tok, 5186ms)
+  [134/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 3] ... 20 relations (3180 tok, 6030ms)
+  [135/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 4] ... 34 relations (3434 tok, 7828ms)
+  [136/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 5] ... 11 relations (1775 tok, 3641ms)
+  [137/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 6] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+18 relations (2710 tok, 5640ms)
+  [138/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 7] ... 0 relations (781 tok, 733ms)
+  [139/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 8] ... 30 relations (3246 tok, 7125ms)
+  [140/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 9] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+17 relations (2782 tok, 4579ms)
+  [141/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 10] ... 7 relations (1572 tok, 3000ms)
+  [142/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 11] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+36 relations (3607 tok, 9250ms)
+  [143/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 12] ... 18 relations (2129 tok, 4157ms)
+  [144/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 13] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+40 relations (4370 tok, 11233ms)
+  [145/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 14] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+15 relations (2910 tok, 4860ms)
+  [146/241] 安全加速SDK技术方案 v2.1 20210128.pdf [part 15] ... 14 relations (2475 tok, 4000ms)
+  [147/241] 安全服务一页纸.pdf ...   [WARN] 3 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+153 relations (10144 tok, 33266ms)
+  [148/241] 白山YUNDUN安全服务整体介绍.pdf [part 1] ... 53 relations (5734 tok, 15077ms)
+  [149/241] 白山YUNDUN安全服务整体介绍.pdf [part 2] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+39 relations (5053 tok, 12250ms)
+  [150/241] 白山YUNDUN安全服务整体介绍.pdf [part 3] ... 24 relations (3138 tok, 6406ms)
+  [151/241] 白山YUNDUN安全服务整体介绍.pdf [part 4] ... 21 relations (2838 tok, 5436ms)
+  [152/241] 白山YUNDUN安全服务整体介绍.pdf [part 5] ... 32 relations (3486 tok, 7108ms)
+  [153/241] 白山YUNDUN安全服务整体介绍.pdf [part 6] ... 19 relations (2378 tok, 4530ms)
+  [154/241] 白山YUNDUN安全服务整体介绍.pdf [part 7] ... 5 relations (1594 tok, 1781ms)
+  [155/241] 白山YUNDUN安全服务整体介绍.pdf [part 8] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+17 relations (2500 tok, 5202ms)
+  [156/241] 白山YUNDUN安全服务整体介绍.pdf [part 9] ... 22 relations (3077 tok, 5172ms)
+  [157/241] 白山YUNDUN安全服务整体介绍.pdf [part 10] ... 7 relations (1869 tok, 2422ms)
+  [158/241] 白山YUNDUN安全服务整体介绍.pdf [part 11] ... 20 relations (2764 tok, 6407ms)
+  [159/241] 白山YUNDUN安全服务整体介绍.pdf [part 12] ... 15 relations (2596 tok, 5671ms)
+  [160/241] 白山YUNDUN安全服务整体介绍.pdf [part 13] ... 7 relations (1429 tok, 2561ms)
+  [161/241] 白山云渗透测试报告模板（demo）.pdf ... 6 relations (967 tok, 2235ms)
+  [162/241] 白山云渗透测试服务技术白皮书.pdf [part 1] ... 0 relations (579 tok, 1188ms)
+  [163/241] 白山云渗透测试服务技术白皮书.pdf [part 2] ... 9 relations (1258 tok, 3077ms)
+  [164/241] 白山云渗透测试服务技术白皮书.pdf [part 3] ... 7 relations (1189 tok, 2641ms)
+  [165/241] 白山云渗透测试服务技术白皮书.pdf [part 4] ... 0 relations (848 tok, 1171ms)
+  [166/241] 白山云渗透测试服务技术白皮书.pdf [part 5] ... 10 relations (1250 tok, 3422ms)
+  [167/241] 白山云渗透测试服务技术白皮书.pdf [part 6] ... 7 relations (1215 tok, 1983ms)
+  [168/241] 白山云渗透测试服务技术白皮书.pdf [part 7] ... 6 relations (1537 tok, 2046ms)
+  [169/241] 白山云渗透测试服务技术白皮书.pdf [part 8] ... 12 relations (1893 tok, 4171ms)
+  [170/241] 白山云渗透测试服务技术白皮书.pdf [part 9] ... 15 relations (2310 tok, 3828ms)
+  [171/241] 白山云渗透测试服务技术白皮书.pdf [part 10] ... 17 relations (2135 tok, 4468ms)
+  [172/241] 白山云渗透测试服务技术白皮书.pdf [part 11] ...   [WARN] 12 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+31 relations (4309 tok, 11233ms)
+  [173/241] 白山云渗透测试服务技术白皮书.pdf [part 12] ... 11 relations (2064 tok, 3672ms)
+  [174/241] 白山云渗透测试服务技术白皮书.pdf [part 13] ... 19 relations (2549 tok, 5297ms)
+  [175/241] 白山云渗透测试服务技术白皮书.pdf [part 14] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+13 relations (2154 tok, 4171ms)
+  [176/241] 白山云渗透测试服务技术白皮书.pdf [part 15] ... 20 relations (2454 tok, 4640ms)
+  [177/241] 白山云渗透测试服务技术白皮书.pdf [part 16] ... 6 relations (1671 tok, 2250ms)
+  [178/241] 白山云渗透测试服务技术白皮书.pdf [part 17] ... 7 relations (1489 tok, 2468ms)
+  [179/241] 白山云渗透测试服务技术白皮书.pdf [part 18] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+120 relations (11031 tok, 34108ms)
+  [180/241] 白山云渗透测试服务技术白皮书.pdf [part 19] ... 19 relations (2598 tok, 5702ms)
+  [181/241] 白山云渗透测试服务技术白皮书.pdf [part 20] ... 0 relations (3213 tok, 733ms)
+  [182/241] 白山云渗透测试服务技术白皮书.pdf [part 21] ... 7 relations (1453 tok, 3469ms)
+  [183/241] 白山云渗透测试服务技术白皮书.pdf [part 22] ... 0 relations (2529 tok, 860ms)
+  [184/241] 白山云渗透测试服务技术白皮书.pdf [part 23] ... 7 relations (1777 tok, 3233ms)
+  [185/241] 白山云渗透测试服务技术白皮书.pdf [part 24] ... 0 relations (2149 tok, 1108ms)
+  [186/241] 白山云渗透测试服务技术白皮书.pdf [part 25] ... 0 relations (2198 tok, 1500ms)
+  [187/241] 白山云渗透测试服务技术白皮书.pdf [part 26] ... 9 relations (2670 tok, 4702ms)
+  [188/241] 白山云渗透测试服务技术白皮书.pdf [part 27] ... 2 relations (1064 tok, 2250ms)
+  [189/241] 白山云渗透测试服务技术白皮书.pdf [part 28] ... 5 relations (1522 tok, 4032ms)
+  [190/241] 白山云渗透测试服务技术白皮书.pdf [part 29] ... 6 relations (1419 tok, 2342ms)
+  [191/241] 白山云渗透测试服务方案.pptx [part 1] ... 7 relations (1745 tok, 2407ms)
+  [192/241] 白山云渗透测试服务方案.pptx [part 2] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+62 relations (5401 tok, 11968ms)
+  [193/241] 白山云渗透测试服务方案.pptx [part 3] ... 54 relations (10701 tok, 34296ms)
+  [194/241] 白山云渗透测试服务方案.pptx [part 4] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+147 relations (10360 tok, 32140ms)
+  [195/241] 白山云渗透测试服务方案.pptx [part 5] ... 37 relations (4269 tok, 8890ms)
+  [196/241] 白山云渗透测试服务方案.pptx [part 6] ... 21 relations (2620 tok, 5452ms)
+  [197/241] 白山云渗透测试服务方案.pptx [part 7] ... 32 relations (3095 tok, 6625ms)
+  [198/241] 白山云渗透测试服务方案.pptx [part 8] ... 44 relations (6957 tok, 20016ms)
+  [199/241] 白山云渗透测试服务方案.pptx [part 9] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+40 relations (3830 tok, 8125ms)
+  [200/241] 白山云渗透测试服务方案.pptx [part 10] ... 16 relations (2732 tok, 4108ms)
+  [201/241] 白山云渗透测试服务方案.pptx [part 11] ... 7 relations (1329 tok, 2094ms)
+  [202/241] 白山云渗透测试服务方案.pptx [part 12] ... 66 relations (5799 tok, 14656ms)
+  [203/241] 白山云渗透测试服务方案.pptx [part 13] ... 6 relations (1304 tok, 2203ms)
+  [204/241] 白山云渗透测试服务方案.pptx [part 14] ...   [WARN] 3 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+131 relations (10359 tok, 33891ms)
+  [205/241] 白山云渗透测试服务方案.pptx [part 15] ... 18 relations (2655 tok, 4843ms)
+  [206/241] 白山云渗透测试服务方案.pptx [part 16] ... 25 relations (2879 tok, 6125ms)
+  [207/241] 白山云渗透测试服务方案.pptx [part 17] ... 6 relations (1658 tok, 1968ms)
+  [208/241] 白山云零信任Access2.0.pdf [part 1] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+18 relations (2215 tok, 4046ms)
+  [209/241] 白山云零信任Access2.0.pdf [part 2] ... 18 relations (2080 tok, 4202ms)
+  [210/241] 白山云零信任Access2.0.pdf [part 3] ... 6 relations (1266 tok, 1875ms)
+  [211/241] 白山云零信任Access2.0.pdf [part 4] ... 19 relations (2961 tok, 4875ms)
+  [212/241] 白山云零信任Access2.0.pdf [part 5] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+151 relations (10231 tok, 33842ms)
+  [213/241] 白山云零信任Access2.0.pdf [part 7] ... 9 relations (1730 tok, 2858ms)
+  [214/241] 白山云零信任Access2.0.pdf [part 8] ... 0 relations (667 tok, 844ms)
+  [215/241] 白山云零信任Access2.0.pdf [part 9] ... 8 relations (1768 tok, 3562ms)
+  [216/241] 白山云零信任Access2.0.pdf [part 10] ... 6 relations (1844 tok, 1968ms)
+  [217/241] 白山云零信任Access2.0.pdf [part 11] ... 30 relations (3216 tok, 6327ms)
+  [218/241] 白山云零信任Access2.0.pdf [part 12] ... 17 relations (2209 tok, 3811ms)
+  [219/241] 白山云零信任Access2.0.pdf [part 13] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+18 relations (2741 tok, 4656ms)
+  [220/241] 白山云零信任Access2.0.pdf [part 14] ... 20 relations (2648 tok, 5327ms)
+  [221/241] 白山云零信任Access2.0.pdf [part 15] ... 1 relations (753 tok, 750ms)
+  [222/241] 白山云零信任Access2.0.pdf [part 16] ... 22 relations (2861 tok, 5390ms)
+  [223/241] 白山云零信任Access2.0.pdf [part 17] ... 24 relations (3099 tok, 6031ms)
+  [224/241] 白山云零信任Access2.0.pdf [part 18] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+26 relations (3413 tok, 6717ms)
+  [225/241] 白山云零信任Access2.0.pdf [part 19] ... 9 relations (1851 tok, 2438ms)
+  [226/241] 白山云零信任Access2.0.pdf [part 20] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+140 relations (10401 tok, 32875ms)
+  [227/241] 白山云零信任Access2.0.pdf [part 21] ... 0 relations (690 tok, 797ms)
+  [228/241] 白山云零信任Access2.0竞品比对.pdf ... 3 relations (984 tok, 2092ms)
+  [229/241] 白山云零信任客户案例概览-20221205.pdf [part 1] ... 21 relations (2308 tok, 5031ms)
+  [230/241] 白山云零信任客户案例概览-20221205.pdf [part 2] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+19 relations (2955 tok, 5531ms)
+  [231/241] 白山云零信任客户案例概览-20221205.pdf [part 3] ... 22 relations (3374 tok, 6452ms)
+  [232/241] 白山云零信任客户案例概览-20221205.pdf [part 4] ...   [WARN] 4 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+24 relations (3369 tok, 7093ms)
+  [233/241] 白山互联网暴露面检测服务.pdf [part 1] ...   [WARN] 14 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+90 relations (10391 tok, 34500ms)
+  [234/241] 白山互联网暴露面检测服务.pdf [part 2] ... 32 relations (4286 tok, 9046ms)
+  [235/241] 白山互联网暴露面检测服务.pdf [part 3] ... 11 relations (1643 tok, 2577ms)
+  [236/241] 白山互联网暴露面检测服务.pdf [part 4] ... 21 relations (2958 tok, 6156ms)
+  [237/241] 白山互联网暴露面检测服务.pdf [part 5] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+21 relations (3102 tok, 5015ms)
+  [238/241] 白山互联网暴露面检测服务.pdf [part 6] ... 22 relations (2521 tok, 5047ms)
+  [239/241] 白山互联网暴露面检测服务.pdf [part 7] ... 13 relations (2567 tok, 4750ms)
+  [240/241] 白山互联网暴露面检测服务.pdf [part 8] ... 3 relations (1753 tok, 1625ms)
+  [241/241] 白山互联网暴露面检测服务.pdf [part 9] ... 0 relations (735 tok, 2359ms)
+
+  Raw relations: 5727
+
+[3/4] Deduplicating...
+  5727 -> 3628
+  [INFO] dropped 41 dated co-occurrence relation(s)
+
+[4/4] Merging into graph...
+
+  Graph: 1610 entities, 6485 edges (+3587 new)
+
+--- Token / Cost ---
+  Input:   385,788
+  Output:  357,633
+  Total:   743,421
+  Cost:   1.82 (DeepSeek Flash 1/4 per M)
+  Time:   2079s
+Done. -> knowledge_graph.json

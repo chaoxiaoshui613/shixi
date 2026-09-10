@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "299fa01b",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "has_attribute",
+      "target": "专利号zl2020_2_2134759.2",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利名称为“一种宠物脚踏智能饮水机”，专利号为ZL2020 2 2134759.2",
+      "category": "attribute",
+      "raw_target": "专利号ZL2020 2 2134759.2"
+    },
+    {
+      "id": "d8f45fe2",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "attribute",
+      "raw_target": "专利权人"
+    },
+    {
+      "id": "f423c882",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "has_event",
+      "target": "专利授权公告",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "授权公告日为2021年08月03日",
+      "category": "event",
+      "raw_target": "专利授权公告"
+    },
+    {
+      "id": "8dec3b31",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "complies_with",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "该文件为一份实用新型专利证书，专利名称为“一种宠物脚踏智能饮水机”",
+      "category": "compliance",
+      "raw_target": "实用新型专利"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1295,
+    "output_tokens": 253,
+    "total_tokens": 1548,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2531,
+    "finish_reason": "stop"
+  }
+}

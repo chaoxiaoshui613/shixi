@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_001",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_001_windowssdk_0",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What specific Windows versions and development frameworks (e.g., .NET, Win32, UWP) are supported by the WindowsSDK, and what are the key APIs or components included?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WindowsSDK' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001__waf_1",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What types of attacks (e.g., SQL injection, XSS, DDoS) can the cloud WAF detect and block, and what are its performance limits (e.g., QPS, latency)?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云WAF' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001__________2",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the typical use cases for the precise access control module, and what granularity of control (e.g., user, IP, session) does it support?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精准访问控制模块' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_yundun_______3",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What types of threat intelligence (e.g., IP reputation, malware signatures, C2 domains) are included in the YUNDUN threat intelligence library, and how frequently is it updated?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUN的威胁情报库' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_yundundns_____4",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "How does the YUNDUN DNS scheduling system determine the optimal edge node IP, and what factors (e.g., geographic proximity, server load, network latency) are considered?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNDNS调度系统' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001________5",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What specific information (e.g., user location, server health, network conditions) does the intelligent scheduling system use to select the optimal edge and central nodes, and how does it integrate with the DNS scheduling system?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能调度系统' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_yundun______6",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What caching and acceleration capabilities do YUNDUN cloud security nodes provide, and what are their performance metrics (e.g., cache hit ratio, throughput)?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUN云安全节点' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_https_____7",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What encryption protocols (e.g., TLS 1.2, TLS 1.3) and certificate management features are supported by HTTPS secure acceleration, and how does it optimize performance while maintaining security?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTPS安全加速' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_yundundns_____8",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What security features (e.g., DNSSEC, anti-DDoS, anti-hijacking) are included in YUNDUN DNS secure acceleration, and how does it improve resolution speed?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNDNS安全加速' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_yundundns_9",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the key features and technical specifications of the YUNDUN DNS server, such as supported record types, TTL ranges, and API availability?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUNDNS' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_dnspod_10",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "How does DNSpod integrate with YUNDUN's DNS services, and what are the differences in features and pricing compared to YUNDUN DNS?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DNSpod' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001___dns_11",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the key features and limitations of 新网DNS, and how does it compare to YUNDUN DNS in terms of security and performance?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新网DNS' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001___dns_12",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the key features and limitations of 万网DNS, and how does it compare to YUNDUN DNS in terms of security and performance?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '万网DNS' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001___dns_____13",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What features are included in the free DNS secure acceleration service, and what are the limitations (e.g., QPS, number of domains) compared to paid versions?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '免费DNS安全加速' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______14",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the full range of products and services offered by 上海云盾, and what is its market positioning compared to other cloud security providers?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '上海云盾' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______15",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What specific security and acceleration features are included in the 云安全加速 product category, and what are the typical deployment scenarios?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云安全加速' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______16",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the different tiers of paid packages for Web security acceleration, and what are the pricing, features, and target customers for each tier?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '付费版套餐' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_tcp____-__ip_17",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What special port requirements does the TCP secure acceleration high-defense IP support, and what are the DDoS protection capabilities and pricing?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP安全加速-高防IP' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001___ip___18",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the key features of the high-defense IP packages, including DDoS protection capacity, number of IPs, and pricing?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防IP套餐' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_yundun_____19",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What categories of sensitive words are included in the YUNDUN default word library, and how is it updated to adapt to new threats?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUN默认词库' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_atd_____20",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "How does the ATD intelligent engine classify bot programs, and what types of bots (e.g., search engine crawlers, malicious bots) can it distinguish?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ATD智能引擎' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_yundun___21",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What does the default YUNDUN WAF interception page look like, and can it be customized by users?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUN页面' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_tcp_______22",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the key features and performance metrics of the TCP secure acceleration package, and what protocols (e.g., TCP, UDP) does it support?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP安全加速套餐' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______23",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What management features does the 云盾控制台 provide (e.g., real-time monitoring, configuration, reporting), and how does it integrate with other YUNDUN products?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云盾控制台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____24",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the relationship between 白山云 and YUNDUN, and what edge cloud services does 白山云 offer that complement or compete with YUNDUN's products?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云' in cluster 'cluster_001'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1045,
+    "output_tokens": 1476,
+    "total_tokens": 2521,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10483
+  }
+}

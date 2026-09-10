@@ -1,0 +1,48 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.document_routing.orchestrator --client-dir E:\work\doc2geo\clients\tailntail_8_14_1 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Document routing - tailntail_8_14_1
+============================================================
+  40 document(s) detected
+  [1/40] AS013 PSE 证书.pdf ... brief (llm)
+  [2/40] C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx ... full (llm)
+  [3/40] CE 证书.pdf ... brief (llm; warning: brief is 420 characters; preferred maximum is 320)
+  [4/40] CE报告.pdf ... brief (llm; warning: brief is 390 characters; preferred maximum is 320)
+  [5/40] FCC报告.pdf ... brief (llm-repaired)
+  [6/40] ROHS 证书.pdf ... brief (llm; warning: brief is 367 characters; preferred maximum is 320)
+  [7/40] ROHS报告.pdf ... brief (llm-repaired)
+  [8/40] 一种可伸缩调节的夹取器.pdf ... brief (llm)
+  [9/40] 一种可旋转排污的宠物饮水器.pdf ... brief (llm)
+  [10/40] 一种宠物投食器用倾倒警报装置专利.pdf ... brief (llm)
+  [11/40] 一种宠物烘干箱专利.pdf ... brief (llm)
+  [12/40] 一种宠物脚踏智能饮水机专利.pdf ... brief (llm)
+  [13/40] 一种感应式宠物饮水机.pdf ... brief (llm)
+  [14/40] 一种打翻后不溢水的宠物喂水装置.pdf ... brief (llm)
+  [15/40] 一种拾取器的夹头装置新型专利.pdf ... brief (llm)
+  [16/40] 一种新型宠物喂食器专利.pdf ... brief (llm)
+  [17/40] 一种逗猫棒专利.pdf ... brief (llm)
+  [18/40] 公司简介.docx ... full (llm)
+  [19/40] 典型合作客户画像&地域分布.xlsx ... full (llm)
+  [20/40] 品牌愿景.docx ... full (llm)
+  [21/40] 实验室测试数据摘要.xlsx ... brief (llm)
+  [22/40] 宠物喂养用水粮碗专利.pdf ... brief (llm)
+  [23/40] 宠物喂水器专利.pdf ... brief (llm)
+  [24/40] 宠物喂食器专利.pdf ... brief (llm)
+  [25/40] 宠物喂食器（B）专利.pdf ... brief (llm)
+  [26/40] 宠物饮水机专利.pdf ... brief (llm)
+  [27/40] 宠物饮水机新型专利.pdf ... brief (llm)
+  [28/40] 客户成功故事素材.xlsx ... full (llm)
+  [29/40] 智造实力.docx ... full (llm)
+  [30/40] 核心优势.docx ... full (llm)
+  [31/40] 海外仓布局&交货周期&售后框架.xlsx ... brief (llm)
+  [32/40] 滤盒专利.pdf ... brief (llm)
+  [33/40] 现有国际认证清单.xlsx ... full (llm)
+  [34/40] 用于拾取器的伸缩管专利.pdf ... brief (llm)
+  [35/40] 电源盒专利.pdf ... brief (llm)
+  [36/40] 简述&里程碑&故事.xlsx ... full (llm)
+  [37/40] 联系方式.docx ... full (llm)
+  [38/40] 部分专利与产品对应表（可对外展示）.xlsx ... full (llm)
+  [39/40] 除臭盒可充电专利.pdf ... brief (llm)
+  [40/40] 饮水机（旋涡式）专利.pdf ... brief (llm)
+  Routed sections: 40
+  Summary: full=11, brief=29, fallback_full=0

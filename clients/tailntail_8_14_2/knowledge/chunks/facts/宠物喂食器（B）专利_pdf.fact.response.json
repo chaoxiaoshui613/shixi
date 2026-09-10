@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "ffa8fde3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "该文件为一份外观设计专利证书，授予名称为“宠物喂食器（B）”的外观设计专利权，专利号为ZL 2020 3 0756806.X，专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "compliance"
+    },
+    {
+      "id": "6617d5e2",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "part_of",
+      "target": "宠物喂食器b",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "授予名称为“宠物喂食器（B）”的外观设计专利权，专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "architecture"
+    },
+    {
+      "id": "0c32e4fc",
+      "source": "宠物喂食器b",
+      "relation": "certifies",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "该文件为一份外观设计专利证书，授予名称为“宠物喂食器（B）”的外观设计专利权",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1026,
+    "output_tokens": 233,
+    "total_tokens": 1259,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2437,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "edges": [
+    {
+      "id": "批量导出域名:depends_on:导出字段",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "导出字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息；批量导出域名默认导出全部域名",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:域名",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息；批量导出域名默认导出全部域名",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:所属主域名",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "所属主域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:接入模式",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "接入模式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:cname记录值",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "cname记录值",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:协议类型",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "协议类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:监听端口",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "监听端口",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:取源协议",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "取源协议",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:负载均衡方式",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "负载均衡方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:回源类型",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "回源类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "批量导出域名:depends_on:源站信息",
+      "source": "批量导出域名",
+      "relation": "depends_on",
+      "target": "源站信息",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息",
+      "category": "relation"
+    },
+    {
+      "id": "分组管理:depends_on:云盾控制台",
+      "source": "分组管理",
+      "relation": "depends_on",
+      "target": "云盾控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—业务列表】，点击进入【分组管理】",
+      "category": "relation"
+    },
+    {
+      "id": "分组管理:depends_on:云安全加速",
+      "source": "分组管理",
+      "relation": "depends_on",
+      "target": "云安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—业务列表】，点击进入【分组管理】",
+      "category": "relation"
+    },
+    {
+      "id": "分组管理:depends_on:web安全加速",
+      "source": "分组管理",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—业务列表】，点击进入【分组管理】",
+      "category": "relation"
+    },
+    {
+      "id": "分组管理:depends_on:业务列表",
+      "source": "分组管理",
+      "relation": "depends_on",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—业务列表】，点击进入【分组管理】",
+      "category": "relation"
+    },
+    {
+      "id": "分组管理:depends_on:域名分组",
+      "source": "分组管理",
+      "relation": "depends_on",
+      "target": "域名分组",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "用户根据自己业务需要，新增域名分组；",
+      "category": "relation"
+    },
+    {
+      "id": "分组批量配置:depends_on:分组",
+      "source": "分组批量配置",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "用户可以按照分组对组内域名进行批量配置，点击【批量配置】后会跳转到批量配置按分组配置的页面。",
+      "category": "relation"
+    },
+    {
+      "id": "分组批量配置:depends_on:域名",
+      "source": "分组批量配置",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "用户可以按照分组对组内域名进行批量配置",
+      "category": "relation"
+    },
+    {
+      "id": "分组清理缓存:depends_on:分组",
+      "source": "分组清理缓存",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "用户可以按照分组对组内域名进行缓存清理，点击【清理缓存】后针对分组中域名提交清理缓存认证。",
+      "category": "relation"
+    },
+    {
+      "id": "分组清理缓存:depends_on:清理缓存",
+      "source": "分组清理缓存",
+      "relation": "depends_on",
+      "target": "清理缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "用户可以按照分组对组内域名进行缓存清理，点击【清理缓存】后针对分组中域名提交清理缓存认证。",
+      "category": "relation"
+    },
+    {
+      "id": "分组清理缓存:depends_on:整站刷新",
+      "source": "分组清理缓存",
+      "relation": "depends_on",
+      "target": "整站刷新",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "因分组只能添加域名，所提交的清理缓存任务均为整站刷新。",
+      "category": "relation"
+    },
+    {
+      "id": "分组管理:depends_on:域名",
+      "source": "分组管理",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "用户可对已有分组进行编辑，可以修改组名、备注及增删组内域名；组外域名可通过【手动输入】或【选择框】来进行选中，选中的域名可以通过穿梭按钮添加进组；组内域名选中后可以通过穿梭按钮移出分组。",
+      "category": "relation"
+    },
+    {
+      "id": "删除分组:depends_on:分组",
+      "source": "删除分组",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "删除分组时，会进行二次确认，且分组中已有域名时，不允许用户删除；",
+      "category": "relation"
+    },
+    {
+      "id": "预热刷新:depends_on:云盾控制台",
+      "source": "预热刷新",
+      "relation": "depends_on",
+      "target": "云盾控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—预热刷新】",
+      "category": "relation"
+    },
+    {
+      "id": "预热刷新:depends_on:云安全加速",
+      "source": "预热刷新",
+      "relation": "depends_on",
+      "target": "云安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—预热刷新】",
+      "category": "relation"
+    },
+    {
+      "id": "预热刷新:depends_on:web安全加速",
+      "source": "预热刷新",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—预热刷新】",
+      "category": "relation"
+    },
+    {
+      "id": "清理缓存:depends_on:web安全加速",
+      "source": "清理缓存",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "强制取源拉取更新的文件，并更新 Web 安全加速节点上的指定文件。",
+      "category": "relation"
+    },
+    {
+      "id": "清理缓存:depends_on:节点",
+      "source": "清理缓存",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "强制取源拉取更新的文件，并更新 Web 安全加速节点上的指定文件。",
+      "category": "relation"
+    },
+    {
+      "id": "清理缓存:depends_on:url",
+      "source": "清理缓存",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "支持对指定域名整站、指定 URL 及指定目录刷新。",
+      "category": "relation"
+    },
+    {
+      "id": "清理缓存:depends_on:域名",
+      "source": "清理缓存",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "支持对指定域名整站、指定 URL 及指定目录刷新。",
+      "category": "relation"
+    },
+    {
+      "id": "整站刷新:is_a:清理缓存",
+      "source": "整站刷新",
+      "relation": "is_a",
+      "target": "清理缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "5.3.1.1.整站刷新 单账号每分钟仅支持添加 2 次整站刷新任务",
+      "category": "relation"
+    },
+    {
+      "id": "缓存预热:enhances:缓存命中率",
+      "source": "缓存预热",
+      "relation": "enhances",
+      "target": "缓存命中率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "提前将需要缓存的资源预热到节点上，提升缓存命中率和请求速度；",
+      "category": "relation"
+    },
+    {
+      "id": "缓存预热:depends_on:节点",
+      "source": "缓存预热",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 24]",
+      "context": "提前将需要缓存的资源预热到节点上，提升缓存命中率和请求速度；",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1874,
+    "output_tokens": 2331,
+    "total_tokens": 4205,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10780,
+    "finish_reason": "stop"
+  }
+}

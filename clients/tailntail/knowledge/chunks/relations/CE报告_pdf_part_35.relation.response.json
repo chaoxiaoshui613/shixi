@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:lineimpedancestabilitynetwork",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "lineimpedancestabilitynetwork",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 35]",
+      "context": "The EUT is put on the plane 0.8m high above the ground by insulating support and connected to the AC mains through a Line Impedance Stability Network (L.I.S.N).",
+      "category": "relation"
+    },
+    {
+      "id": "lineimpedancestabilitynetwork:part_of:test",
+      "source": "lineimpedancestabilitynetwork",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 35]",
+      "context": "This provided a 50ohm coupling impedance for the tested equipments. Both sides of AC line are investigated to find out the maximum conducted emission according to the EN 55014-1 regulations during conducted emission measurement.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:lineimpedancestabilitynetwork",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "lineimpedancestabilitynetwork",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 35]",
+      "context": "Both sides of AC line are investigated to find out the maximum conducted emission according to the EN 55014-1 regulations during conducted emission measurement.",
+      "category": "relation"
+    },
+    {
+      "id": "bandwidth:part_of:test",
+      "source": "bandwidth",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 35]",
+      "context": "The bandwidth of the field strength meter is set at 9kHz.",
+      "category": "relation"
+    },
+    {
+      "id": "freq:part_of:test",
+      "source": "freq",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 35]",
+      "context": "The frequency range from 150kHz to 30MHz is investigated.",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:pass",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 35]",
+      "context": "## 4.1.6. Test Results PASS.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 35]",
+      "context": "## 4.2.2. Test Standard EN 55014-1: 2017",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1417,
+    "output_tokens": 415,
+    "total_tokens": 1832,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3375,
+    "finish_reason": "stop"
+  }
+}

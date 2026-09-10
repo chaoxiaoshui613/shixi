@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "eut:is_a:p9-k-1",
+      "source": "eut",
+      "relation": "is_a",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "EUT smart pet feeder Temperature 22.5℃ M/N P9-K-1 Humidity 53.3% Criterion B Pressure 1021mbar",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "Test Engineer kelly chen Test Voltage DC Air Discharge Test Points Test Levels Results",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:temperature",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "temperature",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "EUT smart pet feeder Temperature 22.5℃ M/N P9-K-1 Humidity 53.3% Criterion B Pressure 1021mbar",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:humidity",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "humidity",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "EUT smart pet feeder Temperature 22.5℃ M/N P9-K-1 Humidity 53.3% Criterion B Pressure 1021mbar",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:pressure",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "pressure",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "EUT smart pet feeder Temperature 22.5℃ M/N P9-K-1 Humidity 53.3% Criterion B Pressure 1021mbar",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:criterion",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "criterion",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "EUT smart pet feeder Temperature 22.5℃ M/N P9-K-1 Humidity 53.3% Criterion B Pressure 1021mbar",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:dc",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "Test Voltage DC Air Discharge Test Points Test Levels Results",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:levels",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "levels",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "Test Levels Results ±2kV ±4kV ±8kV Passed Fail PerformanceCriterion",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:performancecriteria",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "performancecriteria",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "Test Levels Results ±2kV ±4kV ±8kV Passed Fail PerformanceCriterion",
+      "category": "relation"
+    },
+    {
+      "id": "pass:synonym_of:passed",
+      "source": "pass",
+      "relation": "synonym_of",
+      "target": "passed",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "Test Levels Results ±2kV ±4kV ±8kV Passed Fail PerformanceCriterion",
+      "category": "relation"
+    },
+    {
+      "id": "fail:competes_with:passed",
+      "source": "fail",
+      "relation": "competes_with",
+      "target": "passed",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "Test Levels Results ±2kV ±4kV ±8kV Passed Fail PerformanceCriterion",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:is_a:test",
+      "source": "electricalfasttransienteft",
+      "relation": "is_a",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "A.4 Voltage Fluctuation And Flicker Measurement 上文：nology Co., Ltd. EUT smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "ce:depends_on:testresult",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 64]",
+      "context": "CE报告.pdf 部分内容，涉及CE认证测试结果",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1716,
+    "output_tokens": 730,
+    "total_tokens": 2446,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4469,
+    "finish_reason": "stop"
+  }
+}

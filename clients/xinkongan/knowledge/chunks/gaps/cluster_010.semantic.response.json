@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_010",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_010________0",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "异常识别派单环节中，系统如何确定异常事件的优先级和派单规则？具体支持哪些异常类型和派单渠道？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '异常识别派单' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______1",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "处置回溯环节支持哪些回溯维度（如时间、空间、人员）？能否生成处置报告并支持责任认定？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '处置回溯' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______2",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "伊春森工在森林防火数字化巡护中，具体部署了哪些传感器和无人机？巡护覆盖面积和响应时间是多少？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '伊春森工' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_________3",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "带岭林业局公司在伊春森工数字化巡护体系中的具体职责是什么？其数据如何与集团中心平台对接？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '带岭林业局公司' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010___________4",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "森林防火数字化巡护系统如何实现火情自动识别？误报率是多少？支持哪些通信方式（如4G/5G、卫星）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '森林防火数字化巡护' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010____________5",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "宁波市海曙区基层治理案例中，数字化平台整合了哪些部门的数据？具体解决了哪些治理痛点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宁波市海曙区基层治理' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_____6",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "鄞江镇在基层治理数字化中部署了哪些智能设备（如摄像头、传感器）？数据如何与区级平台共享？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '鄞江镇' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________7",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "镇域基层治理的标准化流程是什么？通常涉及哪些关键绩效指标（KPI）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '镇域基层治理' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________________8",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "国际先进技术应用推进中心合肥在一网统飞平台项目中具体承担哪些职责？其与政府、企业的合作模式是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国际先进技术应用推进中心合肥' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______9",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "政务飞行涵盖哪些具体应用场景（如应急救援、城市管理）？飞行审批流程和空域管理如何实现？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '政务飞行' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________10",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "城市级智能体的核心架构是什么？它如何整合城市各部门的数据和系统？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '城市级智能体' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010____11",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "针对巢湖的巡检任务具体包括哪些内容（如水质监测、违法捕捞）？巡检频率和数据处理方式是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '巢湖' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010___________12",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "小岗村智慧乡村建设涉及哪些具体项目（如智慧农业、安防）？目前取得了哪些成效？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '小岗村智慧乡村建设' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______13",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "多元共享功能支持哪些数据源和共享机制？如何确保数据安全和权限控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多元共享' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_______14",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "私有化部署的硬件要求是什么？支持哪些云环境（如VMware、OpenStack）？部署周期和成本如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '私有化部署' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________15",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "空间智能飞控支持哪些飞行模式（如自主避障、编队飞行）？最大控制距离和定位精度是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空间智能飞控' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______16",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "实时算法的处理延迟是多少？支持哪些算法框架（如TensorRT、ONNX）？在边缘设备上的性能如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实时算法' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_____17",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "平台使用的大模型具体是哪种（如视觉大模型、语言大模型）？其训练数据来源和推理资源需求是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大模型' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_________18",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "视频结构化分析支持哪些目标识别（如人脸、车辆）？准确率和处理视频路数是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '视频结构化分析' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_____ai_____19",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "全栈自研AI目标识别覆盖哪些目标类别？模型训练框架和推理引擎是什么？在低光照条件下的性能如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全栈自研AI目标识别' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_______20",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "接处警平台与公安110系统对接时，采用哪些接口协议（如WebService、MQ）？数据传输的实时性如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '接处警平台' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_____21",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "政务网的安全等级和保护要求是什么？平台如何满足等保合规？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '政务网' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______22",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "视频专网与政务网如何隔离？视频数据在专网内的传输和存储标准是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '视频专网' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________23",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "智能接警侦察模块如何实现警情自动派发？支持哪些接警方式（如电话、APP）？低空目标识别的准确率是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能接警侦察' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010__________24",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "低空智能巡检作业支持哪些无人机型号？航线规划如何实现？异常告警的响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低空智能巡检作业' in cluster 'cluster_010'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1155,
+    "output_tokens": 1328,
+    "total_tokens": 2483,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12296
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:accesskey",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "集成安全加速SDK之前，首先需要在安全加速SDK管理控制台中添加新套餐，获得AccessKey。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:转发规则",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "转发规则",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "添加端口转发规则，添加游戏端口和源服务器IP。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:精准运营",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "精准运营",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "多维度的数据报表，帮助用户实现游戏精准运营。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链路加密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链路加密",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "APP在接入安全加速SDK后，基于链路加密和数据校验，无需配置任何防护策略，即可对攻击完美防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据校验",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据校验",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "APP在接入安全加速SDK后，基于链路加密和数据校验，无需配置任何防护策略，即可对攻击完美防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:端到端加密",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "端到端加密",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "同时安全SDK对通信数据进行端到端加密，让模拟用户行为的小流量攻击也能精确识别。",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:enhances:安全加速sdk",
+      "source": "智能调度模块",
+      "relation": "enhances",
+      "target": "安全加速sdk",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "通过上海云盾智能调度，始终将客户端调度到最佳节点。",
+      "category": "relation"
+    },
+    {
+      "id": "智能缓存:enhances:安全加速sdk",
+      "source": "智能缓存",
+      "relation": "enhances",
+      "target": "安全加速sdk",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "智能缓存和加速保证应用快速响应，显著增强了用户体验。",
+      "category": "relation"
+    },
+    {
+      "id": "智能cc防护引擎:competes_with:cc攻击",
+      "source": "智能cc防护引擎",
+      "relation": "competes_with",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "网站采用智能CC防护引擎完美防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:competes_with:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "competes_with",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "接入云盾安全SDK后，成功抵御黑客长达一个月的DDoS和CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:competes_with:cc攻击",
+      "source": "安全加速sdk",
+      "relation": "competes_with",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "接入云盾安全SDK后，成功抵御黑客长达一个月的DDoS和CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "云盾威胁情报:enhances:安全加速sdk",
+      "source": "云盾威胁情报",
+      "relation": "enhances",
+      "target": "安全加速sdk",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "结合云盾威胁情报，成功溯源到C2端，极大打击了黑客的嚣张气焰。",
+      "category": "relation"
+    },
+    {
+      "id": "防护策略:competes_with:cc攻击",
+      "source": "防护策略",
+      "relation": "competes_with",
+      "target": "cc攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "客户设置多种安全防护策略（频率限制、黑白名单、客户端验证）效果都不好",
+      "category": "relation"
+    },
+    {
+      "id": "白名单:part_of:防护策略",
+      "source": "白名单",
+      "relation": "part_of",
+      "target": "防护策略",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 15]",
+      "context": "客户设置多种安全防护策略（频率限制、黑白名单、客户端验证）效果都不好",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1725,
+    "output_tokens": 750,
+    "total_tokens": 2475,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4000,
+    "finish_reason": "stop"
+  }
+}

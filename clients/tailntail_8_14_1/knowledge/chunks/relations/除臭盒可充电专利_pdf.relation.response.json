@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "除臭盒可充电:is_a:外观设计专利",
+      "source": "除臭盒可充电",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "除臭盒可充电专利.pdf",
+      "context": "该文件为外观设计专利证书，涉及“除臭盒（可充电）”",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:专利号",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "除臭盒可充电专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司，专利号ZL 2021 3 0328666.0",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:授权公告日",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "除臭盒可充电专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司，授权公告日2021年09月17日",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 587,
+    "output_tokens": 176,
+    "total_tokens": 763,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1921,
+    "finish_reason": "stop"
+  }
+}

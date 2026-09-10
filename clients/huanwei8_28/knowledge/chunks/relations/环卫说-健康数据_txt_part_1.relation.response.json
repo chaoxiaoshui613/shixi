@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "环卫工人:depends_on:心率",
+      "source": "环卫工人",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 1]",
+      "context": "当人的核心体温一旦超过38°，心率可能会瞬间失控，直接突破每分钟120次。120次啊，大家注意，这个关键点非常要命，这就意味着心脏的负荷正在急剧增加，工人的身体实际上已经被推入了一个极其危险的红区。",
+      "category": "relation"
+    },
+    {
+      "id": "高温作业:depends_on:心率",
+      "source": "高温作业",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "medium",
+      "source_file": "环卫说-健康数据.txt [part 1]",
+      "context": "在高温作业里，那真的是在拿命开玩笑。... 心率超过100的异常情况也就只出现了三次，一切都在掌控之中。",
+      "category": "relation"
+    },
+    {
+      "id": "杨克修:is_a:环卫工人",
+      "source": "杨克修",
+      "relation": "is_a",
+      "target": "环卫工人",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 1]",
+      "context": "咱们来看个真实的案例，这是环卫大姐杨克修2026年6月下旬的一份健康报告。",
+      "category": "relation"
+    },
+    {
+      "id": "杨克修:depends_on:心率",
+      "source": "杨克修",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 1]",
+      "context": "一整天下来，心率超过100的异常情况也就只出现了三次，一切都在掌控之中。... 心率超标的警报立马就涨到了5次。",
+      "category": "relation"
+    },
+    {
+      "id": "环卫工人:depends_on:轨迹",
+      "source": "环卫工人",
+      "relation": "depends_on",
+      "target": "轨迹",
+      "confidence": "medium",
+      "source_file": "环卫说-健康数据.txt [part 1]",
+      "context": "危险的五天轨迹，咱们来仔细追踪一下，这种疲劳到底是怎么一点儿点儿累积成致命信号的。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1042,
+    "output_tokens": 326,
+    "total_tokens": 1368,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1921,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_029",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_029______0",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "注册地址与通信地址在年报填报中必须一致吗？如果不同，分别应填写什么内容？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '注册地址' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029______1",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "通信地址是否必须与注册地址在同一行政区域内？如果企业实际经营地与注册地不同，通信地址应如何填写？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '通信地址' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029______2",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "经营范围中涉及前置审批或后置审批的项目，在年报中应如何标注或填写？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '经营范围' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029______3",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "品牌定位与目标客户群、市场细分有何关联？如何用一句话清晰描述品牌定位？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '品牌定位' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029____4",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "企业使命与愿景、核心价值观之间有何区别？在年报中是否需要分别披露？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '使命' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029____5",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "企业愿景通常包含哪些要素（如时间范围、目标）？如何与使命区分？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '愿景' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_______6",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "核心价值观如何影响企业决策和员工行为？在年报中是否需要列出具体价值观条目？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '核心价值观' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029______7",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "企业描述应包含哪些关键信息（如成立时间、规模、主营业务）？在年报中是否有字数限制？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '企业描述' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_ai__________8",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "作为品牌定位，'AI驱动的安全加速专家'具体指哪些AI技术（如机器学习、深度学习）应用于安全加速？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI驱动的安全加速专家' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_______9",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "网页防篡改支持哪些类型的网页（静态/动态）？检测到篡改后的响应机制是什么（如自动恢复、告警）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网页防篡改' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_api___10",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "API防护支持哪些API协议（REST、GraphQL等）？如何识别和防护API滥用（如速率限制、身份验证）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'API防护' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_bot___11",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "Bot管理如何区分善意爬虫（如搜索引擎）和恶意Bot？支持自定义Bot规则吗？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Bot管理' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029________12",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "域名接入防护的部署流程是什么？是否需要修改DNS设置？对现有域名解析有何影响？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '域名接入防护' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029______13",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "边缘加速的节点分布覆盖哪些地区？如何保证全球加速效果？支持哪些协议（HTTP/HTTPS、WebSocket等）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘加速' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_sdk_____14",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "SDK接入防护支持哪些平台（iOS、Android、Windows等）？SDK集成后对应用性能有何影响？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SDK接入防护' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029___app___15",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "移动APP防护涵盖哪些攻击类型（如逆向工程、动态调试）？是否提供加固和混淆功能？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '移动APP防护' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029________16",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "端侧安全防护具体指哪些终端（PC、移动设备、IoT）？如何与云端防护协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '端侧安全防护' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_ddos_cc_____17",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "DDoS+CC综合防护的防护能力上限是多少（如带宽、QPS）？如何区分DDoS和CC攻击并分别处理？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DDoS+CC综合防护' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_ip_____18",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "IP接入防护的部署方式是什么（如BGP宣告、隧道）？对现有网络架构有何要求？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IP接入防护' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029___ip___19",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "源站IP隐藏如何实现？是否支持自定义回源端口和协议？隐藏后如何保证源站可达性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源站IP隐藏' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_tcp__ddos___20",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "TCP业务DDoS防护针对哪些TCP攻击（如SYN Flood、ACK Flood）？防护策略是否可定制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP业务DDoS防护' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029________21",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "出海业务保障覆盖哪些国家和地区？是否提供本地化合规支持（如GDPR）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出海业务保障' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029______22",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "隐藏源站与边缘加速如何协同工作？是否支持源站故障转移？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '隐藏源站' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_dns_____23",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "DNS解析加速的全球节点分布如何？支持哪些DNS记录类型（A、AAAA、CNAME等）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DNS解析加速' in cluster 'cluster_029'"
+    },
+    {
+      "id": "semantic_cluster_029_dns_____24",
+      "gap_id": "semantic_cluster_029_cluster_029",
+      "question": "DNS攻击防护能防御哪些攻击（如DNS放大、缓存投毒）？防护容量和响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DNS攻击防护' in cluster 'cluster_029'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 905,
+    "output_tokens": 1250,
+    "total_tokens": 2155,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10436
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:petool",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT Rating(s).",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-2:is_a:petool",
+      "source": "p9-k-2",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT Rating(s).",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-3:is_a:petool",
+      "source": "p9-k-3",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT Rating(s).",
+      "category": "relation"
+    },
+    {
+      "id": "pt03k:is_a:petool",
+      "source": "pt03k",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT Rating(s).",
+      "category": "relation"
+    },
+    {
+      "id": "p9-w-1:is_a:petool",
+      "source": "p9-w-1",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "p9-w-2:is_a:petool",
+      "source": "p9-w-2",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "p9-w-3:is_a:petool",
+      "source": "p9-w-3",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "pt03:is_a:petool",
+      "source": "pt03",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "p9-v-1:is_a:petool",
+      "source": "p9-v-1",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "pt03v:is_a:petool",
+      "source": "pt03v",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "petool:depends_on:dc5v",
+      "source": "petool",
+      "relation": "depends_on",
+      "target": "dc5v",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "petool:depends_on:1a",
+      "source": "petool",
+      "relation": "depends_on",
+      "target": "1a",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "petool:depends_on:fcc",
+      "source": "petool",
+      "relation": "depends_on",
+      "target": "fcc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "FCC Part 15, Subpart B, Class B(sDoC)",
+      "category": "relation"
+    },
+    {
+      "id": "petool:depends_on:hut",
+      "source": "petool",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT Rating(s).",
+      "category": "relation"
+    },
+    {
+      "id": "petool:depends_on:positive",
+      "source": "petool",
+      "relation": "depends_on",
+      "target": "positive",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "Positive chen HUT HUT HUT Approved by（name+ Signature）",
+      "category": "relation"
+    },
+    {
+      "id": "petool:depends_on:testresult",
+      "source": "petool",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V DC5V, 1A Result.",
+      "category": "relation"
+    },
+    {
+      "id": "petool:depends_on:kellyhut",
+      "source": "petool",
+      "relation": "depends_on",
+      "target": "kellyhut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 6]",
+      "context": "Positive chen HUT HUT HUT Approved by（name+ Signature）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1378,
+    "output_tokens": 1263,
+    "total_tokens": 2641,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5625,
+    "finish_reason": "stop"
+  }
+}

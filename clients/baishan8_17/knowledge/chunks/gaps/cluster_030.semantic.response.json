@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_030",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_030______0",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "双栈解析支持哪些DNS记录类型（如A、AAAA、CNAME）？在IPv4和IPv6地址同时存在时，如何决定返回哪个地址？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双栈解析' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030______1",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "灾备解析的故障切换机制是什么？例如，它如何检测主DNS故障并自动切换到备用DNS？切换时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '灾备解析' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030______2",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "漏洞扫描支持哪些类型的漏洞库（如CVE、OWASP）？扫描频率和扫描深度（如端口扫描、应用层扫描）如何配置？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞扫描' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030__________3",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "安全远程办公方案适用于哪些具体场景（如远程办公、分支机构接入）？它如何与现有的企业VPN或零信任架构集成？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全远程办公方案' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030________4",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "远程办公安全提供哪些具体的安全功能（如终端安全、数据防泄漏、访问控制）？它如何确保远程用户的安全接入？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '远程办公安全' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030______5",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "安全接入支持哪些认证方式（如多因素认证、单点登录）？它如何与企业的身份管理系统（如Active Directory）集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全接入' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030__________6",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "全球办公访问加速如何实现加速？它是否使用全球节点和智能路由？对跨国企业的访问延迟能降低多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球办公访问加速' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030______7",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "可信接入具体指什么？它是否涉及设备合规性检查、用户身份验证或网络环境评估？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可信接入' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030________8",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "全球网络加速支持哪些加速技术（如TCP优化、协议加速）？它适用于哪些网络协议和应用场景？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球网络加速' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030__________9",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "海外低延迟云主机提供哪些配置选项（如CPU、内存、带宽）？它部署在哪些海外区域，典型延迟是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '海外低延迟云主机' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030_______d___10",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "安全加速与抗D模块的DDoS防护能力如何？它支持哪些防护策略（如流量清洗、速率限制）？最大防护带宽是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全加速与抗D模块' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030__________11",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "安全专家服务模块提供哪些具体服务（如安全评估、渗透测试、应急响应）？服务流程和响应时间如何？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全专家服务模块' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030_tcp___12",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "TCP协议在安全加速中如何被优化？是否支持TCP BBR或类似算法来提升传输效率？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP协议' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030_sase_13",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "SASE的架构组成是什么？它如何整合网络和安全功能（如SD-WAN、CASB、FWaaS）？部署模式有哪些（云原生、本地）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SASE' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030________14",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "内容安全保护涵盖哪些方面（如恶意内容过滤、数据防泄漏、合规审查）？它如何与现有安全产品集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内容安全保护' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030____https___15",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "全链路HTTPS加密覆盖哪些环节（如客户端到边缘、边缘到源站）？它如何管理证书和密钥？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路HTTPS加密' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030________16",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "安全重保服务通常用于哪些重大活动（如政治会议、体育赛事）？服务内容包括哪些（如7x24监控、应急响应）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全重保服务' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030________17",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "重大活动保障提供哪些具体的安全措施（如威胁情报、实时监控、应急响应）？如何确保活动期间的安全？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重大活动保障' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030_csastar___18",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "CSASTAR认证的评估标准是什么？它涵盖哪些安全领域（如数据安全、隐私保护）？认证等级有哪些？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CSASTAR认证' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030_iso9001_19",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "ISO9001认证在云服务提供商中如何体现？它如何影响服务质量和客户信任？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO9001' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030________20",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "高新技术企业资质对企业的研发能力有何要求？它如何影响企业的市场竞争力？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高新技术企业' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030__________21",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "专精特新中小企业资质的具体认定标准是什么？它对企业的发展有何支持？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专精特新中小企业' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030_icp___22",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "ICP备案的流程和所需材料是什么？备案后有哪些合规要求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ICP备案' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030______23",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "公安备案与ICP备案有何区别？公安备案的流程和时限是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '公安备案' in cluster 'cluster_030'"
+    },
+    {
+      "id": "semantic_cluster_030______24",
+      "gap_id": "semantic_cluster_030_cluster_030",
+      "question": "安全加速服务具体提供哪些功能（如DDoS防护、Web应用防火墙、内容分发）？它如何与CDN或云WAF集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全加速' in cluster 'cluster_030'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1221,
+    "output_tokens": 1339,
+    "total_tokens": 2560,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10265
+  }
+}

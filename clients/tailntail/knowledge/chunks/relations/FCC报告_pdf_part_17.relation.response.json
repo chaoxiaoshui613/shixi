@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "espi:depends_on:r&s",
+      "source": "espi",
+      "relation": "depends_on",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 17]",
+      "context": "Item为2；Equipment为EMI Test Receiver；Manufacturer为R&S；Model No.为ESPI",
+      "category": "relation"
+    },
+    {
+      "id": "env216:depends_on:r&s",
+      "source": "env216",
+      "relation": "depends_on",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 17]",
+      "context": "Item为3；Equipment为Artificial Mains；Manufacturer为R&S；Model No.为ENV216",
+      "category": "relation"
+    },
+    {
+      "id": "mts-imp-136:depends_on:schwarzbeck",
+      "source": "mts-imp-136",
+      "relation": "depends_on",
+      "target": "schwarzbeck",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 17]",
+      "context": "Item为4；Equipment为10dB Attenuator；Manufacturer为SCHWARZBECK；Model No.为MTS-IMP-136",
+      "category": "relation"
+    },
+    {
+      "id": "e3:depends_on:audix",
+      "source": "e3",
+      "relation": "depends_on",
+      "target": "audix",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 17]",
+      "context": "Item为1；Equipment为EMI Test Software；Manufacturer为AUDIX；Model No.为E3",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1844,
+    "output_tokens": 284,
+    "total_tokens": 2128,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3062,
+    "finish_reason": "stop"
+  }
+}

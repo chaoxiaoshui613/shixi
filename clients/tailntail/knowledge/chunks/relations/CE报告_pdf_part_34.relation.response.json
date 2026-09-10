@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 34]",
+      "context": "EUT Configuration on Test",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:eut",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 34]",
+      "context": "maximize its emission characteristics in a normal application",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:eut",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 34]",
+      "context": "Conducted Emission Measurement to meet EN 55014–1 requirements",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 937,
+    "output_tokens": 131,
+    "total_tokens": 1068,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1562,
+    "finish_reason": "stop"
+  }
+}

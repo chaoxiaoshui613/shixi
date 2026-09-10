@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_014",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_014______0",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "规则引擎支持哪些规则类型（如正则、签名、行为规则）？其规则更新机制和性能指标（如吞吐量、延迟）是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '规则引擎' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________1",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "机器学习引擎具体使用哪些算法（如决策树、神经网络）？其训练数据来源、模型更新频率和误报率如何？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '机器学习引擎' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________2",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "风险决策模块如何综合多个检测引擎的结果？其决策逻辑（如加权、阈值）和可配置策略有哪些？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险决策模块' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________3",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "风险处置模块支持哪些处置动作（如阻断、告警、限流）？处置动作的配置方式和生效范围是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险处置模块' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014____________4",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "机器学习模型检测引擎的检测延迟和吞吐量是多少？它如何与规则引擎协同工作，以及如何应对模型误报和漏报？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '机器学习模型检测引擎' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_xss___5",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "XSS注入防护覆盖哪些攻击变体（如反射型、存储型、DOM型）？针对不同变体的检测策略有何差异？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'XSS注入' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_fuzzing___6",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "Fuzzing技术具体如何生成测试用例？它如何绕过现有防护，以及防护系统如何应对Fuzzing攻击？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Fuzzing技术' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_0day___7",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "0day漏洞防护采用哪些策略（如行为分析、沙箱）？如何在不依赖已知签名的情况下检测0day攻击？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '0day漏洞' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_sql_____8",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "SQL注入防护支持哪些注入类型（如联合查询、盲注）？其检测规则和绕过防护的常见手法有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SQL注入防护' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_xss_____9",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "XSS注入防护如何检测编码绕过（如双重编码、Unicode）？其规则引擎和机器学习引擎的检测侧重点有何不同？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'XSS注入防护' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________10",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "命令执行防护覆盖哪些命令注入变体（如管道、分号）？其检测规则和绕过技术有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '命令执行防护' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_____________11",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "自动机算法核心驱动引擎的状态转移表如何构建？其内存占用和匹配效率如何优化？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自动机算法核心驱动引擎' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_io_____12",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "IO多路复用机制（select/poll/epoll）在自动机引擎中的具体应用场景是什么？如何选择不同的IO模型？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IO多路复用' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_select_13",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "select机制在自动机引擎中的性能瓶颈是什么？在什么场景下会被poll或epoll替代？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SELECT' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_poll_14",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "poll机制相比select有哪些改进？在自动机引擎中的适用场景和性能表现如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'POLL' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_epoll_15",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "epoll机制如何实现事件驱动？其边缘触发和水平触发模式在自动机引擎中的选择依据是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EPOLL' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______16",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "有限状态机在自动机引擎中如何定义状态和转移？其状态数量对性能有何影响？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '有限状态机' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_____17",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "事项表如何组织检测动作？其查找和更新机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '事项表' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______18",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "多模式匹配支持哪些算法（如Aho-Corasick）？其匹配效率和内存占用如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多模式匹配' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________19",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "风险处理模块支持哪些处置动作（如阻断、限流、告警）？处置动作的配置方式和生效范围是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险处理模块' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014______20",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "智能解码引擎支持哪些编码类型（如URL、Base64、Unicode）？其递进式解码的深度和性能开销如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '嵌套编码' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________21",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "机器学习模型使用哪些特征（如TF-IDF、N-gram）？其训练数据规模和模型更新策略是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '机器学习模型' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014______22",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "漏洞防护支持哪些攻击类型（如SQL注入、XSS、命令执行）？其检测引擎的协同机制和性能指标如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞防护' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_waf_____23",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "WAF攻击检测模块如何解析请求（如URL、Body、Headers）？其检测规则库的更新频率和覆盖范围如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WAF攻击检测' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014______24",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "纵深防御在请求检测和响应检测阶段分别部署哪些检测模块？其协同机制和检测覆盖范围如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '纵深防御' in cluster 'cluster_014'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1587,
+    "output_tokens": 1316,
+    "total_tokens": 2903,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10157
+  }
+}

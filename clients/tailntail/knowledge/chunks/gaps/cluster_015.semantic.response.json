@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_015",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_015_controllines_0",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What specific types of control signals are transmitted over control lines in EMC testing, and what are their typical voltage or current levels?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'controllines' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_dcoutputlineports_1",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the standard electrical characteristics (voltage, current, impedance) of DC output line ports in EMC testing setups?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DCoutputlineports' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_open-circuittestvoltage_2",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the typical values or ranges for open-circuit test voltage in EMC tests, and how are they selected based on the test standard?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Open-CircuitTestVoltage' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_linetolinecouplingmode_3",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the specific coupling configurations (e.g., line-to-line, line-to-ground) used in line-to-line coupling mode tests, and what standards define them?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'linetolinecouplingmode' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_immunitycriterion_4",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the common immunity criteria (e.g., performance criteria A, B, C) used in EMC testing, and how are they defined for different equipment types?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'immunitycriterion' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_injectedcurrentssusceptibility_5",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the typical frequency ranges and current injection levels for injected current susceptibility tests, and which standards specify them?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'InjectedCurrentsSusceptibilityTest' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_fieldstrength_6",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the standard field strength levels (e.g., 3 V/m, 10 V/m) used in radiated immunity tests, and how are they measured?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FieldStrength' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_voltagedipsandinterruptionstes_7",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the typical voltage dip and interruption profiles (e.g., 30% dip for 10 ms) used in testing, and which standards define them?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VoltageDipsAndInterruptionsTest' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_testlevel_8",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the standard test levels (e.g., 0%, 40%, 70% of nominal voltage) for voltage dips and interruptions, and how are they chosen?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestLevel' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_voltagedipandshortinterruption_9",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the typical percentages and durations for voltage dips and short interruptions in EMC testing, and how do they vary by standard?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Voltagedipandshortinterruptions' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_duration_10",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the standard durations for voltage dips and interruptions (e.g., 10 ms, 100 ms, 1 s) in EMC tests, and how are they specified?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Duration' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_emissionandimmunitytestresults_11",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "How are emission and immunity test results typically interpreted and compared against limits to determine pass/fail?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EmissionandImmunitytestresults' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_line_12",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the specific characteristics of power line test modes (e.g., phase, frequency) and how do they affect EMC measurements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Line' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_neutral_13",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What is the role of neutral line testing in EMC measurements, and how does it differ from phase line testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Neutral' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_reading_14",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the typical units and measurement bandwidths for readings in EMC tests, and how are they recorded?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Reading' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_correct_15",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the common correction factors (e.g., cable loss, antenna factor) applied to EMC measurements, and how are they determined?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Correct' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_margin_16",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What is the typical margin required between measured emissions and limits to ensure compliance, and how is it calculated?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Margin' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_remark_17",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What detector types (e.g., peak, quasi-peak, average) are commonly noted in the remark column of EMC test records, and when are they used?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Remark' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_testvoltage_18",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the standard test voltage levels (e.g., 230V, 400V) used in EMC tests, and how are they selected for different equipment?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestVoltage' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_testengineer_19",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What qualifications or certifications are required for test engineers performing ESD and other EMC tests?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestEngineer' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_clamp_20",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the different types of clamps (e.g., current clamp, voltage clamp) used in EMC testing, and what are their specifications?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Clamp' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_rh_21",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the standard relative humidity ranges for EMC testing environments, and how do they affect test results?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RH' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_dc_22",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the typical DC voltage levels used in EMC testing, and how do they differ from AC testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DC' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_en5501_23",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What is the full scope of EN 5501 standard, and which specific EMC tests does it cover?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN5501' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_pol_24",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the possible polarity values (e.g., positive, negative) in EMC testing, and how do they affect test outcomes?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Pol' in cluster 'cluster_015'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1150,
+    "output_tokens": 1325,
+    "total_tokens": 2475,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8702
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "waf拦截页面定制:depends_on:自定义html",
+      "source": "waf拦截页面定制",
+      "relation": "depends_on",
+      "target": "自定义html",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "当启用自定义HTML模式，可以通过编辑HTML代码自定义拦截页面",
+      "category": "relation"
+    },
+    {
+      "id": "waf拦截页面定制:depends_on:默认yundun错误页面",
+      "source": "waf拦截页面定制",
+      "relation": "depends_on",
+      "target": "默认yundun错误页面",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "不开启是默认使用Web安全加速提供的拦截页面 默认YUNDUN错误页面",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:内容安全",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "【Web安全加速-业务列表】点击【控制台】按钮，进入【内容安全】；## 5.1.6.1.网站快照",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:part_of:内容安全",
+      "source": "内容替换",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "## 5.1.6.2.内容替换 一键过滤和替换整个应用系统中敏感信息",
+      "category": "relation"
+    },
+    {
+      "id": "业务安全:part_of:web安全加速",
+      "source": "业务安全",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "## 5.1.7. 业务安全 【Web安全加速-业务列表】点击【控制台】按钮，进入【业务安全】",
+      "category": "relation"
+    },
+    {
+      "id": "创建快照:part_of:网站快照",
+      "source": "创建快照",
+      "relation": "part_of",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "## ➢ 创建快照 备份内容支持首页、全站",
+      "category": "relation"
+    },
+    {
+      "id": "快照操作:part_of:网站快照",
+      "source": "快照操作",
+      "relation": "part_of",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "## ➢ 快照操作 支持立即刷新、预览、配置、删除网站快照",
+      "category": "relation"
+    },
+    {
+      "id": "快照使用:part_of:网站快照",
+      "source": "快照使用",
+      "relation": "part_of",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "## ➢ 快照使用 提供分时、分区的快照服务，保障业务系统的安全",
+      "category": "relation"
+    },
+    {
+      "id": "快照使用:depends_on:快照服务",
+      "source": "快照使用",
+      "relation": "depends_on",
+      "target": "快照服务",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "提供分时、分区的快照服务，保障业务系统的安全",
+      "category": "relation"
+    },
+    {
+      "id": "快照使用:enhances:永远在线",
+      "source": "快照使用",
+      "relation": "enhances",
+      "target": "永远在线",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "当业务系统宕机或服务不可用时可以自动调用镜像内容对外提供服务，保证业务系统永远在线",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:depends_on:yundun默认词库",
+      "source": "内容替换",
+      "relation": "depends_on",
+      "target": "yundun默认词库",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "支持YUNDUN 默认词库、定制专属敏感词库",
+      "category": "relation"
+    },
+    {
+      "id": "内容替换:depends_on:敏感词",
+      "source": "内容替换",
+      "relation": "depends_on",
+      "target": "敏感词",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "一键过滤和替换整个应用系统中敏感信息、反动言论和淫秽内容",
+      "category": "relation"
+    },
+    {
+      "id": "默认模式:depends_on:yundun默认词库",
+      "source": "默认模式",
+      "relation": "depends_on",
+      "target": "yundun默认词库",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "默认模式·使用 YUNDUN专人定期画新的教感词岸",
+      "category": "relation"
+    },
+    {
+      "id": "混合模式:depends_on:yundun默认词库",
+      "source": "混合模式",
+      "relation": "depends_on",
+      "target": "yundun默认词库",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "温合模式：敏感词座取 YUNDUN默认词座与用户自定义敏感词并集",
+      "category": "relation"
+    },
+    {
+      "id": "混合模式:depends_on:敏感词",
+      "source": "混合模式",
+      "relation": "depends_on",
+      "target": "敏感词",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "温合模式：敏感词座取 YUNDUN默认词座与用户自定义敏感词并集",
+      "category": "relation"
+    },
+    {
+      "id": "浏览器渲染抓取:depends_on:爬虫程序",
+      "source": "浏览器渲染抓取",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "开启后爬虫会以 JS方式抓取",
+      "category": "relation"
+    },
+    {
+      "id": "黑名单url:part_of:快照操作",
+      "source": "黑名单url",
+      "relation": "part_of",
+      "target": "快照操作",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 13]",
+      "context": "配置支持修改备份内容（首页/全站）、浏览器渲染抓取、每日定时更新、起始抓取页面、黑名单 URL",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1865,
+    "output_tokens": 933,
+    "total_tokens": 2798,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4858,
+    "finish_reason": "stop"
+  }
+}

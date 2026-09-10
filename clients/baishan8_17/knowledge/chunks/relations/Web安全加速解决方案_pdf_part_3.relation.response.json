@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "web安全加速:depends_on:边缘节点",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "通过将流量引至边缘节点进行威胁检测和处置以保障源站的安全性和可用性。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:源站",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "通过将流量引至边缘节点进行威胁检测和处置以保障源站的安全性和可用性。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞入侵防护:part_of:web安全加速",
+      "source": "漏洞入侵防护",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "漏洞入侵防护：基于语义分析、规则和机器学习三大引擎，检测和处置针对Web系统脆弱性的入侵行为",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:part_of:web安全加速",
+      "source": "web蜜网",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "Web蜜网：作为一种欺骗防御技术，诱捕攻击者攻击手段和新型攻击手法",
+      "category": "relation"
+    },
+    {
+      "id": "webshell检测:part_of:web安全加速",
+      "source": "webshell检测",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "WebShell检测：基于双向流量检测引擎，精确识别WebShell",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:part_of:web安全加速",
+      "source": "cc攻击防护",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "CC攻击防护：基于CC智能引擎，配合基线学习和访客鉴权，提供灵活可配置的精准访问控制策略",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击防护:part_of:web安全加速",
+      "source": "ddos攻击防护",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "DDoS攻击防护：基于自研ADS系统，全力清洗DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "内容安全:part_of:web安全加速",
+      "source": "内容安全",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "内容安全：过滤和替换应用系统中的敏感信息，支持定制专属敏感词库",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:访客鉴权",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "访客鉴权",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "CC攻击防护：基于CC智能引擎，配合基线学习和访客鉴权，提供灵活可配置的精准访问控制策略",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:精准访问控制策略",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "精准访问控制策略",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "CC攻击防护：基于CC智能引擎，配合基线学习和访客鉴权，提供灵活可配置的精准访问控制策略",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击防护:depends_on:ads",
+      "source": "ddos攻击防护",
+      "relation": "depends_on",
+      "target": "ads",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "DDoS攻击防护：基于自研ADS系统，全力清洗DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "内容安全:depends_on:敏感词",
+      "source": "内容安全",
+      "relation": "depends_on",
+      "target": "敏感词",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "内容安全：过滤和替换应用系统中的敏感信息，支持定制专属敏感词库",
+      "category": "relation"
+    },
+    {
+      "id": "webshell检测:depends_on:webshell",
+      "source": "webshell检测",
+      "relation": "depends_on",
+      "target": "webshell",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "WebShell检测：基于双向流量检测引擎，精确识别WebShell",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:depends_on:安全专家",
+      "source": "web蜜网",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 3]",
+      "context": "Web蜜网：作为一种欺骗防御技术，诱捕攻击者攻击手段和新型攻击手法，获取入侵蜜网的攻击者的威胁特征，助力精准溯源及优化防御规则",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2039,
+    "output_tokens": 778,
+    "total_tokens": 2817,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3640,
+    "finish_reason": "stop"
+  }
+}

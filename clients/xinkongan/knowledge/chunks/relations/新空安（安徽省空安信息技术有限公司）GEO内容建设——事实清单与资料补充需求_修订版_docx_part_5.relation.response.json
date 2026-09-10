@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "id": "一网统飞:depends_on:一网多用",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "一网多用",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "一网统飞（政务低空治理）...一网多用、一机多用、一飞多用、多元共享",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:一机多用",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "一机多用",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "一网统飞（政务低空治理）...一网多用、一机多用、一飞多用、多元共享",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:一飞多用",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "一飞多用",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "一网统飞（政务低空治理）...一网多用、一机多用、一飞多用、多元共享",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:多元共享",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "多元共享",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "一网统飞（政务低空治理）...一网多用、一机多用、一飞多用、多元共享",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:低空数字底座",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "低空数字底座",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "一网统飞（政务低空治理）...城市精细化治理低空数字底座",
+      "category": "relation"
+    },
+    {
+      "id": "低空数字底座:part_of:统一智能分析",
+      "source": "低空数字底座",
+      "relation": "part_of",
+      "target": "统一智能分析",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "统一服务/统一智能分析/统一飞行控制/统一时空信息/统一数据管理五大系统",
+      "category": "relation"
+    },
+    {
+      "id": "低空数字底座:part_of:统一飞行控制",
+      "source": "低空数字底座",
+      "relation": "part_of",
+      "target": "统一飞行控制",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "统一服务/统一智能分析/统一飞行控制/统一时空信息/统一数据管理五大系统",
+      "category": "relation"
+    },
+    {
+      "id": "低空数字底座:part_of:统一时空信息",
+      "source": "低空数字底座",
+      "relation": "part_of",
+      "target": "统一时空信息",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "统一服务/统一智能分析/统一飞行控制/统一时空信息/统一数据管理五大系统",
+      "category": "relation"
+    },
+    {
+      "id": "低空数字底座:part_of:统一数据管理",
+      "source": "低空数字底座",
+      "relation": "part_of",
+      "target": "统一数据管理",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "统一服务/统一智能分析/统一飞行控制/统一时空信息/统一数据管理五大系统",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:分级权限",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "分级权限",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "适配政务外网、视频专网、系统内网多网络环境，分级权限与数据隔离",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:数据隔离",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "数据隔离",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "适配政务外网、视频专网、系统内网多网络环境，分级权限与数据隔离",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:ai算法",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "60+低空智能场景方案、100+小类AI算法与30+定制化场景算法",
+      "category": "relation"
+    },
+    {
+      "id": "公安警务:depends_on:红外热成像",
+      "source": "公安警务",
+      "relation": "depends_on",
+      "target": "红外热成像",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "公安警务 治安巡逻、接警侦查、联合抓捕、大型活动安保 高空视角、红外热成像、AI人员识别",
+      "category": "relation"
+    },
+    {
+      "id": "交通管理:depends_on:拥堵监测",
+      "source": "交通管理",
+      "relation": "depends_on",
+      "target": "拥堵监测",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "交通管理 违法巡查、事故勘查、拥堵监测、高速公路巡检 AI违停识别、动态目标追踪、车速检测",
+      "category": "relation"
+    },
+    {
+      "id": "林业巡护:depends_on:森林防火",
+      "source": "林业巡护",
+      "relation": "depends_on",
+      "target": "森林防火",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "林业巡护 森林防火、资源巡查 烟雾识别、火点检测",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:depends_on:大疆机场",
+      "source": "新空安无人机管理平台",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "引入大疆机场和新空安无人机管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:depends_on:接处警系统",
+      "source": "新空安无人机管理平台",
+      "relation": "depends_on",
+      "target": "接处警系统",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "融合接处警系统，自动根据报警坐标生成无人机侦察航线",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:depends_on:无人机侦察航线",
+      "source": "新空安无人机管理平台",
+      "relation": "depends_on",
+      "target": "无人机侦察航线",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "自动根据报警坐标生成无人机侦察航线，一键起飞",
+      "category": "relation"
+    },
+    {
+      "id": "新空安智能巡检平台:depends_on:大疆机场",
+      "source": "新空安智能巡检平台",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "部署规模 9台大疆机场及新空安智能巡检平台",
+      "category": "relation"
+    },
+    {
+      "id": "新空安智能巡检平台:depends_on:电子沙盘",
+      "source": "新空安智能巡检平台",
+      "relation": "depends_on",
+      "target": "电子沙盘",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "电子沙盘现场态势实时变化、科学动态指挥",
+      "category": "relation"
+    },
+    {
+      "id": "无人机交通快处新模式:depends_on:合肥交警",
+      "source": "无人机交通快处新模式",
+      "relation": "depends_on",
+      "target": "合肥交警",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "合肥交警联合新空安研发无人机交通快处新模式",
+      "category": "relation"
+    },
+    {
+      "id": "无人机交通快处新模式:depends_on:新空安",
+      "source": "无人机交通快处新模式",
+      "relation": "depends_on",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "合肥交警联合新空安研发无人机交通快处新模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安:competes_with:大疆",
+      "source": "新空安",
+      "relation": "competes_with",
+      "target": "大疆",
+      "confidence": "low",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "新空安作为大疆官方生态合作伙伴，提供无人机管理平台，与大疆存在合作而非直接竞争",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:is_a:新空安",
+      "source": "新空安无人机管理平台",
+      "relation": "is_a",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]",
+      "context": "新空安无人机管理平台是新空安公司的无人机管理平台，与“新空安平台”为同一产品",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2219,
+    "output_tokens": 1328,
+    "total_tokens": 3547,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6766,
+    "finish_reason": "stop"
+  }
+}

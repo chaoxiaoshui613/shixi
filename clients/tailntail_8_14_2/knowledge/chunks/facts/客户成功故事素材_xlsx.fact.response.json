@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "ce84c77a",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "包销",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "支持包销，一个品最多提供给三家进行分销",
+      "category": "capability"
+    },
+    {
+      "id": "ae448d12",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "supports",
+      "target": "分销",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "一个品最多提供给三家进行分销",
+      "category": "capability"
+    },
+    {
+      "id": "a63dcfb2",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "价格可控,0市场恶意竞争行为",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "价格可控，0市场恶意竞争行为",
+      "category": "use_case"
+    },
+    {
+      "id": "13eee43a",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "水泵良率95%,寿命100000h以上",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "水泵良率95%，寿命100000h以上",
+      "category": "use_case"
+    },
+    {
+      "id": "7c5ab732",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "uses",
+      "target": "水泵",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "结合痛点和经验，与泵厂联合开发水泵",
+      "category": "architecture"
+    },
+    {
+      "id": "fb0f45b2",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "0滤芯设计",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "取消滤芯耗材，使用物理结构达到过滤作用",
+      "category": "capability"
+    },
+    {
+      "id": "79703d5d",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "uses",
+      "target": "水路结构",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "重新设计水路结构，实现净污物理隔离，同时优化外观",
+      "category": "architecture"
+    },
+    {
+      "id": "934232f4",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "净水和污水完全分离",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "重新设计水路结构，实现净污物理隔离，同时优化外观",
+      "category": "capability"
+    },
+    {
+      "id": "6762e41e",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "外观受到市场认可",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "外观受到市场认可（国内平台总榜第1，单品前5）",
+      "category": "use_case"
+    },
+    {
+      "id": "8d188304",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "一键开盖",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "一键泄压开盖设计，按按钮自动破真空",
+      "category": "capability"
+    },
+    {
+      "id": "c32b619f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "合盖自动抽真空",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "合盖即自动触发抽真空，零额外操作",
+      "category": "capability"
+    },
+    {
+      "id": "82351ea6",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "uses",
+      "target": "一键泄压",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "一键泄压开盖设计，按按钮自动破真空",
+      "category": "architecture"
+    },
+    {
+      "id": "08498b20",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "uses",
+      "target": "抽真空",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "合盖即自动触发抽真空，零额外操作",
+      "category": "architecture"
+    },
+    {
+      "id": "1459ac44",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "prevents",
+      "target": "真空负压导致开盖困难",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "真空负压导致开盖困难，需用力撬开",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1618,
+    "output_tokens": 804,
+    "total_tokens": 2422,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4546,
+    "finish_reason": "stop"
+  }
+}

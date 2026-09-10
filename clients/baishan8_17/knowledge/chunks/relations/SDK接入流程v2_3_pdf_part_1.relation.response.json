@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:转发规则",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "转发规则",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "从【互联网业务安全访问】进入，【安全加速 SDK】选择相应的SDK套餐，点击【管理】进入配置界面，进行转发规则的配置与维护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:accesskey",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "Accesskey 获取：控制台对应套餐可直接复制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:uuid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "uuid",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "获取 AccessKey 跟 UUID",
+      "category": "relation"
+    },
+    {
+      "id": "转发规则:part_of:域名+端口转发",
+      "source": "转发规则",
+      "relation": "part_of",
+      "target": "域名+端口转发",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "控制台转发规则配置方式分为两种：2） 域名+端口转发",
+      "category": "relation"
+    },
+    {
+      "id": "转发规则:depends_on:域名",
+      "source": "转发规则",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "【域名】：用于标识转发规则，无实际意义，对应域名配置可随机构造，无需备案，无需解析；可用于区分相同转发端口，不同源IP 的场景",
+      "category": "relation"
+    },
+    {
+      "id": "转发规则:depends_on:端口",
+      "source": "转发规则",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "【端口】：SDK 转发端口，不同的业务采用不同的转发端口，可结合域名标识一起区分不同的业务场景。",
+      "category": "relation"
+    },
+    {
+      "id": "转发规则:depends_on:源配置",
+      "source": "转发规则",
+      "relation": "depends_on",
+      "target": "源配置",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "【源配置】：配置回源 IP以及对应的回原端口，该端口为真实业务端口。",
+      "category": "relation"
+    },
+    {
+      "id": "转发规则:depends_on:轮询",
+      "source": "转发规则",
+      "relation": "depends_on",
+      "target": "轮询",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端 IP回源IP 固定为一个。",
+      "category": "relation"
+    },
+    {
+      "id": "转发规则:depends_on:ip哈希",
+      "source": "转发规则",
+      "relation": "depends_on",
+      "target": "ip哈希",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端 IP回源IP 固定为一个。",
+      "category": "relation"
+    },
+    {
+      "id": "源配置:depends_on:源ip",
+      "source": "源配置",
+      "relation": "depends_on",
+      "target": "源ip",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "【源配置】：配置回源 IP以及对应的回原端口，该端口为真实业务端口。",
+      "category": "relation"
+    },
+    {
+      "id": "源配置:depends_on:端口",
+      "source": "源配置",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "【源配置】：配置回源 IP以及对应的回原端口，该端口为真实业务端口。",
+      "category": "relation"
+    },
+    {
+      "id": "域名+端口转发:depends_on:域名",
+      "source": "域名+端口转发",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "域名+端口转发",
+      "category": "relation"
+    },
+    {
+      "id": "域名+端口转发:depends_on:端口",
+      "source": "域名+端口转发",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "域名+端口转发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:控制台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "控制台",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "控制台对应套餐可直接复制",
+      "category": "relation"
+    },
+    {
+      "id": "互联网业务安全访问:part_of:控制台",
+      "source": "互联网业务安全访问",
+      "relation": "part_of",
+      "target": "控制台",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 1]",
+      "context": "从【互联网业务安全访问】进入，【安全加速 SDK】选择相应的SDK套餐，点击【管理】进入配置界面",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1508,
+    "output_tokens": 803,
+    "total_tokens": 2311,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5047,
+    "finish_reason": "stop"
+  }
+}

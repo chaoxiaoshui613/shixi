@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "espi:part_of:r&s",
+      "source": "espi",
+      "relation": "part_of",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "env216:part_of:r&s",
+      "source": "env216",
+      "relation": "part_of",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "mts-imp-136:part_of:schwarzbeck",
+      "source": "mts-imp-136",
+      "relation": "part_of",
+      "target": "schwarzbeck",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "pm6000:part_of:voltech",
+      "source": "pm6000",
+      "relation": "part_of",
+      "target": "voltech",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "Power Analyzer TestSystem Voltech PM6000 20000670053 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "ez-emc:part_of:ez",
+      "source": "ez-emc",
+      "relation": "part_of",
+      "target": "ez",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "EMI Test Software EZ EZ-EMC 1 N/A N/A",
+      "category": "relation"
+    },
+    {
+      "id": "espi:depends_on:ez-emc",
+      "source": "espi",
+      "relation": "depends_on",
+      "target": "ez-emc",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "EMI Test Software EZ EZ-EMC 1 N/A N/A 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "env216:depends_on:ez-emc",
+      "source": "env216",
+      "relation": "depends_on",
+      "target": "ez-emc",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "EMI Test Software EZ EZ-EMC 1 N/A N/A 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "mts-imp-136:depends_on:ez-emc",
+      "source": "mts-imp-136",
+      "relation": "depends_on",
+      "target": "ez-emc",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "EMI Test Software EZ EZ-EMC 1 N/A N/A 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "pm6000:depends_on:ez-emc",
+      "source": "pm6000",
+      "relation": "depends_on",
+      "target": "ez-emc",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 24]",
+      "context": "EMI Test Software EZ EZ-EMC 1 N/A N/A 1 Power Analyzer TestSystem Voltech PM6000 20000670053 2020-06-22 2021-06-21",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2449,
+    "output_tokens": 651,
+    "total_tokens": 3100,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4141,
+    "finish_reason": "stop"
+  }
+}

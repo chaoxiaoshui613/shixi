@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "一网统飞:part_of:低空智慧管理平台",
+      "source": "一网统飞",
+      "relation": "part_of",
+      "target": "低空智慧管理平台",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为核心产品；内容为“一网统飞”数字监管服务平台、“天机星”低空数字管理平台。",
+      "category": "relation"
+    },
+    {
+      "id": "天机星:part_of:低空智慧管理平台",
+      "source": "天机星",
+      "relation": "part_of",
+      "target": "低空智慧管理平台",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为核心产品；内容为“一网统飞”数字监管服务平台、“天机星”低空数字管理平台。",
+      "category": "relation"
+    },
+    {
+      "id": "天机星:depends_on:北斗网格化时空基座",
+      "source": "天机星",
+      "relation": "depends_on",
+      "target": "北斗网格化时空基座",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为技术特色；内容为北斗网格化时空基座，三维空域网格编码；“八个统一”管控体系。",
+      "category": "relation"
+    },
+    {
+      "id": "天机星:depends_on:三维空域网格编码",
+      "source": "天机星",
+      "relation": "depends_on",
+      "target": "三维空域网格编码",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为技术特色；内容为北斗网格化时空基座，三维空域网格编码；“八个统一”管控体系。",
+      "category": "relation"
+    },
+    {
+      "id": "天机星:depends_on:八个统一",
+      "source": "天机星",
+      "relation": "depends_on",
+      "target": "八个统一",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为技术特色；内容为北斗网格化时空基座，三维空域网格编码；“八个统一”管控体系。",
+      "category": "relation"
+    },
+    {
+      "id": "低空智慧管理平台:depends_on:低空载荷",
+      "source": "低空智慧管理平台",
+      "relation": "depends_on",
+      "target": "低空载荷",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为产品线；内容为20余款低空载荷、低空智慧管理平台及50余种低空算法。",
+      "category": "relation"
+    },
+    {
+      "id": "低空智慧管理平台:depends_on:低空智能识别算法",
+      "source": "低空智慧管理平台",
+      "relation": "depends_on",
+      "target": "低空智能识别算法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为产品线；内容为20余款低空载荷、低空智慧管理平台及50余种低空算法。",
+      "category": "relation"
+    },
+    {
+      "id": "低空智慧管理平台:depends_on:低空管理",
+      "source": "低空智慧管理平台",
+      "relation": "depends_on",
+      "target": "低空管理",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为竞争领域；内容为低空管理、安防侦测、能源巡检、应急救援。",
+      "category": "relation"
+    },
+    {
+      "id": "低空智慧管理平台:depends_on:安防侦测",
+      "source": "低空智慧管理平台",
+      "relation": "depends_on",
+      "target": "安防侦测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为竞争领域；内容为低空管理、安防侦测、能源巡检、应急救援。",
+      "category": "relation"
+    },
+    {
+      "id": "低空智慧管理平台:depends_on:能源巡检",
+      "source": "低空智慧管理平台",
+      "relation": "depends_on",
+      "target": "能源巡检",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为竞争领域；内容为低空管理、安防侦测、能源巡检、应急救援。",
+      "category": "relation"
+    },
+    {
+      "id": "低空智慧管理平台:depends_on:应急救援",
+      "source": "低空智慧管理平台",
+      "relation": "depends_on",
+      "target": "应急救援",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为竞争领域；内容为低空管理、安防侦测、能源巡检、应急救援。",
+      "category": "relation"
+    },
+    {
+      "id": "风筝线:competes_with:新空安无人机管理平台",
+      "source": "风筝线",
+      "relation": "competes_with",
+      "target": "新空安无人机管理平台",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为核心产品；内容为大翼风筝线无人机管理系统、大翼飞驳空地协同系统、KiteAware无人机感知系统。",
+      "category": "relation"
+    },
+    {
+      "id": "风筝线:competes_with:低空智慧管理平台",
+      "source": "风筝线",
+      "relation": "competes_with",
+      "target": "低空智慧管理平台",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为竞争领域；内容为低空安防、无人机管控、侦测反制。",
+      "category": "relation"
+    },
+    {
+      "id": "国家高新技术企业:is_a:浙江省专精特新中小企业",
+      "source": "国家高新技术企业",
+      "relation": "is_a",
+      "target": "浙江省专精特新中小企业",
+      "confidence": "low",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]",
+      "context": "项目为资质荣誉；内容为国家高新技术企业、浙江省创新型中小企业、浙江省专精特新中小企业。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1565,
+    "output_tokens": 856,
+    "total_tokens": 2421,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5141,
+    "finish_reason": "stop"
+  }
+}

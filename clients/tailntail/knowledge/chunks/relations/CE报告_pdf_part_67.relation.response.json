@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "EUT M/N smart pet feeder P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:duration",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "duration",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Duration Result 50Hz (in periods) 60Hz Criterion 40 % Uτ 60 10P 12P C PASS",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:level",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "level",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Test Level % UT Voltage Dips & Short Interruptions Duration Result",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "C PASS",
+      "category": "relation"
+    },
+    {
+      "id": "criterion:depends_on:c&c",
+      "source": "criterion",
+      "relation": "depends_on",
+      "target": "c&c",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Criterion C&C",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Standard Applicant IEC 61000-4-11 EN 61000-4-11",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "EUT M/N smart pet feeder P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:temperature",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "temperature",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Temperature Humidity 22.5℃ HU 53.7%",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:humidity",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "humidity",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Temperature Humidity 22.5℃ HU 53.7%",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:dc",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Test Voltage DC",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:50hz",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "50hz",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Duration Result 50Hz (in periods) 60Hz",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:60hz",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "60hz",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Duration Result 50Hz (in periods) 60Hz",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:criterion",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "criterion",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Criterion C&C",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:kellyhut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "kellyhut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 67]",
+      "context": "Test Engineer kelly chen",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2043,
+    "output_tokens": 611,
+    "total_tokens": 2654,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3327,
+    "finish_reason": "stop"
+  }
+}

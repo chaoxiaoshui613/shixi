@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "新空安低空数智平台:depends_on:ai低空智能算法仓库",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "公司自主研发第三代“新空安低空数智平台”，建设AI低空智能算法仓库，集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "ai低空智能算法仓库:part_of:新空安低空数智平台",
+      "source": "ai低空智能算法仓库",
+      "relation": "part_of",
+      "target": "新空安低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "公司自主研发第三代“新空安低空数智平台”，建设AI低空智能算法仓库",
+      "category": "relation"
+    },
+    {
+      "id": "目标检测:part_of:ai低空智能算法仓库",
+      "source": "目标检测",
+      "relation": "part_of",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "行为分析:part_of:ai低空智能算法仓库",
+      "source": "行为分析",
+      "relation": "part_of",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "环境识别:part_of:ai低空智能算法仓库",
+      "source": "环境识别",
+      "relation": "part_of",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:is_a:低空数智平台",
+      "source": "新空安低空数智平台",
+      "relation": "is_a",
+      "target": "低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "公司自主研发第三代“新空安低空数智平台”",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:实时算法",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "实时算法",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "空间智能：飞控+实时算法+大模型深度融合",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:大模型",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "空间智能：飞控+实时算法+大模型深度融合",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:接处警平台",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "接处警平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "智能对接：可以自动对接接处警平台",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:enhances:低空业务",
+      "source": "新空安低空数智平台",
+      "relation": "enhances",
+      "target": "低空业务",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "为客户低空业务提供核心技术赋能",
+      "category": "relation"
+    },
+    {
+      "id": "新空安:is_a:大疆生态",
+      "source": "新空安",
+      "relation": "is_a",
+      "target": "大疆生态",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "产品方案在大疆生态官网行业生态目录中位列首位",
+      "category": "relation"
+    },
+    {
+      "id": "新空安:part_of:大疆生态",
+      "source": "新空安",
+      "relation": "part_of",
+      "target": "大疆生态",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "产品方案在大疆生态官网行业生态目录中位列首位",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:enhances:一网多用",
+      "source": "新空安低空数智平台",
+      "relation": "enhances",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "一网多用 一机多用一飞多用 多元共享",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:enhances:一机多用",
+      "source": "新空安低空数智平台",
+      "relation": "enhances",
+      "target": "一机多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "一网多用 一机多用一飞多用 多元共享",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:enhances:一飞多用",
+      "source": "新空安低空数智平台",
+      "relation": "enhances",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "一网多用 一机多用一飞多用 多元共享",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:enhances:多元共享",
+      "source": "新空安低空数智平台",
+      "relation": "enhances",
+      "target": "多元共享",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "一网多用 一机多用一飞多用 多元共享",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:ai算法",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "AI算法仓库 30+标准化算法",
+      "category": "relation"
+    },
+    {
+      "id": "新空安:is_a:大疆生态",
+      "source": "新空安",
+      "relation": "is_a",
+      "target": "大疆生态",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 2]",
+      "context": "产品方案在大疆生态官网行业生态目录中位列首位",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1666,
+    "output_tokens": 949,
+    "total_tokens": 2615,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4827,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,1442 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-2:is_a:p9-k-1",
+      "source": "p9-k-2",
+      "relation": "is_a",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Model and/or type reference: petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-3:is_a:p9-k-1",
+      "source": "p9-k-3",
+      "relation": "is_a",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Model and/or type reference: petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "pt03k:is_a:p9-k-1",
+      "source": "pt03k",
+      "relation": "is_a",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Model and/or type reference: petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "pt03:is_a:p9-k-1",
+      "source": "pt03",
+      "relation": "is_a",
+      "target": "p9-k-1",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Model and/or type reference: petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:is_a:petool",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Trademark: petool Model and/or type reference: P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-2:is_a:petool",
+      "source": "p9-k-2",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Trademark: petool Model and/or type reference: P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-3:is_a:petool",
+      "source": "p9-k-3",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Trademark: petool Model and/or type reference: P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "pt03k:is_a:petool",
+      "source": "pt03k",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Trademark: petool Model and/or type reference: P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "pt03:is_a:petool",
+      "source": "pt03",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Trademark: petool Model and/or type reference: P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:fcc",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "fcc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "FCC Part 15, Subpart B, Class B(sDoC) Report Reference No.: HUT2012523-2F",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:standard",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test specification Standard: FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:procedure",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "procedure",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Testing Location/ Procedure: Full application of Harmonised standards Partial application of Harmonised standards Other standard testing method",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Testing Laboratory Name: Shenzhen HUT Testing Technology Co., Ltd",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:applicant",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Applicant's Name: Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:address",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "address",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Address: Room 301 building 3, No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:trademark",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "trademark",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Trademark: petool",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:test",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test item Description: smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:guangdong",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "guangdong",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Address: Room 301 building 3, No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:electromagneticcompatibility",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "electromagneticcompatibility",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:ce",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "ce",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:ic",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "ic",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test item Description: smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:用途",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "用途",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test item Description: smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:l",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "l",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:n",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "n",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:pe",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "pe",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:na",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "na",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:kellyhut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "kellyhut",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Testing Laboratory Name: Shenzhen HUT Testing Technology Co., Ltd",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:22:2021-06-21",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "22:2021-06-21",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:21:2021-07-20",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "21:2021-07-20",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:9:19.6396",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "9:19.6396",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:11:23.5681",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "11:23.5681",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:24.2431",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:24.2431",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:9:20.4181",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "9:20.4181",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:11:24.5716",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "11:24.5716",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:25.1926",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:25.1926",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:1:46.9200",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "1:46.9200",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:2:49.2000",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "2:49.2000",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:3:94.6800",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "3:94.6800",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:4:95.8800",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "4:95.8800",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:5:135.7200",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "5:135.7200",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:6:139.0800",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "6:139.0800",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:9:194.3400",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "9:194.3400",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:11:221.3400",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "11:221.3400",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:224.4600",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:224.4600",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:11:2021-06-10",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "11:2021-06-10",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:2021-06-11",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:2021-06-11",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:30:100.0908070",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "30:100.0908070",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:0.743926.58",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:0.743926.58",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:cb021:2020-06-12",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "cb021:2020-06-12",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:22:2021-11-21",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "22:2021-11-21",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:1:32.2940",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "1:32.2940",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:3:63.4047",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "3:63.4047",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:4:139.9978",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "4:139.9978",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:5:150.0104",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "5:150.0104",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:6:203.7611",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "6:203.7611",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Date Of Issue: May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:kellyhut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "kellyhut",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Testing Laboratory Name: Shenzhen HUT Testing Technology Co., Ltd",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Testing Laboratory Name: Shenzhen HUT Testing Technology Co., Ltd",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Model and/or type reference: petool P9-K-1,P9-K-2, P9-K-3, PT03K, HUT",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:hut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 1]",
+      "context": "Test Report Foem No.: HUT.TEMC.00 TRF Originator",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1925,
+    "output_tokens": 8192,
+    "total_tokens": 10117,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 34359,
+    "finish_reason": "length"
+  }
+}

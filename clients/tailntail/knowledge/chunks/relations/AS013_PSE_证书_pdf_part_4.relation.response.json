@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "denan:depends_on:denantechnicalrequirements",
+      "source": "denan",
+      "relation": "depends_on",
+      "target": "denantechnicalrequirements",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 4]",
+      "context": "電気用品安全法第8条第1項に規定する技術基準",
+      "category": "relation"
+    },
+    {
+      "id": "denan:depends_on:enforcementregulationsappendix4",
+      "source": "denan",
+      "relation": "depends_on",
+      "target": "enforcementregulationsappendix4",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 4]",
+      "context": "電気用品安全法施行規則別表第四",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:depends_on:denan",
+      "source": "statementofconformityassessment",
+      "relation": "depends_on",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 4]",
+      "context": "DENAN STATEMENT OF CONFORMITY ASSESSMENT電気用品安全法適合性同等検查合格書",
+      "category": "relation"
+    },
+    {
+      "id": "特定電気用品:depends_on:denantechnicalrequirements",
+      "source": "特定電気用品",
+      "relation": "depends_on",
+      "target": "denantechnicalrequirements",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 4]",
+      "context": "特定電気用品(経済産業省の定めたもの）の供試品及び工場が電気用品安全法第8条第1項に規定する技術基準",
+      "category": "relation"
+    },
+    {
+      "id": "特定電気用品:depends_on:enforcementregulationsappendix4",
+      "source": "特定電気用品",
+      "relation": "depends_on",
+      "target": "enforcementregulationsappendix4",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 4]",
+      "context": "電気用品安全法施行規則別表第四",
+      "category": "relation"
+    },
+    {
+      "id": "conformityassessmentbody:depends_on:denantechnicalrequirements",
+      "source": "conformityassessmentbody",
+      "relation": "depends_on",
+      "target": "denantechnicalrequirements",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 4]",
+      "context": "下記の検査機関が確認しました。特定電気用品...技術基準に適合していることを",
+      "category": "relation"
+    },
+    {
+      "id": "conformityassessmentbody:depends_on:enforcementregulationsappendix4",
+      "source": "conformityassessmentbody",
+      "relation": "depends_on",
+      "target": "enforcementregulationsappendix4",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 4]",
+      "context": "下記の検査機関が確認しました。特定電気用品...電気用品安全法施行規則別表第四に適合していることを",
+      "category": "relation"
+    },
+    {
+      "id": "denantechnicalrequirements:synonym_of:技術基準",
+      "source": "denantechnicalrequirements",
+      "relation": "synonym_of",
+      "target": "技術基準",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 4]",
+      "context": "電気用品の技術基準及び電気用品安全法施行規則別表第四",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1254,
+    "output_tokens": 449,
+    "total_tokens": 1703,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3578,
+    "finish_reason": "stop"
+  }
+}

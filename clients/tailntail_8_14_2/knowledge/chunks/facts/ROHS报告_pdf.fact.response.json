@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "3b6359ec",
+      "source": "智能宠物喂食器",
+      "relation": "complies_with",
+      "target": "rohs指令_eu_2015/863",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "compliance"
+    },
+    {
+      "id": "f98b2b93",
+      "source": "智能宠物喂食器",
+      "relation": "complies_with",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "该报告为智能宠物喂食器样品的RoHS测试报告，测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1142,
+    "output_tokens": 199,
+    "total_tokens": 1341,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2030,
+    "finish_reason": "stop"
+  }
+}

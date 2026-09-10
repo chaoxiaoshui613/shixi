@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "监控水温的宠物饮水机:is_a:宠物饮水机",
+      "source": "监控水温的宠物饮水机",
+      "relation": "is_a",
+      "target": "宠物饮水机",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "监控水温的宠物饮水机 8590472 外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机6l:is_a:宠物饮水机",
+      "source": "宠物饮水机6l",
+      "relation": "is_a",
+      "target": "宠物饮水机",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "宠物饮水机（6L）8675126 外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "电源盒1.5s:is_a:电源盒",
+      "source": "电源盒1.5s",
+      "relation": "is_a",
+      "target": "电源盒",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "电源盒（1.5S）8757000 外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机1.5s:is_a:宠物饮水机",
+      "source": "宠物饮水机1.5s",
+      "relation": "is_a",
+      "target": "宠物饮水机",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "宠物饮水机（1.5S）22774835 实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机:is_a:实用新型专利",
+      "source": "宠物饮水机",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "宠物饮水机 22534431 实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机:is_a:实用新型专利",
+      "source": "宠物饮水机",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "宠物饮水机 23173622 实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶的密封结构:is_a:实用新型专利",
+      "source": "储粮桶的密封结构",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "储粮桶的密封结构及其真空储粮桶 23329210 实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机:is_a:外观设计专利",
+      "source": "宠物饮水机",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "宠物饮水机（C011A）9218834 外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机:is_a:外观设计专利",
+      "source": "宠物饮水机",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "宠物饮水机（素洁）9588514 外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机:is_a:外观设计专利",
+      "source": "宠物饮水机",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "宠物饮水机（016）9282253 外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "水泵:part_of:宠物饮水机",
+      "source": "水泵",
+      "relation": "part_of",
+      "target": "宠物饮水机",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "用于宠物饮水机的水泵 23946890 实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂食器:is_a:外观设计专利",
+      "source": "宠物喂食器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 2]",
+      "context": "喂食器（冰封）9585466 外观设计专利证书",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 973,
+    "output_tokens": 612,
+    "total_tokens": 1585,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3983,
+    "finish_reason": "stop"
+  }
+}

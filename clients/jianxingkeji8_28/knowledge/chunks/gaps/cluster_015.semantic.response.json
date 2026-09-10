@@ -1,0 +1,101 @@
+{
+  "cluster": "cluster_015",
+  "entity_count": 11,
+  "questions": [
+    {
+      "id": "semantic_cluster_015_geo_0",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What is the full English name and the specific technical context in which the acronym GEO is used?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GEO' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_lamost_1",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the key technical specifications of the LAMOST project, such as the number of mirror segments, the accuracy of edge displacement monitoring, and the operational environment?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LAMOST' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_tsi_2",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What does the acronym TSI stand for in the context of eddy current displacement sensors, and what specific application scenarios does it refer to?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TSI' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_rs422_3",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the electrical characteristics, data rate, and cable length limitations of the RS422 interface supported by PE101?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RS422' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_rs485_4",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the typical data rates, maximum cable lengths, and multi-drop capabilities of RS485, and how does it compare to RS422 in industrial applications?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RS485' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_fso_5",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "How is Full Scale Output (FSO) defined for displacement sensors, and what are the typical accuracy specifications expressed in terms of FSO percentage?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FSO' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_fpc_6",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the advantages of using Flexible Printed Circuit (FPC) technology in the CG101 probe, and what are the key manufacturing considerations?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FPC' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_erp_7",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "Which ERP systems are commonly integrated with sensor manufacturing operations, and what specific modules are used for production planning and inventory control?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ERP' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_plm_8",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "How is PLM software utilized in the lifecycle management of displacement sensors, from design to end-of-life, and which PLM tools are industry standard?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PLM' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_mes_9",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "What are the key functions of a Manufacturing Execution System (MES) in sensor production, and how does it integrate with ERP and PLM systems?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MES' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_wms_10",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "How does a Warehouse Management System (WMS) handle the storage and tracking of sensor components and finished goods, and what are the typical integration points with ERP?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WMS' in cluster 'cluster_015'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 492,
+    "output_tokens": 588,
+    "total_tokens": 1080,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5266
+  }
+}

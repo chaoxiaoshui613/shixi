@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "环卫车辆ar安全系统:depends_on:ar算法芯片",
+      "source": "环卫车辆ar安全系统",
+      "relation": "depends_on",
+      "target": "ar算法芯片",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "我们的硬件采用强劲的AR算法芯片来运行。",
+      "category": "relation"
+    },
+    {
+      "id": "环卫车辆ar安全系统:depends_on:行车安全ai算法",
+      "source": "环卫车辆ar安全系统",
+      "relation": "depends_on",
+      "target": "行车安全ai算法",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "内置软件是为环卫定制的行车安全AI算法",
+      "category": "relation"
+    },
+    {
+      "id": "环卫车辆ar安全系统:depends_on:安全监控平台",
+      "source": "环卫车辆ar安全系统",
+      "relation": "depends_on",
+      "target": "安全监控平台",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "搭配安全监控平台一起使用",
+      "category": "relation"
+    },
+    {
+      "id": "行车安全ai算法:is_a:人工智能",
+      "source": "行车安全ai算法",
+      "relation": "is_a",
+      "target": "人工智能",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "内置软件是为环卫定制的行车安全AI算法",
+      "category": "relation"
+    },
+    {
+      "id": "驾驶行为分析:depends_on:行车安全ai算法",
+      "source": "驾驶行为分析",
+      "relation": "depends_on",
+      "target": "行车安全ai算法",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "DSM驾驶行为分析功能是我们最重要的亮点之一。我们的DSM算法能够精准的识别疲劳驾驶、分神、玩手机、打瞌睡等问题。",
+      "category": "relation"
+    },
+    {
+      "id": "驾驶行为分析:enhances:疲劳驾驶",
+      "source": "驾驶行为分析",
+      "relation": "enhances",
+      "target": "疲劳驾驶",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "我们的DSM算法能够精准的识别疲劳驾驶、分神、玩手机、打瞌睡等问题。这样能够有效减少疲劳驾驶带来的安全隐患。",
+      "category": "relation"
+    },
+    {
+      "id": "驾驶行为分析:enhances:分神",
+      "source": "驾驶行为分析",
+      "relation": "enhances",
+      "target": "分神",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "我们的DSM算法能够精准的识别疲劳驾驶、分神、玩手机、打瞌睡等问题。",
+      "category": "relation"
+    },
+    {
+      "id": "驾驶行为分析:enhances:玩手机",
+      "source": "驾驶行为分析",
+      "relation": "enhances",
+      "target": "玩手机",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "我们的DSM算法能够精准的识别疲劳驾驶、分神、玩手机、打瞌睡等问题。",
+      "category": "relation"
+    },
+    {
+      "id": "驾驶行为分析:enhances:打瞌睡",
+      "source": "驾驶行为分析",
+      "relation": "enhances",
+      "target": "打瞌睡",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "我们的DSM算法能够精准的识别疲劳驾驶、分神、玩手机、打瞌睡等问题。",
+      "category": "relation"
+    },
+    {
+      "id": "bsd:depends_on:bsd摄像头",
+      "source": "bsd",
+      "relation": "depends_on",
+      "target": "bsd摄像头",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "BSD摄像功能是最受驾驶员欢迎的，在下雨天的时候，驾驶员看不到两侧。我们的BSD摄像头就完美的解决了。",
+      "category": "relation"
+    },
+    {
+      "id": "bsd:enhances:抓拍",
+      "source": "bsd",
+      "relation": "enhances",
+      "target": "抓拍",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "发现盲区，有行人第一时间提醒驾驶员，比如说图片抓拍是0.5秒，我们提醒驾驶员的速度比图片抓拍的还要快。",
+      "category": "relation"
+    },
+    {
+      "id": "车辆安全管理系统:is_a:安全监控平台",
+      "source": "车辆安全管理系统",
+      "relation": "is_a",
+      "target": "安全监控平台",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "搭配安全监控平台一起使用，那现在在后装市场里已经是最好用的车辆安全管理系统了。",
+      "category": "relation"
+    },
+    {
+      "id": "环卫车辆ar安全系统:is_a:车辆安全管理系统",
+      "source": "环卫车辆ar安全系统",
+      "relation": "is_a",
+      "target": "车辆安全管理系统",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 1]",
+      "context": "搭配安全监控平台一起使用，那现在在后装市场里已经是最好用的车辆安全管理系统了。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1284,
+    "output_tokens": 722,
+    "total_tokens": 2006,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3859,
+    "finish_reason": "stop"
+  }
+}

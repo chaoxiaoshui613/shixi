@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "CertificateofComplia--977a194e",
+      "source": "certificateofcompliance",
+      "relation": "certifies",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool",
+      "category": "compliance"
+    },
+    {
+      "id": "CertificateofComplia--c0521af3",
+      "source": "certificateofcompliance",
+      "relation": "complies_with",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU",
+      "category": "compliance"
+    },
+    {
+      "id": "CertificateofComplia--8eb1fd7a",
+      "source": "certificateofcompliance",
+      "relation": "complies_with",
+      "target": "iecstandards",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "tested according to specified IEC standards",
+      "category": "compliance"
+    },
+    {
+      "id": "PT03V--7bc8a73a",
+      "source": "pt03v",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool",
+      "category": "architecture"
+    },
+    {
+      "id": "PETOOL--883ef752",
+      "source": "petool",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool",
+      "category": "architecture"
+    },
+    {
+      "id": "79c4a5c9",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1090,
+    "output_tokens": 514,
+    "total_tokens": 1604,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3719,
+    "finish_reason": "stop"
+  }
+}

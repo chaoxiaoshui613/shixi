@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "id": "智能调度系统:depends_on:智能风控调度策略",
+      "source": "智能调度系统",
+      "relation": "depends_on",
+      "target": "智能风控调度策略",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "YUNDUN智能调度系统根据业务系统访客分布、全局边缘节点质量、源站线路、运营商分布、攻击数据等信息结合智能风控调度策略为站点调取最优边缘节点和中心节点资源",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度系统:depends_on:访客分布",
+      "source": "智能调度系统",
+      "relation": "depends_on",
+      "target": "访客分布",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "YUNDUN智能调度系统根据业务系统访客分布、全局边缘节点质量、源站线路、运营商分布、攻击数据等信息结合智能风控调度策略为站点调取最优边缘节点和中心节点资源",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度系统:depends_on:节点",
+      "source": "智能调度系统",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "YUNDUN智能调度系统根据业务系统访客分布、全局边缘节点质量、源站线路、运营商分布、攻击数据等信息结合智能风控调度策略为站点调取最优边缘节点和中心节点资源",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度系统:depends_on:调度策略",
+      "source": "智能调度系统",
+      "relation": "depends_on",
+      "target": "调度策略",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "YUNDUN智能调度系统根据业务系统访客分布、全局边缘节点质量、源站线路、运营商分布、攻击数据等信息结合智能风控调度策略为站点调取最优边缘节点和中心节点资源",
+      "category": "relation"
+    },
+    {
+      "id": "页面加速:depends_on:缓存",
+      "source": "页面加速",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "将静态资源缓存至边缘节点，访客可以快速获取请求资源，降低源站压力",
+      "category": "relation"
+    },
+    {
+      "id": "页面加速:depends_on:边缘节点",
+      "source": "页面加速",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "将静态资源缓存至边缘节点，访客可以快速获取请求资源，降低源站压力",
+      "category": "relation"
+    },
+    {
+      "id": "yundun云安全节点:provides:缓存策略",
+      "source": "yundun云安全节点",
+      "relation": "provides",
+      "target": "缓存策略",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "YUNDUN云安全节点提供精细化缓存能力，客户可按需配置缓存策略",
+      "category": "relation"
+    },
+    {
+      "id": "缓存策略:depends_on:缓存类型",
+      "source": "缓存策略",
+      "relation": "depends_on",
+      "target": "缓存类型",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "支持后缀名、精准匹配、模糊匹配、目录、游客等多种缓存类型",
+      "category": "relation"
+    },
+    {
+      "id": "缓存策略:depends_on:忽略url",
+      "source": "缓存策略",
+      "relation": "depends_on",
+      "target": "忽略url",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "支持HTTP/HTTPS缓存共用、忽略URL等多种缓存策略，提升缓存效率",
+      "category": "relation"
+    },
+    {
+      "id": "页面加速:depends_on:页面优化",
+      "source": "页面加速",
+      "relation": "depends_on",
+      "target": "页面优化",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "支持JS/CSS/HTML网页资源压缩、WebP图片优化、页面优化等功能，有效减少网络传输资源大小，提高访问速度",
+      "category": "relation"
+    },
+    {
+      "id": "页面加速:depends_on:webp图片优化",
+      "source": "页面加速",
+      "relation": "depends_on",
+      "target": "webp图片优化",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "支持JS/CSS/HTML网页资源压缩、WebP图片优化、页面优化等功能，有效减少网络传输资源大小，提高访问速度",
+      "category": "relation"
+    },
+    {
+      "id": "页面加速:depends_on:https安全加速",
+      "source": "页面加速",
+      "relation": "depends_on",
+      "target": "https安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "支持HTTPS安全加速，提供证书管理和全链路https安全加速方案",
+      "category": "relation"
+    },
+    {
+      "id": "https安全加速:depends_on:证书管理",
+      "source": "https安全加速",
+      "relation": "depends_on",
+      "target": "证书管理",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "支持HTTPS安全加速，提供证书管理和全链路https安全加速方案",
+      "category": "relation"
+    },
+    {
+      "id": "https安全加速:depends_on:全链路https安全加速方案",
+      "source": "https安全加速",
+      "relation": "depends_on",
+      "target": "全链路https安全加速方案",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "支持HTTPS安全加速，提供证书管理和全链路https安全加速方案",
+      "category": "relation"
+    },
+    {
+      "id": "https安全加速:depends_on:http2",
+      "source": "https安全加速",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "自动启用HTTP2，HTTP2的多路复用、Header压缩、划分请求优先级、服务端推送等特性，优化了请求性能、提高了传输效率和速度",
+      "category": "relation"
+    },
+    {
+      "id": "http2:has_part:多路复用",
+      "source": "http2",
+      "relation": "has_part",
+      "target": "多路复用",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "HTTP2的多路复用、Header压缩、划分请求优先级、服务端推送等特性",
+      "category": "relation"
+    },
+    {
+      "id": "http2:has_part:header压缩",
+      "source": "http2",
+      "relation": "has_part",
+      "target": "header压缩",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "HTTP2的多路复用、Header压缩、划分请求优先级、服务端推送等特性",
+      "category": "relation"
+    },
+    {
+      "id": "http2:has_part:请求优先级",
+      "source": "http2",
+      "relation": "has_part",
+      "target": "请求优先级",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "HTTP2的多路复用、Header压缩、划分请求优先级、服务端推送等特性",
+      "category": "relation"
+    },
+    {
+      "id": "动态回源:depends_on:智能调度系统",
+      "source": "动态回源",
+      "relation": "depends_on",
+      "target": "智能调度系统",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "终端先通过智能调度系统访问到最优边缘节点后，边缘节点在接到请求转发回源过程中，会基于动态智能路由系统，选择探测结果中最优的回源路径",
+      "category": "relation"
+    },
+    {
+      "id": "动态回源:depends_on:动态智能路由系统",
+      "source": "动态回源",
+      "relation": "depends_on",
+      "target": "动态智能路由系统",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "边缘节点在接到请求转发回源过程中，会基于动态智能路由系统，选择探测结果中最优的回源路径",
+      "category": "relation"
+    },
+    {
+      "id": "动态回源:depends_on:私有传输协议",
+      "source": "动态回源",
+      "relation": "depends_on",
+      "target": "私有传输协议",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "通过私有传输协议优化和专属私有链路，保障动态内容加速及关键内容的快速同步",
+      "category": "relation"
+    },
+    {
+      "id": "动态回源:depends_on:专属私有链路",
+      "source": "动态回源",
+      "relation": "depends_on",
+      "target": "专属私有链路",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "通过私有传输协议优化和专属私有链路，保障动态内容加速及关键内容的快速同步",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:saas",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "saas",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "YUNDUN Web安全加速是完全基于SaaS(软件即服务)模式为用户业务系统提供安全服务",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:域名",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 23]",
+      "context": "用户所需要做的仅仅是将业务系统域名接入Web安全加速",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1964,
+    "output_tokens": 1424,
+    "total_tokens": 3388,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6733,
+    "finish_reason": "stop"
+  }
+}

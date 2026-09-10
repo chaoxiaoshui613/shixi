@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:is_a:高新技术企业",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "is_a",
+      "target": "高新技术企业",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "东莞市优普宠爱电子科技有限公司成立于2018年，是一家以宠物用品设计研发为核心的科技型高新技术企业。",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:宠物用品",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "宠物用品",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "是一家以宠物用品设计研发为核心的科技型高新技术企业。",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:part_of:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "part_of",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "公司总部位于制造业名城东莞",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:数字化智造基地",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "数字化智造基地",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "拥有占地超10,000平方米的数字化智造基地，月产能达12万台以上",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:iso",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "并通过ISO及TUV双重国际认证",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:tuv",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "tuv",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "并通过ISO及TUV双重国际认证",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:电磁干扰测试暗室",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "电磁干扰测试暗室",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "公司配备电磁干扰测试暗室、恒温恒湿试验箱、盐雾试验机等精密实验设备",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:恒温恒湿试验箱",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "恒温恒湿试验箱",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "公司配备电磁干扰测试暗室、恒温恒湿试验箱、盐雾试验机等精密实验设备",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:盐雾试验机",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "盐雾试验机",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "公司配备电磁干扰测试暗室、恒温恒湿试验箱、盐雾试验机等精密实验设备",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:宠物智能用品",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "宠物智能用品",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "我们专注于宠物智能用品的研发与设计",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:is_a:知识产权贯标企业",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "is_a",
+      "target": "知识产权贯标企业",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "拥有宠物饮水机、喂食器等相关产品专利百余项，是知识产权贯标企业。",
+      "category": "relation"
+    },
+    {
+      "id": "宠物智能用品:is_a:宠物用品",
+      "source": "宠物智能用品",
+      "relation": "is_a",
+      "target": "宠物用品",
+      "confidence": "high",
+      "source_file": "公司简介.docx",
+      "context": "我们专注于宠物智能用品的研发与设计，拥有宠物饮水机、喂食器等相关产品专利百余项",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂水器:is_a:宠物智能用品",
+      "source": "宠物喂水器",
+      "relation": "is_a",
+      "target": "宠物智能用品",
+      "confidence": "medium",
+      "source_file": "公司简介.docx",
+      "context": "拥有宠物饮水机、喂食器等相关产品专利百余项",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂食器:is_a:宠物智能用品",
+      "source": "宠物喂食器",
+      "relation": "is_a",
+      "target": "宠物智能用品",
+      "confidence": "medium",
+      "source_file": "公司简介.docx",
+      "context": "拥有宠物饮水机、喂食器等相关产品专利百余项",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂水器:is_a:宠物用品",
+      "source": "宠物喂水器",
+      "relation": "is_a",
+      "target": "宠物用品",
+      "confidence": "medium",
+      "source_file": "公司简介.docx",
+      "context": "拥有宠物饮水机、喂食器等相关产品专利百余项",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂食器:is_a:宠物用品",
+      "source": "宠物喂食器",
+      "relation": "is_a",
+      "target": "宠物用品",
+      "confidence": "medium",
+      "source_file": "公司简介.docx",
+      "context": "拥有宠物饮水机、喂食器等相关产品专利百余项",
+      "category": "relation"
+    },
+    {
+      "id": "电磁干扰测试暗室:part_of:数字化智造基地",
+      "source": "电磁干扰测试暗室",
+      "relation": "part_of",
+      "target": "数字化智造基地",
+      "confidence": "low",
+      "source_file": "公司简介.docx",
+      "context": "拥有占地超10,000平方米的数字化智造基地，月产能达12万台以上。公司配备电磁干扰测试暗室、恒温恒湿试验箱、盐雾试验机等精密实验设备",
+      "category": "relation"
+    },
+    {
+      "id": "恒温恒湿试验箱:part_of:数字化智造基地",
+      "source": "恒温恒湿试验箱",
+      "relation": "part_of",
+      "target": "数字化智造基地",
+      "confidence": "low",
+      "source_file": "公司简介.docx",
+      "context": "拥有占地超10,000平方米的数字化智造基地，月产能达12万台以上。公司配备电磁干扰测试暗室、恒温恒湿试验箱、盐雾试验机等精密实验设备",
+      "category": "relation"
+    },
+    {
+      "id": "盐雾试验机:part_of:数字化智造基地",
+      "source": "盐雾试验机",
+      "relation": "part_of",
+      "target": "数字化智造基地",
+      "confidence": "low",
+      "source_file": "公司简介.docx",
+      "context": "拥有占地超10,000平方米的数字化智造基地，月产能达12万台以上。公司配备电磁干扰测试暗室、恒温恒湿试验箱、盐雾试验机等精密实验设备",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 937,
+    "output_tokens": 1252,
+    "total_tokens": 2189,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6546,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "edges": [
+    {
+      "id": "smartpetfeeder--4741ff28",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "en55014-1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V) ... tested ... against EN 55014-1:2017",
+      "category": "compliance",
+      "raw_target": "EN55014-1:2017"
+    },
+    {
+      "id": "smartpetfeeder--9985042d",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "en55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V) ... tested ... against EN 55014-2:2015",
+      "category": "compliance",
+      "raw_target": "EN55014-2:2015"
+    },
+    {
+      "id": "smartpetfeeder--17001cde",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "eniec61000-3-2:2019",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V) ... tested ... against EN IEC 61000-3-2:2019",
+      "category": "compliance",
+      "raw_target": "ENIEC61000-3-2:2019"
+    },
+    {
+      "id": "smartpetfeeder--35118c2b",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "en61000-3-3:2013+a1:2019",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V) ... tested ... against EN 61000-3-3:2013+A1:2019",
+      "category": "compliance",
+      "raw_target": "EN61000-3-3:2013+A1:2019"
+    },
+    {
+      "id": "smartpetfeeder--5dc51148",
+      "source": "smartpetfeeder",
+      "relation": "has_event",
+      "target": "emc测试通过",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder ... with a positive result and issue date May 22, 2021.",
+      "category": "event",
+      "raw_target": "EMC测试通过"
+    },
+    {
+      "id": "smartpetfeeder--61d72fc4",
+      "source": "smartpetfeeder",
+      "relation": "has_attribute",
+      "target": "emc测试报告签发日期2021年5月22日",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "with a positive result and issue date May 22, 2021.",
+      "category": "attribute",
+      "raw_target": "EMC测试报告签发日期2021年5月22日"
+    },
+    {
+      "id": "smartpetfeeder--eb3befcf",
+      "source": "smartpetfeeder",
+      "relation": "has_attribute",
+      "target": "测试机构为深圳hut检测技术有限公司",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "tested by Shenzhen HUT Testing Technology Co., Ltd.",
+      "category": "attribute",
+      "raw_target": "测试机构为深圳HUT检测技术有限公司"
+    },
+    {
+      "id": "932152e6",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "智能宠物喂食器制造商",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "by Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "attribute",
+      "raw_target": "智能宠物喂食器制造商"
+    },
+    {
+      "id": "P9-K-1--4209a88c",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-K-2--e77d5f10",
+      "source": "p9-k-2",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-K-3--ce61778a",
+      "source": "p9-k-3",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "PT03K--cb6e8af8",
+      "source": "pt03k",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-W-1--eeb1ab16",
+      "source": "p9-w-1",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-W-2--6ee32d89",
+      "source": "p9-w-2",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-W-3--566377bb",
+      "source": "p9-w-3",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "PT03--9d39a36a",
+      "source": "pt03",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-V-1--7cf60116",
+      "source": "p9-v-1",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "PT03V--7bc8a73a",
+      "source": "pt03v",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V)",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1592,
+    "output_tokens": 2072,
+    "total_tokens": 3664,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10047,
+    "finish_reason": "stop"
+  }
+}

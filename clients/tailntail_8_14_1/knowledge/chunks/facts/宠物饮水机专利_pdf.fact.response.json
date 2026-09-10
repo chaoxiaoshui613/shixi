@@ -1,0 +1,45 @@
+{
+  "edges": [
+    {
+      "id": "c4cda5f3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利号zl_2021_3_0802008.0",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的宠物饮水器外观设计专利证书，专利号为ZL 2021 3 0802008.0",
+      "category": "attribute",
+      "raw_target": "专利号ZL 2021 3 0802008.0"
+    },
+    {
+      "id": "eeb3c540",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "宠物饮水器外观设计专利授权公告",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "授权公告日为2022年03月25日",
+      "category": "event",
+      "raw_target": "宠物饮水器外观设计专利授权公告"
+    },
+    {
+      "id": "646357cb",
+      "source": "宠物饮水机",
+      "relation": "has_attribute",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的宠物饮水器外观设计专利证书",
+      "category": "attribute",
+      "raw_target": "外观设计专利"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1246,
+    "output_tokens": 210,
+    "total_tokens": 1456,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2235,
+    "finish_reason": "stop"
+  }
+}

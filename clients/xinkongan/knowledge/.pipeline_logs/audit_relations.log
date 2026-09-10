@@ -1,0 +1,44 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.audit_relations --client-dir E:\work\doc2geo\clients\xinkongan --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash
+
+📖 读取: E:\work\doc2geo\clients\xinkongan\knowledge\knowledge_graph_enhanced.json
+🔍 发现 AI 生成边: 27 条
+
+Batch 1/2 (15 relations)
+   PASS [1] 国标级事故勘察 --[part_of]--> 交通事故快处
+   PASS [2] 小岗村智慧乡村建设 --[uses]--> 无人机平台大数据采集
+   PASS [3] 小岗村智慧乡村建设 --[part_of]--> 低空经济
+   PASS [4] 多部门协同指挥 --[supports]--> 一网多用
+   PASS [5] 多部门协同指挥 --[supports]--> 统筹中枢
+   PASS [6] 多部门协同指挥 --[supports]--> 统一数据管理
+   PASS [7] 多部门协同指挥 --[supports]--> 统一飞行控制
+   PASS [8] 多部门协同指挥 --[supports]--> 共享架构
+   PASS [9] 二三维空间数字建模 --[uses]--> gis引擎
+   PASS [10] 高速路面缺陷检测 --[part_of]--> 道路隐患排查
+   PASS [11] 合肥空中之翼机巢矩阵 --[part_of]--> 新空安
+   PASS [12] 合肥空中之翼机巢矩阵 --[part_of]--> 空中之翼
+   PASS [13] 新空安基于无人机图像识别技术的目标识别平台 --[part_of]--> 新空安
+   PASS [14] 新空安基于无人机图像识别技术的目标识别平台 --[uses]--> 新空安基于无人机图像识别技术的车辆识别算法软件
+   PASS [15] 新空安基于无人机图像识别技术的目标识别平台 --[uses]--> 新空安基于无人机图像识别技术的人员识别算法软件
+
+Batch 2/2 (12 relations)
+   PASS [1] 新空安基于无人机图像识别技术的目标识别平台 --[uses]--> 新空安基于无人机图像识别技术的烟火识别算法软件
+   PASS [2] 新空安基于无人机图像识别技术的目标识别平台 --[uses]--> 新空安基于无人机图像识别技术的船舶识别算法软件
+   PASS [3] 新空安无人机管理联合行动-风云se平台 --[part_of]--> 新空安
+   PASS [4] 新空安无人机管理联合行动-风云se平台 --[is_a]--> 风云系统
+   PASS [5] 新空安无人机管理联合行动-风云政企平台 --[part_of]--> 风云系统
+   PASS [6] 新空安无人机管理联合行动-风云政企平台 --[part_of]--> 新空安
+   PASS [7] 新空安无人机管理接警侦查-雷电系统 --[synonym_of]--> 雷电系统
+   PASS [8] 新空安无人机管理接警侦查-雷电系统 --[part_of]--> 新空安
+   PASS [9] 新空安无人机管理接警侦查-雷电系统 --[is_a]--> 接警侦查系统
+   PASS [10] 新空安无人机联合行动人员app --[part_of]--> 新空安
+   PASS [11] 新空安无人机接警侦查软件 --[part_of]--> 新空安
+   PASS [12] 新空安无人机接警侦查软件 --[synonym_of]--> 接警侦查系统
+
+==================================================
+📊 审计完成! 标签已写入 enhanced.json
+   总审计: 27 条
+   ✅ 通过: 27
+   ❌ 拒绝: 0
+   通过率: 100.0%
+   文件: E:\work\doc2geo\clients\xinkongan\knowledge\knowledge_graph_enhanced.json
+==================================================

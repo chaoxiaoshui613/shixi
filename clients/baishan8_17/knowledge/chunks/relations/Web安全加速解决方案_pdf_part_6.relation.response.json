@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "ipv6:depends_on:ipv4",
+      "source": "ipv6",
+      "relation": "depends_on",
+      "target": "ipv4",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "IPv4/IPv6双栈 实现同应用同时服务IPv4和IPv6用户，平稳过渡IPv4和IPv6共存的时期",
+      "category": "relation"
+    },
+    {
+      "id": "云waf:depends_on:0day漏洞",
+      "source": "云waf",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "云WAF+0Day漏洞应急响应解决漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "应急响应:depends_on:0day漏洞",
+      "source": "应急响应",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "云WAF+0Day漏洞应急响应解决漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:enhances:防篡改",
+      "source": "bot管理",
+      "relation": "enhances",
+      "target": "防篡改",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "Bot管理、网页快照实现防爬防篡改",
+      "category": "relation"
+    },
+    {
+      "id": "网页快照:enhances:防篡改",
+      "source": "网页快照",
+      "relation": "enhances",
+      "target": "防篡改",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "Bot管理、网页快照实现防爬防篡改",
+      "category": "relation"
+    },
+    {
+      "id": "回源策略:enhances:源站",
+      "source": "回源策略",
+      "relation": "enhances",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "智能回源策略保障源站可用性",
+      "category": "relation"
+    },
+    {
+      "id": "智能备源:enhances:源站",
+      "source": "智能备源",
+      "relation": "enhances",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "智能备源功能实现源站永久在线",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:网络安全",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "网络安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "由于日趋复杂的国家安全形势和网络空间主权斗争，各政府、企事业单位的网站及核心业务信息系统在一些重要活动期间往往面临更严峻的网络安全挑战。解决方案：纵深防御...重保（两会/阅兵/建党“100周年”）",
+      "category": "relation"
+    },
+    {
+      "id": "网络空间主权:depends_on:网络安全",
+      "source": "网络空间主权",
+      "relation": "depends_on",
+      "target": "网络安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "由于日趋复杂的国家安全形势和网络空间主权斗争，各政府、企事业单位的网站及核心业务信息系统在一些重要活动期间往往面临更严峻的网络安全挑战。",
+      "category": "relation"
+    },
+    {
+      "id": "纵深防御:part_of:网络安全",
+      "source": "纵深防御",
+      "relation": "part_of",
+      "target": "网络安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "解决方案：纵深防御 DDoS不计量兜底防护 云WAF+0Day漏洞应急响应解决漏洞攻击 Bot管理、网页快照实现防爬防篡改",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:competes_with:纵深防御",
+      "source": "ddos攻击",
+      "relation": "competes_with",
+      "target": "纵深防御",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "纵深防御 DDoS不计量兜底防护",
+      "category": "relation"
+    },
+    {
+      "id": "云waf:is_a:waf",
+      "source": "云waf",
+      "relation": "is_a",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 6]",
+      "context": "云WAF+0Day漏洞应急响应解决漏洞攻击",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1510,
+    "output_tokens": 827,
+    "total_tokens": 2337,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4170,
+    "finish_reason": "stop"
+  }
+}

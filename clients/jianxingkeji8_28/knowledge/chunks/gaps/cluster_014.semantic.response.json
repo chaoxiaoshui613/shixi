@@ -1,0 +1,197 @@
+{
+  "cluster": "cluster_014",
+  "entity_count": 23,
+  "questions": [
+    {
+      "id": "semantic_cluster_014______0",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "在压电驱动技术产品的研发和生产中，精益管理具体应用于哪些环节，例如消除哪些类型的浪费（如等待、过度加工）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精益管理' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014______1",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "四层防护体系中的权限、日志、加密、接口分别采用哪些具体技术或标准，以及它们如何协同工作以保护压电驱动系统？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '四层防护' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______2",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "准静态驱动相比谐振式驱动在精度、响应速度和功耗方面有哪些具体性能指标，以及它适用于哪些应用场景？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '准静态驱动' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______3",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "谐振式驱动在液氧泵等极端应用中如何保证可靠性和安全性，其工作频率范围和最大输出功率是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '谐振式驱动' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______4",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "高频正弦波的典型频率范围是多少，以及如何生成和调节以满足谐振式驱动的需求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高频正弦波' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014______5",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "微弧度级分辨率具体对应多少角度（如0.001度），以及影响该精度实现的关键因素有哪些？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '微弧度级' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_____6",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "低温漂的具体温度系数指标是多少（如ppm/°C），以及它如何影响传感器在温度变化环境下的测量精度？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低温漂' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_________7",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "探头线圈电阻值的典型范围是多少，以及它如何影响电涡流传感器的灵敏度和线性度？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '探头线圈电阻值' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______8",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "低温漂运放的关键性能参数（如输入失调电压温漂、噪声密度）是什么，以及它在信号调理电路中的具体作用？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低温漂运放' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014______9",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "温补晶振的频率稳定度指标是多少（如±0.5ppm），以及它如何确保系统在宽温度范围内的时钟精度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '温补晶振' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_____10",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "液氧泵作为极端应用案例，对压电驱动技术提出了哪些特殊要求（如低温耐受、防爆），以及如何满足这些要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '液氧泵' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________11",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "压电驱动技术与哪些其他技术（如电涡流传感器、温补晶振）存在集成关系，以及它们如何共同构成一个完整的驱动系统？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电驱动技术' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________12",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "晶圆对准模组采用哪种驱动技术（准静态或谐振式），其对准精度和重复性指标是多少，以及如何实现微米级对准？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '晶圆对准模组' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______13",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "客户回声壁机制如何收集和利用客户批评意见来改进压电驱动产品，能否提供具体案例和效果？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户回声壁' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_tsi___14",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "TSI项目的全称、目标和范围是什么，以及它如何与压电驱动技术或相关产品关联？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TSI项目' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_____15",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "移相器在压电驱动系统中如何用于调整驱动信号的相位，以及它对电机性能（如速度、扭矩）有何影响？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '移相器' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_erp____16",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "ERP精细化在压电驱动产品制造中具体优化了哪些流程（如库存、生产排程），以及带来了哪些可量化的效益？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ERP精细化' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014________17",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "双面人生系列故事素材的主题和内容是什么，以及它如何用于团队文化或品牌建设？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双面人生系列' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______18",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "深夜实验室故事素材具体描述了哪些研发场景或突破，以及它如何体现团队的工作精神？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '深夜实验室' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014______19",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "师徒传承在团队中如何实施，以及它如何影响技术知识的传递和人才培养？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '师徒传承' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_________20",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "行政服务数字化具体包括哪些服务（如报销、审批），以及它如何提升行政效率和员工体验？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '行政服务数字化' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_______21",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "销售四问法的四个问题具体是什么，以及它们如何帮助销售人员在技术销售中挖掘客户需求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '销售四问法' in cluster 'cluster_014'"
+    },
+    {
+      "id": "semantic_cluster_014_________22",
+      "gap_id": "semantic_cluster_014_cluster_014",
+      "question": "技术销售工具包包含哪些具体工具（如产品手册、演示视频、案例研究），以及它们如何支持销售流程？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '技术销售工具包' in cluster 'cluster_014'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1014,
+    "output_tokens": 1215,
+    "total_tokens": 2229,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9453
+  }
+}

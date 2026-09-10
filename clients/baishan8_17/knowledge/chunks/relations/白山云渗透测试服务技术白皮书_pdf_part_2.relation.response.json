@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "渗透测试:is_a:安全专家服务-渗透测试服务",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "1.2 渗透测试与脆弱性评估区别；1.3 渗透测试的必要性；三.渗透测试服务内容",
+      "category": "relation"
+    },
+    {
+      "id": "脆弱性评估:competes_with:渗透测试",
+      "source": "脆弱性评估",
+      "relation": "competes_with",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "1.2 渗透测试与脆弱性评估区别",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:part_of:概述",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "part_of",
+      "target": "概述",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "一.服务概述 1.1 基本概念 1.2 渗透测试与脆弱性评估区别 1.3 渗透测试的必要性 1.4 客户收益",
+      "category": "relation"
+    },
+    {
+      "id": "基本概念:part_of:概述",
+      "source": "基本概念",
+      "relation": "part_of",
+      "target": "概述",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "一.服务概述 1.1 基本概念",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试的必要性:part_of:概述",
+      "source": "渗透测试的必要性",
+      "relation": "part_of",
+      "target": "概述",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "一.服务概述 1.3 渗透测试的必要性",
+      "category": "relation"
+    },
+    {
+      "id": "客户收益:part_of:概述",
+      "source": "客户收益",
+      "relation": "part_of",
+      "target": "概述",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "一.服务概述 1.4 客户收益",
+      "category": "relation"
+    },
+    {
+      "id": "政策文件或标准:part_of:政策文件",
+      "source": "政策文件或标准",
+      "relation": "part_of",
+      "target": "政策文件",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "2.1 政策文件或标准",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:part_of:服务范围",
+      "source": "内部测试",
+      "relation": "part_of",
+      "target": "服务范围",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "3.2.1 内部测试和外部测试",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:part_of:服务范围",
+      "source": "外部测试",
+      "relation": "part_of",
+      "target": "服务范围",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 2]",
+      "context": "3.2.1 内部测试和外部测试",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 810,
+    "output_tokens": 448,
+    "total_tokens": 1258,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3077,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "算法自进化平台:depends_on:自进化引擎",
+      "source": "算法自进化平台",
+      "relation": "depends_on",
+      "target": "自进化引擎",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "算法自进化平台打破传统算法固化困境，内置自进化引擎，实现数据采集-标注-训练-发布全链路自动化",
+      "category": "relation"
+    },
+    {
+      "id": "算法自进化平台:enhances:目标检测",
+      "source": "算法自进化平台",
+      "relation": "enhances",
+      "target": "目标检测",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "让目标检测算法在实战中持续学习、自主优化，形成越用越准、越飞越稳的长效飞轮效应",
+      "category": "relation"
+    },
+    {
+      "id": "算法自进化平台:enhances:飞轮效应",
+      "source": "算法自进化平台",
+      "relation": "enhances",
+      "target": "飞轮效应",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "内置自进化引擎，实现数据采集-标注-训练-发布全链路自动化，形成“越用越准”的飞轮效应",
+      "category": "relation"
+    },
+    {
+      "id": "自进化引擎:part_of:算法自进化平台",
+      "source": "自进化引擎",
+      "relation": "part_of",
+      "target": "算法自进化平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "算法自进化平台打破传统算法固化困境，内置自进化引擎",
+      "category": "relation"
+    },
+    {
+      "id": "aiagent低空智能助手:depends_on:大模型",
+      "source": "aiagent低空智能助手",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "AI Agent 依托大模型自然语言交互能力，面向低空全业务场景打造智能专属助手",
+      "category": "relation"
+    },
+    {
+      "id": "aiagent低空智能助手:enhances:低空业务",
+      "source": "aiagent低空智能助手",
+      "relation": "enhances",
+      "target": "低空业务",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "面向低空全业务场景打造智能专属助手……提升低空业务作业效率",
+      "category": "relation"
+    },
+    {
+      "id": "aiagent低空智能助手:enhances:功能操作智能指引",
+      "source": "aiagent低空智能助手",
+      "relation": "enhances",
+      "target": "功能操作智能指引",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "功能操作智能指引以问答形式，提供全场景操作教学、流程指引、功能答疑；用户有任何操作疑问，直接向 AI Agent 提问",
+      "category": "relation"
+    },
+    {
+      "id": "功能操作智能指引:depends_on:aiagent低空智能助手",
+      "source": "功能操作智能指引",
+      "relation": "depends_on",
+      "target": "aiagent低空智能助手",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "用户有任何操作疑问，直接向 AI Agent 提问，即可获得步骤式精准引导",
+      "category": "relation"
+    },
+    {
+      "id": "全链路数据打通:depends_on:交管集指平台",
+      "source": "全链路数据打通",
+      "relation": "depends_on",
+      "target": "交管集指平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "无缝对接交管集指平台，数据实时同步",
+      "category": "relation"
+    },
+    {
+      "id": "全链路数据打通:depends_on:私有化部署",
+      "source": "全链路数据打通",
+      "relation": "depends_on",
+      "target": "私有化部署",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 6]",
+      "context": "支持本地私有化部署，全面适配国产化系统要求",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1437,
+    "output_tokens": 627,
+    "total_tokens": 2064,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4046,
+    "finish_reason": "stop"
+  }
+}

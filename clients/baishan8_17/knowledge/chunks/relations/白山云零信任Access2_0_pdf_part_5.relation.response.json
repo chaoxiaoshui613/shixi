@@ -1,0 +1,1522 @@
+{
+  "edges": [
+    {
+      "id": "白山云access安全体系:depends_on:零信任安全",
+      "source": "白山云access安全体系",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access安全体系:is_a:纵深防御",
+      "source": "白山云access安全体系",
+      "relation": "is_a",
+      "target": "纵深防御",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "内网隐身:depends_on:连接器",
+      "source": "内网隐身",
+      "relation": "depends_on",
+      "target": "连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "内网隐身：连接器单向连接，隐藏内网IP和端口",
+      "category": "relation"
+    },
+    {
+      "id": "内网隐身:depends_on:ip",
+      "source": "内网隐身",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "内网隐身：连接器单向连接，隐藏内网IP和端口",
+      "category": "relation"
+    },
+    {
+      "id": "内网隐身:depends_on:端口",
+      "source": "内网隐身",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "内网隐身：连接器单向连接，隐藏内网IP和端口",
+      "category": "relation"
+    },
+    {
+      "id": "最小粒度动态授权:depends_on:策略引擎",
+      "source": "最小粒度动态授权",
+      "relation": "depends_on",
+      "target": "策略引擎",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "策略引擎根据用户、设备、应用、以及上下文，构建端到端多维度属性的动态细粒度访问控制策略，实现最小粒度授权",
+      "category": "relation"
+    },
+    {
+      "id": "最小粒度动态授权:is_a:最小授权",
+      "source": "最小粒度动态授权",
+      "relation": "is_a",
+      "target": "最小授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "实现最小粒度授权，保障内网应用安全",
+      "category": "relation"
+    },
+    {
+      "id": "最小粒度动态授权:is_a:动态授权",
+      "source": "最小粒度动态授权",
+      "relation": "is_a",
+      "target": "动态授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "构建端到端多维度属性的动态细粒度访问控制策略，实现最小粒度授权",
+      "category": "relation"
+    },
+    {
+      "id": "访问基线设定:depends_on:ip",
+      "source": "访问基线设定",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "连接IP是否为IP库异常IP",
+      "category": "relation"
+    },
+    {
+      "id": "访问基线设定:depends_on:威胁情报",
+      "source": "访问基线设定",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "连接IP是否为IP库异常IP（IP库通常基于威胁情报）",
+      "category": "relation"
+    },
+    {
+      "id": "安全接入:depends_on:威胁情报",
+      "source": "安全接入",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "基于威胁情报实现安全接入互联网，确保任何一台终端、任何一个办公职场安全地接入到互联网",
+      "category": "relation"
+    },
+    {
+      "id": "安全接入:enhances:网络安全",
+      "source": "安全接入",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "确保任何一台终端、任何一个办公职场安全地接入到互联网，有效防护恶意软件、勒索病毒等威胁",
+      "category": "relation"
+    },
+    {
+      "id": "威胁情报:enhances:勒索病毒",
+      "source": "威胁情报",
+      "relation": "enhances",
+      "target": "勒索病毒",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "有效防护恶意软件、勒索病毒、APT攻击、钓鱼链接、非法站点等多种新型高级威胁",
+      "category": "relation"
+    },
+    {
+      "id": "链路安全加固保护:depends_on:白山边缘云",
+      "source": "链路安全加固保护",
+      "relation": "depends_on",
+      "target": "白山边缘云",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "链路安全加固保护：基于白山边缘云的“一网”融合安全能力（SASE）",
+      "category": "relation"
+    },
+    {
+      "id": "链路安全加固保护:depends_on:sase",
+      "source": "链路安全加固保护",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "基于白山边缘云的“一网”融合安全能力（SASE）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access产品架构:depends_on:连接器",
+      "source": "白山云access产品架构",
+      "relation": "depends_on",
+      "target": "连接器",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "基于代理服务，隐藏内部服务；禁止外部向企业内部的入向访问连接",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access场景架构:enhances:安全接入",
+      "source": "白山云access场景架构",
+      "relation": "enhances",
+      "target": "安全接入",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:is_a:零信任安全",
+      "source": "白山云access",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云提供的零信任安全访问产品（基于文档整体内容）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山边缘云",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山边缘云",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "链路安全加固保护：基于白山边缘云的“一网”融合安全能力（SASE）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:baishancanvas平台",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "baishancanvas平台",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "SASE：Baishan Canvas统一平台能力/第三方能力：SIEM、SOAR、UEBA多平台协作",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:waf",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "Baishan Canvas统一平台WAF、抗DDoS（按需开通）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:抗ddos",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "Baishan Canvas统一平台WAF、抗DDoS（按需开通）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:siem",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "siem",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "SASE：Baishan Canvas统一平台能力/第三方能力：SIEM、SOAR、UEBA多平台协作",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:ueba",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "ueba",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "SASE：Baishan Canvas统一平台能力/第三方能力：SIEM、SOAR、UEBA多平台协作",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:单点登录",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "单点登录",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "身份认证：单点登录、联合身份认证、自动化服务认证",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:联合身份认证",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "联合身份认证",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "身份认证：单点登录、联合身份认证、自动化服务认证",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:可信身份体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "可信身份体系",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "构建可信身份体系：一键免密登录，安全访问所有应用服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:最小粒度动态授权",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "最小粒度动态授权",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "最小粒度动态授权：策略引擎根据用户、设备、应用、以及上下文，构建端到端多维度属性的动态细粒度访问控制策略",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:访问基线设定",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "访问基线设定",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "访问基线设定：普通应用访问和敏感应用访问的安全条件",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:内网隐身",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "内网隐身",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "内网隐身：连接器单向连接，隐藏内网IP和端口",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:数据安全可控",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "数据安全可控",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "数据安全可控：基于AI构筑“数据能看清、流转可监测、风险能感知、泄密可追溯、加密可使用”的核心能力",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:链路安全加固保护",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "链路安全加固保护",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "链路安全加固保护：基于白山边缘云的“一网”融合安全能力（SASE）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:安全加固",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "安全加固",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "安全加固：Baishan Canvas统一平台WAF、抗DDoS（按需开通）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:访问策略",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "访问策略",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "服务连接器：访问策略定制",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:动态授权",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "动态授权",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "服务连接器：动态调整授权",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:最小授权",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "最小授权",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "最小授权：应用粒度授权，仅针对校验有权限的用户建立连接",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:数据安全",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "数据安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "数据安全可控：基于AI构筑“数据能看清、流转可监测、风险能感知、泄密可追溯、加密可使用”的核心能力",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:安全接入",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "安全接入",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "基于威胁情报实现安全接入互联网",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:威胁情报",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "基于威胁情报实现安全接入互联网",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:互联网",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:边缘云",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "基于白山边缘云的“一网”融合安全能力（SASE）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云提供的零信任安全访问产品（基于文档整体内容）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:ddos攻击",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "抗DDoS：分布式拒绝服务攻击防护能力",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:cc",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "low",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "抗DDoS防护能力可能涵盖CC攻击（基于文档整体内容）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:waf",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "Baishan Canvas统一平台WAF、抗DDoS（按需开通）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:普通",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "普通",
+      "confidence": "low",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "访问基线设定中普通应用访问的安全条件（基于文档整体内容）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:nc",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "nc",
+      "confidence": "low",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "NC是网络连接工具，可能用于测试连接（基于文档整体内容）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:.a",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "iOS静态库文件格式，可能用于SDK集成（基于文档整体内容）",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access场景架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access场景架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access场景架构：为企业提供简单、快速、安全的内网和互联网访问服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access产品架构",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access产品架构",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access产品架构：基于代理服务，隐藏内部服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:白山云access安全体系",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "白山云access安全体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 5]",
+      "context": "白山云Access安全体系：基于零信任理念，构建端到端的五维安全纵深防御体系",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2039,
+    "output_tokens": 8192,
+    "total_tokens": 10231,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33842,
+    "finish_reason": "length"
+  }
+}

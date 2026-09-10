@@ -1,0 +1,432 @@
+{
+  "edges": [
+    {
+      "id": "hut2012523-2f:part_of:hut",
+      "source": "hut2012523-2f",
+      "relation": "part_of",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "Report Reference No. ....: Date Of Issue...为Testing Laboratory Name .: Address....；HUT2012523-2F May 22, 2021为Shenzhen HUT Testing Technology Co., Ltd",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:procedure",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "procedure",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "Testing Location/ Procedure. :；HUT2012523-2F May 22, 2021为Full application of Harmonised standards Partial application of Harmonised standards Other standard testing method",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:standard",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "Test specification Standard...；HUT2012523-2F May 22, 2021为FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:applicant",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "Applicant's Name ...: Address...；HUT2012523-2F May 22, 2021为Room 301 building 3, No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:test",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "Testing Location/ Procedure. :；HUT2012523-2F May 22, 2021为Full application of Harmonised standards Partial application of Harmonised standards Other standard testing method",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:testresult",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:fcc",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "fcc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "Test specification Standard...；HUT2012523-2F May 22, 2021为FCC Part 15,Subpart B,Class B(sDoC),ANSI C63.4-2014",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:address",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "address",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "Report Reference No. ....: Date Of Issue...为Testing Laboratory Name .: Address....；HUT2012523-2F May 22, 2021为Shenzhen HUT Testing Technology Co., Ltd 11F Baohe Building At The Intersection Of BaoAn Road And XiXiang Road BaoAn District ShenZhen City",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:guangdong",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "guangdong",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "Applicant's Name ...: Address...；HUT2012523-2F May 22, 2021为Room 301 building 3, No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:ce",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "ce",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:ic",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "ic",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:l",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "l",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:n",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "n",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:pe",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "pe",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:na",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "na",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:用途",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "用途",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:kellyhut",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "kellyhut",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:22:2021-06-21",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "22:2021-06-21",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:21:2021-07-20",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "21:2021-07-20",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:11:23.5681",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "11:23.5681",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:24.2431",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:24.2431",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:11:24.5716",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "11:24.5716",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:25.1926",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:25.1926",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:1:46.9200",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "1:46.9200",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:2:49.2000",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "2:49.2000",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:3:94.6800",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "3:94.6800",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:4:95.8800",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "4:95.8800",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:5:135.7200",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "5:135.7200",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:6:139.0800",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "6:139.0800",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:11:221.3400",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "11:221.3400",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:224.4600",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:224.4600",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:11:2021-06-10",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "11:2021-06-10",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:2021-06-11",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:2021-06-11",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:30:100.0908070",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "30:100.0908070",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:12:0.743926.58",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "12:0.743926.58",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:cb021:2020-06-12",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "cb021:2020-06-12",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:22:2021-11-21",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "22:2021-11-21",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:1:32.2940",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "1:32.2940",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:3:63.4047",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "3:63.4047",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:4:139.9978",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "4:139.9978",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:5:150.0104",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "5:150.0104",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:depends_on:6:203.7611",
+      "source": "hut2012523-2f",
+      "relation": "depends_on",
+      "target": "6:203.7611",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 8]",
+      "context": "上文：acts of these test result without the written permission of the test laboratory.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1732,
+    "output_tokens": 2688,
+    "total_tokens": 4420,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11468,
+    "finish_reason": "stop"
+  }
+}

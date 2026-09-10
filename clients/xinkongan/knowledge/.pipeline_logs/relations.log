@@ -1,0 +1,167 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\xinkongan --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Relation Extraction — xinkongan
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Loaded graph: 542 entities, 1068 edges
+
+[1/4] Building prompts...
+  60 prompt(s)
+       992 chars |  39 entities | 新空安画册.pdf [part 1]
+       965 chars |  28 entities | 新空安画册.pdf [part 2]
+       926 chars |  32 entities | 新空安画册.pdf [part 3]
+       987 chars |  21 entities | 新空安画册.pdf [part 4]
+       999 chars |  27 entities | 新空安画册.pdf [part 5]
+       994 chars |  16 entities | 新空安画册.pdf [part 6]
+       622 chars |   7 entities | 新空安画册.pdf [part 7]
+       988 chars |  20 entities | 新空安画册.pdf [part 8]
+       985 chars |  19 entities | 新空安画册.pdf [part 9]
+       945 chars |  21 entities | 新空安画册.pdf [part 10]
+       962 chars |  26 entities | 新空安画册.pdf [part 11]
+       920 chars |  17 entities | 新空安画册.pdf [part 12]
+       999 chars |  44 entities | 新空安画册.pdf [part 13]
+       269 chars |  14 entities | 新空安画册.pdf [part 14]
+       914 chars |  19 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 1]
+       938 chars |  35 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]
+       869 chars |  26 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 3]
+       766 chars |  24 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]
+     1,066 chars |  44 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]
+     1,062 chars |  24 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 6]
+     1,074 chars |  28 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 7]
+     1,082 chars |  33 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 8]
+       673 chars |  28 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]
+     1,052 chars |  32 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 10]
+     1,084 chars |  44 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 11]
+       629 chars |  28 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 12]
+       858 chars |  32 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 13]
+       925 chars |  40 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]
+     1,078 chars |  39 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 15]
+       921 chars |  31 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16]
+       970 chars |  27 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 17]
+     1,069 chars |  21 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 18]
+       887 chars |  11 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 19]
+     1,084 chars |  32 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 20]
+       661 chars |  21 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 21]
+     1,044 chars |  26 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 22]
+       854 chars |  31 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 23]
+       920 chars |  24 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 24]
+       501 chars |  23 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 25]
+       936 chars |  26 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 26]
+     1,074 chars |  42 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 27]
+       934 chars |  19 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 28]
+       387 chars |   8 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 29]
+     1,012 chars |  24 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]
+       961 chars |  29 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]
+       978 chars |  35 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 32]
+     1,083 chars |  30 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 33]
+     1,050 chars |  27 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 34]
+     1,031 chars |  39 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 35]
+       349 chars |  17 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36]
+       997 chars |  30 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 37]
+       919 chars |  31 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]
+       897 chars |  23 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39]
+       744 chars |  25 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 40]
+       681 chars |  27 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]
+       580 chars |  11 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 42]
+     1,038 chars |  21 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]
+     1,068 chars |  24 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 44]
+       416 chars |   9 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 45]
+       960 chars |  24 entities | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/60] 新空安画册.pdf [part 1] ... 37 relations (4053 tok, 8688ms)
+  [2/60] 新空安画册.pdf [part 2] ... 18 relations (2615 tok, 4827ms)
+  [3/60] 新空安画册.pdf [part 3] ... 30 relations (4464 tok, 12140ms)
+  [4/60] 新空安画册.pdf [part 4] ... 20 relations (2798 tok, 6594ms)
+  [5/60] 新空安画册.pdf [part 5] ... 20 relations (2989 tok, 6266ms)
+  [6/60] 新空安画册.pdf [part 6] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+10 relations (2064 tok, 4046ms)
+  [7/60] 新空安画册.pdf [part 7] ... 5 relations (1261 tok, 3125ms)
+  [8/60] 新空安画册.pdf [part 8] ... 20 relations (2446 tok, 5358ms)
+  [9/60] 新空安画册.pdf [part 9] ... 17 relations (2403 tok, 5561ms)
+  [10/60] 新空安画册.pdf [part 10] ... 16 relations (2410 tok, 5109ms)
+  [11/60] 新空安画册.pdf [part 11] ... 23 relations (2994 tok, 7235ms)
+  [12/60] 新空安画册.pdf [part 12] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+8 relations (1879 tok, 3250ms)
+  [13/60] 新空安画册.pdf [part 13] ... 32 relations (3867 tok, 8889ms)
+  [14/60] 新空安画册.pdf [part 14] ... 5 relations (1282 tok, 2032ms)
+  [15/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 1] ... 13 relations (2234 tok, 4500ms)
+  [16/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2] ... 31 relations (3813 tok, 8921ms)
+  [17/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 3] ... 20 relations (2829 tok, 5796ms)
+  [18/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+17 relations (2789 tok, 6234ms)
+  [19/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5] ... 24 relations (3547 tok, 6766ms)
+  [20/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 6] ... 15 relations (2735 tok, 5328ms)
+  [21/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 7] ... 25 relations (3245 tok, 7250ms)
+  [22/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 8] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+123 relations (10262 tok, 37500ms)
+  [23/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9] ... 15 relations (2494 tok, 5280ms)
+  [24/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 10] ...   [WARN] 8 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+117 relations (10281 tok, 36985ms)
+  [25/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 11] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+46 relations (4967 tok, 12563ms)
+  [26/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 12] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+21 relations (2774 tok, 6140ms)
+  [27/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 13] ... 23 relations (3101 tok, 5984ms)
+  [28/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14] ... 10 relations (2690 tok, 4328ms)
+  [29/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 15] ... 15 relations (3169 tok, 5421ms)
+  [30/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16] ... 5 relations (2247 tok, 2796ms)
+  [31/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 17] ...   [WARN] 9 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+155 relations (9999 tok, 37344ms)
+  [32/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 18] ... 22 relations (2857 tok, 6484ms)
+  [33/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 19] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+3 relations (1582 tok, 2797ms)
+  [34/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 20] ... 0 relations (2057 tok, 1250ms)
+  [35/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 21] ... 0 relations (1421 tok, 1280ms)
+  [36/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 22] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+25 relations (3306 tok, 7953ms)
+  [37/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 23] ... 11 relations (2793 tok, 4234ms)
+  [38/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 24] ... 18 relations (2923 tok, 5969ms)
+  [39/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 25] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+16 relations (2431 tok, 4844ms)
+  [40/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 26] ... 15 relations (2751 tok, 5313ms)
+  [41/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 27] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+25 relations (3960 tok, 9000ms)
+  [42/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 28] ... 13 relations (2456 tok, 5421ms)
+  [43/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 29] ... 5 relations (1202 tok, 2828ms)
+  [44/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+19 relations (2871 tok, 6625ms)
+  [45/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+24 relations (3244 tok, 8140ms)
+  [46/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 32] ... 23 relations (3315 tok, 6422ms)
+  [47/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 33] ... 18 relations (2969 tok, 5827ms)
+  [48/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 34] ... 23 relations (3086 tok, 6436ms)
+  [49/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 35] ... 27 relations (3533 tok, 7436ms)
+  [50/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+7 relations (1650 tok, 3921ms)
+  [51/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 37] ... 25 relations (3583 tok, 9047ms)
+  [52/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38] ... 17 relations (2480 tok, 5265ms)
+  [53/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 39] ... 14 relations (2421 tok, 5141ms)
+  [54/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 40] ... 16 relations (2477 tok, 5578ms)
+  [55/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41] ... 14 relations (2650 tok, 5609ms)
+  [56/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 42] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+2 relations (1191 tok, 1922ms)
+  [57/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43] ... 8 relations (2281 tok, 4609ms)
+  [58/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 44] ... 0 relations (1722 tok, 1967ms)
+  [59/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 45] ... 0 relations (943 tok, 1578ms)
+  [60/60] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46] ... 11 relations (2281 tok, 4000ms)
+
+  Raw relations: 1337
+
+[3/4] Deduplicating...
+  1337 -> 757
+  [INFO] dropped 97 dated co-occurrence relation(s)
+
+[4/4] Merging into graph...
+
+  Graph: 542 entities, 1728 edges (+660 new)
+
+--- Token / Cost ---
+  Input:   101,798
+  Output:   81,339
+  Total:   183,137
+  Cost:   0.43 (DeepSeek Flash 1/4 per M)
+  Time:   462s
+Done. -> knowledge_graph.json

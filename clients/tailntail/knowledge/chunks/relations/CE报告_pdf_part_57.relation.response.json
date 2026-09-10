@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:is_a:remark",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "第10列为Remark。...第10列为QP。第10列为AVG。",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:remark",
+      "source": "average",
+      "relation": "is_a",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "第10列为Remark。...第10列为AVG。",
+      "category": "relation"
+    },
+    {
+      "id": "reading:depends_on:freq",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "第3列为Frequency；第4列为Reading；...第3列为(MHz)；第4列为(dBuV)",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:reading",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "第4列为Reading；第6列为Correct；第7列为Result；...第6列为(dB)",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:correct",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "第6列为Correct；第7列为Result；...第7列为(dBuV)",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:measure-ment",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "第7列为Result；第8列为Limit；第9列为Margin；...第9列为(dB)",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:limit",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "第7列为Result；第8列为Limit；第9列为Margin；...第9列为(dB)",
+      "category": "relation"
+    },
+    {
+      "id": "line:is_a:pol",
+      "source": "line",
+      "relation": "is_a",
+      "target": "pol",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "Environmental Conditions:为Pol:；23.3℃, 53.7% RH为Line。",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:is_a:test",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "Environmental Conditions:为Test Model:；23.3℃, 53.7% RH为P9-K-1。",
+      "category": "relation"
+    },
+    {
+      "id": "dc:is_a:test",
+      "source": "dc",
+      "relation": "is_a",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "Environmental Conditions:为Test Voltage:；23.3℃, 53.7% RH为DC。",
+      "category": "relation"
+    },
+    {
+      "id": "rh:part_of:test",
+      "source": "rh",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 57]",
+      "context": "Environmental Conditions:、23.3℃, 53.7% RH。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2179,
+    "output_tokens": 572,
+    "total_tokens": 2751,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3562,
+    "finish_reason": "stop"
+  }
+}

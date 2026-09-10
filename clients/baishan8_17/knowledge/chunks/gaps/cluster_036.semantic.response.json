@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_036",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_036________0",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "操作系统信息具体包含哪些字段（如版本、类型、补丁级别）？这些信息如何用于安全分析或运营决策？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '操作系统信息' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036_tcp_____1",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "TCP会话趋势通常以什么时间粒度（如分钟、小时）展示？支持哪些维度的下钻分析（如按IP、端口、地域）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP会话趋势' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______2",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "访客分布支持哪些维度（如国家、省份、城市、ISP）？是否支持实时地图展示或历史对比？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访客分布' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036_______3",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "运营商信息包含哪些属性（如运营商名称、AS号、带宽）？如何与访客分布或攻击事件关联分析？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运营商信息' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036________4",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "业务安全分析具体覆盖哪些业务场景（如登录保护、交易风控、内容安全）？输出哪些类型的报告或告警？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '业务安全分析' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______5",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "攻击事件记录包含哪些关键字段（如攻击类型、源IP、时间戳、攻击载荷）？如何与防护策略联动？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击事件' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036________6",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "设备信誉信息如何计算？是否基于设备指纹、历史行为或威胁情报？更新频率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备信誉信息' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036________7",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "终端风险信息包含哪些风险等级（如低、中、高）？评估维度有哪些（如漏洞、恶意软件、异常行为）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '终端风险信息' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______8",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "设备信誉等级（普通、优质、风险）的判定标准是什么？各等级对防护策略有何影响？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备信誉' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______9",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "弹性防护的触发条件是什么？防护资源扩展的粒度（如带宽、节点数）和响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '弹性防护' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______10",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "调度策略支持哪些调度算法（如轮询、加权、基于延迟）？如何配置和调整？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '调度策略' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______11",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "防护策略包含哪些类型（如速率限制、IP黑名单、WAF规则）？如何与攻击事件关联？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防护策略' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______12",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "攻击隔离的粒度是什么（如IP、URL、会话）？隔离后如何恢复？是否支持自动解除？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击隔离' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______13",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "链路监控监控哪些指标（如延迟、丢包率、带宽利用率）？告警阈值如何设置？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '链路监控' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______14",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "调度切换的触发条件是什么？切换过程中如何保证业务连续性？切换耗时多久？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '调度切换' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______15",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "防护节点的部署方式有哪些（如云节点、物理节点）？节点间如何同步防护策略？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防护节点' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______16",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "攻击目标包含哪些类型（如IP、域名、URL）？如何识别和分类？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击目标' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036___url_17",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "攻击URL的识别规则是什么？是否支持通配符或正则匹配？如何与防护策略联动？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击URL' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______18",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "运营数据包含哪些数据源（如访问日志、业务日志、安全事件）？数据保留周期是多久？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运营数据' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______19",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "历史在线数据的时间跨度是多久？支持哪些查询维度（如用户、设备、时间段）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '历史在线' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______20",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "精准运营具体应用在哪些场景（如用户画像、个性化推荐、风险预警）？如何利用运营数据？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精准运营' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036_____21",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "防外挂的检测机制有哪些（如行为分析、特征库、机器学习）？误报率如何控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防外挂' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036______22",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "欺诈作弊行为包括哪些类型（如刷单、恶意注册、支付欺诈）？如何与业务安全分析关联？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '欺诈作弊' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036_______23",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "中心化防护的架构特点是什么？有哪些优缺点？在什么场景下适用？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中心化防护' in cluster 'cluster_036'"
+    },
+    {
+      "id": "semantic_cluster_036________24",
+      "gap_id": "semantic_cluster_036_cluster_036",
+      "question": "去中心化防护的架构特点是什么？如何实现节点间的协同？与中心化防护相比有哪些优势？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '去中心化防护' in cluster 'cluster_036'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1084,
+    "output_tokens": 1256,
+    "total_tokens": 2340,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8875
+  }
+}

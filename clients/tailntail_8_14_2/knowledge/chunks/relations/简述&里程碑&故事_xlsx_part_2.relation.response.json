@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "称重喂食碗:part_of:宠物喂水器",
+      "source": "称重喂食碗",
+      "relation": "part_of",
+      "target": "宠物喂水器",
+      "confidence": "low",
+      "source_file": "简述&里程碑&故事.xlsx [part 2]",
+      "context": "首款产品：称重喂食碗；2019.8.8 1.0代饮水机",
+      "category": "relation"
+    },
+    {
+      "id": "1.0代饮水机:is_a:宠物喂水器",
+      "source": "1.0代饮水机",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 2]",
+      "context": "2019.8.8 1.0代饮水机",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶:part_of:宠物喂水器",
+      "source": "储粮桶",
+      "relation": "part_of",
+      "target": "宠物喂水器",
+      "confidence": "low",
+      "source_file": "简述&里程碑&故事.xlsx [part 2]",
+      "context": "2022.8.10 全球爆款储粮桶研发成功",
+      "category": "relation"
+    },
+    {
+      "id": "高新技术企业:depends_on:杨友明",
+      "source": "高新技术企业",
+      "relation": "depends_on",
+      "target": "杨友明",
+      "confidence": "medium",
+      "source_file": "简述&里程碑&故事.xlsx [part 2]",
+      "context": "2023.1 取得高新技术企业认定至今",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1038,
+    "output_tokens": 211,
+    "total_tokens": 1249,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2405,
+    "finish_reason": "stop"
+  }
+}

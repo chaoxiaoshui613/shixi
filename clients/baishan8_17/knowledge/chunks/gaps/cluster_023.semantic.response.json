@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_023",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_023______0",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "在快照使用中，如何配置定时快照的生成频率和保留周期？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '快照使用' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023___yundun_____1",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "默认YUNDUN错误页面包含哪些具体内容，以及如何自定义其返回状态码？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '默认YUNDUN错误页面' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023__________2",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "默认源站错误页面在什么情况下会显示，其内容是否可配置？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '默认源站错误页面' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023____html_3",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "自定义HTML支持哪些变量或模板语法，以便动态展示客户端IP等信息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自定义HTML' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023_________4",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "浏览器渲染抓取对页面加载时间和资源大小有何限制，以及是否支持异步加载内容？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '浏览器渲染抓取' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023____url_5",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "黑名单URL支持哪些匹配模式（如通配符、正则），以及是否支持排除特定参数？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '黑名单URL' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______6",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "快照服务的数据存储和恢复机制是怎样的，以及如何保证数据一致性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '快照服务' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______7",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "默认模式下的敏感词库更新频率是多少，以及是否支持用户自定义扩展？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '默认模式' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______8",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "混合模式下用户自定义敏感词与默认词库冲突时如何处理，以及优先级如何设定？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '混合模式' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023_____9",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "敏感词支持哪些匹配方式（如精确、模糊、正则），以及是否支持大小写不敏感？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感词' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______10",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "业务安全功能具体防护哪些业务场景（如登录、注册、支付），以及如何配置风控策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '业务安全' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023_____11",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "白名单支持哪些匹配规则（如IP段、域名后缀），以及是否支持地区维度？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白名单' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023_____12",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "黑名单支持哪些匹配规则（如IP段、域名后缀），以及是否支持地区维度？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '黑名单' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______13",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "回源请求的鉴权方式有哪些（如token、签名），以及如何配置回源超时和重试策略？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源请求' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023__cc_14",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "防CC功能如何识别和区分正常用户与攻击流量，以及是否支持自定义规则？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防CC' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______15",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "防护等级（默认、普通、严格、验证码）各自的具体触发条件和行为差异是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防护等级' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______16",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "算法签名采用哪种加密算法（如HMAC-SHA256），以及签名有效期和防重放机制如何设置？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '算法签名' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023_______17",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "威胁情报库的数据来源和更新频率是什么，以及是否支持用户自定义情报？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '威胁情报库' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023_bots___18",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "12种Bots类型具体包括哪些，以及每种类型的默认处置动作是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Bots类型' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023__________19",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "精准访问控制策略支持哪些匹配条件（如IP、URL、Header），以及是否支持组合条件？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精准访问控制策略' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______20",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "管理规则支持哪些操作（如启用、禁用、编辑、删除），以及是否支持批量操作？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '管理规则' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______21",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "匹配记录包含哪些字段（如时间、来源IP、命中规则），以及如何导出和查询？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '匹配记录' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023__ddos_22",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "防DDoS功能支持哪些防护策略（如流量清洗、黑洞），以及如何设置告警阈值？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防DDoS' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023______23",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "网络安全功能如何隐藏源站IP，以及是否支持HTTPS回源和证书管理？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络安全' in cluster 'cluster_023'"
+    },
+    {
+      "id": "semantic_cluster_023________24",
+      "gap_id": "semantic_cluster_023_cluster_023",
+      "question": "批量添加网站支持哪些格式（如CSV、Excel），以及是否有数量限制和校验规则？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '批量添加网站' in cluster 'cluster_023'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1099,
+    "output_tokens": 1161,
+    "total_tokens": 2260,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8936
+  }
+}

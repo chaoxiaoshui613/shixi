@@ -1,0 +1,562 @@
+{
+  "edges": [
+    {
+      "id": "electricalfasttransienteft:is_a:immunity",
+      "source": "electricalfasttransienteft",
+      "relation": "is_a",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Electrical Fast Transient/Burst Test Results Standard IEC 61000-4-4 EN 61000-4-4",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:is_a:immunity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "is_a",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Surge Immunity Test Result Standard IEC 61000-4-5 EN 61000-4-5",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:standard",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Electrical Fast Transient/Burst Test Results Standard IEC 61000-4-4 EN 61000-4-4",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:standard",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Surge Immunity Test Result Standard IEC 61000-4-5 EN 61000-4-5",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:eut",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "EUT smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:eut",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "EUT smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:p9-k-1",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "M/N P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:p9-k-1",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "M/N P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:temperature",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "temperature",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Temperature 22.9℃",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:temperature",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "temperature",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Temperature 24.5℃",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:humidity",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "humidity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Humidity 53.8%",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:humidity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "humidity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Humidity 53.6%",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:criterion",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "criterion",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Criterion B",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:criterion",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "criterion",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Criterion B",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:dc",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Voltage DC",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:dc",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Voltage DC",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:line",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Voltage Line",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:l",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "l",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "L 1KV PASS PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:n",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "n",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "N 1KV PASS PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:pe",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "pe",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "PE L-N 1KV PASS PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:l-n",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "l-n",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "L-N 1KV PASS PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:l-pe",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "l-pe",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "L-PE",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:n-pe",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "n-pe",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "N-PE",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:l-n-pe",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "l-n-pe",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "L-N-PE",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:polarity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "polarity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Polarity PhaseAngle",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:phaseangle",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "phaseangle",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "PhaseAngle Numberof Pulse",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:l-pe",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "l-pe",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "L-PE",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:testresult",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Result (+) Result (-)",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:testresult",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Pulse Voltage(KV) Result",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:pass",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "L 1KV PASS PASS",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:pass",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "5 1.0 PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:note",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "note",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Note: HUT",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:note",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "note",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Note HUT",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:kellyhut",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "kellyhut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Engineer kelly chen",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:kellyhut",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "kellyhut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Engineer kelly chen",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:applicant",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Applicant Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:applicant",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Applicant Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:hut",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "HUT HUT HUT",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:hut",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "HUT HUT HUT",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:test",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Electrical Fast Transient/Burst Test Results",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:test",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Surge Immunity Test Result",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:measure-ment",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Results",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:measure-ment",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Result",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:unit",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "1KV",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:unit",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "1.0 KV",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:phase",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "phase",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Mode Mode 1",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:phase",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "phase",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Test Mode Mode 1",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:ic",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "ic",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:ic",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "ic",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:ce",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "ce",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "CE报告",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:ce",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "ce",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "CE报告",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:na",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "na",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "N/A",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:na",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "na",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "N/A",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:pol",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "pol",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Polarity",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:pol",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "pol",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 65]",
+      "context": "Polarity",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2014,
+    "output_tokens": 2890,
+    "total_tokens": 4904,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 13516,
+    "finish_reason": "stop"
+  }
+}

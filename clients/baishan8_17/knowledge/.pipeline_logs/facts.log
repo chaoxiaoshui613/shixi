@@ -1,0 +1,149 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.fact_extraction.orchestrator --client-dir E:\work\doc2geo\clients\baishan8_17 --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Fact Extraction — baishan8_17
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Importing from term_glossary.json...
+  → 1532 entities, 1532 edges
+
+[1/4] Building prompts...
+  54 prompt(s)
+     4,274 chars | 170 terms | 08-云盾Web安全加速.pptx
+       830 chars |  29 terms | 4层业务接入操作手册.docx
+       160 chars |  14 terms | CCRC信息安全安全运维服务资质-三级.pdf
+       147 chars |  12 terms | CCRC信息安全应急处理服务资质-三级.pdf
+       160 chars |  15 terms | CCRC信息安全风险评估服务资质-三级.pdf
+       158 chars |  10 terms | demo用例漏扫报告模板.pdf
+     4,937 chars |  79 terms | SDK接入流程v2.3.pdf
+       784 chars |  21 terms | Web安全加速技术白皮书 v2.0 20200423.docx [part 1]
+     4,960 chars |  73 terms | Web安全加速技术白皮书 v2.0 20200423.docx [part 2]
+     4,712 chars |  82 terms | Web安全加速技术白皮书 v2.0 20200423.docx [part 3]
+     4,839 chars |  89 terms | Web安全加速技术白皮书 v2.0 20200423.docx [part 4]
+     4,874 chars | 106 terms | Web安全加速技术白皮书 v2.0 20200423.docx [part 5]
+     4,945 chars | 113 terms | Web安全加速操作手册.pdf [part 1]
+     4,955 chars | 130 terms | Web安全加速操作手册.pdf [part 2]
+     4,887 chars | 105 terms | Web安全加速操作手册.pdf [part 3]
+     4,434 chars | 110 terms | Web安全加速操作手册.pdf [part 4]
+     1,651 chars |  61 terms | Web安全加速操作手册.pdf [part 5]
+     4,999 chars | 185 terms | Web安全加速解决方案.pdf [part 1]
+     1,688 chars |  57 terms | Web安全加速解决方案.pdf [part 2]
+       102 chars |  10 terms | XXX公司互联网暴露面检测报告模版.docx
+     3,993 chars | 118 terms | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 1]
+     3,480 chars | 101 terms | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 2]
+     4,813 chars |  97 terms | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 3]
+     2,463 chars |  93 terms | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 4]
+     3,721 chars | 155 terms | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]
+     4,734 chars | 155 terms | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 6]
+     4,859 chars | 119 terms | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 7]
+     2,748 chars |  58 terms | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 8]
+     1,002 chars |  33 terms | 安全加速SDK产品介绍v20210326.pptx [part 1]
+     4,711 chars | 132 terms | 安全加速SDK产品介绍v20210326.pptx [part 2]
+     3,926 chars | 106 terms | 安全加速SDK技术方案 v2.1 20210128.pdf [part 1]
+     3,092 chars |  69 terms | 安全加速SDK技术方案 v2.1 20210128.pdf [part 2]
+     3,994 chars |  83 terms | 安全加速SDK技术方案 v2.1 20210128.pdf [part 3]
+       907 chars |  46 terms | 安全服务一页纸.pdf
+     4,975 chars | 117 terms | 白山YUNDUN安全服务整体介绍.pdf [part 1]
+     4,923 chars | 127 terms | 白山YUNDUN安全服务整体介绍.pdf [part 2]
+       675 chars |  15 terms | 白山YUNDUN安全服务整体介绍.pdf [part 3]
+       122 chars |  10 terms | 白山云渗透测试报告模板（demo）.pdf
+     4,857 chars |  39 terms | 白山云渗透测试服务技术白皮书.pdf [part 1]
+     4,916 chars |  92 terms | 白山云渗透测试服务技术白皮书.pdf [part 2]
+     4,304 chars |  88 terms | 白山云渗透测试服务技术白皮书.pdf [part 3]
+     3,765 chars | 126 terms | 白山云渗透测试服务技术白皮书.pdf [part 4]
+     4,520 chars | 143 terms | 白山云渗透测试服务技术白皮书.pdf [part 5]
+     4,649 chars | 147 terms | 白山云渗透测试服务方案.pptx [part 1]
+     4,896 chars | 125 terms | 白山云渗透测试服务方案.pptx [part 2]
+     2,748 chars |  64 terms | 白山云渗透测试服务方案.pptx [part 3]
+     4,413 chars | 102 terms | 白山云零信任Access2.0.pdf [part 1]
+     3,642 chars |  61 terms | 白山云零信任Access2.0.pdf [part 2]
+     4,977 chars |  85 terms | 白山云零信任Access2.0.pdf [part 3]
+     2,549 chars |  71 terms | 白山云零信任Access2.0.pdf [part 4]
+       116 chars |  15 terms | 白山云零信任Access2.0竞品比对.pdf
+     3,650 chars | 102 terms | 白山云零信任客户案例概览-20221205.pdf
+     4,717 chars | 133 terms | 白山互联网暴露面检测服务.pdf [part 1]
+     2,137 chars |  36 terms | 白山互联网暴露面检测服务.pdf [part 2]
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/54] 08-云盾Web安全加速.pptx ... (truncated, 97 facts recovered) 97 facts (15271 tok, 33436ms)
+  [2/54] 4层业务接入操作手册.docx ... 13 facts (3164 tok, 6047ms)
+  [3/54] CCRC信息安全安全运维服务资质-三级.pdf ... 5 facts (1843 tok, 3250ms)
+  [4/54] CCRC信息安全应急处理服务资质-三级.pdf ... 4 facts (1723 tok, 2657ms)
+  [5/54] CCRC信息安全风险评估服务资质-三级.pdf ... 4 facts (1782 tok, 2687ms)
+  [6/54] demo用例漏扫报告模板.pdf ... 7 facts (1813 tok, 3375ms)
+  [7/54] SDK接入流程v2.3.pdf ... 25 facts (6935 tok, 9327ms)
+  [8/54] Web安全加速技术白皮书 v2.0 20200423.docx [part 1] ... 13 facts (3039 tok, 6172ms)
+  [9/54] Web安全加速技术白皮书 v2.0 20200423.docx [part 2] ... 30 facts (7613 tok, 11530ms)
+  [10/54] Web安全加速技术白皮书 v2.0 20200423.docx [part 3] ... 63 facts (9626 tok, 17640ms)
+  [11/54] Web安全加速技术白皮书 v2.0 20200423.docx [part 4] ... 53 facts (9803 tok, 18266ms)
+  [12/54] Web安全加速技术白皮书 v2.0 20200423.docx [part 5] ... 39 facts (8787 tok, 13061ms)
+  [13/54] Web安全加速操作手册.pdf [part 1] ... 47 facts (9633 tok, 15078ms)
+  [14/54] Web安全加速操作手册.pdf [part 2] ... 63 facts (11010 tok, 18969ms)
+  [15/54] Web安全加速操作手册.pdf [part 3] ... 59 facts (10896 tok, 20968ms)
+  [16/54] Web安全加速操作手册.pdf [part 4] ... 64 facts (10378 tok, 19327ms)
+  [17/54] Web安全加速操作手册.pdf [part 5] ... 14 facts (4654 tok, 7281ms)
+  [18/54] Web安全加速解决方案.pdf [part 1] ... (truncated, 120 facts recovered) 120 facts (16479 tok, 34859ms)
+  [19/54] Web安全加速解决方案.pdf [part 2] ... 39 facts (5625 tok, 11218ms)
+  [20/54] XXX公司互联网暴露面检测报告模版.docx ... 0 facts (1310 tok, 1484ms)
+  [21/54] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 1] ... 74 facts (12366 tok, 26250ms)
+  [22/54] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 2] ... 83 facts (12015 tok, 27907ms)
+  [23/54] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 3] ... 40 facts (9342 tok, 14952ms)
+  [24/54] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 4] ... (truncated, 80 facts recovered) 80 facts (12747 tok, 32843ms)
+  [25/54] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5] ... 30 facts (9156 tok, 11907ms)
+  [26/54] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 6] ... 30 facts (9466 tok, 10702ms)
+  [27/54] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 7] ... 62 facts (12304 tok, 23812ms)
+  [28/54] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 8] ... 27 facts (6238 tok, 9641ms)
+  [29/54] 安全加速SDK产品介绍v20210326.pptx [part 1] ... 22 facts (3671 tok, 7233ms)
+  [30/54] 安全加速SDK产品介绍v20210326.pptx [part 2] ... (truncated, 129 facts recovered) 129 facts (14515 tok, 35843ms)
+  [31/54] 安全加速SDK技术方案 v2.1 20210128.pdf [part 1] ... (truncated, 130 facts recovered) 130 facts (13836 tok, 35452ms)
+  [32/54] 安全加速SDK技术方案 v2.1 20210128.pdf [part 2] ... 56 facts (7810 tok, 15593ms)
+  [33/54] 安全加速SDK技术方案 v2.1 20210128.pdf [part 3] ... 46 facts (8004 tok, 12906ms)
+  [34/54] 安全服务一页纸.pdf ... 23 facts (4414 tok, 9250ms)
+  [35/54] 白山YUNDUN安全服务整体介绍.pdf [part 1] ... (truncated, 132 facts recovered) 132 facts (14726 tok, 36967ms)
+  [36/54] 白山YUNDUN安全服务整体介绍.pdf [part 2] ... 75 facts (11425 tok, 21827ms)
+  [37/54] 白山YUNDUN安全服务整体介绍.pdf [part 3] ... 7 facts (2345 tok, 3938ms)
+  [38/54] 白山云渗透测试报告模板（demo）.pdf ... 6 facts (1721 tok, 2796ms)
+  [39/54] 白山云渗透测试服务技术白皮书.pdf [part 1] ... 34 facts (4963 tok, 9717ms)
+  [40/54] 白山云渗透测试服务技术白皮书.pdf [part 2] ... 93 facts (12073 tok, 28204ms)
+  [41/54] 白山云渗透测试服务技术白皮书.pdf [part 3] ... 56 facts (8736 tok, 16420ms)
+  [42/54] 白山云渗透测试服务技术白皮书.pdf [part 4] ... 115 facts (12195 tok, 25563ms)
+  [43/54] 白山云渗透测试服务技术白皮书.pdf [part 5] ... 22 facts (8338 tok, 7765ms)
+  [44/54] 白山云渗透测试服务方案.pptx [part 1] ... (truncated, 110 facts recovered) 110 facts (15285 tok, 33437ms)
+  [45/54] 白山云渗透测试服务方案.pptx [part 2] ... (truncated, 104 facts recovered) 104 facts (14906 tok, 34202ms)
+  [46/54] 白山云渗透测试服务方案.pptx [part 3] ... 38 facts (6993 tok, 13906ms)
+  [47/54] 白山云零信任Access2.0.pdf [part 1] ... (truncated, 105 facts recovered) 105 facts (13852 tok, 34483ms)
+  [48/54] 白山云零信任Access2.0.pdf [part 2] ... 50 facts (8020 tok, 16047ms)
+  [49/54] 白山云零信任Access2.0.pdf [part 3] ... 43 facts (10381 tok, 20063ms)
+  [50/54] 白山云零信任Access2.0.pdf [part 4] ... 58 facts (7942 tok, 17217ms)
+  [51/54] 白山云零信任Access2.0竞品比对.pdf ... 6 facts (1935 tok, 3327ms)
+  [52/54] 白山云零信任客户案例概览-20221205.pdf ... 101 facts (11818 tok, 28858ms)
+  [53/54] 白山互联网暴露面检测服务.pdf [part 1] ... (truncated, 101 facts recovered) 101 facts (14917 tok, 35141ms)
+  [54/54] 白山互联网暴露面检测服务.pdf [part 2] ... 23 facts (4748 tok, 9202ms)
+
+  Raw edges: 2870
+
+[3/4] Deduplicating...
+  2870 -> 2587
+  [INFO] expanded list-like fact objects: 2587 -> 2839
+
+[4/4] Merging into graph...
+  + auto-create entity: website:http://www.yundun.com
+  + auto-create entity: 官网:www.yundun.com
+  + auto-create entity: website:www.baishancloud.com
+  [INFO] added 75 deterministic contact edge(s)
+  [INFO] 1496 literal fact object(s) stored as observations
+  [INFO] 124 fact row(s) skipped due to unresolved source entity
+  [INFO] 3 new entity(ies) materialized from fact objects
+  [INFO] 75 event node(s) materialized (200 related entity link(s))
+
+  Graph: 1610 entities, 2898 edges (+2825 new)
+
+── Token / Cost ──
+  Input:   258,620
+  Output:  205,967
+  Total:   464,587
+  Cost:   ¥1.08  (DeepSeek Flash ¥1/¥4 per M)
+  Time:   1194s
+
+Done. → knowledge_graph.json

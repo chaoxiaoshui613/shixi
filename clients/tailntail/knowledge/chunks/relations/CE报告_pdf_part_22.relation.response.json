@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "measure-ment:depends_on:electromagneticcompatibility",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "electromagneticcompatibility",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 22]",
+      "context": "The measurement uncertainty was calculated for all measurements listed in this test report acc. To CISPR 16 – 4 'Specification for radio disturbance and immunity measuring apparatus and methods – Part 4: Uncertainty in EMC Measurements'",
+      "category": "relation"
+    },
+    {
+      "id": "hut:depends_on:iso",
+      "source": "hut",
+      "relation": "depends_on",
+      "target": "iso",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 22]",
+      "context": "documented in the HUT quality system acc. To DIN EN ISO/IEC 17025",
+      "category": "relation"
+    },
+    {
+      "id": "manufacturer:depends_on:testresult",
+      "source": "manufacturer",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 22]",
+      "context": "The manufacturer has the sole responsibility of continued compliance of the device.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1125,
+    "output_tokens": 183,
+    "total_tokens": 1308,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1781,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "l-90s:part_of:电磁类位移台",
+      "source": "l-90s",
+      "relation": "part_of",
+      "target": "电磁类位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]",
+      "context": "型号为L-90S（新增）；行程为90mm；...；驱动为无铁芯三相直线电机；特点为薄型一维运动平台，总厚度26.5mm",
+      "category": "relation"
+    },
+    {
+      "id": "l-90s:depends_on:无铁芯三相直线电机",
+      "source": "l-90s",
+      "relation": "depends_on",
+      "target": "无铁芯三相直线电机",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]",
+      "context": "驱动为无铁芯三相直线电机；...；无铁芯直线电机直驱，运动无齿槽效应",
+      "category": "relation"
+    },
+    {
+      "id": "l-90s:depends_on:交叉滚子导轨",
+      "source": "l-90s",
+      "relation": "depends_on",
+      "target": "交叉滚子导轨",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]",
+      "context": "采用高刚性交叉滚柱导轨（可定制防蠕动型号）",
+      "category": "relation"
+    },
+    {
+      "id": "l-90s:depends_on:d-sub15",
+      "source": "l-90s",
+      "relation": "depends_on",
+      "target": "d-sub15",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]",
+      "context": "接口D-sub 26(母头)电机端 D-sub 15(公头)传感器端",
+      "category": "relation"
+    },
+    {
+      "id": "l-90s:depends_on:控制器",
+      "source": "l-90s",
+      "relation": "depends_on",
+      "target": "控制器",
+      "confidence": "low",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]",
+      "context": "上位机软件配套各类型控制器，功能：波形编辑、伺服参数自整定等，L-90S作为电磁类位移台需控制器驱动",
+      "category": "relation"
+    },
+    {
+      "id": "上位机软件:depends_on:控制器",
+      "source": "上位机软件",
+      "relation": "depends_on",
+      "target": "控制器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]",
+      "context": "配套各类型控制器，功能：波形编辑、伺服参数自整定、实时传感器数据显示、自动找零、多通道控制等",
+      "category": "relation"
+    },
+    {
+      "id": "l-90s:enhances:双向重复精度",
+      "source": "l-90s",
+      "relation": "enhances",
+      "target": "双向重复精度",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]",
+      "context": "单/双向重复精度为±0.1μm/±0.25μm；高动态响应与微米级定位精度",
+      "category": "relation"
+    },
+    {
+      "id": "l-90s:enhances:最大速度",
+      "source": "l-90s",
+      "relation": "enhances",
+      "target": "最大速度",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]",
+      "context": "最大速度150mm/s(空载)",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 940,
+    "output_tokens": 484,
+    "total_tokens": 1424,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3125,
+    "finish_reason": "stop"
+  }
+}

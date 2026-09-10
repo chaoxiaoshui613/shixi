@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "标准订单交货周期:depends_on:快速打样",
+      "source": "标准订单交货周期",
+      "relation": "depends_on",
+      "target": "快速打样",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "需要15天快速打样，第20天量产",
+      "category": "relation"
+    },
+    {
+      "id": "标准订单交货周期:depends_on:量产",
+      "source": "标准订单交货周期",
+      "relation": "depends_on",
+      "target": "量产",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "需要15天快速打样，第20天量产",
+      "category": "relation"
+    },
+    {
+      "id": "标准订单交货周期:enhances:现货批发",
+      "source": "标准订单交货周期",
+      "relation": "enhances",
+      "target": "现货批发",
+      "confidence": "medium",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "需要15天快速打样，第20天量产支持现货批发",
+      "category": "relation"
+    },
+    {
+      "id": "售后政策框架:depends_on:质保",
+      "source": "售后政策框架",
+      "relation": "depends_on",
+      "target": "质保",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "质保1年，质保期内有任何质量问题，以旧换新",
+      "category": "relation"
+    },
+    {
+      "id": "售后政策框架:depends_on:以旧换新",
+      "source": "售后政策框架",
+      "relation": "depends_on",
+      "target": "以旧换新",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "质保1年，质保期内有任何质量问题，以旧换新",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 879,
+    "output_tokens": 246,
+    "total_tokens": 1125,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1718,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "edges": [
+    {
+      "id": "统一边缘云安全平台:depends_on:边缘节点",
+      "source": "统一边缘云安全平台",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "1700+边缘节点，提供全球访问一致性的用户体验",
+      "category": "relation"
+    },
+    {
+      "id": "统一边缘云安全平台:depends_on:大数据",
+      "source": "统一边缘云安全平台",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "汇聚应用、网络、端点、大数据、AI、云原生、虚拟化等全栈人才，并形成统一管理矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "统一边缘云安全平台:depends_on:云原生",
+      "source": "统一边缘云安全平台",
+      "relation": "depends_on",
+      "target": "云原生",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "汇聚应用、网络、端点、大数据、AI、云原生、虚拟化等全栈人才，并形成统一管理矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "统一边缘云安全平台:depends_on:虚拟化",
+      "source": "统一边缘云安全平台",
+      "relation": "depends_on",
+      "target": "虚拟化",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "汇聚应用、网络、端点、大数据、AI、云原生、虚拟化等全栈人才，并形成统一管理矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "统一边缘云安全平台:enhances:网络安全",
+      "source": "统一边缘云安全平台",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "在隐藏久事公交源站的同时，为HTTP、HTTPS、TCP等业务系统提供云防和态势感知安全防护，显著提高久事公交各业务系统的整体安全建设水平",
+      "category": "relation"
+    },
+    {
+      "id": "态势感知:part_of:统一边缘云安全平台",
+      "source": "态势感知",
+      "relation": "part_of",
+      "target": "统一边缘云安全平台",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "白山基于统一边缘云安全平台中标久事公交信息系统网络安全服务采购项目，在隐藏久事公交源站的同时，为HTTP、HTTPS、TCP等业务系统提供云防和态势感知安全防护",
+      "category": "relation"
+    },
+    {
+      "id": "waf:part_of:统一边缘云安全平台",
+      "source": "waf",
+      "relation": "part_of",
+      "target": "统一边缘云安全平台",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "相关产品： WAF、DDoS防护、态势感知、重保驻场、应急演练、7*24小时专家服务、运营可视化",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:统一边缘云安全平台",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "统一边缘云安全平台",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "相关产品： WAF、DDoS防护、态势感知、重保驻场、应急演练、7*24小时专家服务、运营可视化",
+      "category": "relation"
+    },
+    {
+      "id": "重保驻场:part_of:统一边缘云安全平台",
+      "source": "重保驻场",
+      "relation": "part_of",
+      "target": "统一边缘云安全平台",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "相关产品： WAF、DDoS防护、态势感知、重保驻场、应急演练、7*24小时专家服务、运营可视化",
+      "category": "relation"
+    },
+    {
+      "id": "应急演练:part_of:统一边缘云安全平台",
+      "source": "应急演练",
+      "relation": "part_of",
+      "target": "统一边缘云安全平台",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "相关产品： WAF、DDoS防护、态势感知、重保驻场、应急演练、7*24小时专家服务、运营可视化",
+      "category": "relation"
+    },
+    {
+      "id": "运营可视化:part_of:统一边缘云安全平台",
+      "source": "运营可视化",
+      "relation": "part_of",
+      "target": "统一边缘云安全平台",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "相关产品： WAF、DDoS防护、态势感知、重保驻场、应急演练、7*24小时专家服务、运营可视化",
+      "category": "relation"
+    },
+    {
+      "id": "重保驻场:is_a:驻场服务",
+      "source": "重保驻场",
+      "relation": "is_a",
+      "target": "驻场服务",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "提供7*24小时专家运营服务，重大活动原厂驻场服务，以及深度定制开发能力",
+      "category": "relation"
+    },
+    {
+      "id": "重保:is_a:安全服务",
+      "source": "重保",
+      "relation": "is_a",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "提供7*24小时专家运营服务，重大活动原厂驻场服务，以及深度定制开发能力",
+      "category": "relation"
+    },
+    {
+      "id": "攻防演练:is_a:安全服务",
+      "source": "攻防演练",
+      "relation": "is_a",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "年度攻防演练 2次",
+      "category": "relation"
+    },
+    {
+      "id": "年度攻防演练:is_a:攻防演练",
+      "source": "年度攻防演练",
+      "relation": "is_a",
+      "target": "攻防演练",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "年度攻防演练 2次",
+      "category": "relation"
+    },
+    {
+      "id": "多租户:enhances:在线高可用",
+      "source": "多租户",
+      "relation": "enhances",
+      "target": "在线高可用",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "All in one产品设计理念，丰富产品矩阵，简单易用且支持多租户下高性能、高可用、高扩展性",
+      "category": "relation"
+    },
+    {
+      "id": "边缘节点:is_a:节点",
+      "source": "边缘节点",
+      "relation": "is_a",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "1700+边缘节点，提供全球访问一致性的用户体验",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云:depends_on:边缘节点",
+      "source": "边缘云",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "1700+边缘节点，提供全球访问一致性的用户体验",
+      "category": "relation"
+    },
+    {
+      "id": "http2:depends_on:tcp",
+      "source": "http2",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "为HTTP、HTTPS、TCP等业务系统提供云防和态势感知安全防护",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:tcp",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "为HTTP、HTTPS、TCP等业务系统提供云防和态势感知安全防护",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:http2",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "为HTTP、HTTPS、TCP等业务系统提供云防和态势感知安全防护",
+      "category": "relation"
+    },
+    {
+      "id": "源站:depends_on:域名",
+      "source": "源站",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 8]",
+      "context": "在隐藏久事公交源站的同时，为HTTP、HTTPS、TCP等业务系统提供云防和态势感知安全防护",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1779,
+    "output_tokens": 1271,
+    "total_tokens": 3050,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6156,
+    "finish_reason": "stop"
+  }
+}

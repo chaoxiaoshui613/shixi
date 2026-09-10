@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_018",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_018_l-pe_0",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the typical test voltage and waveform used for L-PE insulation testing, and what are the pass/fail criteria?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'L-PE' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_n-pe_1",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the typical test voltage and waveform used for N-PE insulation testing, and what are the pass/fail criteria?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'N-PE' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_l-n-pe_2",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the typical test voltage and waveform used for L-N-PE insulation testing, and what are the pass/fail criteria?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'L-N-PE' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_surgeimmunitytestresulthu_3",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the key parameters recorded in a surge immunity test result, such as surge voltage levels, number of surges, and pass/fail criteria?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SurgeImmunityTestResultHU' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_mode1hut_4",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What does 'Mode1HUT' specifically refer to in terms of the equipment's operating mode, and how is it selected during testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Mode1HUT' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_testvoltagedc_5",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the typical DC test voltage levels used for insulation resistance testing, and what are the corresponding acceptance criteria?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestVoltageDC' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_pulsevoltagekv_6",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the standard pulse voltage levels (in kV) applied during surge testing, and how do they vary by product category or standard?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PulseVoltageKV' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_frequencyrangemhz_7",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What frequency ranges (in MHz) are typically covered in EMC emission or immunity tests, and what are the corresponding limits?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FrequencyRangeMHz' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_measurementequipment_8",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What types of measurement equipment are commonly used for EMC testing, and what are their calibration requirements?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MeasurementEquipment' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_voltagedipsandinterruptionstes_9",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the typical test levels and durations for voltage dips and short interruptions, and what are the acceptance criteria?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VoltageDipsAndInterruptionsTestResults' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_temperaturehumidity_10",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the standard temperature and humidity ranges for EMC testing, and how do they affect test results?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TemperatureHumidity' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_testlevel_ut_11",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "How is the test level percentage (e.g., %UT) defined relative to the rated voltage, and what are common test levels for voltage dips?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestLevel%UT' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_voltagedips_shortinterruptions_12",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the standard test sequences and durations for voltage dips and short interruptions as per IEC 61000-4-11?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VoltageDips&ShortInterruptions' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_50hz_13",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the significance of 50 Hz in EMC testing, and which regions or standards use this frequency as the nominal power frequency?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '50Hz' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_60hz_14",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the significance of 60 Hz in EMC testing, and which regions or standards use this frequency as the nominal power frequency?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '60Hz' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_injectedcurrentssusceptibility_15",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the typical test levels and frequency ranges for injected current susceptibility tests, and what are the pass/fail criteria?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'InjectedCurrentsSusceptibilityTestResults' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_standardapplicant_16",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "Who is typically the standard applicant (e.g., manufacturer, lab) and what is their role in the certification process?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'StandardApplicant' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_externalandinternalphotosofthe_17",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the purpose of including external and internal photos of the EUT in a test report, and what specific views are required?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ExternalandinternalphotosoftheEUT' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_ratings_18",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the typical ratings (e.g., voltage, current, power) that must be documented for an EUT in a test report?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Ratings' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_approvedby_19",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "Who typically approves a test report, and what qualifications or authority do they hold?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Approvedby' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_testitemdescription_20",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What information should be included in a test item description to ensure clarity and reproducibility of the test?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestitemDescription' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_trademark_21",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "How is the trademark of the EUT documented in a test report, and why is it important for identification?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Trademark' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_classb_22",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the specific FCC Class B emission limits for conducted and radiated emissions, and which devices are required to meet them?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ClassB' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_eutclockfrequency_23",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "How does the EUT's clock frequency influence the selection of test frequency ranges and the interpretation of emission measurements?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EUTClockFrequency' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_hfrequencymhz_24",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the typical frequency range (in MHz) covered in EMC test reports, and how are frequency points selected for measurement?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HFrequencyMHz' in cluster 'cluster_018'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 974,
+    "output_tokens": 1284,
+    "total_tokens": 2258,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9608
+  }
+}

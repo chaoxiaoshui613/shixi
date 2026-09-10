@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "环卫超脑:depends_on:智能手表",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "智能手表",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "工人只要带上智能手表，这个平台每8~10分钟就会精准采集一次心率和体表温度",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:心率",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "这个平台每8~10分钟就会精准采集一次心率和体表温度，要知道，心率可是身体对高温最敏感的报警器",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:体表温度",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "体表温度",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "这个平台每8~10分钟就会精准采集一次心率和体表温度",
+      "category": "relation"
+    },
+    {
+      "id": "三级预警:part_of:黄色预警",
+      "source": "三级预警",
+      "relation": "part_of",
+      "target": "黄色预警",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "它设了三级预警，一级黄色预警，心率一过110",
+      "category": "relation"
+    },
+    {
+      "id": "三级预警:part_of:橙色预警",
+      "source": "三级预警",
+      "relation": "part_of",
+      "target": "橙色预警",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "要是心率过了120，二级橙色预警来了",
+      "category": "relation"
+    },
+    {
+      "id": "三级预警:part_of:红色预警",
+      "source": "三级预警",
+      "relation": "part_of",
+      "target": "红色预警",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "万一心率冲破130或者体温过了39°，那就是最要命的三级红色预警了",
+      "category": "relation"
+    },
+    {
+      "id": "黄色预警:depends_on:心率",
+      "source": "黄色预警",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "一级黄色预警，心率一过110，手表嗡嗡一震",
+      "category": "relation"
+    },
+    {
+      "id": "橙色预警:depends_on:心率",
+      "source": "橙色预警",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "要是心率过了120，二级橙色预警来了",
+      "category": "relation"
+    },
+    {
+      "id": "红色预警:depends_on:心率",
+      "source": "红色预警",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "万一心率冲破130或者体温过了39°，那就是最要命的三级红色预警了",
+      "category": "relation"
+    },
+    {
+      "id": "红色预警:depends_on:体表温度",
+      "source": "红色预警",
+      "relation": "depends_on",
+      "target": "体表温度",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "万一心率冲破130或者体温过了39°，那就是最要命的三级红色预警了",
+      "category": "relation"
+    },
+    {
+      "id": "急救黄金四步:depends_on:红色预警",
+      "source": "急救黄金四步",
+      "relation": "depends_on",
+      "target": "红色预警",
+      "confidence": "medium",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "一旦触发高级别预警，附近的同事必须在3分钟内赶到现场，立马执行急救黄金四步",
+      "category": "relation"
+    },
+    {
+      "id": "避风排班:depends_on:心率",
+      "source": "避风排班",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "咱们今天最想强调的是这个超脑平台怎么利用大家的心率数据来科学的制定防暑避风排班表",
+      "category": "relation"
+    },
+    {
+      "id": "避风排班:depends_on:环卫超脑",
+      "source": "避风排班",
+      "relation": "depends_on",
+      "target": "环卫超脑",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "咱们今天最想强调的是这个超脑平台怎么利用大家的心率数据来科学的制定防暑避风排班表",
+      "category": "relation"
+    },
+    {
+      "id": "心血管待偿危机:depends_on:心率",
+      "source": "心血管待偿危机",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "medium",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "从医学角度来诊断，这就说明他心脏弹性调节的攻坚已经丧失了。这是一次非常典型的心血管待偿危机，他的身体在拼了老命的加快心跳来弥补缺氧",
+      "category": "relation"
+    },
+    {
+      "id": "诊断:depends_on:心血管待偿危机",
+      "source": "诊断",
+      "relation": "depends_on",
+      "target": "心血管待偿危机",
+      "confidence": "medium",
+      "source_file": "环卫说-健康数据.txt [part 2]",
+      "context": "从医学角度来诊断，这就说明他心脏弹性调节的攻坚已经丧失了。这是一次非常典型的心血管待偿危机",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1353,
+    "output_tokens": 806,
+    "total_tokens": 2159,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3671,
+    "finish_reason": "stop"
+  }
+}

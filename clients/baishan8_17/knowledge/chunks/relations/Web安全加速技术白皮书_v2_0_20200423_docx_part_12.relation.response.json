@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "防护节点:depends_on:敏感词数据库",
+      "source": "防护节点",
+      "relation": "depends_on",
+      "target": "敏感词数据库",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 12]",
+      "context": "抓取引擎 通过匹配响应内容与敏感词数据库检测敏感词； 敏感词数据库 存储和更新敏感词，提供敏感词查询",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:depends_on:缓存",
+      "source": "防护节点",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 12]",
+      "context": "缓存配置域名的数据和替身服务器数据",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:depends_on:回源",
+      "source": "防护节点",
+      "relation": "depends_on",
+      "target": "回源",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 12]",
+      "context": "将需要回源的请求转发回源",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:depends_on:黑名单",
+      "source": "防护节点",
+      "relation": "depends_on",
+      "target": "黑名单",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 12]",
+      "context": "开启了替身访问，是否配置了替身URL黑名单，配置了黑名单的不能访问替身服务器",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:depends_on:访问规则",
+      "source": "防护节点",
+      "relation": "depends_on",
+      "target": "访问规则",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 12]",
+      "context": "开启了替身访问，是否配置了替身的不访问规则，该规则是按照IP归属地和时间段进行控制访问",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:depends_on:域名",
+      "source": "防护节点",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 12]",
+      "context": "缓存配置域名的数据和替身服务器数据",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:depends_on:ip",
+      "source": "防护节点",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 12]",
+      "context": "该规则是按照IP归属地和时间段进行控制访问",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1210,
+    "output_tokens": 574,
+    "total_tokens": 1784,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3032,
+    "finish_reason": "stop"
+  }
+}

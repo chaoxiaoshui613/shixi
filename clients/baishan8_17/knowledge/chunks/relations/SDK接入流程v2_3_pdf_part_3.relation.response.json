@@ -1,0 +1,412 @@
+{
+  "edges": [
+    {
+      "id": "断线重连:depends_on:getserveripandport接口",
+      "source": "断线重连",
+      "relation": "depends_on",
+      "target": "getserveripandport接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "不论 http、tcp、websocket 每次发起请求 、 断线重连以及都要重新调用 getServerIPAndPort，不可以缓存之前的返回结果。",
+      "category": "relation"
+    },
+    {
+      "id": "本地代理:depends_on:getserveripandport接口",
+      "source": "本地代理",
+      "relation": "depends_on",
+      "target": "getserveripandport接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "因为系统可能会关闭本地代理端口，没有重新调用接口直接建联将建联失败，导致业务异常。",
+      "category": "relation"
+    },
+    {
+      "id": "请求头:depends_on:域名",
+      "source": "请求头",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "向本地代理发起 HTTP 请求时，需要设置请求头中的 host 为真实的业务域名",
+      "category": "relation"
+    },
+    {
+      "id": "证书校验:depends_on:域名",
+      "source": "证书校验",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "客户端在校验证书的时候会校验证书关联的域名，接入 SDK 后请求变成了 https://127.0.0.1:1234/这种形式，证书校验会出错",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:证书校验",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "证书校验",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "SDK 不支持证书校验，https 的请求需要取消证书校验。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:armeabi",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "armeabi",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "SDK 端提供 armeabi ， armeabi-v7a ， x86.这三个可以兼容所有安卓设备",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:armeabi-v7a",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "armeabi-v7a",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "SDK 端提供 armeabi ， armeabi-v7a ， x86.这三个可以兼容所有安卓设备",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:x86",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "x86",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "SDK 端提供 armeabi ， armeabi-v7a ， x86.这三个可以兼容所有安卓设备",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:depends_on:安全加速sdk",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "安全加速sdk",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "有需求联系技术配置或者登陆控制台配置精准访问控制（精准访问控制仅支持 20190808 以上的 SDK 版本）",
+      "category": "relation"
+    },
+    {
+      "id": "ios:depends_on:.a",
+      "source": "ios",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "ios 我们提供了.a 和framework，集成其中之一即可。",
+      "category": "relation"
+    },
+    {
+      "id": "ios:depends_on:framework",
+      "source": "ios",
+      "relation": "depends_on",
+      "target": "framework",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "ios 我们提供了.a 和framework，集成其中之一即可。",
+      "category": "relation"
+    },
+    {
+      "id": "心跳机制:depends_on:tcp转发",
+      "source": "心跳机制",
+      "relation": "depends_on",
+      "target": "tcp转发",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "接入 sdk 后，业务数据走的是 TCP 转发，单纯看网络连通性并不准确",
+      "category": "relation"
+    },
+    {
+      "id": "业务数据:depends_on:tcp转发",
+      "source": "业务数据",
+      "relation": "depends_on",
+      "target": "tcp转发",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "接入 sdk 后，业务数据走的是 TCP 转发",
+      "category": "relation"
+    },
+    {
+      "id": "网络层异常:depends_on:断线重连",
+      "source": "网络层异常",
+      "relation": "depends_on",
+      "target": "断线重连",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "在网络层异常时（异常断开断开或者超时），不能直接掉线或者异常闪退，应尽快重连重试",
+      "category": "relation"
+    },
+    {
+      "id": "源安全策略:depends_on:sdk节点",
+      "source": "源安全策略",
+      "relation": "depends_on",
+      "target": "sdk节点",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "SDK节点较多且会不定期变动，建议关闭源安全策略。",
+      "category": "relation"
+    },
+    {
+      "id": "java代码混淆:depends_on:sdk的jar包",
+      "source": "java代码混淆",
+      "relation": "depends_on",
+      "target": "sdk的jar包",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "如果 Android 项目做了 java 代码混淆，请确保不要混淆 SDK 的 jar 包，否则应用启动时会异常。",
+      "category": "relation"
+    },
+    {
+      "id": "android:depends_on:java代码混淆",
+      "source": "android",
+      "relation": "depends_on",
+      "target": "java代码混淆",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "如果 Android 项目做了 java 代码混淆，请确保不要混淆 SDK 的 jar 包",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sdk节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sdk节点",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "实际可能跟 sdk、sdk 节点网络正常，但是源响应异常的情况下是无法通过网络连通来判断。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:本地代理",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "本地代理",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "向本地代理发起 HTTP 请求时，需要设置请求头中的 host 为真实的业务域名",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp转发",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp转发",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "接入 sdk 后，业务数据走的是 TCP 转发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:心跳机制",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "心跳机制",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "心跳机制要通过业务层面做判断，接入 sdk 后，业务数据走的是 TCP 转发",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:网络层异常",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "网络层异常",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "在网络层异常时（异常断开断开或者超时），不能直接掉线或者异常闪退，应尽快重连重试",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:源安全策略",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "源安全策略",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "SDK节点较多且会不定期变动，建议关闭源安全策略。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:java代码混淆",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "java代码混淆",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "如果 Android 项目做了 java 代码混淆，请确保不要混淆 SDK 的 jar 包，否则应用启动时会异常。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sdk的jar包",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sdk的jar包",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "如果 Android 项目做了 java 代码混淆，请确保不要混淆 SDK 的 jar 包，否则应用启动时会异常。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "ios 我们提供了.a 和framework，集成其中之一即可。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "如果 Android 项目做了 java 代码混淆，请确保不要混淆 SDK 的 jar 包",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:控制台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "控制台",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "有需求联系技术配置或者登陆控制台配置精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:精细化访问控制",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "精细化访问控制",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "有需求联系技术配置或者登陆控制台配置精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:封禁",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "封禁",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "支持封禁模拟器，默认为允许",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "不论 http、tcp、websocket 每次发起请求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "不论 http、tcp、websocket 每次发起请求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:websocket",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "websocket",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "不论 http、tcp、websocket 每次发起请求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:https",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "https",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "SDK 不支持证书校验，https 的请求需要取消证书校验。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ssl&tls",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ssl&tls",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "取消证书校验不影响 SSL 加密。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:端口",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "系统可能会关闭本地代理端口",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "接入 SDK 后请求变成了 https://127.0.0.1:1234/这种形式",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:缓存",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "不可以缓存之前的返回结果",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "SDK节点较多且会不定期变动",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 3]",
+      "context": "如果 Android 项目做了 java 代码混淆",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1570,
+    "output_tokens": 2137,
+    "total_tokens": 3707,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10327,
+    "finish_reason": "stop"
+  }
+}

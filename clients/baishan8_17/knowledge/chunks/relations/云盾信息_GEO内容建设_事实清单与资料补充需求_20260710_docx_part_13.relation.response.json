@@ -1,0 +1,892 @@
+{
+  "edges": [
+    {
+      "id": "web安全加速:depends_on:waf",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；GEO重点产品关联为Web安全加速、WAF、API防护、Bot管理",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:api防护",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "api防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；GEO重点产品关联为Web安全加速、WAF、API防护、Bot管理",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:bot管理",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "bot管理",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；GEO重点产品关联为Web安全加速、WAF、API防护、Bot管理",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:cc攻击防护",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "cc攻击防护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:高防cdn",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "高防cdn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:tcp协议",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "tcp协议",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加速:depends_on:tcp协议",
+      "source": "sdk安全加速",
+      "relation": "depends_on",
+      "target": "tcp协议",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "sase:depends_on:零信任安全",
+      "source": "sase",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:零信任安全",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "sase:competes_with:vpn",
+      "source": "sase",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:competes_with:vpn",
+      "source": "vtn",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:depends_on:边缘云",
+      "source": "海外云主机",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。；GEO重点产品关联为出海云主机(ECS)、边缘云主机",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云主机:part_of:边缘云",
+      "source": "边缘云主机",
+      "relation": "part_of",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。；GEO重点产品关联为出海云主机(ECS)、边缘云主机",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:waf",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为政府/医疗/门户；核心场景为网页防篡改、WAF、内容安全保护、重保服务；可用事实/线索为关键词表覆盖政府门户网站网页防篡改；云盾信息.xlsx提及Web防护和重保。；GEO重点产品关联为Web安全加速、WAF、重保服务、扫描观测",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:网页防篡改",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "网页防篡改",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为政府/医疗/门户；核心场景为网页防篡改、WAF、内容安全保护、重保服务；可用事实/线索为关键词表覆盖政府门户网站网页防篡改；云盾信息.xlsx提及Web防护和重保。；GEO重点产品关联为Web安全加速、WAF、重保服务、扫描观测",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:内容安全保护",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "内容安全保护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为政府/医疗/门户；核心场景为网页防篡改、WAF、内容安全保护、重保服务；可用事实/线索为关键词表覆盖政府门户网站网页防篡改；云盾信息.xlsx提及Web防护和重保。；GEO重点产品关联为Web安全加速、WAF、重保服务、扫描观测",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:网页防篡改",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "网页防篡改",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为政府/医疗/门户；核心场景为网页防篡改、WAF、内容安全保护、重保服务；可用事实/线索为关键词表覆盖政府门户网站网页防篡改；云盾信息.xlsx提及Web防护和重保。；GEO重点产品关联为Web安全加速、WAF、重保服务、扫描观测",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:内容安全保护",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "内容安全保护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为政府/医疗/门户；核心场景为网页防篡改、WAF、内容安全保护、重保服务；可用事实/线索为关键词表覆盖政府门户网站网页防篡改；云盾信息.xlsx提及Web防护和重保。；GEO重点产品关联为Web安全加速、WAF、重保服务、扫描观测",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:重保服务",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "重保服务",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为政府/医疗/门户；核心场景为网页防篡改、WAF、内容安全保护、重保服务；可用事实/线索为关键词表覆盖政府门户网站网页防篡改；云盾信息.xlsx提及Web防护和重保。；GEO重点产品关联为Web安全加速、WAF、重保服务、扫描观测",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:扫描观测",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "扫描观测",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为政府/医疗/门户；核心场景为网页防篡改、WAF、内容安全保护、重保服务；可用事实/线索为关键词表覆盖政府门户网站网页防篡改；云盾信息.xlsx提及Web防护和重保。；GEO重点产品关联为Web安全加速、WAF、重保服务、扫描观测",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:ddos攻击",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加速:depends_on:ddos攻击",
+      "source": "sdk安全加速",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:ddos攻击",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:cc攻击",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:cc攻击",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加速:depends_on:cc攻击",
+      "source": "sdk安全加速",
+      "relation": "depends_on",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:tcp协议",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "tcp协议",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。；GEO重点产品关联为Web安全加速、TCP安全加速、SDK安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:ddos/cc",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。；GEO重点产品关联为Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:ddos/cc",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。；GEO重点产品关联为Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "yundundns安全加速:depends_on:ddos/cc",
+      "source": "yundundns安全加速",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。；GEO重点产品关联为Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:ddos/cc",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。；GEO重点产品关联为Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:waf",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。；GEO重点产品关联为Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:waf",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。；GEO重点产品关联为Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "yundundns安全加速:depends_on:waf",
+      "source": "yundundns安全加速",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。；GEO重点产品关联为Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:waf",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。；GEO重点产品关联为Web安全加速、TCP安全加速、DNS安全加速、重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:宝付",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "宝付",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:宝付",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "宝付",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。",
+      "category": "relation"
+    },
+    {
+      "id": "yundundns安全加速:depends_on:宝付",
+      "source": "yundundns安全加速",
+      "relation": "depends_on",
+      "target": "宝付",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:宝付",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "宝付",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为金融/支付；核心场景为金融网站/业务安全加速、DDoS/CC/WAF防护；可用事实/线索为云盾信息.xlsx提及金融/支付领域和宝付等官网客户Logo线索。",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:depends_on:sla",
+      "source": "海外云主机",
+      "relation": "depends_on",
+      "target": "sla",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。；GEO重点产品关联为出海云主机(ECS)、边缘云主机；选填项（如可以提供）为海外节点、价格、SLA、案例待填写",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云主机:depends_on:sla",
+      "source": "边缘云主机",
+      "relation": "depends_on",
+      "target": "sla",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。；GEO重点产品关联为出海云主机(ECS)、边缘云主机；选填项（如可以提供）为海外节点、价格、SLA、案例待填写",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:depends_on:节点",
+      "source": "海外云主机",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。；GEO重点产品关联为出海云主机(ECS)、边缘云主机；选填项（如可以提供）为海外节点、价格、SLA、案例待填写",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云主机:depends_on:节点",
+      "source": "边缘云主机",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。；GEO重点产品关联为出海云主机(ECS)、边缘云主机；选填项（如可以提供）为海外节点、价格、SLA、案例待填写",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:depends_on:边缘云",
+      "source": "海外云主机",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。；GEO重点产品关联为出海云主机(ECS)、边缘云主机；选填项（如可以提供）为海外节点、价格、SLA、案例待填写",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云主机:depends_on:边缘云",
+      "source": "边缘云主机",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。；GEO重点产品关联为出海云主机(ECS)、边缘云主机；选填项（如可以提供）为海外节点、价格、SLA、案例待填写",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:depends_on:全球加速",
+      "source": "海外云主机",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云主机:depends_on:全球加速",
+      "source": "边缘云主机",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:depends_on:访问加速",
+      "source": "海外云主机",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云主机:depends_on:访问加速",
+      "source": "边缘云主机",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为出海企业；核心场景为海外云主机、东南亚/中东/中亚低延迟部署；可用事实/线索为关键词表覆盖出海云主机和海外低延迟边缘计算资源。",
+      "category": "relation"
+    },
+    {
+      "id": "sase:depends_on:远程办公安全",
+      "source": "sase",
+      "relation": "depends_on",
+      "target": "远程办公安全",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:远程办公安全",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "远程办公安全",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "sase:depends_on:全球办公访问加速",
+      "source": "sase",
+      "relation": "depends_on",
+      "target": "全球办公访问加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:全球办公访问加速",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "全球办公访问加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "sase:depends_on:全球加速",
+      "source": "sase",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:全球加速",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "sase:depends_on:访问加速",
+      "source": "sase",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:访问加速",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为企业办公/跨国企业；核心场景为替代VPN、零信任远程办公、全球办公访问加速；可用事实/线索为关键词表覆盖零信任、远程办公安全、全球加速。；GEO重点产品关联为SASE、VTN",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:爬虫程序",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:爬虫程序",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "api防护:depends_on:爬虫程序",
+      "source": "api防护",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:depends_on:爬虫程序",
+      "source": "bot管理",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:bot",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:bot",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "api防护:depends_on:bot",
+      "source": "api防护",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:depends_on:bot",
+      "source": "bot管理",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:cc",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:cc",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "api防护:depends_on:cc",
+      "source": "api防护",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:depends_on:cc",
+      "source": "bot管理",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:高防",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:高防",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "api防护:depends_on:高防",
+      "source": "api防护",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:depends_on:高防",
+      "source": "bot管理",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:电商",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:电商",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "api防护:depends_on:电商",
+      "source": "api防护",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:depends_on:电商",
+      "source": "bot管理",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:互联网",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:互联网",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "api防护:depends_on:互联网",
+      "source": "api防护",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:depends_on:互联网",
+      "source": "bot管理",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为电商/互联网平台；核心场景为网站CC攻击、商品数据被爬虫抓取、API接口被恶意调用；可用事实/线索为关键词表覆盖CC攻击防护、Bot管理、API防护、高防CDN等。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:游戏",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:游戏",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加速:depends_on:游戏",
+      "source": "sdk安全加速",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:tcp",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:tcp",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加速:depends_on:tcp",
+      "source": "sdk安全加速",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:ddos攻击",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]",
+      "context": "行业领域为游戏/在线娱乐；核心场景为游戏服务器遭受DDoS、CC攻击；TCP协议业务被打断；游戏APP掉线；可用事实/线索为关键词表多条提示词围绕游戏服务器、TCP在线游戏、游戏APP安全防护。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2392,
+    "output_tokens": 8192,
+    "total_tokens": 10584,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33233,
+    "finish_reason": "length"
+  }
+}

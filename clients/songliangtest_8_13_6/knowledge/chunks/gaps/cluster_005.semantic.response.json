@@ -1,0 +1,133 @@
+{
+  "cluster": "cluster_005",
+  "entity_count": 6,
+  "questions": [
+    {
+      "id": "semantic_cluster_005________400-999-8488_0",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该热线的工作时间是什么？是否提供7x24小时服务，还是仅在特定时段（如工作日9:00-18:00）接听？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全国咨询热线:400-999-8488' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________400-999-8488_1",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "拨打该热线主要可以咨询哪些业务？例如产品购买、技术支持、售后服务还是合作洽谈？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全国咨询热线:400-999-8488' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005__________service_itniotech_com_2",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该邮箱通常处理哪些类型的技术服务请求？例如故障报修、产品使用指导、软件更新还是其他？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户技术服务邮箱:service@itniotech.com' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005__________service_itniotech_com_3",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "客户在什么情况下应优先使用该邮箱而非拨打热线？是否有服务级别协议（SLA）规定响应时间？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户技术服务邮箱:service@itniotech.com' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005__________marketing_itniotech_c_4",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该邮箱适用于哪些商务合作类型？例如渠道代理、OEM/ODM、项目合作还是其他？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '商务合作洽谈邮箱:marketing@itniotech.com' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005__________marketing_itniotech_c_5",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "发送合作意向邮件后，通常需要提供哪些材料（如公司介绍、合作方案）才能获得有效回复？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '商务合作洽谈邮箱:marketing@itniotech.com' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005__________press_itniotech_com_6",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该邮箱面向哪些媒体采访需求？例如产品发布、公司新闻、高管访谈还是其他？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '媒体采访联络邮箱:press@itniotech.com' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005__________press_itniotech_com_7",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "媒体联系该邮箱时，是否需要提供采访提纲或背景资料？通常的回复周期是多久？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '媒体采访联络邮箱:press@itniotech.com' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005___________8",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该服务支持哪些运营商（如中国移动、中国联通、中国电信）？是否支持所有手机号码段？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '手机话费及流量充值' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005___________9",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "充值服务支持哪些面额和流量套餐？是否支持自动充值或定时充值功能？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '手机话费及流量充值' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005___________10",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该服务是面向个人用户还是企业用户？是否支持批量充值或API集成？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '手机话费及流量充值' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005___________11",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该充值服务是通过什么渠道提供的？例如官方网站、APP、第三方平台还是API接口？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '手机话费及流量充值' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____www_itniotech_cn_12",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该网站提供哪些主要功能？例如产品展示、在线购买、技术支持、文档下载还是客户登录？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网址:www.itniotech.cn' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____www_itniotech_cn_13",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该网站是否支持多语言（如中文、英文）？是否提供移动端适配或独立APP？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网址:www.itniotech.cn' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____www_itniotech_cn_14",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "该网站与公司其他官方渠道（如微信公众号、小程序）有何关联？是否共享账号体系？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网址:www.itniotech.cn' in cluster 'cluster_005'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 499,
+    "output_tokens": 830,
+    "total_tokens": 1329,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7514
+  }
+}

@@ -1,0 +1,26 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.cli --client-dir E:\work\doc2geo\clients\jianxingkeji8_28 --validate
+
+
+============================================================
+Validation Report — jianxingkeji8_28
+============================================================
+Files processed: 1, failed: 0
+
+  [MD] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md
+    Sections: 61 (37 empty, 61%)
+    Paragraphs: 17 (1869 chars, median 93)
+    Tables: 42 (0 poor quality)
+    Levels: {1: 3, 2: 19, 3: 29, 4: 10}
+    Issues:
+      ⚠ High empty-section ratio: 37/61 (61%)
+    Empty headings (first 5 of 37):
+      L2: 一、企业基础信息
+      L2: 二、融资情况（按日期排序）
+      L4: 纳米柔性铰链位移台
+      L4: 线性促动器
+      L4: 长行程位移台
+      ... and 32 more
+
+  Verdict: ISSUES (1 critical, 0 warnings)
+============================================================
+

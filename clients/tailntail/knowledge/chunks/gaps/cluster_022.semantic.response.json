@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_022",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_022___________________0",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利证书上记载的法律状况具体包括哪些项目，例如专利权是否有效、有无质押或诉讼等，以及这些信息如何反映专利权的当前状态？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利证书记载专利权登记时的法律状况' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022________1",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权转移的常见情形有哪些（如转让、继承、企业合并），转移后专利权人的权利和义务如何变化，以及转移是否需要办理登记手续？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利权的转移' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____2",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权质押的典型应用场景是什么（如融资担保），质押期间专利权人能否继续实施专利，以及质押登记需要满足哪些条件？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '质押' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____3",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权被宣告无效的常见理由有哪些（如缺乏新颖性、创造性），无效宣告程序如何启动，以及无效后对已发生的侵权诉讼有何影响？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无效' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____4",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权终止的法定原因具体有哪些（如未缴年费、放弃、期限届满），终止后专利权能否恢复，以及终止对专利许可合同有何影响？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '终止' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____5",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权恢复的适用条件是什么（如因不可抗力或正当理由错过期限），恢复程序如何申请，以及恢复后专利权的保护期是否重新计算？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '恢复' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____________6",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权人名称变更的常见原因有哪些（如企业更名、转让），变更后是否需要更新专利证书，以及未及时办理变更会带来哪些法律风险？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利权人的姓名或名称' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____7",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权人国籍变更对专利权的行使有何影响（如涉外专利的管辖），国籍变更是否需要办理登记，以及外国专利权人在中国维权有哪些特殊要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国籍' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______8",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权人地址变更后，未及时更新地址会导致哪些后果（如无法收到官方通知），以及地址变更的办理流程和时限是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '地址变更' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_____9",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利证书号与专利号、公告号有何区别，证书号在专利维权、转让或许可中起到什么作用，以及证书号丢失后如何补办？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '证书号' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______10",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利年费的缴纳标准如何计算（如根据专利类型和年限），年费缴纳的截止日期和宽限期规定是什么，以及未缴年费导致专利权终止后能否恢复？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利年费' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_zl202023180607_2_11",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利号ZL202023180607.2对应的专利名称、申请人、申请日和授权日是什么，以及该专利目前的法律状态（有效、失效或质押）如何？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ZL202023180607.2' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_cn214015470u_12",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "授权公告号CN214015470U对应的专利名称、专利权人、授权公告日是什么，以及该专利与专利号ZL202023180607.2是否为同一专利？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CN214015470U' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_____13",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "《专利法》中关于实用新型专利的创造性要求、保护期限和侵权判定标准的具体条款是什么，以及2020年修订后有哪些重要变化？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利法' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______14",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "实用新型专利与发明专利在审查流程、保护期限和保护范围上有何主要区别，以及实用新型专利在维权时是否需要提供专利权评价报告？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实用新型' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_____15",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利权的核心权利内容有哪些（如独占实施权、许可权、转让权），以及专利权受到侵害时，权利人可采取哪些法律救济措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利权' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_______16",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "不同类型专利（发明、实用新型、外观设计）的保护期限分别是多少年，期限从何时起算，以及期限届满后能否续展？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利权期限' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_zl202022609197_2_17",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利号ZL202022609197.2对应的专利名称、申请人、申请日和授权日是什么，以及该专利目前的法律状态（有效、失效或质押）如何？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ZL202022609197.2' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_cn213848191u_18",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "授权公告号CN213848191U对应的专利名称、专利权人、授权公告日是什么，以及该专利与专利号ZL202022609197.2是否为同一专利？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CN213848191U' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______19",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "初步审查的具体内容有哪些（如文件格式、明显实质性缺陷），审查周期通常多长，以及初步审查不通过时申请人有哪些补救措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '初步审查' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______20",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "《专利法实施细则》中关于专利年费缴纳、专利权转移登记和无效宣告程序的具体规定是什么，以及实施细则与专利法在适用上的关系如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实施细则' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_zl202021596135_6_21",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "专利号ZL202021596135.6对应的专利名称、申请人、申请日和授权日是什么，以及该专利目前的法律状态（有效、失效或质押）如何？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ZL202021596135.6' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_cn213246308u_22",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "授权公告号CN213246308U对应的专利名称、专利权人、授权公告日是什么，以及该专利与专利号ZL202021596135.6是否为同一专利？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CN213246308U' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______23",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "公司拥有的宠物用品相关专利具体覆盖哪些产品类别（如喂食器、玩具、清洁用品），这些专利在市场竞争中如何发挥核心作用？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物用品' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022________24",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "高新技术企业认定对公司的专利数量和质量有何具体要求，以及拥有这些专利如何帮助公司获得税收优惠和政府补贴？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高新技术企业' in cluster 'cluster_022'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1819,
+    "output_tokens": 1502,
+    "total_tokens": 3321,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12688
+  }
+}

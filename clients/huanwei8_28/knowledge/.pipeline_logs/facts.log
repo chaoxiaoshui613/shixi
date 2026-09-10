@@ -1,0 +1,65 @@
+$ C:\Users\galaxyleap\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\python\python.exe -m ingest.fact_extraction.orchestrator --client-dir E:\work\doc2geo\clients\huanwei8_28 --resume --execute --force --model deepseek-v4-flash
+
+============================================================
+Fact Extraction — huanwei8_28
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Importing from term_glossary.json...
+  → 225 entities, 225 edges
+
+[1/4] Building prompts...
+  13 prompt(s)
+     1,436 chars |  20 terms | 0913环卫基地宣传片.txt
+     4,437 chars |  47 terms | 公司资料.md [part 1]
+       824 chars |  13 terms | 公司资料.md [part 2]
+       942 chars |  25 terms | 冯爱灵讲解视频2.txt
+       336 chars |  13 terms | 小环物联推介4月9日.txt
+       787 chars |  30 terms | 汪俊讲解视频4.txt
+       608 chars |  33 terms | 王亚文讲解视频6(1).txt
+     2,569 chars |  22 terms | 环卫说-健康数据.txt
+       771 chars |  30 terms | 环卫超脑V1.4.txt
+     1,043 chars |  34 terms | 胡灿讲解视频1(1).txt
+     1,692 chars |  29 terms | 解读车辆AI安全系统.txt
+       757 chars |  33 terms | 许倩讲解视频3.txt
+       783 chars |  29 terms | 陈丽讲解视频5(1).txt
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/13] 0913环卫基地宣传片.txt ... 24 facts (3770 tok, 6437ms)
+  [2/13] 公司资料.md [part 1] ... 53 facts (8510 tok, 15389ms)
+  [3/13] 公司资料.md [part 2] ... 14 facts (3470 tok, 6327ms)
+  [4/13] 冯爱灵讲解视频2.txt ... 21 facts (3796 tok, 7703ms)
+  [5/13] 小环物联推介4月9日.txt ... 13 facts (2323 tok, 3562ms)
+  [6/13] 汪俊讲解视频4.txt ... 19 facts (3294 tok, 5328ms)
+  [7/13] 王亚文讲解视频6(1).txt ... 15 facts (3271 tok, 5344ms)
+  [8/13] 环卫说-健康数据.txt ... 36 facts (5497 tok, 11234ms)
+  [9/13] 环卫超脑V1.4.txt ... 17 facts (3243 tok, 4907ms)
+  [10/13] 胡灿讲解视频1(1).txt ... 29 facts (3941 tok, 6641ms)
+  [11/13] 解读车辆AI安全系统.txt ... 24 facts (4237 tok, 7187ms)
+  [12/13] 许倩讲解视频3.txt ... 27 facts (3782 tok, 6875ms)
+  [13/13] 陈丽讲解视频5(1).txt ... 31 facts (4320 tok, 9109ms)
+
+  Raw edges: 323
+
+[3/4] Deduplicating...
+  323 -> 320
+  [INFO] expanded list-like fact objects: 320 -> 355
+
+[4/4] Merging into graph...
+  + auto-create entity: email:jinbuzhang@cnhctek.com
+  [INFO] added 3 deterministic contact edge(s)
+  [INFO] 248 literal fact object(s) stored as observations
+  [INFO] 2 fact row(s) skipped due to unresolved source entity
+  [INFO] 1 new entity(ies) materialized from fact objects
+  [INFO] 2 event node(s) materialized (1 related entity link(s))
+
+  Graph: 228 entities, 308 edges (+353 new)
+
+── Token / Cost ──
+  Input:    31,602
+  Output:   21,852
+  Total:    53,454
+  Cost:   ¥0.12  (DeepSeek Flash ¥1/¥4 per M)
+  Time:   101s
+
+Done. → knowledge_graph.json

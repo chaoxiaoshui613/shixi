@@ -1,0 +1,22 @@
+{
+  "edges": [
+    {
+      "id": "criterion:depends_on:manufacturer",
+      "source": "criterion",
+      "relation": "depends_on",
+      "target": "manufacturer",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 19]",
+      "context": "No degradation of performance or loss of function is allowed below a performance level specified by the manufacture... If the minimum performance level or the permissible performance loss is not specified by the manufacturer, then either of these may be deliver from the product description and documentation",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 690,
+    "output_tokens": 88,
+    "total_tokens": 778,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1546,
+    "finish_reason": "stop"
+  }
+}

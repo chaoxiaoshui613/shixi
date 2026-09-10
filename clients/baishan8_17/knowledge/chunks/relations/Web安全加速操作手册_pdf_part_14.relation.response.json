@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "区域屏蔽:depends_on:访问控制引擎",
+      "source": "区域屏蔽",
+      "relation": "depends_on",
+      "target": "访问控制引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "精准访问控制引擎驱动，开启防御后具体防御策略配置请至精准访问控制引擎处查看",
+      "category": "relation"
+    },
+    {
+      "id": "防盗链:enhances:源站保护",
+      "source": "防盗链",
+      "relation": "enhances",
+      "target": "源站保护",
+      "confidence": "low",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "防盗链保护网站资源不被外部盗用；源站保护限制回源请求和隐藏源站地址以保护源站的功能。",
+      "category": "relation"
+    },
+    {
+      "id": "防cc:depends_on:防护等级",
+      "source": "防cc",
+      "relation": "depends_on",
+      "target": "防护等级",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "防护等级分为默认、普通、严格和验证码四种，防护的严格程度层层递进",
+      "category": "relation"
+    },
+    {
+      "id": "访客鉴权:depends_on:算法签名",
+      "source": "访客鉴权",
+      "relation": "depends_on",
+      "target": "算法签名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "通过算法签名对请求进行校验，可100%识别针对应用的各种CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:atd智能引擎",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "atd智能引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:威胁情报库",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:bots类型",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "bots类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "系统预设12种Bots类型，用户可以选择相应的Bots进行处置方式的选择",
+      "category": "relation"
+    },
+    {
+      "id": "处置方式:part_of:bot行为管理",
+      "source": "处置方式",
+      "relation": "part_of",
+      "target": "bot行为管理",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "处置方式有：通用、观察、阻断、封禁、人机验证、密网牵引",
+      "category": "relation"
+    },
+    {
+      "id": "阻断:is_a:处置方式",
+      "source": "阻断",
+      "relation": "is_a",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "处置方式有：通用、观察、阻断、封禁、人机验证、密网牵引",
+      "category": "relation"
+    },
+    {
+      "id": "封禁:is_a:处置方式",
+      "source": "封禁",
+      "relation": "is_a",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "处置方式有：通用、观察、阻断、封禁、人机验证、密网牵引",
+      "category": "relation"
+    },
+    {
+      "id": "人机验证:is_a:处置方式",
+      "source": "人机验证",
+      "relation": "is_a",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "处置方式有：通用、观察、阻断、封禁、人机验证、密网牵引",
+      "category": "relation"
+    },
+    {
+      "id": "放行:is_a:处置方式",
+      "source": "放行",
+      "relation": "is_a",
+      "target": "处置方式",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "校验通过的予以放行，未通过校验的请求将被拦截",
+      "category": "relation"
+    },
+    {
+      "id": "区域屏蔽:depends_on:白名单",
+      "source": "区域屏蔽",
+      "relation": "depends_on",
+      "target": "白名单",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "开启白名单后只允许白名单中地区访问，开启黑名单后只禁止黑名单中地区访问域名",
+      "category": "relation"
+    },
+    {
+      "id": "区域屏蔽:depends_on:黑名单",
+      "source": "区域屏蔽",
+      "relation": "depends_on",
+      "target": "黑名单",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "开启白名单后只允许白名单中地区访问，开启黑名单后只禁止黑名单中地区访问域名",
+      "category": "relation"
+    },
+    {
+      "id": "区域屏蔽:depends_on:区域",
+      "source": "区域屏蔽",
+      "relation": "depends_on",
+      "target": "区域",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "可根据业务需求，允许或禁止特定区域的终端用户对网站资源的访问",
+      "category": "relation"
+    },
+    {
+      "id": "源站保护:depends_on:回源请求",
+      "source": "源站保护",
+      "relation": "depends_on",
+      "target": "回源请求",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "根据源站处理性能，设置一定时间内回源请求次数限制，配置后超出的请求将被丢弃",
+      "category": "relation"
+    },
+    {
+      "id": "防cc:enhances:cc攻击",
+      "source": "防cc",
+      "relation": "enhances",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "有效防止CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "访客鉴权:enhances:cc攻击",
+      "source": "访客鉴权",
+      "relation": "enhances",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 14]",
+      "context": "可100%识别针对应用的各种CC攻击，无漏报误报",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1806,
+    "output_tokens": 943,
+    "total_tokens": 2749,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4875,
+    "finish_reason": "stop"
+  }
+}

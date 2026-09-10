@@ -1,0 +1,77 @@
+{
+  "cluster": "cluster_010",
+  "entity_count": 6,
+  "questions": [
+    {
+      "id": "semantic_cluster_010_ic__0",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "IC卡在环卫车辆管理中具体存储哪些车辆信息（如车牌号、驾驶员、作业路线），以及支持哪些读写协议（如ISO 14443）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IC卡' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_ic__1",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "IC卡在环卫超脑系统中用于哪些具体场景（如车辆身份验证、作业记录、门禁控制），以及如何与GPS数据联动？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IC卡' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_gps_2",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "GPS在环卫超脑中提供哪些定位精度（如米级或厘米级），以及支持哪些定位技术（如北斗、GLONASS）和更新频率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GPS' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_gps_3",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "GPS数据如何集成到环卫超脑平台（如通过车载终端、API接口），以及如何处理信号丢失或漂移问题？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GPS' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_____4",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "中科院在环卫超脑研发中具体负责哪些模块（如算法、数据平台），以及与其他合作机构（如中科大、安大）的分工如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中科院' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_____5",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "中科大在环卫超脑项目中贡献了哪些核心技术（如人工智能模型、数据分析），以及这些技术如何应用于实际环卫场景？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中科大' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010____6",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "安徽大学在环卫超脑研发中承担哪些具体任务（如传感器开发、系统测试），以及其研究成果如何转化为产品？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安大' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______7",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "上海交通大学在环卫超脑项目中提供了哪些关键技术（如机器学习、图像识别），以及这些技术如何提升环卫作业效率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '上海交大' in cluster 'cluster_010'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 389,
+    "output_tokens": 450,
+    "total_tokens": 839,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4047
+  }
+}

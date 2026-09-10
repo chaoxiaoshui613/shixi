@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "永清固体废弃物转运站:part_of:庐阳区城市管理局生活废弃物转运管理中心",
+      "source": "永清固体废弃物转运站",
+      "relation": "part_of",
+      "target": "庐阳区城市管理局生活废弃物转运管理中心",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "庐阳区城市管理局生活废弃物转运管理中心的建成和运行，为庐阳区生活垃圾无害化处置提供了有效的保障",
+      "category": "relation"
+    },
+    {
+      "id": "转运车:depends_on:中央控制系统",
+      "source": "转运车",
+      "relation": "depends_on",
+      "target": "中央控制系统",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "确保这些操作一气呵成的是被誉为中转站心脏地带的计算机中央控制系统和摄像监控系统，他们将中转站的各项运营工作编排监控的井然有序",
+      "category": "relation"
+    },
+    {
+      "id": "摄像监控系统:depends_on:中央控制系统",
+      "source": "摄像监控系统",
+      "relation": "depends_on",
+      "target": "中央控制系统",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "确保这些操作一气呵成的是被誉为中转站心脏地带的计算机中央控制系统和摄像监控系统，他们将中转站的各项运营工作编排监控的井然有序",
+      "category": "relation"
+    },
+    {
+      "id": "除臭装置:depends_on:生物除臭技术",
+      "source": "除臭装置",
+      "relation": "depends_on",
+      "target": "生物除臭技术",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "永清站现在使用的除臭装置是用当前最先进的生物除臭技术分解气味分子",
+      "category": "relation"
+    },
+    {
+      "id": "除臭装置:depends_on:中央控制系统",
+      "source": "除臭装置",
+      "relation": "depends_on",
+      "target": "中央控制系统",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "这个除臭装置也同样由我们的中控室操作，当所有垃圾运输完毕后，中控室只要轻轻点击鼠标，卸料大厅上方的喷头就会喷洒除臭剂",
+      "category": "relation"
+    },
+    {
+      "id": "永清固体废弃物转运站:depends_on:中央控制系统",
+      "source": "永清固体废弃物转运站",
+      "relation": "depends_on",
+      "target": "中央控制系统",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "确保这些操作一气呵成的是被誉为中转站心脏地带的计算机中央控制系统和摄像监控系统，他们将中转站的各项运营工作编排监控的井然有序",
+      "category": "relation"
+    },
+    {
+      "id": "永清固体废弃物转运站:depends_on:摄像监控系统",
+      "source": "永清固体废弃物转运站",
+      "relation": "depends_on",
+      "target": "摄像监控系统",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "确保这些操作一气呵成的是被誉为中转站心脏地带的计算机中央控制系统和摄像监控系统，他们将中转站的各项运营工作编排监控的井然有序",
+      "category": "relation"
+    },
+    {
+      "id": "永清固体废弃物转运站:depends_on:除臭装置",
+      "source": "永清固体废弃物转运站",
+      "relation": "depends_on",
+      "target": "除臭装置",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "永清站现在使用的除臭装置是用当前最先进的生物除臭技术分解气味分子",
+      "category": "relation"
+    },
+    {
+      "id": "垃圾转运:depends_on:转运车",
+      "source": "垃圾转运",
+      "relation": "depends_on",
+      "target": "转运车",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "这些配备有特种钢丝牵引机构的大型转运车，通过钢丝牵引机构把容器取出泊位，背上车身尸往生活垃圾焚烧厂进行集中处置",
+      "category": "relation"
+    },
+    {
+      "id": "垃圾转运:depends_on:生活垃圾焚烧厂",
+      "source": "垃圾转运",
+      "relation": "depends_on",
+      "target": "生活垃圾焚烧厂",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "背上车身尸往生活垃圾焚烧厂进行集中处置，变废为宝",
+      "category": "relation"
+    },
+    {
+      "id": "庐阳区城市管理局生活废弃物转运管理中心:enhances:无害化",
+      "source": "庐阳区城市管理局生活废弃物转运管理中心",
+      "relation": "enhances",
+      "target": "无害化",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "庐阳区城市管理局生活废弃物转运管理中心的建成和运行，为庐阳区生活垃圾无害化处置提供了有效的保障",
+      "category": "relation"
+    },
+    {
+      "id": "庐阳区城市管理局生活废弃物转运管理中心:enhances:合肥",
+      "source": "庐阳区城市管理局生活废弃物转运管理中心",
+      "relation": "enhances",
+      "target": "合肥",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 2]",
+      "context": "为合肥城市环境事业的发展注入了新的生机与活力",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 992,
+    "output_tokens": 754,
+    "total_tokens": 1746,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3671,
+    "finish_reason": "stop"
+  }
+}

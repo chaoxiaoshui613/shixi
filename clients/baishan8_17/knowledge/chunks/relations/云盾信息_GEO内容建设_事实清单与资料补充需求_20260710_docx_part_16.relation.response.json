@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "云盾安全加速服务:depends_on:全链路https加密",
+      "source": "云盾安全加速服务",
+      "relation": "depends_on",
+      "target": "全链路https加密",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2015 推出安全加速2.0并实现全链路HTTPS加密。",
+      "category": "relation"
+    },
+    {
+      "id": "电商云盾:is_a:云盾安全加速服务",
+      "source": "电商云盾",
+      "relation": "is_a",
+      "target": "云盾安全加速服务",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2016 推出电商云盾、金融云盾、游戏云盾。",
+      "category": "relation"
+    },
+    {
+      "id": "金融云盾:is_a:云盾安全加速服务",
+      "source": "金融云盾",
+      "relation": "is_a",
+      "target": "云盾安全加速服务",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2016 推出电商云盾、金融云盾、游戏云盾。",
+      "category": "relation"
+    },
+    {
+      "id": "游戏云盾:is_a:云盾安全加速服务",
+      "source": "游戏云盾",
+      "relation": "is_a",
+      "target": "云盾安全加速服务",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2016 推出电商云盾、金融云盾、游戏云盾。",
+      "category": "relation"
+    },
+    {
+      "id": "云盾安全加速服务:depends_on:可信云企业级saas认证",
+      "source": "云盾安全加速服务",
+      "relation": "depends_on",
+      "target": "可信云企业级saas认证",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2017 升级3.0并获得可信云企业级SaaS认证。",
+      "category": "relation"
+    },
+    {
+      "id": "下一代waf:is_a:waf",
+      "source": "下一代waf",
+      "relation": "is_a",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2019 推出下一代WAF、Bot Guard、API Guard、天机塔风险感知平台。",
+      "category": "relation"
+    },
+    {
+      "id": "botguard:is_a:bot",
+      "source": "botguard",
+      "relation": "is_a",
+      "target": "bot",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2019 推出下一代WAF、Bot Guard、API Guard、天机塔风险感知平台。",
+      "category": "relation"
+    },
+    {
+      "id": "零信任业务安全:is_a:零信任安全",
+      "source": "零信任业务安全",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2022 推出零信任业务安全、GEO安全加速网络，并获得相关企业荣誉。",
+      "category": "relation"
+    },
+    {
+      "id": "geo安全加速网络:is_a:geo",
+      "source": "geo安全加速网络",
+      "relation": "is_a",
+      "target": "geo",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2022 推出零信任业务安全、GEO安全加速网络，并获得相关企业荣誉。",
+      "category": "relation"
+    },
+    {
+      "id": "sase国际版:is_a:sase",
+      "source": "sase国际版",
+      "relation": "is_a",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2023 推出云端WebSec、SASE国际版、海外云主机等。",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:is_a:saas",
+      "source": "海外云主机",
+      "relation": "is_a",
+      "target": "saas",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2023 推出云端WebSec、SASE国际版、海外云主机等。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全防护系统:depends_on:公安部销售许可证",
+      "source": "web安全防护系统",
+      "relation": "depends_on",
+      "target": "公安部销售许可证",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]",
+      "context": "2024 Web安全防护系统获得公安部销售许可证。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1565,
+    "output_tokens": 748,
+    "total_tokens": 2313,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4266,
+    "finish_reason": "stop"
+  }
+}

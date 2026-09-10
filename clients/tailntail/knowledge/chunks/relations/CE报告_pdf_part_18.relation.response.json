@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 18]",
+      "context": "上文：4列为PASS。表格2：列包括：Test mode:。Test mode:为Mode 1；第2列为Working；第3列为Record。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 18]",
+      "context": "上文：4列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "na:is_a:testresult",
+      "source": "na",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 18]",
+      "context": "EMISSION (EN 55014-1: 2017)为N/A is an abbreviation for Not Applicable.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:standard",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 18]",
+      "context": "EMISSION (EN 55014-1: 2017)为N/A is an abbreviation for Not Applicable.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:manufacturer",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "manufacturer",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 18]",
+      "context": "Examples of functions defined by the manufacturer to be evaluated during testing include, but are not limited to, the following:",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1030,
+    "output_tokens": 279,
+    "total_tokens": 1309,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2297,
+    "finish_reason": "stop"
+  }
+}

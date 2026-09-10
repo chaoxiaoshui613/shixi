@@ -1,0 +1,22 @@
+{
+  "edges": [
+    {
+      "id": "零振装备:competes_with:精密隔振平台",
+      "source": "零振装备",
+      "relation": "competes_with",
+      "target": "精密隔振平台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 37]",
+      "context": "竞品公司为零振装备；对标产品为精密隔振平台",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 655,
+    "output_tokens": 56,
+    "total_tokens": 711,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1296,
+    "finish_reason": "stop"
+  }
+}

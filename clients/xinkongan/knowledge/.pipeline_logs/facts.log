@@ -1,0 +1,62 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.fact_extraction.orchestrator --client-dir E:\work\doc2geo\clients\xinkongan --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Fact Extraction — xinkongan
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Importing from term_glossary.json...
+  → 404 entities, 404 edges
+
+[1/4] Building prompts...
+  13 prompt(s)
+     4,990 chars | 117 terms | 新空安画册.pdf [part 1]
+     4,953 chars |  84 terms | 新空安画册.pdf [part 2]
+     2,621 chars |  75 terms | 新空安画册.pdf [part 3]
+     4,889 chars | 106 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 1]
+     2,807 chars |  70 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]
+     4,958 chars | 149 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 3]
+     3,826 chars |  70 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]
+     4,613 chars |  97 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]
+     3,061 chars |  78 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 6]
+     2,771 chars |  65 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 7]
+     4,980 chars | 120 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 8]
+     4,884 chars | 103 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]
+       960 chars |  25 terms | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 10]
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/13] 新空安画册.pdf [part 1] ... (truncated, 114 facts recovered) 114 facts (15452 tok, 38342ms)
+  [2/13] 新空安画册.pdf [part 2] ... 68 facts (11102 tok, 23907ms)
+  [3/13] 新空安画册.pdf [part 3] ... 31 facts (7055 tok, 12655ms)
+  [4/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 1] ... (truncated, 135 facts recovered) 135 facts (15375 tok, 37780ms)
+  [5/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2] ... 50 facts (8888 tok, 19952ms)
+  [6/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 3] ... (truncated, 115 facts recovered) 115 facts (16409 tok, 37000ms)
+  [7/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4] ... 30 facts (7949 tok, 13250ms)
+  [8/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5] ... 79 facts (12824 tok, 27233ms)
+  [9/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 6] ... (truncated, 75 facts recovered) 75 facts (13361 tok, 40514ms)
+  [10/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 7] ... 43 facts (7629 tok, 14733ms)
+  [11/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 8] ... (truncated, 123 facts recovered) 123 facts (15492 tok, 36032ms)
+  [12/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9] ... (truncated, 106 facts recovered) 106 facts (15079 tok, 36032ms)
+  [13/13] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 10] ... 14 facts (3424 tok, 5530ms)
+
+  Raw edges: 983
+
+[3/4] Deduplicating...
+  983 -> 861
+  [INFO] expanded list-like fact objects: 861 -> 909
+
+[4/4] Merging into graph...
+  [INFO] 564 literal fact object(s) stored as observations
+  [INFO] 2 fact row(s) skipped due to unresolved source entity
+  [INFO] 138 event node(s) materialized (348 related entity link(s))
+
+  Graph: 542 entities, 1068 edges (+893 new)
+
+── Token / Cost ──
+  Input:    77,144
+  Output:   72,895
+  Total:   150,039
+  Cost:   ¥0.37  (DeepSeek Flash ¥1/¥4 per M)
+  Time:   363s
+
+Done. → knowledge_graph.json

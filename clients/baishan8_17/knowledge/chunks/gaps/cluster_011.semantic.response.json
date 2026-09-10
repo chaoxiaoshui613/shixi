@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_011",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_011_url______0",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，URL查询字符串的匹配支持哪些操作符（如精确匹配、前缀匹配、正则匹配）？是否支持对查询字符串中的参数进行解码后再匹配？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'URL查询字符串' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_____1",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，请求头匹配支持哪些HTTP头字段（如User-Agent、Referer、Cookie等）？是否支持自定义请求头？匹配时是否区分大小写？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '请求头' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______2",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，请求时间匹配支持哪些时间粒度（如秒、分钟、小时、天）？是否支持配置周期性时间窗口（如每天特定时段）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '请求时间' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______3",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，请求方法匹配支持哪些HTTP方法（如GET、POST、PUT、DELETE、PATCH等）？是否支持自定义方法？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '请求方法' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______4",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，请求协议匹配支持哪些协议（如HTTP、HTTPS、WebSocket、FTP等）？是否支持根据协议版本（如HTTP/1.1、HTTP/2）进行区分？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '请求协议' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______5",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，设备类型匹配支持哪些设备分类（如手机、平板、桌面电脑、机器人）？是否支持根据操作系统（如iOS、Android）或浏览器类型进行细分？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备类型' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_ip___6",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，IP类型匹配是否支持区分IPv4和IPv6？是否支持IP地址段（CIDR）匹配？是否支持地理位置（如国家、地区）匹配？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IP类型' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____7",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，后缀匹配支持哪些文件类型（如.html、.php、.jpg等）？是否支持通配符或正则表达式匹配？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '后缀' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_ip_____8",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，IP请求频率的统计窗口是多长时间（如1秒、1分钟、1小时）？是否支持配置阈值和突发流量处理？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IP请求频率' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011__ip_____9",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "单IP请求频率与IP请求频率有何区别？是否指单个IP的请求速率限制？支持哪些限流算法（如令牌桶、漏桶）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '单IP请求频率' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______10",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在访问控制中，源响应码匹配支持哪些HTTP状态码（如200、404、500等）？是否支持范围匹配（如4xx、5xx）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源响应码' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____11",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "阻断动作的具体行为是什么？是否返回特定的错误页面或HTTP状态码（如403）？是否记录日志？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '阻断' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____12",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "封禁动作与阻断有何区别？封禁是否针对IP或用户，且具有时效性（如永久封禁或临时封禁）？封禁后是否支持解封？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '封禁' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____13",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "放行动作是否意味着完全允许请求通过，不进行任何后续检查？是否支持条件放行（如仅放行特定路径）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '放行' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______14",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "人机验证具体采用哪种验证方式（如验证码、滑块、行为分析）？验证失败后的处理方式是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '人机验证' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______15",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "蜜网牵引如何实现？是将请求重定向到蜜网服务器，还是通过代理转发？蜜网牵引是否影响用户体验？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '蜜网牵引' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_____16",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "重定向的目标地址如何配置？是否支持重定向到自定义URL或特定页面？重定向时是否保留原始请求参数？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重定向' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____17",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "加白操作是针对单个请求还是IP？加白后是否永久生效，还是有时效性？加白是否支持批量操作？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加白' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____________18",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "上海申康医院发展中心作为客户案例，其具体应用场景是什么？使用了哪些访问控制功能？解决了哪些安全问题？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '上海申康医院发展中心' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011___________19",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "中国国际进口博览会作为客户案例，其具体应用场景是什么？在大型活动期间如何保障网络安全？使用了哪些防护措施？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中国国际进口博览会' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011________20",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "福建省公安厅作为客户案例，其具体应用场景是什么？政府机构如何利用访问控制功能加强网络安全？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '福建省公安厅' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011________21",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "四川省公安厅作为客户案例，其具体应用场景是什么？与福建省公安厅的应用有何不同？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '四川省公安厅' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011___________22",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "国家国防科技工业局作为客户案例，其具体应用场景是什么？涉密单位如何确保访问控制的安全性？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国家国防科技工业局' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______23",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "四层业务具体指哪些协议（如TCP、UDP）？在访问控制中如何识别四层业务？是否支持端口范围匹配？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '四层业务' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______24",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "七层业务具体指哪些协议（如HTTP、HTTPS）？在访问控制中如何识别七层业务？是否支持基于URL路径或域名的匹配？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '七层业务' in cluster 'cluster_011'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 999,
+    "output_tokens": 1464,
+    "total_tokens": 2463,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10155
+  }
+}

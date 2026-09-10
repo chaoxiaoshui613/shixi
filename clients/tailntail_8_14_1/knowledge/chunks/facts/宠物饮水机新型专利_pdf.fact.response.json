@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "57636a91",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "宠物饮水机新型专利.pdf",
+      "context": "该文件为一份实用新型专利证书，授予名称为“宠物饮水机”的实用新型专利，专利号为ZL 2022 2 0494673.7，申请日为2022年03月09日，授权公告日为2022年06月24日，专利权人为东莞市优普宠爱电子科技有限公司。",
+      "category": "compliance",
+      "raw_target": "实用新型专利"
+    },
+    {
+      "id": "50234ec0",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利号_zl_2022_2_0494673.7",
+      "confidence": "high",
+      "source_file": "宠物饮水机新型专利.pdf",
+      "context": "专利号为ZL 2022 2 0494673.7",
+      "category": "attribute",
+      "raw_target": "专利号 ZL 2022 2 0494673.7"
+    },
+    {
+      "id": "085dc3e3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "申请宠物饮水机实用新型专利",
+      "confidence": "high",
+      "source_file": "宠物饮水机新型专利.pdf",
+      "context": "申请日为2022年03月09日",
+      "category": "event",
+      "raw_target": "申请宠物饮水机实用新型专利"
+    },
+    {
+      "id": "990e5056",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "获得宠物饮水机实用新型专利授权",
+      "confidence": "high",
+      "source_file": "宠物饮水机新型专利.pdf",
+      "context": "授权公告日为2022年06月24日",
+      "category": "event",
+      "raw_target": "获得宠物饮水机实用新型专利授权"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1295,
+    "output_tokens": 342,
+    "total_tokens": 1637,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2797,
+    "finish_reason": "stop"
+  }
+}

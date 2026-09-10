@@ -1,0 +1,242 @@
+{
+  "edges": [
+    {
+      "id": "空地态势一张图:depends_on:态势大屏",
+      "source": "空地态势一张图",
+      "relation": "depends_on",
+      "target": "态势大屏",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "所有设备的实时画面、位置、状态统一汇聚至指挥大屏，叠加 AI 分析结果，实现“一屏统管、一键指挥”",
+      "category": "relation"
+    },
+    {
+      "id": "设备联动互补:enhances:空地协同",
+      "source": "设备联动互补",
+      "relation": "enhances",
+      "target": "空地协同",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "无人机负责高空大范围侦察，无人车、机器狗负责近距离抵近取证，反制设备按需启动处置，形成“发现-研判-处置”的完整作战链条。",
+      "category": "relation"
+    },
+    {
+      "id": "无人机:part_of:设备联动互补",
+      "source": "无人机",
+      "relation": "part_of",
+      "target": "设备联动互补",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "无人机负责高空大范围侦察，无人车、机器狗负责近距离抵近取证，反制设备按需启动处置",
+      "category": "relation"
+    },
+    {
+      "id": "无人车:part_of:设备联动互补",
+      "source": "无人车",
+      "relation": "part_of",
+      "target": "设备联动互补",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "无人机负责高空大范围侦察，无人车、机器狗负责近距离抵近取证，反制设备按需启动处置",
+      "category": "relation"
+    },
+    {
+      "id": "机器狗:part_of:设备联动互补",
+      "source": "机器狗",
+      "relation": "part_of",
+      "target": "设备联动互补",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "无人机负责高空大范围侦察，无人车、机器狗负责近距离抵近取证，反制设备按需启动处置",
+      "category": "relation"
+    },
+    {
+      "id": "反制设备:part_of:设备联动互补",
+      "source": "反制设备",
+      "relation": "part_of",
+      "target": "设备联动互补",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "无人机负责高空大范围侦察，无人车、机器狗负责近距离抵近取证，反制设备按需启动处置",
+      "category": "relation"
+    },
+    {
+      "id": "飞行作业+反制监测一体化解决方案:depends_on:低空安全能力底座",
+      "source": "飞行作业+反制监测一体化解决方案",
+      "relation": "depends_on",
+      "target": "低空安全能力底座",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "形成可追溯、可审计的低空安全能力底座。不只是反制设备，而是嵌入指挥体系的低空安全闭环能力。",
+      "category": "relation"
+    },
+    {
+      "id": "态势大屏:depends_on:空地态势一张图",
+      "source": "态势大屏",
+      "relation": "depends_on",
+      "target": "空地态势一张图",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "态势大屏中展示反制设备列表、覆盖范围，实时呈现区域内侦测到的无人机、飞手位置与飞行轨迹，实现目标态势一张图管控。",
+      "category": "relation"
+    },
+    {
+      "id": "警情一键创建:depends_on:无人机",
+      "source": "警情一键创建",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "侦测到飞手即可一键创建警情，快速联动处置流程",
+      "category": "relation"
+    },
+    {
+      "id": "全流程证据固化:depends_on:sn",
+      "source": "全流程证据固化",
+      "relation": "depends_on",
+      "target": "sn",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "实时展示无人机 SN、飞行高度、位置等关键信息",
+      "category": "relation"
+    },
+    {
+      "id": "定向打击:is_a:反制设备",
+      "source": "定向打击",
+      "relation": "is_a",
+      "target": "反制设备",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "支持定向打击、宽频打击（指定频段范围）与GNSS 诱骗等多种处置模式，按需启动反制措施。",
+      "category": "relation"
+    },
+    {
+      "id": "宽频打击:is_a:反制设备",
+      "source": "宽频打击",
+      "relation": "is_a",
+      "target": "反制设备",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "支持定向打击、宽频打击（指定频段范围）与GNSS 诱骗等多种处置模式，按需启动反制措施。",
+      "category": "relation"
+    },
+    {
+      "id": "gnss诱骗:is_a:反制设备",
+      "source": "gnss诱骗",
+      "relation": "is_a",
+      "target": "反制设备",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "支持定向打击、宽频打击（指定频段范围）与GNSS 诱骗等多种处置模式，按需启动反制措施。",
+      "category": "relation"
+    },
+    {
+      "id": "联合行动:depends_on:反制设备",
+      "source": "联合行动",
+      "relation": "depends_on",
+      "target": "反制设备",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "联合行动可直接关联反制设备，在行动指挥页面中展示设备状态、覆盖范围与目标信息，并支持现场一键发起反制",
+      "category": "relation"
+    },
+    {
+      "id": "联合行动:enhances:空地协同",
+      "source": "联合行动",
+      "relation": "enhances",
+      "target": "空地协同",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "联合行动可直接关联反制设备，在行动指挥页面中展示设备状态、覆盖范围与目标信息，并支持现场一键发起反制，实现空地协同作战。",
+      "category": "relation"
+    },
+    {
+      "id": "双网双平台:part_of:公安网",
+      "source": "双网双平台",
+      "relation": "part_of",
+      "target": "公安网",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "平台创新构建 “公安网 + 移动警务网” 双网双平台架构",
+      "category": "relation"
+    },
+    {
+      "id": "双网双平台:part_of:移动警务网",
+      "source": "双网双平台",
+      "relation": "part_of",
+      "target": "移动警务网",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "平台创新构建 “公安网 + 移动警务网” 双网双平台架构",
+      "category": "relation"
+    },
+    {
+      "id": "双网双平台:depends_on:安全网闸",
+      "source": "双网双平台",
+      "relation": "depends_on",
+      "target": "安全网闸",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "通过安全网闸实现物理隔离、数据同步与指令转发",
+      "category": "relation"
+    },
+    {
+      "id": "移动作业平台:depends_on:无人机",
+      "source": "移动作业平台",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "对接无人机与智能机场，实现设备管理、实时图传、航线下发、AI 识别、直播推流、电子围栏等前端作业能力。",
+      "category": "relation"
+    },
+    {
+      "id": "移动作业平台:depends_on:智能机场",
+      "source": "移动作业平台",
+      "relation": "depends_on",
+      "target": "智能机场",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "对接无人机与智能机场，实现设备管理、实时图传、航线下发、AI 识别、直播推流、电子围栏等前端作业能力。",
+      "category": "relation"
+    },
+    {
+      "id": "移动作业平台:depends_on:电子围栏",
+      "source": "移动作业平台",
+      "relation": "depends_on",
+      "target": "电子围栏",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "对接无人机与智能机场，实现设备管理、实时图传、航线下发、AI 识别、直播推流、电子围栏等前端作业能力。",
+      "category": "relation"
+    },
+    {
+      "id": "算法中台:depends_on:数据平台",
+      "source": "算法中台",
+      "relation": "depends_on",
+      "target": "数据平台",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "支撑前端 AI 识别、数据采集与回传，为公安网侧提供现场数据支撑。",
+      "category": "relation"
+    },
+    {
+      "id": "数据平台:depends_on:公安网",
+      "source": "数据平台",
+      "relation": "depends_on",
+      "target": "公安网",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 11]",
+      "context": "支撑前端 AI 识别、数据采集与回传，为公安网侧提供现场数据支撑。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1589,
+    "output_tokens": 1405,
+    "total_tokens": 2994,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7235,
+    "finish_reason": "stop"
+  }
+}

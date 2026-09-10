@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_024",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_024____0",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "分销渠道具体包括哪些类型（如线上电商、线下经销商、海外分销等），以及各渠道的占比和覆盖区域是怎样的？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分销' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______1",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "饮水机的水路结构具体采用何种设计（如单管、双管、循环水路），以及该设计如何影响出水速度、清洗便利性和防漏水性能？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '水路结构' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______2",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "真空负压技术在该产品中的具体应用场景是什么（如保鲜、防氧化、防漏液），以及其维持真空度的关键参数（如压力范围、持续时间）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '真空负压' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024__________3",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "一键泄压开盖设计在操作安全性上有哪些保障措施（如防误触、泄压速度控制），以及该设计适用于哪些容器类型和容量范围？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一键泄压开盖设计' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_____4",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "抽真空功能的具体性能指标是什么（如抽气速率、极限真空度、噪音水平），以及该功能是否支持自动停止和压力监测？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '抽真空' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______5",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "物理隔离在该产品中具体指哪些部件或系统之间的隔离（如水电分离、冷热分离），以及该设计如何提升安全性和耐用性？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '物理隔离' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_________6",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "数字化智造基地的年产能是多少，主要生产哪些产品线，以及基地的自动化率和关键设备（如机器人、AGV）有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字化智造基地' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_______7",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "数字化工厂的数字化系统（如MES、ERP）如何与SMT生产线和WMS系统集成，以实现生产排程、质量追溯和库存管理的实时协同？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字化工厂' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_smt____8",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "SMT生产线的贴装精度（如最小元件尺寸）、每小时贴装点数以及可处理的PCB尺寸范围是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'smt生产线' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_wms___9",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "WMS系统支持哪些仓储作业功能（如批次管理、先进先出、智能拣选），以及其与ERP和TMS系统的集成方式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'wms系统' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______10",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "柔性生产线的换线时间是多少，能够支持多少种产品型号的快速切换，以及如何平衡多品类生产与成本控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '柔性生产' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______11",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "品控体系覆盖哪些关键环节（如来料检验、过程检验、成品检验），各环节的检验标准和抽样比例是如何制定的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '品控体系' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______12",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "质检节点具体分布在哪些生产阶段，每个节点检测哪些关键参数（如尺寸、性能、安全性），以及不合格品的处理流程是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '质检节点' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______13",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "安全库存的设置依据是什么（如需求波动率、供应商交货周期），以及当前主要原材料和成品的库存周转天数是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全库存' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024________14",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "可靠性实验室具备哪些测试能力（如寿命测试、环境测试、跌落测试），以及测试标准遵循哪些行业规范（如IEC、GB）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可靠性实验室' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______15",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "核心专利具体涵盖哪些技术领域（如加热技术、过滤技术、智能传感），以及专利数量、类型（发明/实用新型）和有效期情况如何？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '核心专利' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______16",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "智能控制技术具体实现哪些功能（如远程控制、自动调节、故障诊断），以及支持哪些通信协议（如Wi-Fi、蓝牙、Zigbee）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能控制' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______17",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "结构创新主要体现在哪些方面（如模块化设计、易拆卸结构、防水密封），以及这些创新如何提升产品的可维护性和使用寿命？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '结构创新' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______18",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "用户体验设计在哪些细节上进行了优化（如操作界面、噪音控制、清洁便利性），以及是否有用户调研数据支持这些设计决策？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户体验' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024________19",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "现代化生产线的自动化程度如何，包含哪些关键设备（如自动装配机、检测设备），以及生产节拍和直通率是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '现代化生产线' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_______20",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "数字化管理覆盖哪些业务领域（如生产、供应链、质量），以及使用了哪些具体系统（如MES、ERP、PLM）来实现数据驱动决策？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字化管理' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______21",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "科学品控采用哪些先进的质量管理方法（如六西格玛、SPC、FMEA），以及如何确保品控标准的持续改进？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '科学品控' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_______22",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "全链路体系具体包含哪些环节（如研发、采购、生产、物流、售后），各环节之间如何协同以确保产品质量和交付效率？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路体系' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_______23",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "海外仓布局覆盖哪些国家和地区，仓库的规模和功能（如存储、分拣、退换货处理）如何，以及如何支持本地化配送和售后服务？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '海外仓布局' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024__________24",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "标准订单交货周期的具体时长是多少（如7天、15天），该周期受哪些因素影响（如库存、生产排程、物流），以及如何优化以缩短周期？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '标准订单交货周期' in cluster 'cluster_024'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1454,
+    "output_tokens": 1453,
+    "total_tokens": 2907,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12562
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "水泵老化测试:depends_on:水泵",
+      "source": "水泵老化测试",
+      "relation": "depends_on",
+      "target": "水泵",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "该文档为水泵老化测试数据摘要，记录了测试仪器与水泵距离30cm时噪音≤26 dB、水泵连续运行10000h无衰减",
+      "category": "relation"
+    },
+    {
+      "id": "水泵老化测试:enhances:fda认证",
+      "source": "水泵老化测试",
+      "relation": "enhances",
+      "target": "fda认证",
+      "confidence": "medium",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "该文档为水泵老化测试数据摘要，记录了测试仪器与水泵距离30cm时噪音≤26 dB、水泵连续运行10000h无衰减，并提及已取得FDA认证",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 414,
+    "output_tokens": 141,
+    "total_tokens": 555,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2125,
+    "finish_reason": "stop"
+  }
+}

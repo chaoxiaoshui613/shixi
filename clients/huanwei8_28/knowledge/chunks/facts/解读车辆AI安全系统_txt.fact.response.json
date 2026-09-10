@@ -1,0 +1,353 @@
+{
+  "edges": [
+    {
+      "id": "1006b2e1",
+      "source": "环卫车辆ar安全系统",
+      "relation": "has_attribute",
+      "target": "专为环卫场景定制的ar主动安全系统",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "今天由我来介绍环卫车辆AR安全系统，这是一款专门为环卫场景定制的AR主动安全系统。",
+      "category": "attribute",
+      "raw_target": "专为环卫场景定制的AR主动安全系统"
+    },
+    {
+      "id": "a5c7c489",
+      "source": "环卫车辆ar安全系统",
+      "relation": "has_attribute",
+      "target": "从硬件、软件、平台三方面评价",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "一个产品要从三个方面来评价，呃，一是硬件，二是软件，三是平台。",
+      "category": "attribute",
+      "raw_target": "从硬件、软件、平台三方面评价"
+    },
+    {
+      "id": "2c0d4d48",
+      "source": "环卫车辆ar安全系统",
+      "relation": "uses",
+      "target": "ar算法芯片",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "我们的硬件采用强劲的AR算法芯片来运行。",
+      "category": "architecture",
+      "raw_target": "AR算法芯片"
+    },
+    {
+      "id": "cda42c7b",
+      "source": "环卫车辆ar安全系统",
+      "relation": "uses",
+      "target": "行车安全ai算法",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "内置软件是为环卫定制的行车安全AI算法",
+      "category": "architecture",
+      "raw_target": "行车安全AI算法"
+    },
+    {
+      "id": "d9d9d0ff",
+      "source": "环卫车辆ar安全系统",
+      "relation": "uses",
+      "target": "安全监控平台",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "搭配安全监控平台一起使用",
+      "category": "architecture",
+      "raw_target": "安全监控平台"
+    },
+    {
+      "id": "0e25ae33",
+      "source": "车辆安全管理系统",
+      "relation": "has_attribute",
+      "target": "后装市场里最好用的车辆安全管理系统",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "那现在在后装市场里已经是最好用的车辆安全管理系统了。",
+      "category": "competitive",
+      "raw_target": "后装市场里最好用的车辆安全管理系统"
+    },
+    {
+      "id": "e767368e",
+      "source": "dsm价值行为分析",
+      "relation": "has_attribute",
+      "target": "最重要的亮点之一",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "那DSM驾驶行为分析功能是我们最重要的亮点之一。",
+      "category": "attribute",
+      "raw_target": "最重要的亮点之一"
+    },
+    {
+      "id": "6a4bc77b",
+      "source": "疲劳驾驶",
+      "relation": "has_attribute",
+      "target": "80%交通事故由疲劳驾驶引起",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "据交通部的数据显示，80%的交通事故都是由疲劳驾驶引起的。",
+      "category": "attribute",
+      "raw_target": "80%交通事故由疲劳驾驶引起"
+    },
+    {
+      "id": "DSM__--9bbdc347",
+      "source": "dsm算法",
+      "relation": "has_capability",
+      "target": "精准识别疲劳驾驶、分神、玩手机、打瞌睡",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "而我们的DSM算法能够精准的识别疲劳驾驶、分神、玩手机、打瞌睡等问题。",
+      "category": "capability",
+      "raw_target": "精准识别疲劳驾驶、分神、玩手机、打瞌睡"
+    },
+    {
+      "id": "DSM__--0ad07134",
+      "source": "dsm算法",
+      "relation": "prevents",
+      "target": "疲劳驾驶带来的安全隐患",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "这样能够有效减少疲劳驾驶带来的安全隐患。",
+      "category": "capability",
+      "raw_target": "疲劳驾驶带来的安全隐患"
+    },
+    {
+      "id": "DSM__--8c6c9bd1",
+      "source": "dsm算法",
+      "relation": "has_attribute",
+      "target": "行业水平2.5,我们做到3.5",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "针对环卫场景，我们是最精准的，比如行业水平是2.5，我们做到3.5。",
+      "category": "competitive",
+      "raw_target": "行业水平2.5，我们做到3.5"
+    },
+    {
+      "id": "DSM__--92e71af4",
+      "source": "dsm算法",
+      "relation": "has_capability",
+      "target": "识别司机扭头看后视镜、眼睛小,减少误报",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "能够精准识别。司机扭头看后视镜。司机眼睛小。减少误报。",
+      "category": "capability",
+      "raw_target": "识别司机扭头看后视镜、眼睛小，减少误报"
+    },
+    {
+      "id": "ea974617",
+      "source": "bsd侧方盲区告警",
+      "relation": "has_attribute",
+      "target": "反应最快的功能",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "其次，我们的BSD侧方盲区告警，嗯，这是反应最快的。",
+      "category": "attribute",
+      "raw_target": "反应最快的功能"
+    },
+    {
+      "id": "f11cbb43",
+      "source": "bsd侧方盲区告警",
+      "relation": "prevents",
+      "target": "盲区交通事故",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "那这么做的好处是避免交通事故的发生？",
+      "category": "capability",
+      "raw_target": "盲区交通事故"
+    },
+    {
+      "id": "BSD___--41722527",
+      "source": "bsd摄像头",
+      "relation": "has_attribute",
+      "target": "最受驾驶员欢迎",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "通过我们的实际调研，BSD摄像功能是最受驾驶员欢迎的",
+      "category": "attribute",
+      "raw_target": "最受驾驶员欢迎"
+    },
+    {
+      "id": "BSD___--565203b8",
+      "source": "bsd摄像头",
+      "relation": "has_capability",
+      "target": "解决雨天看不到两侧的问题",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "在下雨天的时候，驾驶员看不到两侧。我们的呃BSD摄像头就完美的解决了。",
+      "category": "capability",
+      "raw_target": "解决雨天看不到两侧的问题"
+    },
+    {
+      "id": "9e04c2ee",
+      "source": "a大s功能",
+      "relation": "has_attribute",
+      "target": "完全没有用的功能",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "最后说一下A大s功能，嗯，不得不说这是一个完全没有用的功能",
+      "category": "attribute",
+      "raw_target": "完全没有用的功能"
+    },
+    {
+      "id": "15b0ea9a",
+      "source": "a大s功能",
+      "relation": "has_capability",
+      "target": "变换车道、超车、前车距离过近、前方行人非机动车报警",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "比如说变换车道，有人超车，前车距离过近。车前方有行人或非机动车，这些报警",
+      "category": "capability",
+      "raw_target": "变换车道、超车、前车距离过近、前方行人非机动车报警"
+    },
+    {
+      "id": "cd6bb780",
+      "source": "a大s功能",
+      "relation": "prevents",
+      "target": "万分之一的概率避免事故挽救生命",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "哪怕是万分之一的概率。A大4提醒了驾驶员，避免了一场事故就能挽救一个家庭",
+      "category": "capability",
+      "raw_target": "万分之一的概率避免事故挽救生命"
+    },
+    {
+      "id": "eb195b8d",
+      "source": "合肥小环物联科技有限公司",
+      "relation": "has_attribute",
+      "target": "理念:为客户提供更智慧、更安全的行车环境,零事故",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "为客户提供更智慧、更安全的行车环境，零事故就是藏本忠孝。",
+      "category": "attribute",
+      "raw_target": "理念：为客户提供更智慧、更安全的行车环境，零事故"
+    },
+    {
+      "id": "91a3eb45",
+      "source": "安全监控界面",
+      "relation": "has_capability",
+      "target": "实时监控车辆安全,显示告警信息",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "首先我们看到的就是安全监控界面啊，这个界面主要针对的是适中管控。",
+      "category": "capability",
+      "raw_target": "实时监控车辆安全，显示告警信息"
+    },
+    {
+      "id": "f7f03f5b",
+      "source": "安全监控界面",
+      "relation": "has_capability",
+      "target": "点击车辆查看最近告警信息",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "点击屏幕中的任意一台车，在屏幕右边就会出现这台车最近几条告警信息。",
+      "category": "capability",
+      "raw_target": "点击车辆查看最近告警信息"
+    },
+    {
+      "id": "ce8c8381",
+      "source": "告警信息",
+      "relation": "has_attribute",
+      "target": "车辆异常或危险驾驶行为时自动显示",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "当车辆发生异常或危险驾驶行为的时候。将自动把这个安全监呃监控界面上显示呃，告警信息",
+      "category": "attribute",
+      "raw_target": "车辆异常或危险驾驶行为时自动显示"
+    },
+    {
+      "id": "33b642f6",
+      "source": "报警处理",
+      "relation": "uses",
+      "target": "消息模板",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "如果要介入处理，可以点击报警处理。选择事先设置好的消息模板。",
+      "category": "architecture",
+      "raw_target": "消息模板"
+    },
+    {
+      "id": "8ea5ef18",
+      "source": "报警处理",
+      "relation": "uses",
+      "target": "语音下发",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "选择语音下发。一键处理。",
+      "category": "architecture",
+      "raw_target": "语音下发"
+    },
+    {
+      "id": "226b55c1",
+      "source": "语音下发",
+      "relation": "uses",
+      "target": "tds技术",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "此时驾驶室就会收呃接收到语音播报，提醒驾驶员这里采用的是TDS技术，语音清晰流畅",
+      "category": "architecture",
+      "raw_target": "TDS技术"
+    },
+    {
+      "id": "c4d43dd1",
+      "source": "语音下发",
+      "relation": "uses",
+      "target": "车载对讲机",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "也可以用车载对讲机进行喊话。",
+      "category": "architecture",
+      "raw_target": "车载对讲机"
+    },
+    {
+      "id": "7a2240af",
+      "source": "数据分析",
+      "relation": "has_capability",
+      "target": "导出excel表格分析共性和个性问题",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "导出Excel表格进行分析，找出共性问题和个性问题。",
+      "category": "capability",
+      "raw_target": "导出Excel表格分析共性和个性问题"
+    },
+    {
+      "id": "822c6957",
+      "source": "安全培训",
+      "relation": "used_in",
+      "target": "解决共性问题",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "对于共性的问题，可以组织驾驶员进行安全培训。",
+      "category": "use_case",
+      "raw_target": "解决共性问题"
+    },
+    {
+      "id": "39e0184b",
+      "source": "批评教育",
+      "relation": "used_in",
+      "target": "解决个性问题",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "对于个性的问题，可以对驾驶员进行批评教育。",
+      "category": "use_case",
+      "raw_target": "解决个性问题"
+    },
+    {
+      "id": "0ffdd042",
+      "source": "数据分析",
+      "relation": "has_capability",
+      "target": "对比上月和本月数据评估管理成效",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt",
+      "context": "例如，对上月和本月数据进行对比，可以看到变化趋势。",
+      "category": "capability",
+      "raw_target": "对比上月和本月数据评估管理成效"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2564,
+    "output_tokens": 1927,
+    "total_tokens": 4491,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8671,
+    "finish_reason": "stop"
+  }
+}

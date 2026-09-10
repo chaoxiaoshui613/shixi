@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "c101:is_a:电容位移传感器",
+      "source": "c101",
+      "relation": "is_a",
+      "target": "电容位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "型号为C101紧凑型（GEO核心）；关键参数为单通道...特点为小型单通道电容位移传感器",
+      "category": "relation"
+    },
+    {
+      "id": "c202:is_a:电容位移传感器",
+      "source": "c202",
+      "relation": "is_a",
+      "target": "电容位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "型号为C202高精度（GEO核心）；关键参数为最大8通道...特点为nm级别测量精度",
+      "category": "relation"
+    },
+    {
+      "id": "c101:depends_on:控制器",
+      "source": "c101",
+      "relation": "depends_on",
+      "target": "控制器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "控制器预留固定孔位，可安装至其他设备中",
+      "category": "relation"
+    },
+    {
+      "id": "c101:depends_on:动态链接库",
+      "source": "c101",
+      "relation": "depends_on",
+      "target": "动态链接库",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "提供动态链接库和通信协议，支持用户二次开发",
+      "category": "relation"
+    },
+    {
+      "id": "c101:depends_on:通信协议",
+      "source": "c101",
+      "relation": "depends_on",
+      "target": "通信协议",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "提供动态链接库和通信协议，支持用户二次开发",
+      "category": "relation"
+    },
+    {
+      "id": "c101:depends_on:rs422",
+      "source": "c101",
+      "relation": "depends_on",
+      "target": "rs422",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "输出形式(数字)RS422 7.5kSa/s",
+      "category": "relation"
+    },
+    {
+      "id": "c101:depends_on:电容探头",
+      "source": "c101",
+      "relation": "depends_on",
+      "target": "电容探头",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "适配所有种类的电容探头",
+      "category": "relation"
+    },
+    {
+      "id": "c202:depends_on:电容探头",
+      "source": "c202",
+      "relation": "depends_on",
+      "target": "电容探头",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "通道数量及探头线长支持定制",
+      "category": "relation"
+    },
+    {
+      "id": "c202:enhances:低温漂",
+      "source": "c202",
+      "relation": "enhances",
+      "target": "低温漂",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]",
+      "context": "低温漂设计",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1207,
+    "output_tokens": 417,
+    "total_tokens": 1624,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2405,
+    "finish_reason": "stop"
+  }
+}

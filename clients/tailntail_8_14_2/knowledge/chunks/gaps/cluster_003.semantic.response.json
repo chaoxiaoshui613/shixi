@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_003_pse___0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "PSE证书具体包含哪些认证类型（如菱形PSE和圆形PSE）？它们分别适用于哪些产品类别？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'pse证书' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_denanstatementofconformityasse_1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "DENAN符合性声明评估的具体流程是什么？它与PSE证书在认证要求和适用范围上有何区别？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'denanstatementofconformityassessment' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_dcpowersupplyunit_2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "直流电源供应单元的关键技术参数（如输入电压范围、输出电压/电流、效率、纹波噪声）通常有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'dcpowersupplyunit' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_japaneseelectricalappliancesaf_3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "日本电气用品安全标准（DENAN）涵盖哪些具体技术要求（如绝缘、耐压、温升、EMC）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'japaneseelectricalappliancesafetystandards' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "无刷直流电机的典型性能指标（如转速范围、扭矩、效率、寿命）以及常见应用场景有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无刷直流电机' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "减震结构通常采用哪些材料或设计原理？其减震效果如何量化（如振动衰减率）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '减震结构' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______6",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "外卷边工艺相比内卷边工艺在强度、密封性、生产效率方面有何具体优势或劣势？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '外卷边工艺' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______7",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "内卷边工艺作为行业首创，其技术难点是什么？它如何提升不锈钢桶的耐用性或密封性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内卷边工艺' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______8",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "余氯去除率的测试标准和方法是什么？不同滤芯材质（如活性炭、KDF）的典型去除率范围是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '余氯去除率' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______9",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "滤材配比通常包含哪些滤材（如PP棉、活性炭、RO膜）？各成分的比例如何影响过滤效果和寿命？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '滤材配比' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______10",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "饮水机流道设计的关键考虑因素（如流速、压力损失、防回流）有哪些？如何优化以减少死水区？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '流道设计' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______11",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "净污分离设计如何确保净水和污水不交叉污染？其密封机制和防回流措施是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '净污分离' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____12",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "污水箱的容量、材质和清洁便利性如何影响用户体验？是否有防溢或水位监测功能？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '污水箱' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____13",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "净水箱的容量、材质（如食品级塑料）和密封性如何保证水质安全？是否配备UV杀菌或恒温功能？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '净水箱' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________14",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "物理结构过滤的具体实现方式有哪些（如微滤、超滤、纳滤）？其过滤精度和适用场景是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '物理结构过滤' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_ce___15",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "CE证书涵盖哪些指令（如LVD、EMC、RoHS）？获取CE认证的流程和测试要求是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ce证书' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_smartpetfeeder_16",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "智能宠物喂食器的主要功能（如定时喂食、远程控制、份量控制）和关键技术参数（如储粮容量、供电方式）有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'smartpetfeeder' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_hut2012522-1ec_17",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "证书编号HUT2012522-1EC对应的具体产品、认证机构和有效期是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'hut2012522-1ec' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_en55014-1_2017_18",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "EN55014-1:2017标准对家用电器电磁发射的具体限值要求（如传导和辐射发射）是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'en55014-1:2017' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_en55014-2_2015_19",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "EN55014-2:2015标准对家用电器电磁抗扰度的测试等级和性能判据是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'en55014-2:2015' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_eniec61000-3-2_2019_20",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "ENIEC61000-3-2:2019标准对谐波电流发射的限值分类（如A、B、C、D类）及适用设备类型是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'eniec61000-3-2:2019' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_en61000-3-3_2013_a1_2019_21",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "EN61000-3-3:2013+A1:2019标准对电压波动和闪烁的限值参数（如Pst、Plt）及测试条件是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'en61000-3-3:2013+a1:2019' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_certificateofcompliance_22",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "合规证书（Certificate of Compliance）通常由谁签发？其与CE、RoHS等认证的关系是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'certificateofcompliance' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_rohs_23",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "RoHS指令限制的10种有害物质及其最大浓度限值（如铅、汞、镉等）是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'rohs' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003___24",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "铅在电子电气产品中的主要来源（如焊料、PVC稳定剂）及其对人体健康和环境的危害是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '铅' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1158,
+    "output_tokens": 1387,
+    "total_tokens": 2545,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10187
+  }
+}

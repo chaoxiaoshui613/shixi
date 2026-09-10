@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "定格入力电压:part_of:statementofconformityassessment",
+      "source": "定格入力电压",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "表格1：Factor 要素为定格入力电压(Rated input voltage)；Classification 区分为125V以下のもの (125V or less)125Vを超えるもの (Exceeding 125V)。",
+      "category": "relation"
+    },
+    {
+      "id": "入力侧の定格容量:part_of:statementofconformityassessment",
+      "source": "入力侧の定格容量",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为入力侧の定格容量(Rated Input Capacity(VA))；Classification 区分为20VAを超え30VA以下のもの(Exceeding 20VA, and less thanor equal to 30VA)。",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:part_of:statementofconformityassessment",
+      "source": "定格周波数",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为定格周波数（変圧器を有するものの場合に限る）(Rated Frequency (Limited to those with transformer))；Classification 区分为50Hzのもの(50Hz)60Hzのもの(60Hz)。",
+      "category": "relation"
+    },
+    {
+      "id": "交流用端子:part_of:statementofconformityassessment",
+      "source": "交流用端子",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为交流用端子(AC Terminal)；Classification 区分为ないもの(Without A.C. terminal)。",
+      "category": "relation"
+    },
+    {
+      "id": "直流定格电压:part_of:statementofconformityassessment",
+      "source": "直流定格电压",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为直流定格电压(Rated DC Voltage)；Classification 区分为15V以下のもの(15V or less)。",
+      "category": "relation"
+    },
+    {
+      "id": "变压器:part_of:statementofconformityassessment",
+      "source": "变压器",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为变压器(Transformer)；Classification 区分为あるもの(With transformer)。",
+      "category": "relation"
+    },
+    {
+      "id": "変圧器の巻線の絶縁の種類:part_of:statementofconformityassessment",
+      "source": "変圧器の巻線の絶縁の種類",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为変圧器の巻線の絶縁の種類(Insulation class of Transformerwinding)；Classification 区分为B種のもの(Class B)。",
+      "category": "relation"
+    },
+    {
+      "id": "直流電圧の調整装置:part_of:statementofconformityassessment",
+      "source": "直流電圧の調整装置",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为直流電圧の調整装置(D.C. voltage adjusting mechanism)；Classification 区分为ないもの(Without adjusting mechanism)。",
+      "category": "relation"
+    },
+    {
+      "id": "回路の保護機構:part_of:statementofconformityassessment",
+      "source": "回路の保護機構",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为回路の保護機構(Circuit protection device)；Classification 区分为あるもの(With circuit protection device)。",
+      "category": "relation"
+    },
+    {
+      "id": "二重絶縁:part_of:statementofconformityassessment",
+      "source": "二重絶縁",
+      "relation": "part_of",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "上文：器利用のもの(Coupling device) 二重絶縁 (Double insulation) 施してあるもの(With double insulation)",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:depends_on:变压器",
+      "source": "定格周波数",
+      "relation": "depends_on",
+      "target": "变压器",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为定格周波数（変圧器を有するものの場合に限る）(Rated Frequency (Limited to those with transformer))；Classification 区分为50Hzのもの(50Hz)60Hzのもの(60Hz)。",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:is_a:freq",
+      "source": "定格周波数",
+      "relation": "is_a",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Factor 要素为定格周波数（変圧器を有するものの場合に限る）(Rated Frequency (Limited to those with transformer))；Classification 区分为50Hzのもの(50Hz)60Hzのもの(60Hz)。",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:part_of:50hz",
+      "source": "定格周波数",
+      "relation": "part_of",
+      "target": "50hz",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Classification 区分为50Hzのもの(50Hz)60Hzのもの(60Hz)。",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:part_of:60hz",
+      "source": "定格周波数",
+      "relation": "part_of",
+      "target": "60hz",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "Classification 区分为50Hzのもの(50Hz)60Hzのもの(60Hz)。",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:depends_on:denan",
+      "source": "statementofconformityassessment",
+      "relation": "depends_on",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 9]",
+      "context": "DENAN STATEMENT OF CONFORMITY ASSESSMENT電気用品安全法適合性同等検查合格書",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1769,
+    "output_tokens": 1063,
+    "total_tokens": 2832,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6452,
+    "finish_reason": "stop"
+  }
+}

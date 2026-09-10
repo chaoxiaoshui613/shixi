@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "新空安:depends_on:大疆创新",
+      "source": "新空安",
+      "relation": "depends_on",
+      "target": "大疆创新",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "大疆创新安徽S级代理商",
+      "category": "relation"
+    },
+    {
+      "id": "李磊:is_a:新空安",
+      "source": "李磊",
+      "relation": "is_a",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "李磊：公司法定代表人、创始人",
+      "category": "relation"
+    },
+    {
+      "id": "黄超超:is_a:长三角低空经济智库",
+      "source": "黄超超",
+      "relation": "is_a",
+      "target": "长三角低空经济智库",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "2024年12月荣任长三角低空经济专家智库专业领域专家",
+      "category": "relation"
+    },
+    {
+      "id": "顾正海:is_a:长三角低空经济智库",
+      "source": "顾正海",
+      "relation": "is_a",
+      "target": "长三角低空经济智库",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "2024年12月荣任长三角低空经济专家智库专业领域专家",
+      "category": "relation"
+    },
+    {
+      "id": "合肥交警:depends_on:新空安",
+      "source": "合肥交警",
+      "relation": "depends_on",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "2024年7月央视报道合肥交警联合新空安研发无人机交通快处新模式",
+      "category": "relation"
+    },
+    {
+      "id": "无人机交通快处新模式:depends_on:新空安",
+      "source": "无人机交通快处新模式",
+      "relation": "depends_on",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "合肥交警联合新空安研发无人机交通快处新模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:part_of:交管垂直方案",
+      "source": "新空安低空数智平台",
+      "relation": "part_of",
+      "target": "交管垂直方案",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "“新空安低空数智平台+交管垂直方案”入选安徽低空经济省级重点成果",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:part_of:大疆行业应用",
+      "source": "新空安无人机管理平台",
+      "relation": "part_of",
+      "target": "大疆行业应用",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "大疆行业应用官网生态方案目录收录新空安无人机管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "新空安:depends_on:安徽福海电子",
+      "source": "新空安",
+      "relation": "depends_on",
+      "target": "安徽福海电子",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "股东为安徽福海电子（60%）",
+      "category": "relation"
+    },
+    {
+      "id": "新空安:depends_on:安徽万物数联",
+      "source": "新空安",
+      "relation": "depends_on",
+      "target": "安徽万物数联",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "股东为安徽万物数联（40%）",
+      "category": "relation"
+    },
+    {
+      "id": "李磊:is_a:锋豹科技",
+      "source": "李磊",
+      "relation": "is_a",
+      "target": "锋豹科技",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 46]",
+      "context": "锋豹科技创始人",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1744,
+    "output_tokens": 537,
+    "total_tokens": 2281,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4000,
+    "finish_reason": "stop"
+  }
+}

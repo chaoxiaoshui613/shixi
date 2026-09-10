@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "上海云盾信息技术有限公司:is_a:云盾信息",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "is_a",
+      "target": "云盾信息",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "文档标题为'云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx'，且术语表中'云盾信息'为'公司或产品名称，出现在文档标题中'，'上海云盾信息技术有限公司'为品牌名称，二者指同一实体。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:增值电信业务经营许可证",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "增值电信业务经营许可证",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "经营范围中包含'增值电信业务经营（详见增值电信业务经营许可证）'，表明公司经营增值电信业务需依赖该许可证。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:网络安全",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "网络安全",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "经营范围中包含'网络安全'，表明公司业务涉及网络安全领域，依赖网络安全技术。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:电商",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "经营范围中包含'电子商务（不得从事金融业务）'，表明公司业务涉及电子商务领域。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:is_a:ai驱动的安全加速专家",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "is_a",
+      "target": "ai驱动的安全加速专家",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "品牌定位为'AI驱动的安全加速专家'，表明该品牌定位是公司的一种属性。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:安全加速",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "品牌定位为'AI驱动的安全加速专家'，表明公司业务方向涉及安全加速。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:官网:www.yundun.com:来源:官网",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "官网:www.yundun.com:来源:官网",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "官网信息为'www.yundun.com'，来源为官网，表明公司依赖官网作为公开联系方式。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:邮箱:baidonglei@yundun.com",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "邮箱:baidonglei@yundun.com",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "邮箱信息为'baidonglei@yundun.com'，来源为企查查，表明公司依赖该邮箱作为公开联系方式。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:企查查",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "企查查",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]",
+      "context": "多项信息（邮箱、经营范围）来源为企查查，表明公司信息依赖企查查平台提供。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 979,
+    "output_tokens": 592,
+    "total_tokens": 1571,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3905,
+    "finish_reason": "stop"
+  }
+}

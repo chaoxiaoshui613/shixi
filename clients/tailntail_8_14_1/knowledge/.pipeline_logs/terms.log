@@ -1,0 +1,103 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.term_extraction.orchestrator --client-dir E:\work\doc2geo\clients\tailntail_8_14_1 --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Orchestrator: tailntail_8_14_1
+============================================================
+  Extraction input: routed_text_sections.json
+
+[1/3] Building extraction prompts...
+  41 prompt(s) generated
+  Saved to E:\work\doc2geo\clients\tailntail_8_14_1\knowledge\chunks\prompts/
+  Total content: 14,984 chars
+       305 chars | AS013 PSE 证书.pdf
+     1,283 chars | C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx
+       454 chars | CE 证书.pdf
+       423 chars | CE报告.pdf
+       175 chars | FCC报告.pdf
+       403 chars | ROHS 证书.pdf
+       118 chars | ROHS报告.pdf
+       134 chars | 一种可伸缩调节的夹取器.pdf
+       160 chars | 一种可旋转排污的宠物饮水器.pdf
+       161 chars | 一种宠物投食器用倾倒警报装置专利.pdf
+       131 chars | 一种宠物烘干箱专利.pdf
+       138 chars | 一种宠物脚踏智能饮水机专利.pdf
+       154 chars | 一种感应式宠物饮水机.pdf
+       181 chars | 一种打翻后不溢水的宠物喂水装置.pdf
+       163 chars | 一种拾取器的夹头装置新型专利.pdf
+       162 chars | 一种新型宠物喂食器专利.pdf
+       138 chars | 一种逗猫棒专利.pdf
+       496 chars | 公司简介.docx
+     1,373 chars | 典型合作客户画像&地域分布.xlsx
+        87 chars | 品牌愿景.docx
+       107 chars | 实验室测试数据摘要.xlsx
+       118 chars | 宠物喂养用水粮碗专利.pdf
+       121 chars | 宠物喂水器专利.pdf
+       129 chars | 宠物喂食器专利.pdf
+       141 chars | 宠物喂食器（B）专利.pdf
+       114 chars | 宠物饮水机专利.pdf
+       152 chars | 宠物饮水机新型专利.pdf
+       871 chars | 客户成功故事素材.xlsx
+       329 chars | 智造实力.docx
+       645 chars | 核心优势.docx
+       153 chars | 海外仓布局&交货周期&售后框架.xlsx
+       121 chars | 滤盒专利.pdf
+       252 chars | 现有国际认证清单.xlsx
+       151 chars | 用于拾取器的伸缩管专利.pdf
+       110 chars | 电源盒专利.pdf
+       638 chars | 简述&里程碑&故事.xlsx
+       173 chars | 联系方式.docx
+     1,989 chars | 部分专利与产品对应表（可对外展示）.xlsx [part 1]
+     1,749 chars | 部分专利与产品对应表（可对外展示）.xlsx [part 2]
+       124 chars | 除臭盒可充电专利.pdf
+       158 chars | 饮水机（旋涡式）专利.pdf
+
+[2/3] Executing via OpenAI-compatible API (model: deepseek-v4-flash)...
+  [1/41] AS013 PSE 证书.pdf ... 6 terms OK
+  [2/41] C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx ... 16 terms OK
+  [3/41] CE 证书.pdf ... 6 terms OK
+  [4/41] CE报告.pdf ... 19 terms OK
+  [5/41] FCC报告.pdf ... 8 terms OK
+  [6/41] ROHS 证书.pdf ... 7 terms OK
+  [7/41] ROHS报告.pdf ... 10 terms OK
+  [8/41] 一种可伸缩调节的夹取器.pdf ... 3 terms OK
+  [9/41] 一种可旋转排污的宠物饮水器.pdf ... 3 terms OK
+  [10/41] 一种宠物投食器用倾倒警报装置专利.pdf ... 3 terms OK
+  [11/41] 一种宠物烘干箱专利.pdf ... 3 terms OK
+  [12/41] 一种宠物脚踏智能饮水机专利.pdf ... 3 terms OK
+  [13/41] 一种感应式宠物饮水机.pdf ... 3 terms OK
+  [14/41] 一种打翻后不溢水的宠物喂水装置.pdf ... 3 terms OK
+  [15/41] 一种拾取器的夹头装置新型专利.pdf ... 4 terms OK
+  [16/41] 一种新型宠物喂食器专利.pdf ... 4 terms OK
+  [17/41] 一种逗猫棒专利.pdf ... 3 terms OK
+  [18/41] 公司简介.docx ... 13 terms OK
+  [19/41] 典型合作客户画像&地域分布.xlsx ... 30 terms OK
+  [20/41] 品牌愿景.docx ... 1 terms OK
+  [21/41] 实验室测试数据摘要.xlsx ... 2 terms OK
+  [22/41] 宠物喂养用水粮碗专利.pdf ... 4 terms OK
+  [23/41] 宠物喂水器专利.pdf ... 2 terms OK
+  [24/41] 宠物喂食器专利.pdf ... 3 terms OK
+  [25/41] 宠物喂食器（B）专利.pdf ... 3 terms OK
+  [26/41] 宠物饮水机专利.pdf ... 4 terms OK
+  [27/41] 宠物饮水机新型专利.pdf ... 4 terms OK
+  [28/41] 客户成功故事素材.xlsx ... 12 terms OK
+  [29/41] 智造实力.docx ... 14 terms OK
+  [30/41] 核心优势.docx ... 30 terms OK
+  [31/41] 海外仓布局&交货周期&售后框架.xlsx ... 9 terms OK
+  [32/41] 滤盒专利.pdf ... 3 terms OK
+  [33/41] 现有国际认证清单.xlsx ... 7 terms OK
+  [34/41] 用于拾取器的伸缩管专利.pdf ... 3 terms OK
+  [35/41] 电源盒专利.pdf ... 4 terms OK
+  [36/41] 简述&里程碑&故事.xlsx ... 6 terms OK
+  [37/41] 联系方式.docx ... 2 terms OK
+  [38/41] 部分专利与产品对应表（可对外展示）.xlsx [part 1] ... 10 terms OK
+  [39/41] 部分专利与产品对应表（可对外展示）.xlsx [part 2] ... 30 terms OK
+  [40/41] 除臭盒可充电专利.pdf ... 7 terms OK
+  [41/41] 饮水机（旋涡式）专利.pdf ... 5 terms OK
+
+  Merging 41 LLM outputs...
+  Recovered 1 explicit contact endpoint(s) from source text
+
+[3/3] Dedup and save...
+  168 terms saved to term_glossary.json
+
+Done. 41 prompt(s) in E:\work\doc2geo\clients\tailntail_8_14_1\knowledge\chunks\prompts

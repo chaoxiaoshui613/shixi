@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "c202级联方案:depends_on:c202",
+      "source": "c202级联方案",
+      "relation": "depends_on",
+      "target": "c202",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 6]",
+      "context": "CT3001并非独立产品型号，而是见行科技产品手册中标注的3台C202级联方案编号。",
+      "category": "relation"
+    },
+    {
+      "id": "电容探头:part_of:电容位移传感器",
+      "source": "电容探头",
+      "relation": "part_of",
+      "target": "电容位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 6]",
+      "context": "电容探头使用注意事项：探头的量程、形状、材料、导线长度可提供定制。所有探头系列均可适配所有电容测量系统。",
+      "category": "relation"
+    },
+    {
+      "id": "电容探头:depends_on:电容位移传感器",
+      "source": "电容探头",
+      "relation": "depends_on",
+      "target": "电容位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 6]",
+      "context": "所有探头系列均可适配所有电容测量系统。探头表面有三层结构，由内到外分别为测量电极、屏蔽电极、屏蔽地。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 707,
+    "output_tokens": 194,
+    "total_tokens": 901,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1578,
+    "finish_reason": "stop"
+  }
+}

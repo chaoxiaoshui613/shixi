@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_013",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_013_framework_0",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific differences between the .a static library and the framework integration form for iOS SDK, and what are the recommended use cases for each?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'framework' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013___________1",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the typical use cases for the '互联网业务安全访问' console feature, and what specific security scenarios does it address?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '互联网业务安全访问' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_____2",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What configuration options are available in the console for managing SDK settings, and how do they affect SDK behavior?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '控制台' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______3",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the configurable parameters for the reconnection mechanism (e.g., retry intervals, max attempts), and how does it handle different network failure scenarios?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '断线重连' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_tcp___4",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the technical specifications of TCP forwarding (e.g., supported protocols, data framing, performance overhead) and how does it interact with the heartbeat mechanism?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'tcp转发' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______5",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the configurable heartbeat intervals and timeout thresholds, and how do they affect connection stability and resource usage?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '心跳机制' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_sdk___6",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the deployment requirements for SDK nodes (e.g., network topology, hardware specs, geographic distribution) and how do they impact latency and reliability?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk节点' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_______7",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What specific security policies can be configured for source protection (e.g., IP whitelisting, rate limiting, access control) and how do they integrate with SDK nodes?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源安全策略' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_java_____8",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the recommended obfuscation tools and configurations for Android SDK integration, and what are the trade-offs between security and debugging?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'java代码混淆' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_android_9",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the minimum Android OS versions and device requirements for SDK integration, and what are the common integration pitfalls?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'android' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013____sdk_10",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the required initialization parameters and sequence for the SDK, and what are the best practices for handling initialization failures?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '初始化sdk' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______11",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the performance characteristics of the security proxy (e.g., throughput, latency, concurrency limits) and how does it ensure high availability?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全代理' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______12",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What application-layer protocols are supported by seven-layer forwarding (e.g., HTTP, WebSocket) and what are the configuration options for load balancing and routing?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '七层转发' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______13",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What transport-layer protocols are supported by four-layer forwarding (e.g., TCP, UDP) and what are the limitations compared to seven-layer forwarding?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '四层转发' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013__a_14",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the advantages and limitations of using the .a static library format for iOS SDK integration compared to dynamic frameworks?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '.a' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_____ip_15",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "How are security proxy IPs assigned and rotated, and what are the implications for source IP hiding and connection persistence?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全代理ip' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013________16",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the default and configurable port ranges for the security proxy, and how do they affect firewall and network security configurations?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全代理端口' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______17",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What data formats and serialization methods are used for business data transmission through the SDK, and how is data integrity ensured?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '业务数据' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_______18",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What types of network layer exceptions are detected (e.g., DNS failures, timeouts, packet loss) and how does the SDK categorize and report them?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络层异常' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______19",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the key criteria and test cases for integration acceptance, and how do hotspot sharing and gray release tests validate the integration?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '集成验收' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______20",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific test scenarios for hotspot sharing in integration acceptance, and what network conditions should be simulated?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '热点共享' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013______21",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the recommended strategies for gray release testing (e.g., user segmentation, rollback procedures) and how do they ensure stability?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '灰度测试' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013________22",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What types of web vulnerabilities does the intrusion detection module cover (e.g., SQL injection, XSS) and what are its detection accuracy and false positive rates?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞入侵模块' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_______23",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "How does the automaton algorithm work in the intelligent decoding engine, and what are its performance benchmarks for detecting interesting items?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自动机算法' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013________24",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the capabilities and limitations of the semantic analysis engine, and how does it enhance the vulnerability intrusion module's detection capabilities?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '语义分析引擎' in cluster 'cluster_013'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1409,
+    "output_tokens": 1308,
+    "total_tokens": 2717,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9750
+  }
+}

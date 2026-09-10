@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_063",
+  "entity_count": 5,
+  "questions": [
+    {
+      "id": "semantic_cluster_063_web___0",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "Web模式支持哪些浏览器版本和操作系统？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'web模式' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063_web___1",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "Web模式支持哪些功能，例如实时监控、配置管理或日志查看？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'web模式' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063_web___2",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "Web模式适用于哪些场景，例如远程管理或跨平台访问？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'web模式' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063_web______3",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "Web应用防火墙支持哪些防护功能，例如SQL注入、XSS或DDoS防护？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'web应用防火墙' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063_web______4",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "Web应用防火墙的部署模式有哪些，例如云原生、硬件或软件？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'web应用防火墙' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063_web______5",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "Web应用防火墙与Web模式有何关联，是否用于保护Web模式下的应用？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'web应用防火墙' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063_website_http___www_yundun_com_6",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "www.yundun.com网站提供哪些具体产品或服务，例如云安全或Web应用防火墙？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'website:http://www.yundun.com' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063____www_yundun_com_7",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "www.yundun.com官网与Web应用防火墙有何关联，是否提供相关产品信息或试用？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官网:www.yundun.com' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063_website_www_baishancloud_com_8",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "www.baishancloud.com网站提供哪些具体产品或服务，例如CDN或云安全？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'website:www.baishancloud.com' in cluster 'cluster_063'"
+    },
+    {
+      "id": "semantic_cluster_063_website_www_baishancloud_com_9",
+      "gap_id": "semantic_cluster_063_cluster_063",
+      "question": "www.baishancloud.com与www.yundun.com有何关联，是否属于同一公司或合作伙伴？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'website:www.baishancloud.com' in cluster 'cluster_063'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 405,
+    "output_tokens": 461,
+    "total_tokens": 866,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4358
+  }
+}

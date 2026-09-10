@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "数据可视化:part_of:活跃数据分布总览",
+      "source": "数据可视化",
+      "relation": "part_of",
+      "target": "活跃数据分布总览",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "表格：活跃数据分布总览 登录日志 -○- 登录次数 -○- 活跃用户 -- 活跃应用 操作日志 访问日志",
+      "category": "relation"
+    },
+    {
+      "id": "数据可视化:part_of:登录日志",
+      "source": "数据可视化",
+      "relation": "part_of",
+      "target": "登录日志",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "表格：活跃数据分布总览 登录日志 -○- 登录次数 -○- 活跃用户 -- 活跃应用 操作日志 访问日志",
+      "category": "relation"
+    },
+    {
+      "id": "数据可视化:part_of:操作日志",
+      "source": "数据可视化",
+      "relation": "part_of",
+      "target": "操作日志",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "表格：活跃数据分布总览 登录日志 -○- 登录次数 -○- 活跃用户 -- 活跃应用 操作日志 访问日志",
+      "category": "relation"
+    },
+    {
+      "id": "数据可视化:part_of:访问日志",
+      "source": "数据可视化",
+      "relation": "part_of",
+      "target": "访问日志",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "表格：活跃数据分布总览 登录日志 -○- 登录次数 -○- 活跃用户 -- 活跃应用 操作日志 访问日志",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:depends_on:ip",
+      "source": "登录日志",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "登录日志 记录用户登录时间、用户名、IP等信息的日志",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:depends_on:身份认证方式",
+      "source": "登录日志",
+      "relation": "depends_on",
+      "target": "身份认证方式",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "登录日志 记录用户登录时间、用户名、IP等信息的日志",
+      "category": "relation"
+    },
+    {
+      "id": "访问日志:depends_on:身份认证方式",
+      "source": "访问日志",
+      "relation": "depends_on",
+      "target": "身份认证方式",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "访问日志 记录用户访问应用和资源情况的日志",
+      "category": "relation"
+    },
+    {
+      "id": "访问日志:depends_on:云ad",
+      "source": "访问日志",
+      "relation": "depends_on",
+      "target": "云ad",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "访问日志 记录用户访问应用和资源情况的日志",
+      "category": "relation"
+    },
+    {
+      "id": "访问日志:depends_on:撤销令牌",
+      "source": "访问日志",
+      "relation": "depends_on",
+      "target": "撤销令牌",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 7]",
+      "context": "访问日志 记录用户访问应用和资源情况的日志",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1158,
+    "output_tokens": 572,
+    "total_tokens": 1730,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2858,
+    "finish_reason": "stop"
+  }
+}

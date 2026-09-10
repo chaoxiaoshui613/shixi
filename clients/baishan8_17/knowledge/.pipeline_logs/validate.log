@@ -1,0 +1,179 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.cli --client-dir E:\work\doc2geo\clients\baishan8_17 --validate
+
+
+============================================================
+Validation Report — baishan8_17
+============================================================
+Files processed: 23, failed: 0
+
+  [PDF] 白山YUNDUN安全服务整体介绍.pdf
+    Sections: 88 (0 empty, 0%)
+    Paragraphs: 239 (7919 chars, median 12)
+    Tables: 3 (0 poor quality)
+    Levels: {2: 87, 1: 1}
+    Issues:
+      ⚠ High short-paragraph ratio: 146/239 ≤20 chars
+
+  [PDF] CCRC信息安全应急处理服务资质-三级.pdf
+    Sections: 2 (0 empty, 0%)
+    Paragraphs: 20 (651 chars, median 27)
+    Tables: 0 (0 poor quality)
+    Levels: {2: 1, 1: 1}
+    Issues:
+      ⚠ High short-paragraph ratio: 7/20 ≤20 chars
+
+  [DOCX] 4层业务接入操作手册.docx
+    Sections: 1 (0 empty, 0%)
+    Paragraphs: 18 (806 chars, median 29)
+    Tables: 0 (0 poor quality)
+    Levels: {0: 1}
+    Issues:
+      ⚠ High short-paragraph ratio: 6/18 ≤20 chars
+
+  [DOCX] Web安全加速技术白皮书 v2.0 20200423.docx
+    Sections: 49 (0 empty, 0%)
+    Paragraphs: 180 (17302 chars, median 61)
+    Tables: 4 (0 poor quality)
+    Levels: {0: 1, 1: 5, 2: 21, 3: 22}
+
+  [PPTX] 08-云盾Web安全加速.pptx
+    Sections: 52 (0 empty, 0%)
+    Paragraphs: 137 (3471 chars, median 13)
+    Tables: 0 (0 poor quality)
+    Levels: {2: 18, 3: 34}
+    Issues:
+      ⚠ High short-paragraph ratio: 85/137 ≤20 chars
+
+  [PDF] 安全加速SDK技术方案 v2.1 20210128.pdf
+    Sections: 27 (0 empty, 0%)
+    Paragraphs: 51 (7339 chars, median 120)
+    Tables: 5 (0 poor quality)
+    Levels: {1: 1, 2: 26}
+
+  [PDF] CCRC信息安全安全运维服务资质-三级.pdf
+    Sections: 2 (0 empty, 0%)
+    Paragraphs: 20 (649 chars, median 27)
+    Tables: 0 (0 poor quality)
+    Levels: {2: 1, 1: 1}
+    Issues:
+      ⚠ High short-paragraph ratio: 7/20 ≤20 chars
+
+  [PPTX] 白山云渗透测试服务方案.pptx
+    Sections: 18 (0 empty, 0%)
+    Paragraphs: 113 (6325 chars, median 12)
+    Tables: 7 (0 poor quality)
+    Levels: {2: 18}
+    Issues:
+      ⚠ High short-paragraph ratio: 69/113 ≤20 chars
+
+  [PDF] Web安全加速解决方案.pdf
+    Sections: 44 (0 empty, 0%)
+    Paragraphs: 245 (5965 chars, median 16)
+    Tables: 1 (0 poor quality)
+    Levels: {2: 44}
+    Issues:
+      ⚠ High short-paragraph ratio: 142/245 ≤20 chars
+
+  [PDF] 白山云零信任客户案例概览-20221205.pdf
+    Sections: 48 (0 empty, 0%)
+    Paragraphs: 142 (2890 chars, median 9)
+    Tables: 0 (0 poor quality)
+    Levels: {2: 48}
+    Issues:
+      ⚠ High short-paragraph ratio: 98/142 ≤20 chars
+
+  [DOCX] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx
+    Sections: 21 (0 empty, 0%)
+    Paragraphs: 24 (13378 chars, median 428)
+    Tables: 15 (0 poor quality)
+    Levels: {1: 5, 2: 11, 3: 5}
+
+  [PPTX] 安全加速SDK产品介绍v20210326.pptx
+    Sections: 7 (0 empty, 0%)
+    Paragraphs: 320 (5286 chars, median 8)
+    Tables: 0 (0 poor quality)
+    Levels: {0: 1, 2: 6}
+    Issues:
+      ⚠ High short-paragraph ratio: 268/320 ≤20 chars
+
+  [PDF] 白山云渗透测试报告模板（demo）.pdf
+    Sections: 37 (0 empty, 0%)
+    Paragraphs: 58 (5188 chars, median 58)
+    Tables: 10 (0 poor quality)
+    Levels: {1: 1, 2: 36}
+
+  [PDF] CCRC信息安全风险评估服务资质-三级.pdf
+    Sections: 2 (0 empty, 0%)
+    Paragraphs: 21 (665 chars, median 25)
+    Tables: 0 (0 poor quality)
+    Levels: {2: 1, 1: 1}
+    Issues:
+      ⚠ High short-paragraph ratio: 8/21 ≤20 chars
+
+  [PDF] Web安全加速操作手册.pdf
+    Sections: 127 (0 empty, 0%)
+    Paragraphs: 278 (15096 chars, median 35)
+    Tables: 9 (0 poor quality)
+    Levels: {1: 1, 2: 126}
+
+  [PDF] 白山云渗透测试服务技术白皮书.pdf
+    Sections: 71 (0 empty, 0%)
+    Paragraphs: 172 (16361 chars, median 70)
+    Tables: 5 (0 poor quality)
+    Levels: {1: 1, 2: 70}
+
+  [DOCX] XXX公司互联网暴露面检测报告模版.docx
+    Sections: 8 (0 empty, 0%)
+    Paragraphs: 23 (1849 chars, median 24)
+    Tables: 2 (0 poor quality)
+    Levels: {0: 1, 1: 5, 2: 2}
+    Issues:
+      ⚠ High short-paragraph ratio: 9/23 ≤20 chars
+
+  [PDF] SDK接入流程v2.3.pdf
+    Sections: 15 (0 empty, 0%)
+    Paragraphs: 78 (4496 chars, median 44)
+    Tables: 1 (0 poor quality)
+    Levels: {2: 15}
+
+  [PDF] 白山云零信任Access2.0竞品比对.pdf
+    Sections: 21 (0 empty, 0%)
+    Paragraphs: 41 (3417 chars, median 28)
+    Tables: 3 (0 poor quality)
+    Levels: {2: 21}
+    Issues:
+      ⚠ High short-paragraph ratio: 16/41 ≤20 chars
+
+  [PDF] 白山互联网暴露面检测服务.pdf
+    Sections: 47 (0 empty, 0%)
+    Paragraphs: 132 (5368 chars, median 21)
+    Tables: 2 (0 poor quality)
+    Levels: {2: 47}
+    Issues:
+      ⚠ High short-paragraph ratio: 66/132 ≤20 chars
+
+  [PDF] demo用例漏扫报告模板.pdf
+    Sections: 9 (0 empty, 0%)
+    Paragraphs: 24 (26476 chars, median 263)
+    Tables: 16 (0 poor quality)
+    Levels: {2: 9}
+
+  [PDF] 安全服务一页纸.pdf
+    Sections: 11 (0 empty, 0%)
+    Paragraphs: 34 (733 chars, median 10)
+    Tables: 0 (0 poor quality)
+    Levels: {2: 11}
+    Issues:
+      ⚠ High short-paragraph ratio: 23/34 ≤20 chars
+
+  [PDF] 白山云零信任Access2.0.pdf
+    Sections: 127 (0 empty, 0%)
+    Paragraphs: 348 (10246 chars, median 12)
+    Tables: 3 (0 poor quality)
+    Levels: {2: 127}
+    Issues:
+      ⚠ High short-paragraph ratio: 229/348 ≤20 chars
+
+  Verdict: ISSUES (15 critical, 0 warnings)
+============================================================
+

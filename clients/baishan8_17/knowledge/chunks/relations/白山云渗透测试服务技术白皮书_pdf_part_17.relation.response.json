@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "sql注入:is_a:注入漏洞",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "注入漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 17]",
+      "context": "注入漏洞中常见的为 SQL 注入（SQL Injection）",
+      "category": "relation"
+    },
+    {
+      "id": "ldap注入:is_a:注入漏洞",
+      "source": "ldap注入",
+      "relation": "is_a",
+      "target": "注入漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 17]",
+      "context": "注入漏洞还存在其他方式，如：LDAP 注入、XPath 注入、系统命令注入等。",
+      "category": "relation"
+    },
+    {
+      "id": "xpath注入:is_a:注入漏洞",
+      "source": "xpath注入",
+      "relation": "is_a",
+      "target": "注入漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 17]",
+      "context": "注入漏洞还存在其他方式，如：LDAP 注入、XPath 注入、系统命令注入等。",
+      "category": "relation"
+    },
+    {
+      "id": "系统命令注入:is_a:注入漏洞",
+      "source": "系统命令注入",
+      "relation": "is_a",
+      "target": "注入漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 17]",
+      "context": "注入漏洞还存在其他方式，如：LDAP 注入、XPath 注入、系统命令注入等。",
+      "category": "relation"
+    },
+    {
+      "id": "参数错误:depends_on:web程序",
+      "source": "参数错误",
+      "relation": "depends_on",
+      "target": "web程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 17]",
+      "context": "参数错误漏洞是直接作用在 WEB 程序本身",
+      "category": "relation"
+    },
+    {
+      "id": "参数错误:depends_on:站点结构",
+      "source": "参数错误",
+      "relation": "depends_on",
+      "target": "站点结构",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 17]",
+      "context": "测试人员需对网站的整体结构有一定的了解，通过测试人员对站点结构的精确掌握，构造错误的参数便可能造成恶意修改站点数据。",
+      "category": "relation"
+    },
+    {
+      "id": "信息泄露:depends_on:互联网",
+      "source": "信息泄露",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 17]",
+      "context": "测试人员可以结合互联网搜索引擎，搜索并发现目标系统使用人员可能泄露的相关配置信息。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1113,
+    "output_tokens": 376,
+    "total_tokens": 1489,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2468,
+    "finish_reason": "stop"
+  }
+}

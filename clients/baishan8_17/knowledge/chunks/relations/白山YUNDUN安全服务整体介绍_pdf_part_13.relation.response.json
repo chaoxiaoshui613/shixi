@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "技术重保团队:part_of:白山云",
+      "source": "技术重保团队",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 13]",
+      "context": "贵公司作为央视网的技术服务商，积极派出精兵强将...尤其是由江桂林，胡晓行、李越、陈腾飞组成的技术重保团队",
+      "category": "relation"
+    },
+    {
+      "id": "cdn加速:depends_on:cdn",
+      "source": "cdn加速",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 13]",
+      "context": "我部网站提供了CDN加速、智能备源等服务。",
+      "category": "relation"
+    },
+    {
+      "id": "智能备源:depends_on:cdn",
+      "source": "智能备源",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 13]",
+      "context": "我部网站提供了CDN加速、智能备源等服务。",
+      "category": "relation"
+    },
+    {
+      "id": "销售总监:part_of:白山云",
+      "source": "销售总监",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 13]",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "category": "relation"
+    },
+    {
+      "id": "销售经理:part_of:白山云",
+      "source": "销售经理",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 13]",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "category": "relation"
+    },
+    {
+      "id": "售前工程师:part_of:白山云",
+      "source": "售前工程师",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 13]",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "category": "relation"
+    },
+    {
+      "id": "项目工程师:part_of:白山云",
+      "source": "项目工程师",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 13]",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1002,
+    "output_tokens": 427,
+    "total_tokens": 1429,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2561,
+    "finish_reason": "stop"
+  }
+}

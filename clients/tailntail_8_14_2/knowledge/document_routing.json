@@ -1,0 +1,1074 @@
+{
+  "version": 1,
+  "input_sections": "E:\\work\\doc2geo\\clients\\tailntail_8_14_1\\knowledge\\chunks\\text_sections.json",
+  "routed_sections": "E:\\work\\doc2geo\\clients\\tailntail_8_14_1\\knowledge\\chunks\\routed_text_sections.json",
+  "summary": {
+    "full": 11,
+    "brief": 29,
+    "fallback_full": 0
+  },
+  "documents": [
+    {
+      "source_file": "AS013 PSE 证书.pdf",
+      "title": "AS013 PSE 证书",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "PSE certificate",
+      "brief": "This document is a DENAN Statement of Conformity Assessment (PSE certificate) issued by UL Japan for a DC Power Supply Unit manufactured by Shenzhen Andsmps Electronic Technology Co., Ltd., confirming compliance with Japanese electrical appliance safety standards.",
+      "evidence": [
+        {
+          "sentence": "This document is a DENAN Statement of Conformity Assessment (PSE certificate) issued by UL Japan for a DC Power Supply Unit manufactured by Shenzhen Andsmps Electronic Technology Co., Ltd., confirming compliance with Japanese electrical appliance safety standards.",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "合格書番号/Statement No.発行年月日/ssue Date有効年月日/Expiration Date改版年月日/Revise date"
+            },
+            {
+              "page_number": 1,
+              "text": "TKY061119-AC 19 11 006 2019/11/06(年/月/日) 2024/10/05(年/月/日) 非該当/N/A"
+            },
+            {
+              "page_number": 1,
+              "text": "Representative sample(s) of the Specified Product(s) (as defined by the Japan's Ministry of Economy, Trade andIndustry) and the factory have been found to comply with Technical Requirements stipulated in Paragraph 1 ofArticle 8 of the Electrical Appliance and Material Safety Law"
+            }
+          ]
+        }
+      ],
+      "reason": "The document is a single-record certificate confirming compliance for a specific product, not a detailed explanation or multi-entry reference. The core value is the fact of certification, so brief mode is appropriate.",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "title": "C04不锈钢与C019素洁净污分离饮水机对比分析",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "对比分析表",
+      "brief": "",
+      "evidence": [],
+      "reason": "文档为产品对比分析表，包含多个维度的详细对比信息，价值在于具体条目，应完整保留。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "CE 证书.pdf",
+      "title": "CE 证书",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "CE certificate",
+      "brief": "This is a CE Attestation of Compliance certificate issued by Shenzhen HUT Testing Technology Co., Ltd. to Dongguan Eursin Pet Electionic Technology Co., Ltd. for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V, confirming compliance with the EMC directive 2014/30/EU based on the listed test standards, with certificate number HUT2012522-1EC issued on May 22, 2021.",
+      "evidence": [
+        {
+          "sentence": "This is a CE Attestation of Compliance certificate issued by Shenzhen HUT Testing Technology Co., Ltd. to Dongguan Eursin Pet Electionic Technology Co., Ltd. for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V, confirming compliance with the EMC directive 2014/30/EU based on the listed test standards, with certificate number HUT2012522-1EC issued on May 22, 2021.",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "This Attestation of Compliance is issued according to the council Directive 2014/30/EU, Referred to as the Electromagnetic Compatibility."
+            },
+            {
+              "page_number": 1,
+              "text": "It confirms that the listed product complies with all essential requirements of the EMC directive and applies only to the sample and its technical documentation submitted to Shenzhen HUT Testing Technology Co., Ltd. for testing."
+            },
+            {
+              "page_number": 1,
+              "text": "Certificate No.：HUT2012522-1EC"
+            }
+          ]
+        }
+      ],
+      "reason": "The document is a single-record compliance certificate; its value is the broad fact that the product complies with EMC standards, not the detailed test data or procedural content.",
+      "decision_source": "llm",
+      "validation_status": "warning",
+      "validation_warnings": [
+        "brief is 420 characters; preferred maximum is 320"
+      ]
+    },
+    {
+      "source_file": "CE报告.pdf",
+      "title": "CE报告",
+      "input_sections": 86,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "EMC test report",
+      "brief": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V) by Dongguan Eursin Pet Electionic Technology Co.,Ltd., tested by Shenzhen HUT Testing Technology Co., Ltd. against EN 55014-1:2017, EN 55014-2:2015, EN IEC 61000-3-2:2019, and EN 61000-3-3:2013+A1:2019, with a positive result and issue date May 22, 2021.",
+      "evidence": [
+        {
+          "sentence": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V) by Dongguan Eursin Pet Electionic Technology Co.,Ltd., tested by Shenzhen HUT Testing Technology Co., Ltd. against EN 55014-1:2017, EN 55014-2:2015, EN IEC 61000-3-2:2019, and EN 61000-3-3:2013+A1:2019, with a positive result and issue date May 22, 2021.",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "EMC TEST REPORT For Dongguan Eursin Pet Electionic Technology Co.,Ltd. smart pet feeder Test Model: P9-K-1 Additional Model No.: P9-K-2, P9-K-3, PT03K, T P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V"
+            },
+            {
+              "page_number": 1,
+              "text": "Test specification EN 55014-1:2017,EN 55014-2:2015, Standard. EN IEC 61000-3-2:2019,EN 61000-3-3:2013+A1:2019"
+            },
+            {
+              "page_number": 1,
+              "text": "Result.. Positive"
+            }
+          ]
+        }
+      ],
+      "reason": "The document is a single EMC test report certifying that a specific product model family passed emission and immunity tests. Its core value is the record of compliance, not the detailed test procedures or tables, so a brief summary suffices.",
+      "decision_source": "llm",
+      "validation_status": "warning",
+      "validation_warnings": [
+        "brief is 390 characters; preferred maximum is 320"
+      ]
+    },
+    {
+      "source_file": "FCC报告.pdf",
+      "title": "FCC报告",
+      "input_sections": 33,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "FCC Test Report",
+      "brief": "该文件为东莞Eursin Pet Electionic Technology Co.,Ltd.的智能宠物喂食器（型号P9-K-1及附加型号）的FCC测试报告，依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试，结果为通过（Positive）。",
+      "evidence": [
+        {
+          "sentence": "该文件为东莞Eursin Pet Electionic Technology Co.,Ltd.的智能宠物喂食器（型号P9-K-1及附加型号）的FCC测试报告，依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试，结果为通过（Positive）。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "Report Reference No. ....: Date Of Issue... HUT2012523-2F May 22, 2021"
+            },
+            {
+              "page_number": 1,
+              "text": "Test item Description......: SHENZHEN HUT TESTING TECHNOLOGY CO., LTD smart pet feeder"
+            },
+            {
+              "page_number": 1,
+              "text": "Result........ Positive"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档是一份针对单一产品的FCC合规测试报告，核心结果是产品通过测试，属于单记录证据文档，无需提取详细测量数据。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "ROHS 证书.pdf",
+      "title": "ROHS 证书",
+      "input_sections": 4,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "RoHS Certificate of Compliance",
+      "brief": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU, tested according to specified IEC standards.",
+      "evidence": [
+        {
+          "sentence": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU, tested according to specified IEC standards.",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "Certificate No.:HUT2012625-1R"
+            },
+            {
+              "page_number": 1,
+              "text": "The submitted products have been tested by us with the listed standards and found in compliance with the following European Directives: The ROHS Directive 2011/65/EU and its amendment directives 2015/863/EU"
+            },
+            {
+              "page_number": 1,
+              "text": "Date of Issue: May 22, 2021"
+            }
+          ]
+        }
+      ],
+      "reason": "The document is a single-record compliance certificate; its core value is the broad fact of RoHS compliance for the listed products, not detailed procedural or technical content.",
+      "decision_source": "llm",
+      "validation_status": "warning",
+      "validation_warnings": [
+        "brief is 367 characters; preferred maximum is 320"
+      ]
+    },
+    {
+      "source_file": "ROHS报告.pdf",
+      "title": "ROHS报告",
+      "input_sections": 5,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "RoHS测试报告",
+      "brief": "该报告为智能宠物喂食器样品的RoHS测试报告，测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "evidence": [
+        {
+          "sentence": "该报告为智能宠物喂食器样品的RoHS测试报告，测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "Sample Name smart pet feeder"
+            },
+            {
+              "page_number": 1,
+              "text": "Style/ Item No. P9-K-1,P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档是一份针对特定样品的RoHS合规测试报告，核心结果是样品符合指令要求，属于单条记录证据，无需提取每个部件的详细测试数据。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "title": "一种可伸缩调节的夹取器",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为实用新型专利证书，专利名称为“一种可伸缩调节的夹取器”，专利号ZL 2021 2 2674553.3，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2022年03月25日。",
+      "evidence": [
+        {
+          "sentence": "该文件为实用新型专利证书，专利名称为“一种可伸缩调节的夹取器”，专利号ZL 2021 2 2674553.3，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2022年03月25日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种可伸缩调节的夹取器"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2021 2 2674553.3"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年03月25日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单条专利证书，核心事实为专利授权，无需提取内部技术细节，因此选择brief模式。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "title": "一种可旋转排污的宠物饮水器",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为实用新型专利证书，专利名称为“一种可旋转排污的宠物饮水器”，专利号ZL 2022 2 0381298.5，申请日2022年02月24日，授权公告日2022年06月24日，专利权人为东莞市优普宠爱电子科技有限公司，发明人为班尉翔。",
+      "evidence": [
+        {
+          "sentence": "该文件为实用新型专利证书，专利名称为“一种可旋转排污的宠物饮水器”，专利号ZL 2022 2 0381298.5，申请日2022年02月24日，授权公告日2022年06月24日，专利权人为东莞市优普宠爱电子科技有限公司，发明人为班尉翔。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种可旋转排污的宠物饮水器"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2022 2 0381298.5"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年06月24日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，记录了一项专利的授权事实，属于单条记录，无需提取详细技术内容。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种宠物投食器用倾倒警报装置专利.pdf",
+      "title": "一种宠物投食器用倾倒警报装置专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为一份实用新型专利证书，专利名称为“一种宠物投食器用倾倒警报装置”，专利号为ZL 2020 2 3180607.2，申请日为2020年12月25日，授权公告日为2021年08月24日，专利权人为东莞市优普宠爱电子科技有限公司。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份实用新型专利证书，专利名称为“一种宠物投食器用倾倒警报装置”，专利号为ZL 2020 2 3180607.2，申请日为2020年12月25日，授权公告日为2021年08月24日，专利权人为东莞市优普宠爱电子科技有限公司。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种宠物投食器用倾倒警报装置"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2020 2 3180607.2"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年08月24日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件为专利证书，属于单记录证据文件，其核心事实是专利的授予，无需提取程序性细节。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种宠物烘干箱专利.pdf",
+      "title": "一种宠物烘干箱专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为一份实用新型专利证书，专利名称为“一种宠物烘干箱”，专利号为ZL 2020 2 3158326.7，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年09月10日。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份实用新型专利证书，专利名称为“一种宠物烘干箱”，专利号为ZL 2020 2 3158326.7，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年09月10日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种宠物烘干箱"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2020 2 3158326.7"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年09月10日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实是专利的授予，无需提取程序细节。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "title": "一种宠物脚踏智能饮水机专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为一份实用新型专利证书，专利名称为“一种宠物脚踏智能饮水机”，专利号为ZL2020 2 2134759.2，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年08月03日。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份实用新型专利证书，专利名称为“一种宠物脚踏智能饮水机”，专利号为ZL2020 2 2134759.2，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年08月03日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种宠物脚踏智能饮水机"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL2020 2 2134759.2"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年08月03日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实是专利被授予，无需提取详细技术内容。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "title": "一种感应式宠物饮水机",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为实用新型专利证书，专利名称为“一种感应式宠物饮水机”，专利号ZL 2020 2 2609197.2，申请日2020年11月12日，授权公告日2021年08月03日，专利权人为东莞市优普宠爱电子科技有限公司，发明人为杨友明。",
+      "evidence": [
+        {
+          "sentence": "该文件为实用新型专利证书，专利名称为“一种感应式宠物饮水机”，专利号ZL 2020 2 2609197.2，申请日2020年11月12日，授权公告日2021年08月03日，专利权人为东莞市优普宠爱电子科技有限公司，发明人为杨友明。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种感应式宠物饮水机"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2020 2 2609197.2"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年08月03日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是专利证书，属于单记录证据文件，其核心事实是专利被授予，无需提取程序细节。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "title": "一种打翻后不溢水的宠物喂水装置",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为实用新型专利证书，专利名称为“一种打翻后不溢水的宠物喂水装置”，专利号ZL 2020 2 1596135.6，申请日2020年08月05日，授权公告日2021年05月25日，授权公告号CN213246308U，专利权人为东莞市优普宠爱电子科技有限公司，发明人杨友明。",
+      "evidence": [
+        {
+          "sentence": "该文件为实用新型专利证书，专利名称为“一种打翻后不溢水的宠物喂水装置”，专利号ZL 2020 2 1596135.6，申请日2020年08月05日，授权公告日2021年05月25日，授权公告号CN213246308U，专利权人为东莞市优普宠爱电子科技有限公司，发明人杨友明。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种打翻后不溢水的宠物喂水装置"
+            },
+            {
+              "page_number": 1,
+              "text": "专 利 号：ZL 2020 2 1596135.6"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告号：CN213246308U"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档为专利证书，属于单记录证据文件，其核心事实是专利的授予，无需提取技术细节。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种拾取器的夹头装置新型专利.pdf",
+      "title": "一种拾取器的夹头装置新型专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为一份实用新型专利证书，专利名称为“一种拾取器的夹头装置”，专利号为ZL 2022 2 0141174.X，申请日为2022年01月19日，授权公告日为2022年07月22日，专利权人为东莞市优普宠爱电子科技有限公司，发明人为班尉翔。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份实用新型专利证书，专利名称为“一种拾取器的夹头装置”，专利号为ZL 2022 2 0141174.X，申请日为2022年01月19日，授权公告日为2022年07月22日，专利权人为东莞市优普宠爱电子科技有限公司，发明人为班尉翔。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种拾取器的夹头装置"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2022 2 0141174.X"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年07月22日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实是某项实用新型被授予专利权，属于单条记录，无需提取程序细节。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "title": "一种新型宠物喂食器专利",
+      "input_sections": 3,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为一份实用新型专利证书，授予名称为“一种新型宠物喂食器”的专利，专利号为ZL 2022 2 0141188.1，申请日为2022年01月19日，授权公告日为2022年05月24日，专利权人为东莞市优普宠爱电子科技有限公司，发明人为班尉翔。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份实用新型专利证书，授予名称为“一种新型宠物喂食器”的专利，专利号为ZL 2022 2 0141188.1，申请日为2022年01月19日，授权公告日为2022年05月24日，专利权人为东莞市优普宠爱电子科技有限公司，发明人为班尉翔。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种新型宠物喂食器"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2022 2 0141188.1"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年05月24日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件为单条专利证书记录，核心事实是专利的授予，无需提取程序性细节，因此选择brief模式。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "一种逗猫棒专利.pdf",
+      "title": "一种逗猫棒专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为实用新型专利证书，专利名称为“一种逗猫棒”，专利号ZL 2020 2 2138059.0，申请日2020年09月25日，授权公告日2021年08月03日，专利权人为东莞市优普宠爱电子科技有限公司。",
+      "evidence": [
+        {
+          "sentence": "该文件为实用新型专利证书，专利名称为“一种逗猫棒”，专利号ZL 2020 2 2138059.0，申请日2020年09月25日，授权公告日2021年08月03日，专利权人为东莞市优普宠爱电子科技有限公司。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：一种逗猫棒"
+            },
+            {
+              "page_number": 1,
+              "text": "专 利 号：ZL 2020 2 2138059.0"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年08月03日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实为某项专利被授予，属于单条记录证据，无需提取程序细节。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "公司简介.docx",
+      "title": "公司简介",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "公司简介",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是公司简介，介绍公司背景、规模、研发能力、产品专利等，属于公司介绍类文档，包含多个独立信息点，适合完整保留。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "title": "典型合作客户画像&地域分布",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "客户画像与地域分布表",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档包含多个客户的详细合作信息（客户类型、销往国家、合作品类、订单量、合作年限），每个条目独立有用，且包含填写要求说明，属于多条目数据表，应完整保留。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "品牌愿景.docx",
+      "title": "品牌愿景",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "品牌愿景",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档内容为品牌使命、愿景、价值观和Slogan，属于品牌介绍类信息，具有解释性和知识性，应保留完整内容。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "实验室测试数据摘要.xlsx",
+      "title": "实验室测试数据摘要",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实验室测试数据摘要",
+      "brief": "该文档为水泵老化测试数据摘要，记录了测试仪器与水泵距离30cm时噪音≤26 dB、水泵连续运行10000h无衰减，并提及已取得FDA认证。",
+      "evidence": [
+        {
+          "sentence": "该文档为水泵老化测试数据摘要，记录了测试仪器与水泵距离30cm时噪音≤26 dB、水泵连续运行10000h无衰减，并提及已取得FDA认证。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "测试仪器与水泵距离为30cm，噪音≤26 dB"
+            },
+            {
+              "page_number": 1,
+              "text": "水泵寿命，连续运行10000h无衰减"
+            },
+            {
+              "page_number": 1,
+              "text": "已取得FDA认证，详见认证与合规文件"
+            }
+          ]
+        }
+      ],
+      "reason": "文档内容为单一测试记录的摘要，仅需简要概括测试结果和认证状态，无需提取详细数据。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "宠物喂养用水粮碗专利.pdf",
+      "title": "宠物喂养用水粮碗专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为东莞市优普宠爱电子科技有限公司持有的宠物喂养用水粮碗外观设计专利证书，专利号ZL 2020 3 0565695.4，授权公告日2021年02月26日。",
+      "evidence": [
+        {
+          "sentence": "该文件为东莞市优普宠爱电子科技有限公司持有的宠物喂养用水粮碗外观设计专利证书，专利号ZL 2020 3 0565695.4，授权公告日2021年02月26日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：宠物喂养用水粮碗"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2020 3 0565695.4"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年02月26日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档为单一专利证书，核心事实是某项外观设计被授予专利权，无需提取程序细节。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "宠物喂水器专利.pdf",
+      "title": "宠物喂水器专利",
+      "input_sections": 3,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为外观设计专利证书，专利名称为宠物喂水器，专利号ZL 2020 3 0686798.6，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日2021年04月23日。",
+      "evidence": [
+        {
+          "sentence": "该文件为外观设计专利证书，专利名称为宠物喂水器，专利号ZL 2020 3 0686798.6，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日2021年04月23日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：宠物喂水器"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2020 3 0686798.6"
+            },
+            {
+              "page_number": 1,
+              "text": "专利权人：东莞市优普宠爱电子科技有限公司"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实为一项外观设计专利的授予，无需提取程序性细节，适合简要概括。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "宠物喂食器专利.pdf",
+      "title": "宠物喂食器专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为外观设计专利证书，授予名称为“宠物喂食器”的外观设计专利，专利号ZL2020 30740587.6，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年04月23日。",
+      "evidence": [
+        {
+          "sentence": "该文件为外观设计专利证书，授予名称为“宠物喂食器”的外观设计专利，专利号ZL2020 30740587.6，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年04月23日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：宠物喂食器"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL2020 30740587.6"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年04月23日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实是某项外观设计专利的授予，属于单记录证据文档，无需提取程序细节。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "title": "宠物喂食器（B）专利",
+      "input_sections": 3,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为一份外观设计专利证书，授予名称为“宠物喂食器（B）”的外观设计专利权，专利号为ZL 2020 3 0756806.X，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年05月25日。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份外观设计专利证书，授予名称为“宠物喂食器（B）”的外观设计专利权，专利号为ZL 2020 3 0756806.X，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年05月25日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：宠物喂食器（B)"
+            },
+            {
+              "page_number": 1,
+              "text": "专利 号：ZL 2020 3 0756806.X"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年05月25日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档是一份单一记录的外观设计专利证书，其核心价值在于记录专利授予这一事实，而非提供可复用的知识或多项独立条目，因此选择brief模式。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "宠物饮水机专利.pdf",
+      "title": "宠物饮水机专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为东莞市优普宠爱电子科技有限公司拥有的宠物饮水器外观设计专利证书，专利号为ZL 2021 3 0802008.0，授权公告日为2022年03月25日。",
+      "evidence": [
+        {
+          "sentence": "该文件为东莞市优普宠爱电子科技有限公司拥有的宠物饮水器外观设计专利证书，专利号为ZL 2021 3 0802008.0，授权公告日为2022年03月25日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：宠物饮水器"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2021 3 0802008.0"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年03月25日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档为单一专利证书，核心事实是专利的授予，无需提取详细设计内容。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "宠物饮水机新型专利.pdf",
+      "title": "宠物饮水机新型专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为一份实用新型专利证书，授予名称为“宠物饮水机”的实用新型专利，专利号为ZL 2022 2 0494673.7，申请日为2022年03月09日，授权公告日为2022年06月24日，专利权人为东莞市优普宠爱电子科技有限公司。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份实用新型专利证书，授予名称为“宠物饮水机”的实用新型专利，专利号为ZL 2022 2 0494673.7，申请日为2022年03月09日，授权公告日为2022年06月24日，专利权人为东莞市优普宠爱电子科技有限公司。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：宠物饮水机"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2022 2 0494673.7"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年06月24日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实是专利的授予，无需提取程序性细节，因此选择brief模式。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "客户成功故事素材.xlsx",
+      "title": "客户成功故事素材",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "客户成功案例表格",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档包含多个客户案例，每个案例都有独立的痛点、解决方案和量化成果，具有独立的参考价值，适合完整提取。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "智造实力.docx",
+      "title": "智造实力",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "company capability overview",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document describes the company's manufacturing capabilities, quality control system, and inventory management in detail, providing reusable knowledge about their operations rather than a single record.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "核心优势.docx",
+      "title": "核心优势",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document describes the company's core advantages, including R&D infrastructure, patents, manufacturing capabilities, quality control, and supply chain details. It contains multiple independently useful entries (e.g., specific equipment, certifications, production capacity) that explain the company's capabilities, making it suitable for full extraction.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "title": "海外仓布局&交货周期&售后框架",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "业务问答表",
+      "brief": "该文档为一份业务问答表，答复了海外仓布局、标准订单交货周期和售后政策框架三项需求：目前无合作仓或自建仓且未来3年无建仓规划；标准订单需15天快速打样、第20天量产并支持现货批发；售后质保1年，质保期内质量问题以旧换新。",
+      "evidence": [
+        {
+          "sentence": "该文档为一份业务问答表，答复了海外仓布局、标准订单交货周期和售后政策框架三项需求：目前无合作仓或自建仓且未来3年无建仓规划；标准订单需15天快速打样、第20天量产并支持现货批发；售后质保1年，质保期内质量问题以旧换新。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "目前没有合作仓或自建仓，未来3年暂时没有建仓规划"
+            },
+            {
+              "page_number": 1,
+              "text": "需要15天快速打样，第20天量产\n支持现货批发"
+            },
+            {
+              "page_number": 1,
+              "text": "质保1年，质保期内有任何质量问题，以旧换新"
+            }
+          ]
+        }
+      ],
+      "reason": "文档内容为简短的问答记录，核心信息可在一两句话内概括，属于单条记录型文档，无需保留详细结构。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "滤盒专利.pdf",
+      "title": "滤盒专利",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为东莞市优普宠爱电子科技有限公司拥有的滤盒外观设计专利证书，专利号ZL 2022 3 0037951.1，申请日2022年01月20日，授权公告日2022年04月15日。",
+      "evidence": [
+        {
+          "sentence": "该文件为东莞市优普宠爱电子科技有限公司拥有的滤盒外观设计专利证书，专利号ZL 2022 3 0037951.1，申请日2022年01月20日，授权公告日2022年04月15日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：滤盒"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2022 3 0037951.1"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年04月15日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实为一项外观设计专利的授予，无需提取程序细节，适合简要概括。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "现有国际认证清单.xlsx",
+      "title": "现有国际认证清单",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "认证清单",
+      "brief": "",
+      "evidence": [],
+      "reason": "文档是一个认证支持清单，包含多个独立的认证类型及其支持状态，每个条目都有独立价值，需要完整保留。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "用于拾取器的伸缩管专利.pdf",
+      "title": "用于拾取器的伸缩管专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "实用新型专利证书",
+      "brief": "该文件为一份实用新型专利证书，专利名称为“用于拾取器的伸缩管”，专利号为ZL 2022 2 0625279.2，申请日为2022年03月21日，授权公告日为2022年07月22日，专利权人为东莞市优普宠爱电子科技有限公司。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份实用新型专利证书，专利名称为“用于拾取器的伸缩管”，专利号为ZL 2022 2 0625279.2，申请日为2022年03月21日，授权公告日为2022年07月22日，专利权人为东莞市优普宠爱电子科技有限公司。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "实用新型名称：用于拾取器的伸缩管"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2022 2 0625279.2"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年07月22日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件为专利证书，属于单条记录的证据文件，其核心价值在于证明某项专利的授予，而非提供可复用的知识或大量独立条目，因此选择brief模式。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "电源盒专利.pdf",
+      "title": "电源盒专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为东莞市优普宠爱电子科技有限公司拥有的电源盒外观设计专利证书，专利号为ZL 2022 3 0037949.4，授权公告日为2022年04月26日。",
+      "evidence": [
+        {
+          "sentence": "该文件为东莞市优普宠爱电子科技有限公司拥有的电源盒外观设计专利证书，专利号为ZL 2022 3 0037949.4，授权公告日为2022年04月26日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：电源盒"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2022 3 0037949.4"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年04月26日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，记录了一项外观设计专利的授权事实，属于单记录证据文档，适合简要概括。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "简述&里程碑&故事.xlsx",
+      "title": "简述&里程碑&故事",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "公司简介与里程碑",
+      "brief": "",
+      "evidence": [],
+      "reason": "文档包含创始人背景、团队里程碑事件和研发团队故事等多个独立且有价值的条目，需要完整保留以展示公司发展历程和团队文化。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "联系方式.docx",
+      "title": "联系方式",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "联系方式",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是联系方式目录，包含多个独立条目（电话、地址、渠道联系人、店铺和自媒体账号），每个条目都有独立使用价值，适合完整保留。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx",
+      "title": "部分专利与产品对应表（可对外展示）",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "专利与产品对应表",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是一个包含大量专利条目（专利号、类型、名称、对应产品功能）的表格，每个条目都是独立有用的信息，需要保留全部细节，因此选择full模式。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "除臭盒可充电专利.pdf",
+      "title": "除臭盒可充电专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为外观设计专利证书，涉及“除臭盒（可充电）”，专利号ZL 2021 3 0328666.0，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日2021年09月17日。",
+      "evidence": [
+        {
+          "sentence": "该文件为外观设计专利证书，涉及“除臭盒（可充电）”，专利号ZL 2021 3 0328666.0，专利权人为东莞市优普宠爱电子科技有限公司，授权公告日2021年09月17日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：除臭盒（可充电）"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2021 3 0328666.0"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2021年09月17日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是单一专利证书，核心事实是某项外观设计被授予专利权，属于单记录证据文档，适合简要概括。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "title": "饮水机（旋涡式）专利",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "外观设计专利证书",
+      "brief": "该文件为一份外观设计专利证书，授予饮水机（漩涡式）外观设计专利权，专利号ZL 2022 3 0044140.4，申请日为2022年01月21日，授权公告日为2022年04月26日，专利权人为东莞市优普宠爱电子科技有限公司，设计人为杨友明。",
+      "evidence": [
+        {
+          "sentence": "该文件为一份外观设计专利证书，授予饮水机（漩涡式）外观设计专利权，专利号ZL 2022 3 0044140.4，申请日为2022年01月21日，授权公告日为2022年04月26日，专利权人为东莞市优普宠爱电子科技有限公司，设计人为杨友明。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "外观设计名称：饮水机（漩涡式）"
+            },
+            {
+              "page_number": 1,
+              "text": "专利号：ZL 2022 3 0044140.4"
+            },
+            {
+              "page_number": 1,
+              "text": "授权公告日：2022年04月26日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件为单一专利证书，核心事实是某项外观设计被授予专利权，属于单条记录，无需提取程序细节，故选择brief模式。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    }
+  ]
+}

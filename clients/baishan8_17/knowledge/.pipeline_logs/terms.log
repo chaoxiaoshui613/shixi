@@ -1,0 +1,233 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.term_extraction.orchestrator --client-dir E:\work\doc2geo\clients\baishan8_17 --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Orchestrator: baishan8_17
+============================================================
+  Extraction input: routed_text_sections.json
+
+[1/3] Building extraction prompts...
+  106 prompt(s) generated
+  Saved to E:\work\doc2geo\clients\baishan8_17\knowledge\chunks\prompts/
+  Total content: 178,860 chars
+     1,988 chars | 08-云盾Web安全加速.pptx [part 1]
+     1,986 chars | 08-云盾Web安全加速.pptx [part 2]
+       341 chars | 08-云盾Web安全加速.pptx [part 3]
+       831 chars | 4层业务接入操作手册.docx
+       161 chars | CCRC信息安全安全运维服务资质-三级.pdf
+       148 chars | CCRC信息安全应急处理服务资质-三级.pdf
+       161 chars | CCRC信息安全风险评估服务资质-三级.pdf
+       159 chars | demo用例漏扫报告模板.pdf
+     1,909 chars | SDK接入流程v2.3.pdf [part 1]
+     1,993 chars | SDK接入流程v2.3.pdf [part 2]
+     1,045 chars | SDK接入流程v2.3.pdf [part 3]
+     1,825 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 1]
+     1,911 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 2]
+     1,944 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 3]
+     1,941 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 4]
+     1,780 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 5]
+     1,281 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 6]
+     1,972 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 7]
+     1,988 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 8]
+     1,892 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 9]
+     1,971 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 10]
+     1,681 chars | Web安全加速技术白皮书 v2.0 20200423.docx [part 11]
+     1,980 chars | Web安全加速操作手册.pdf [part 1]
+     1,992 chars | Web安全加速操作手册.pdf [part 2]
+     1,980 chars | Web安全加速操作手册.pdf [part 3]
+     1,992 chars | Web安全加速操作手册.pdf [part 4]
+     1,890 chars | Web安全加速操作手册.pdf [part 5]
+     1,564 chars | Web安全加速操作手册.pdf [part 6]
+     1,934 chars | Web安全加速操作手册.pdf [part 7]
+     1,990 chars | Web安全加速操作手册.pdf [part 8]
+     1,992 chars | Web安全加速操作手册.pdf [part 9]
+     1,987 chars | Web安全加速操作手册.pdf [part 10]
+     1,683 chars | Web安全加速操作手册.pdf [part 11]
+     1,983 chars | Web安全加速解决方案.pdf [part 1]
+     1,989 chars | Web安全加速解决方案.pdf [part 2]
+     1,987 chars | Web安全加速解决方案.pdf [part 3]
+       766 chars | Web安全加速解决方案.pdf [part 4]
+       103 chars | XXX公司互联网暴露面检测报告模版.docx
+     1,990 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 1]
+     1,925 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 2]
+     1,919 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 3]
+     1,658 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 4]
+     1,641 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5]
+     1,978 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 6]
+     1,995 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 7]
+     1,674 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 8]
+     3,698 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 9]
+     1,865 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10]
+     1,906 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]
+       875 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 12]
+     2,026 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13]
+     1,952 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14]
+     1,952 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 15]
+     1,659 chars | 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16]
+     1,990 chars | 安全加速SDK产品介绍v20210326.pptx [part 1]
+     1,996 chars | 安全加速SDK产品介绍v20210326.pptx [part 2]
+     1,733 chars | 安全加速SDK产品介绍v20210326.pptx [part 3]
+     1,829 chars | 安全加速SDK技术方案 v2.1 20210128.pdf [part 1]
+     1,985 chars | 安全加速SDK技术方案 v2.1 20210128.pdf [part 2]
+     1,361 chars | 安全加速SDK技术方案 v2.1 20210128.pdf [part 3]
+     1,871 chars | 安全加速SDK技术方案 v2.1 20210128.pdf [part 4]
+     1,937 chars | 安全加速SDK技术方案 v2.1 20210128.pdf [part 5]
+     1,988 chars | 安全加速SDK技术方案 v2.1 20210128.pdf [part 6]
+        60 chars | 安全加速SDK技术方案 v2.1 20210128.pdf [part 7]
+       916 chars | 安全服务一页纸.pdf
+     1,696 chars | 白山YUNDUN安全服务整体介绍.pdf [part 1]
+     1,993 chars | 白山YUNDUN安全服务整体介绍.pdf [part 2]
+     1,979 chars | 白山YUNDUN安全服务整体介绍.pdf [part 3]
+     1,998 chars | 白山YUNDUN安全服务整体介绍.pdf [part 4]
+     1,855 chars | 白山YUNDUN安全服务整体介绍.pdf [part 5]
+     1,113 chars | 白山YUNDUN安全服务整体介绍.pdf [part 6]
+       123 chars | 白山云渗透测试报告模板（demo）.pdf
+     1,963 chars | 白山云渗透测试服务技术白皮书.pdf [part 1]
+     1,983 chars | 白山云渗透测试服务技术白皮书.pdf [part 2]
+     1,941 chars | 白山云渗透测试服务技术白皮书.pdf [part 3]
+     1,996 chars | 白山云渗透测试服务技术白皮书.pdf [part 4]
+     1,937 chars | 白山云渗透测试服务技术白皮书.pdf [part 5]
+     1,994 chars | 白山云渗透测试服务技术白皮书.pdf [part 6]
+     1,914 chars | 白山云渗透测试服务技术白皮书.pdf [part 7]
+     1,366 chars | 白山云渗透测试服务技术白皮书.pdf [part 8]
+     1,975 chars | 白山云渗透测试服务技术白皮书.pdf [part 9]
+     1,993 chars | 白山云渗透测试服务技术白皮书.pdf [part 10]
+     1,969 chars | 白山云渗透测试服务技术白皮书.pdf [part 11]
+     1,293 chars | 白山云渗透测试服务技术白皮书.pdf [part 12]
+     1,998 chars | 白山云渗透测试服务方案.pptx [part 1]
+     1,987 chars | 白山云渗透测试服务方案.pptx [part 2]
+     1,991 chars | 白山云渗透测试服务方案.pptx [part 3]
+     1,991 chars | 白山云渗透测试服务方案.pptx [part 4]
+     1,874 chars | 白山云渗透测试服务方案.pptx [part 5]
+     1,980 chars | 白山云渗透测试服务方案.pptx [part 6]
+       485 chars | 白山云渗透测试服务方案.pptx [part 7]
+     1,935 chars | 白山云零信任Access2.0.pdf [part 1]
+     1,999 chars | 白山云零信任Access2.0.pdf [part 2]
+     1,881 chars | 白山云零信任Access2.0.pdf [part 3]
+     1,995 chars | 白山云零信任Access2.0.pdf [part 4]
+     1,964 chars | 白山云零信任Access2.0.pdf [part 5]
+     1,980 chars | 白山云零信任Access2.0.pdf [part 6]
+     1,952 chars | 白山云零信任Access2.0.pdf [part 7]
+     1,975 chars | 白山云零信任Access2.0.pdf [part 8]
+       117 chars | 白山云零信任Access2.0竞品比对.pdf
+     1,991 chars | 白山云零信任客户案例概览-20221205.pdf [part 1]
+     1,699 chars | 白山云零信任客户案例概览-20221205.pdf [part 2]
+     1,973 chars | 白山互联网暴露面检测服务.pdf [part 1]
+     1,996 chars | 白山互联网暴露面检测服务.pdf [part 2]
+     1,995 chars | 白山互联网暴露面检测服务.pdf [part 3]
+       922 chars | 白山互联网暴露面检测服务.pdf [part 4]
+
+[2/3] Executing via OpenAI-compatible API (model: deepseek-v4-flash)...
+  [1/106] 08-云盾Web安全加速.pptx [part 1] ... 42 terms OK
+  [2/106] 08-云盾Web安全加速.pptx [part 2] ... 30 terms OK
+  [3/106] 08-云盾Web安全加速.pptx [part 3] ... 33 terms OK
+  [4/106] 4层业务接入操作手册.docx ... 9 terms OK
+  [5/106] CCRC信息安全安全运维服务资质-三级.pdf ... 4 terms OK
+  [6/106] CCRC信息安全应急处理服务资质-三级.pdf ... 6 terms OK
+  [7/106] CCRC信息安全风险评估服务资质-三级.pdf ... 4 terms OK
+  [8/106] demo用例漏扫报告模板.pdf ... 4 terms OK
+  [9/106] SDK接入流程v2.3.pdf [part 1] ... 30 terms OK
+  [10/106] SDK接入流程v2.3.pdf [part 2] ... 30 terms OK
+  [11/106] SDK接入流程v2.3.pdf [part 3] ... 12 terms OK
+  [12/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 1] ... 17 terms OK
+  [13/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 2] ... 15 terms OK
+  [14/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 3] ... 26 terms OK
+  [15/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 4] ... 17 terms OK
+  [16/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 5] ... 13 terms OK
+  [17/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 6] ... 25 terms OK
+  [18/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 7] ... 23 terms OK
+  [19/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 8] ... 36 terms OK
+  [20/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 9] ... 24 terms OK
+  [21/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 10] ... 30 terms OK
+  [22/106] Web安全加速技术白皮书 v2.0 20200423.docx [part 11] ... 18 terms OK
+  [23/106] Web安全加速操作手册.pdf [part 1] ... 31 terms OK
+  [24/106] Web安全加速操作手册.pdf [part 2] ... 30 terms OK
+  [25/106] Web安全加速操作手册.pdf [part 3] ... 30 terms OK
+  [26/106] Web安全加速操作手册.pdf [part 4] ... 30 terms OK
+  [27/106] Web安全加速操作手册.pdf [part 5] ... 30 terms OK
+  [28/106] Web安全加速操作手册.pdf [part 6] ... 27 terms OK
+  [29/106] Web安全加速操作手册.pdf [part 7] ... 20 terms OK
+  [30/106] Web安全加速操作手册.pdf [part 8] ... 40 terms OK
+  [31/106] Web安全加速操作手册.pdf [part 9] ... 29 terms OK
+  [32/106] Web安全加速操作手册.pdf [part 10] ... 29 terms OK
+  [33/106] Web安全加速操作手册.pdf [part 11] ... 33 terms OK
+  [34/106] Web安全加速解决方案.pdf [part 1] ... 30 terms OK
+  [35/106] Web安全加速解决方案.pdf [part 2] ... 30 terms OK
+  [36/106] Web安全加速解决方案.pdf [part 3] ... 30 terms OK
+  [37/106] Web安全加速解决方案.pdf [part 4] ... 21 terms OK
+  [38/106] XXX公司互联网暴露面检测报告模版.docx ... 4 terms OK
+  [39/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 1] ... 30 terms OK
+  [40/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 2] ... 30 terms OK
+  [41/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 3] ... 30 terms OK
+  [42/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 4] ... 30 terms OK
+  [43/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 5] ... 22 terms OK
+  [44/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 6] ... 28 terms OK
+  [45/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 7] ... 30 terms OK
+  [46/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 8] ... 30 terms OK
+  [47/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 9] ... 28 terms OK
+  [48/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 10] ... 30 terms OK
+  [49/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11] ... 30 terms OK
+  [50/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 12] ... 30 terms OK
+  [51/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 13] ... 30 terms OK
+  [52/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 14] ... 30 terms OK
+  [53/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 15] ... 30 terms OK
+  [54/106] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 16] ... 28 terms OK
+  [55/106] 安全加速SDK产品介绍v20210326.pptx [part 1] ... 30 terms OK
+  [56/106] 安全加速SDK产品介绍v20210326.pptx [part 2] ... 30 terms OK
+  [57/106] 安全加速SDK产品介绍v20210326.pptx [part 3] ... 30 terms OK
+  [58/106] 安全加速SDK技术方案 v2.1 20210128.pdf [part 1] ... 30 terms OK
+  [59/106] 安全加速SDK技术方案 v2.1 20210128.pdf [part 2] ... 29 terms OK
+  [60/106] 安全加速SDK技术方案 v2.1 20210128.pdf [part 3] ... 23 terms OK
+  [61/106] 安全加速SDK技术方案 v2.1 20210128.pdf [part 4] ... 29 terms OK
+  [62/106] 安全加速SDK技术方案 v2.1 20210128.pdf [part 5] ... 30 terms OK
+  [63/106] 安全加速SDK技术方案 v2.1 20210128.pdf [part 6] ... 30 terms OK
+  [64/106] 安全加速SDK技术方案 v2.1 20210128.pdf [part 7] ... 2 terms OK
+  [65/106] 安全服务一页纸.pdf ... 30 terms OK
+  [66/106] 白山YUNDUN安全服务整体介绍.pdf [part 1] ... 29 terms OK
+  [67/106] 白山YUNDUN安全服务整体介绍.pdf [part 2] ... 30 terms OK
+  [68/106] 白山YUNDUN安全服务整体介绍.pdf [part 3] ... 30 terms OK
+  [69/106] 白山YUNDUN安全服务整体介绍.pdf [part 4] ... 30 terms OK
+  [70/106] 白山YUNDUN安全服务整体介绍.pdf [part 5] ... 25 terms OK
+  [71/106] 白山YUNDUN安全服务整体介绍.pdf [part 6] ... 5 terms OK
+  [72/106] 白山云渗透测试报告模板（demo）.pdf ... 7 terms OK
+  [73/106] 白山云渗透测试服务技术白皮书.pdf [part 1] ... 28 terms OK
+  [74/106] 白山云渗透测试服务技术白皮书.pdf [part 2] ... 26 terms OK
+  [75/106] 白山云渗透测试服务技术白皮书.pdf [part 3] ... 14 terms OK
+  [76/106] 白山云渗透测试服务技术白皮书.pdf [part 4] ... 31 terms OK
+  [77/106] 白山云渗透测试服务技术白皮书.pdf [part 5] ... 30 terms OK
+  [78/106] 白山云渗透测试服务技术白皮书.pdf [part 6] ... 25 terms OK
+  [79/106] 白山云渗透测试服务技术白皮书.pdf [part 7] ... 33 terms OK
+  [80/106] 白山云渗透测试服务技术白皮书.pdf [part 8] ... 30 terms OK
+  [81/106] 白山云渗透测试服务技术白皮书.pdf [part 9] ... 30 terms OK
+  [82/106] 白山云渗透测试服务技术白皮书.pdf [part 10] ... 30 terms OK
+  [83/106] 白山云渗透测试服务技术白皮书.pdf [part 11] ... 30 terms OK
+  [84/106] 白山云渗透测试服务技术白皮书.pdf [part 12] ... 13 terms OK
+  [85/106] 白山云渗透测试服务方案.pptx [part 1] ... 30 terms OK
+  [86/106] 白山云渗透测试服务方案.pptx [part 2] ... 30 terms OK
+  [87/106] 白山云渗透测试服务方案.pptx [part 3] ... 30 terms OK
+  [88/106] 白山云渗透测试服务方案.pptx [part 4] ... 30 terms OK
+  [89/106] 白山云渗透测试服务方案.pptx [part 5] ... 30 terms OK
+  [90/106] 白山云渗透测试服务方案.pptx [part 6] ... 30 terms OK
+  [91/106] 白山云渗透测试服务方案.pptx [part 7] ... 10 terms OK
+  [92/106] 白山云零信任Access2.0.pdf [part 1] ... 30 terms OK
+  [93/106] 白山云零信任Access2.0.pdf [part 2] ... 30 terms OK
+  [94/106] 白山云零信任Access2.0.pdf [part 3] ... 20 terms OK
+  [95/106] 白山云零信任Access2.0.pdf [part 4] ... 30 terms OK
+  [96/106] 白山云零信任Access2.0.pdf [part 5] ... 30 terms OK
+  [97/106] 白山云零信任Access2.0.pdf [part 6] ... 30 terms OK
+  [98/106] 白山云零信任Access2.0.pdf [part 7] ... 31 terms OK
+  [99/106] 白山云零信任Access2.0.pdf [part 8] ... 30 terms OK
+  [100/106] 白山云零信任Access2.0竞品比对.pdf ... 3 terms OK
+  [101/106] 白山云零信任客户案例概览-20221205.pdf [part 1] ... 30 terms OK
+  [102/106] 白山云零信任客户案例概览-20221205.pdf [part 2] ... 30 terms OK
+  [103/106] 白山互联网暴露面检测服务.pdf [part 1] ... 30 terms OK
+  [104/106] 白山互联网暴露面检测服务.pdf [part 2] ... 30 terms OK
+  [105/106] 白山互联网暴露面检测服务.pdf [part 3] ... 30 terms OK
+  [106/106] 白山互联网暴露面检测服务.pdf [part 4] ... 24 terms OK
+
+  Merging 106 LLM outputs...
+  Recovered 3 explicit contact endpoint(s) from source text
+
+[3/3] Dedup and save...
+  1532 terms saved to term_glossary.json
+
+Done. 106 prompt(s) in E:\work\doc2geo\clients\baishan8_17\knowledge\chunks\prompts

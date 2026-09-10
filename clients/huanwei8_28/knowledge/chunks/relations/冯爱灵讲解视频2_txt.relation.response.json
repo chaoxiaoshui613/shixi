@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "智慧化环卫平台:depends_on:作业完成率",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "作业完成率",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "首先，我们点开作业完成率，可以看见每一条道路的名称、额定趟数、实际完成趟数以及它最终的完成率。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:作业效果图",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "作业效果图",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击作业效果图，可以看见系统每隔3分钟就会进行抓拍。",
+      "category": "relation"
+    },
+    {
+      "id": "作业效果图:depends_on:抓拍",
+      "source": "作业效果图",
+      "relation": "depends_on",
+      "target": "抓拍",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击作业效果图，可以看见系统每隔3分钟就会进行抓拍。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:作业统计报表",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "作业统计报表",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "各项作业统计报表可以看见，酷蛙和艾瑞特两家公司的作业清扫完成率。",
+      "category": "relation"
+    },
+    {
+      "id": "作业统计报表:depends_on:月度考核",
+      "source": "作业统计报表",
+      "relation": "depends_on",
+      "target": "月度考核",
+      "confidence": "medium",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "平台每月还会形成一张报表。传统人工制作表格的话，我们需要两到三天。那么现在我们的数据直接在终端形成，方便督查人员进行月度考核。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:探测器",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "探测器",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "车辆加装探测器、传感器、摄像头，实时收集一线数据。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:传感器",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "传感器",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "车辆加装探测器、传感器、摄像头，实时收集一线数据。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:摄像头",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "摄像头",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "车辆加装探测器、传感器、摄像头，实时收集一线数据。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:云平台",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "云平台",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "云平台通过后台实时计算出有效内容，智慧化大屏实时呈现各项指标作业，云图模块正是这种工作模式的集中体现。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:智慧化大屏",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "智慧化大屏",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "云平台通过后台实时计算出有效内容，智慧化大屏实时呈现各项指标作业，云图模块正是这种工作模式的集中体现。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:云图模块",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "云图模块",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "云图模块正是这种工作模式的集中体现。",
+      "category": "relation"
+    },
+    {
+      "id": "云图模块:part_of:车辆围栏",
+      "source": "云图模块",
+      "relation": "part_of",
+      "target": "车辆围栏",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击车辆围栏按钮，能够自动框定作业范围，显示不同标段，划分并及时显示车辆点位。",
+      "category": "relation"
+    },
+    {
+      "id": "车辆围栏:depends_on:标段",
+      "source": "车辆围栏",
+      "relation": "depends_on",
+      "target": "标段",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "点击车辆围栏按钮，能够自动框定作业范围，显示不同标段，划分并及时显示车辆点位。",
+      "category": "relation"
+    },
+    {
+      "id": "作业云图:depends_on:保洁道路",
+      "source": "作业云图",
+      "relation": "depends_on",
+      "target": "保洁道路",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "通过读取云图，我们能够整体了解各保洁路段的完成趟数以及保洁趟数情况",
+      "category": "relation"
+    },
+    {
+      "id": "作业云图:depends_on:保洁趟次",
+      "source": "作业云图",
+      "relation": "depends_on",
+      "target": "保洁趟次",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "通过读取云图，我们能够整体了解各保洁路段的完成趟数以及保洁趟数情况",
+      "category": "relation"
+    },
+    {
+      "id": "作业云图:depends_on:完成率",
+      "source": "作业云图",
+      "relation": "depends_on",
+      "target": "完成率",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "具体显示不同时段的作业趟数、完成率，显示当天已经前往该区域作业的车辆等等。",
+      "category": "relation"
+    },
+    {
+      "id": "作业云图:depends_on:作业车辆",
+      "source": "作业云图",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "具体显示不同时段的作业趟数、完成率，显示当天已经前往该区域作业的车辆等等。",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:depends_on:作业云图",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "作业云图",
+      "confidence": "high",
+      "source_file": "冯爱灵讲解视频2.txt",
+      "context": "当我们借助作业云图整体研判后，我们就能够对症下药，通过各项细分模块进行分析数据背后所反映的问题",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1399,
+    "output_tokens": 1018,
+    "total_tokens": 2417,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4625,
+    "finish_reason": "stop"
+  }
+}

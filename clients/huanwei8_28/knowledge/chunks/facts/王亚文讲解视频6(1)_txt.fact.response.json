@@ -1,0 +1,166 @@
+{
+  "edges": [
+    {
+      "id": "cc009c21",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "作业云图",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "通过作业云图，我们可以直观看到南北标段的作业区域、车辆分布以及道路保洁作业进度",
+      "category": "capability",
+      "raw_target": "作业云图"
+    },
+    {
+      "id": "9cd53eb1",
+      "source": "作业云图",
+      "relation": "has_attribute",
+      "target": "不同颜色代表不同进度",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "不同的颜色代表不同的进度，绿色表示已完成作业，橙色表示正在作业中，灰色代表尚未作业",
+      "category": "attribute",
+      "raw_target": "不同颜色代表不同进度"
+    },
+    {
+      "id": "d8bf74dd",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看分时段作业趟数",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击某条道路，我们可以查看分时段作业趟数",
+      "category": "capability",
+      "raw_target": "查看分时段作业趟数"
+    },
+    {
+      "id": "6a09e482",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看道路基本信息及作业要求",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击右侧可以查看道路基本信息以及作业要求、当日额定趟数、完成套数以及覆盖率",
+      "category": "capability",
+      "raw_target": "查看道路基本信息及作业要求"
+    },
+    {
+      "id": "51e81f1d",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看作业路线",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击作业车辆查看作业路线",
+      "category": "capability",
+      "raw_target": "查看作业路线"
+    },
+    {
+      "id": "5a26f233",
+      "source": "云平台",
+      "relation": "uses",
+      "target": "自动识别",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "系统对车辆进行自动识别，每5秒更新一次轨迹",
+      "category": "architecture",
+      "raw_target": "自动识别"
+    },
+    {
+      "id": "05e18698",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "每5秒更新一次轨迹",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "系统对车辆进行自动识别，每5秒更新一次轨迹",
+      "category": "attribute",
+      "raw_target": "每5秒更新一次轨迹"
+    },
+    {
+      "id": "304be58d",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "每3分钟进行一次抓拍",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "车辆在作业过程中，系统会每3分钟进行一次抓拍",
+      "category": "attribute",
+      "raw_target": "每3分钟进行一次抓拍"
+    },
+    {
+      "id": "cfb58a64",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "自动分析空保或质量不达标行为",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "对拍到的图片会进行自动分析是否有空保或存在质量不达标的行为",
+      "category": "capability",
+      "raw_target": "自动分析空保或质量不达标行为"
+    },
+    {
+      "id": "efe80bcc",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "日台账查看出车数据",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "进入页面选择日台账。可以查看两家公司每日的出车数据",
+      "category": "capability",
+      "raw_target": "日台账查看出车数据"
+    },
+    {
+      "id": "429c379a",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "按组织机构查看数据",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "也可以通过组织机构选择公司查看相应数据",
+      "category": "capability",
+      "raw_target": "按组织机构查看数据"
+    },
+    {
+      "id": "18dfac6b",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "查看车辆出勤及工作时长数据",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "可以看到该公司所有车辆的上班时间、下班时间、行驶里程、工出勤时长、工作时长、作业时长等数据",
+      "category": "capability",
+      "raw_target": "查看车辆出勤及工作时长数据"
+    },
+    {
+      "id": "e1e537d9",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "数据导入下载备份",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "最后这些信息都能通过导入下载至电脑备份查看",
+      "category": "capability",
+      "raw_target": "数据导入下载备份"
+    },
+    {
+      "id": "c61d34f0",
+      "source": "合肥小环物联科技有限公司",
+      "relation": "provides",
+      "target": "智慧环卫信息化建设引擎",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "今天我要讲解的内容是智慧环卫环卫信息化建设引擎",
+      "category": "capability",
+      "raw_target": "智慧环卫信息化建设引擎"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2082,
+    "output_tokens": 951,
+    "total_tokens": 3033,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4155,
+    "finish_reason": "stop"
+  }
+}

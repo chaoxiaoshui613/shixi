@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "input_sections": "E:\\work\\doc2geo\\clients\\baishan8_17\\knowledge\\chunks\\text_sections.json",
+  "routed_sections": "E:\\work\\doc2geo\\clients\\baishan8_17\\knowledge\\chunks\\routed_text_sections.json",
+  "summary": {
+    "full": 16,
+    "brief": 7,
+    "fallback_full": 0
+  },
+  "documents": [
+    {
+      "source_file": "08-云盾Web安全加速.pptx",
+      "title": "08-云盾Web安全加速",
+      "input_sections": 52,
+      "output_sections": 52,
+      "mode": "full",
+      "document_type": "产品介绍与公司简介演示文稿",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是云盾Web安全加速的产品介绍演示文稿，包含公司简介、发展历程、产品功能（如Web应用防火墙、CDN加速、抗DDoS等）以及客户案例，内容详细且包含多个独立的技术说明和功能描述，价值在于解释产品能力和公司背景，而非单一记录，因此选择full模式。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "4层业务接入操作手册.docx",
+      "title": "4层业务接入操作手册",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "操作手册",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是操作手册，包含如何接入四层业务的详细步骤、常见问题解答和代码修改方法，属于可复用的知识说明，而非单一记录。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "title": "CCRC信息安全安全运维服务资质-三级",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "信息安全服务资质认证证书",
+      "brief": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的信息系统安全运维服务资质三级认证证书，证书编号为CCRC-2025-ISV-SM3886，发证日期为2025年12月5日，有效期至2028年12月4日。",
+      "evidence": [
+        {
+          "sentence": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的信息系统安全运维服务资质三级认证证书，证书编号为CCRC-2025-ISV-SM3886，发证日期为2025年12月5日，有效期至2028年12月4日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "证书编号：CCRC-2025-ISV-SM3886"
+            },
+            {
+              "page_number": 1,
+              "text": "信息系统安全运维服务资质符合 CCRC-1SV-C01:2025 《信息安全服务规范》 CCRC-1SV-R01:2025《信息安全服务资质认证实施规则》三级服务资质要求"
+            },
+            {
+              "page_number": 1,
+              "text": "发证日期:2025年12月5日 有效期至：2028年12月4日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档为单一证书，记录了一项资质认证的授予，属于单条记录证据，适合简要概括。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "title": "CCRC信息安全应急处理服务资质-三级",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "信息安全服务资质认证证书",
+      "brief": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的CCRC信息安全应急处理服务资质三级认证，证书编号为CCRC-2025-ISV-ER-1307，有效期至2028年12月4日。",
+      "evidence": [
+        {
+          "sentence": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的CCRC信息安全应急处理服务资质三级认证，证书编号为CCRC-2025-ISV-ER-1307，有效期至2028年12月4日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "证书编号：CCRC-2025-ISV-ER-1307"
+            },
+            {
+              "page_number": 1,
+              "text": "信息安全应急处理服务资质符合\nCCRC-1SV-C01:2025 《信息安全服务规范》\nCCRC-1SV-R01:2025《信息安全服务资质认证实施规则》三级服务资质要求"
+            },
+            {
+              "page_number": 1,
+              "text": "发证日期:2025年12月5日\n有效期至：2028年12月4日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档为单一证书，记录了一项资质认证的授予事实，属于单记录证据文档，应选择brief模式。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "title": "CCRC信息安全风险评估服务资质-三级",
+      "input_sections": 2,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "信息安全服务资质认证证书",
+      "brief": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的信息安全风险评估服务资质三级认证证书，证书编号为CCRC-2025-1SV-RA2879，发证日期为2025年12月5日，有效期至2028年12月4日。",
+      "evidence": [
+        {
+          "sentence": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的信息安全风险评估服务资质三级认证证书，证书编号为CCRC-2025-1SV-RA2879，发证日期为2025年12月5日，有效期至2028年12月4日。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "证书编号：CCRC-2025-1SV-RA2879"
+            },
+            {
+              "page_number": 1,
+              "text": "信息安全风险评估服务资质符合\nCCRC-1SV-C01:2025 《信息安全服务规范》\nCCRC-1SV-R01:2025《信息安全服务资质认证实施规则》三级服务资质要求"
+            },
+            {
+              "page_number": 1,
+              "text": "发证日期:2025年12月5日\n有效期至：2028年12月4日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文件是一份资质认证证书，核心事实是某公司获得特定服务资质认证，属于单记录证据文档，适合简要概括。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "title": "demo用例漏扫报告模板",
+      "input_sections": 9,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "YUNDUN Web漏洞扫描报告",
+      "brief": "该报告为上海云盾信息技术有限公司生成的YUNDUN Web漏洞扫描报告，针对目标站点rsbot.lvluoyun.com进行扫描，共发现10个漏洞（高危1个、中危1个、低危6个、信息2个），扫描模式为web全面扫描，执行方式为立即扫描。",
+      "evidence": [
+        {
+          "sentence": "该报告为上海云盾信息技术有限公司生成的YUNDUN Web漏洞扫描报告，针对目标站点rsbot.lvluoyun.com进行扫描，共发现10个漏洞（高危1个、中危1个、低危6个、信息2个），扫描模式为web全面扫描，执行方式为立即扫描。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "本报告由上海云盾信息技术有限公司生成，如果您对报告有任何疑问，可联系：021-60310101"
+            },
+            {
+              "page_number": 2,
+              "text": "账号为漏洞类型；1208010487@qq.com为高危：1。"
+            },
+            {
+              "page_number": 2,
+              "text": "账号为漏洞数量；1208010487@qq.com为43。"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档是单个目标站点的漏洞扫描报告，核心结果是漏洞统计和等级分布，属于单记录证据文档，适合简要概括。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "SDK接入流程v2.3.pdf",
+      "title": "SDK接入流程v2.3",
+      "input_sections": 15,
+      "output_sections": 15,
+      "mode": "full",
+      "document_type": "SDK接入流程",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a technical integration guide explaining the SDK access process, including configuration steps, integration flow, platform-specific examples, and acceptance criteria. Its value lies in the detailed procedural instructions and reusable knowledge for developers, not in a single record or result.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "title": "Web安全加速技术白皮书 v2.0 20200423",
+      "input_sections": 49,
+      "output_sections": 49,
+      "mode": "full",
+      "document_type": "技术白皮书",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是Web安全加速产品的技术白皮书，详细介绍了产品架构、功能模块和技术实现，包括漏洞入侵防御、Web蜜网、内容安全、精准访问控制、ADS和CDN加速等，内容包含大量技术细节和操作指南，属于知识性文档，应完整保留。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "Web安全加速操作手册.pdf",
+      "title": "Web安全加速操作手册",
+      "input_sections": 127,
+      "output_sections": 127,
+      "mode": "full",
+      "document_type": "操作手册",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是Web安全加速产品的详细操作手册，包含产品说明、定位、特色、快速接入步骤、功能详解（如业务列表、分组管理、预热刷新、配置模板、证书管理、任务列表、统计报表、操作记录等），内容详尽，具有操作指导价值，属于需要保留完整内容的文档。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "Web安全加速解决方案.pdf",
+      "title": "Web安全加速解决方案",
+      "input_sections": 44,
+      "output_sections": 44,
+      "mode": "full",
+      "document_type": "产品解决方案",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是白山云Web安全加速解决方案的完整介绍，包含公司概况、产品功能、应用场景、客户案例等大量独立有用的信息，价值在于解释产品能力和展示实践，而非单一记录，因此选择full模式。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "title": "XXX公司互联网暴露面检测报告模版",
+      "input_sections": 8,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "互联网暴露面检测报告模版",
+      "brief": "该文档为XXX公司互联网暴露面检测报告模版，概述了检测发现的风险资产、风险分布及收敛处置建议，并附有详细数据附件。",
+      "evidence": [
+        {
+          "sentence": "该文档为XXX公司互联网暴露面检测报告模版，概述了检测发现的风险资产、风险分布及收敛处置建议，并附有详细数据附件。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "2023年1月1日，我司对XXX公司进行了互联网暴露面检测，目前发现XXX个相关资产。"
+            },
+            {
+              "page_number": 1,
+              "text": "本次检测共发现信息资产数据XXX条，通过人工风险识别后，发现有XXX个高风险资产，XXX个中风险资产。"
+            },
+            {
+              "page_number": 1,
+              "text": "详情见附件：《XXX公司-信息系统数据.xlsx》"
+            }
+          ]
+        }
+      ],
+      "reason": "文档是报告模板，核心是记录检测结果和处置建议，属于单条记录，无需提取具体条目。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx",
+      "title": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710",
+      "input_sections": 21,
+      "output_sections": 21,
+      "mode": "full",
+      "document_type": "事实清单与资料补充需求",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是云盾信息GEO内容建设的事实清单与资料补充需求，包含大量企业基础信息、产品体系、应用场景、案例、知识产权、竞品信息等详细条目，价值在于其具体内容而非单一记录，因此选择full模式。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "安全加速SDK产品介绍v20210326.pptx",
+      "title": "安全加速SDK产品介绍v20210326",
+      "input_sections": 7,
+      "output_sections": 7,
+      "mode": "full",
+      "document_type": "product introduction",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a product introduction for a security acceleration SDK, containing detailed explanations of features, architecture, advantages, and customer cases. It provides reusable knowledge about the product's capabilities and includes multiple independently useful entries such as specific customer scenarios and technical details. Therefore, it should be preserved in full.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf",
+      "title": "安全加速SDK技术方案 v2.1 20210128",
+      "input_sections": 27,
+      "output_sections": 27,
+      "mode": "full",
+      "document_type": "技术方案",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是安全加速SDK的详细技术方案，包含防护能力、优势、应用场景、用户案例和接入流程等大量具体信息，价值在于解释产品能力和提供多个独立案例，适合完整保留。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "安全服务一页纸.pdf",
+      "title": "安全服务一页纸",
+      "input_sections": 11,
+      "output_sections": 11,
+      "mode": "full",
+      "document_type": "安全服务介绍",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是安全服务产品介绍，包含服务类别、优势、客户案例等多项独立信息，价值在于解释服务内容和展示案例，而非单一记录。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "title": "白山YUNDUN安全服务整体介绍",
+      "input_sections": 88,
+      "output_sections": 88,
+      "mode": "full",
+      "document_type": "",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a comprehensive service introduction and portfolio presentation for Baishan YUNDUN security services. It contains detailed descriptions of multiple service categories (consulting, monitoring, emergency response, training), specific service offerings, methodologies, and customer testimonials. The value lies in explaining the full range of services and capabilities, not in a single record. Therefore, 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "title": "白山云渗透测试报告模板（demo）",
+      "input_sections": 37,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "渗透测试报告模板",
+      "brief": "该文档是白山云科技提供的渗透测试报告模板（demo），用于记录对XX公司XX系统的渗透测试过程与结果，包含测试声明、概述、步骤、漏洞详情及安全建议等章节。",
+      "evidence": [
+        {
+          "sentence": "该文档是白山云科技提供的渗透测试报告模板（demo），用于记录对XX公司XX系统的渗透测试过程与结果，包含测试声明、概述、步骤、漏洞详情及安全建议等章节。",
+          "evidence": [
+            {
+              "page_number": 1,
+              "text": "# XX公司XX系统渗透测试报告"
+            },
+            {
+              "page_number": 4,
+              "text": "本次针对 xxx官网xx端进行渗透测试，白山云科技渗透测试小组于xxxx年xx月xx 日-xxxx年xx月xx 日，对 XX 系统进行了渗透测试工作，发现安全漏洞共计xxx个，高风险漏洞x个，中风险漏洞x个，低风险漏洞x个。"
+            },
+            {
+              "page_number": 1,
+              "text": "贵州白山云科技有限公司2023 年 xx 月 xx 日"
+            }
+          ]
+        }
+      ],
+      "reason": "该文档为渗透测试报告模板，主要价值在于提供报告的结构和格式，而非具体测试结果或可复用的知识内容，因此选择brief模式。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "title": "白山云渗透测试服务技术白皮书",
+      "input_sections": 71,
+      "output_sections": 71,
+      "mode": "full",
+      "document_type": "技术白皮书",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是白山云渗透测试服务的技术白皮书，详细介绍了服务概述、实施标准、服务内容、方法论、工具及服务输出等，包含大量可复用的知识和技术细节，价值在于其解释性内容，而非单一记录。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "白山云渗透测试服务方案.pptx",
+      "title": "白山云渗透测试服务方案",
+      "input_sections": 18,
+      "output_sections": 18,
+      "mode": "full",
+      "document_type": "service proposal",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a detailed service proposal for penetration testing, containing extensive technical details, service processes, case studies, and specific checklists. Its value lies in the comprehensive explanation of the service offering, not just a single record. Therefore, it should be preserved in full.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "白山云零信任Access2.0.pdf",
+      "title": "白山云零信任Access2.0",
+      "input_sections": 127,
+      "output_sections": 127,
+      "mode": "full",
+      "document_type": "产品解决方案介绍",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是白山云零信任Access2.0的产品介绍，包含背景挑战、解决方案、应用场景、实践案例及公司介绍，内容详细且包含多个独立章节，价值在于解释产品能力和应用，而非单一记录。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "白山云零信任Access2.0竞品比对.pdf",
+      "title": "白山云零信任Access2.0竞品比对",
+      "input_sections": 21,
+      "output_sections": 1,
+      "mode": "brief",
+      "document_type": "竞品比对",
+      "brief": "该文档为白山云零信任Access2.0的竞品比对材料，对比了其与传统VPN及其他零信任产品的差异，并介绍了产品特性、优势及获得的认证荣誉。",
+      "evidence": [
+        {
+          "sentence": "该文档为白山云零信任Access2.0的竞品比对材料，对比了其与传统VPN及其他零信任产品的差异，并介绍了产品特性、优势及获得的认证荣誉。",
+          "evidence": [
+            {
+              "page_number": 2,
+              "text": "白山云零信任PK传统VPN"
+            },
+            {
+              "page_number": 5,
+              "text": "白山云零信任特性"
+            },
+            {
+              "page_number": 9,
+              "text": "2021年可信云，白山云获评：先进级 广域网用户零信任访问代表厂商 AAA级"
+            }
+          ]
+        }
+      ],
+      "reason": "文档主要是一份产品宣传和对比材料，核心信息是白山云零信任产品的优势及认证，属于单条记录，无需提取详细条目。",
+      "decision_source": "llm",
+      "validation_status": "pass",
+      "validation_warnings": []
+    },
+    {
+      "source_file": "白山云零信任客户案例概览-20221205.pdf",
+      "title": "白山云零信任客户案例概览-20221205",
+      "input_sections": 48,
+      "output_sections": 48,
+      "mode": "full",
+      "document_type": "客户案例概览",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是白山云零信任产品的客户案例概览，包含多个不同行业客户的详细案例、应用场景、实现效果、产品能力、服务优势及公司介绍，内容具有独立的知识价值，适合完整保留。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "title": "白山互联网暴露面检测服务",
+      "input_sections": 47,
+      "output_sections": 47,
+      "mode": "full",
+      "document_type": "服务介绍与案例汇编",
+      "brief": "",
+      "evidence": [],
+      "reason": "文档包含服务体系的详细表格、风险分析、案例介绍及客户感谢信等多部分内容，价值在于解释服务内容和展示具体案例，而非单一记录。",
+      "decision_source": "llm"
+    }
+  ]
+}

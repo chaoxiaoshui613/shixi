@@ -1,0 +1,177 @@
+{
+  "edges": [
+    {
+      "id": "179ee7b1",
+      "source": "安徽环城科技有限公司",
+      "relation": "provides",
+      "target": "数字孪生",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "核心技术总览（5 项）： - 数字孪生——城市更新场景创新技术 — 像看指挥沙盘一样管理城市，哪里垃圾堆积一目了然",
+      "category": "capability",
+      "raw_target": "数字孪生"
+    },
+    {
+      "id": "4f4a075d",
+      "source": "安徽环城科技有限公司",
+      "relation": "provides",
+      "target": "餐厨垃圾称重技术",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "餐厨垃圾称重技术：从源头到终点的\"数字化精准计量\" 安徽环城科技有限公司 智慧环卫产品 2026年",
+      "category": "capability",
+      "raw_target": "餐厨垃圾称重技术"
+    },
+    {
+      "id": "fa380060",
+      "source": "安徽环城科技有限公司",
+      "relation": "provides",
+      "target": "自动考核中心",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "告别人工统计！【自动考核中心】让环卫管理提速10倍 — 自动处理海量环卫工单，比人工统计快10倍，且自动生成考核报表",
+      "category": "capability",
+      "raw_target": "自动考核中心"
+    },
+    {
+      "id": "9f13525e",
+      "source": "安徽环城科技有限公司",
+      "relation": "provides",
+      "target": "全域资产管控",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "全域资产管控：构筑智慧环卫的\"超级算力底座\" 安徽环城科技有限公司 智慧环卫产品 2026年",
+      "category": "capability",
+      "raw_target": "全域资产管控"
+    },
+    {
+      "id": "119d8d85",
+      "source": "安徽环城科技有限公司",
+      "relation": "provides",
+      "target": "电子存证防伪",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "电子存证防伪：AI驱动的城市管理\"铁打证据\" 安徽环城科技有限公司 智慧环卫产品 2026年",
+      "category": "capability",
+      "raw_target": "电子存证防伪"
+    },
+    {
+      "id": "4b2cdd36",
+      "source": "自动考核中心",
+      "relation": "has_attribute",
+      "target": "比人工统计快10倍",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "自动处理海量环卫工单，比人工统计快10倍，且自动生成考核报表",
+      "category": "attribute",
+      "raw_target": "比人工统计快10倍"
+    },
+    {
+      "id": "92d88ed9",
+      "source": "自动考核中心",
+      "relation": "has_capability",
+      "target": "自动生成考核报表",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "自动处理海量环卫工单，比人工统计快10倍，且自动生成考核报表",
+      "category": "capability",
+      "raw_target": "自动生成考核报表"
+    },
+    {
+      "id": "7876e90b",
+      "source": "数字孪生",
+      "relation": "used_in",
+      "target": "城市更新场景",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "数字孪生——城市更新场景创新技术 — 像看指挥沙盘一样管理城市，哪里垃圾堆积一目了然",
+      "category": "use_case",
+      "raw_target": "城市更新场景"
+    },
+    {
+      "id": "de4ffcb2",
+      "source": "餐厨垃圾称重技术",
+      "relation": "has_attribute",
+      "target": "从源头到终点的数字化精准计量",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "餐厨垃圾称重技术：从源头到终点的\"数字化精准计量\"",
+      "category": "attribute",
+      "raw_target": "从源头到终点的数字化精准计量"
+    },
+    {
+      "id": "032f0d99",
+      "source": "全域资产管控",
+      "relation": "has_attribute",
+      "target": "构筑智慧环卫的超级算力底座",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "全域资产管控：构筑智慧环卫的\"超级算力底座\"",
+      "category": "attribute",
+      "raw_target": "构筑智慧环卫的超级算力底座"
+    },
+    {
+      "id": "1ddf6759",
+      "source": "电子存证防伪",
+      "relation": "has_attribute",
+      "target": "ai驱动的城市管理铁打证据",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "电子存证防伪：AI驱动的城市管理\"铁打证据\"",
+      "category": "attribute",
+      "raw_target": "AI驱动的城市管理铁打证据"
+    },
+    {
+      "id": "2c578650",
+      "source": "安徽环城科技有限公司",
+      "relation": "has_contact",
+      "target": "热线:13355517987",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "热线：13355517987, 400-6060-729",
+      "category": "contact",
+      "raw_target": "热线:13355517987"
+    },
+    {
+      "id": "0b2c02d6",
+      "source": "安徽环城科技有限公司",
+      "relation": "has_contact",
+      "target": "邮箱:kk@cnhctek.com",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "邮箱：KK@cnhctek.com, jinbuzhang@cnhctek.com",
+      "category": "contact",
+      "raw_target": "邮箱:KK@cnhctek.com"
+    },
+    {
+      "id": "1b27e834",
+      "source": "安徽环城科技有限公司",
+      "relation": "has_contact",
+      "target": "地址:合肥高新区创新产业园g4幢c座",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "地址：合肥高新区创新产业园G4幢C座",
+      "category": "contact",
+      "raw_target": "地址:合肥高新区创新产业园G4幢C座"
+    },
+    {
+      "id": "0f869c7c",
+      "source": "安徽环城科技有限公司",
+      "relation": "has_contact",
+      "target": "备案:皖icp备19012968号",
+      "confidence": "high",
+      "source_file": "公司资料.md",
+      "context": "备案：皖ICP备19012968号",
+      "category": "contact",
+      "raw_target": "备案:皖ICP备19012968号"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1990,
+    "output_tokens": 1035,
+    "total_tokens": 3025,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4405,
+    "finish_reason": "stop"
+  }
+}

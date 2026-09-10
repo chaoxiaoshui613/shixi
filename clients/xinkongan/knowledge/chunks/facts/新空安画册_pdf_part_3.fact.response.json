@@ -1,0 +1,353 @@
+{
+  "edges": [
+    {
+      "id": "983de16b",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "黑、白名单智能管理",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "支持将合规无人机、单位/个人登记信息纳入白名单，系统自动放行，保障正常作业不受影响。将违规高风险目标纳入黑名单，触发自动告警，目标出现即启动分级响应，实现精准防控。",
+      "category": "capability",
+      "raw_target": "黑、白名单智能管理"
+    },
+    {
+      "id": "33c8d24f",
+      "source": "新空安",
+      "relation": "supports",
+      "target": "联合行动协同处置",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "联合行动可直接关联反制设备，在行动指挥页面中展示设备状态、覆盖范围与目标信息，并支持现场一键发起反制，实现空地协同作战。",
+      "category": "capability",
+      "raw_target": "联合行动协同处置"
+    },
+    {
+      "id": "6a727d3c",
+      "source": "新空安",
+      "relation": "complies_with",
+      "target": "双网双平台架构",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "为满足公安体系严格的网络安全与数据合规要求，平台创新构建 “公安网 + 移动警务网” 双网双平台架构 ，通过安全网闸实现物理隔离、数据同步与指令转发。",
+      "category": "compliance",
+      "raw_target": "双网双平台架构"
+    },
+    {
+      "id": "32fbd273",
+      "source": "新空安",
+      "relation": "uses",
+      "target": "安全网闸",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "通过安全网闸实现物理隔离、数据同步与指令转发，在保障安全合规的前提下，实现 “一套体系、两网运行、业务协同”。",
+      "category": "architecture",
+      "raw_target": "安全网闸"
+    },
+    {
+      "id": "e58052dc",
+      "source": "移动作业平台",
+      "relation": "provides",
+      "target": "设备管理、实时图传、航线下发、ai识别、直播推流、电子围栏",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "对接无人机与智能机场，实现设备管理、实时图传、航线下发、AI 识别、直播推流、电子围栏等前端作业能力。",
+      "category": "capability",
+      "raw_target": "设备管理、实时图传、航线下发、AI识别、直播推流、电子围栏"
+    },
+    {
+      "id": "06a98df8",
+      "source": "算法中台",
+      "relation": "provides",
+      "target": "前端ai识别、数据采集与回传",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "支撑前端 AI 识别、数据采集与回传，为公安网侧提供现场数据支撑。",
+      "category": "capability",
+      "raw_target": "前端AI识别、数据采集与回传"
+    },
+    {
+      "id": "5d961fd1",
+      "source": "数据平台",
+      "relation": "provides",
+      "target": "数据采集与回传",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "支撑前端 AI 识别、数据采集与回传，为公安网侧提供现场数据支撑。",
+      "category": "capability",
+      "raw_target": "数据采集与回传"
+    },
+    {
+      "id": "2668ee88",
+      "source": "指挥调度中心",
+      "relation": "provides",
+      "target": "任务规划、空域管理、航迹监控、告警处置与远程控制",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "负责全平台任务规划、空域管理、航迹监控、告警处置与远程控制，实现对无人机的统一指挥调度。",
+      "category": "capability",
+      "raw_target": "任务规划、空域管理、航迹监控、告警处置与远程控制"
+    },
+    {
+      "id": "1dfbe4eb",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "综合管控与数据中台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "整合航迹、空域、任务、告警等全维度数据，支撑公安业务闭环管理；同时提供第三方系统接入能力，无缝对接接处警、GIS 平台等业务系统。",
+      "category": "capability",
+      "raw_target": "综合管控与数据中台"
+    },
+    {
+      "id": "b5af57cc",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "应急无人机解决方案",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "面向自然灾害、事故灾难等突发事件的应急救援场景，新空安提供\"侦察—通信—投送—评估\"全流程的应急无人机解决方案。",
+      "category": "capability",
+      "raw_target": "应急无人机解决方案"
+    },
+    {
+      "id": "9fc330ca",
+      "source": "红外热成像无人机",
+      "relation": "has_capability",
+      "target": "穿透烟雾定位火源",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "红外热成像无人机可穿透烟雾，精准定位火源位置和蔓延方向，实时监测火势发展态势。",
+      "category": "capability",
+      "raw_target": "穿透烟雾定位火源"
+    },
+    {
+      "id": "9c0a01a4",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "空中城管",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "针对违建巡查、工地监管、市容环境等城市精细化管理需求，新空安提供\"空中城管\"解决方案。",
+      "category": "capability",
+      "raw_target": "空中城管"
+    },
+    {
+      "id": "e8472a4c",
+      "source": "空中城管",
+      "relation": "uses",
+      "target": "ai自动比对",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "通过定期飞行巡查和AI自动比对，系统可及时发现违章搭建、施工扬尘、裸土未覆盖、建筑垃圾乱堆等问题。",
+      "category": "use_case",
+      "raw_target": "AI自动比对"
+    },
+    {
+      "id": "635cdb08",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "高速公路巡检方案",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "通过每隔约10公里布设机场，覆盖区域路段，由指挥端统一管理，实现无人化、自动化、智能化巡检。",
+      "category": "capability",
+      "raw_target": "高速公路巡检方案"
+    },
+    {
+      "id": "60552777",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "生态环保监测能力",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "新空安以无人机+AI技术赋能生态文明建设，为环保部门提供覆盖大气、水体、森林等多要素的立体化监测能力。",
+      "category": "capability",
+      "raw_target": "生态环保监测能力"
+    },
+    {
+      "id": "a68e713f",
+      "source": "气体传感器",
+      "relation": "used_in",
+      "target": "大气监测",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "无人机搭载气体传感器，可对PM2.5、SO2、NOx等污染物进行空间分布监测，精准定位污染源。",
+      "category": "use_case",
+      "raw_target": "大气监测"
+    },
+    {
+      "id": "3bd85f7e",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "山林草原巡护方案",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "解决森林火灾频发、非法砍伐盗猎、林地变化监测难等问题，应用于森林火灾智能巡检、自然灾害应急救援、林地变化监测等。",
+      "category": "capability",
+      "raw_target": "山林草原巡护方案"
+    },
+    {
+      "id": "0b8a6a8d",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "水利水务解决方案",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "新空安为水利部门提供覆盖河道巡检、排污口识别、非法采砂监测、防汛巡查等场景的无人机解决方案。",
+      "category": "capability",
+      "raw_target": "水利水务解决方案"
+    },
+    {
+      "id": "f4743e8d",
+      "source": "新空安",
+      "relation": "provides",
+      "target": "矿山管道巡检方案",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "聚焦矿山管道人工巡检效率低、数据信息化不足等问题，通过固定机库部署，实现全天候高频巡飞。",
+      "category": "capability",
+      "raw_target": "矿山管道巡检方案"
+    },
+    {
+      "id": "0097c08f",
+      "source": "伊春森工",
+      "relation": "uses",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "伊春森工带岭林业局公司使用大疆机场和新空安智能巡检系统，实现了“人机协同，空地互补”的森林防火数字化巡护模式。",
+      "category": "use_case",
+      "raw_target": "大疆机场"
+    },
+    {
+      "id": "2eb5c065",
+      "source": "伊春森工",
+      "relation": "uses",
+      "target": "新空安智能巡检平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "伊春森工带岭林业局公司使用大疆机场和新空安智能巡检系统，实现了“人机协同，空地互补”的森林防火数字化巡护模式。",
+      "category": "use_case",
+      "raw_target": "新空安智能巡检平台"
+    },
+    {
+      "id": "6bc0d6dd",
+      "source": "鄞江镇",
+      "relation": "uses",
+      "target": "无人机项目",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "鄞江镇将无人机项目与镇域基层治理进行了创新结合，以科技力量赋能乡村治理模式，向智能化、精细化转型升级。",
+      "category": "use_case",
+      "raw_target": "无人机项目"
+    },
+    {
+      "id": "4c3e7ea5",
+      "source": "合肥市一网统飞",
+      "relation": "has_event",
+      "target": "全国率先落地政务融合一网统飞平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "合肥市依托国际先进技术应用推进中心（合肥），全国率先落地政务融合“一网统飞”平台，实行统一建设、统一调度。",
+      "category": "event",
+      "raw_target": "全国率先落地政务融合一网统飞平台"
+    },
+    {
+      "id": "2f7abcdd",
+      "source": "新空安",
+      "relation": "has_event",
+      "target": "助力巢湖巡检工作",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "新空安无人机管理平台携手大疆机场守护巢湖沿岸，自动化巡检，解决地面巡检力量不足，提高水域管理数字化科技化水平。",
+      "category": "event",
+      "raw_target": "助力巢湖巡检工作"
+    },
+    {
+      "id": "27db30d2",
+      "source": "小岗村智慧乡村建设",
+      "relation": "has_event",
+      "target": "探索无人机技术推动数字乡村转型",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "小岗村积极探索无人机技术，推动传统乡村向数字乡村的转型，通过“无人机+”为乡镇综合治理提供了强有力的技术支持。",
+      "category": "event",
+      "raw_target": "探索无人机技术推动数字乡村转型"
+    },
+    {
+      "id": "2bad819d",
+      "source": "新空安",
+      "relation": "has_attribute",
+      "target": "覆盖32个省级行政区",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "32省级行政区覆盖",
+      "category": "attribute",
+      "raw_target": "覆盖32个省级行政区"
+    },
+    {
+      "id": "9ab839d4",
+      "source": "新空安",
+      "relation": "has_attribute",
+      "target": "320+客户项目落地",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "320+客户项目落地",
+      "category": "attribute",
+      "raw_target": "320+客户项目落地"
+    },
+    {
+      "id": "9d6bfd65",
+      "source": "新空安",
+      "relation": "has_attribute",
+      "target": "1600+saas平台用户",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "1600+SaaS平台用户",
+      "category": "attribute",
+      "raw_target": "1600+SaaS平台用户"
+    },
+    {
+      "id": "0ca66490",
+      "source": "新空安",
+      "relation": "has_attribute",
+      "target": "4000+合作渠道商",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "4000+合作渠道商",
+      "category": "attribute",
+      "raw_target": "4000+合作渠道商"
+    },
+    {
+      "id": "affcb44f",
+      "source": "新空安",
+      "relation": "has_attribute",
+      "target": "1200+无人机智能化机场",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "1200+无人机智能化机场",
+      "category": "attribute",
+      "raw_target": "1200+无人机智能化机场"
+    },
+    {
+      "id": "3a33a320",
+      "source": "新空安",
+      "relation": "has_contact",
+      "target": "技术咨询:19155120970",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf",
+      "context": "官方电话技术咨询:19155120970",
+      "category": "contact",
+      "raw_target": "技术咨询:19155120970"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 4528,
+    "output_tokens": 2527,
+    "total_tokens": 7055,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12655,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "称重喂食碗:is_a:饮水机",
+      "source": "称重喂食碗",
+      "relation": "is_a",
+      "target": "饮水机",
+      "confidence": "low",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "首款产品：称重喂食碗；2019.8.8 1.0代饮水机",
+      "category": "relation"
+    },
+    {
+      "id": "1.0代饮水机:is_a:饮水机",
+      "source": "1.0代饮水机",
+      "relation": "is_a",
+      "target": "饮水机",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "2019.8.8 1.0代饮水机",
+      "category": "relation"
+    },
+    {
+      "id": "素洁饮水机:is_a:饮水机",
+      "source": "素洁饮水机",
+      "relation": "is_a",
+      "target": "饮水机",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "素洁饮水机初期用户体验并非最佳",
+      "category": "relation"
+    },
+    {
+      "id": "素洁饮水机:depends_on:用户体验",
+      "source": "素洁饮水机",
+      "relation": "depends_on",
+      "target": "用户体验",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "素洁饮水机初期用户体验并非最佳，交期在即，为了将产品完善好",
+      "category": "relation"
+    },
+    {
+      "id": "称重喂食碗:depends_on:杨友明",
+      "source": "称重喂食碗",
+      "relation": "depends_on",
+      "target": "杨友明",
+      "confidence": "medium",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "首款产品：称重喂食碗；创始人杨友明（Youmi Yang）",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶:depends_on:杨友明",
+      "source": "储粮桶",
+      "relation": "depends_on",
+      "target": "杨友明",
+      "confidence": "medium",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "2022.8.10 全球爆款储粮桶研发成功；创始人杨友明先生和团队",
+      "category": "relation"
+    },
+    {
+      "id": "高新技术企业:synonym_of:高新技术企业认定",
+      "source": "高新技术企业",
+      "relation": "synonym_of",
+      "target": "高新技术企业认定",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "2023.1 取得高新技术企业认定至今",
+      "category": "relation"
+    },
+    {
+      "id": "高新技术企业认定:depends_on:高新技术企业",
+      "source": "高新技术企业认定",
+      "relation": "depends_on",
+      "target": "高新技术企业",
+      "confidence": "medium",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "2023.1 取得高新技术企业认定至今",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1736,
+    "output_tokens": 410,
+    "total_tokens": 2146,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2656,
+    "finish_reason": "stop"
+  }
+}

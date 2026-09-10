@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "审批权下放:depends_on:快慢哲学",
+      "source": "审批权下放",
+      "relation": "depends_on",
+      "target": "快慢哲学",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]",
+      "context": "李总的“快慢哲学”：常规事项快速批，战略事项慢思考（第一性原理、系统性风险、机会成本）。",
+      "category": "relation"
+    },
+    {
+      "id": "审批权下放:depends_on:第一性原理",
+      "source": "审批权下放",
+      "relation": "depends_on",
+      "target": "第一性原理",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]",
+      "context": "李总的“快慢哲学”：常规事项快速批，战略事项慢思考（第一性原理、系统性风险、机会成本）。",
+      "category": "relation"
+    },
+    {
+      "id": "审批权下放:depends_on:系统性风险",
+      "source": "审批权下放",
+      "relation": "depends_on",
+      "target": "系统性风险",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]",
+      "context": "李总的“快慢哲学”：常规事项快速批，战略事项慢思考（第一性原理、系统性风险、机会成本）。",
+      "category": "relation"
+    },
+    {
+      "id": "审批权下放:depends_on:机会成本",
+      "source": "审批权下放",
+      "relation": "depends_on",
+      "target": "机会成本",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]",
+      "context": "李总的“快慢哲学”：常规事项快速批，战略事项慢思考（第一性原理、系统性风险、机会成本）。",
+      "category": "relation"
+    },
+    {
+      "id": "敏捷协作实验:depends_on:ab岗",
+      "source": "敏捷协作实验",
+      "relation": "depends_on",
+      "target": "ab岗",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]",
+      "context": "高效执行（AB岗、一专多能）。",
+      "category": "relation"
+    },
+    {
+      "id": "敏捷协作实验:depends_on:一专多能",
+      "source": "敏捷协作实验",
+      "relation": "depends_on",
+      "target": "一专多能",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]",
+      "context": "高效执行（AB岗、一专多能）。",
+      "category": "relation"
+    },
+    {
+      "id": "集成电路专业高级工程师:is_a:技术职称",
+      "source": "集成电路专业高级工程师",
+      "relation": "is_a",
+      "target": "技术职称",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]",
+      "context": "技术职称；内容为4人晋升集成电路专业高级工程师；4人入选合肥市高层次人才。",
+      "category": "relation"
+    },
+    {
+      "id": "合肥市高层次人才:is_a:技术职称",
+      "source": "合肥市高层次人才",
+      "relation": "is_a",
+      "target": "技术职称",
+      "confidence": "low",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]",
+      "context": "技术职称；内容为4人晋升集成电路专业高级工程师；4人入选合肥市高层次人才。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1264,
+    "output_tokens": 598,
+    "total_tokens": 1862,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3390,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "cluster": "cluster_026",
+  "entity_count": 23,
+  "questions": [
+    {
+      "id": "semantic_cluster_026_denan_0",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What specific product categories and voltage ranges fall under the scope of DENAN, and what are the key testing requirements (e.g., safety standards, marking) for compliance?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'denan' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_eut_1",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the typical operating conditions (e.g., temperature, humidity, input power) under which the EUT is tested, and how are these conditions specified in the test plan?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'eut' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_ucispr_2",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What is the formula or method for calculating the CISPR expanded uncertainty (Ucispr), and what are the typical values for different test setups (e.g., radiated vs. conducted emissions)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ucispr' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_cdn_3",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the key specifications of a CDN (e.g., frequency range, impedance, coupling factor) and how do they affect the accuracy of conducted immunity tests?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cdn' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_r_s_4",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "Which specific R&S test instruments (e.g., EMI receivers, signal generators) are commonly used in EMC testing, and what are their key performance parameters (e.g., frequency range, measurement uncertainty)?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'r&s' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_ez_5",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the main features of EZ's EMI test software (e.g., automated test sequences, data analysis, report generation) and which test equipment does it support?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ez' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_db_6",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What is the mathematical relationship between dB and dBuV, and how is dB used to express gain or attenuation in EMC measurements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'db' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_na_7",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "In which contexts is 'N/A' used in test reports (e.g., not applicable, not available), and what criteria determine when a test item is marked as N/A?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'na' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_c_c_8",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What specific criteria or standards does 'C&C' refer to in EMC testing (e.g., pass/fail limits, measurement uncertainty considerations), and how are they applied?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'c&c' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_hut_9",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What is the full name of the HUT laboratory, what accreditations does it hold (e.g., ISO 17025), and what is the format of its test report numbering system?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'hut' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_emf_10",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the typical measurement methods and standards for EMF testing (e.g., frequency range, distance from source, averaging time) and what are the applicable exposure limits?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'emf' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_dbuv_11",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What is the conversion formula between dBuV and volts, and how is dBuV used to specify voltage levels in EMC measurements (e.g., conducted emissions limits)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'dbuv' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_rohs_12",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the specific restricted substances and maximum concentration values under the RoHS directive, and which product categories are exempt?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'rohs' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_n_d_13",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What is the difference between 'Not Detected' (N.D.) and 'Not Analyzed' (N.A.) in test reports, and how is the detection limit determined for reporting N.D.?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'n.d' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_mdl_14",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "How is the Method Detection Limit (MDL) calculated (e.g., based on standard deviation of replicates), and what factors influence its value for different analytes?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'mdl' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_n_a_15",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "Under what circumstances is a test item marked as 'Not Analyzed' (N.A.) in a report, and what documentation is required to justify this status?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'n.a' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_iso_16",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "Which specific ISO standards (e.g., ISO 9001, ISO 17025) are relevant to the organization, and what are the key requirements for maintaining certification?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iso' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_tuv_17",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What types of TUV certifications (e.g., TUV Rheinland, TUV SUD) are applicable to the organization, and what are the differences in their scopes and requirements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'tuv' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_iso9001_18",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the key clauses of ISO 9001:2015 (e.g., risk-based thinking, process approach) and how do they apply to a testing laboratory's quality management system?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iso9001' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_fcc_19",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the FCC certification procedures (e.g., SDoC, certification) and the key technical requirements (e.g., Part 15 limits) for different types of electronic devices?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'fcc' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_ukca_20",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the UKCA marking requirements (e.g., conformity assessment routes, technical documentation) and how do they differ from CE marking for products sold in Great Britain?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ukca' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_pse_21",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the PSE certification categories (e.g., specified electrical products vs. non-specified) and the key testing standards (e.g., DENAN) for compliance?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'pse' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_weee_22",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "What are the WEEE directive's requirements for product registration, marking, and recycling, and how do they apply to manufacturers and importers?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'weee' in cluster 'cluster_026'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1036,
+    "output_tokens": 1362,
+    "total_tokens": 2398,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10843
+  }
+}

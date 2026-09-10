@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "颂量itniotech:part_of:深圳市颂量科技有限公司",
+      "source": "颂量itniotech",
+      "relation": "part_of",
+      "target": "深圳市颂量科技有限公司",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量的总部坐落于中国创新之都深圳...深圳市颂量科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:运营商直连",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "运营商直连",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。重点优势资源国家与地区（运营商直连通道）",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:enhances:出海企业",
+      "source": "颂量itniotech",
+      "relation": "enhances",
+      "target": "出海企业",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:中国通信企业协会会员单位",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "中国通信企业协会会员单位",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：中国通信企业协会会员单位",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:云安全联盟大中华区会员单位",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "云安全联盟大中华区会员单位",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：云安全联盟大中华区会员单位",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:深圳市跨境电子商务协会理事单位",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "深圳市跨境电子商务协会理事单位",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：深圳市跨境电子商务协会理事单位",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:vasp证书",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "vasp证书",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：菲律宾VASP证书",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:印度尼西亚pse证书",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "印度尼西亚pse证书",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：印度尼西亚PSE证书",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:iso27001信息安全管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "iso27001信息安全管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：ISO27001信息安全管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:iso9001质量管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "iso9001质量管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：ISO9001质量管理体系认证",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1005,
+    "output_tokens": 543,
+    "total_tokens": 1548,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4281,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "cluster": "cluster_016",
+  "entity_count": 3,
+  "questions": [
+    {
+      "id": "semantic_cluster_016______actusservice_actustech_co_0",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "What types of inquiries should be directed to actusservice@actustech.com (e.g., technical support, sales, partnership, or general information), and what is the typical response time?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官方邮箱:actusservice@actustech.com' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______0551-65656245_1",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "What are the business hours and time zone for the hotline 0551-65656245, and does it support languages other than Chinese (e.g., English) for international callers?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '咨询热线:0551-65656245' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016____www_actustech_com_2",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "What products, services, or solutions are showcased on www.actustech.com, and does the website provide a client portal, documentation, or downloadable resources for existing customers?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官网:www.actustech.com' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______actusservice_actustech_co_3",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "How does the official email actusservice@actustech.com relate to other support channels (e.g., is it the primary escalation point, or are there dedicated emails for billing, HR, or technical issues)?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官方邮箱:actusservice@actustech.com' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______0551-65656245_4",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "Is 0551-65656245 a toll-free number, a local landline, or a VoIP line, and does it have any extension numbers for specific departments (e.g., sales, support, or after-hours emergency)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '咨询热线:0551-65656245' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016____www_actustech_com_5",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "What are the primary use cases for visiting www.actustech.com—such as checking product specifications, reading case studies, accessing investor relations, or submitting support tickets—and is the site optimized for mobile users?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官网:www.actustech.com' in cluster 'cluster_016'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 361,
+    "output_tokens": 443,
+    "total_tokens": 804,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3733
+  }
+}

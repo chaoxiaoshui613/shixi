@@ -1,0 +1,272 @@
+{
+  "edges": [
+    {
+      "id": "纵深安全加速:depends_on:waf",
+      "source": "纵深安全加速",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系...相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "纵深安全加速:depends_on:ddos防护",
+      "source": "纵深安全加速",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系...相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "纵深安全加速:depends_on:智能路由",
+      "source": "纵深安全加速",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系...相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "纵深安全加速:depends_on:智能备源",
+      "source": "纵深安全加速",
+      "relation": "depends_on",
+      "target": "智能备源",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系...相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "纵深安全加速:depends_on:运营可视化",
+      "source": "纵深安全加速",
+      "relation": "depends_on",
+      "target": "运营可视化",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系...相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源、7*24小时专家服务、运营可视化",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:调度算法",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "调度算法",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于自身充足的高防资源储备、优秀的调度算法、高效的回源优化以及定制平台级异构方案连续第四年中标了银联商务总公司互联网DDOS云防护综合接入服务采购项目",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:回源",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "回源",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于自身充足的高防资源储备、优秀的调度算法、高效的回源优化以及定制平台级异构方案连续第四年中标了银联商务总公司互联网DDOS云防护综合接入服务采购项目",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:高防",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于自身充足的高防资源储备、优秀的调度算法、高效的回源优化以及定制平台级异构方案连续第四年中标了银联商务总公司互联网DDOS云防护综合接入服务采购项目",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:waf",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、回源优化、定制化监控系统、平台级异构方案",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:智能备源",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "智能备源",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:智能路由",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:dns",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:depends_on:运营可视化",
+      "source": "ddos防护",
+      "relation": "depends_on",
+      "target": "运营可视化",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源、7*24小时专家服务、运营可视化",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:waf",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:ddos防护",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:智能路由",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:智能备源",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "智能备源",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:运营可视化",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "运营可视化",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源、7*24小时专家服务、运营可视化",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:回源",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "回源",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、回源优化、定制化监控系统、平台级异构方案",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:调度算法",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "调度算法",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于自身充足的高防资源储备、优秀的调度算法、高效的回源优化以及定制平台级异构方案连续第四年中标了银联商务总公司互联网DDOS云防护综合接入服务采购项目",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:高防",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于自身充足的高防资源储备、优秀的调度算法、高效的回源优化以及定制平台级异构方案连续第四年中标了银联商务总公司互联网DDOS云防护综合接入服务采购项目",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:dns",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "相关产品：WAF、DDoS防护、全站加速、智能路由、DNS防护、智能备源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:节点",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:源站",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "源站减压87%",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:enhances:互联网",
+      "source": "安全加速",
+      "relation": "enhances",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "白山基于全球1700+节点、80T储备带宽，通过自身技术力量和专属的专家团队为中国政府网构建纵深安全加速动态保障体系",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:enhances:生活服务",
+      "source": "安全加速",
+      "relation": "enhances",
+      "target": "生活服务",
+      "confidence": "low",
+      "source_file": "Web安全加速解决方案.pdf [part 7]",
+      "context": "银联商务...横跨零售批发、生活服务、金融地产、文旅教育、交通出行、医疗健康、政务公缴等多个行业",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1158,
+    "output_tokens": 1771,
+    "total_tokens": 2929,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7907,
+    "finish_reason": "stop"
+  }
+}

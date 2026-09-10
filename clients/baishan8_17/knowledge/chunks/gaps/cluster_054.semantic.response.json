@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_054",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_054______0",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "内容优化具体包括哪些优化手段（如压缩、缓存、转码）？针对不同内容类型（如视频、图片、网页）有哪些差异化策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内容优化' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_sase______1",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "SASE成熟度评估采用哪些等级或维度（如网络、安全、零信任）？评估结果如何指导企业制定SASE演进路线？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SASE成熟度能力' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054___________2",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "零信任安全能力评估涵盖哪些具体能力项（如身份认证、设备管理、微隔离）？评估框架是否基于行业标准（如NIST 800-207）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零信任安全能力评估' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_pop___3",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "PoP节点的全球分布情况如何？每个节点的带宽容量、并发连接数以及支持的主要协议（如HTTP/3、QUIC）有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PoP节点' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054________4",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "加密传输协议支持哪些具体协议（如TLS 1.3、IPsec、WireGuard）？在性能与安全性之间如何权衡？是否支持国密算法？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加密传输协议' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_saas_____5",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "SaaS应用加速支持哪些主流SaaS应用（如Office 365、Salesforce、Zoom）？针对不同应用的加速效果（如延迟降低、吞吐提升）如何量化？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SaaS应用加速' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_________6",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "多因子身份验证支持哪些认证因子（如短信、TOTP、生物识别）？是否支持条件访问策略（如基于风险的自适应认证）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多因子身份验证' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054________7",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "用户行为分析采用哪些技术（如UEBA、机器学习）？能检测哪些异常行为（如内部威胁、账号盗用）？误报率如何控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户行为分析' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_log4j2_8",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "针对Log4j2漏洞，边缘云平台提供了哪些具体防护措施（如虚拟补丁、WAF规则）？如何检测和阻断利用该漏洞的攻击？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LOG4J2' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_______9",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "边缘云平台的总体架构是怎样的？包含哪些核心组件（如边缘节点、控制平面、API网关）？如何实现资源调度和弹性扩展？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘云平台' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_________10",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "零信任安全接入的技术实现方式是什么（如SDP、ZTNA）？如何与现有身份管理系统（如AD、Okta）集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零信任安全接入' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054______11",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "分支组网支持哪些组网模式（如Hub-Spoke、Full Mesh）？如何实现分支间的安全通信和流量优化？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分支组网' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054________12",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "资源访问加速针对哪些资源类型（如静态文件、动态API）？加速效果如何衡量（如TTFB、下载速度）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '资源访问加速' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054________13",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "访问安全保障包含哪些安全功能（如DDoS防护、WAF、Bot管理）？如何与零信任策略联动？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访问安全保障' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054________14",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "访问服务审计记录哪些日志（如用户行为、访问时间、源IP）？日志保留期限和合规性（如等保、GDPR）如何满足？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访问服务审计' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_________15",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "可编程边缘网络提供哪些编程接口（如API、SDK）？支持哪些编程语言和开发框架？如何部署自定义逻辑？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可编程边缘网络' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_______16",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "混合边缘云如何整合不同边缘资源（如运营商边缘、自建边缘）？统一管理调度策略是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '混合边缘云' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054____serverless___17",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "云原生Serverless架构支持哪些函数运行时（如Node.js、Python）？如何与边缘云平台集成？冷启动延迟如何优化？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云原生Serverless架构' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_________18",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "云平台等级保护符合哪个等级（如等保三级）？具体通过了哪些安全测评？如何确保合规性？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云平台等级保护' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054_it___19",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "IT资产发现支持哪些资产类型（如IP、域名、云资源）？资产发现频率和准确性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IT资产' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054______20",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "移动应用暴露面检测支持哪些平台（如Android、iOS）？能检测哪些风险（如敏感权限、代码漏洞）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '移动应用' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054______21",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "平台代码暴露面检测如何识别代码泄露（如GitHub搜索）？检测范围包括哪些代码托管平台？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '平台代码' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054____22",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "文档暴露面检测能识别哪些敏感信息（如内部资料、客户数据）？支持哪些文档格式（如PDF、Word）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '文档' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054____23",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "云盘暴露面检测覆盖哪些云盘服务（如百度网盘、阿里云盘）？如何发现共享链接中的敏感数据？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云盘' in cluster 'cluster_054'"
+    },
+    {
+      "id": "semantic_cluster_054____24",
+      "gap_id": "semantic_cluster_054_cluster_054",
+      "question": "社区暴露面检测监控哪些平台（如GitHub、Stack Overflow）？如何识别泄露的凭证或内部信息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '社区' in cluster 'cluster_054'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1063,
+    "output_tokens": 1437,
+    "total_tokens": 2500,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11328
+  }
+}

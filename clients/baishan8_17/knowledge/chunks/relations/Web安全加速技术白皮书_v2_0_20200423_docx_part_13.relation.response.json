@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "主被动数据抓取技术:depends_on:爬虫技术",
+      "source": "主被动数据抓取技术",
+      "relation": "depends_on",
+      "target": "爬虫技术",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "主被动数据抓取技术可以解决现有技术中爬虫程序对业务系统链接解析覆盖率低、获取业务系统内容数据的完整度和效率低下、开发成本高的问题。",
+      "category": "relation"
+    },
+    {
+      "id": "主被动数据抓取技术:depends_on:超文本标记语言页面",
+      "source": "主被动数据抓取技术",
+      "relation": "depends_on",
+      "target": "超文本标记语言页面",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "根据主动爬取到的超文本标记语言页面（html页面）进行标签解析",
+      "category": "relation"
+    },
+    {
+      "id": "主被动数据抓取技术:depends_on:无头浏览器",
+      "source": "主被动数据抓取技术",
+      "relation": "depends_on",
+      "target": "无头浏览器",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "近些年，基于无头浏览器（Hearderless）的应用也越来越频繁，但此种方法需要通过浏览器加载和动态渲染页面，效率低下",
+      "category": "relation"
+    },
+    {
+      "id": "主被动数据抓取技术:depends_on:访问日志",
+      "source": "主被动数据抓取技术",
+      "relation": "depends_on",
+      "target": "访问日志",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "根据目标任务获取访问流量以及访问日志，对所述访问流量以及所述访问日志进行解析以确定所有的统一资源定位符",
+      "category": "relation"
+    },
+    {
+      "id": "主被动数据抓取技术:depends_on:url",
+      "source": "主被动数据抓取技术",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "根据目标任务获取访问流量以及访问日志，对所述访问流量以及所述访问日志进行解析以确定所有的统一资源定位符",
+      "category": "relation"
+    },
+    {
+      "id": "主被动数据抓取技术:depends_on:目标访问链接",
+      "source": "主被动数据抓取技术",
+      "relation": "depends_on",
+      "target": "目标访问链接",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "从所有的统一资源定位符中筛选出目标访问链接",
+      "category": "relation"
+    },
+    {
+      "id": "主被动数据抓取技术:depends_on:主动抓取消息队列",
+      "source": "主被动数据抓取技术",
+      "relation": "depends_on",
+      "target": "主动抓取消息队列",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "将所述源数据加入主动抓取消息队列进行任务消费以确定目标访问链接",
+      "category": "relation"
+    },
+    {
+      "id": "爬虫技术:depends_on:超文本标记语言页面",
+      "source": "爬虫技术",
+      "relation": "depends_on",
+      "target": "超文本标记语言页面",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "根据主动爬取到的超文本标记语言页面（html页面）进行标签解析",
+      "category": "relation"
+    },
+    {
+      "id": "爬虫技术:competes_with:主被动数据抓取技术",
+      "source": "爬虫技术",
+      "relation": "competes_with",
+      "target": "主被动数据抓取技术",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "主被动数据抓取技术可以解决现有技术中爬虫程序对业务系统链接解析覆盖率低、获取业务系统内容数据的完整度和效率低下、开发成本高的问题。",
+      "category": "relation"
+    },
+    {
+      "id": "无头浏览器:depends_on:超文本标记语言页面",
+      "source": "无头浏览器",
+      "relation": "depends_on",
+      "target": "超文本标记语言页面",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "基于无头浏览器（Hearderless）的应用也越来越频繁，但此种方法需要通过浏览器加载和动态渲染页面",
+      "category": "relation"
+    },
+    {
+      "id": "互联网:depends_on:爬虫技术",
+      "source": "互联网",
+      "relation": "depends_on",
+      "target": "爬虫技术",
+      "confidence": "low",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 13]",
+      "context": "随着互联网的高速发展以及信息的爆炸式增长，网页技术日新月异，一直被广泛使用爬虫技术逐渐难以适应新的需求",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1121,
+    "output_tokens": 736,
+    "total_tokens": 1857,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4125,
+    "finish_reason": "stop"
+  }
+}

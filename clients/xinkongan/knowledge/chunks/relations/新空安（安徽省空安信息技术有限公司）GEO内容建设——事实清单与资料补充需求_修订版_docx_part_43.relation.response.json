@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "新空安云警系统:is_a:新空安",
+      "source": "新空安云警系统",
+      "relation": "is_a",
+      "target": "新空安",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]",
+      "context": "表格26中列出新空安云警系统为软件产品，属于新空安公司产品体系，且新空安平台为新空安公司的无人机管理平台。",
+      "category": "relation"
+    },
+    {
+      "id": "融合多模态大模型的异常检测处置平台:depends_on:多模态大模型",
+      "source": "融合多模态大模型的异常检测处置平台",
+      "relation": "depends_on",
+      "target": "多模态大模型",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]",
+      "context": "软件全称为融合多模态大模型的异常检测处置平台，名称明确表明该平台融合了多模态大模型技术。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:is_a:低空数智平台",
+      "source": "新空安低空数智平台",
+      "relation": "is_a",
+      "target": "低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]",
+      "context": "新空安低空数智平台是低空数智平台产品类别下的具体产品，名称直接体现其类别归属。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安基于无人机图像识别技术的船舶识别算法软件:depends_on:无人机",
+      "source": "新空安基于无人机图像识别技术的船舶识别算法软件",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]",
+      "context": "软件全称为新空安基于无人机图像识别技术的船舶识别算法软件，名称表明其基于无人机图像识别技术。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安基于无人机图像识别技术的人员识别算法软件:depends_on:无人机",
+      "source": "新空安基于无人机图像识别技术的人员识别算法软件",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]",
+      "context": "软件全称为新空安基于无人机图像识别技术的人员识别算法软件，名称表明其基于无人机图像识别技术。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安基于mqtt协议的航线管理系统:depends_on:无人机",
+      "source": "新空安基于mqtt协议的航线管理系统",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]",
+      "context": "航线管理系统通常用于无人机航线管理，名称中虽未直接提及无人机，但航线管理是无人机应用场景。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安基于国标gb28181协议的设备管理系统:depends_on:无人机",
+      "source": "新空安基于国标gb28181协议的设备管理系统",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]",
+      "context": "设备管理系统用于管理无人机等设备，国标GB28181协议常用于视频监控设备，与无人机管理相关。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安基于rabc模型的人员管理系统:depends_on:无人机",
+      "source": "新空安基于rabc模型的人员管理系统",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "low",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 43]",
+      "context": "人员管理系统可能用于管理无人机操作人员，但名称中未明确提及无人机，仅从上下文推断。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1671,
+    "output_tokens": 610,
+    "total_tokens": 2281,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4609,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "车载ai车载摄像头:depends_on:边缘计算",
+      "source": "车载ai车载摄像头",
+      "relation": "depends_on",
+      "target": "边缘计算",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 3]",
+      "context": "车载AI车载摄像头：自动抓拍道路漏扫、垃圾满溢、违规驾驶行为，通过边缘计算直接将异常上传至系统后台。",
+      "category": "relation"
+    },
+    {
+      "id": "车载ai车载摄像头:part_of:摄像头",
+      "source": "车载ai车载摄像头",
+      "relation": "part_of",
+      "target": "摄像头",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 3]",
+      "context": "车载AI车载摄像头是安装在车辆上的摄像头，用于自动抓拍道路漏扫等行为。",
+      "category": "relation"
+    },
+    {
+      "id": "道路清扫作业智慧监管系统:depends_on:环卫超脑",
+      "source": "道路清扫作业智慧监管系统",
+      "relation": "depends_on",
+      "target": "环卫超脑",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 3]",
+      "context": "环卫超脑，智慧环卫综合管理系统通过互联网机制，对道路保洁作业进行全流程监管，让垃圾处理的成效直观展现在管理者面前，提升管",
+      "category": "relation"
+    },
+    {
+      "id": "保洁人员智慧监管系统:depends_on:环卫超脑",
+      "source": "保洁人员智慧监管系统",
+      "relation": "depends_on",
+      "target": "环卫超脑",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 3]",
+      "context": "环卫超脑环卫工人保洁管理系统主要是实现对保洁人员的管理。系统可实现对保洁员到岗时间及时收集、随时抽查保洁员当前是否在岗等",
+      "category": "relation"
+    },
+    {
+      "id": "道路清扫作业智慧监管系统:is_a:智慧环卫",
+      "source": "道路清扫作业智慧监管系统",
+      "relation": "is_a",
+      "target": "智慧环卫",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 3]",
+      "context": "环卫超脑，智慧环卫综合管理系统通过互联网机制，对道路保洁作业进行全流程监管，让垃圾处理的成效直观展现在管理者面前，提升管",
+      "category": "relation"
+    },
+    {
+      "id": "保洁人员智慧监管系统:is_a:智慧环卫",
+      "source": "保洁人员智慧监管系统",
+      "relation": "is_a",
+      "target": "智慧环卫",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 3]",
+      "context": "环卫超脑环卫工人保洁管理系统主要是实现对保洁人员的管理。系统可实现对保洁员到岗时间及时收集、随时抽查保洁员当前是否在岗等",
+      "category": "relation"
+    },
+    {
+      "id": "环卫全作业精细化管理:depends_on:车载ai车载摄像头",
+      "source": "环卫全作业精细化管理",
+      "relation": "depends_on",
+      "target": "车载ai车载摄像头",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 3]",
+      "context": "环卫全作业精细化管理：将人员排班、车辆维保、日常油耗深度绑定。每天加了多少油、耗了多少油、车辆故障率如何，系统自动生成日",
+      "category": "relation"
+    },
+    {
+      "id": "环卫数字化:enhances:智慧环卫",
+      "source": "环卫数字化",
+      "relation": "enhances",
+      "target": "智慧环卫",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 3]",
+      "context": "开启环卫数字化新阶段 — 告别“盲盒式”管理，开启环卫数字化新阶段 引言 过去，环卫管理往往依赖人工巡查和纸质报表，“车去哪了、人干没干",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1409,
+    "output_tokens": 553,
+    "total_tokens": 1962,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3578,
+    "finish_reason": "stop"
+  }
+}

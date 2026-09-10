@@ -1,0 +1,19 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.audit_relations --client-dir E:\work\doc2geo\clients\baishan8_17 --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash
+
+📖 读取: E:\work\doc2geo\clients\baishan8_17\knowledge\knowledge_graph_enhanced.json
+🔍 发现 AI 生成边: 4 条
+
+Batch 1/1 (4 relations)
+   PASS [1] tls --[uses]--> sni
+   PASS [2] tls --[supports]--> https
+   PASS [3] tls --[uses]--> ocsp
+   PASS [4] 零信任框架 --[synonym_of]--> 零信任安全
+
+==================================================
+📊 审计完成! 标签已写入 enhanced.json
+   总审计: 4 条
+   ✅ 通过: 4
+   ❌ 拒绝: 0
+   通过率: 100.0%
+   文件: E:\work\doc2geo\clients\baishan8_17\knowledge\knowledge_graph_enhanced.json
+==================================================

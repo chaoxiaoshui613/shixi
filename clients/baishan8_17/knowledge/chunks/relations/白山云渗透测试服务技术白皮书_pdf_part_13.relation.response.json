@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:项目管理",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "项目管理",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "白山云为渗透测试服务提供专业的项目管理，每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:yundun盾眼实验室",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "yundun盾眼实验室",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "白山云有着专业的安全研究团队，YUNDUN盾眼实验室持续十年进行安全攻防研究，通过长期攻防对抗，积累了上万条渗透测试用例，及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:渗透测试用例",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "渗透测试用例",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "通过长期攻防对抗，积累了上万条渗透测试用例，及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:0day漏洞",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:测试方式",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "测试方式",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "多样的服务模式，可针对业务定制渗透服务，包括测试方式、服务套餐、业务针对性测试等，可满足客户各类的渗透测试场景。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:时间的控制",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "时间的控制",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "为保障客户系统在渗透测试过程中稳定、安全的运转，我们将提供以下多种方式来进行风险规避。3.6.1 时间的控制",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:远程溢出攻击",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "远程溢出攻击",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "同时还会去除任何可能对目标系统带来危害的插件，如：远程溢出攻击类插件、拒绝服务攻击类插件等等。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:拒绝服务攻击",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "同时还会去除任何可能对目标系统带来危害的插件，如：远程溢出攻击类插件、拒绝服务攻击类插件等等。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:安全专家服务-渗透测试服务",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "白山云为渗透测试服务提供专业的项目管理，每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家。",
+      "category": "relation"
+    },
+    {
+      "id": "安全建议:part_of:渗透测试",
+      "source": "安全建议",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "白山云测试人员还将结合测试目标的具体威胁内容编写解决方案和相关的安全建议，为管理员的维护和修补工作提供参考。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试工程师:part_of:安全专家服务-渗透测试服务",
+      "source": "渗透测试工程师",
+      "relation": "part_of",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞复核专家:part_of:安全专家服务-渗透测试服务",
+      "source": "漏洞复核专家",
+      "relation": "part_of",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家。",
+      "category": "relation"
+    },
+    {
+      "id": "项目经理:part_of:安全专家服务-渗透测试服务",
+      "source": "项目经理",
+      "relation": "part_of",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家。",
+      "category": "relation"
+    },
+    {
+      "id": "yundun盾眼实验室:part_of:白山云",
+      "source": "yundun盾眼实验室",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "白山云有着专业的安全研究团队，YUNDUN盾眼实验室持续十年进行安全攻防研究",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试用例:part_of:yundun盾眼实验室",
+      "source": "渗透测试用例",
+      "relation": "part_of",
+      "target": "yundun盾眼实验室",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "通过长期攻防对抗，积累了上万条渗透测试用例",
+      "category": "relation"
+    },
+    {
+      "id": "远程溢出攻击:is_a:拒绝服务攻击",
+      "source": "远程溢出攻击",
+      "relation": "is_a",
+      "target": "拒绝服务攻击",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "如：远程溢出攻击类插件、拒绝服务攻击类插件等等。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:渗透测试工程师",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "渗透测试工程师",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:漏洞复核专家",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "漏洞复核专家",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:项目经理",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "项目经理",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 13]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1434,
+    "output_tokens": 1115,
+    "total_tokens": 2549,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5297,
+    "finish_reason": "stop"
+  }
+}

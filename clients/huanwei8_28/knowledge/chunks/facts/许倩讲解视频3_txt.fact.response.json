@@ -1,0 +1,342 @@
+{
+  "edges": [
+    {
+      "id": "8fa1a4a1",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "采用软硬件结合的三位一体工作模式",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "平台采用软硬件结合的三位一体工作模式，车辆加装探测器，传感器，摄像头实时收集一线数据",
+      "category": "architecture",
+      "raw_target": "采用软硬件结合的三位一体工作模式"
+    },
+    {
+      "id": "7161d6c6",
+      "source": "云平台",
+      "relation": "uses",
+      "target": "探测器",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "车辆加装探测器，传感器，摄像头实时收集一线数据",
+      "category": "architecture",
+      "raw_target": "探测器"
+    },
+    {
+      "id": "5ac81f9b",
+      "source": "云平台",
+      "relation": "uses",
+      "target": "传感器",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "车辆加装探测器，传感器，摄像头实时收集一线数据",
+      "category": "architecture",
+      "raw_target": "传感器"
+    },
+    {
+      "id": "ed8c9837",
+      "source": "云平台",
+      "relation": "uses",
+      "target": "摄像头",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "车辆加装探测器，传感器，摄像头实时收集一线数据",
+      "category": "architecture",
+      "raw_target": "摄像头"
+    },
+    {
+      "id": "09bea60b",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "实时计算产出有效内容",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "云平台后台实时计算产出有效内容",
+      "category": "capability",
+      "raw_target": "实时计算产出有效内容"
+    },
+    {
+      "id": "f3c5e5e9",
+      "source": "智慧化大屏",
+      "relation": "provides",
+      "target": "实时呈现各项指标",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "智慧化大屏实时呈现各项指标",
+      "category": "capability",
+      "raw_target": "实时呈现各项指标"
+    },
+    {
+      "id": "215bc263",
+      "source": "作业云图",
+      "relation": "part_of",
+      "target": "云平台",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "作业云图模块就是这种工作模式的集中体现",
+      "category": "architecture",
+      "raw_target": "云平台"
+    },
+    {
+      "id": "ca00a9d2",
+      "source": "车辆围栏",
+      "relation": "provides",
+      "target": "自动框定作业范围",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "点击车辆围栏，能够自动框定作业范围，显示不同标段",
+      "category": "capability",
+      "raw_target": "自动框定作业范围"
+    },
+    {
+      "id": "5d40595d",
+      "source": "车辆围栏",
+      "relation": "provides",
+      "target": "显示不同标段和车辆点位",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "显示不同标段，划分并及时显示车辆点位",
+      "category": "capability",
+      "raw_target": "显示不同标段和车辆点位"
+    },
+    {
+      "id": "03d51d85",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看各标段保洁路段保洁趟数和完成情况",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "通过读取云图，我们能够整体了解各标段保洁路段保洁趟数和完成情况",
+      "category": "capability",
+      "raw_target": "查看各标段保洁路段保洁趟数和完成情况"
+    },
+    {
+      "id": "58d736db",
+      "source": "作业云图",
+      "relation": "has_attribute",
+      "target": "绿色为已完成当天额定趟次",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "绿色为已完成当天额定趟次，橙色为已开展作业但未跑完额定趟次",
+      "category": "attribute",
+      "raw_target": "绿色为已完成当天额定趟次"
+    },
+    {
+      "id": "5485b8ad",
+      "source": "作业云图",
+      "relation": "has_attribute",
+      "target": "橙色为已开展作业但未跑完额定趟次",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "橙色为已开展作业但未跑完额定趟次",
+      "category": "attribute",
+      "raw_target": "橙色为已开展作业但未跑完额定趟次"
+    },
+    {
+      "id": "cae448d3",
+      "source": "作业云图",
+      "relation": "has_attribute",
+      "target": "灰色为当天尚未开展作业的路段",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "灰色的为当天尚未开展作业的路段",
+      "category": "attribute",
+      "raw_target": "灰色为当天尚未开展作业的路段"
+    },
+    {
+      "id": "47affa72",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看道路作业详情",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "点击选定道路还能查看当天作业详情",
+      "category": "capability",
+      "raw_target": "查看道路作业详情"
+    },
+    {
+      "id": "c1d13a2d",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "显示不同时段作业趟数和完成率",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "通过道路具体情况具体显示不同时段的作业趟数、完成率显示",
+      "category": "capability",
+      "raw_target": "显示不同时段作业趟数和完成率"
+    },
+    {
+      "id": "cc595a8d",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "抓拍当天作业车辆",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "并抓拍当天已前往该区域作业车辆等",
+      "category": "capability",
+      "raw_target": "抓拍当天作业车辆"
+    },
+    {
+      "id": "4577394b",
+      "source": "细分模块",
+      "relation": "provides",
+      "target": "分析数据背后问题",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "通过各项细分模块进行分析",
+      "category": "capability",
+      "raw_target": "分析数据背后问题"
+    },
+    {
+      "id": "e8bdf366",
+      "source": "实时分析",
+      "relation": "provides",
+      "target": "了解人车等环卫资源投入情况",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "我们可以通过实时分析了解人、车等环卫资源的投入情况",
+      "category": "capability",
+      "raw_target": "了解人车等环卫资源投入情况"
+    },
+    {
+      "id": "57cf71e1",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "繁昌共46辆车已出动41辆",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "可以看到繁昌共46辆车，目前已出动了41辆",
+      "category": "attribute",
+      "raw_target": "繁昌共46辆车已出动41辆"
+    },
+    {
+      "id": "724a3a63",
+      "source": "出车分析",
+      "relation": "provides",
+      "target": "分析同一企业各类型车辆出车情况",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "可以选择同一企业各类型车辆进行出车分析",
+      "category": "capability",
+      "raw_target": "分析同一企业各类型车辆出车情况"
+    },
+    {
+      "id": "c3817ba3",
+      "source": "出车对比",
+      "relation": "provides",
+      "target": "对比同一车型南北片出车情况",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "也可以选择同一车型对南北片进行出车对比",
+      "category": "capability",
+      "raw_target": "对比同一车型南北片出车情况"
+    },
+    {
+      "id": "2a3e643a",
+      "source": "出车分析",
+      "relation": "provides",
+      "target": "查看上班时间和工作里程",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "在详情里可以筛选某一公司，可以看到上班时间和工作里程",
+      "category": "capability",
+      "raw_target": "查看上班时间和工作里程"
+    },
+    {
+      "id": "3210d50e",
+      "source": "出车分析",
+      "relation": "provides",
+      "target": "下载留存数据",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "同时下载留存",
+      "category": "capability",
+      "raw_target": "下载留存数据"
+    },
+    {
+      "id": "31a3490d",
+      "source": "作业车辆",
+      "relation": "has_attribute",
+      "target": "出勤天数、闲置天数及作业总里程",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "点击车辆卡片，可以看到单个车辆出勤天数、闲置天数及作业总里程",
+      "category": "attribute",
+      "raw_target": "出勤天数、闲置天数及作业总里程"
+    },
+    {
+      "id": "4d6e64ef",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "查看车辆行驶里程和洒水车加水量对比",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "下面两个报表可以看到车辆在不同时间段的行驶里程，以及洒水车加水量与作业里程的对比",
+      "category": "capability",
+      "raw_target": "查看车辆行驶里程和洒水车加水量对比"
+    },
+    {
+      "id": "50b93e0e",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "提高工作效率",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "智慧化平台通过自动化和智能化的方式可以大大提高我们的工作效率",
+      "category": "attribute",
+      "raw_target": "提高工作效率"
+    },
+    {
+      "id": "e4c55aa2",
+      "source": "数据分析",
+      "relation": "provides",
+      "target": "精准掌握垃圾产生量和清扫频次",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "通过数据分析，平台可以精准掌握各区域的垃圾产生量、清扫频次等",
+      "category": "capability",
+      "raw_target": "精准掌握垃圾产生量和清扫频次"
+    },
+    {
+      "id": "1d49182c",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "为管理部门提供科学依据",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "为管理部门提供科学依据，实现环卫工作的精细化管理",
+      "category": "capability",
+      "raw_target": "为管理部门提供科学依据"
+    },
+    {
+      "id": "d699be68",
+      "source": "云平台",
+      "relation": "supports",
+      "target": "最干净城市",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "数字化平台助力最干净城市建设",
+      "category": "use_case",
+      "raw_target": "最干净城市"
+    },
+    {
+      "id": "a5025f5a",
+      "source": "云平台",
+      "relation": "used_in",
+      "target": "环卫监管",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "助力环卫监管，为最干净城市赋能",
+      "category": "use_case",
+      "raw_target": "环卫监管"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2214,
+    "output_tokens": 1690,
+    "total_tokens": 3904,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7125,
+    "finish_reason": "stop"
+  }
+}

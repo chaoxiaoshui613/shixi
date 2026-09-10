@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "emission:depends_on:freq",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "表格中FREQUENCYMHz列与Emission level相关，发射电平随频率变化",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:limit",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "Emission level (dB)μV = 20 log Emission level μV/m，且限值适用于发射电平",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:distance",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "distance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "表格中不同频率范围对应不同限值，且距离为3米，限值在特定距离下适用",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:freq",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "表格中频率范围与限值对应，如30~88MHz限值为40dBμV/m",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:peak",
+      "source": "average",
+      "relation": "is_a",
+      "target": "peak",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "表格中列出Peak Limit和Average Limit，两者均为限值类型，但非严格子类关系",
+      "category": "relation"
+    },
+    {
+      "id": "peak:competes_with:average",
+      "source": "peak",
+      "relation": "competes_with",
+      "target": "average",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "表格中分别列出Peak Limit和Average Limit，为两种不同的测量限值",
+      "category": "relation"
+    },
+    {
+      "id": "distance:synonym_of:distancemeters",
+      "source": "distance",
+      "relation": "synonym_of",
+      "target": "distancemeters",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "表格中DISTANCEMeters列表示距离，与Distance概念相同",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "频率单位MHz用于表示频率值，如30~88MHz",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:limit",
+      "source": "db",
+      "relation": "part_of",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "限值单位为dBμV/m，dB是限值表达的一部分",
+      "category": "relation"
+    },
+    {
+      "id": "remark:synonym_of:note",
+      "source": "remark",
+      "relation": "synonym_of",
+      "target": "note",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 28]",
+      "context": "文档中Remark和Note均用于补充说明测试细节",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1544,
+    "output_tokens": 503,
+    "total_tokens": 2047,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5391,
+    "finish_reason": "stop"
+  }
+}

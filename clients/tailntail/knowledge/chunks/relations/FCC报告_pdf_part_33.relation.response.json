@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:is_a:detector",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 33]",
+      "context": "Test Mode为Detector Function；Mode 1为Quasi-peak。",
+      "category": "relation"
+    },
+    {
+      "id": "vertical:is_a:pol",
+      "source": "vertical",
+      "relation": "is_a",
+      "target": "pol",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 33]",
+      "context": "Test Model为Pol；P9-K-1为Vertical。",
+      "category": "relation"
+    },
+    {
+      "id": "3m:is_a:distance",
+      "source": "3m",
+      "relation": "is_a",
+      "target": "distance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 33]",
+      "context": "Test Mode为Distance；Mode 1为3m。",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:part_of:test",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 33]",
+      "context": "Test Model为P9-K-1，表示测试型号。",
+      "category": "relation"
+    },
+    {
+      "id": "reading:depends_on:correct",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 33]",
+      "context": "表格中Reading和Correct Factor共同计算Measurement。",
+      "category": "relation"
+    },
+    {
+      "id": "level:depends_on:correct",
+      "source": "level",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 33]",
+      "context": "表格中Level和Correct Factor共同计算Measurement。",
+      "category": "relation"
+    },
+    {
+      "id": "over:depends_on:limit",
+      "source": "over",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 33]",
+      "context": "表格中Over列显示Measurement与Limit的差值，如40.00-18.24。",
+      "category": "relation"
+    },
+    {
+      "id": "over:depends_on:measure-ment",
+      "source": "over",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 33]",
+      "context": "表格中Over列显示Measurement与Limit的差值，如40.00-18.24。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2394,
+    "output_tokens": 372,
+    "total_tokens": 2766,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3110,
+    "finish_reason": "stop"
+  }
+}

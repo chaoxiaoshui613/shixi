@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "cec849d3",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "part_of",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "该文件为一份实用新型专利证书，专利名称为“一种宠物脚踏智能饮水机”",
+      "category": "architecture"
+    },
+    {
+      "id": "57636a91",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "compliance"
+    },
+    {
+      "id": "cc13709f",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "has_capability",
+      "target": "通过宠物脚踏方式供水",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利名称为“一种宠物脚踏智能饮水机”，指一种通过宠物脚踏方式供水的智能饮水设备",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1035,
+    "output_tokens": 191,
+    "total_tokens": 1226,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2202,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "压电叠堆直驱:is_a:压电驱动技术",
+      "source": "压电叠堆直驱",
+      "relation": "is_a",
+      "target": "压电驱动技术",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为压电直驱；原理为压电叠堆直接或经柔性铰链推动",
+      "category": "relation"
+    },
+    {
+      "id": "准静态驱动:is_a:压电驱动技术",
+      "source": "准静态驱动",
+      "relation": "is_a",
+      "target": "压电驱动技术",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为准静态驱动；原理为尺蠖/惯性，摩擦耦合积累",
+      "category": "relation"
+    },
+    {
+      "id": "谐振式驱动:is_a:压电驱动技术",
+      "source": "谐振式驱动",
+      "relation": "is_a",
+      "target": "压电驱动技术",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为谐振式驱动；原理为高频正弦波激发定子振动",
+      "category": "relation"
+    },
+    {
+      "id": "pj系列:is_a:压电叠堆直驱",
+      "source": "pj系列",
+      "relation": "is_a",
+      "target": "压电叠堆直驱",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为压电直驱；代表产品为PJ系列、PZ系列",
+      "category": "relation"
+    },
+    {
+      "id": "压电促动器pz系列:is_a:压电叠堆直驱",
+      "source": "压电促动器pz系列",
+      "relation": "is_a",
+      "target": "压电叠堆直驱",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为压电直驱；代表产品为PJ系列、PZ系列",
+      "category": "relation"
+    },
+    {
+      "id": "尺蠖电机pl200-6:is_a:准静态驱动",
+      "source": "尺蠖电机pl200-6",
+      "relation": "is_a",
+      "target": "准静态驱动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为准静态驱动；代表产品为PL200-6、PL121",
+      "category": "relation"
+    },
+    {
+      "id": "pl121-40:is_a:准静态驱动",
+      "source": "pl121-40",
+      "relation": "is_a",
+      "target": "准静态驱动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为准静态驱动；代表产品为PL200-6、PL121",
+      "category": "relation"
+    },
+    {
+      "id": "pr210:is_a:谐振式驱动",
+      "source": "pr210",
+      "relation": "is_a",
+      "target": "谐振式驱动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为谐振式驱动；代表产品为PR210",
+      "category": "relation"
+    },
+    {
+      "id": "高频正弦波:depends_on:谐振式驱动",
+      "source": "高频正弦波",
+      "relation": "depends_on",
+      "target": "谐振式驱动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为谐振式驱动；原理为高频正弦波激发定子振动",
+      "category": "relation"
+    },
+    {
+      "id": "微弧度级:depends_on:谐振式驱动",
+      "source": "微弧度级",
+      "relation": "depends_on",
+      "target": "谐振式驱动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "技术路径为谐振式驱动；分辨率为微弧度级",
+      "category": "relation"
+    },
+    {
+      "id": "探头线圈电阻值:depends_on:电涡流位移传感器",
+      "source": "探头线圈电阻值",
+      "relation": "depends_on",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "核心原理：利用探头线圈电阻值（R）与温度（T）的强相关性，实时监测R值反演温度变化，对原始测量信号（基于电感L）进行动态补偿",
+      "category": "relation"
+    },
+    {
+      "id": "低温漂运放:enhances:电涡流位移传感器",
+      "source": "低温漂运放",
+      "relation": "enhances",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "电路优化：精选低温漂运放、温补晶振，优化滤波与信号处理",
+      "category": "relation"
+    },
+    {
+      "id": "温补晶振:enhances:电涡流位移传感器",
+      "source": "温补晶振",
+      "relation": "enhances",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "电路优化：精选低温漂运放、温补晶振，优化滤波与信号处理",
+      "category": "relation"
+    },
+    {
+      "id": "低温漂:is_a:电涡流位移传感器",
+      "source": "低温漂",
+      "relation": "is_a",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "电涡流传感器“低温漂”技术原理",
+      "category": "relation"
+    },
+    {
+      "id": "液氧泵:depends_on:电涡流位移传感器",
+      "source": "液氧泵",
+      "relation": "depends_on",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]",
+      "context": "液氧泵极端案例：20℃至-190℃全温区误差±4%以内，平均温度系数≤±0.02%FS/℃",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1907,
+    "output_tokens": 1863,
+    "total_tokens": 3770,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8437,
+    "finish_reason": "stop"
+  }
+}

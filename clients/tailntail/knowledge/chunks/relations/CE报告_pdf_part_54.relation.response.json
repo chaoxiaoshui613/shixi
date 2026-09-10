@@ -1,0 +1,242 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:depends_on:test",
+      "source": "p9-k-1",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Test Model: P9-K-1 Test Mode: Mode 1",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:depends_on:dc",
+      "source": "p9-k-1",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Test Voltage: DC Test Model: P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:depends_on:rh",
+      "source": "p9-k-1",
+      "relation": "depends_on",
+      "target": "rh",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Environmental Conditions: 23.3℃, 53.7% RH Test Voltage: DC Test Model: P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:depends_on:line",
+      "source": "p9-k-1",
+      "relation": "depends_on",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Pol: Line Detailed results are shown below",
+      "category": "relation"
+    },
+    {
+      "id": "reading:depends_on:freq",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "No. Frequency Reading Correct Result Limit Margin Remark (MHz) (dBuV) (dB) (dBuV) (dBuV) (dB)",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:freq",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "No. Frequency Reading Correct Result Limit Margin Remark (MHz) (dBuV) (dB) (dBuV) (dBuV) (dB)",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:reading",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "No. Frequency Reading Correct Result Limit Margin Remark (MHz) (dBuV) (dB) (dBuV) (dBuV) (dB)",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:correct",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "No. Frequency Reading Correct Result Limit Margin Remark (MHz) (dBuV) (dB) (dBuV) (dBuV) (dB)",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:measure-ment",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "No. Frequency Reading Correct Result Limit Margin Remark (MHz) (dBuV) (dB) (dBuV) (dBuV) (dB)",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:limit",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "No. Frequency Reading Correct Result Limit Margin Remark (MHz) (dBuV) (dB) (dBuV) (dBuV) (dB)",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:is_a:remark",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Remark 列中标注 QP 表示准峰值检测器",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:remark",
+      "source": "average",
+      "relation": "is_a",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Remark 列中标注 AVG 表示平均值检测器",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:competes_with:average",
+      "source": "quasi-peak",
+      "relation": "competes_with",
+      "target": "average",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "表格中 QP 和 AVG 分别对应不同的检测模式，用于测量不同类型的发射",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:test",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "POWER LINE CONDUCTED EMISSION MEASUREMENT 测试项目",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:line",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "POWER LINE CONDUCTED EMISSION MEASUREMENT 在电源线上进行测量",
+      "category": "relation"
+    },
+    {
+      "id": "dbuv:part_of:reading",
+      "source": "dbuv",
+      "relation": "part_of",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Reading 的单位为 dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "dbuv:part_of:measure-ment",
+      "source": "dbuv",
+      "relation": "part_of",
+      "target": "measure-ment",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Result 的单位为 dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:correct",
+      "source": "db",
+      "relation": "part_of",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Correct 的单位为 dB",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:margin",
+      "source": "db",
+      "relation": "part_of",
+      "target": "margin",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Margin 的单位为 dB",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Frequency 的单位为 MHz",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:quasi-peak",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "quasi-peak",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "限值根据检测器类型（QP 或 AVG）不同而不同",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:average",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "average",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "限值根据检测器类型（QP 或 AVG）不同而不同",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:synonym_of:measure-ment",
+      "source": "testresult",
+      "relation": "synonym_of",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 54]",
+      "context": "Result 列表示测试结果，即经过校正后的测量值",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2312,
+    "output_tokens": 1162,
+    "total_tokens": 3474,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6343,
+    "finish_reason": "stop"
+  }
+}

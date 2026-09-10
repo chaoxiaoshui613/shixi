@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "emission:part_of:electromagneticcompatibility",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "电磁发射（EMC测试中的发射项目）",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:part_of:electromagneticcompatibility",
+      "source": "immunity",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "抗扰度（EMC测试中的抗扰项目）",
+      "category": "relation"
+    },
+    {
+      "id": "ce:depends_on:electromagneticcompatibility",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "electromagneticcompatibility",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "CE认证要求产品符合EMC指令，包括发射和抗扰度测试",
+      "category": "relation"
+    },
+    {
+      "id": "hut:part_of:hut2012522-1ec",
+      "source": "hut",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "HUT2012522-1EC 测试报告编号，HUT为实验室缩写",
+      "category": "relation"
+    },
+    {
+      "id": "guangdong:part_of:address",
+      "source": "guangdong",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "地址信息中包含广东省，如Dongguan City, Guangdong Province",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:procedure",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "procedure",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "测试按照特定程序进行，如Testing Location/Procedure",
+      "category": "relation"
+    },
+    {
+      "id": "standard:depends_on:test",
+      "source": "standard",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "测试依据标准进行，如EN 55014-1:2017等标准",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:standard",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "发射测试依据EN 55014-1:2017标准",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:standard",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "抗扰度测试依据EN 55014-2:2015标准",
+      "category": "relation"
+    },
+    {
+      "id": "applicant:part_of:address",
+      "source": "applicant",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 2]",
+      "context": "申请方信息包含地址，如Applicant's Name和Address",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1985,
+    "output_tokens": 473,
+    "total_tokens": 2458,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3391,
+    "finish_reason": "stop"
+  }
+}

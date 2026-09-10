@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "cit-10:is_a:simulator",
+      "source": "cit-10",
+      "relation": "is_a",
+      "target": "simulator",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 26]",
+      "context": "1 Simulator FRANKONIA CIT-10/75",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m2+m3:is_a:cdn",
+      "source": "cdn-m2+m3",
+      "relation": "is_a",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 26]",
+      "context": "2 CDN FRANKONIA CDN-M2+M3",
+      "category": "relation"
+    },
+    {
+      "id": "dam25w:is_a:db",
+      "source": "dam25w",
+      "relation": "is_a",
+      "target": "db",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 26]",
+      "context": "3 6dB Attenuator FRANKONIA DAM25W",
+      "category": "relation"
+    },
+    {
+      "id": "vdg-1105g:is_a:simulator",
+      "source": "vdg-1105g",
+      "relation": "is_a",
+      "target": "simulator",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 26]",
+      "context": "Voltage dips and upgenerator 3CTEST VDG-1105G",
+      "category": "relation"
+    },
+    {
+      "id": "cit-10:part_of:frankonia",
+      "source": "cit-10",
+      "relation": "part_of",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 26]",
+      "context": "1 Simulator FRANKONIA CIT-10/75",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m2+m3:part_of:frankonia",
+      "source": "cdn-m2+m3",
+      "relation": "part_of",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 26]",
+      "context": "2 CDN FRANKONIA CDN-M2+M3",
+      "category": "relation"
+    },
+    {
+      "id": "dam25w:part_of:frankonia",
+      "source": "dam25w",
+      "relation": "part_of",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 26]",
+      "context": "3 6dB Attenuator FRANKONIA DAM25W",
+      "category": "relation"
+    },
+    {
+      "id": "vdg-1105g:part_of:3ctest",
+      "source": "vdg-1105g",
+      "relation": "part_of",
+      "target": "3ctest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 26]",
+      "context": "Voltage dips and upgenerator 3CTEST VDG-1105G",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1996,
+    "output_tokens": 406,
+    "total_tokens": 2402,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2983,
+    "finish_reason": "stop"
+  }
+}

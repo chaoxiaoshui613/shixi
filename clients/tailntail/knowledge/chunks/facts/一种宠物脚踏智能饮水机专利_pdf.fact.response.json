@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "cec849d3",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "part_of",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "实用新型名称：一种宠物脚踏智能饮水机",
+      "category": "architecture"
+    },
+    {
+      "id": "c2f59c1f",
+      "source": "杨友明",
+      "relation": "part_of",
+      "target": "一种宠物脚踏智能饮水机",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "发明人：杨友明",
+      "category": "architecture"
+    },
+    {
+      "id": "55f3a01b",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "certifies",
+      "target": "实用新型专利证书",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "compliance"
+    },
+    {
+      "id": "18dfd9cf",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "complies_with",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查",
+      "category": "compliance"
+    },
+    {
+      "id": "ccef8f94",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "complies_with",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "compliance"
+    },
+    {
+      "id": "0580717b",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "part_of",
+      "target": "一种宠物脚踏智能饮水机",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "architecture"
+    },
+    {
+      "id": "dc3ad2f1",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "has_capability",
+      "target": "专利权自授权公告之日起生效",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利权自授权公告之日起生效",
+      "category": "capability"
+    },
+    {
+      "id": "7b56cc5d",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "has_capability",
+      "target": "专利权期限为十年",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利权期限为十年，自申请日起算",
+      "category": "capability"
+    },
+    {
+      "id": "ca6b77bc",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "requires",
+      "target": "每年09月25日前缴纳年费",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "本专利的年费应当在每年09月25日前缴纳",
+      "category": "requirement"
+    },
+    {
+      "id": "576e889e",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "prevents",
+      "target": "未缴纳年费导致专利权终止",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "未按照规定缴纳年费的，专利权自应当缴纳年费期满之日起终止",
+      "category": "requirement"
+    },
+    {
+      "id": "0a04744c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "地址:523000",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "地 址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "contact"
+    },
+    {
+      "id": "74efc953",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2413,
+    "output_tokens": 728,
+    "total_tokens": 3141,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4983,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "edges": [
+    {
+      "id": "前期准备阶段:part_of:渗透测试",
+      "source": "前期准备阶段",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "服务流程：前期准备阶段、测试阶段实施",
+      "category": "relation"
+    },
+    {
+      "id": "测试阶段实施:part_of:渗透测试",
+      "source": "测试阶段实施",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "服务流程：前期准备阶段、测试阶段实施",
+      "category": "relation"
+    },
+    {
+      "id": "工具辅助:part_of:测试阶段实施",
+      "source": "工具辅助",
+      "relation": "part_of",
+      "target": "测试阶段实施",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "测试阶段实施包括工具辅助和专家渗透",
+      "category": "relation"
+    },
+    {
+      "id": "专家渗透:part_of:测试阶段实施",
+      "source": "专家渗透",
+      "relation": "part_of",
+      "target": "测试阶段实施",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "测试阶段实施包括工具辅助和专家渗透",
+      "category": "relation"
+    },
+    {
+      "id": "复测阶段实施:part_of:渗透测试",
+      "source": "复测阶段实施",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "渗透测试成果：复测阶段实施",
+      "category": "relation"
+    },
+    {
+      "id": "客户整改:part_of:复测阶段实施",
+      "source": "客户整改",
+      "relation": "part_of",
+      "target": "复测阶段实施",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "复测阶段实施：客户整改，在经过第一次渗透测试报告提交和沟通后，等待客户针对渗透测试发现的问题整改或加固",
+      "category": "relation"
+    },
+    {
+      "id": "改后复测:part_of:复测阶段实施",
+      "source": "改后复测",
+      "relation": "part_of",
+      "target": "复测阶段实施",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "复测阶段实施：改后复测，经整改或加固后，测试人员进行回归测试",
+      "category": "relation"
+    },
+    {
+      "id": "成果汇报阶段:part_of:渗透测试",
+      "source": "成果汇报阶段",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "渗透测试成果：成果汇报阶段",
+      "category": "relation"
+    },
+    {
+      "id": "工具辅助:depends_on:安全扫描",
+      "source": "工具辅助",
+      "relation": "depends_on",
+      "target": "安全扫描",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "在测试实施过程中，白山云安全测试人员首先使用自动化的安全扫描工具，完成初步的信息收集、服务判断、版本判断、补丁判断等工作",
+      "category": "relation"
+    },
+    {
+      "id": "专家渗透:depends_on:工具辅助",
+      "source": "专家渗透",
+      "relation": "depends_on",
+      "target": "工具辅助",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "根据收集的各类信息进行人工的进一步渗透测试深入",
+      "category": "relation"
+    },
+    {
+      "id": "改后复测:depends_on:客户整改",
+      "source": "改后复测",
+      "relation": "depends_on",
+      "target": "客户整改",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "客户整改，在经过第一次渗透测试报告提交和沟通后，等待客户针对渗透测试发现的问题整改或加固。改后复测，经整改或加固后，测试人员进行回归测试",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:前期准备阶段",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "前期准备阶段",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "在实施渗透测试工作前，技术人员会和客户对渗透测试服务相关的技术细节进行详细沟通并获得授权。由此确认渗透测试的方案",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:测试方式",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "测试方式",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "方案内容：测试方式",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:ip",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "方案内容：测试来源(IP)",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:项目管理",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "项目管理",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "白山云为渗透测试服务提供专业的项目管理",
+      "category": "relation"
+    },
+    {
+      "id": "项目管理:depends_on:项目经理",
+      "source": "项目管理",
+      "relation": "depends_on",
+      "target": "项目经理",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家",
+      "category": "relation"
+    },
+    {
+      "id": "项目管理:depends_on:渗透测试工程师",
+      "source": "项目管理",
+      "relation": "depends_on",
+      "target": "渗透测试工程师",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家",
+      "category": "relation"
+    },
+    {
+      "id": "项目管理:depends_on:漏洞复核专家",
+      "source": "项目管理",
+      "relation": "depends_on",
+      "target": "漏洞复核专家",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "每个渗透测试服务配置项目经理、双组渗透测试工程师、漏洞复核专家",
+      "category": "relation"
+    },
+    {
+      "id": "yundun盾眼实验室:enhances:渗透测试",
+      "source": "yundun盾眼实验室",
+      "relation": "enhances",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "白山云有着专业的安全研究团队，YUNDUN盾眼实验室持续十年进行安全攻防研究，通过长期攻防对抗，积累了上万条渗透测试用例，及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试用例:enhances:渗透测试",
+      "source": "渗透测试用例",
+      "relation": "enhances",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "积累了上万条渗透测试用例，及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中",
+      "category": "relation"
+    },
+    {
+      "id": "0day漏洞:enhances:渗透测试",
+      "source": "0day漏洞",
+      "relation": "enhances",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "及时掌握热门漏洞和0DAY漏洞，均有效运用在渗透测试服务中",
+      "category": "relation"
+    },
+    {
+      "id": "安全风险状况分级:part_of:成果汇报阶段",
+      "source": "安全风险状况分级",
+      "relation": "part_of",
+      "target": "成果汇报阶段",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "成果汇报阶段：根据一次渗透测试和二次复测结果，整理渗透测试服务输出成果，结果汇报。安全风险状况分级",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:安全专家服务-渗透测试服务",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "渗透测试服务，对信息系统进行模拟攻击以发现安全漏洞的专业服务",
+      "category": "relation"
+    },
+    {
+      "id": "盾眼:part_of:上海云盾信息技术有限公司",
+      "source": "盾眼",
+      "relation": "part_of",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "云盾推出的安全产品",
+      "category": "relation"
+    },
+    {
+      "id": "yundun盾眼实验室:part_of:白山云",
+      "source": "yundun盾眼实验室",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 16]",
+      "context": "白山云有着专业的安全研究团队，YUNDUN盾眼实验室持续十年进行安全攻防研究",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1585,
+    "output_tokens": 1294,
+    "total_tokens": 2879,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6125,
+    "finish_reason": "stop"
+  }
+}

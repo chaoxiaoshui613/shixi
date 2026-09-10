@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:is_a:limit",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "表格：Frequency(MHz) Limit (dBμV) Quasi-peak Level Average Level 0.15~0.50 66.0~56.0* 59.0~46.0*",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:limit",
+      "source": "average",
+      "relation": "is_a",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "表格：Frequency(MHz) Limit (dBμV) Quasi-peak Level Average Level 0.15~0.50 66.0~56.0* 59.0~46.0*",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:freq",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "Frequency(MHz)为Quasi-peak Level；Limit (dBμV)为Average Level。",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:freq",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "Frequency(MHz)为Quasi-peak Level；Limit (dBμV)为Average Level。",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:freq",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "表格：Frequency(MHz) Limit (dBμV) Quasi-peak Level Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:limit",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "表格：Frequency(MHz) Limit (dBμV) Quasi-peak Level Average Level 0.15~0.50 66.0~56.0* 59.0~46.0*",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:limit",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "表格：Frequency(MHz) Limit (dBμV) Quasi-peak Level Average Level 0.15~0.50 66.0~56.0* 59.0~46.0*",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:competes_with:average",
+      "source": "quasi-peak",
+      "relation": "competes_with",
+      "target": "average",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "表格：Frequency(MHz) Limit (dBμV) Quasi-peak Level Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "vdg-1105g:part_of:3ctest",
+      "source": "vdg-1105g",
+      "relation": "part_of",
+      "target": "3ctest",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "第3列为3CTEST；第4列为VDG-1105G",
+      "category": "relation"
+    },
+    {
+      "id": "manufacturer:depends_on:3ctest",
+      "source": "manufacturer",
+      "relation": "depends_on",
+      "target": "3ctest",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "第3列为Manufacturer；第4列为Model No.；第5列为Serial No.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:emission",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "4.1. Power Line Conducted Emission Measurement",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:test",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "4.1. Power Line Conducted Emission Measurement",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "# 4. TEST RESULTS",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:emission",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "4.1. Power Line Conducted Emission Measurement",
+      "category": "relation"
+    },
+    {
+      "id": "ce:depends_on:testresult",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 33]",
+      "context": "CE报告.pdf",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2069,
+    "output_tokens": 965,
+    "total_tokens": 3034,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5343,
+    "finish_reason": "stop"
+  }
+}

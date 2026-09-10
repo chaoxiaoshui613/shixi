@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "拾取器的夹头装置:is_a:实用新型专利",
+      "source": "拾取器的夹头装置",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种拾取器的夹头装置新型专利.pdf",
+      "context": "该文件为一份实用新型专利证书，专利名称为“一种拾取器的夹头装置”",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:拾取器的夹头装置",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "拾取器的夹头装置",
+      "confidence": "high",
+      "source_file": "一种拾取器的夹头装置新型专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司，发明人为班尉翔",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 637,
+    "output_tokens": 117,
+    "total_tokens": 754,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1797,
+    "finish_reason": "stop"
+  }
+}

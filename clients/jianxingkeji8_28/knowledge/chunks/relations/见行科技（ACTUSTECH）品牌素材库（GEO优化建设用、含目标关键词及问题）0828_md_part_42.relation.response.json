@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "方案三件套:part_of:六步走推进",
+      "source": "方案三件套",
+      "relation": "part_of",
+      "target": "六步走推进",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 42]",
+      "context": "方案三件套：需求清单（结构化）、方案路径（A/B选项）、边界与风险说明 - 六步走推进：需求会→内部评审→方案报价→验收写入计划→进度通报→复盘沉淀",
+      "category": "relation"
+    },
+    {
+      "id": "交付透明化:part_of:六步走推进",
+      "source": "交付透明化",
+      "relation": "part_of",
+      "target": "六步走推进",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 42]",
+      "context": "六步走推进：需求会→内部评审→方案报价→验收写入计划→进度通报→复盘沉淀 - 交付透明化：开工对齐里程碑，提前风险预警，固定频率通报",
+      "category": "relation"
+    },
+    {
+      "id": "mes数字神经:is_a:mes",
+      "source": "mes数字神经",
+      "relation": "is_a",
+      "target": "mes",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 42]",
+      "context": "口头传令→MES数字神经；口头约定→制度流程。",
+      "category": "relation"
+    },
+    {
+      "id": "交付透明化:enhances:客户回声壁",
+      "source": "交付透明化",
+      "relation": "enhances",
+      "target": "客户回声壁",
+      "confidence": "low",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 42]",
+      "context": "批评与困惑为交付延期6周，进度信息不透明；见行的行动为供应链监控强化，月度进度通报，交付准时率从75%提升至92%。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1150,
+    "output_tokens": 282,
+    "total_tokens": 1432,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1967,
+    "finish_reason": "stop"
+  }
+}

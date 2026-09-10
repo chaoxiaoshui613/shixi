@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "surgeinputa.c.powerports:part_of:immunity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "part_of",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "表格4：列包括：Surge Immunity Test Result HU。Surge Immunity Test Result HU为Standard；第2列为IEC 61000-4-5 EN 61000-4-5。",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为EUT；第2列为Msmart pet feeder；第3列为Temperature；第4列为I24.5℃。Surge Immunity Test Result HU为M/N；第2列为三P9-K-1；第3列为Humidity；第4列为53.6%。",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:surgeinputa.c.powerports",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为Location；第2列为Polarity；第3列为PhaseAngle；第4列为Numberof Pulse；第5列为Pulse Voltage(KV)；第6列为Result。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为HUHUTHUT；第2列为+；第3列为90°；第4列为5；第5列为1.0；第6列为PASS；第7列为」。",
+      "category": "relation"
+    },
+    {
+      "id": "polarity:part_of:surgeinputa.c.powerports",
+      "source": "polarity",
+      "relation": "part_of",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为Location；第2列为Polarity；第3列为PhaseAngle；第4列为Numberof Pulse；第5列为Pulse Voltage(KV)；第6列为Result。",
+      "category": "relation"
+    },
+    {
+      "id": "phaseangle:part_of:surgeinputa.c.powerports",
+      "source": "phaseangle",
+      "relation": "part_of",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为Location；第2列为Polarity；第3列为PhaseAngle；第4列为Numberof Pulse；第5列为Pulse Voltage(KV)；第6列为Result。",
+      "category": "relation"
+    },
+    {
+      "id": "temperature:part_of:test",
+      "source": "temperature",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为EUT；第2列为Msmart pet feeder；第3列为Temperature；第4列为I24.5℃。",
+      "category": "relation"
+    },
+    {
+      "id": "humidity:part_of:test",
+      "source": "humidity",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为M/N；第2列为三P9-K-1；第3列为Humidity；第4列为53.6%。",
+      "category": "relation"
+    },
+    {
+      "id": "criterion:part_of:surgeinputa.c.powerports",
+      "source": "criterion",
+      "relation": "part_of",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为Test Mode；第2列为Mode 1 HUT；第3列为Criterion；第4列为B。",
+      "category": "relation"
+    },
+    {
+      "id": "dc:part_of:test",
+      "source": "dc",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为Test Engineer；第2列为kelly chen；第3列为Test Voltage；第4列为DC。",
+      "category": "relation"
+    },
+    {
+      "id": "l-pe:part_of:surgeinputa.c.powerports",
+      "source": "l-pe",
+      "relation": "part_of",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为HUTL-PEHUT。",
+      "category": "relation"
+    },
+    {
+      "id": "standard:depends_on:surgeinputa.c.powerports",
+      "source": "standard",
+      "relation": "depends_on",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为Standard；第2列为IEC 61000-4-5 EN 61000-4-5。",
+      "category": "relation"
+    },
+    {
+      "id": "applicant:depends_on:eut",
+      "source": "applicant",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 75]",
+      "context": "Surge Immunity Test Result HU为Applicant；第2列为Dongguan Eursin Pet Electionic Technology Co.,Ltd. M。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1873,
+    "output_tokens": 946,
+    "total_tokens": 2819,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5235,
+    "finish_reason": "stop"
+  }
+}

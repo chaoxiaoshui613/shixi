@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "数据安全:depends_on:总体国家安全观",
+      "source": "数据安全",
+      "relation": "depends_on",
+      "target": "总体国家安全观",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 3]",
+      "context": "维护数据安全，应当坚持总体国家安全观，建立健全数据安全治理体系，提高数据安全保障能力。",
+      "category": "relation"
+    },
+    {
+      "id": "数据安全:depends_on:数据安全治理体系",
+      "source": "数据安全",
+      "relation": "depends_on",
+      "target": "数据安全治理体系",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 3]",
+      "context": "维护数据安全，应当坚持总体国家安全观，建立健全数据安全治理体系，提高数据安全保障能力。",
+      "category": "relation"
+    },
+    {
+      "id": "数据安全治理体系:enhances:数据安全",
+      "source": "数据安全治理体系",
+      "relation": "enhances",
+      "target": "数据安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 3]",
+      "context": "维护数据安全，应当坚持总体国家安全观，建立健全数据安全治理体系，提高数据安全保障能力。",
+      "category": "relation"
+    },
+    {
+      "id": "个人信息保护法:part_of:总则",
+      "source": "个人信息保护法",
+      "relation": "part_of",
+      "target": "总则",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 3]",
+      "context": "《中华人民共和国个人信息保护法》...目录 第一章 总 则",
+      "category": "relation"
+    },
+    {
+      "id": "个人信息保护法:part_of:法律责任",
+      "source": "个人信息保护法",
+      "relation": "part_of",
+      "target": "法律责任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 3]",
+      "context": "《中华人民共和国个人信息保护法》...目录...第七章 法律责任",
+      "category": "relation"
+    },
+    {
+      "id": "个人信息保护法:part_of:附则",
+      "source": "个人信息保护法",
+      "relation": "part_of",
+      "target": "附则",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 3]",
+      "context": "《中华人民共和国个人信息保护法》...目录...第八章 附 则",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 956,
+    "output_tokens": 310,
+    "total_tokens": 1266,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1875,
+    "finish_reason": "stop"
+  }
+}

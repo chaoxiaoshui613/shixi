@@ -1,0 +1,47 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.gap_detection.orchestrator --client-dir E:\work\doc2geo\clients\huanwei8_28 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Knowledge Gap Detection — huanwei8_28
+============================================================
+
+[0] Loaded graph: 241 entities, 350 edges
+
+[1/4] Detecting structural gaps...
+  550 structural gap(s) found
+    low_connectivity              :  224
+    missing_variant               :  201
+    no_semantic_relations         :  125
+    severity=low    :  201
+    severity=medium :  349
+
+[2/4] Generating client questions...
+  550 question(s) from structural gaps
+
+[3/4] Semantic gap analysis via LLM...
+  13 entity cluster(s)
+  [1/13] cluster 1/13 (product, 25 entities) ... cached (25 questions)
+  [2/13] cluster 2/13 (product, 21 entities) ... cached (22 questions)
+  [3/13] cluster 3/13 (concept, 25 entities) ... cached (25 questions)
+  [4/13] cluster 4/13 (concept, 25 entities) ... cached (25 questions)
+  [5/13] cluster 5/13 (concept, 25 entities) ... cached (25 questions)
+  [6/13] cluster 6/13 (concept, 25 entities) ... cached (25 questions)
+  [7/13] cluster 7/13 (concept, 25 entities) ... cached (25 questions)
+  [8/13] cluster 8/13 (concept, 25 entities) ... cached (25 questions)
+  [9/13] cluster 9/13 (concept, 25 entities) ... cached (25 questions)
+  [10/13] cluster 10/13 (concept, 1 entities) ... cached (10 questions)
+  [11/13] cluster 11/13 (acronym, 7 entities) ... cached (8 questions)
+  [12/13] cluster 12/13 (jargon, 4 entities) ... cached (8 questions)
+  [13/13] cluster 13/13 (contact, 7 entities) ... cached (4 questions)
+
+  Total semantic questions: 252
+  Token cost — Input: 14,174, Output: 12,825
+
+[4/4] Building gap report...
+  Saved: E:\work\doc2geo\clients\huanwei8_28\knowledge\knowledge_gaps.json
+
+--- Summary ---
+  Structural gaps: 550
+  Client questions: 802
+  High priority: 0
+  Time: 0s
+Done. -> knowledge_gaps.json

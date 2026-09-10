@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_007",
+  "entity_count": 3,
+  "questions": [
+    {
+      "id": "semantic_cluster_007______1_5s_0",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S的额定容量、水泵流量、过滤系统类型（如活性炭或海绵）以及噪音水平分别是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_1",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S适用于哪些宠物类型（如猫、小型犬）和体型，以及适合的放置场景（如家庭、办公室）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_2",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S的内部结构设计（如水泵位置、水路循环路径）和主要组成部件（如储水桶、过滤棉）有哪些？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_3",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S与专利ZL202230044140.4和授权公告号CN307297462S之间具体如何对应，该专利保护了产品的哪些外观设计特征？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_4",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S的电源类型（如USB供电或插电）、额定功率、水箱容量以及是否具备缺水自动断电或静音模式等功能？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_5",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S的日常维护要求（如滤芯更换周期、清洗频率）和耗材成本是多少？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_6",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S与市面上其他宠物饮水机（如小米、PETKIT）相比，在价格、容量和过滤效果上有何差异？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_7",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S的材质（如食品级ABS塑料或不锈钢）和防水等级（如IPX7）是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_8",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S的过滤精度（如微米级）和过滤效率（如去除氯气、重金属的比例）是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______1_5s_9",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "宠物饮水机1.5S的适用电压范围（如100-240V）和是否支持全球电压，以及是否附带适配器或电源线？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机1.5S' in cluster 'cluster_007'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 328,
+    "output_tokens": 636,
+    "total_tokens": 964,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6375
+  }
+}

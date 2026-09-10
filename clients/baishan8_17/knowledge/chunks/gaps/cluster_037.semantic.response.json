@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_037",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_037_______0",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "抗攻击能力具体涵盖哪些攻击类型（如DDoS、CC、Web应用攻击）？其防护上限（如带宽、QPS）是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '抗攻击能力' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______1",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "网络加速支持哪些加速协议（如TCP/UDP优化、QUIC）？在跨国或跨地域场景下的加速效果如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络加速' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______2",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "安全运维服务包含哪些具体工作（如日志分析、漏洞扫描、应急响应）？是否提供7x24小时监控和定期安全报告？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全运维' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037_dau___3",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "DAU计费的具体计算方式是什么（如按日活跃用户数峰值还是平均值）？是否有最低消费或阶梯定价？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DAU计费' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______4",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "弹性扩容的触发条件是什么？扩容的响应时间有多快？是否支持自动缩容以优化成本？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '弹性扩容' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______5",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "节点监控提供哪些指标（如延迟、可用性、流量）？是否支持自定义告警阈值和通知方式？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '节点监控' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037_______6",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "节点池分级的具体分级标准是什么（如基于信誉评分、历史攻击记录）？不同级别的节点池在流量调度和资源分配上有何差异？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '节点池分级' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037________7",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "用户信誉模型如何评估用户信誉（如基于行为分析、设备指纹）？信誉评分如何影响流量调度和风险隔离策略？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户信誉模型' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037_sdk____8",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "SDK初始化需要哪些配置参数（如API密钥、端点地址）？初始化失败时的错误处理机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SDK初始化' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______9",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "动态令牌的生成算法是什么（如基于时间同步）？令牌的有效期和刷新机制是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '动态令牌' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______10",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "延迟加载支持哪些资源类型（如SDK模块、配置）？如何配置延迟加载策略以平衡初始化速度和功能可用性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '延迟加载' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______11",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "终端风控检测哪些风险（如模拟器、root/越狱、恶意软件）？风控决策如何影响用户访问权限？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '终端风控' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______12",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "终端混淆发送的虚假报文类型有哪些？如何确保混淆不影响正常用户流量？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '终端混淆' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______13",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "防重打包采用哪些技术（如签名校验、完整性验证）？如何检测重打包应用并采取什么措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防重打包' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______14",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "调度能力支持哪些调度策略（如基于地理位置、负载均衡）？是否支持自定义调度规则？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '调度能力' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______15",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "调度回源支持哪些回源协议（如HTTP/HTTPS、WebSocket）？回源失败时的重试和故障转移机制是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '调度回源' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______16",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "接入防护服务需要哪些改造（如DNS切换、SDK集成）？典型接入周期和所需技术资源是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '接入成本' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037_http_https_17",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "防护服务是否同时支持HTTP和HTTPS？对HTTPS证书管理（如自动续期、双向认证）有何支持？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTP/HTTPS' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037___app_18",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "原生APP支持哪些平台（如iOS、Android）？是否提供跨平台框架（如React Native、Flutter）的SDK？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '原生APP' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______19",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "数据校验支持哪些校验方式（如格式、签名、加密）？校验失败时的处理策略是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据校验' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037_______20",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "端到端加密采用哪些加密算法（如AES、RSA）？密钥管理机制（如密钥轮换、存储）是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '端到端加密' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______21",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "智能缓存支持哪些缓存策略（如基于内容类型、用户行为）？缓存命中率和刷新机制如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能缓存' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037_______22",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "攻防研究室提供哪些服务（如漏洞研究、安全咨询）？如何与客户合作进行安全评估？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻防研究室' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037______23",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "越权漏洞的常见类型（如水平、垂直）有哪些？防护服务如何检测和防御越权漏洞？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '越权漏洞' in cluster 'cluster_037'"
+    },
+    {
+      "id": "semantic_cluster_037__________24",
+      "gap_id": "semantic_cluster_037_cluster_037",
+      "question": "远程代码执行漏洞的常见攻击向量（如反序列化、命令注入）有哪些？防护服务如何检测和防御此类漏洞？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '远程代码执行漏洞' in cluster 'cluster_037'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 888,
+    "output_tokens": 1320,
+    "total_tokens": 2208,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9922
+  }
+}

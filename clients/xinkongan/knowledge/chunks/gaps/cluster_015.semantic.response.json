@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_015",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_015______0",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "针对黑飞目标，系统具体采用哪些探测技术（如雷达、光电、射频）以及反制手段（如干扰、诱骗、拦截）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '黑飞目标' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_______1",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "接处警系统与无人机侦察航线之间的数据交互流程是怎样的？例如，接警后如何自动规划航线并下发指令？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '接处警系统' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_________2",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "无人机侦察航线规划支持哪些约束条件（如禁飞区、高度限制、地形规避）以及动态调整能力？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无人机侦察航线' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_ai___3",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "AI算法在低空安全领域具体支持哪些识别任务（如目标检测、行为分析、异常预警），其准确率和实时性指标如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI算法' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_________4",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "立体化巡防体系由哪些层级组成（如空中无人机、地面监控、指挥中心），各层级之间如何协同联动？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '立体化巡防体系' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_____________5",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "水源保护地低空智慧巡处案例中，无人机和AI算法具体监测哪些指标（如水质、非法排污、违规活动），处置流程是怎样的？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '水源保护地低空智慧巡处' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_________6",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "大圩镇低空智治案例中，无人机巡查覆盖哪些具体场景（如水域、山区、主干道），AI算法如何辅助基层治理决策？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大圩镇低空智治' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_______________7",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "小岗村无人机+数字乡村建设案例中，无人机具体应用于哪些乡村治理场景（如农业监测、安防、物流），取得了哪些成效？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '小岗村无人机+数字乡村建设' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015__________8",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "实战消防接警侦察案例中，无人机机场如何实现快速响应，火情侦察的实时视频传输和AI分析如何辅助消防指挥？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实战消防接警侦察' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015____________9",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "湖南铁塔立体智慧交通案例中，无人机管理平台和低空算法具体用于哪些交通场景（如流量监测、违章抓拍、事故处理）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '湖南铁塔立体智慧交通' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______10",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "数字乡村建设中，低空数字化应用场景具体包括哪些（如无人机农业植保、乡村安防、物流配送），与现有乡村基础设施如何集成？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字乡村' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015___________11",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "低空数字化应用场景有哪些典型类型（如巡检、测绘、应急），各自对无人机平台和数据处理有哪些技术要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低空数字化应用场景' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_________12",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "机载算力无人机的算力规格（如TOPS、内存）如何支持实时AI推理，典型应用场景有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '机载算力无人机' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______13",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "交通执法中无人机具体执行哪些任务（如违章抓拍、事故现场勘查、交通疏导），与现有执法系统如何对接？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '交通执法' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015__________14",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "事故绘制应用场景中，无人机如何实现事故现场的三维建模或二维绘图，精度和效率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '事故绘制应用场景' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015___________15",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "河道漂浮物检测算法的检测精度、误报率以及在不同光照和水况下的鲁棒性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '河道漂浮物检测算法' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015__________16",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "流动摊贩检测算法如何区分摊贩与行人，支持哪些场景（如城市管理、交通执法）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '流动摊贩检测算法' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015__________17",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "落水人员检测算法的响应时间、准确率以及在水面反光、波浪等复杂条件下的表现如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '落水人员检测算法' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015________18",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "高速应急车道在交通执法中如何与无人机检测算法结合，用于识别占用应急车道行为？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高速应急车道' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_____19",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "抛洒物检测算法如何识别道路上的抛洒物，并联动交通管理系统进行预警或处置？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '抛洒物' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015____20",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "锥桶检测在交通管理中的应用场景（如施工区域识别、车道封闭检测）以及算法精度如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '锥桶' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______21",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "机载算法在无人机上运行需要哪些硬件支持（如GPU、NPU），典型算法的功耗和延迟指标如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '机载算法' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015______22",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "水体异常检测算法具体识别哪些异常（如污染、藻华、非法排放），其检测原理和准确率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '水体异常' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015____23",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "烟火检测算法如何区分真实火情与误报（如烟雾、灯光），在森林防火和城市消防中的适用性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '烟火' in cluster 'cluster_015'"
+    },
+    {
+      "id": "semantic_cluster_015_________24",
+      "gap_id": "semantic_cluster_015_cluster_015",
+      "question": "交通警务无人机具备哪些载荷（如摄像头、喊话器、照明），续航和飞行性能如何满足执法需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '交通警务无人机' in cluster 'cluster_015'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1198,
+    "output_tokens": 1385,
+    "total_tokens": 2583,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12717
+  }
+}

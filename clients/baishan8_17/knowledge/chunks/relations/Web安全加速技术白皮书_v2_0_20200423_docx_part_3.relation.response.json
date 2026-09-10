@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "语义分析引擎:competes_with:规则引擎",
+      "source": "语义分析引擎",
+      "relation": "competes_with",
+      "target": "规则引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "语义检测，是不同于规则检测SQL注入防护、XSS注入防护的另外一种检测方法",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:机器学习模型",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "机器学习模型",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "通过海量攻击威胁数据训练出的机器学习模型，依靠其自身的泛化学习能力，承担着对经过语义分析引擎和规则分析引擎检测后，仍具备可疑攻击风险的请求报文进行进一步的深入检测。",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:语义分析引擎",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "语义分析引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "承担着对经过语义分析引擎和规则分析引擎检测后，仍具备可疑攻击风险的请求报文进行进一步的深入检测。",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:规则引擎",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "规则引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "承担着对经过语义分析引擎和规则分析引擎检测后，仍具备可疑攻击风险的请求报文进行进一步的深入检测。",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:enhances:漏洞防护",
+      "source": "机器学习模型检测引擎",
+      "relation": "enhances",
+      "target": "漏洞防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "机器学习模型检测引擎，则主要作为实时漏洞防护体系中最后一道主要防线，弥补剩下的、极小概率未知的攻击威胁。",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:depends_on:io多路复用",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "depends_on",
+      "target": "io多路复用",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "自动机算法核心驱动引擎，其核心思想来源于IO的多路复用思想。",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:is_a:规则引擎",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "is_a",
+      "target": "规则引擎",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "自动机算法核心驱动引擎，其核心思想来源于IO的多路复用思想。我们知道在利用规则引擎规则检测攻击上，大多数漏洞防护产品的实现上，基于遍历思想。",
+      "category": "relation"
+    },
+    {
+      "id": "select:is_a:io多路复用",
+      "source": "select",
+      "relation": "is_a",
+      "target": "io多路复用",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "对于select、poll、epoll机制一定不陌生，他们都是IO多路复用机制",
+      "category": "relation"
+    },
+    {
+      "id": "poll:is_a:io多路复用",
+      "source": "poll",
+      "relation": "is_a",
+      "target": "io多路复用",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "对于select、poll、epoll机制一定不陌生，他们都是IO多路复用机制",
+      "category": "relation"
+    },
+    {
+      "id": "epoll:is_a:io多路复用",
+      "source": "epoll",
+      "relation": "is_a",
+      "target": "io多路复用",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "对于select、poll、epoll机制一定不陌生，他们都是IO多路复用机制",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:depends_on:边缘节点",
+      "source": "机器学习模型检测引擎",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "由于应用场景为边缘节点上的实时检测，而机器学习模型在检测时会进行大量的向量转化与计算",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:enhances:sql注入防护",
+      "source": "机器学习模型检测引擎",
+      "relation": "enhances",
+      "target": "sql注入防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "目前，机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护。",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:enhances:xss注入防护",
+      "source": "机器学习模型检测引擎",
+      "relation": "enhances",
+      "target": "xss注入防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "目前，机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护。",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:enhances:命令执行防护",
+      "source": "机器学习模型检测引擎",
+      "relation": "enhances",
+      "target": "命令执行防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "目前，机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护。",
+      "category": "relation"
+    },
+    {
+      "id": "语义分析引擎:enhances:sql注入防护",
+      "source": "语义分析引擎",
+      "relation": "enhances",
+      "target": "sql注入防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "语义检测，是不同于规则检测SQL注入防护、XSS注入防护的另外一种检测方法，在对抗SQL注入、XSS注入的各类奇葩绕过上具有天然的抗干扰能力",
+      "category": "relation"
+    },
+    {
+      "id": "语义分析引擎:enhances:xss注入防护",
+      "source": "语义分析引擎",
+      "relation": "enhances",
+      "target": "xss注入防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "语义检测，是不同于规则检测SQL注入防护、XSS注入防护的另外一种检测方法，在对抗SQL注入、XSS注入的各类奇葩绕过上具有天然的抗干扰能力",
+      "category": "relation"
+    },
+    {
+      "id": "规则引擎:enhances:sql注入防护",
+      "source": "规则引擎",
+      "relation": "enhances",
+      "target": "sql注入防护",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "语义检测，是不同于规则检测SQL注入防护、XSS注入防护的另外一种检测方法",
+      "category": "relation"
+    },
+    {
+      "id": "规则引擎:enhances:xss注入防护",
+      "source": "规则引擎",
+      "relation": "enhances",
+      "target": "xss注入防护",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 3]",
+      "context": "语义检测，是不同于规则检测SQL注入防护、XSS注入防护的另外一种检测方法",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1465,
+    "output_tokens": 1102,
+    "total_tokens": 2567,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5297,
+    "finish_reason": "stop"
+  }
+}

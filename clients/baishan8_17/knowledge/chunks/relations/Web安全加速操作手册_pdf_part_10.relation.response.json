@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "搜索引擎优化:depends_on:搜索引擎回源ip",
+      "source": "搜索引擎优化",
+      "relation": "depends_on",
+      "target": "搜索引擎回源ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "搜索引擎优化 指定IP让蜘蛛爬取，提高搜索引擎检索效率 搜索引擎回源IP 更新",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:证书管理",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "证书管理",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "回源配置里添加 HTTPS协议类型加速的域名及源站设置，然后在证书管理模块中上传证书。",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:回源配置",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "回源配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "回源配置里添加 HTTPS协议类型加速的域名及源站设置，然后在证书管理模块中上传证书。",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:源站设置",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "源站设置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "回源配置里添加 HTTPS协议类型加速的域名及源站设置，然后在证书管理模块中上传证书。",
+      "category": "relation"
+    },
+    {
+      "id": "全量跳转:is_a:http跳转https",
+      "source": "全量跳转",
+      "relation": "is_a",
+      "target": "http跳转https",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "HTTP 跳转 HTTPS 方式为全量跳转；说明为对所有 HTTP 请求强制重定向为 HTTPS。",
+      "category": "relation"
+    },
+    {
+      "id": "指定浏览器跳转:is_a:http跳转https",
+      "source": "指定浏览器跳转",
+      "relation": "is_a",
+      "target": "http跳转https",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "HTTP 跳转 HTTPS 方式为指定浏览器跳转；说明为仅对来自支持 SNI 的浏览器的 HTTP 请求重定向为HTTPS。",
+      "category": "relation"
+    },
+    {
+      "id": "指定浏览器跳转:depends_on:sni",
+      "source": "指定浏览器跳转",
+      "relation": "depends_on",
+      "target": "sni",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "仅对来自支持 SNI 的浏览器的 HTTP 请求重定向为HTTPS",
+      "category": "relation"
+    },
+    {
+      "id": "ocspstapling:depends_on:ocsp",
+      "source": "ocspstapling",
+      "relation": "depends_on",
+      "target": "ocsp",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "浏览器需要使用 OCSP 服务检验网站证书的合法性，这里由优化节点获取网站证书的状态，主动推送给浏览器",
+      "category": "relation"
+    },
+    {
+      "id": "ocspstapling:enhances:https",
+      "source": "ocspstapling",
+      "relation": "enhances",
+      "target": "https",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "避免因此造成的用户访问延迟",
+      "category": "relation"
+    },
+    {
+      "id": "websocket:depends_on:高防ip套餐",
+      "source": "websocket",
+      "relation": "depends_on",
+      "target": "高防ip套餐",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "仅限开通Web安全加速高级版及以上或高防 IP套餐后支持WebSocket",
+      "category": "relation"
+    },
+    {
+      "id": "自定义http响应头:depends_on:http2",
+      "source": "自定义http响应头",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 10]",
+      "context": "设置 HTTP 响应头中的 header 信息，目前已预设9 个HTTP 请求参数且支持自定义HTTP响应头",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1853,
+    "output_tokens": 825,
+    "total_tokens": 2678,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4234,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "edges": [
+    {
+      "id": "8e1083fa",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "公司电话:0769-22283585",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "公司电话：0769-22283585",
+      "category": "contact",
+      "raw_target": "公司电话：0769-22283585"
+    },
+    {
+      "id": "bbace63b",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "公司地址:广东省东莞市万江街道坝新路177号2栋",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "公司地址：广东省东莞市万江街道坝新路177号2栋",
+      "category": "attribute",
+      "raw_target": "公司地址：广东省东莞市万江街道坝新路177号2栋"
+    },
+    {
+      "id": "1a267c85",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "电商渠道:陈女士_18028222607",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "电商渠道：陈女士 18028222607",
+      "category": "contact",
+      "raw_target": "电商渠道：陈女士 18028222607"
+    },
+    {
+      "id": "989e79c9",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "线下渠道:宋先生_18128545238",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "线下渠道：宋先生 18128545238",
+      "category": "contact",
+      "raw_target": "线下渠道：宋先生 18128545238"
+    },
+    {
+      "id": "TAILNTAIL--20d37b0a",
+      "source": "tailntail",
+      "relation": "has_attribute",
+      "target": "天猫旗舰店:tailntail宠物用品旗舰店",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "天猫旗舰店：TAILNTAIL宠物用品旗舰店",
+      "category": "attribute",
+      "raw_target": "天猫旗舰店：TAILNTAIL宠物用品旗舰店"
+    },
+    {
+      "id": "TAILNTAIL--368efbe6",
+      "source": "tailntail",
+      "relation": "has_attribute",
+      "target": "抖店:tailntail宠物用品旗舰店",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "抖店：TAILNTAIL宠物用品旗舰店",
+      "category": "attribute",
+      "raw_target": "抖店：TAILNTAIL宠物用品旗舰店"
+    },
+    {
+      "id": "TAILNTAIL--be437b11",
+      "source": "tailntail",
+      "relation": "has_contact",
+      "target": "小红书@tailntail",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "小红书@TAILNTAIL",
+      "category": "contact",
+      "raw_target": "小红书@TAILNTAIL"
+    },
+    {
+      "id": "TAILNTAIL--e901af06",
+      "source": "tailntail",
+      "relation": "has_contact",
+      "target": "抖音_@tailntail",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "抖音 @TAILNTAIL",
+      "category": "contact",
+      "raw_target": "抖音 @TAILNTAIL"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1272,
+    "output_tokens": 579,
+    "total_tokens": 1851,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3547,
+    "finish_reason": "stop"
+  }
+}

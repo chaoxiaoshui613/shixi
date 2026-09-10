@@ -1,0 +1,222 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:test",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "Test Model为P9-K-1，表示测试型号为P9-K-1，属于测试项目。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:depends_on:test",
+      "source": "pass",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "文档开头为'PASS.'，表示测试通过，依赖于测试结果。",
+      "category": "relation"
+    },
+    {
+      "id": "freq:part_of:test",
+      "source": "freq",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中列包括'No. Mk. Freq'，频率是测试记录的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "limit:part_of:test",
+      "source": "limit",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Limit: FCC PART 15B(QP)'，限值是测试标准的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:is_a:detector",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'AVG QP'，QP即Quasi-peak，是检波器类型。",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:detector",
+      "source": "average",
+      "relation": "is_a",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'AVG QP'，AVG即Average，是检波器类型。",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'MHz'作为频率单位，与Freq相关。",
+      "category": "relation"
+    },
+    {
+      "id": "line:part_of:test",
+      "source": "line",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Line'列，表示电源线测试模式，属于测试的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "reading:part_of:test",
+      "source": "reading",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Note: Reading Correct'，Reading是测试记录的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "correct:part_of:test",
+      "source": "correct",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Note: Reading Correct'，Correct是测试修正因子，属于测试的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "rh:synonym_of:humidity",
+      "source": "rh",
+      "relation": "synonym_of",
+      "target": "humidity",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'67.2% RH'，RH即相对湿度，与Humidity同义。",
+      "category": "relation"
+    },
+    {
+      "id": "pol:part_of:test",
+      "source": "pol",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Test Model为Environmental Conditions Pol'，Pol是测试环境条件的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:dbuv",
+      "source": "db",
+      "relation": "part_of",
+      "target": "dbuv",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Measure Factor ment Limit Over dB dBuV'，dB是dBuV的组成部分。",
+      "category": "relation"
+    },
+    {
+      "id": "l:part_of:line",
+      "source": "l",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "L代表火线，是电源线测试模式的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "n:part_of:line",
+      "source": "n",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "N代表零线，是电源线测试模式的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "detector:part_of:test",
+      "source": "detector",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Detector'列，检波器类型是测试的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "comment:part_of:test",
+      "source": "comment",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Comment'列，备注是测试记录的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "phase:part_of:test",
+      "source": "phase",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Phase:'，相位测试模式是测试的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "level:part_of:test",
+      "source": "level",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Level 43.94'，电平值是测试记录的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "over:depends_on:limit",
+      "source": "over",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Over'列，超限值依赖于限值。",
+      "category": "relation"
+    },
+    {
+      "id": "fcc:depends_on:limit",
+      "source": "fcc",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 23]",
+      "context": "表格中'Limit: FCC PART 15B(QP)'，限值依据FCC标准。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2342,
+    "output_tokens": 1208,
+    "total_tokens": 3550,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6641,
+    "finish_reason": "stop"
+  }
+}

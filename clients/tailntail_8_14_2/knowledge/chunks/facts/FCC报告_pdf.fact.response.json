@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "979b6cca",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "fcc_part_15,_subpart_b,_class_b_sdoc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "该文件为东莞Eursin Pet Electionic Technology Co.,Ltd.的智能宠物喂食器（型号P9-K-1及附加型号）的FCC测试报告，依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试，结果为通过（Positive）。",
+      "category": "compliance"
+    },
+    {
+      "id": "P9-K-1--092b39e1",
+      "source": "p9-k-1",
+      "relation": "complies_with",
+      "target": "fcc_part_15,_subpart_b,_class_b_sdoc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "该文件为东莞Eursin Pet Electionic Technology Co.,Ltd.的智能宠物喂食器（型号P9-K-1及附加型号）的FCC测试报告，依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试，结果为通过（Positive）。",
+      "category": "compliance"
+    },
+    {
+      "id": "6d094bb1",
+      "source": "智能宠物喂食器",
+      "relation": "complies_with",
+      "target": "fcc_part_15,_subpart_b,_class_b_sdoc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "该文件为东莞Eursin Pet Electionic Technology Co.,Ltd.的智能宠物喂食器（型号P9-K-1及附加型号）的FCC测试报告，依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试，结果为通过（Positive）。",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1085,
+    "output_tokens": 375,
+    "total_tokens": 1460,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2842,
+    "finish_reason": "stop"
+  }
+}

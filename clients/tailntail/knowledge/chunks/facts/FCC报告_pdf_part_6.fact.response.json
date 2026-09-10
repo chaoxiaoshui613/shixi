@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "EUT--dd15fffc",
+      "source": "eut",
+      "relation": "uses",
+      "target": "turntable",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "EUT and its simulators are placed on a turntable, which is 0.8 meter high above ground.",
+      "category": "architecture"
+    },
+    {
+      "id": "EUT--b055fbdd",
+      "source": "eut",
+      "relation": "uses",
+      "target": "simulator",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "EUT and its simulators are placed on a turntable, which is 0.8 meter high above ground.",
+      "category": "architecture"
+    },
+    {
+      "id": "EUT--157e0137",
+      "source": "eut",
+      "relation": "used_in",
+      "target": "radiated_emission_measurement",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "In order to find the maximum emission levels, all of the interface cables must be manipulated according to ANSI C63.4-2014 on radiated emission measurement.",
+      "category": "use_case"
+    },
+    {
+      "id": "Procedure--6b065174",
+      "source": "procedure",
+      "relation": "complies_with",
+      "target": "ansi_c63.4-2014",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "In order to find the maximum emission levels, all of the interface cables must be manipulated according to ANSI C63.4-2014 on radiated emission measurement.",
+      "category": "compliance"
+    },
+    {
+      "id": "Procedure--5608c31b",
+      "source": "procedure",
+      "relation": "uses",
+      "target": "quasi-peak",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Detector Function Quasi-peak",
+      "category": "architecture"
+    },
+    {
+      "id": "Procedure--ce016e2b",
+      "source": "procedure",
+      "relation": "uses",
+      "target": "vertical",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol Vertical",
+      "category": "architecture"
+    },
+    {
+      "id": "Procedure--a53e17df",
+      "source": "procedure",
+      "relation": "uses",
+      "target": "horizontal",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol Horizontal",
+      "category": "architecture"
+    },
+    {
+      "id": "Procedure--ec581b1a",
+      "source": "procedure",
+      "relation": "uses",
+      "target": "3m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Distance 3m",
+      "category": "architecture"
+    },
+    {
+      "id": "EUT--3a15358f",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "rotate_360_degrees",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The turntable can rotate 360 degrees to determine the position of the maximum emission level.",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--f9a60505",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "antenna_moves_1-4_meters",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The antenna can be moved up and down between 1.0 meter and 4 meters to find out the maximum emission level.",
+      "category": "capability"
+    },
+    {
+      "id": "Procedure--e69a001b",
+      "source": "procedure",
+      "relation": "uses",
+      "target": "bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The bandwidth of the EMI test receiver is set at 120kHz, 300kHz.",
+      "category": "architecture"
+    },
+    {
+      "id": "Procedure--3401bfbb",
+      "source": "procedure",
+      "relation": "uses",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The frequency range from 30MHz to 1000MHz is checked.",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--7c274413",
+      "source": "p9-k-1",
+      "relation": "has_capability",
+      "target": "pass_radiated_emission_test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "## PASS.",
+      "category": "capability"
+    },
+    {
+      "id": "P9-K-1--2c035776",
+      "source": "p9-k-1",
+      "relation": "used_in",
+      "target": "radiated_emission_test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Model P9-K-1 Test Mode Mode 1",
+      "category": "use_case"
+    },
+    {
+      "id": "P9-K-1--cb9a2bbf",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "test_engineer:kelly_chen",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Engineer kelly chen",
+      "category": "contact"
+    },
+    {
+      "id": "P9-K-1--617f6b57",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "environmental_conditions:21.5°c,_67.5%_rh",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Environmental Conditions 21.5℃, 67.5% RH",
+      "category": "contact"
+    },
+    {
+      "id": "P9-K-1--f7aa9a94",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "detector_function:quasi-peak",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Detector Function Quasi-peak",
+      "category": "contact"
+    },
+    {
+      "id": "P9-K-1--20bbe1a6",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "pol:vertical",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol Vertical",
+      "category": "contact"
+    },
+    {
+      "id": "P9-K-1--9ba4bb2f",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "distance:3m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Distance 3m",
+      "category": "contact"
+    },
+    {
+      "id": "P9-K-1--4fe56847",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "pol:horizontal",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol Horizontal",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 4487,
+    "output_tokens": 1317,
+    "total_tokens": 5804,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6781,
+    "finish_reason": "stop"
+  }
+}

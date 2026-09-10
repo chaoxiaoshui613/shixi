@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "adc31443",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "公司电话:0769-22283585",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "公司电话：0769-22283585",
+      "category": "contact"
+    },
+    {
+      "id": "62375e23",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "公司地址:广东省东莞市万江街道坝新路177号2栋",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "公司地址：广东省东莞市万江街道坝新路177号2栋",
+      "category": "contact"
+    },
+    {
+      "id": "e6bb5f2c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "电商渠道:陈女士_18028222607",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "电商渠道：陈女士 18028222607",
+      "category": "contact"
+    },
+    {
+      "id": "515d5db7",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "线下渠道:宋先生_18128545238",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "线下渠道：宋先生 18128545238",
+      "category": "contact"
+    },
+    {
+      "id": "413749bb",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "deployed_in",
+      "target": "天猫",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "天猫旗舰店：TAILNTAIL宠物用品旗舰店",
+      "category": "use_case"
+    },
+    {
+      "id": "7c7133a3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "deployed_in",
+      "target": "tailntail宠物用品旗舰店",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "天猫旗舰店：TAILNTAIL宠物用品旗舰店",
+      "category": "use_case"
+    },
+    {
+      "id": "7c7133a3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "deployed_in",
+      "target": "tailntail宠物用品旗舰店",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "抖店：TAILNTAIL宠物用品旗舰店",
+      "category": "use_case"
+    },
+    {
+      "id": "069b5223",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "deployed_in",
+      "target": "tailntail",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "小红书@TAILNTAIL",
+      "category": "use_case"
+    },
+    {
+      "id": "069b5223",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "deployed_in",
+      "target": "tailntail",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "抖音 @TAILNTAIL",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1111,
+    "output_tokens": 562,
+    "total_tokens": 1673,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3718,
+    "finish_reason": "stop"
+  }
+}

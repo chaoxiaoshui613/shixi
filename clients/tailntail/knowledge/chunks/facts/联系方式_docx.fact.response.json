@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "345d2096",
+      "source": "公司电话",
+      "relation": "has_contact",
+      "target": "公司电话:0769-22283585",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "公司电话：0769-22283585",
+      "category": "contact"
+    },
+    {
+      "id": "754d5ff4",
+      "source": "公司地址",
+      "relation": "has_contact",
+      "target": "公司地址:广东省东莞市万江街道坝新路177号2栋",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "公司地址：广东省东莞市万江街道坝新路177号2栋",
+      "category": "contact"
+    },
+    {
+      "id": "601d2ba8",
+      "source": "电商渠道",
+      "relation": "has_contact",
+      "target": "电商渠道:陈女士_18028222607",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "电商渠道：陈女士 18028222607",
+      "category": "contact"
+    },
+    {
+      "id": "76f5f126",
+      "source": "线下渠道",
+      "relation": "has_contact",
+      "target": "线下渠道:宋先生_18128545238",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "线下渠道：宋先生 18128545238",
+      "category": "contact"
+    },
+    {
+      "id": "76b4c903",
+      "source": "天猫",
+      "relation": "has_contact",
+      "target": "天猫旗舰店:tailntail宠物用品旗舰店",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "天猫旗舰店：TAILNTAIL宠物用品旗舰店",
+      "category": "contact"
+    },
+    {
+      "id": "TAILNTAIL_______--251edcb7",
+      "source": "tailntail宠物用品旗舰店",
+      "relation": "used_in",
+      "target": "天猫",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "天猫旗舰店：TAILNTAIL宠物用品旗舰店",
+      "category": "use_case"
+    },
+    {
+      "id": "TAILNTAIL_______--69d41ee6",
+      "source": "tailntail宠物用品旗舰店",
+      "relation": "used_in",
+      "target": "抖店",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "抖店：TAILNTAIL宠物用品旗舰店",
+      "category": "use_case"
+    },
+    {
+      "id": "TAILNTAIL--1f28a280",
+      "source": "tailntail",
+      "relation": "used_in",
+      "target": "小红书",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "小红书@TAILNTAIL",
+      "category": "use_case"
+    },
+    {
+      "id": "TAILNTAIL--372001b0",
+      "source": "tailntail",
+      "relation": "used_in",
+      "target": "抖音",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "抖音 @TAILNTAIL",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1699,
+    "output_tokens": 525,
+    "total_tokens": 2224,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3625,
+    "finish_reason": "stop"
+  }
+}

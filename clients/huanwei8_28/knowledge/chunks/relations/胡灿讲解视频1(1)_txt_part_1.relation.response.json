@@ -1,0 +1,292 @@
+{
+  "edges": [
+    {
+      "id": "物联网:depends_on:数字化分析技术",
+      "source": "物联网",
+      "relation": "depends_on",
+      "target": "数字化分析技术",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "繁昌区借助物联网数字化分析技术，创新环卫精细化管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "环卫精细化管理平台:depends_on:物联网",
+      "source": "环卫精细化管理平台",
+      "relation": "depends_on",
+      "target": "物联网",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "繁昌区借助物联网数字化分析技术，创新环卫精细化管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "环卫精细化管理平台:depends_on:数字化分析技术",
+      "source": "环卫精细化管理平台",
+      "relation": "depends_on",
+      "target": "数字化分析技术",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "繁昌区借助物联网数字化分析技术，创新环卫精细化管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "三位一体工作模式:part_of:环卫精细化管理平台",
+      "source": "三位一体工作模式",
+      "relation": "part_of",
+      "target": "环卫精细化管理平台",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "平台采用软硬件结合的三位一体工作模式",
+      "category": "relation"
+    },
+    {
+      "id": "探测器:part_of:三位一体工作模式",
+      "source": "探测器",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "车辆加装探测器、传感器、摄像头实时收集一线数据",
+      "category": "relation"
+    },
+    {
+      "id": "传感器:part_of:三位一体工作模式",
+      "source": "传感器",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "车辆加装探测器、传感器、摄像头实时收集一线数据",
+      "category": "relation"
+    },
+    {
+      "id": "摄像头:part_of:三位一体工作模式",
+      "source": "摄像头",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "车辆加装探测器、传感器、摄像头实时收集一线数据",
+      "category": "relation"
+    },
+    {
+      "id": "云计算后台:part_of:三位一体工作模式",
+      "source": "云计算后台",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "云计算后台实时产出有效内容",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化大屏:part_of:三位一体工作模式",
+      "source": "智慧化大屏",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "智慧化大屏实时呈现各项指标作业",
+      "category": "relation"
+    },
+    {
+      "id": "云图模块:part_of:三位一体工作模式",
+      "source": "云图模块",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "云图模块正是这种工作模式的集中体现",
+      "category": "relation"
+    },
+    {
+      "id": "车辆围栏:part_of:云图模块",
+      "source": "车辆围栏",
+      "relation": "part_of",
+      "target": "云图模块",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "点击车辆围栏。能够自动框进作业范围",
+      "category": "relation"
+    },
+    {
+      "id": "标段:part_of:车辆围栏",
+      "source": "标段",
+      "relation": "part_of",
+      "target": "车辆围栏",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "能够自动框进作业范围，显示不同标段",
+      "category": "relation"
+    },
+    {
+      "id": "保洁道路:part_of:作业云图",
+      "source": "保洁道路",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "通过读取云图。我们能够整体了解各标段保洁道路、保洁趟次和完成情况",
+      "category": "relation"
+    },
+    {
+      "id": "保洁趟次:part_of:作业云图",
+      "source": "保洁趟次",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "通过读取云图。我们能够整体了解各标段保洁道路、保洁趟次和完成情况",
+      "category": "relation"
+    },
+    {
+      "id": "完成率:part_of:作业云图",
+      "source": "完成率",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "具体显示不同时段的作业趟数、完成率显示",
+      "category": "relation"
+    },
+    {
+      "id": "抓拍:part_of:作业云图",
+      "source": "抓拍",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "并抓拍当天已前往该区域作业的车辆等",
+      "category": "relation"
+    },
+    {
+      "id": "餐厨废弃物收运监管:part_of:环卫精细化管理平台",
+      "source": "餐厨废弃物收运监管",
+      "relation": "part_of",
+      "target": "环卫精细化管理平台",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "以餐厨废弃物收运监管为例，在此模块",
+      "category": "relation"
+    },
+    {
+      "id": "收运点位:part_of:餐厨废弃物收运监管",
+      "source": "收运点位",
+      "relation": "part_of",
+      "target": "餐厨废弃物收运监管",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "由采集人员录入城区各个餐厨废弃物收运点位与收运路线后台",
+      "category": "relation"
+    },
+    {
+      "id": "收运路线:part_of:餐厨废弃物收运监管",
+      "source": "收运路线",
+      "relation": "part_of",
+      "target": "餐厨废弃物收运监管",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "由采集人员录入城区各个餐厨废弃物收运点位与收运路线后台",
+      "category": "relation"
+    },
+    {
+      "id": "定位系统:depends_on:有效收运",
+      "source": "定位系统",
+      "relation": "depends_on",
+      "target": "有效收运",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "当定位系统检测到车辆在收集点停车，同时呢称重系统产生一次变化，则判定产生一次有效收运",
+      "category": "relation"
+    },
+    {
+      "id": "称重系统:depends_on:有效收运",
+      "source": "称重系统",
+      "relation": "depends_on",
+      "target": "有效收运",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "当定位系统检测到车辆在收集点停车，同时呢称重系统产生一次变化，则判定产生一次有效收运",
+      "category": "relation"
+    },
+    {
+      "id": "视频监控录像:depends_on:餐厨废弃物收运监管",
+      "source": "视频监控录像",
+      "relation": "depends_on",
+      "target": "餐厨废弃物收运监管",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "此时，监管方可以查询对应时段的视频监控录像和照片，即可确定是否存在问题",
+      "category": "relation"
+    },
+    {
+      "id": "考核办法:depends_on:餐厨废弃物收运监管",
+      "source": "考核办法",
+      "relation": "depends_on",
+      "target": "餐厨废弃物收运监管",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "确定存在问题后，再结合考核办法进行考核",
+      "category": "relation"
+    },
+    {
+      "id": "收运台账:part_of:餐厨废弃物收运监管",
+      "source": "收运台账",
+      "relation": "part_of",
+      "target": "餐厨废弃物收运监管",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "系统还能够对当天的收运台账进行一个实时生成",
+      "category": "relation"
+    },
+    {
+      "id": "数字改造环卫:enhances:绿水青山",
+      "source": "数字改造环卫",
+      "relation": "enhances",
+      "target": "绿水青山",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "我的演讲主题是数字改造环卫打造绿水青山",
+      "category": "relation"
+    },
+    {
+      "id": "环卫精细化管理平台:enhances:绿水青山",
+      "source": "环卫精细化管理平台",
+      "relation": "enhances",
+      "target": "绿水青山",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "为呵护生态环境，打造绿水青山贡献环卫力量",
+      "category": "relation"
+    },
+    {
+      "id": "最干净城市:depends_on:环卫精细化管理平台",
+      "source": "最干净城市",
+      "relation": "depends_on",
+      "target": "环卫精细化管理平台",
+      "confidence": "medium",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "是贯彻落实人民城市建设、打造最干净城市的重要抓手",
+      "category": "relation"
+    },
+    {
+      "id": "繁昌区:depends_on:环卫精细化管理平台",
+      "source": "繁昌区",
+      "relation": "depends_on",
+      "target": "环卫精细化管理平台",
+      "confidence": "high",
+      "source_file": "胡灿讲解视频1(1).txt [part 1]",
+      "context": "繁昌区借助物联网数字化分析技术，创新环卫精细化管理平台",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1580,
+    "output_tokens": 1366,
+    "total_tokens": 2946,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5733,
+    "finish_reason": "stop"
+  }
+}

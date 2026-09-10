@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "52292d01",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "滤盒外观设计专利",
+      "confidence": "high",
+      "source_file": "滤盒专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的滤盒外观设计专利证书",
+      "category": "compliance"
+    },
+    {
+      "id": "251d46de",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_capability",
+      "target": "拥有滤盒外观设计专利",
+      "confidence": "high",
+      "source_file": "滤盒专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的滤盒外观设计专利证书",
+      "category": "capability"
+    },
+    {
+      "id": "722c19ab",
+      "source": "滤盒",
+      "relation": "part_of",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "滤盒专利.pdf",
+      "context": "滤盒外观设计专利证书",
+      "category": "architecture"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 966,
+    "output_tokens": 181,
+    "total_tokens": 1147,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2125,
+    "finish_reason": "stop"
+  }
+}

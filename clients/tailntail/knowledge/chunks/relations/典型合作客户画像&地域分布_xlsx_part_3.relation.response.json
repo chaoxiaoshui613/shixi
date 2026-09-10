@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "亚马逊:is_a:客户类型",
+      "source": "亚马逊",
+      "relation": "is_a",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "客户类型：主要写客户销货的方式（亚马逊、线下连锁宠物店等等）",
+      "category": "relation"
+    },
+    {
+      "id": "线下连锁宠物店:is_a:客户类型",
+      "source": "线下连锁宠物店",
+      "relation": "is_a",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "客户类型：主要写客户销货的方式（亚马逊、线下连锁宠物店等等）",
+      "category": "relation"
+    },
+    {
+      "id": "美国:is_a:销往国家",
+      "source": "美国",
+      "relation": "is_a",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "德国:is_a:销往国家",
+      "source": "德国",
+      "relation": "is_a",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "英国:is_a:销往国家",
+      "source": "英国",
+      "relation": "is_a",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "韩国:is_a:销往国家",
+      "source": "韩国",
+      "relation": "is_a",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1176,
+    "output_tokens": 538,
+    "total_tokens": 1714,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2766,
+    "finish_reason": "stop"
+  }
+}

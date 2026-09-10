@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "保密性原则:part_of:渗透测试",
+      "source": "保密性原则",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "保密性原则是渗透测试服务中最重要的原则",
+      "category": "relation"
+    },
+    {
+      "id": "标准性原则:part_of:渗透测试",
+      "source": "标准性原则",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "白山云渗透测试服务将在国家法律、法规允许的范围内进行",
+      "category": "relation"
+    },
+    {
+      "id": "规范性原则:part_of:渗透测试",
+      "source": "规范性原则",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "白山云渗透测试服务将按照白山云服务工作规范、白山云云渗透测试实施规范进行严格落实",
+      "category": "relation"
+    },
+    {
+      "id": "可控性原则:part_of:渗透测试",
+      "source": "可控性原则",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "可控性原则就是渗透测试服务中对被测试系统造成的可能的各种影响要能够控制得住",
+      "category": "relation"
+    },
+    {
+      "id": "整体性原则:part_of:渗透测试",
+      "source": "整体性原则",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "整体性原则是系统思维方法的一条基本原则。整体原则认为，世界上任何一个有机整体系统，不但内部各组成要素之间是相互联系的，而且系统与外部环境之间也是有机联系的",
+      "category": "relation"
+    },
+    {
+      "id": "最小影响原则:part_of:渗透测试",
+      "source": "最小影响原则",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "渗透测试服务工作应尽可能小的影响被测试系统和网络的正常运行",
+      "category": "relation"
+    },
+    {
+      "id": "安全研究人员:depends_on:渗透测试实施规范",
+      "source": "安全研究人员",
+      "relation": "depends_on",
+      "target": "渗透测试实施规范",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "实施必须由专业的安全研究人员依照规范的操作流程进行",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:安全研究人员",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "安全研究人员",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "实施必须由专业的安全研究人员依照规范的操作流程进行",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:渗透测试实施规范",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "渗透测试实施规范",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "白山云渗透测试服务将按照白山云服务工作规范、白山云云渗透测试实施规范进行严格落实",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:渗透测试实施规范",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "渗透测试实施规范",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "白山云渗透测试服务将按照白山云服务工作规范、白山云云渗透测试实施规范进行严格落实",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:保密性原则",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "保密性原则",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "保密性原则是渗透测试服务中最重要的原则",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:标准性原则",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "标准性原则",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "白山云渗透测试服务将在国家法律、法规允许的范围内进行",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:规范性原则",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "规范性原则",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "白山云渗透测试服务将按照白山云服务工作规范、白山云云渗透测试实施规范进行严格落实",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:可控性原则",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "可控性原则",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "可控性原则就是渗透测试服务中对被测试系统造成的可能的各种影响要能够控制得住",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:整体性原则",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "整体性原则",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "整体性原则是系统思维方法的一条基本原则。整体原则认为，世界上任何一个有机整体系统，不但内部各组成要素之间是相互联系的，而且系统与外部环境之间也是有机联系的",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:最小影响原则",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "最小影响原则",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "渗透测试服务工作应尽可能小的影响被测试系统和网络的正常运行",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:安全专家服务-渗透测试服务",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 10]",
+      "context": "白山云在提供渗透测试服务中，将遵循下列原则",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1261,
+    "output_tokens": 874,
+    "total_tokens": 2135,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4468,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_008",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_008______0",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "疲劳驾驶的判定标准是什么？例如，连续驾驶多长时间或出现哪些生理信号会被系统判定为疲劳驾驶？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '疲劳驾驶' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____1",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "分神行为具体包括哪些动作或状态？系统如何区分分神与正常驾驶行为？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分神' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_____2",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "打瞌睡与疲劳驾驶在判定上有何区别？系统如何识别打瞌睡状态？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '打瞌睡' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_bsd_______3",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "BSD侧方盲区告警的检测范围（如距离、角度）和触发条件是什么？它如何与其他告警系统协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'BSD侧方盲区告警' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_a_s___4",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "A大s功能具体指什么？它包含哪些子功能？与BSD侧方盲区告警在功能上有何重叠或差异？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'A大s功能' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008________5",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "安全监控界面支持哪些具体监控操作？例如，能否实时查看车辆位置、驾驶员状态或告警详情？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全监控界面' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______6",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "告警信息包含哪些字段（如时间、地点、类型、严重程度）？告警信息如何分类和分级？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '告警信息' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______7",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "报警处理的具体流程是什么？例如，收到告警后，系统如何自动或手动触发处理？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '报警处理' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______8",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "消息模板有哪些类型（如短信、推送、语音）？模板内容如何定制？是否支持多语言？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '消息模板' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______9",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "语音下发支持哪些语音格式和播报方式？能否实时下发？是否支持多语言或方言？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '语音下发' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_tds___10",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "TDS技术的具体实现原理是什么？它如何保证语音播报的准确性和实时性？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TDS技术' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______11",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "数据分析支持哪些分析维度（如时间、区域、驾驶员）？能否生成可视化报告？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据分析' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____12",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "诊断功能具体诊断哪些告警事件？诊断结果如何呈现？是否提供修复建议？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '诊断' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______13",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "安全培训的内容和形式是什么？培训如何基于数据分析结果进行个性化定制？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全培训' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______14",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "批评教育的具体实施方式是什么？如何记录和跟踪教育效果？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '批评教育' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_______15",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "数字化平台的整体架构是什么？它如何集成数据分析、告警处理等功能模块？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字化平台' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_______16",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "最干净城市的评估标准是什么？数字化平台如何支持实现这一目标？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '最干净城市' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_____17",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "完成率的计算方式是什么？它衡量的是作业任务、出勤还是其他指标？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '完成率' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______18",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "实时分析的数据延迟是多少？支持哪些实时指标（如车辆位置、作业状态）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实时分析' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______19",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "环卫资源包括哪些具体类型（如车辆、人员、设备）？资源如何调度和优化？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫资源' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______20",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "出勤数量的统计口径是什么？例如，按日、按班次还是按任务统计？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出勤数量' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_____21",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "出勤率的计算公式是什么？它如何反映车辆或人员的出勤情况？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出勤率' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______22",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "出车分析支持哪些分析维度（如时间、区域、车辆类型）？能否生成出车报告？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出车分析' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______23",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "出车对比支持哪些对比维度（如不同车辆、不同区域）？对比结果如何可视化？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出车对比' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______24",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "工作里程的计算方式是什么？是否区分空驶和作业里程？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '工作里程' in cluster 'cluster_008'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1382,
+    "output_tokens": 1174,
+    "total_tokens": 2556,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9000
+  }
+}

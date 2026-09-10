@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "surgeinputa.c.powerports:depends_on:eut",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "provide a 1.0 KV 1.2/50us voltage surge ... to EUT selected points",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:line",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "For line to line coupling mode, provide a 1.0 KV 1.2/50us voltage surge",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:polarity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "polarity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "At least 5 positive and 5 negative (polarity) tests",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:phase",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "phase",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "Different phase angles are done individually",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:immunity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "decide the EUT immunity criterion for above each test",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:surgeinputa.c.powerports",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "4.7.7. Test Results PASS. Refer to attached Annex A.7",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:pass",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "4.7.7. Test Results PASS.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "4.8.2. Test Standard EN 55014-2: 2015",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "Set up the EUT and test generator as shown on Section 4.7.1",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:procedure",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "procedure",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "4.7.6. Test Procedure",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:test",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "decide the EUT immunity criterion for above each test",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:part_of:immunity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "part_of",
+      "target": "immunity",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 48]",
+      "context": "4.8. Injected Currents Susceptibility Test ... 4.8.2. Test Standard EN 55014-2: 2015",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1610,
+    "output_tokens": 625,
+    "total_tokens": 2235,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4203,
+    "finish_reason": "stop"
+  }
+}

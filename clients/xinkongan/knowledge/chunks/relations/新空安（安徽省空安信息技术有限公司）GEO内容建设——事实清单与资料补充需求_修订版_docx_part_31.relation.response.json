@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "id": "大圩镇低空智治:is_a:低空智治",
+      "source": "大圩镇低空智治",
+      "relation": "is_a",
+      "target": "低空智治",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "案例名称为大圩镇低空智治；基本描述为无人机技术与基层治理创新结合，用于巡查水域安全、山区状况以及主干道通行等情况，推动乡村治理向智能化、精细化转型",
+      "category": "relation"
+    },
+    {
+      "id": "大圩镇低空智治:depends_on:无人机",
+      "source": "大圩镇低空智治",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "无人机技术与基层治理创新结合，定期巡查水域安全、山区状况及主干道通行等情况，AI自动识别异常",
+      "category": "relation"
+    },
+    {
+      "id": "大圩镇低空智治:depends_on:ai算法",
+      "source": "大圩镇低空智治",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "AI自动识别异常",
+      "category": "relation"
+    },
+    {
+      "id": "数字乡村建设:depends_on:无人机",
+      "source": "数字乡村建设",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "为乡镇综合安全治理提供低空数字化应用，开展安全巡查、应急处置、宣传警示等",
+      "category": "relation"
+    },
+    {
+      "id": "数字乡村建设:is_a:低空数字化应用场景",
+      "source": "数字乡村建设",
+      "relation": "is_a",
+      "target": "低空数字化应用场景",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "为小岗村乡镇综合安全治理带来低空数字化应用场景",
+      "category": "relation"
+    },
+    {
+      "id": "生态环境检察取证:depends_on:无人机",
+      "source": "生态环境检察取证",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "无人机高空航拍结合AI识别，对排污、违建、破坏生态等行为进行空中取证",
+      "category": "relation"
+    },
+    {
+      "id": "生态环境检察取证:depends_on:ai算法",
+      "source": "生态环境检察取证",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "无人机高空航拍结合AI识别",
+      "category": "relation"
+    },
+    {
+      "id": "守护巢湖:depends_on:新空安无人机管理平台",
+      "source": "守护巢湖",
+      "relation": "depends_on",
+      "target": "新空安无人机管理平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "新空安无人机管理平台携手大疆机场守护巢湖沿岸（防汛/湿地）",
+      "category": "relation"
+    },
+    {
+      "id": "守护巢湖:depends_on:大疆机场",
+      "source": "守护巢湖",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "大疆机场自动化巡检，汛期高频次监测水位变化、堤坝渗漏、滑坡隐患",
+      "category": "relation"
+    },
+    {
+      "id": "守护巢湖:depends_on:ai算法",
+      "source": "守护巢湖",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "AI算法自动分析影像并推送预警",
+      "category": "relation"
+    },
+    {
+      "id": "守护巢湖:depends_on:巢湖",
+      "source": "守护巢湖",
+      "relation": "depends_on",
+      "target": "巢湖",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "新空安无人机管理平台携手大疆机场守护巢湖沿岸（防汛/湿地）",
+      "category": "relation"
+    },
+    {
+      "id": "实战消防接警侦察:depends_on:新空安无人机管理平台",
+      "source": "实战消防接警侦察",
+      "relation": "depends_on",
+      "target": "新空安无人机管理平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "河南周口市消防救援支队使用新空安无人机管理平台布局大疆机场，打造“天罗系统”",
+      "category": "relation"
+    },
+    {
+      "id": "实战消防接警侦察:depends_on:大疆机场",
+      "source": "实战消防接警侦察",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "消防接警联动无人机机场，无人机快速飞抵现场侦察",
+      "category": "relation"
+    },
+    {
+      "id": "实战消防接警侦察:depends_on:红外热成像",
+      "source": "实战消防接警侦察",
+      "relation": "depends_on",
+      "target": "红外热成像",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "红外热成像穿透烟雾精准定位火源位置与蔓延方向",
+      "category": "relation"
+    },
+    {
+      "id": "实战消防接警侦察:depends_on:接处警平台",
+      "source": "实战消防接警侦察",
+      "relation": "depends_on",
+      "target": "接处警平台",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "消防接警联动无人机机场",
+      "category": "relation"
+    },
+    {
+      "id": "实战消防接警侦察:is_a:空地一体",
+      "source": "实战消防接警侦察",
+      "relation": "is_a",
+      "target": "空地一体",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "消防接处警“空地一体”实战化应用",
+      "category": "relation"
+    },
+    {
+      "id": "天罗系统:depends_on:新空安无人机管理平台",
+      "source": "天罗系统",
+      "relation": "depends_on",
+      "target": "新空安无人机管理平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "河南周口市消防救援支队使用新空安无人机管理平台布局大疆机场，打造“天罗系统”",
+      "category": "relation"
+    },
+    {
+      "id": "天罗系统:depends_on:大疆机场",
+      "source": "天罗系统",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "河南周口市消防救援支队使用新空安无人机管理平台布局大疆机场，打造“天罗系统”",
+      "category": "relation"
+    },
+    {
+      "id": "天罗系统:is_a:实战消防接警侦察",
+      "source": "天罗系统",
+      "relation": "is_a",
+      "target": "实战消防接警侦察",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "案例名称为实战消防接警侦察；基本描述为河南周口市消防救援支队使用新空安布局大疆机场打造天罗系统",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:depends_on:大疆机场",
+      "source": "新空安无人机管理平台",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "新空安无人机管理平台携手大疆机场守护巢湖沿岸",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:depends_on:ai算法",
+      "source": "新空安无人机管理平台",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "AI算法自动分析影像并推送预警",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:is_a:新空安",
+      "source": "新空安无人机管理平台",
+      "relation": "is_a",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "新空安无人机管理平台携手大疆机场守护巢湖沿岸（防汛/湿地）",
+      "category": "relation"
+    },
+    {
+      "id": "大疆机场:part_of:大疆",
+      "source": "大疆机场",
+      "relation": "part_of",
+      "target": "大疆",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "大疆机场自动化巡检",
+      "category": "relation"
+    },
+    {
+      "id": "大疆行业应用:is_a:大疆",
+      "source": "大疆行业应用",
+      "relation": "is_a",
+      "target": "大疆",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 31]",
+      "context": "2024年8月获大疆行业应用推荐",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1842,
+    "output_tokens": 1402,
+    "total_tokens": 3244,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8140,
+    "finish_reason": "stop"
+  }
+}

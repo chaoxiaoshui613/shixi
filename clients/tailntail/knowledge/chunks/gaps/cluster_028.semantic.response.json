@@ -1,0 +1,173 @@
+{
+  "cluster": "cluster_028",
+  "entity_count": 6,
+  "questions": [
+    {
+      "id": "semantic_cluster_028_fccpart15b_0",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the specific radiated emission limits (e.g., quasi-peak and average values in dBµV/m) for Class B digital devices in the frequency range 30 MHz to 1 GHz, and how do they differ from Class A limits?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPART15B' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_fccpart15b_1",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "Which types of consumer electronic products are required to comply with FCC Part 15 Subpart B Class B limits, and what are the typical testing procedures (e.g., measurement distance, antenna height, and test site requirements)?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPART15B' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-3-1_2013_2",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What specific substances are covered by IEC 62321-3-1:2013, and what are the screening and quantitative analysis methods (e.g., XRF, ICP-OES) used for determining lead, mercury, cadmium, and other restricted substances in homogeneous materials?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-3-1:2013' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-5_2013_3",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What is the scope of IEC 62321-5:2013 regarding the determination of cadmium, lead, and chromium in polymers and electronics, and what are the key sample preparation and analytical techniques specified?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-5:2013' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-6_2015_4",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What substances are determined by IEC 62321-6:2015 (e.g., polybrominated biphenyls and polybrominated diphenyl ethers), and what are the GC-MS or LC-MS methods and their detection limits?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-6:2015' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-8_2017_5",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What is the focus of IEC 62321-8:2017 (e.g., phthalates) and what analytical methods (e.g., GC-MS) are specified for determining phthalate content in polymer materials?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-8:2017' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_fda___6",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the different types of FDA certifications (e.g., 510(k), PMA, De Novo) and which product categories require FDA approval versus registration, especially for medical devices and food contact materials?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FDA认证' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_fda___7",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the key steps and documentation required for obtaining FDA certification for an electronic product that emits radiation (e.g., laser products, ultrasound devices), and how does it relate to FCC Part 15 compliance?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FDA认证' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-3-1_2013_8",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "How does IEC 62321-3-1:2013 relate to the EU RoHS Directive (2011/65/EU) and its amendment (EU) 2015/863, and what is the role of this standard in demonstrating compliance with RoHS substance restrictions?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-3-1:2013' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-5_2013_9",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "Which specific substances in IEC 62321-5:2013 are regulated under the EU RoHS Directive, and how does this standard complement other parts of the IEC 62321 series for a complete RoHS testing program?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-5:2013' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-6_2015_10",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "How does IEC 62321-6:2015 support compliance with the EU RoHS Directive's restrictions on polybrominated biphenyls (PBB) and polybrominated diphenyl ethers (PBDE), and what are the maximum concentration values allowed?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-6:2015' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-8_2017_11",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "Which phthalates are restricted under the EU RoHS Directive (e.g., DEHP, BBP, DBP, DIBP) and how does IEC 62321-8:2017 provide the test method for verifying compliance with these restrictions?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-8:2017' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_fccpart15b_12",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the typical internal design considerations (e.g., shielding, filtering, PCB layout) that help electronic products meet FCC Part 15 Class B radiated emission limits, and what are common compliance testing pitfalls?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPART15B' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_fda___13",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "How does FDA certification interact with other regulatory requirements such as FCC Part 15 for electronic medical devices, and what are the combined testing and documentation requirements for market entry in the US?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FDA认证' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-3-1_2013_14",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the detection limits and measurement uncertainty of the screening methods (e.g., XRF) specified in IEC 62321-3-1:2013 for identifying restricted substances in electronics?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-3-1:2013' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-5_2013_15",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the key performance characteristics (e.g., precision, accuracy, and detection limits) of the analytical methods in IEC 62321-5:2013 for determining cadmium, lead, and chromium in polymer materials?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-5:2013' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-6_2015_16",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the detection limits and quantification limits for PBB and PBDE congeners using the GC-MS method described in IEC 62321-6:2015, and how do they compare to RoHS threshold values?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-6:2015' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_iec62321-8_2017_17",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the detection limits and reproducibility of the GC-MS method for phthalates in IEC 62321-8:2017, and how do they ensure reliable compliance assessment?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC62321-8:2017' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_fda___18",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What are the key components of a technical file for FDA certification (e.g., test reports, risk analysis, labeling) and how should they be structured to facilitate a smooth review process?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FDA认证' in cluster 'cluster_028'"
+    },
+    {
+      "id": "semantic_cluster_028_fccpart15b_19",
+      "gap_id": "semantic_cluster_028_cluster_028",
+      "question": "What is the legal definition of a 'Class B digital device' under FCC Part 15, and what are the differences between intentional, unintentional, and incidental radiators in terms of compliance requirements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPART15B' in cluster 'cluster_028'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 471,
+    "output_tokens": 1494,
+    "total_tokens": 1965,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12187
+  }
+}

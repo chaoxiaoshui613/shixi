@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "id": "白山云零信任:competes_with:vpn",
+      "source": "白山云零信任",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山云零信任PK传统VPN",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:enhances:安全兜底",
+      "source": "白山云零信任",
+      "relation": "enhances",
+      "target": "安全兜底",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "10年+安全攻防实战积累，无需担心零信任网关本身安全风险，同时增强安全兜底能力",
+      "category": "relation"
+    },
+    {
+      "id": "零信任连接器:depends_on:端口",
+      "source": "零信任连接器",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "零信任连接器出向连接机制彻底隐藏内网端口，使得外界找不到攻击对象，收敛攻击面",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:全球边缘网络",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "全球边缘网络",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "基于1000+全球边缘节点，为全球任何位置的员工和资源提供可靠和高性能的网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "全球边缘网络:part_of:边缘节点",
+      "source": "全球边缘网络",
+      "relation": "part_of",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "基于1000+全球边缘节点，为全球任何位置的员工和资源提供可靠和高性能的网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:免客户端模式",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "免客户端模式",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "免客户端访问，无需进行任何浏览器设置，免安装任何证书或插件，支持在所有能打开浏览器的终端中便捷访问内部Web应用",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:免网络改造",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "免网络改造",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "免硬件部署、免网络改造、免复杂配置、免升级维护，即开即用，灵活扩容",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:零信任网关",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "零信任网关",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "10年+安全攻防实战积累，无需担心零信任网关本身安全风险，同时增强安全兜底能力",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:零信任连接器",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "零信任连接器",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "零信任连接器出向连接机制彻底隐藏内网端口，使得外界找不到攻击对象，收敛攻击面",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:链路加密",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "链路加密",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山Access内网服务代理，链路加密，域名管理",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:域名管理",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "域名管理",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山Access内网服务代理，链路加密，域名管理",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:最小授权",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "最小授权",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山Access内网服务代理，最小授权，统一用户管理，访问审计，访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:统一用户管理",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "统一用户管理",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山Access内网服务代理，最小授权，统一用户管理，访问审计，访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:访问审计",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "访问审计",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山Access内网服务代理，最小授权，统一用户管理，访问审计，访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:访问加速",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山Access内网服务代理，最小授权，统一用户管理，访问审计，访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:内网服务代理",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "内网服务代理",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山Access内网服务代理，最小授权，统一用户管理，访问审计，访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:web模式",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "web模式",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "支持Web模式和原生模式办公",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:原生模式",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "原生模式",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "支持Web模式和原生模式办公",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:云上云下协同办公",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "云上云下协同办公",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "场景1 云上云下协同办公，直连各个数据中心，无需绕行链路",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:im工具远程访问",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "im工具远程访问",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "场景2 IM工具远程访问企业内部应用，无缝集成第三方工作台，免改造，安全访问内网服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:技术支持",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "技术支持",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "白山云零信任为7*24白山运营和研发团队技术支持，10年一线安服实战经验积累，全天候业务护航",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:安全服务",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "一次接入即可开启多种网络、安全服务，统一配置和运营",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:节点",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "每个边缘节点具备对称的网络和安全能力，一次接入即可开启多种网络、安全服务，统一配置和运营",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:客户端模式",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "客户端模式",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 17]",
+      "context": "其他常见零信任为大多仅支持客户端模式访问，免客户端模式需安装浏览器插件或证书",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1787,
+    "output_tokens": 1312,
+    "total_tokens": 3099,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6031,
+    "finish_reason": "stop"
+  }
+}

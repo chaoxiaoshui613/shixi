@@ -1,0 +1,1330 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.fill_gaps --client-dir E:\work\doc2geo\clients\tailntail --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash --gap-scope core
+
+📖 读取知识图谱: E:\work\doc2geo\clients\tailntail\knowledge\knowledge_graph.json
+📖 读取 gaps: E:\work\doc2geo\clients\tailntail\knowledge\knowledge_gaps.json
+
+📊 统计:
+   实体总数: 759
+   关系总数: 2910
+   Gaps 总数: 1358
+   模型: deepseek-v4-flash
+   优先级 0 (定义缺失): 0 个
+   优先级 1 (孤立实体): 0 个
+   优先级 2 (缺少语义关系): 318 个
+   优先级 3 (连接度过低): 443 个
+   优先级 4 (缺少别名): 597 个
+   Gap fill scope: core (318 in scope, 1040 skipped by scope)
+
+🚀 待处理 gaps: 318
+
+[1/1358] 株式会社ULJapan | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[2/1358] ShenzhenXinYiJiaElectronicsCoLtd | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[3/1358] J62368-1H30 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[4/1358] J55032H29 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[5/1358] InterpretationofDENANTechnicalRequirementsMinisterialOrdinanceAppendix12 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[6/1358] ShenzhenCity | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[7/1358] AttestationofCompliance | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[8/1358] EMCdirective | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +5 edges
+
+[9/1358] EN55014-1 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +3 edges
+
+[10/1358] ENIEC61000-3-2:2019 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+   💾 检查点已保存 (10/318)
+
+[11/1358] EN61000-3-3:2013+A1:2019 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[12/1358] ECconformitydeclaration | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[13/1358] CEmarking | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[14/1358] EMCTESTREPORT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +3 edges
+
+[15/1358] Productfamilystandard | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[16/1358] TestingLaboratory | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[17/1358] Harmonisedstandards | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[18/1358] Testspecification | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[19/1358] TRFOriginator | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[20/1358] TestReportNo | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (20/318)
+
+[21/1358] TestModel | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[22/1358] TestingLaboratoryName | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[23/1358] ReportReferenceNo | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[24/1358] DateofIssue | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[25/1358] TestingLocation | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[26/1358] ApplicantsName | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[27/1358] TestReportFoemNo | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[28/1358] RevisedBy | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[29/1358] InitialIssue | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[30/1358] SUMMARYOFSTANDARDSANDRESULTS | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (30/318)
+
+[31/1358] DescriptionofStandardsandResults | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[32/1358] DescriptionofPerformanceCriteria | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[33/1358] GENERALINFORMATION | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[34/1358] DescriptionofDeviceEUT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[35/1358] StatementoftheMeasurementUncertainty | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[36/1358] MeasurementUncertainty | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[37/1358] MEASURINGDEVICESANDTESTEQUIPMENT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[38/1358] PowerLineConductedEmissionMeasurement | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[39/1358] Conducteddisturbanceatmainsterminals | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[40/1358] DisturbancePower | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+   💾 检查点已保存 (40/318)
+
+[41/1358] Radiateddisturbance | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[42/1358] Harmoniccurrentemissions | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[43/1358] Voltagefluctuations&flicker | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[44/1358] Powerfrequencymagneticfield | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[45/1358] Voltagedips | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[46/1358] Voltageinterruptions | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[47/1358] EN61000-4-2:2009 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[48/1358] EN61000-4-3:2006+A2:2010 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[49/1358] EN61000-4-4:2012 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[50/1358] EN61000-4-5:2014+A1:2017 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+   💾 检查点已保存 (50/318)
+
+[51/1358] EN61000-4-6:2014 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[52/1358] EN61000-4-8:2010 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[53/1358] EN61000-4-11:2004+A1:2017 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[54/1358] ClassA | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[55/1358] Mode1 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[56/1358] PerformancecriterionA | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[57/1358] Testmode | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[58/1358] PerformancecriterionB | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[59/1358] PerformancecriterionC | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[60/1358] non-volatilememory | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (60/318)
+
+[61/1358] batterybackup | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[62/1358] CISPR16-4 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[63/1358] DINENISO/IEC17025 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[64/1358] ElectromagneticRadiatedEmission | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[65/1358] RadiatedEmission | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[66/1358] MainsHarmonicVoltage | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[67/1358] EMITestSoftware | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[68/1358] EMITestReceiver | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +3 edges
+
+[69/1358] ArtificialMains | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[70/1358] 10dBAttenuator | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+   💾 检查点已保存 (70/318)
+
+[71/1358] ISNT800 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[72/1358] Absorbingclamp | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[73/1358] MDS21 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[74/1358] 6dBAttenuator | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[75/1358] PowerAnalyzerTestSystem | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[76/1358] ESDSimulator | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[77/1358] SESD230 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[78/1358] ImmunitySimulativeGenerator | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[79/1358] UCS500M4 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[80/1358] Voltagedipsandupgenerator | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (80/318)
+
+[81/1358] ElectromagneticRadiatedEmission3-loop | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[82/1358] MainsHarmonic | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[83/1358] ExpandeduncertaintyUcispr | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[84/1358] Levelaccuracy | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[85/1358] ConductedDisturbance | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[86/1358] TESEQ | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[87/1358] TestEquipment | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +5 edges
+
+[88/1358] ModelNo | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[89/1358] SerialNo | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[90/1358] LastCal | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (90/318)
+
+[91/1358] DueDate | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[92/1358] HarmonicCurrent | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[93/1358] ConductedSusceptibility | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[94/1358] VoltageShortInterruptions | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[95/1358] PowerLineConductedEmissionLimits | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[96/1358] Quasi-peakValue | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[97/1358] AverageLevel | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[98/1358] ConductedEmissionMeasurement | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[99/1358] TestReceiver | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[100/1358] DisturbancePowerMeasurement | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (100/318)
+
+[101/1358] DisturbancePowerLimits | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[102/1358] AverageValue | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[103/1358] Householdandsimilarappliances | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[104/1358] Ratedmotorpowernotexceeding700W | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[105/1358] Ratedmotorpowerabove700Wandnotexceeding1000W | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[106/1358] Ratedmotorpowerabove1000W | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[107/1358] EUTConfigurationonTest | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[108/1358] radiatedemissionmeasurement | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[109/1358] absorberclamp | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[110/1358] fieldstrengthmeter | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (110/318)
+
+[111/1358] VoltageFluctuationAndFlickerMeasurement | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[112/1358] SeverityLevel | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[113/1358] AirDischarge | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[114/1358] ContactDischarge | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[115/1358] TestVoltageContactDischarge | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[116/1358] TestVoltageAirDischarge | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[117/1358] OperatingConditionofEUT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[118/1358] DischargeToHorizontalCouplingPlane | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[119/1358] IndirectDischargeForVerticalCouplingPlane | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[120/1358] dischargeelectrode | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (120/318)
+
+[121/1358] IEC61000-4-4 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[122/1358] OpenCircuitOutputTestVoltage | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[123/1358] OnPowerSupplyLines | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[124/1358] couplingplane | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[125/1358] singledischarges | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[126/1358] TestMode1 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[127/1358] groundreferenceplane | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[128/1358] ACpowerports | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[129/1358] EFTinterferencesignal | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[130/1358] SignalLine | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (130/318)
+
+[131/1358] DCoutputlineports | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[132/1358] Open-CircuitTestVoltage | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[133/1358] linetolinecouplingmode | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[134/1358] immunitycriterion | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[135/1358] InjectedCurrentsSusceptibilityTest | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[136/1358] FieldStrength | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[137/1358] IEC61000-4-11 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[138/1358] VoltageDipsAndInterruptionsTest | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[139/1358] TestLevel | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[140/1358] Voltagedipandshortinterruptions | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (140/318)
+
+[141/1358] EmissionandImmunitytestresults | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +3 edges
+
+[142/1358] TestVoltage | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[143/1358] TestEngineer | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[144/1358] 4-1ClampQP | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[145/1358] -1ClampAVG | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[146/1358] 5X | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[147/1358] WN | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[148/1358] ANome | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[149/1358] EN61000-3-2 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[150/1358] IEC61000-4-2 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+   💾 检查点已保存 (150/318)
+
+[151/1358] VerticalCouplingPlane | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[152/1358] CriterionB | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[153/1358] TestPoints | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[154/1358] TestLevels | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[155/1358] OverallResult | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[156/1358] COHMeasurementmethod | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[157/1358] IEC61000-4-5 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[158/1358] IEC61000-4-6 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[159/1358] SurgeImmunityTest | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[160/1358] CriterionA | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (160/318)
+
+[161/1358] DCLine | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[162/1358] StrengthUnmodulated | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[163/1358] ModulationSignal | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[164/1358] ACMains | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[165/1358] NumberofPulse | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[166/1358] PulseVoltage | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[167/1358] CriterionC | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[168/1358] ShortInterruptions | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[169/1358] Measurementmethod | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[170/1358] ElectrostaticDischargeTestResults | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (170/318)
+
+[171/1358] Reading1 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[172/1358] SideofEUT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[173/1358] DischargeToVerticalCouplingPlane | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[174/1358] Result+ | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[175/1358] Result- | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[176/1358] SurgeImmunityTestResultHU | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[177/1358] Mode1HUT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[178/1358] TestVoltageDC | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[179/1358] PulseVoltageKV | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[180/1358] FrequencyRangeMHz | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (180/318)
+
+[181/1358] MeasurementEquipment | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[182/1358] VoltageDipsAndInterruptionsTestResults | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[183/1358] smartpetfeederP9-K-1 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +5 edges
+
+[184/1358] TemperatureHumidity | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[185/1358] TestLevel%UT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[186/1358] VoltageDips&ShortInterruptions | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[187/1358] InjectedCurrentsSusceptibilityTestResults | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[188/1358] StandardApplicant | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[189/1358] ExternalandinternalphotosoftheEUT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[190/1358] ANSIC63.4-2014 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (190/318)
+
+[191/1358] Ratings | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[192/1358] Approvedby | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[193/1358] TestitemDescription | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[194/1358] HUT.TEMC.00TRF | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[195/1358] FCCPart15 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +4 edges
+
+[196/1358] FCC47CFRPART15SubpartB | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[197/1358] ClassB | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[198/1358] EUTClockFrequency | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[199/1358] LimitdBμV | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[200/1358] TestProcedure | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (200/318)
+
+[201/1358] ACline | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[202/1358] interfacecables | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[203/1358] measuringMode1 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[204/1358] transitionfrequencies | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[205/1358] FCCPART15BQP | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[206/1358] SiteLAB | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[207/1358] ReadingCorrect | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[208/1358] No.Mk.Freq | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[209/1358] MeasureFactor | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[210/1358] LimitOver | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (210/318)
+
+[211/1358] 3mSemiAnechoicChamber | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[212/1358] PositioningController | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[213/1358] By-logAntenna | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[214/1358] HornAntenna | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[215/1358] BBHA9120D | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[216/1358] ESR7 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[217/1358] RSSPECTRUMANALYZER | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[218/1358] BroadbandPreamplifier | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[219/1358] RFCable-R03m | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[220/1358] RFCable-HIGH | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (220/318)
+
+[221/1358] SUCOFLEX106 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[222/1358] FCCPART15B | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[223/1358] RadiatedEmissionLimit | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[224/1358] FIELDSTRENGTHSLIMIT | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[225/1358] EUTConfigurationonMeasurement | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[226/1358] receivingantenna | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[227/1358] antennatower | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[228/1358] Broadbandantenna | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[229/1358] horizontalandverticalpolarization | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[230/1358] Emissionlevel | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+   💾 检查点已保存 (230/318)
+
+[231/1358] LimitsforRadiatedEmissionAbove1GHz | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[232/1358] PeakLimit | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[233/1358] AverageLimit | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[234/1358] ReadingLevel | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[235/1358] CorrectFactor | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[236/1358] DetectorComment | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[237/1358] No.Mk | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[238/1358] DetectorFunction | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[239/1358] IEC62321-3-1:2013 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +3 edges
+
+[240/1358] IEC62321-5:2013 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (240/318)
+
+[241/1358] IEC62321-6:2015 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[242/1358] CertificateofCompliance | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[243/1358] RoHSmarking | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[244/1358] Blackplasticshell | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[245/1358] whiteplastic | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[246/1358] metalspring | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[247/1358] Chipsofresistance | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[248/1358] HexavalentChromiumCrVI | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[249/1358] N.A | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[250/1358] PartName | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (250/318)
+
+[251/1358] ReportNo | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[252/1358] integrationreport | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[253/1358] testreport | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[254/1358] ZL202122674553.3 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[255/1358] ZL202023180607.2 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[256/1358] CN214015470U | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[257/1358] ZL202023158326.7 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[258/1358] ZL202022609197.2 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[259/1358] CN213848191U | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[260/1358] ZL202021596135.6 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (260/318)
+
+[261/1358] ZL202220141174.X | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[262/1358] CN217026857U | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[263/1358] 除味器 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[264/1358] 宠物智能用品品牌 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[265/1358] ZL202030565695.4 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[266/1358] ZL202030686798.6 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[267/1358] CN306489391S | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[268/1358] 宠物喂食器B | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[269/1358] ZL202030756806.X | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[270/1358] ZL202130802008.0 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (270/318)
+
+[271/1358] 海外仓布局 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[272/1358] ZL202230037951.1 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[273/1358] CN307268055S | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[274/1358] UKCA | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[275/1358] Reach | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[276/1358] WEEE | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[277/1358] ZL202220625279.2 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[278/1358] ZL202230037949.4 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[279/1358] CN307293098S | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[280/1358] 饮水机漩涡式 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (280/318)
+
+[281/1358] 电源盒1.5S | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[282/1358] 宠物饮水机1.5S | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[283/1358] ZL202130328666.0 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[284/1358] CN306834462S | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[285/1358] ZL202230044140.4 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[286/1358] CN307297462S | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[287/1358] 45130:2020-10-20 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[288/1358] 4033:2020-07-22 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[289/1358] PM6000:20000670053 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[290/1358] SESD230:604035 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (290/318)
+
+[291/1358] UCS500M4:0101-34 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[292/1358] DAM25W:1172040 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[293/1358] Level43.94:0.00.150 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[294/1358] MHz0.17241:10.0253.96 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[295/1358] 20.1768:37.7210.0247.7435.7110.1545.86 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[296/1358] 30.2894:10.1551.21 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[297/1358] 41.06:10.1649.02 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[298/1358] 50.311960.3165:34.9010.1641.5810.17 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[299/1358] 45.06:49.80-4.74 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[300/1358] 70.348080.3524:34.8010.17 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (300/318)
+
+[301/1358] 90.4829100.4874:10.1944.1956.2910.1938.8246.21 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[302/1358] VULB9163:9163-470 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[303/1358] 1925:2020-07-02 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[304/1358] ESR7:101181 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[305/1358] FSP40:100503 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[306/1358] P190501:2020-07-01 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[307/1358] 2x:40.5621 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[308/1358] 21.73:40.00-18.27 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[309/1358] 22.15:43.50-21.35 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[310/1358] 24.01:43.50-19.49 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (310/318)
+
+[311/1358] 19.06:43.50-24.44 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[312/1358] 21.76:40.00-18.24 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[313/1358] 22.86:40.00-17.14 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[314/1358] 12.59:40.00-27.41 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[315/1358] 11.83:43.50-31.67 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[316/1358] 16.04:43.50-27.46 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[317/1358] 19.16:46.00-26.84 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[318/1358] 团队里程碑事件:2018.9.19 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+==================================================
+🎉 全部补齐完成!
+   输出文件: E:\work\doc2geo\clients\tailntail\knowledge\knowledge_graph_enhanced.json
+   新增 observations: 0
+   新增 edges: 92
+   Prompt tokens: 934013
+   Completion tokens: 8632
+==================================================

@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "数据可视化:part_of:活跃数据分布总览",
+      "source": "数据可视化",
+      "relation": "part_of",
+      "target": "活跃数据分布总览",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 9]",
+      "context": "数据可视化 提供以用户和应用为中心的可视化报表和日志记录的功能，活跃数据分布总览展示登录次数、活跃用户和活跃应用等数据分布的总览视图",
+      "category": "relation"
+    },
+    {
+      "id": "数据可视化:part_of:登录日志",
+      "source": "数据可视化",
+      "relation": "part_of",
+      "target": "登录日志",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 9]",
+      "context": "数据可视化 提供以用户和应用为中心的可视化报表和日志记录的功能，登录日志记录用户登录时间、用户名、IP等信息的日志",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:part_of:操作日志",
+      "source": "登录日志",
+      "relation": "part_of",
+      "target": "操作日志",
+      "confidence": "low",
+      "source_file": "白山云零信任Access2.0.pdf [part 9]",
+      "context": "登录日志为操作日志 访问日志 登录日志",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:part_of:访问日志",
+      "source": "登录日志",
+      "relation": "part_of",
+      "target": "访问日志",
+      "confidence": "low",
+      "source_file": "白山云零信任Access2.0.pdf [part 9]",
+      "context": "登录日志为操作日志 访问日志 登录日志",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:depends_on:ip",
+      "source": "登录日志",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 9]",
+      "context": "登录日志记录用户登录时间、用户名、IP等信息的日志",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:depends_on:身份认证方式",
+      "source": "登录日志",
+      "relation": "depends_on",
+      "target": "身份认证方式",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 9]",
+      "context": "登录日志为登录时间 用户名；第4列为用户信息；第5列为访问来源；第6列为登录IP；第7列为应用名称 应用资源；第9列为身份认证方式",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:depends_on:云ad",
+      "source": "登录日志",
+      "relation": "depends_on",
+      "target": "云ad",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 9]",
+      "context": "第10列为云AD；第11列为允许；第12列为撤销令牌",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:depends_on:撤销令牌",
+      "source": "登录日志",
+      "relation": "depends_on",
+      "target": "撤销令牌",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 9]",
+      "context": "第10列为云AD；第11列为允许；第12列为撤销令牌",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1253,
+    "output_tokens": 515,
+    "total_tokens": 1768,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3562,
+    "finish_reason": "stop"
+  }
+}

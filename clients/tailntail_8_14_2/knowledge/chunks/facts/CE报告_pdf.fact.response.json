@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "smartpetfeeder--4741ff28",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "en55014-1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder (models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V) ... tested ... against EN 55014-1:2017",
+      "category": "compliance"
+    },
+    {
+      "id": "smartpetfeeder--9985042d",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "en55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder ... tested ... against EN 55014-2:2015",
+      "category": "compliance"
+    },
+    {
+      "id": "smartpetfeeder--17001cde",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "eniec61000-3-2:2019",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder ... tested ... against EN IEC 61000-3-2:2019",
+      "category": "compliance"
+    },
+    {
+      "id": "smartpetfeeder--35118c2b",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "en61000-3-3:2013+a1:2019",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder ... tested ... against EN 61000-3-3:2013+A1:2019",
+      "category": "compliance"
+    },
+    {
+      "id": "smartpetfeeder--c5cb7498",
+      "source": "smartpetfeeder",
+      "relation": "certifies",
+      "target": "ce",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder ... with a positive result",
+      "category": "compliance"
+    },
+    {
+      "id": "e61bbf78",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This is an EMC test report for the smart pet feeder ... by Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "architecture"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1311,
+    "output_tokens": 508,
+    "total_tokens": 1819,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3671,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "亚马逊:is_a:客户类型",
+      "source": "亚马逊",
+      "relation": "is_a",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "客户类型为亚马逊（TJYY)；客户类型为亚马逊（JLT)；客户类型为亚马逊（PDL&NY)",
+      "category": "relation"
+    },
+    {
+      "id": "美国:is_a:销往国家",
+      "source": "美国",
+      "relation": "is_a",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "销往国家为美国/欧洲/日本；销往国家为美国/墨西哥；销往国家为美国/欧洲；销往国家为阿根廷/美国",
+      "category": "relation"
+    },
+    {
+      "id": "欧洲:is_a:销往国家",
+      "source": "欧洲",
+      "relation": "is_a",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "销往国家为美国/欧洲/日本；销往国家为美国/欧洲",
+      "category": "relation"
+    },
+    {
+      "id": "日本:is_a:销往国家",
+      "source": "日本",
+      "relation": "is_a",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "销往国家为美国/欧洲/日本；销往国家为日本",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1136,
+    "output_tokens": 304,
+    "total_tokens": 1440,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2594,
+    "finish_reason": "stop"
+  }
+}

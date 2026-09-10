@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "零信任产品:depends_on:零信任安全",
+      "source": "零信任产品",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 10]",
+      "context": "零信任产品获评信通院“可信云2021-2022年度技术最佳实践”奖",
+      "category": "relation"
+    },
+    {
+      "id": "零信任产品:is_a:零信任安全",
+      "source": "零信任产品",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 10]",
+      "context": "零信任产品获评信通院“可信云2021-2022年度技术最佳实践”奖",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan方案:is_a:sd-wan",
+      "source": "sd-wan方案",
+      "relation": "is_a",
+      "target": "sd-wan",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 10]",
+      "context": "SD-WAN方案入选信通院 “2021年度SD-WAN优秀评选”方案奖",
+      "category": "relation"
+    },
+    {
+      "id": "sase成熟度:depends_on:sase",
+      "source": "sase成熟度",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 10]",
+      "context": "2021年荣获信通院可信云 SASE成熟度（首批）先进级 认证",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:depends_on:cdn加速",
+      "source": "cdn",
+      "relation": "depends_on",
+      "target": "cdn加速",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 10]",
+      "context": "2019年起，连续4年蝉联工信部可信云 CDN AAA级 最高级别认证",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全攻防实战演练:is_a:攻防实战演练",
+      "source": "网络安全攻防实战演练",
+      "relation": "is_a",
+      "target": "攻防实战演练",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 10]",
+      "context": "在2022年 网络安全攻防实战演练 中，为20余家企事业单位及政府部门一站式解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全攻防实战演练:is_a:攻防演练",
+      "source": "网络安全攻防实战演练",
+      "relation": "is_a",
+      "target": "攻防演练",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 10]",
+      "context": "在2022年 网络安全攻防实战演练 中，为20余家企事业单位及政府部门一站式解决方案",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1470,
+    "output_tokens": 399,
+    "total_tokens": 1869,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2422,
+    "finish_reason": "stop"
+  }
+}

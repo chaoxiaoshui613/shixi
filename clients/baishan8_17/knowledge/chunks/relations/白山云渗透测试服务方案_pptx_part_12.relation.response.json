@@ -1,0 +1,672 @@
+{
+  "edges": [
+    {
+      "id": "短信验证码重复利用:is_a:安全功能设计不健全",
+      "source": "短信验证码重复利用",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为短信验证码重复利用；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码未绑定:is_a:安全功能设计不健全",
+      "source": "短信验证码未绑定",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为短信验证码未绑定；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码返回到前端:is_a:安全功能设计不健全",
+      "source": "验证码返回到前端",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码返回到前端（短信、图形验证码值）；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码可爆破:is_a:安全功能设计不健全",
+      "source": "短信验证码可爆破",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为短信验证码可爆破；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "登录认证可被绕过:is_a:安全功能设计不健全",
+      "source": "登录认证可被绕过",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为登录认证可被绕过；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信内容可控:is_a:安全功能设计不健全",
+      "source": "短信内容可控",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为短信内容可控；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "邮件验证码安全:is_a:安全功能设计不健全",
+      "source": "邮件验证码安全",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为邮件验证码安全；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "前端可读的验证码机制:is_a:安全功能设计不健全",
+      "source": "前端可读的验证码机制",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为前端可读的验证码机制；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码长度可控:is_a:安全功能设计不健全",
+      "source": "验证码长度可控",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码长度可控；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "无图形验证码功能:is_a:安全功能设计不健全",
+      "source": "无图形验证码功能",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等）；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码机制过于简单:is_a:安全功能设计不健全",
+      "source": "验证码机制过于简单",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码机制过于简单；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "前端可控的验证码生成机制:is_a:安全功能设计不健全",
+      "source": "前端可控的验证码生成机制",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为前端可控的验证码生成机制；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码机制可以被绕过:is_a:安全功能设计不健全",
+      "source": "验证码机制可以被绕过",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码机制可以被绕过；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码可重复利用:is_a:安全功能设计不健全",
+      "source": "验证码可重复利用",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码可重复利用；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "更改密码时不需要输入原密码:is_a:安全功能设计不健全",
+      "source": "更改密码时不需要输入原密码",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为更改密码时不需要输入原密码；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "用户凭证暴力破解:is_a:安全功能设计不健全",
+      "source": "用户凭证暴力破解",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为用户凭证暴力破解；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "单因素认证:is_a:安全功能设计不健全",
+      "source": "单因素认证",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为单因素认证；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "用户账户可重复:is_a:安全功能设计不健全",
+      "source": "用户账户可重复",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为用户账户可重复；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "弱口令:is_a:安全功能设计不健全",
+      "source": "弱口令",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为弱口令；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的错误提示:is_a:安全功能设计不健全",
+      "source": "不安全的错误提示",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为不安全的错误提示（单独提示账户、密码错误等）；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的配置:is_a:安全功能设计不健全",
+      "source": "不安全的配置",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为不安全的配置；短信轰炸为反序列化漏洞；高为中。",
+      "category": "relation"
+    },
+    {
+      "id": "cors跨域共享设置不严:is_a:安全功能设计不健全",
+      "source": "cors跨域共享设置不严",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为CORS跨域共享设置不严；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "jquery版本漏洞:is_a:安全功能设计不健全",
+      "source": "jquery版本漏洞",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为jQuery 版本漏洞；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "robots文件配置:is_a:安全功能设计不健全",
+      "source": "robots文件配置",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为Robots文件配置（互联网应用）；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "会话管理:is_a:安全功能设计不健全",
+      "source": "会话管理",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为会话管理；短信轰炸为会话标识未更新；高为中。",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息直接写入cookie:is_a:安全功能设计不健全",
+      "source": "登录信息直接写入cookie",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为登录信息直接写入cookie；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "会话固定:is_a:安全功能设计不健全",
+      "source": "会话固定",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为会话固定；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "账号可同时登陆:is_a:安全功能设计不健全",
+      "source": "账号可同时登陆",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为账号可同时登陆；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "未启用会话超时功能:is_a:安全功能设计不健全",
+      "source": "未启用会话超时功能",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为未启用会话超时功能；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "cookie属性安全:is_a:安全功能设计不健全",
+      "source": "cookie属性安全",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为cookie属性安全；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "会话标识未更新:is_a:会话管理",
+      "source": "会话标识未更新",
+      "relation": "is_a",
+      "target": "会话管理",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为会话管理；短信轰炸为会话标识未更新；高为中。",
+      "category": "relation"
+    },
+    {
+      "id": "反序列化漏洞:is_a:不安全的配置",
+      "source": "反序列化漏洞",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为不安全的配置；短信轰炸为反序列化漏洞；高为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:短信验证码重复利用",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "短信验证码重复利用",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为短信验证码重复利用；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:短信验证码未绑定",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "短信验证码未绑定",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为短信验证码未绑定；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:验证码返回到前端",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "验证码返回到前端",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码返回到前端（短信、图形验证码值）；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:短信验证码可爆破",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "短信验证码可爆破",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为短信验证码可爆破；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:登录认证可被绕过",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "登录认证可被绕过",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为登录认证可被绕过；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:短信内容可控",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "短信内容可控",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为短信内容可控；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:邮件验证码安全",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "邮件验证码安全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为邮件验证码安全；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:前端可读的验证码机制",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "前端可读的验证码机制",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为前端可读的验证码机制；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:验证码长度可控",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "验证码长度可控",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码长度可控；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:无图形验证码功能",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "无图形验证码功能",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等）；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:验证码机制过于简单",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "验证码机制过于简单",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码机制过于简单；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:前端可控的验证码生成机制",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "前端可控的验证码生成机制",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为前端可控的验证码生成机制；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:验证码机制可以被绕过",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "验证码机制可以被绕过",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码机制可以被绕过；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:验证码可重复利用",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "验证码可重复利用",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为验证码可重复利用；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:更改密码时不需要输入原密码",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "更改密码时不需要输入原密码",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为更改密码时不需要输入原密码；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:用户凭证暴力破解",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "用户凭证暴力破解",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为用户凭证暴力破解；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:单因素认证",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "单因素认证",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为单因素认证；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:用户账户可重复",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "用户账户可重复",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为用户账户可重复；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:弱口令",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "弱口令",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为弱口令；短信轰炸为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:不安全的错误提示",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "不安全的错误提示",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为不安全的错误提示（单独提示账户、密码错误等）；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:不安全的配置",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "不安全的配置",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为不安全的配置；短信轰炸为反序列化漏洞；高为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:cors跨域共享设置不严",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "cors跨域共享设置不严",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为CORS跨域共享设置不严；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:jquery版本漏洞",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "jquery版本漏洞",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为jQuery 版本漏洞；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:robots文件配置",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "robots文件配置",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为Robots文件配置（互联网应用）；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:会话管理",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为会话管理；短信轰炸为会话标识未更新；高为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:登录信息直接写入cookie",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "登录信息直接写入cookie",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为登录信息直接写入cookie；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:会话固定",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "会话固定",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为会话固定；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:账号可同时登陆",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "账号可同时登陆",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为账号可同时登陆；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:未启用会话超时功能",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "未启用会话超时功能",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为未启用会话超时功能；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:cookie属性安全",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "cookie属性安全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全功能设计不健全为cookie属性安全；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "安全通信测评:is_a:csrf跨站",
+      "source": "安全通信测评",
+      "relation": "is_a",
+      "target": "csrf跨站",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全通信测评为CSRF跨站；不安全的HTTP协议为中。",
+      "category": "relation"
+    },
+    {
+      "id": "安全通信测评:is_a:ssrf服务器端请求伪造",
+      "source": "安全通信测评",
+      "relation": "is_a",
+      "target": "ssrf服务器端请求伪造",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全通信测评为SSRF服务器端请求伪造；不安全的HTTP协议为中。",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的http协议:is_a:安全通信测评",
+      "source": "不安全的http协议",
+      "relation": "is_a",
+      "target": "安全通信测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "安全通信测评为CSRF跨站；不安全的HTTP协议为中。",
+      "category": "relation"
+    },
+    {
+      "id": "app类-渗透测试检查项:is_a:渗透测试",
+      "source": "app类-渗透测试检查项",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 12]",
+      "context": "APP类-渗透测试检查项",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2191,
+    "output_tokens": 3608,
+    "total_tokens": 5799,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 14656,
+    "finish_reason": "stop"
+  }
+}

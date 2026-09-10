@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_007",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_007________0",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "视频离线分析支持哪些视频格式和分辨率，处理一段标准时长（如1小时）的巡航视频需要多长时间，以及能否处理多路视频并发分析？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '视频离线分析' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007__________1",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "非法闯入主动预警的检测准确率和误报率是多少，预警响应时间有多快，以及是否支持在恶劣天气（如雨雾）和夜间低光照条件下正常工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '非法闯入主动预警' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________2",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "拥堵态势感知具体联动哪些路况数据源（如交通流量、事件、天气），以及如何将这些数据融合以实现主动预判，能否提前多长时间预测拥堵？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '拥堵态势感知' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________3",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "交通违法稽查覆盖的20+场景具体包括哪些，每个场景的识别准确率如何，以及系统如何确保合规取证（如证据链完整性）并自动上传至哪个执法平台？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '交通违法稽查' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________4",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "交通事故快处的AI识别准确率如何，从事故发生到出警的分钟级响应具体是多少分钟，以及现场勘察绘图是否支持自动生成符合法律要求的标准化报告？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '交通事故快处' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________5",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "交通秩序劝导的空地协同具体如何实现（如无人机与地面设备联动），支持哪些劝导方式（如语音、灯光），以及劝导违规行为的成功率和适用场景有哪些？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '交通秩序劝导' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007__________6",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "交通治理数据资产包含哪些具体数据源和数据类型，数据如何标准化和存储，以及是否提供数据开放接口供第三方系统或分析工具使用？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '交通治理数据资产' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______7",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "低空业务涵盖哪些具体应用场景（如物流、巡检、测绘），以及这些场景如何与交通治理能力（如视频分析、违法稽查）集成？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低空业务' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007__________8",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "统计报表自动生成支持哪些报表类型（如日报、周报、月报），能否自定义指标和维度，以及报表的导出格式和定时推送机制是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统计报表自动生成' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________9",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "人工标注驱动阶段的数据标注流程是怎样的，标注工具支持哪些标注类型（如框选、多边形），以及如何保证标注数据的质量和一致性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '人工标注驱动' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________10",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "自动采集驱动阶段的数据来源有哪些（如无人机、摄像头），采集的数据如何自动清洗和预处理，以及如何确保数据的多样性和代表性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自动采集驱动' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007__________11",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "自动化训练流水线的整体架构是怎样的，各环节（数据筛选、标注、训练、评测、发布）如何衔接，以及从数据到模型发布的全流程耗时多久？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自动化训练流水线' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________12",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "模型评测体系包含哪些具体评测指标（如准确率、召回率、F1分数），评测数据集如何构建，以及评测结果如何反馈到模型优化中？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '模型评测体系' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________13",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "智能数据筛选采用哪些算法或规则来识别有效训练样本，筛选的准确率如何，以及能否处理不平衡数据集和难例挖掘？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能数据筛选' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________14",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "灰度发布机制的具体流程是怎样的（如金丝雀发布、A/B测试），如何选择试点范围，以及发布失败时的回滚策略是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '灰度发布机制' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_ai_______15",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "AI辅助自动标注支持哪些标注类型（如目标检测、语义分割），标注的准确率如何，以及人工审核的介入程度和流程是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI辅助自动标注' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________16",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "增量训练能力支持哪些训练框架和模型架构，增量训练的频率和触发条件是什么，以及如何避免灾难性遗忘？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '增量训练能力' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_________17",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "全流程无人值守的自动化程度如何，哪些环节仍需人工干预（如异常处理），以及系统如何监控和告警以保证流程稳定运行？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全流程无人值守' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_low-altitudegovernance_18",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "LOW-ALTITUDEGOVERNANCE（低空治理）的具体定义和范围是什么，与低空业务有何区别，以及它涵盖哪些关键子领域？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LOW-ALTITUDEGOVERNANCE' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007______19",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "统筹中枢如何实现平台资源的集中管控，具体管理哪些资源（如计算、存储、网络），以及它与其他中枢（如统一飞行控制）的交互机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统筹中枢' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________20",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "统一飞行控制支持哪些无人机型号和通信协议，能否实现多机协同飞行，以及飞行调度的实时性和可靠性如何保证？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统一飞行控制' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________21",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "统一数据管理处理哪些类型的数据（如视频、图像、传感器数据），数据存储方案是什么（如分布式存储），以及数据分发的延迟和吞吐量如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统一数据管理' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________22",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "统一智能分析支持哪些分析任务（如目标检测、行为识别），分析引擎的扩展性如何，以及能否实时处理多路视频流？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统一智能分析' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007________23",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "统一时空信息作为空间数据支撑底座，具体包含哪些数据（如地图、地理围栏、轨迹），如何与GIS引擎集成，以及数据更新机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统一时空信息' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_gis___24",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "GIS引擎支持哪些空间分析功能（如缓冲区分析、路径规划），性能如何（如处理大规模空间数据），以及是否支持三维空间分析？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GIS引擎' in cluster 'cluster_007'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1334,
+    "output_tokens": 1518,
+    "total_tokens": 2852,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 14233
+  }
+}

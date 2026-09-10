@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "澎贝数科:is_a:电子支付平台",
+      "source": "澎贝数科",
+      "relation": "is_a",
+      "target": "电子支付平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "服务于非洲用户的电子支付平台",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:is_a:金融科技",
+      "source": "澎贝数科",
+      "relation": "is_a",
+      "target": "金融科技",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "非洲增长最快的金融科技企业",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:电子支付",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "电子支付",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:转账汇款",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "转账汇款",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:手机话费及流量充值",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "手机话费及流量充值",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:数字化营销服务",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "数字化营销服务",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "满足多方位支付需求并提供数字化营销服务",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:语音验证码",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "语音验证码",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "短信+语音结合，验证信息回填率提高至80%",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:云呼叫中心",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "云呼叫中心",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "语音验证码、云呼叫中心、语音群呼",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:语音群呼",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "语音群呼",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "语音群呼向客户传递营销/通知信息，催收/营销效率提升",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:cpaas平台",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "高效、安全的CPaaS平台，集合短信、语音等服务",
+      "category": "relation"
+    },
+    {
+      "id": "cpaas平台:depends_on:分布式加密存储",
+      "source": "cpaas平台",
+      "relation": "depends_on",
+      "target": "分布式加密存储",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "多区域多节点分布式加密存储",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:云通讯",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "云通讯",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "20年云通讯行业沉淀",
+      "category": "relation"
+    },
+    {
+      "id": "分布式加密存储:is_a:加密存储",
+      "source": "分布式加密存储",
+      "relation": "is_a",
+      "target": "加密存储",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "多区域多节点分布式加密存储",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1201,
+    "output_tokens": 667,
+    "total_tokens": 1868,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4921,
+    "finish_reason": "stop"
+  }
+}

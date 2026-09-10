@@ -1,0 +1,67 @@
+{
+  "edges": [
+    {
+      "id": "1b8e5fa4",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "certifies",
+      "target": "ccrc信息安全安全运维服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的信息系统安全运维服务资质三级认证证书",
+      "category": "compliance",
+      "raw_target": "CCRC信息安全安全运维服务资质"
+    },
+    {
+      "id": "20d7a797",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "证书编号ccrc-2025-isv-sm3886",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "证书编号为CCRC-2025-ISV-SM3886",
+      "category": "attribute",
+      "raw_target": "证书编号CCRC-2025-ISV-SM3886"
+    },
+    {
+      "id": "4d07a174",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_event",
+      "target": "获得信息系统安全运维服务资质三级认证",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的信息系统安全运维服务资质三级认证证书，发证日期为2025年12月5日",
+      "category": "event",
+      "raw_target": "获得信息系统安全运维服务资质三级认证"
+    },
+    {
+      "id": "e40c4211",
+      "source": "ccrc信息安全安全运维服务资质",
+      "relation": "has_attribute",
+      "target": "等级三级",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "信息系统安全运维服务资质三级认证证书",
+      "category": "attribute",
+      "raw_target": "等级三级"
+    },
+    {
+      "id": "d7e3bff0",
+      "source": "ccrc信息安全安全运维服务资质",
+      "relation": "has_attribute",
+      "target": "有效期至2028年12月4日",
+      "confidence": "high",
+      "source_file": "CCRC信息安全安全运维服务资质-三级.pdf",
+      "context": "有效期至2028年12月4日",
+      "category": "attribute",
+      "raw_target": "有效期至2028年12月4日"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1453,
+    "output_tokens": 390,
+    "total_tokens": 1843,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3250,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "fsp40:is_a:r&s",
+      "source": "fsp40",
+      "relation": "is_a",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 27]",
+      "context": "Equipment为RS SPECTRUM ANALYZER；Manufacturer为R&S；Model No.为FSP40",
+      "category": "relation"
+    },
+    {
+      "id": "bp-01m18g:is_a:manufacturer",
+      "source": "bp-01m18g",
+      "relation": "is_a",
+      "target": "manufacturer",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 27]",
+      "context": "Equipment为Broadband Preamplifier；Manufacturer为1；Model No.为BP-01M18G",
+      "category": "relation"
+    },
+    {
+      "id": "rg142:is_a:manufacturer",
+      "source": "rg142",
+      "relation": "is_a",
+      "target": "manufacturer",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 27]",
+      "context": "Equipment为RF Cable-R03m；Manufacturer为Jye Bao；Model No.为RG142",
+      "category": "relation"
+    },
+    {
+      "id": "suhner:is_a:manufacturer",
+      "source": "suhner",
+      "relation": "is_a",
+      "target": "manufacturer",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 27]",
+      "context": "Equipment为RF Cable-HIGH；Manufacturer为SUHNER；Model No.为SUCOFLEX 106",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1873,
+    "output_tokens": 233,
+    "total_tokens": 2106,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3311,
+    "finish_reason": "stop"
+  }
+}

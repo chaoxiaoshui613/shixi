@@ -1,0 +1,232 @@
+{
+  "edges": [
+    {
+      "id": "白山云零信任:competes_with:vpn",
+      "source": "白山云零信任",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "白山云零信任PK传统VPN",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:全球边缘网络",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "全球边缘网络",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "借助全球边缘网络，为任何位置员工和资源提供高性能的网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "全球边缘网络:part_of:边缘节点",
+      "source": "全球边缘网络",
+      "relation": "part_of",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "1000+全球边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:智能路由",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "智能路由和多协议层加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:多协议层加速",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "多协议层加速",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "智能路由和多协议层加速",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:enhances:免网络改造",
+      "source": "白山云零信任",
+      "relation": "enhances",
+      "target": "免网络改造",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "免网络改造，免升级维护，分钟级开启零信任服务，秒级扩容",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:enhances:秒级扩容",
+      "source": "白山云零信任",
+      "relation": "enhances",
+      "target": "秒级扩容",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "免网络改造，免升级维护，分钟级开启零信任服务，秒级扩容",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:安全兜底",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "安全兜底",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "10年云防积累，日均阻断上亿次的Web漏洞威胁，全网安全能力兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全兜底:depends_on:阻断",
+      "source": "安全兜底",
+      "relation": "depends_on",
+      "target": "阻断",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "日均阻断上亿次的Web漏洞威胁",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:连接器出向机制",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "连接器出向机制",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "连接器出向机制，可关闭所有入向端口，实现内网彻底隐身",
+      "category": "relation"
+    },
+    {
+      "id": "连接器出向机制:is_a:出向机制",
+      "source": "连接器出向机制",
+      "relation": "is_a",
+      "target": "出向机制",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "连接器出向机制，可关闭所有入向端口",
+      "category": "relation"
+    },
+    {
+      "id": "连接器出向机制:enhances:端口隐藏",
+      "source": "连接器出向机制",
+      "relation": "enhances",
+      "target": "端口隐藏",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "连接器出向机制，可关闭所有入向端口，实现内网彻底隐身",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:高防ddos",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "高防ddos",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "节点内置高防DDoS能力，按需开启WAF服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:waf",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "按需开启WAF服务，强化零信任安全",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:depends_on:安全基座",
+      "source": "白山云零信任",
+      "relation": "depends_on",
+      "target": "安全基座",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "控制面和节点均架设在白山云安全基座，全网安全能力协同对抗",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:enhances:免客户端模式",
+      "source": "白山云零信任",
+      "relation": "enhances",
+      "target": "免客户端模式",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "免客户端和客户端模式按需组合 • 支持免客户端访问，免浏览器设置，免证书或插件安装",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:enhances:客户端模式",
+      "source": "白山云零信任",
+      "relation": "enhances",
+      "target": "客户端模式",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "免客户端和客户端模式按需组合",
+      "category": "relation"
+    },
+    {
+      "id": "免客户端模式:enhances:免浏览器设置",
+      "source": "免客户端模式",
+      "relation": "enhances",
+      "target": "免浏览器设置",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "支持免客户端访问，免浏览器设置，免证书或插件安装",
+      "category": "relation"
+    },
+    {
+      "id": "免客户端模式:enhances:免证书或插件安装",
+      "source": "免客户端模式",
+      "relation": "enhances",
+      "target": "免证书或插件安装",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "支持免客户端访问，免浏览器设置，免证书或插件安装",
+      "category": "relation"
+    },
+    {
+      "id": "免客户端模式:depends_on:web应用",
+      "source": "免客户端模式",
+      "relation": "depends_on",
+      "target": "web应用",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "支持在所有能打开浏览器的终端中便捷访问内部Web应用",
+      "category": "relation"
+    },
+    {
+      "id": "高防ddos:is_a:防ddos",
+      "source": "高防ddos",
+      "relation": "is_a",
+      "target": "防ddos",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "节点内置高防DDoS能力",
+      "category": "relation"
+    },
+    {
+      "id": "高防ddos:depends_on:ddos攻击",
+      "source": "高防ddos",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 16]",
+      "context": "高防DDoS能力，针对分布式拒绝服务攻击",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1795,
+    "output_tokens": 1066,
+    "total_tokens": 2861,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5390,
+    "finish_reason": "stop"
+  }
+}

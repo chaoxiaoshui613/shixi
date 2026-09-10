@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "sql注入:is_a:注入类",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "安全通信测评为注入类；不安全的HTTP协议为SQL注入；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "xml注入:is_a:注入类",
+      "source": "xml注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "安全通信测评为注入类；不安全的HTTP协议为xml注入；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "命令注入:is_a:注入类",
+      "source": "命令注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "安全通信测评为注入类；不安全的HTTP协议为命令注入；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "xpath注入:is_a:注入类",
+      "source": "xpath注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "安全通信测评为注入类；不安全的HTTP协议为Xpath注入；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "链接注入:is_a:注入类",
+      "source": "链接注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "安全通信测评为注入类；不安全的HTTP协议为链接注入；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行:is_a:注入类",
+      "source": "远程代码执行",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "安全通信测评为注入类；不安全的HTTP协议为远程代码执行；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "存储型xss:is_a:跨站类",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "安全通信测评为跨站类；不安全的HTTP协议为存储型XSS；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "跨站脚本:is_a:跨站类",
+      "source": "跨站脚本",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "跨站类为跨站脚本攻击类漏洞的统称，存储型XSS是跨站脚本的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "存储型xss:is_a:跨站脚本",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站脚本",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "存储型XSS是一种将恶意脚本持久化存储在服务器端，当用户访问时执行的跨站脚本攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的http协议:depends_on:http2",
+      "source": "不安全的http协议",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "不安全的HTTP协议指使用未加密的HTTP协议进行通信，存在安全风险。",
+      "category": "relation"
+    },
+    {
+      "id": "未验证的url跳转:depends_on:url",
+      "source": "未验证的url跳转",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "未验证的URL跳转是未经验证的URL重定向漏洞，涉及URL的使用。",
+      "category": "relation"
+    },
+    {
+      "id": "安全通信测评:is_a:app类-渗透测试检查项",
+      "source": "安全通信测评",
+      "relation": "is_a",
+      "target": "app类-渗透测试检查项",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "APP类-渗透测试检查项包含安全通信测评等检查项目。",
+      "category": "relation"
+    },
+    {
+      "id": "内网接口无校验访问:is_a:app类-渗透测试检查项",
+      "source": "内网接口无校验访问",
+      "relation": "is_a",
+      "target": "app类-渗透测试检查项",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "APP类-渗透测试检查项包含内网接口无校验访问等检查项目。",
+      "category": "relation"
+    },
+    {
+      "id": "互联网接口无校验访问:is_a:app类-渗透测试检查项",
+      "source": "互联网接口无校验访问",
+      "relation": "is_a",
+      "target": "app类-渗透测试检查项",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "APP类-渗透测试检查项包含互联网接口无校验访问等检查项目。",
+      "category": "relation"
+    },
+    {
+      "id": "未验证的url跳转:is_a:app类-渗透测试检查项",
+      "source": "未验证的url跳转",
+      "relation": "is_a",
+      "target": "app类-渗透测试检查项",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "APP类-渗透测试检查项包含未验证的URL跳转等检查项目。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:app类-渗透测试检查项",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "app类-渗透测试检查项",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 10]",
+      "context": "APP类-渗透测试检查项是针对移动应用APP的渗透测试检查项目。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1853,
+    "output_tokens": 879,
+    "total_tokens": 2732,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4108,
+    "finish_reason": "stop"
+  }
+}

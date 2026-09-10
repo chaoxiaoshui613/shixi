@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "PETOOL--bb9fc2c8",
+      "source": "petool",
+      "relation": "certifies",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "The submitted products have been tested by us with the listed standards and found in compliance with the following European Directives: The ROHS Directive 2011/65/EU and its amendment directives 2015/863/EU",
+      "category": "compliance"
+    },
+    {
+      "id": "PETOOL--99e2cc26",
+      "source": "petool",
+      "relation": "complies_with",
+      "target": "iec62321-8:2017",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "IEC 62321-3-1:2013 IEC 62321-5:2013 IEC 623214:2013+AMD1:2017 CSV IEC 62321-6:2015 IEC 62321-71:2015 IEC 623217-2:2017 IEC62321-8:2017",
+      "category": "compliance"
+    },
+    {
+      "id": "PETOOL--9efd9171",
+      "source": "petool",
+      "relation": "complies_with",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "The submitted products have been tested by us with the listed standards and found in compliance with the following European Directives: The ROHS Directive 2011/65/EU and its amendment directives 2015/863/EU",
+      "category": "compliance"
+    },
+    {
+      "id": "PETOOL--30895731",
+      "source": "petool",
+      "relation": "complies_with",
+      "target": "ce",
+      "confidence": "medium",
+      "source_file": "ROHS 证书.pdf",
+      "context": "The submitted products have been tested by us with the listed standards and found in compliance with the following European Directives: The ROHS Directive 2011/65/EU and its amendment directives 2015/863/EU",
+      "category": "compliance"
+    },
+    {
+      "id": "PETOOL--d7b3e66b",
+      "source": "petool",
+      "relation": "has_contact",
+      "target": "tel:0755-27999599",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "TEL:0755-27999599 FAX:0755-27999122",
+      "category": "contact"
+    },
+    {
+      "id": "PETOOL--0b3c428c",
+      "source": "petool",
+      "relation": "has_contact",
+      "target": "fax:0755-27999122",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "TEL:0755-27999599 FAX:0755-27999122",
+      "category": "contact"
+    },
+    {
+      "id": "PETOOL--12729912",
+      "source": "petool",
+      "relation": "part_of",
+      "target": "guangdong",
+      "confidence": "medium",
+      "source_file": "ROHS 证书.pdf",
+      "context": "Applicant ：Dongguan Eursin Pet Electionic Technology Co.,Ltd. Room 301 building 3, No.2 qingshuiao Road, Applicant Address : Wanjiang streen, Dongguan City, Guangdong Province",
+      "category": "architecture"
+    },
+    {
+      "id": "PETOOL--04c18fbe",
+      "source": "petool",
+      "relation": "provides",
+      "target": "smart_pet_feeder",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "Product : smart pet feeder",
+      "category": "capability"
+    },
+    {
+      "id": "PETOOL--e04b3bea",
+      "source": "petool",
+      "relation": "supports",
+      "target": "pt03",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "Model No. P9-1, 9-2, 9-3- ,-P03, P9--1, PT03V",
+      "category": "use_case"
+    },
+    {
+      "id": "PETOOL--0ea98ef5",
+      "source": "petool",
+      "relation": "supports",
+      "target": "pt03v",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "Model No. P9-1, 9-2, 9-3- ,-P03, P9--1, PT03V",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2466,
+    "output_tokens": 787,
+    "total_tokens": 3253,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4546,
+    "finish_reason": "stop"
+  }
+}

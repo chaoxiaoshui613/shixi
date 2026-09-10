@@ -1,0 +1,262 @@
+{
+  "edges": [
+    {
+      "id": "内容替换:depends_on:混合模式",
+      "source": "内容替换",
+      "relation": "depends_on",
+      "target": "混合模式",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持定制专属词库及混合模式检测",
+      "category": "relation"
+    },
+    {
+      "id": "内容缓存加速:depends_on:边缘节点",
+      "source": "内容缓存加速",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "通过静态文件在边缘节点缓存以提高网站访问速度",
+      "category": "relation"
+    },
+    {
+      "id": "内容缓存加速:depends_on:高级缓存",
+      "source": "内容缓存加速",
+      "relation": "depends_on",
+      "target": "高级缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持按文件类型缓存、共用缓存、去参数缓存等多种高级缓存策略配置",
+      "category": "relation"
+    },
+    {
+      "id": "ipv6:depends_on:ipv6授权体系",
+      "source": "ipv6",
+      "relation": "depends_on",
+      "target": "ipv6授权体系",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持IPv6授权体系和IPv6天窗改造，实现全面IPv6升级",
+      "category": "relation"
+    },
+    {
+      "id": "多协议支持:depends_on:http2",
+      "source": "多协议支持",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持HTTP、HTTPS、WebSocket等多种协议",
+      "category": "relation"
+    },
+    {
+      "id": "多协议支持:depends_on:https",
+      "source": "多协议支持",
+      "relation": "depends_on",
+      "target": "https",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持HTTP、HTTPS、WebSocket等多种协议",
+      "category": "relation"
+    },
+    {
+      "id": "多协议支持:depends_on:websocket",
+      "source": "多协议支持",
+      "relation": "depends_on",
+      "target": "websocket",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持HTTP、HTTPS、WebSocket等多种协议",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:htsp",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "htsp",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "其中HTTPS支持HTSP、OCSP机制",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:ocsp",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "ocsp",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "其中HTTPS支持HTSP、OCSP机制",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:ssl&tls",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "ssl&tls",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持TLS多版本兼容和SNI回源能力",
+      "category": "relation"
+    },
+    {
+      "id": "https:depends_on:sni",
+      "source": "https",
+      "relation": "depends_on",
+      "target": "sni",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持TLS多版本兼容和SNI回源能力",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:轮询",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "轮询",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持轮询、IP哈希、COOKIE粘住等多种回源策略",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:ip哈希",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "ip哈希",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持轮询、IP哈希、COOKIE粘住等多种回源策略",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:cookie粘住",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "cookie粘住",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持轮询、IP哈希、COOKIE粘住等多种回源策略",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:回源长连接",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "回源长连接",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持回源长连接，减轻高并发请求回源压力",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:回源健康检查",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "回源健康检查",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持回源健康检查，根据监控策略自动屏蔽异常源站",
+      "category": "relation"
+    },
+    {
+      "id": "页面智能优化:depends_on:gzip压缩",
+      "source": "页面智能优化",
+      "relation": "depends_on",
+      "target": "gzip压缩",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持Gzip压缩和页面智能优化，减少传输内容，提高网页访问速度",
+      "category": "relation"
+    },
+    {
+      "id": "页面智能优化:depends_on:webp自适应",
+      "source": "页面智能优化",
+      "relation": "depends_on",
+      "target": "webp自适应",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持WebP自适应，缩小图片大小，提高图片渲染速度",
+      "category": "relation"
+    },
+    {
+      "id": "页面智能优化:depends_on:错误状态码优化",
+      "source": "页面智能优化",
+      "relation": "depends_on",
+      "target": "错误状态码优化",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "支持错误状态码优化，响应定制友好页面，提升用户体验",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家:part_of:安全服务",
+      "source": "安全专家",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "汇聚白山顶尖安全专家，作为值守团队上升响应通道。为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "售后服务:part_of:安全服务",
+      "source": "售后服务",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务",
+      "category": "relation"
+    },
+    {
+      "id": "产品托管:part_of:安全服务",
+      "source": "产品托管",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:part_of:安全服务",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务",
+      "category": "relation"
+    },
+    {
+      "id": "应急响应:part_of:安全服务",
+      "source": "应急响应",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务",
+      "category": "relation"
+    },
+    {
+      "id": "重保护航:part_of:安全服务",
+      "source": "重保护航",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 5]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2220,
+    "output_tokens": 1261,
+    "total_tokens": 3481,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5625,
+    "finish_reason": "stop"
+  }
+}

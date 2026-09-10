@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "ads:depends_on:乐高松耦合分布式架构",
+      "source": "ads",
+      "relation": "depends_on",
+      "target": "乐高松耦合分布式架构",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "ADS基于独有的乐高松耦合分布式架构，支持ISO三至七层的全链路流量防御",
+      "category": "relation"
+    },
+    {
+      "id": "ads:depends_on:客户源站自学习神经元算法",
+      "source": "ads",
+      "relation": "depends_on",
+      "target": "客户源站自学习神经元算法",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "YUNDUN ADS特有的客户源站自学习神经元算法，可以识别并且区分客户源站数据包与攻击数据包，有效过滤TCP反射报文",
+      "category": "relation"
+    },
+    {
+      "id": "tcp防护:part_of:全链路流量防御",
+      "source": "tcp防护",
+      "relation": "part_of",
+      "target": "全链路流量防御",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "ADS基于独有的乐高松耦合分布式架构，支持ISO三至七层的全链路流量防御，对常见的三至七层DDoS攻击具有很强的防御能力",
+      "category": "relation"
+    },
+    {
+      "id": "tcp链接中断:part_of:tcp防护",
+      "source": "tcp链接中断",
+      "relation": "part_of",
+      "target": "tcp防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "ADS解决了传统TCP防护的两大核心痛点：TCP链接中断与TCP反射攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "tcp反射攻击:part_of:tcp防护",
+      "source": "tcp反射攻击",
+      "relation": "part_of",
+      "target": "tcp防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "ADS解决了传统TCP防护的两大核心痛点：TCP链接中断与TCP反射攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "tcp反射攻击:depends_on:syn-ack报文",
+      "source": "tcp反射攻击",
+      "relation": "depends_on",
+      "target": "syn-ack报文",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "黑客利用公网服务器的开放服务进行反射Syn-Ack报文，由于此类攻击具有协议栈行为可以穿透虚假源认证算法",
+      "category": "relation"
+    },
+    {
+      "id": "tcp反射攻击:depends_on:黑名单",
+      "source": "tcp反射攻击",
+      "relation": "depends_on",
+      "target": "黑名单",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "公网的开放服务数量庞大将反射源加入黑名单难度很大",
+      "category": "relation"
+    },
+    {
+      "id": "客户源站自学习神经元算法:enhances:tcp防护",
+      "source": "客户源站自学习神经元算法",
+      "relation": "enhances",
+      "target": "tcp防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "YUNDUN ADS特有的客户源站自学习神经元算法，可以识别并且区分客户源站数据包与攻击数据包，有效过滤TCP反射报文",
+      "category": "relation"
+    },
+    {
+      "id": "ackflood攻击:depends_on:tcp链接中断",
+      "source": "ackflood攻击",
+      "relation": "depends_on",
+      "target": "tcp链接中断",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 19]",
+      "context": "在防御ACK Flood攻击时，依赖特定的防御算法和智能分流架构设计，已经建立连接的TCP连接不会中断。解决了以往在防御ACK Flood攻击时造成用户TCP连接中断",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1049,
+    "output_tokens": 554,
+    "total_tokens": 1603,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3452,
+    "finish_reason": "stop"
+  }
+}

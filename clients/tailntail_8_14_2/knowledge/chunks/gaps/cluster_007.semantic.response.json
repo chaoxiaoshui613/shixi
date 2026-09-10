@@ -1,0 +1,109 @@
+{
+  "cluster": "cluster_007",
+  "entity_count": 12,
+  "questions": [
+    {
+      "id": "semantic_cluster_007_sdoc_0",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "What specific information must a supplier's Declaration of Conformity (sDoC) include to be considered valid for your products, and which regulatory directives or standards does it reference?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdoc' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_pbbs_1",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "What are the maximum allowable concentration limits for PBBs in your products under the RoHS directive, and what testing methods are used to verify compliance?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'pbbs' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_pbdes_2",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "What are the maximum allowable concentration limits for PBDEs in your products under the RoHS directive, and what testing methods are used to verify compliance?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'pbdes' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_iso_3",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Which specific ISO standards beyond ISO9001 does your company hold certifications for, and what are the scope and validity periods of these certifications?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iso' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_tuv_4",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Which specific TUV certifications does your company hold (e.g., TUV Rheinland, TUV SUD), and what products or processes do these certifications cover?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'tuv' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_iso9001_5",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "What quality management processes does your ISO9001 certification cover, and how does it ensure consistency in product quality across your manufacturing sites?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iso9001' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_oem_odm_6",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "What specific OEM and ODM services do you offer, and what are the minimum order quantities and typical lead times for each service type?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'oem/odm' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_fcc_7",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Which of your products are FCC certified, and what are the FCC ID numbers and the specific FCC rules (e.g., Part 15) they comply with?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'fcc' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_ce_8",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Which EU directives (e.g., Low Voltage, EMC, Machinery) does your CE marking cover, and do you have a Declaration of Conformity available for each certified product?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ce' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_ukca_9",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Which of your products are UKCA certified, and what is the process for transitioning from CE to UKCA marking for products sold in Great Britain?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ukca' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_pse_10",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "Which of your products are PSE certified, and are they certified under the Diamond PSE or Round PSE category under Japan's Electrical Appliance and Material Safety Law?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'pse' in cluster 'cluster_007'"
+    },
+    {
+      "id": "semantic_cluster_007_weee_11",
+      "gap_id": "semantic_cluster_007_cluster_007",
+      "question": "How do you comply with the WEEE directive for your products sold in the EU, including your registration number and producer responsibility scheme?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'weee' in cluster 'cluster_007'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 594,
+    "output_tokens": 664,
+    "total_tokens": 1258,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5796
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "保洁人员智慧监管系统:part_of:环卫超脑",
+      "source": "保洁人员智慧监管系统",
+      "relation": "part_of",
+      "target": "环卫超脑",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 4]",
+      "context": "保洁人员智慧监管系统 — 环卫超脑环卫工人保洁管理系统主要是实现对保洁人员的管理。",
+      "category": "relation"
+    },
+    {
+      "id": "道路清扫作业智慧监管系统:part_of:环卫超脑",
+      "source": "道路清扫作业智慧监管系统",
+      "relation": "part_of",
+      "target": "环卫超脑",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 4]",
+      "context": "道路清扫作业智慧监管系统 — 环卫超脑，智慧环卫综合管理系统通过互联网机制，对道路保洁作业进行全流程监管",
+      "category": "relation"
+    },
+    {
+      "id": "收运作业智慧监管:part_of:环卫超脑",
+      "source": "收运作业智慧监管",
+      "relation": "part_of",
+      "target": "环卫超脑",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 4]",
+      "context": "收运作业智慧监管 — 环卫超脑，完善解决环卫智能收运作业的智慧环卫管理系统",
+      "category": "relation"
+    },
+    {
+      "id": "一线人员智能化考勤:depends_on:智能作业工牌",
+      "source": "一线人员智能化考勤",
+      "relation": "depends_on",
+      "target": "智能作业工牌",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 4]",
+      "context": "一线人员智能化考勤：利用智能工牌与AI轨迹核验，保洁员在不在岗、有没有去指定区域一目了然，实现无感考勤",
+      "category": "relation"
+    },
+    {
+      "id": "一线人员智能化考勤:depends_on:轨迹",
+      "source": "一线人员智能化考勤",
+      "relation": "depends_on",
+      "target": "轨迹",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 4]",
+      "context": "一线人员智能化考勤：利用智能工牌与AI轨迹核验，保洁员在不在岗、有没有去指定区域一目了然，实现无感考勤",
+      "category": "relation"
+    },
+    {
+      "id": "道路清扫作业智慧监管系统:depends_on:人工智能",
+      "source": "道路清扫作业智慧监管系统",
+      "relation": "depends_on",
+      "target": "人工智能",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 4]",
+      "context": "环卫超脑通过人工智能大数据算法，自我学习、自动分析洒水车作业情况",
+      "category": "relation"
+    },
+    {
+      "id": "收运作业智慧监管:depends_on:人工智能",
+      "source": "收运作业智慧监管",
+      "relation": "depends_on",
+      "target": "人工智能",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 4]",
+      "context": "根据区域地理特性、环卫车辆历史作业、投放时段等各种数据，通过AI算法完善解决环卫智能收运作业",
+      "category": "relation"
+    },
+    {
+      "id": "洒水车:part_of:道路清扫作业智慧监管系统",
+      "source": "洒水车",
+      "relation": "part_of",
+      "target": "道路清扫作业智慧监管系统",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 4]",
+      "context": "道路清扫与洒水监管 — 环卫超脑通过人工智能大数据算法，自我学习、自动分析洒水车作业情况",
+      "category": "relation"
+    },
+    {
+      "id": "环卫工人:part_of:保洁人员智慧监管系统",
+      "source": "环卫工人",
+      "relation": "part_of",
+      "target": "保洁人员智慧监管系统",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 4]",
+      "context": "环卫超脑环卫工人保洁管理系统主要是实现对保洁人员的管理",
+      "category": "relation"
+    },
+    {
+      "id": "作业质量:enhances:智慧环卫人员定位终端解决方案",
+      "source": "作业质量",
+      "relation": "enhances",
+      "target": "智慧环卫人员定位终端解决方案",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 4]",
+      "context": "面向环卫工人作业质量的精细化管理端到端解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "环卫全作业精细化管理:part_of:环卫超脑",
+      "source": "环卫全作业精细化管理",
+      "relation": "part_of",
+      "target": "环卫超脑",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 4]",
+      "context": "环卫全作业精细化管理：将人员排班、车辆维保、日常油耗深度绑定",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1406,
+    "output_tokens": 652,
+    "total_tokens": 2058,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3452,
+    "finish_reason": "stop"
+  }
+}

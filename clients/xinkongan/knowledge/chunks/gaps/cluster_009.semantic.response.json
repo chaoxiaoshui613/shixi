@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_009",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_009__________0",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "政务低空治理模式具体包含哪些核心组成部分（如组织架构、流程、技术支撑）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '政务低空治理模式' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______1",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "电子沙盘支持哪些数据源接入（如实时无人机位置、气象数据、地理信息）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电子沙盘' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______2",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "反制设备的主要技术参数有哪些（如作用距离、干扰频段、响应时间）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反制设备' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009__________3",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "低空安全能力底座包含哪些核心模块（如探测、识别、反制、指挥）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低空安全能力底座' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_sn_4",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "SN（无人机序列号）的编码规则是什么？如何通过SN查询无人机注册信息？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SN' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_gnss___5",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "GNSS诱骗技术的作用范围、精度和合法性限制是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GNSS诱骗' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______6",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "定向打击的精度如何？能否区分敌我无人机？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '定向打击' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______7",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "宽频打击的干扰频段范围是多少？是否会影响其他通信设备？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宽频打击' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______8",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "联合行动模式支持哪些反制设备的联动？一键反制的触发条件和流程是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '联合行动' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______9",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "双网双平台架构中，公安网和移动警务网的数据同步机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双网双平台' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_____10",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "公安网的安全等级和保护要求是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '公安网' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______11",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "移动警务网支持哪些移动终端和应用？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '移动警务网' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______12",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "安全网闸的数据同步延迟和指令转发效率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全网闸' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______13",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "电子围栏的精度如何？是否支持动态调整禁飞区域？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电子围栏' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_ai_____14",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "AI自动比对的准确率如何？支持哪些图像类型（如人脸、车牌）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI自动比对' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______15",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "气体传感器能检测哪些具体气体？检测精度和响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '气体传感器' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009__________16",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "河道三维数字档案的更新频率如何？如何用于防汛决策？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '河道三维数字档案' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______17",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "防汛巡查的巡查频率和重点监测指标（如水位、堤坝裂缝）是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防汛巡查' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009________18",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "非法采砂监管中，红外巡查如何识别非法采砂行为？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '非法采砂监管' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______19",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "红外巡查的探测距离和分辨率是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '红外巡查' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______20",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "矿山管道通常包含哪些类型（如输油、输气）？巡检周期是多久？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '矿山管道' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______21",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "工矿安全涵盖哪些具体风险类型（如瓦斯、坍塌）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '工矿安全' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______22",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "高频巡飞的频率是多少？如何实现自动充电和任务调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高频巡飞' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_________23",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "管道基础墩沉降的检测精度和预警阈值是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '管道基础墩沉降' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______24",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "支架倾斜的检测精度和预警阈值是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '支架倾斜' in cluster 'cluster_009'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1252,
+    "output_tokens": 1062,
+    "total_tokens": 2314,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9359
+  }
+}

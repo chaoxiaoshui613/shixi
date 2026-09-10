@@ -1,0 +1,15 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.cli --client-dir E:\work\doc2geo\clients\xinkongan
+
+Found 2 file(s) to process
+
+  [PDF] 新空安画册.pdf ...     [MinerU API] POST http://192.168.77.99:8000/file_parse (新空安画册.pdf)
+OK [mineru] 123 sections, 313 paragraphs, 0 tables
+  [DOCX] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx ...     [MinerU API] POST http://192.168.77.99:8000/file_parse (新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx)
+OK [mineru] 1 sections, 130 paragraphs, 28 tables
+
+  OK document_outline.json
+  OK parameters.json (28 tables)
+  OK text_sections.json (124 sections)
+  OK ingest_summary.json
+
+Done. 2 file(s) processed.

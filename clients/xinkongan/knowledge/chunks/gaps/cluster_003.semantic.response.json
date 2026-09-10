@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_003______mqtt__________0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该系统支持哪些航线规划功能（如航点设置、航线编辑、任务调度）以及最大支持的并发航线数量是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安基于MQTT协议的航线管理系统' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________gb28181__________1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该系统支持哪些设备类型（如摄像头、无人机、NVR）的接入，以及最大可管理的设备数量是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安基于国标GB28181协议的设备管理系统' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______rabc__________2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该系统支持哪些角色和权限级别，以及如何管理用户权限的分配和变更？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安基于RABC模型的人员管理系统' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_________________________3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该算法支持识别哪些车辆类型（如轿车、卡车、摩托车），在复杂环境下的识别准确率是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安基于无人机图像识别技术的车辆识别算法软件' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______________________4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该平台支持哪些目标识别功能（如车辆、人员、烟火），以及是否支持实时视频流分析和历史图像分析？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安基于无人机图像识别技术的目标识别平台' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_________________________5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该算法在火灾烟雾检测中的响应时间是多少，以及在不同天气和光照条件下的误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安基于无人机图像识别技术的烟火识别算法软件' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____________-__se___6",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "风云SE平台主要面向哪些行业或场景（如应急、安防、巡检），其核心功能模块有哪些？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机管理联合行动-风云SE平台' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____________-_______7",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "风云政企平台与风云SE平台在功能定位上有何区别，主要服务哪些类型的政企客户？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机管理联合行动-风云政企平台' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____________-_____8",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "雷电系统在接警侦查场景中的具体工作流程是什么，如何与现有报警系统集成？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机管理接警侦查-雷电系统' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____________-_____9",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "智飞系统支持哪些巡检任务类型（如电力巡检、管道巡检），以及是否支持自动航线规划和任务调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机管理智能巡检-智飞系统' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____________app_10",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该APP支持哪些移动平台（iOS/Android），以及如何与无人机和指挥中心进行实时通信？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机联合行动人员APP' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______________11",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该软件采用什么架构（如B/S、C/S），以及如何实现多无人机协同任务分配和实时数据共享？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机联合行动软件' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003___________app_12",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "特勤协作APP主要面向哪些特勤场景（如安保、救援），其核心协作功能有哪些？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机特勤协作APP' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______________13",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该软件如何与公安或应急部门的接警系统对接，以及支持哪些侦查任务类型？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机接警侦查软件' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________________14",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该软件提供哪些飞行服务管理功能（如飞行计划审批、空域申请、飞行记录），以及是否支持实时监控？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机飞行服务管理软件' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________________15",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该软件如何支持无人机飞行服务的采购流程，包括供应商管理、订单跟踪和结算？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机飞行服务采购软件' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________________16",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "该软件支持哪些审批流程（如飞行计划审批、空域申请），以及是否支持多级审批和移动端审批？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安无人机飞行服务审批软件' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______17",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "作为安徽S级代理商，新空安与大疆在销售、技术支持或联合解决方案方面有哪些具体合作模式？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大疆创新' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______18",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "锋豹科技与新空安之间是何种合作关系（如合作伙伴、供应商、客户），以及双方在业务上有哪些交集？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '锋豹科技' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______19",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "东南飞视在技术或市场方面与新空安相比有哪些优势和劣势，新空安如何应对其竞争？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '东南飞视' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____20",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "风筝线在低空监视与侦测反制方面的技术特点是什么，新空安是否有类似功能或应对策略？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风筝线' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______21",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "靖安科技在国防/态势感知与大模型智能体指控方面的能力如何，新空安是否计划拓展相关领域？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '靖安科技' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______22",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "山东博远的“一网统飞”数字监管平台具体功能是什么，新空安是否有类似平台或差异化优势？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '山东博远' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________23",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "安徽福海电子作为持股60%的股东，在新空安的经营决策和战略方向中扮演什么角色？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安徽福海电子' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________24",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "安徽万物数联作为持股40%的股东，其技术或资源如何支持新空安的产品研发和市场拓展？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安徽万物数联' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1252,
+    "output_tokens": 1385,
+    "total_tokens": 2637,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11952
+  }
+}

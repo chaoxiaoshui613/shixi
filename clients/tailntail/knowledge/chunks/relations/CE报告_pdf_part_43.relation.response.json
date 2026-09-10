@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "horizontalcouplingplane:part_of:test",
+      "source": "horizontalcouplingplane",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 43]",
+      "context": "4.5.6.3. Indirect Discharge For Horizontal Coupling Plane At least 10 single discharges ... shall be applied at the front edge of each HCP",
+      "category": "relation"
+    },
+    {
+      "id": "vertical:part_of:test",
+      "source": "vertical",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 43]",
+      "context": "4.5.6.4. Indirect Discharge For Vertical Coupling Plane At least 10 single discharges ... shall be applied to the center of one vertical edge of the coupling plane",
+      "category": "relation"
+    },
+    {
+      "id": "eut:part_of:test",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 43]",
+      "context": "shall be applied at the front edge of each HCP opposite the center point of each unit (if applicable) of the EUT",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 43]",
+      "context": "4.5.7. Test Results PASS.",
+      "category": "relation"
+    },
+    {
+      "id": "horizontalcouplingplane:depends_on:eut",
+      "source": "horizontalcouplingplane",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 43]",
+      "context": "shall be applied at the front edge of each HCP opposite the center point of each unit (if applicable) of the EUT and 0.1m from the front of the EUT",
+      "category": "relation"
+    },
+    {
+      "id": "vertical:depends_on:eut",
+      "source": "vertical",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 43]",
+      "context": "The coupling plane, of dimensions 0.5m X 0.5m, is placed parallel to, and positioned at a distance of 0.1m from the EUT.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1346,
+    "output_tokens": 385,
+    "total_tokens": 1731,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2968,
+    "finish_reason": "stop"
+  }
+}

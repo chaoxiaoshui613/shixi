@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "d990fff6",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "标准订单15天快速打样",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "标准订单需15天快速打样、第20天量产并支持现货批发",
+      "category": "capability"
+    },
+    {
+      "id": "cba88b09",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "标准订单第20天量产",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "标准订单需15天快速打样、第20天量产并支持现货批发",
+      "category": "capability"
+    },
+    {
+      "id": "59bba4e5",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "现货批发",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "标准订单需15天快速打样、第20天量产并支持现货批发",
+      "category": "capability"
+    },
+    {
+      "id": "bd3ccb7f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "质保1年",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "售后质保1年，质保期内质量问题以旧换新",
+      "category": "capability"
+    },
+    {
+      "id": "51d11e6f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "质保期内质量问题以旧换新",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "售后质保1年，质保期内质量问题以旧换新",
+      "category": "capability"
+    },
+    {
+      "id": "864220bc",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "requires",
+      "target": "标准订单需15天快速打样",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "标准订单需15天快速打样、第20天量产并支持现货批发",
+      "category": "requirement"
+    },
+    {
+      "id": "c457c543",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "requires",
+      "target": "标准订单第20天量产",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "标准订单需15天快速打样、第20天量产并支持现货批发",
+      "category": "requirement"
+    },
+    {
+      "id": "e2bf9425",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_capability",
+      "target": "无合作仓或自建仓",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "目前无合作仓或自建仓且未来3年无建仓规划",
+      "category": "architecture"
+    },
+    {
+      "id": "b0a692fe",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_capability",
+      "target": "未来3年无建仓规划",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "目前无合作仓或自建仓且未来3年无建仓规划",
+      "category": "architecture"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1056,
+    "output_tokens": 673,
+    "total_tokens": 1729,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4016,
+    "finish_reason": "stop"
+  }
+}

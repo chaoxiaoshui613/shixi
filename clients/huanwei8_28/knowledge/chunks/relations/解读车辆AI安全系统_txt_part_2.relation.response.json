@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "告警信息:depends_on:安全监控界面",
+      "source": "告警信息",
+      "relation": "depends_on",
+      "target": "安全监控界面",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "当车辆发生异常或危险驾驶行为的时候。将自动把这个安全监呃监控界面上显示呃，告警信息",
+      "category": "relation"
+    },
+    {
+      "id": "报警处理:depends_on:告警信息",
+      "source": "报警处理",
+      "relation": "depends_on",
+      "target": "告警信息",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "监控员可以播放视频，查看图片。来诊断是否需要介入，如果要介入处理，可以点击报警处理。",
+      "category": "relation"
+    },
+    {
+      "id": "报警处理:depends_on:消息模板",
+      "source": "报警处理",
+      "relation": "depends_on",
+      "target": "消息模板",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "选择事先设置好的消息模板。也可以自己输入文字。选择语音下发。一键处理。",
+      "category": "relation"
+    },
+    {
+      "id": "报警处理:depends_on:语音下发",
+      "source": "报警处理",
+      "relation": "depends_on",
+      "target": "语音下发",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "选择语音下发。一键处理。此时驾驶室就会收呃接收到语音播报",
+      "category": "relation"
+    },
+    {
+      "id": "语音下发:depends_on:tds技术",
+      "source": "语音下发",
+      "relation": "depends_on",
+      "target": "tds技术",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "此时驾驶室就会收呃接收到语音播报，提醒驾驶员这里采用的是TDS技术，语音清晰流畅",
+      "category": "relation"
+    },
+    {
+      "id": "语音下发:competes_with:车载对讲机",
+      "source": "语音下发",
+      "relation": "competes_with",
+      "target": "车载对讲机",
+      "confidence": "medium",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "提醒驾驶员这里采用的是TDS技术，语音清晰流畅，也可以用车载对讲机进行喊话。",
+      "category": "relation"
+    },
+    {
+      "id": "诊断:depends_on:告警信息",
+      "source": "诊断",
+      "relation": "depends_on",
+      "target": "告警信息",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "点击查询。会显示出最近两天的全部告警信息。我们点击其中一条信息。嗯，查看视频图片，定位速度等信息来诊断是否有严重的违规行为。",
+      "category": "relation"
+    },
+    {
+      "id": "数据分析:depends_on:告警信息",
+      "source": "数据分析",
+      "relation": "depends_on",
+      "target": "告警信息",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "导出Excel表格进行分析，找出共性问题和个性问题。",
+      "category": "relation"
+    },
+    {
+      "id": "安全培训:depends_on:数据分析",
+      "source": "安全培训",
+      "relation": "depends_on",
+      "target": "数据分析",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "对于共性的问题，可以组织驾驶员进行安全培训。",
+      "category": "relation"
+    },
+    {
+      "id": "批评教育:depends_on:数据分析",
+      "source": "批评教育",
+      "relation": "depends_on",
+      "target": "数据分析",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "对于个性的问题，可以对驾驶员进行批评教育。",
+      "category": "relation"
+    },
+    {
+      "id": "疲劳驾驶:is_a:告警信息",
+      "source": "疲劳驾驶",
+      "relation": "is_a",
+      "target": "告警信息",
+      "confidence": "high",
+      "source_file": "解读车辆AI安全系统.txt [part 2]",
+      "context": "比如我们现在看到这条是系统判定为疲劳驾驶的事件，经过诊断可以判定这确实属于疲劳驾驶",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1077,
+    "output_tokens": 590,
+    "total_tokens": 1667,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3202,
+    "finish_reason": "stop"
+  }
+}

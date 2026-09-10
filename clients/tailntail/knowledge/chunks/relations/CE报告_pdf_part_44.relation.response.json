@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "immunity:depends_on:standard",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 44]",
+      "context": "4.6. Electrical Fast Transient/Burst Immunity Test 4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:level",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "level",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 44]",
+      "context": "Severity Level: Level 2: 1KV",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:criterion",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "criterion",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 44]",
+      "context": "4.6.3.2.Performance criterion: B",
+      "category": "relation"
+    },
+    {
+      "id": "controllines:part_of:line",
+      "source": "controllines",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 44]",
+      "context": "On I/O (Input/Output)Signal data and controllines",
+      "category": "relation"
+    },
+    {
+      "id": "controllines:part_of:line",
+      "source": "controllines",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 44]",
+      "context": "On I/O (Input/Output)Signal data and controllines",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1562,
+    "output_tokens": 273,
+    "total_tokens": 1835,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2406,
+    "finish_reason": "stop"
+  }
+}

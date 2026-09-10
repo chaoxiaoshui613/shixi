@@ -1,0 +1,221 @@
+{
+  "edges": [
+    {
+      "id": "3e472264",
+      "source": "云平台",
+      "relation": "provides",
+      "target": "实时视频功能",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "我们可以看到平台上实时视频这个功能，这个功能主要有三个特点，用于我们日常监管。",
+      "category": "capability",
+      "raw_target": "实时视频功能"
+    },
+    {
+      "id": "f1a6197e",
+      "source": "实时视频",
+      "relation": "provides",
+      "target": "抓拍",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "一抓拍。例如，市民李某来电反映洒水车违规作业，遇行人不避让。这个时候，我们就可以通过视频抓拍进行了解并解决。",
+      "category": "capability",
+      "raw_target": "抓拍"
+    },
+    {
+      "id": "d66b448b",
+      "source": "实时视频",
+      "relation": "provides",
+      "target": "对讲",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "二兑奖。顾名思义，就是可以和驾驶员实时沟通，提高工作效率。",
+      "category": "capability",
+      "raw_target": "对讲"
+    },
+    {
+      "id": "9a889540",
+      "source": "实时视频",
+      "relation": "provides",
+      "target": "驾驶行为分析",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "三驾驶行为分析，我们在每辆车的驾驶室都安装了摄像头，可以实时观看驾驶员的工作状态。",
+      "category": "capability",
+      "raw_target": "驾驶行为分析"
+    },
+    {
+      "id": "bdf223ab",
+      "source": "摄像头",
+      "relation": "used_in",
+      "target": "驾驶室",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "我们在每辆车的驾驶室都安装了摄像头，可以实时观看驾驶员的工作状态。",
+      "category": "use_case",
+      "raw_target": "驾驶室"
+    },
+    {
+      "id": "f8e3d457",
+      "source": "驾驶行为分析",
+      "relation": "has_attribute",
+      "target": "可识别抽烟、疲劳驾驶、打电话",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "例如驾驶员抽烟。疲劳驾驶。打电话。我们可以通过对讲功能及时提醒驾驶员规范作业，避免安全事故的发生。",
+      "category": "attribute",
+      "raw_target": "可识别抽烟、疲劳驾驶、打电话"
+    },
+    {
+      "id": "b07a7820",
+      "source": "对讲",
+      "relation": "prevents",
+      "target": "安全事故",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "我们可以通过对讲功能及时提醒驾驶员规范作业，避免安全事故的发生。",
+      "category": "capability",
+      "raw_target": "安全事故"
+    },
+    {
+      "id": "648b3dfc",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看作业区域、车辆分布和作业进度",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "通过作业云图的分析，我们可以直观的看到南北标段作业区域、车辆分布以及道路保洁的作业进度。",
+      "category": "capability",
+      "raw_target": "查看作业区域、车辆分布和作业进度"
+    },
+    {
+      "id": "7dc1f5ac",
+      "source": "作业云图",
+      "relation": "has_attribute",
+      "target": "颜色表示作业进度:绿完成、橙作业中、灰未作业",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "不同颜色代表不同的作业进度，绿色代表已完成作业，橙色代表正在作业中，灰色代表未作业。",
+      "category": "attribute",
+      "raw_target": "颜色表示作业进度：绿完成、橙作业中、灰未作业"
+    },
+    {
+      "id": "6e719663",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看分时段作业次数",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击某一条道路，可以查看分时段的作业次数。",
+      "category": "capability",
+      "raw_target": "查看分时段作业次数"
+    },
+    {
+      "id": "a17ed56f",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看道路基本信息、作业要求、额定趟数、实际趟数、覆盖率",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击右侧，我们可以查看道路基本信息以及作业要求、当日额定趟数、实际趟数以及完整的覆盖率。",
+      "category": "capability",
+      "raw_target": "查看道路基本信息、作业要求、额定趟数、实际趟数、覆盖率"
+    },
+    {
+      "id": "51e81f1d",
+      "source": "作业云图",
+      "relation": "provides",
+      "target": "查看作业路线",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "点击作业车辆，查看作业路线。",
+      "category": "capability",
+      "raw_target": "查看作业路线"
+    },
+    {
+      "id": "d1587cec",
+      "source": "作业车辆",
+      "relation": "has_attribute",
+      "target": "系统自动识别,每5秒更新轨迹",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "系统对车辆进行自动识别，每5秒更新一次轨迹。",
+      "category": "attribute",
+      "raw_target": "系统自动识别，每5秒更新轨迹"
+    },
+    {
+      "id": "7fe3ecc0",
+      "source": "作业车辆",
+      "relation": "has_event",
+      "target": "每3分钟抓拍并分析",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "车辆在作业过程中，系统会每3分钟进行一次抓拍，并对抓拍的图片进行分析，比对是否有空或者质量不达标的情。",
+      "category": "event",
+      "raw_target": "每3分钟抓拍并分析"
+    },
+    {
+      "id": "e3eff2f1",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "提升监管时效性",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "通过提高我们的监管时效性，这对于传统的督查考核来说都是质的变化与提升。",
+      "category": "attribute",
+      "raw_target": "提升监管时效性"
+    },
+    {
+      "id": "e01e3a42",
+      "source": "电子工牌",
+      "relation": "used_in",
+      "target": "采集信息",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "现在利用电子工牌，车载等设备采集信息，我们可以对路段上的每辆车，每个驾驶员进行线上监管。",
+      "category": "use_case",
+      "raw_target": "采集信息"
+    },
+    {
+      "id": "5819b0e5",
+      "source": "督查考核",
+      "relation": "has_attribute",
+      "target": "从线下巡查转为线上监管",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "在没有智慧化平台上线之前，我们的工作主要是依赖于线下巡查。现在利用电子工牌，车载等设备采集信息，我们可以对路段上的每辆车，每个驾驶员进行线上监管。",
+      "category": "attribute",
+      "raw_target": "从线下巡查转为线上监管"
+    },
+    {
+      "id": "72d37653",
+      "source": "督查考核",
+      "relation": "has_attribute",
+      "target": "监控作业量、作业质量、作业行为",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "从他们的作业量、作业质量、作业行为进行实时监控，然后报警处理。",
+      "category": "attribute",
+      "raw_target": "监控作业量、作业质量、作业行为"
+    },
+    {
+      "id": "d4911aa0",
+      "source": "云平台",
+      "relation": "has_attribute",
+      "target": "精细化、智慧化",
+      "confidence": "high",
+      "source_file": "汪俊讲解视频4.txt",
+      "context": "利用我们精细化、智慧化的平台，更好的辅助我们的工作，为居民提供更加干净的城市环境。",
+      "category": "attribute",
+      "raw_target": "精细化、智慧化"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2103,
+    "output_tokens": 1428,
+    "total_tokens": 3531,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5983,
+    "finish_reason": "stop"
+  }
+}

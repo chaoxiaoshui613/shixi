@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "日志收集模块:depends_on:大数据中心",
+      "source": "日志收集模块",
+      "relation": "depends_on",
+      "target": "大数据中心",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "相关的数据最终会经由日志收集模块传送到大数据中心，可触发告警、数据计算后用于数据报表展示、以及训练再利用等等",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略管理系统:part_of:安全策略的自定义制定模块",
+      "source": "安全策略管理系统",
+      "relation": "part_of",
+      "target": "安全策略的自定义制定模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色。主要的模块功能包含：安全策略的自定义制定模块、安全策略的测试验证模块、安全策略的管理功能模块、安全策略的发布功能模块、安全策略的运行情况查询模块、用户管理模块等。",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略管理系统:part_of:安全策略的测试验证模块",
+      "source": "安全策略管理系统",
+      "relation": "part_of",
+      "target": "安全策略的测试验证模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色。主要的模块功能包含：安全策略的自定义制定模块、安全策略的测试验证模块、安全策略的管理功能模块、安全策略的发布功能模块、安全策略的运行情况查询模块、用户管理模块等。",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略管理系统:part_of:安全策略的管理功能模块",
+      "source": "安全策略管理系统",
+      "relation": "part_of",
+      "target": "安全策略的管理功能模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色。主要的模块功能包含：安全策略的自定义制定模块、安全策略的测试验证模块、安全策略的管理功能模块、安全策略的发布功能模块、安全策略的运行情况查询模块、用户管理模块等。",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略管理系统:part_of:安全策略的发布功能模块",
+      "source": "安全策略管理系统",
+      "relation": "part_of",
+      "target": "安全策略的发布功能模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色。主要的模块功能包含：安全策略的自定义制定模块、安全策略的测试验证模块、安全策略的管理功能模块、安全策略的发布功能模块、安全策略的运行情况查询模块、用户管理模块等。",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略管理系统:part_of:安全策略的运行情况查询模块",
+      "source": "安全策略管理系统",
+      "relation": "part_of",
+      "target": "安全策略的运行情况查询模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色。主要的模块功能包含：安全策略的自定义制定模块、安全策略的测试验证模块、安全策略的管理功能模块、安全策略的发布功能模块、安全策略的运行情况查询模块、用户管理模块等。",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略管理系统:part_of:用户管理模块",
+      "source": "安全策略管理系统",
+      "relation": "part_of",
+      "target": "用户管理模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色。主要的模块功能包含：安全策略的自定义制定模块、安全策略的测试验证模块、安全策略的管理功能模块、安全策略的发布功能模块、安全策略的运行情况查询模块、用户管理模块等。",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略的自定义制定模块:depends_on:应急响应",
+      "source": "安全策略的自定义制定模块",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "通过安全策略的制定模块，可以快速的构建自定义安全策略，该功能特别是在应急响应场景下，针对暴露出的新型漏洞，能够做到快速响应、快速防护。",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略的发布功能模块:depends_on:配置集群",
+      "source": "安全策略的发布功能模块",
+      "relation": "depends_on",
+      "target": "配置集群",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "安全策略发布时，会发布到生产环境中的配置集群。",
+      "category": "relation"
+    },
+    {
+      "id": "定时器timer:depends_on:配置集群",
+      "source": "定时器timer",
+      "relation": "depends_on",
+      "target": "配置集群",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "防护节点内部维护了一个定时器timer，会定时的向配管集群询问是否需要进程防护策略更新。",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:part_of:定时器timer",
+      "source": "防护节点",
+      "relation": "part_of",
+      "target": "定时器timer",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "防护节点内部维护了一个定时器timer，会定时的向配管集群询问是否需要进程防护策略更新。",
+      "category": "relation"
+    },
+    {
+      "id": "防护策略:depends_on:大数据中心",
+      "source": "防护策略",
+      "relation": "depends_on",
+      "target": "大数据中心",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "更新后的防护策略的防护数据最终会进入到大数据中心。",
+      "category": "relation"
+    },
+    {
+      "id": "安全策略管理系统:depends_on:大数据中心",
+      "source": "安全策略管理系统",
+      "relation": "depends_on",
+      "target": "大数据中心",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "在安全策略管理系统中可以通过大数据中心记录的相关防护数据情况。",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜罐:is_a:web蜜罐系统",
+      "source": "web蜜罐",
+      "relation": "is_a",
+      "target": "web蜜罐系统",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "将云WAF与蜜罐结合，搭建的WEB蜜罐系统，用来捕获攻击者攻击手法",
+      "category": "relation"
+    },
+    {
+      "id": "云waf:enhances:web蜜罐",
+      "source": "云waf",
+      "relation": "enhances",
+      "target": "web蜜罐",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "该模块基于当前云WAF需要提升防护能力及定位攻击威胁程度出发，将云WAF与蜜罐结合，搭建的WEB蜜罐系统，用来捕获攻击者攻击手法，提升云WAF防护能力",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜罐:enhances:云waf",
+      "source": "web蜜罐",
+      "relation": "enhances",
+      "target": "云waf",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "该模块基于当前云WAF需要提升防护能力及定位攻击威胁程度出发，将云WAF与蜜罐结合，搭建的WEB蜜罐系统，用来捕获攻击者攻击手法，提升云WAF防护能力",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜罐系统:depends_on:域名",
+      "source": "web蜜罐系统",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "并根据域名信息可以明确判断出黑客攻击对象。",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜罐:depends_on:黑客攻击",
+      "source": "web蜜罐",
+      "relation": "depends_on",
+      "target": "黑客攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 7]",
+      "context": "Web蜜罐作为一种诱捕攻击的方式，其可以让黑客尽可能的将自身具备的攻击方法在其中施展，用来发现很多新型攻击手法",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1516,
+    "output_tokens": 1287,
+    "total_tokens": 2803,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5969,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "白山云:depends_on:web安全网络应用集成科技产品",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "web安全网络应用集成科技产品",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "你公司免费为农业农村部政府网站部署了WEB安全网络应用集成科技产品",
+      "category": "relation"
+    },
+    {
+      "id": "web安全网络应用集成科技产品:enhances:网络安全",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "进一步提升了我部政府网站的安全性和稳定性",
+      "category": "relation"
+    },
+    {
+      "id": "web安全网络应用集成科技产品:enhances:应急处置",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "enhances",
+      "target": "应急处置",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "你公司技术人员的主动服务，进一步提高了我部政府网站应急处置速度",
+      "category": "relation"
+    },
+    {
+      "id": "web安全网络应用集成科技产品:depends_on:ddos攻击",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "我部政府网站近期出现了多次DDOS攻击，你公司WEB 安全网络应用集成科技产品对该攻击进行了有效防范",
+      "category": "relation"
+    },
+    {
+      "id": "技术重保团队:part_of:白山云",
+      "source": "技术重保团队",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "贵公司作为央视国的技术服务商、积极派出精兵强将，精心组织筹备，为央视网提供了强有力的支撑服务。最终按时保质完成了各项技术保障任务，尤其是由江桂林、胡晓行、李越、陈腾飞组成的技术重保团队",
+      "category": "relation"
+    },
+    {
+      "id": "技术重保团队:depends_on:重保",
+      "source": "技术重保团队",
+      "relation": "depends_on",
+      "target": "重保",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "为庆祝建党百年活动技术重保工作有序推进做出了积极努力和重要贡献",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:技术重保团队",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "技术重保团队",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "贵公司作为央视国的技术服务商、积极派出精兵强将，精心组织筹备，为央视网提供了强有力的支撑服务。最终按时保质完成了各项技术保障任务，尤其是由江桂林、胡晓行、李越、陈腾飞组成的技术重保团队",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:销售总监",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "销售总监",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "你公司销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪等同志表现出了高度的责任感和专",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:销售经理",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "销售经理",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "你公司销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪等同志表现出了高度的责任感和专",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:售前工程师",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "售前工程师",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "你公司销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪等同志表现出了高度的责任感和专",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:项目工程师",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "项目工程师",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "你公司销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪等同志表现出了高度的责任感和专",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:安全专家",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "你公司销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪等同志表现出了高度的责任感和专",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:is_a:网络攻击",
+      "source": "ddos攻击",
+      "relation": "is_a",
+      "target": "网络攻击",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 7]",
+      "context": "在发生DDOS攻击和其它类型的网络攻击时，你公司第一时间向我们发出通知",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1643,
+    "output_tokens": 924,
+    "total_tokens": 2567,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4750,
+    "finish_reason": "stop"
+  }
+}

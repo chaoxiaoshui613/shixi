@@ -1,0 +1,382 @@
+{
+  "edges": [
+    {
+      "id": "sql注入:is_a:注入类",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "注入类为会话令牌不应写入URL；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "会话令牌不应写入url:is_a:注入类",
+      "source": "会话令牌不应写入url",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "注入类为会话令牌不应写入URL；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息不应写入url:is_a:注入类",
+      "source": "登录信息不应写入url",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "注入类为登录信息不应写入URL；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "脆弱的加密方式:is_a:注入类",
+      "source": "脆弱的加密方式",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "注入类为脆弱的加密方式；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "水平越权访问:is_a:逻辑权限",
+      "source": "水平越权访问",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为水平越权访问；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "未授权访问:is_a:逻辑权限",
+      "source": "未授权访问",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为未授权访问；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "用户密码重置漏洞:is_a:逻辑权限",
+      "source": "用户密码重置漏洞",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为用户密码重置漏洞；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "支付漏洞:is_a:逻辑权限",
+      "source": "支付漏洞",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为支付漏洞；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "重放漏洞:is_a:逻辑权限",
+      "source": "重放漏洞",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为重放漏洞（认证、交易数据）；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "防篡改:is_a:逻辑权限",
+      "source": "防篡改",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为防篡改（对影响价格、会员积分等交易场景的数字参数信息进行效验，保证传输过程不被篡改）；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "内网接口无校验访问:is_a:逻辑权限",
+      "source": "内网接口无校验访问",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为内网接口无校验访问；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "互联网接口无校验访问:is_a:逻辑权限",
+      "source": "互联网接口无校验访问",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为互联网接口无校验访问；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "未验证的url跳转:is_a:逻辑权限",
+      "source": "未验证的url跳转",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为未验证的URL跳转；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "安全功能设计不健全:is_a:逻辑权限",
+      "source": "安全功能设计不健全",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为安全功能设计不健全；垂直越权访问为短信轰炸；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:is_a:逻辑权限",
+      "source": "短信轰炸",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为安全功能设计不健全；垂直越权访问为短信轰炸；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码重复利用:is_a:逻辑权限",
+      "source": "短信验证码重复利用",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为短信验证码重复利用；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码未绑定:is_a:逻辑权限",
+      "source": "短信验证码未绑定",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为短信验证码未绑定；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码返回到前端:is_a:逻辑权限",
+      "source": "验证码返回到前端",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为验证码返回到前端（短信、图形验证码值）；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码可爆破:is_a:逻辑权限",
+      "source": "短信验证码可爆破",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为短信验证码可爆破；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "登录认证可被绕过:is_a:逻辑权限",
+      "source": "登录认证可被绕过",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为登录认证可被绕过；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "短信内容可控:is_a:逻辑权限",
+      "source": "短信内容可控",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为短信内容可控；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "邮件验证码安全:is_a:逻辑权限",
+      "source": "邮件验证码安全",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为邮件验证码安全；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "前端可读的验证码机制:is_a:逻辑权限",
+      "source": "前端可读的验证码机制",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为前端可读的验证码机制；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码长度可控:is_a:逻辑权限",
+      "source": "验证码长度可控",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为验证码长度可控；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "无图形验证码功能:is_a:逻辑权限",
+      "source": "无图形验证码功能",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等）；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码机制过于简单:is_a:逻辑权限",
+      "source": "验证码机制过于简单",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为验证码机制过于简单；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "前端可控的验证码生成机制:is_a:逻辑权限",
+      "source": "前端可控的验证码生成机制",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为前端可控的验证码生成机制；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码机制可以被绕过:is_a:逻辑权限",
+      "source": "验证码机制可以被绕过",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为验证码机制可以被绕过；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "验证码可重复利用:is_a:逻辑权限",
+      "source": "验证码可重复利用",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为验证码可重复利用；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "更改密码时不需要输入原密码:is_a:逻辑权限",
+      "source": "更改密码时不需要输入原密码",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为更改密码时不需要输入原密码；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "用户凭证暴力破解:is_a:逻辑权限",
+      "source": "用户凭证暴力破解",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为用户凭证暴力破解；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "单因素认证:is_a:逻辑权限",
+      "source": "单因素认证",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为单因素认证；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "用户账户可重复:is_a:逻辑权限",
+      "source": "用户账户可重复",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为用户账户可重复；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "弱口令:is_a:逻辑权限",
+      "source": "弱口令",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为弱口令；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的错误提示:is_a:逻辑权限",
+      "source": "不安全的错误提示",
+      "relation": "is_a",
+      "target": "逻辑权限",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为不安全的错误提示（单独提示账户、密码错误等）；垂直越权访问为中。",
+      "category": "relation"
+    },
+    {
+      "id": "垂直越权访问:is_a:垂直越权",
+      "source": "垂直越权访问",
+      "relation": "is_a",
+      "target": "垂直越权",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为水平越权访问；垂直越权访问为高。",
+      "category": "relation"
+    },
+    {
+      "id": "暴力破解:is_a:用户凭证暴力破解",
+      "source": "暴力破解",
+      "relation": "is_a",
+      "target": "用户凭证暴力破解",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 5]",
+      "context": "逻辑权限为用户凭证暴力破解；垂直越权访问为中。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2050,
+    "output_tokens": 2219,
+    "total_tokens": 4269,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8890,
+    "finish_reason": "stop"
+  }
+}

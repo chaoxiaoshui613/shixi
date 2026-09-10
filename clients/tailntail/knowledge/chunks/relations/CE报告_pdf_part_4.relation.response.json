@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "Test Model. : P9-K-1 EUT. : smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:p9-k-1",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "Test Report No. : HUT2012522-1EC May 22, 2021 Date of issue Test Model. : P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:test",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "Test Report No. : HUT2012522-1EC May 22, 2021 Date of issue Test Model. : P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "Test Result according to the standards on page 8: Positive",
+      "category": "relation"
+    },
+    {
+      "id": "positive:is_a:testresult",
+      "source": "positive",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "Test Result according to the standards on page 8: Positive",
+      "category": "relation"
+    },
+    {
+      "id": "eut:part_of:test",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "EUT. : smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "guangdong:part_of:address",
+      "source": "guangdong",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "Room 301 building 3,No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province",
+      "category": "relation"
+    },
+    {
+      "id": "applicant:depends_on:manufacturer",
+      "source": "applicant",
+      "relation": "depends_on",
+      "target": "manufacturer",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "Applicant... Address.. Telephone. Fax.. :1 Manufacturer...",
+      "category": "relation"
+    },
+    {
+      "id": "manufacturer:part_of:factory",
+      "source": "manufacturer",
+      "relation": "part_of",
+      "target": "factory",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "Manufacturer... : Room 301 building 3,No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province Factory...",
+      "category": "relation"
+    },
+    {
+      "id": "hut:part_of:hut2012522-1ec",
+      "source": "hut",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "SHENZHEN HUT TESTING TECHNOLOGY CO., LTD HUT W 5 1 表格：Test Report No. : HUT2012522-1EC",
+      "category": "relation"
+    },
+    {
+      "id": "ce:depends_on:electromagneticcompatibility",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "electromagneticcompatibility",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 4]",
+      "context": "EMC TEST REPORT",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1785,
+    "output_tokens": 610,
+    "total_tokens": 2395,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3500,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "内部测试:is_a:测试方式",
+      "source": "内部测试",
+      "relation": "is_a",
+      "target": "测试方式",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 6]",
+      "context": "3.2.1 内部测试和外部测试 3.2.2 测试方式",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:is_a:测试方式",
+      "source": "外部测试",
+      "relation": "is_a",
+      "target": "测试方式",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 6]",
+      "context": "3.2.1 内部测试和外部测试 3.2.2 测试方式",
+      "category": "relation"
+    },
+    {
+      "id": "单次服务:is_a:单次服务和年度服务",
+      "source": "单次服务",
+      "relation": "is_a",
+      "target": "单次服务和年度服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 6]",
+      "context": "3.2.3 单次服务和年度服务",
+      "category": "relation"
+    },
+    {
+      "id": "年度服务:is_a:单次服务和年度服务",
+      "source": "年度服务",
+      "relation": "is_a",
+      "target": "单次服务和年度服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 6]",
+      "context": "3.2.3 单次服务和年度服务",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试模型:part_of:渗透测试方法论",
+      "source": "渗透测试模型",
+      "relation": "part_of",
+      "target": "渗透测试方法论",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 6]",
+      "context": "四.渗透测试方法论 4.1 渗透测试模型",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集技术:part_of:渗透测试方法论",
+      "source": "信息收集技术",
+      "relation": "part_of",
+      "target": "渗透测试方法论",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 6]",
+      "context": "四.渗透测试方法论 4.2 信息收集技术",
+      "category": "relation"
+    },
+    {
+      "id": "站点信息收集:is_a:信息收集技术",
+      "source": "站点信息收集",
+      "relation": "is_a",
+      "target": "信息收集技术",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 6]",
+      "context": "4.2 信息收集技术 4.2.2 站点信息收集",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 867,
+    "output_tokens": 348,
+    "total_tokens": 1215,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1983,
+    "finish_reason": "stop"
+  }
+}

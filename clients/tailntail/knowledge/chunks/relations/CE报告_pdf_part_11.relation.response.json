@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "hut2012522-1ec:depends_on:p9-k-1",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Test Model. : P9-K-1。",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:eut",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为EUT. : smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:applicant",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Applicant... Address.. Telephone. Fax.. :1 Manufacturer...",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:manufacturer",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "manufacturer",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Applicant... Address.. Telephone. Fax.. :1 Manufacturer...",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:factory",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "factory",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Factory... Address.. Telephone..... Fax..",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:address",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "address",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Address.. Telephone. Fax. : 1",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:telephone",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "telephone",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Address.. Telephone. Fax. : 1",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:fax",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "fax",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Address.. Telephone. Fax. : 1",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:hut",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Factory... Address.. Telephone..... Fax..；May 22, 2021 Date of issue为: ... HUT HUT。",
+      "category": "relation"
+    },
+    {
+      "id": "applicant:part_of:hut2012522-1ec",
+      "source": "applicant",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Applicant... Address.. Telephone. Fax.. :1 Manufacturer...",
+      "category": "relation"
+    },
+    {
+      "id": "manufacturer:part_of:hut2012522-1ec",
+      "source": "manufacturer",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Applicant... Address.. Telephone. Fax.. :1 Manufacturer...",
+      "category": "relation"
+    },
+    {
+      "id": "factory:part_of:hut2012522-1ec",
+      "source": "factory",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Factory... Address.. Telephone..... Fax..",
+      "category": "relation"
+    },
+    {
+      "id": "address:part_of:hut2012522-1ec",
+      "source": "address",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Address.. Telephone. Fax. : 1",
+      "category": "relation"
+    },
+    {
+      "id": "telephone:part_of:hut2012522-1ec",
+      "source": "telephone",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Address.. Telephone. Fax. : 1",
+      "category": "relation"
+    },
+    {
+      "id": "fax:part_of:hut2012522-1ec",
+      "source": "fax",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Address.. Telephone. Fax. : 1",
+      "category": "relation"
+    },
+    {
+      "id": "guangdong:part_of:address",
+      "source": "guangdong",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Room 301 building 3,No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province",
+      "category": "relation"
+    },
+    {
+      "id": "hut:part_of:hut2012522-1ec",
+      "source": "hut",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 11]",
+      "context": "Test Report No. : HUT2012522-1EC为Factory... Address.. Telephone..... Fax..；May 22, 2021 Date of issue为: ... HUT HUT。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1763,
+    "output_tokens": 1246,
+    "total_tokens": 3009,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6108,
+    "finish_reason": "stop"
+  }
+}

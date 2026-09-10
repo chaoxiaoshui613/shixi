@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:is_a:peak",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "peak",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第9列为QP，第30列为peak，QP为Quasi-peak的别名，表示准峰值检波器，属于峰值检测模式",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:peak",
+      "source": "average",
+      "relation": "is_a",
+      "target": "peak",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第9列为AVG，AVG为Average的别名，表示平均值检测器，与峰值检测模式相关",
+      "category": "relation"
+    },
+    {
+      "id": "reading:depends_on:freq",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第3列为Frequency；第4列为Reading；第5列为Correct；第6列为Result；第7列为Limit；第8列为Margin；第9列为Remark",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:reading",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第4列为Reading；第5列为Correct；第6列为Result；第7列为Limit；第8列为Margin；第9列为Remark",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:correct",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第5列为Correct；第6列为Result；第7列为Limit；第8列为Margin；第9列为Remark，Result为Measure-ment的别名",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:measure-ment",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第6列为Result；第7列为Limit；第8列为Margin；第9列为Remark，Margin为测量结果与限值之间的差值",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:limit",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第6列为Result；第7列为Limit；第8列为Margin；第9列为Remark，Margin为测量结果与限值之间的差值",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:measure-ment",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第9列为QP，QP为Quasi-peak的别名，用于标注检测器类型，与测量结果相关",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:measure-ment",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第9列为AVG，AVG为Average的别名，用于标注检测器类型，与测量结果相关",
+      "category": "relation"
+    },
+    {
+      "id": "neutral:is_a:pol",
+      "source": "neutral",
+      "relation": "is_a",
+      "target": "pol",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "Environmental Conditions:为Pol:；23.3℃, 53.7% RH为Neutral，表示测试极性为中性线",
+      "category": "relation"
+    },
+    {
+      "id": "dc:depends_on:test",
+      "source": "dc",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "Environmental Conditions:为Test Voltage:；23.3℃, 53.7% RH为DC，表示测试电压类型为直流电",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "Environmental Conditions:为Test Model:；23.3℃, 53.7% RH为P9-K-1，P9-K-1为测试型号，即被测设备",
+      "category": "relation"
+    },
+    {
+      "id": "rh:depends_on:test",
+      "source": "rh",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "Environmental Conditions:、23.3℃, 53.7% RH，RH为相对湿度，是测试环境条件之一",
+      "category": "relation"
+    },
+    {
+      "id": "freq:depends_on:mhz",
+      "source": "freq",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第3列为(MHz)；第4列为(dBuV)；第5列为(dB)；第6列为(dBuV)；第7列为(dBuV)；第8列为(dB)，MHz为频率单位",
+      "category": "relation"
+    },
+    {
+      "id": "reading:depends_on:dbuv",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "dbuv",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第4列为(dBuV)；第5列为(dB)；第6列为(dBuV)；第7列为(dBuV)；第8列为(dB)，Reading单位为dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:db",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "db",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第5列为(dB)；第6列为(dBuV)；第7列为(dBuV)；第8列为(dB)，Correct单位为dB",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:dbuv",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "dbuv",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第6列为(dBuV)；第7列为(dBuV)；第8列为(dB)，Result单位为dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:dbuv",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "dbuv",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第7列为(dBuV)；第8列为(dB)，Limit单位为dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:db",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "db",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 59]",
+      "context": "第8列为(dB)，Margin单位为dB",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2382,
+    "output_tokens": 1153,
+    "total_tokens": 3535,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6967,
+    "finish_reason": "stop"
+  }
+}

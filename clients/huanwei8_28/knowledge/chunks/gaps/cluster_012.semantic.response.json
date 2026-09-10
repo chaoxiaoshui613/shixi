@@ -1,0 +1,45 @@
+{
+  "cluster": "cluster_012",
+  "entity_count": 4,
+  "questions": [
+    {
+      "id": "semantic_cluster_012____13355517987_0",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "该热线电话的服务时间、支持语言以及可处理的具体业务类型（如产品咨询、技术支持、投诉）分别是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '热线:13355517987' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012____kk_cnhctek_com_1",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "该邮箱对应的部门或团队负责哪些具体业务，以及通常在多长时间内回复咨询？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '邮箱:KK@cnhctek.com' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_____2",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "在驾驶场景中，'玩手机'具体指哪些操作（如打电话、发短信、使用导航、刷社交媒体），以及是否有法律或安全标准对其定义？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '玩手机' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_email_jinbuzhang_cnhctek_com_3",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "该邮箱对应的联系人（金部长）在组织中的具体职位和职责是什么，以及该邮箱主要用于接收哪类业务咨询或合作请求？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'email:jinbuzhang@cnhctek.com' in cluster 'cluster_012'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 383,
+    "output_tokens": 237,
+    "total_tokens": 620,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2656
+  }
+}

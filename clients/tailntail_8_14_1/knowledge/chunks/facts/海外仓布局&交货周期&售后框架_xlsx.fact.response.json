@@ -1,0 +1,89 @@
+{
+  "edges": [
+    {
+      "id": "8dd5cc07",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "目前无合作仓或自建仓",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "目前无合作仓或自建仓且未来3年无建仓规划",
+      "category": "attribute",
+      "raw_target": "目前无合作仓或自建仓"
+    },
+    {
+      "id": "a2da698e",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "未来3年无建仓规划",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "目前无合作仓或自建仓且未来3年无建仓规划",
+      "category": "event",
+      "raw_target": "未来3年无建仓规划"
+    },
+    {
+      "id": "18e5326e",
+      "source": "标准订单",
+      "relation": "has_attribute",
+      "target": "15天快速打样",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "标准订单需15天快速打样、第20天量产并支持现货批发",
+      "category": "attribute",
+      "raw_target": "15天快速打样"
+    },
+    {
+      "id": "a8f8bf12",
+      "source": "标准订单",
+      "relation": "has_event",
+      "target": "第20天量产",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "标准订单需15天快速打样、第20天量产并支持现货批发",
+      "category": "event",
+      "raw_target": "第20天量产"
+    },
+    {
+      "id": "38e4ba97",
+      "source": "标准订单",
+      "relation": "supports",
+      "target": "现货批发",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "标准订单需15天快速打样、第20天量产并支持现货批发",
+      "category": "capability",
+      "raw_target": "现货批发"
+    },
+    {
+      "id": "a89fae37",
+      "source": "质保",
+      "relation": "has_attribute",
+      "target": "质保期1年",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "售后质保1年，质保期内质量问题以旧换新",
+      "category": "attribute",
+      "raw_target": "质保期1年"
+    },
+    {
+      "id": "1ebe36fa",
+      "source": "质保",
+      "relation": "provides",
+      "target": "以旧换新",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "售后质保1年，质保期内质量问题以旧换新",
+      "category": "capability",
+      "raw_target": "以旧换新"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1338,
+    "output_tokens": 421,
+    "total_tokens": 1759,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3015,
+    "finish_reason": "stop"
+  }
+}

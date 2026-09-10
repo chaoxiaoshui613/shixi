@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "ce:depends_on:electromagneticcompatibility",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 5]",
+      "context": "EMC Test Report EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity-",
+      "category": "relation"
+    },
+    {
+      "id": "emission:part_of:electromagneticcompatibility",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 5]",
+      "context": "EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:part_of:electromagneticcompatibility",
+      "source": "immunity",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 5]",
+      "context": "EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity-",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:hut",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 5]",
+      "context": "Product family standard HUT2012522-1EC",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:depends_on:ce",
+      "source": "hut2012522-1ec",
+      "relation": "depends_on",
+      "target": "ce",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 5]",
+      "context": "EMC Test Report EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity-为Report Reference No.....: Date Of Issue.；第2列为Product family standard HUT2012522-1EC。",
+      "category": "relation"
+    },
+    {
+      "id": "hut:depends_on:address",
+      "source": "hut",
+      "relation": "depends_on",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 5]",
+      "context": "Testing Laboratory Name .....: Address.；第2列为May 22, 2021 Shenzhen HUT Testing Technology Co., Ltd 11F Baohe Building At The Intersection Of BaoAn Road。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1573,
+    "output_tokens": 459,
+    "total_tokens": 2032,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3342,
+    "finish_reason": "stop"
+  }
+}

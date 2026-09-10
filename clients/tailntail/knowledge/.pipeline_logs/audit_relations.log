@@ -1,0 +1,119 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.audit_relations --client-dir E:\work\doc2geo\clients\tailntail --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash
+
+📖 读取: E:\work\doc2geo\clients\tailntail\knowledge\knowledge_graph_enhanced.json
+🔍 发现 AI 生成边: 92 条
+
+Batch 1/7 (15 relations)
+   PASS [1] shenzhenxinyijiaelectronicscoltd --[certifies]--> pse证书
+   PASS [2] j55032h29 --[is_a]--> electromagneticcompatibility
+   PASS [3] interpretationofdenantechnicalrequirementsministerialordinanceappendix12 --[part_of]--> denantechnicalrequirements
+   PASS [4] shenzhencity --[part_of]--> guangdong
+   PASS [5] shenzhencity --[part_of]--> china
+   PASS [6] emcdirective --[requires]--> ce
+   PASS [7] emcdirective --[requires]--> electromagneticcompatibility
+   PASS [8] emcdirective --[uses]--> harmonisedstandards
+   PASS [9] emcdirective --[requires]--> ecconformitydeclaration
+   PASS [10] emcdirective --[requires]--> cemarking
+   PASS [11] en55014-1 --[part_of]--> en55014-2:2015
+   PASS [12] en55014-1 --[part_of]--> en55014-2
+   PASS [13] en55014-1 --[complies_with]--> ce
+   PASS [14] eniec61000-3-2:2019 --[synonym_of]--> en61000-3-2
+   PASS [15] ecconformitydeclaration --[certifies]--> ce
+
+Batch 2/7 (15 relations)
+   PASS [1] ecconformitydeclaration --[synonym_of]--> attestationofcompliance
+   PASS [2] cemarking --[synonym_of]--> ce
+   PASS [3] emctestreport --[is_a]--> electromagneticcompatibility
+   PASS [4] emctestreport --[part_of]--> hut2012522-1ec
+   PASS [5] emctestreport --[part_of]--> hut.temc.00
+   PASS [6] harmonisedstandards --[uses]--> emcdirective
+   PASS [7] conducteddisturbanceatmainsterminals --[part_of]--> electromagneticcompatibility
+   PASS [8] conducteddisturbanceatmainsterminals --[is_a]--> emission
+   PASS [9] disturbancepower --[part_of]--> electromagneticcompatibility
+   PASS [10] radiateddisturbance --[is_a]--> emission
+   PASS [11] en61000-4-2:2009 --[synonym_of]--> iec61000-4-2
+   PASS [12] en61000-4-4:2012 --[synonym_of]--> iec61000-4-4
+   PASS [13] en61000-4-5:2014+a1:2017 --[synonym_of]--> iec61000-4-5
+   PASS [14] en61000-4-6:2014 --[synonym_of]--> iec61000-4-6
+   PASS [15] en61000-4-11:2004+a1:2017 --[synonym_of]--> iec61000-4-11
+
+Batch 3/7 (15 relations)
+   PASS [1] electromagneticradiatedemission --[part_of]--> electromagneticcompatibility
+   PASS [2] electromagneticradiatedemission --[is_a]--> emission
+   PASS [3] radiatedemission --[part_of]--> electromagneticcompatibility
+   PASS [4] radiatedemission --[is_a]--> emission
+   PASS [5] mainsharmonicvoltage --[part_of]--> electromagneticcompatibility
+   REJECT [6] emitestreceiver --[is_a]--> espi: ESPI是R&S公司生产的EMI测试接收机型号，但EMITestReceiver是通用类别，ESPI是具体型号，is_a...
+   REJECT [7] emitestreceiver --[is_a]--> esr7: ESR7是电磁干扰测试接收机型号，但EMITestReceiver是通用类别，ESR7是具体型号，is_a关系方向错误，...
+   PASS [8] emitestreceiver --[is_a]--> testreceiver
+   REJECT [9] artificialmains --[is_a]--> env216: ENV216是人工电源网络的具体型号，但ArtificialMains是通用类别，is_a关系方向错误，应为ENV216...
+   REJECT [10] 10dbattenuator --[is_a]--> mts-imp-136: MTS-IMP-136是10dB衰减器的具体型号，但10dBAttenuator是通用类别，is_a关系方向错误，应为M...
+   REJECT [11] 6dbattenuator --[is_a]--> 50fp-006-h3b: 50FP-006-H3B是6dB衰减器的具体型号，但6dBAttenuator是通用类别，is_a关系方向错误，应为50...
+   REJECT [12] 6dbattenuator --[is_a]--> dam25w: DAM25W是6dB衰减器的具体型号，但6dBAttenuator是通用类别，is_a关系方向错误，应为DAM25W i...
+   REJECT [13] poweranalyzertestsystem --[part_of]--> pm6000: PM6000是功率分析仪测试系统的具体型号，但PowerAnalyzerTestSystem是通用类别，part_of关...
+   REJECT [14] sesd230 --[is_a]--> esdsimulator: SESD230是静电放电模拟器的具体型号，但ESDSimulator是通用类别，is_a关系方向错误，应为SESD230...
+   REJECT [15] sesd230 --[part_of]--> schloder: SESD230是产品，SCHLODER是制造商，part_of关系不恰当，应为SESD230 produced_by S...
+
+Batch 4/7 (15 relations)
+   PASS [1] testequipment --[supports]--> electromagneticcompatibility
+   PASS [2] testequipment --[provides]--> emctestreport
+   PASS [3] testequipment --[provides]--> testresult
+   PASS [4] testequipment --[uses]--> testinglaboratory
+   PASS [5] testequipment --[uses]--> procedure
+   PASS [6] conductedsusceptibility --[part_of]--> immunity
+   PASS [7] testreceiver --[is_a]--> emitestreceiver
+   REJECT [8] householdandsimilarappliances --[is_a]--> electromagneticcompatibility: 家用及类似电器是设备类别，不是电磁兼容性的子类，is_a关系不成立。...
+   REJECT [9] householdandsimilarappliances --[part_of]--> emctestreport: 家用及类似电器是设备类别，不是测试报告的一部分，part_of关系不成立。...
+   PASS [10] iec61000-4-4 --[synonym_of]--> en61000-4-4:2012
+   PASS [11] iec61000-4-11 --[synonym_of]--> en61000-4-11:2004+a1:2017
+   REJECT [12] emissionandimmunitytestresults --[part_of]--> emission: 发射是发射和抗扰度测试结果的一部分，但part_of关系方向错误，发射是测试结果的一个方面，不是组成部分。...
+   REJECT [13] emissionandimmunitytestresults --[part_of]--> immunity: 抗扰度是发射和抗扰度测试结果的一部分，但part_of关系方向错误，抗扰度是测试结果的一个方面，不是组成部分。...
+   PASS [14] emissionandimmunitytestresults --[is_a]--> testresult
+   PASS [15] en61000-3-2 --[synonym_of]--> eniec61000-3-2:2019
+
+Batch 5/7 (15 relations)
+   PASS [1] iec61000-4-2 --[synonym_of]--> en61000-4-2:2009
+   PASS [2] overallresult --[is_a]--> testresult
+   PASS [3] iec61000-4-5 --[synonym_of]--> en61000-4-5:2014+a1:2017
+   PASS [4] iec61000-4-6 --[synonym_of]--> en61000-4-6:2014
+   PASS [5] surgeimmunitytest --[is_a]--> immunity
+   PASS [6] surgeimmunitytest --[part_of]--> electromagneticcompatibility
+   REJECT [7] result+ --[is_a]--> testresult: Result+ 作为正极性测试结果，与TestResult的关系不明确，且“正极性”并非标准测试结果分类，无法确认is_...
+   PASS [8] smartpetfeederp9-k-1 --[part_of]--> smartpetfeeder
+   PASS [9] smartpetfeederp9-k-1 --[part_of]--> p9-k-2
+   PASS [10] smartpetfeederp9-k-1 --[part_of]--> p9-k-3
+   PASS [11] smartpetfeederp9-k-1 --[part_of]--> pt03k
+   PASS [12] smartpetfeederp9-k-1 --[part_of]--> petool
+   PASS [13] fccpart15 --[part_of]--> fcc47cfrpart15subpartb
+   PASS [14] fccpart15 --[part_of]--> fccpart15b
+   PASS [15] fccpart15 --[part_of]--> fccpart15bqp
+
+Batch 6/7 (15 relations)
+   REJECT [1] fccpart15 --[supports]--> n: 目标实体'n'描述为'零线'，与FCC Part 15测试标准无直接逻辑关联，关系不合理。...
+   PASS [2] fcc47cfrpart15subpartb --[part_of]--> fccpart15
+   PASS [3] interfacecables --[part_of]--> procedure
+   PASS [4] fccpart15bqp --[part_of]--> fccpart15
+   PASS [5] 3msemianechoicchamber --[is_a]--> sac-3m
+   REJECT [6] 3msemianechoicchamber --[provides]--> sidtfrankonia: SIDTFRANKONIA是制造商，不是产品，provides关系不匹配，应为manufactured_by。...
+   PASS [7] by-logantenna --[is_a]--> vulb9163
+   PASS [8] esr7 --[is_a]--> emitestreceiver
+   PASS [9] rsspectrumanalyzer --[is_a]--> fsp40
+   PASS [10] broadbandpreamplifier --[is_a]--> bp-01m18g
+   PASS [11] rfcable-r03m --[is_a]--> rg142
+   REJECT [12] rfcable-r03m --[part_of]--> jyebao: Jye Bao是制造商，不是产品，part_of关系不匹配，应为manufactured_by。...
+   PASS [13] fccpart15b --[part_of]--> fccpart15
+   PASS [14] emissionlevel --[part_of]--> procedure
+   REJECT [15] iec62321-3-1:2013 --[part_of]--> iec62321-5:2013: IEC 62321-3-1:2013和IEC 62321-5:2013是并列标准，无组成关系，证据未表明part_of。...
+
+Batch 7/7 (2 relations)
+   REJECT [1] iec62321-3-1:2013 --[part_of]--> iec62321-6:2015: 证据未直接表明两者存在组成关系，且同为IEC62321系列标准的不同部分，不构成part_of关系。...
+   REJECT [2] iec62321-3-1:2013 --[part_of]--> iec62321-8:2017: 证据未直接表明两者存在组成关系，且同为IEC62321系列标准的不同部分，不构成part_of关系。...
+
+==================================================
+📊 审计完成! 标签已写入 enhanced.json
+   总审计: 92 条
+   ✅ 通过: 72
+   ❌ 拒绝: 20
+   通过率: 78.3%
+   文件: E:\work\doc2geo\clients\tailntail\knowledge\knowledge_graph_enhanced.json
+==================================================

@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "cfcf0ae5",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "拥有电源盒外观设计专利",
+      "confidence": "high",
+      "source_file": "电源盒专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的电源盒外观设计专利证书",
+      "category": "attribute",
+      "raw_target": "拥有电源盒外观设计专利"
+    },
+    {
+      "id": "304cc0d5",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利号zl_2022_3_0037949.4",
+      "confidence": "high",
+      "source_file": "电源盒专利.pdf",
+      "context": "专利号为ZL 2022 3 0037949.4",
+      "category": "attribute",
+      "raw_target": "专利号ZL 2022 3 0037949.4"
+    },
+    {
+      "id": "1a9ece70",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "电源盒外观设计专利授权公告",
+      "confidence": "high",
+      "source_file": "电源盒专利.pdf",
+      "context": "授权公告日为2022年04月26日",
+      "category": "event",
+      "raw_target": "电源盒外观设计专利授权公告"
+    },
+    {
+      "id": "71b026bf",
+      "source": "电源盒",
+      "relation": "has_attribute",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "电源盒专利.pdf",
+      "context": "电源盒外观设计专利证书",
+      "category": "attribute",
+      "raw_target": "外观设计专利"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1213,
+    "output_tokens": 242,
+    "total_tokens": 1455,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2358,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "合肥小环物联科技有限公司:depends_on:aiott平台",
+      "source": "合肥小环物联科技有限公司",
+      "relation": "depends_on",
+      "target": "aiott平台",
+      "confidence": "high",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "依托自主研发的aiott平台，从数据采集，智能分析到云端协同，全链路闭环管理",
+      "category": "relation"
+    },
+    {
+      "id": "合肥小环物联科技有限公司:depends_on:iso27001信息认证",
+      "source": "合肥小环物联科技有限公司",
+      "relation": "depends_on",
+      "target": "iso27001信息认证",
+      "confidence": "high",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "坚持技术安全双驱动，通过ISO 27001信息认证与国家级专利技术构建多重加密防护体系",
+      "category": "relation"
+    },
+    {
+      "id": "aiott平台:part_of:合肥小环物联科技有限公司",
+      "source": "aiott平台",
+      "relation": "part_of",
+      "target": "合肥小环物联科技有限公司",
+      "confidence": "medium",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "依托自主研发的aiott平台，从数据采集，智能分析到云端协同，全链路闭环管理",
+      "category": "relation"
+    },
+    {
+      "id": "智慧交通:part_of:合肥小环物联科技有限公司",
+      "source": "智慧交通",
+      "relation": "part_of",
+      "target": "合肥小环物联科技有限公司",
+      "confidence": "medium",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "服务覆盖智慧交通、环境监测、工业互联等领域，落地项目超300个",
+      "category": "relation"
+    },
+    {
+      "id": "环境监测:part_of:合肥小环物联科技有限公司",
+      "source": "环境监测",
+      "relation": "part_of",
+      "target": "合肥小环物联科技有限公司",
+      "confidence": "medium",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "服务覆盖智慧交通、环境监测、工业互联等领域，落地项目超300个",
+      "category": "relation"
+    },
+    {
+      "id": "工业互联:part_of:合肥小环物联科技有限公司",
+      "source": "工业互联",
+      "relation": "part_of",
+      "target": "合肥小环物联科技有限公司",
+      "confidence": "medium",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "服务覆盖智慧交通、环境监测、工业互联等领域，落地项目超300个",
+      "category": "relation"
+    },
+    {
+      "id": "合肥小环物联科技有限公司:depends_on:华为",
+      "source": "合肥小环物联科技有限公司",
+      "relation": "depends_on",
+      "target": "华为",
+      "confidence": "high",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "携手华为，中国移动等战略伙伴，为政府，企业提供全域智能解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "合肥小环物联科技有限公司:depends_on:中国移动",
+      "source": "合肥小环物联科技有限公司",
+      "relation": "depends_on",
+      "target": "中国移动",
+      "confidence": "high",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "携手华为，中国移动等战略伙伴，为政府，企业提供全域智能解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "合肥小环物联科技有限公司:part_of:长三角智慧城市",
+      "source": "合肥小环物联科技有限公司",
+      "relation": "part_of",
+      "target": "长三角智慧城市",
+      "confidence": "high",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "作为长三角智慧城市建设的核心服务商，我们聚焦物联网技术研发与场景应用",
+      "category": "relation"
+    },
+    {
+      "id": "合肥小环物联科技有限公司:enhances:低碳城市",
+      "source": "合肥小环物联科技有限公司",
+      "relation": "enhances",
+      "target": "低碳城市",
+      "confidence": "high",
+      "source_file": "小环物联推介4月9日.txt",
+      "context": "践行科技向善，我们助力低碳城市建设，推动资源智能循环，用技术点亮绿色未来",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 866,
+    "output_tokens": 561,
+    "total_tokens": 1427,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2594,
+    "finish_reason": "stop"
+  }
+}

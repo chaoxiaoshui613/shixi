@@ -1,0 +1,221 @@
+{
+  "cluster": "cluster_010",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_010_emctestreport_0",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What specific EMC test standards (e.g., CISPR, IEC, EN) and test methods are typically covered in an EMC test report?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'emctestreport' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_emctestreport_1",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "In which regulatory contexts (e.g., CE marking, FCC certification) is an EMC test report required, and what are the key acceptance criteria?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'emctestreport' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_productfamilystandard_2",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What are the key differences between product family standards and generic EMC standards, and how are they applied in testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'productfamilystandard' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_testinglaboratory_3",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What accreditations (e.g., ISO/IEC 17025) and technical capabilities should a testing laboratory possess to produce valid EMC test reports?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testinglaboratory' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_harmonisedstandards_4",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "Which specific harmonised standards (e.g., EN 55032, EN 61000-4-2) are most commonly referenced in EMC test reports for products sold in the EU?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'harmonisedstandards' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_testspecification_5",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What are the typical components of an EMC test specification (e.g., test setup, test levels, performance criteria) and how are they derived from standards?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testspecification' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_trforiginator_6",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "Who typically originates the test report format (e.g., the testing laboratory, a standards body, or the manufacturer), and what is the significance of the TRF originator?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'trforiginator' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_hut_temc_00_7",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What does the test report form number 'HUT.TEMC.00' indicate, and which organization or standard defines this format?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'hut.temc.00' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_dc5v_8",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What are the typical EMC test requirements for devices powered by a 5V DC supply, such as voltage tolerance and ripple limits?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'dc5v' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_1a_9",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What are the EMC testing considerations for devices with a 1A current rating, such as cable shielding and grounding requirements?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '1a' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_positive_10",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What does a 'positive' test result mean in an EMC test report, and what are the pass/fail criteria for emission and immunity tests?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'positive' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_testreportno_11",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What is the typical format and uniqueness requirement for a test report number, and how is it used for traceability?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testreportno' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_testmodel_12",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What does the 'test model' field represent in an EMC test report, and how does it relate to the product model under test?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testmodel' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_testinglaboratoryname_13",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What information should be included in the testing laboratory name field, and how is it verified for accreditation?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testinglaboratoryname' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_reportreferenceno_14",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What is the difference between a report reference number and a test report number, and how are they used in documentation?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'reportreferenceno' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_dateofissue_15",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What is the significance of the date of issue on an EMC test report, and how does it affect the validity of the report?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'dateofissue' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_testinglocation_16",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What details should be recorded for the testing location (e.g., facility name, address, environmental conditions) to ensure reproducibility?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testinglocation' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_procedure_17",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What are the standard test procedures for EMC immunity testing, and how do they vary across different product categories?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'procedure' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_applicantsname_18",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "Who is considered the applicant in an EMC test report, and what is their role in the testing process?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'applicantsname' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_address_19",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What address information is required for the applicant and manufacturer in an EMC test report, and why is it important for traceability?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'address' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_standard_20",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "Which specific EMC standards (e.g., CISPR 32, IEC 61000-4-3) are most commonly referenced in test reports, and what are their scopes?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'standard' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_testreportfoemno_21",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What is the difference between 'TestReportFoemNo' and 'HUT.TEMC.00'? Are they the same or different identifiers?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testreportfoemno' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_emission_22",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What are the typical emission test methods (e.g., radiated, conducted) and limits for different product classes?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'emission' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_immunity_23",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What are the typical immunity test levels (e.g., ESD, surge, RF) and performance criteria for different product environments?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'immunity' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_applicant_24",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What is the relationship between the applicant and the manufacturer in an EMC test report, and can they be the same entity?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'applicant' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_manufacturer_25",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "What information about the manufacturer is required in an EMC test report, and how is it verified?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'manufacturer' in cluster 'cluster_010'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1005,
+    "output_tokens": 1373,
+    "total_tokens": 2378,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10828
+  }
+}

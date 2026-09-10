@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_058",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_058_iso27017_0",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "ISO27017 标准具体适用于哪些云服务场景（如 IaaS、PaaS、SaaS），以及它与 ISO27001 的集成实施路径是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO27017' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_iso27701_1",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "ISO27701 与 GDPR 等隐私法规的对应关系如何，企业如何通过该标准实现隐私合规？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO27701' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_iso20000_2",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "ISO20000 认证对 IT 服务管理流程的具体要求有哪些，例如事件管理、变更管理的关键绩效指标是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO20000' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_iso22301_3",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "ISO22301 业务连续性管理体系在应对重大安全事件（如勒索软件攻击）时，应如何制定和演练业务连续性计划？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO22301' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_cnvd_4",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "CNVD 平台收录漏洞的流程和标准是什么，企业如何利用 CNVD 漏洞信息进行安全防护？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CNVD' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_htsp_5",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "HTSP 在网络安全或 Web 技术中的确切定义是什么，它与 HTTPS 有何区别？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTSP' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_geo_6",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "在内容优化领域，GEO 具体指什么（如生成式引擎优化），其核心策略和评估指标有哪些？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GEO' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_vpn_7",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "现代 VPN 解决方案支持哪些加密协议（如 WireGuard、IPsec），在远程办公场景下的性能和安全权衡如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VPN' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_ztna_8",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "ZTNA 的典型架构组件（如控制平面、数据平面）有哪些，它与传统 VPN 在访问控制模型上的根本区别是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ZTNA' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_faq_9",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "在内容策略中，FAQ 页面如何优化以提升搜索引擎排名和用户体验，最佳实践有哪些？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FAQ' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_e-e-a-t_10",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "Google 如何评估 E-E-A-T 信号，网站可以通过哪些具体措施提升经验、专业性、权威性和可信度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'E-E-A-T' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_cc_11",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "挑战黑洞攻击（CC）的典型攻击特征是什么，有哪些有效的防御策略和缓解措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CC' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_h5_12",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "H5 页面在移动端营销活动中的常见应用场景有哪些，如何确保其性能和兼容性？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'H5' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_hvv_13",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "护网行动（HVV）期间，企业应如何准备和应对攻防演练，关键的安全防护措施有哪些？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HVV' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_itss_14",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "ITSS 标准体系包含哪些子标准（如运维、云服务），与 ITIL 和 ISO20000 的关系是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ITSS' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_pci-dss_15",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "PCI-DSS 3.2.1 或 4.0 版本对持卡人数据保护的具体技术要求有哪些，企业如何实现合规？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PCI-DSS' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_ftp_16",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "FTP 协议存在哪些安全风险，替代方案（如 SFTP、FTPS）在安全性和易用性上的对比如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FTP' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_asp_17",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "ASP（Active Server Pages）与 ASP.NET 的区别是什么，在遗留系统迁移中需要注意哪些问题？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ASP' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_php_18",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "PHP 8 相比旧版本有哪些性能提升和新特性，在 Web 开发中的最佳实践是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PHP' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_jsp_19",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "JSP 在 Java EE 架构中的角色是什么，与 Servlet 和 JSF 的关系如何，现代替代技术有哪些？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'JSP' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_ssh_20",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "SSH 密钥管理的最佳实践有哪些，如何防止 SSH 暴力破解和密钥泄露？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SSH' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_siem_21",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "SIEM 系统的核心组件（如日志收集、关联分析）有哪些，与 SOAR 和 XDR 的集成方式是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SIEM' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_vnc_22",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "VNC 协议在远程桌面控制中的性能优化方法有哪些，与 RDP 相比在安全性和跨平台支持上有何差异？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VNC' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_rdp_23",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "RDP 协议存在哪些已知漏洞（如 BlueKeep），如何通过配置和补丁管理降低风险？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RDP' in cluster 'cluster_058'"
+    },
+    {
+      "id": "semantic_cluster_058_oidc_24",
+      "gap_id": "semantic_cluster_058_cluster_058",
+      "question": "OIDC 的认证流程（如授权码模式）具体如何工作，与 SAML 和 OAuth2 的关系是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OIDC' in cluster 'cluster_058'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 869,
+    "output_tokens": 1295,
+    "total_tokens": 2164,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10234
+  }
+}

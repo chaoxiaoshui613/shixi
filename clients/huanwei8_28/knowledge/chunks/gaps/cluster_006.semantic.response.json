@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_006",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_006______0",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "下班时间在高温预警系统中如何被使用？例如，是否用于计算工人的累计工作时长或判断是否处于高温时段？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '下班时间' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______1",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "行驶里程数据如何与环卫工人的健康监测相关联？是否用于评估作业强度或规划休息时间？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '行驶里程' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_______2",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "工出勤时长与工作时长、作业时长有何区别？在高温预警系统中，哪个指标用于触发预警或调整排班？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '工出勤时长' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______3",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "工作时长如何影响高温预警的触发条件？是否存在基于工作时长的累积风险阈值？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '工作时长' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______4",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "作业时长是否用于计算工人的疲劳程度或高温暴露时间？它与心率预警如何协同？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业时长' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______5",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "环卫工人的年龄、基础疾病等个体因素如何影响心率预警阈值或排班策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫工人' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______6",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "三级预警机制中，各级预警的触发条件除了心率外，是否还考虑环境温度、湿度或作业时长？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '三级预警' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______7",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "黄色预警触发后，平台具体如何提醒工人？是否通过智能手环震动、短信或APP通知？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '黄色预警' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______8",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "橙色预警强制停工的具体执行机制是什么？如何确保工人遵守停工指令？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '橙色预警' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______9",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "红色预警自动拨打急救电话时，是否同时通知管理人员或家属？急救黄金四步的具体操作指南是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '红色预警' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________10",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "急救黄金四步（拉、降、不、送）每一步的具体操作内容是什么？在高温中暑急救中如何应用？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '急救黄金四步' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______11",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "避风排班如何根据气温和心率数据动态调整？排班表是每日生成还是实时更新？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '避风排班' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006____12",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "心率数据的采集频率和精度是多少？如何区分正常波动与高温应激反应？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '心率' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______13",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "体表温度如何测量？是否使用红外测温或可穿戴设备？测量频率和精度如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '体表温度' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________14",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "心血管待偿危机的具体医学定义是什么？心率达到多少或持续多久会被判定为危机状态？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '心血管待偿危机' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______15",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "数字处方的生成算法基于哪些输入参数？除了心率，是否考虑气温、湿度、作业类型和个体健康档案？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字处方' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________16",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "心率报警红线的具体数值是多少？是否根据年龄、性别或健康状况个性化设定？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '心率报警红线' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_____17",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "杨克修的健康报告具体包含哪些数据？她的心率、体温和作业时长如何被用于验证预警系统的有效性？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '杨克修' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________18",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "中国智慧环卫的发展趋势如何影响高温预警系统的推广？是否有行业标准或政策支持？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中国智慧环卫' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______19",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "算法模型的具体类型是什么（如机器学习、规则引擎）？模型的训练数据来源和准确率如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '算法模型' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______20",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "环卫监管如何与高温预警系统集成？监管人员能否实时查看工人状态并干预？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫监管' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______21",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "路面清扫作业在高温时段是否有特殊安排？例如调整作业时间或增加轮换？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '路面清扫' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______22",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "洒水作业是否用于降温？在高温预警中，洒水作业的频率和时段如何调整？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '洒水作业' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________23",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "生活垃圾分类作业是否也纳入高温预警系统？分类运输工人的健康监测是否与清扫工人相同？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '生活垃圾分类' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______24",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "分类运输作业的时长和强度如何影响工人的高温风险？是否有针对运输司机的预警机制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分类运输' in cluster 'cluster_006'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1314,
+    "output_tokens": 1201,
+    "total_tokens": 2515,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9437
+  }
+}

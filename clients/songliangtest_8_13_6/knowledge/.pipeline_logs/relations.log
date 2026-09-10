@@ -1,0 +1,51 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\songliangtest_8_13_6 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Relation Extraction — songliangtest_8_13_6
+============================================================
+
+[0] Loaded graph: 74 entities, 143 edges
+
+[1/4] Building prompts...
+  10 prompt(s)
+       991 chars |  12 entities | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]
+       860 chars |  18 entities | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]
+       958 chars |  20 entities | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]
+       925 chars |  21 entities | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]
+       647 chars |  17 entities | 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]
+       959 chars |  22 entities | 颂量ITNIO TECH-2026.05.15.pptx [part 1]
+       752 chars |  19 entities | 颂量ITNIO TECH-2026.05.15.pptx [part 2]
+       625 chars |  16 entities | 颂量ITNIO TECH-2026.05.15.pptx [part 3]
+       911 chars |  15 entities | 颂量ITNIO TECH-2026.05.15.pptx [part 4]
+       716 chars |  11 entities | 颂量ITNIO TECH-2026.05.15.pptx [part 5]
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/10] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1] ... 15 relations (2050 tok, 5421ms)
+  [2/10] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2] ... 19 relations (2045 tok, 5014ms)
+  [3/10] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3] ... 20 relations (2409 tok, 6483ms)
+  [4/10] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4] ... 21 relations (2507 tok, 6641ms)
+  [5/10] 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5] ... 16 relations (2003 tok, 5264ms)
+  [6/10] 颂量ITNIO TECH-2026.05.15.pptx [part 1] ... 25 relations (2775 tok, 8172ms)
+  [7/10] 颂量ITNIO TECH-2026.05.15.pptx [part 2] ... 26 relations (2629 tok, 8452ms)
+  [8/10] 颂量ITNIO TECH-2026.05.15.pptx [part 3] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+17 relations (1937 tok, 5688ms)
+  [9/10] 颂量ITNIO TECH-2026.05.15.pptx [part 4] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+13 relations (1868 tok, 4921ms)
+  [10/10] 颂量ITNIO TECH-2026.05.15.pptx [part 5] ... 10 relations (1548 tok, 4281ms)
+
+  Raw relations: 182
+
+[3/4] Deduplicating...
+  182 -> 151
+
+[4/4] Merging into graph...
+
+  Graph: 74 entities, 294 edges (+151 new)
+
+--- Token / Cost ---
+  Input:    12,233
+  Output:    9,538
+  Total:    21,771
+  Cost:   0.05 (DeepSeek Flash 1/4 per M)
+  Time:   61s
+Done. -> knowledge_graph.json

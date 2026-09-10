@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:cdn",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 50]",
+      "context": "CDN (coupling and decoupling device) is placed on the ground plane about 0.3m from EUT. Cables between CDN and EUT are as short as possible",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 50]",
+      "context": "Set up the EUT, CDN and test generators as shown on Section 4.8.1. Let the EUT work in test mode and measure it.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:cdn",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 50]",
+      "context": "Set up the EUT, CDN and test generators as shown on Section 4.8.1.",
+      "category": "relation"
+    },
+    {
+      "id": "freq:part_of:test",
+      "source": "freq",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 50]",
+      "context": "The frequency range is swept from 150kHz to 230MHz using 3V signal level",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 50]",
+      "context": "The frequency range is swept from 150kHz to 230MHz",
+      "category": "relation"
+    },
+    {
+      "id": "level:part_of:test",
+      "source": "level",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 50]",
+      "context": "using 3V signal level",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1288,
+    "output_tokens": 328,
+    "total_tokens": 1616,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2718,
+    "finish_reason": "stop"
+  }
+}

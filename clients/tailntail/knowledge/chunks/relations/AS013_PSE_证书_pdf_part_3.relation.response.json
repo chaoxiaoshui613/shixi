@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "denan:depends_on:denantechnicalrequirements",
+      "source": "denan",
+      "relation": "depends_on",
+      "target": "denantechnicalrequirements",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "DENAN Technical Requirements & Enforcement Regulations Appendix 4 電気用品の技術基準及び電気用品安全法施行規則別表第四",
+      "category": "relation"
+    },
+    {
+      "id": "denan:depends_on:enforcementregulationsappendix4",
+      "source": "denan",
+      "relation": "depends_on",
+      "target": "enforcementregulationsappendix4",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "DENAN Technical Requirements & Enforcement Regulations Appendix 4 電気用品の技術基準及び電気用品安全法施行規則別表第四",
+      "category": "relation"
+    },
+    {
+      "id": "denantechnicalrequirements:part_of:denan",
+      "source": "denantechnicalrequirements",
+      "relation": "part_of",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "DENAN Technical Requirements & Enforcement Regulations Appendix 4 電気用品の技術基準及び電気用品安全法施行規則別表第四",
+      "category": "relation"
+    },
+    {
+      "id": "enforcementregulationsappendix4:part_of:denan",
+      "source": "enforcementregulationsappendix4",
+      "relation": "part_of",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "DENAN Technical Requirements & Enforcement Regulations Appendix 4 電気用品の技術基準及び電気用品安全法施行規則別表第四",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:depends_on:denantechnicalrequirements",
+      "source": "statementofconformityassessment",
+      "relation": "depends_on",
+      "target": "denantechnicalrequirements",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "Interpretation of DENAN Technical Requirements Ministerial Ordinance Appendix 12 / 「電気用品の技術上の基準を定める省令の解釈」別表第十二: J62368-1(H30)",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:depends_on:enforcementregulationsappendix4",
+      "source": "statementofconformityassessment",
+      "relation": "depends_on",
+      "target": "enforcementregulationsappendix4",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "DENAN Technical Requirements & Enforcement Regulations Appendix 4 電気用品の技術基準及び電気用品安全法施行規則別表第四",
+      "category": "relation"
+    },
+    {
+      "id": "guangdong:part_of:china",
+      "source": "guangdong",
+      "relation": "part_of",
+      "target": "china",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "上文：y, Guangdong, China.",
+      "category": "relation"
+    },
+    {
+      "id": "技術基準:synonym_of:denantechnicalrequirements",
+      "source": "技術基準",
+      "relation": "synonym_of",
+      "target": "denantechnicalrequirements",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "DENAN Technical Requirements & Enforcement Regulations Appendix 4 電気用品の技術基準及び電気用品安全法施行規則別表第四",
+      "category": "relation"
+    },
+    {
+      "id": "denantechnicalrequirements:depends_on:enforcementregulationsappendix4",
+      "source": "denantechnicalrequirements",
+      "relation": "depends_on",
+      "target": "enforcementregulationsappendix4",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 3]",
+      "context": "DENAN Technical Requirements & Enforcement Regulations Appendix 4 電気用品の技術基準及び電気用品安全法施行規則別表第四",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1503,
+    "output_tokens": 567,
+    "total_tokens": 2070,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4328,
+    "finish_reason": "stop"
+  }
+}

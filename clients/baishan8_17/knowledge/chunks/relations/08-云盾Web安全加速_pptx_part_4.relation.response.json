@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "webshell:is_a:黑客攻击",
+      "source": "webshell",
+      "relation": "is_a",
+      "target": "黑客攻击",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "通过访客行为和安全大数据分析，深层次发现拦截WebShell、诱捕黑客攻击手法",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:depends_on:大数据分析",
+      "source": "web蜜网",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "通过访客行为和安全大数据分析，深层次发现拦截WebShell、诱捕黑客攻击手法",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:enhances:黑客攻击",
+      "source": "web蜜网",
+      "relation": "enhances",
+      "target": "黑客攻击",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "针对高风险攻击者使用的工具及其攻击手法的诱捕技术，可以将攻击者引导至YUNDUN蜜罐网络中或者客户自定义的蜜罐网络中，在不影响业务的情况下，挖掘记录攻击者攻击方式",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:内容安全",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "支持分区域、分时间对外提供快照访问控制及敏感信息过滤服务",
+      "category": "relation"
+    },
+    {
+      "id": "敏感词:part_of:内容安全",
+      "source": "敏感词",
+      "relation": "part_of",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "支持分区域、分时间对外提供快照访问控制及敏感信息过滤服务",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:ip信誉库",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "ip信誉库",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "应用层CC攻击识别算法防御引擎、结合内核防火墙、IP信誉库、设备指纹库、行为式验证码等快速识别拦截CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:设备指纹",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "应用层CC攻击识别算法防御引擎、结合内核防火墙、IP信誉库、设备指纹库、行为式验证码等快速识别拦截CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:算法签名",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "算法签名",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "针对APP和API场景提供算法签名防御",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:part_of:cc攻击防护",
+      "source": "精细化访问控制",
+      "relation": "part_of",
+      "target": "cc攻击防护",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "针对七层提供精准化访问控制台，可以根据业务情况定制专有防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "防护策略:part_of:精细化访问控制",
+      "source": "防护策略",
+      "relation": "part_of",
+      "target": "精细化访问控制",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "针对七层提供精准化访问控制台，可以根据业务情况定制专有防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:http2",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "支持多种HTTP字段组合匹配自身业务需求的定制规则，支持多种字段和逻辑组合",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:算法签名",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "算法签名",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "通过算法签名对请求进行校验，适用于APP和API场景",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:威胁情报",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "智能行为分析，联动防御策略，对于所有Cc攻击会话特征全网同步实时生效",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:atd智能引擎",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "atd智能引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:威胁情报库",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "使用ATD智能引擎及威胁情报库，甄别分类友好及恶意机器人程序",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:精细化访问控制",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "精细化访问控制",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "可按需使用精准访问控制引擎采取针对性的流量管理策略",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:enhances:防护策略",
+      "source": "bot行为管理",
+      "relation": "enhances",
+      "target": "防护策略",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "定制化专用策略，增强反爬对抗难度，真人无感透明",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:atd智能引擎",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "atd智能引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "12大类，数百种已知Bot情报库，结合ATD智能引擎识别真人与Bot行为",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:威胁情报库",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "12大类，数百种已知Bot情报库，结合ATD智能引擎识别真人与Bot行为",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:大数据分析",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 4]",
+      "context": "全景式Bot流量分析，随时掌握Bot与真人流量现状",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1672,
+    "output_tokens": 1076,
+    "total_tokens": 2748,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5608,
+    "finish_reason": "stop"
+  }
+}

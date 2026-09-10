@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_011",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_011_________0",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "多部门协同指挥模块支持哪些具体的跨部门协作流程，例如在大型活动安保中如何实现公安、消防、交通等部门的实时联动和任务分配？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多部门协同指挥' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011___________1",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "二三维空间数字建模模块支持哪些数据源（如倾斜摄影、LiDAR）的融合，以及生成模型的精度、处理速度和最大场景规模是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '二三维空间数字建模' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_________2",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "多网段安全适配模块如何具体实现跨网段部署，例如支持哪些网络隔离方式（如物理隔离、逻辑隔离），以及如何确保数据同步和安全性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多网段安全适配' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____________3",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "低空侦测反制设备融合模块支持哪些主流厂商的侦测和反制设备，以及如何实现自动识别和反制联动，响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低空侦测反制设备融合' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____________4",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "多端设备统一接入管理模块支持哪些具体的大疆机型，以及如何管理设备生命周期（如固件升级、状态监控、远程控制）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多端设备统一接入管理' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011________5",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "原生共享底座采用哪些云原生技术（如Kubernetes、微服务），以及如何支持多租户和区县到省市的规模部署，最大并发用户数是多少？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '原生共享底座' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______6",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在公安警务场景中，无人机具体如何应用于治安巡逻和接警侦查，例如有哪些典型的飞行任务和数据处理流程？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '公安警务' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______7",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在交通管理场景中，无人机如何实现违法巡查和事故勘查，例如使用哪些传感器和算法来识别违法行为或生成事故现场图？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '交通管理' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______8",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在消防救援场景中，无人机如何利用红外热成像进行火情侦察，以及如何与地面指挥系统联动以支持应急指挥？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '消防救援' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______9",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在应急管理场景中，无人机如何用于突发事件处置和灾害评估，例如有哪些快速响应机制和数据处理能力？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '应急管理' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______10",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在水利水务场景中，无人机如何执行河道巡查和堤坝监测，例如使用哪些传感器来检测水位变化或结构损伤？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '水利水务' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______11",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在生态环保场景中，无人机如何监测排污和空气质量，例如搭载哪些气体传感器或光谱设备，以及数据如何实时传输和分析？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '生态环保' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______12",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在城市管理场景中，无人机如何辅助违建巡查和市容监控，例如使用哪些图像识别算法来自动检测违建或占道经营？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '城市管理' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______13",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在林业巡护场景中，无人机如何用于森林防火和资源巡查，例如如何通过热成像或烟雾检测实现早期预警？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '林业巡护' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____________14",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "无人机交通快处新模式具体如何运作，例如在交通事故中无人机如何快速到达现场、采集证据并指导撤离，以及与传统处置相比效率提升多少？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无人机交通快处新模式' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011________15",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "一平台三中心具体包含哪三个中心，以及它们如何协同工作以支持低空治理？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一平台三中心' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_____________16",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "空地一体化智慧飞治体系如何整合无人机机场、集群、5G和AI算法，例如有哪些具体的技术架构和部署方式？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空地一体化智慧飞治体系' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_____________17",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "市级警用无人机指挥中心如何统筹全市低空警务资源，例如有哪些调度机制和跨部门协作流程？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '市级警用无人机指挥中心' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011________________18",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "一屏调度、多警联动、空地协同模式如何实现统一调度和协同作战，例如使用哪些技术手段来确保实时信息共享和任务分配？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一屏调度、多警联动、空地协同' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______19",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "低空智治在基层治理中具体应用于哪些场景（如水域巡查、山区监测），以及如何与现有治理体系融合？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低空智治' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011________20",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "数字乡村建设中无人机等低空数字化应用具体有哪些，例如用于农业监测、物流配送或基础设施巡检，以及如何推动乡村转型？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字乡村建设' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011________21",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "立体智慧交通模式如何依托铁塔站点部署无人机进行交通巡查，例如覆盖范围、飞行频次和数据处理方式？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '立体智慧交通' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011______22",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "空地一体模式在安保或执法中的具体实施方式是什么，例如无人机与地面人员如何协同，以及有哪些典型任务流程？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空地一体' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_______23",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "红外热成像技术在不同场景（如消防救援、公安警务）中的具体应用参数是什么，例如分辨率、测温精度和探测距离？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '红外热成像' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011________24",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "人群聚集算法的具体功能是什么，例如如何检测低空人群聚集、准确率如何，以及适用于哪些场景（如大型活动安保）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '人群聚集算法' in cluster 'cluster_011'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1317,
+    "output_tokens": 1440,
+    "total_tokens": 2757,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12608
+  }
+}

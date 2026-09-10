@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "input_sections": "E:\\work\\doc2geo\\clients\\huanwei8_28\\knowledge\\chunks\\text_sections.json",
+  "routed_sections": "E:\\work\\doc2geo\\clients\\huanwei8_28\\knowledge\\chunks\\routed_text_sections.json",
+  "summary": {
+    "full": 12,
+    "brief": 0,
+    "fallback_full": 0
+  },
+  "documents": [
+    {
+      "source_file": "0913环卫基地宣传片.txt",
+      "title": "0913环卫基地宣传片",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "宣传片脚本",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是环卫基地宣传片脚本，包含详细的工艺流程、设备介绍和城市发展背景，属于叙述性说明文本，包含可复用的技术细节和知识，应选择full模式。",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "公司资料.md",
+      "title": "公司资料",
+      "input_sections": 11,
+      "output_sections": 11,
+      "mode": "full",
+      "document_type": "company profile",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a company profile and product/service introduction for Anhui Huancheng Technology, containing detailed descriptions of products, solutions, core technologies, and contact information. It is not a certificate, licence, or test report, so 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "冯爱灵讲解视频2.txt",
+      "title": "冯爱灵讲解视频2",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "presentation transcript",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a transcript of a presentation explaining a smart sanitation platform, its features, and benefits. It contains detailed explanations, operational details, and data usage, which are reusable knowledge. It is not a certificate, licence, or test report, so 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "小环物联推介4月9日.txt",
+      "title": "小环物联推介4月9日",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "company introduction",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a company introduction for 合肥小环物联科技有限公司, describing its IoT technology, partnerships, platform, services, and achievements. It is not a certificate, licence, or test report, so 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "汪俊讲解视频4.txt",
+      "title": "汪俊讲解视频4",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "presentation transcript",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a presentation transcript explaining a smart sanitation platform, containing narrative explanations, feature descriptions, and operational details. It is not a certificate, licence, or test report, so 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "王亚文讲解视频6(1).txt",
+      "title": "王亚文讲解视频6(1)",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "transcript",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a video transcript explaining a smart sanitation information system, containing narrative explanations, system features, and operational details. It is not a certificate, licence, or test report, so 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "环卫说-健康数据.txt",
+      "title": "环卫说-健康数据",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "transcript",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a narrative transcript of a video or presentation discussing heatstroke risks for sanitation workers and a smart platform for health monitoring and scheduling. It contains explanatory content, case studies, and technical details, not a single-record certificate or test report.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "环卫超脑V1.4.txt",
+      "title": "环卫超脑V1.4",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "product introduction",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a promotional product introduction for '环卫超脑V1.4', describing its AI capabilities for smart sanitation management. It contains narrative and explanatory text with product details, technical features, and benefits, which qualifies as full mode.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "胡灿讲解视频1(1).txt",
+      "title": "胡灿讲解视频1(1)",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "presentation script",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a presentation script explaining a digital sanitation management platform, containing narrative explanations, system modules, and operational details. It is not a certificate, licence, or test report, so 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "解读车辆AI安全系统.txt",
+      "title": "解读车辆AI安全系统",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "product introduction",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a detailed product introduction and explanation of an AI safety system for sanitation vehicles, covering hardware, software, and platform features. It contains narrative, technical details, and business context, not a single-record certificate or test report. Therefore, 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "许倩讲解视频3.txt",
+      "title": "许倩讲解视频3",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "presentation transcript",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a presentation transcript explaining a digital platform for city cleanliness management. It contains detailed explanations of platform features, operational modes, and data analysis capabilities, which constitute reusable knowledge. It is not a certificate, licence, or test report, so 'full' mode is appropriate.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "陈丽讲解视频5(1).txt",
+      "title": "陈丽讲解视频5(1)",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "presentation transcript",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a presentation transcript explaining a digital platform for city cleaning management, containing narrative explanations, operational details, and product features. It is not a certificate, licence, or test report, so 'full' mode is appropriate.",
+      "decision_source": "llm"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "app类-渗透测试检查项:is_a:渗透测试",
+      "source": "app类-渗透测试检查项",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 13]",
+      "context": "APP类-渗透测试检查项 针对移动应用APP的渗透测试检查项目",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-032任意代码执行:is_a:远程代码执行",
+      "source": "struts2s2-032任意代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 13]",
+      "context": "Struts2框架的S2-032漏洞，可导致任意代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-019远程代码执行:is_a:远程代码执行",
+      "source": "struts2s2-019远程代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 13]",
+      "context": "Struts2框架的S2-019漏洞，可导致远程代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:is_a:远程代码执行漏洞",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 13]",
+      "context": "Oracle WebLogic Server存在的远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:depends_on:weblogic",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "depends_on",
+      "target": "weblogic",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 13]",
+      "context": "Oracle WebLogic Server存在的远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "weblogic:is_a:oracle",
+      "source": "weblogic",
+      "relation": "is_a",
+      "target": "oracle",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 13]",
+      "context": "Oracle公司的Java应用服务器",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 944,
+    "output_tokens": 360,
+    "total_tokens": 1304,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2203,
+    "finish_reason": "stop"
+  }
+}

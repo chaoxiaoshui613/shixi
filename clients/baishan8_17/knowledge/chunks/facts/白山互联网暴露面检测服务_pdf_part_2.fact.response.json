@@ -1,0 +1,265 @@
+{
+  "edges": [
+    {
+      "id": "c90052f7",
+      "source": "白山云",
+      "relation": "has_event",
+      "target": "为农业农村部政府网站免费部署web安全网络应用集成科技产品",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "2020年10月，你公司免费为农业农村部政府网站部署了WEB安全网络应用集成科技产品",
+      "category": "event",
+      "raw_target": "为农业农村部政府网站免费部署WEB安全网络应用集成科技产品"
+    },
+    {
+      "id": "b9fb18eb",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "免费部署web安全网络应用集成科技产品",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "2020年10月，你公司免费为农业农村部政府网站部署了WEB安全网络应用集成科技产品",
+      "category": "attribute",
+      "raw_target": "免费部署WEB安全网络应用集成科技产品"
+    },
+    {
+      "id": "d08eadc7",
+      "source": "白山云",
+      "relation": "has_event",
+      "target": "获得农业农村部表扬",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "鉴于你公司的出色表现，特提出表扬，并期待2021年继续得到大力支持！",
+      "category": "event",
+      "raw_target": "获得农业农村部表扬"
+    },
+    {
+      "id": "c177fbbf",
+      "source": "白山云",
+      "relation": "has_event",
+      "target": "为央视网提供建党百年庆祝活动技术保障",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "任务已圆满完成，建党百年庆视活动政治性强，保障任务重，安全责任大，贵公司作为央视国的技术服务商、积极派出精兵强将，精心组织筹备，为央视网提供了强有力的支撑服务。",
+      "category": "event",
+      "raw_target": "为央视网提供建党百年庆祝活动技术保障"
+    },
+    {
+      "id": "a0f95709",
+      "source": "白山云",
+      "relation": "has_event",
+      "target": "获得央视网感谢",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "最终按时保质完成了各项技术保障任务，尤其是由江桂林、胡晓行、李越、陈腾飞组成的技术重保团队能迅速适应工作，认真负责，恪尽职守，连续奋战在一线，不怕苦、不怕累，寿现出强烈的查任心和使命感、为庆祝建党百年活动技术重保工作有序推进做出了积极努力和重要贡献。",
+      "category": "event",
+      "raw_target": "获得央视网感谢"
+    },
+    {
+      "id": "40483367",
+      "source": "白山云",
+      "relation": "has_event",
+      "target": "获得法制网传媒感谢",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "积极配合，及时响应，认真落实各项需求，协助我中心圆满完成了多项安全运行保障工作任务。你公司销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪等同志表现出了高度的责任感和专",
+      "category": "event",
+      "raw_target": "获得法制网传媒感谢"
+    },
+    {
+      "id": "65082718",
+      "source": "白山云",
+      "relation": "has_event",
+      "target": "获得建党100周年网络安全保卫工作通报表扬",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "关于对建党100周年庆祝活动网络安全保卫工作表现突出技术支持单位进行通报表扬的通知",
+      "category": "event",
+      "raw_target": "获得建党100周年网络安全保卫工作通报表扬"
+    },
+    {
+      "id": "cf594a60",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "web安全网络应用集成科技产品",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "你公司免费为农业农村部政府网站部署了WEB安全网络应用集成科技产品",
+      "category": "capability",
+      "raw_target": "WEB安全网络应用集成科技产品"
+    },
+    {
+      "id": "e18a655c",
+      "source": "白山云",
+      "relation": "prevents",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "据监测，我部政府网站近期出现了多次DDOS攻击，你公司WEB 安全网络应用集成科技产品对该攻击进行了有效防范",
+      "category": "capability",
+      "raw_target": "DDoS攻击"
+    },
+    {
+      "id": "dc0bd14f",
+      "source": "白山云",
+      "relation": "prevents",
+      "target": "网络攻击",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "在发生DDOS攻击和其它类型的网络攻击时，你公司第一时间向我们发出通知，提出防范措施建议。",
+      "category": "capability",
+      "raw_target": "网络攻击"
+    },
+    {
+      "id": "20285bbd",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "提升政府网站页面浏览速度和文件下载速度",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "我部政府网站页面浏览速度、文件下载速度等浏览情况与未部署WEB安全加速的网站相比大幅提升",
+      "category": "attribute",
+      "raw_target": "提升政府网站页面浏览速度和文件下载速度"
+    },
+    {
+      "id": "22d8c300",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "提升政府网站安全性和稳定性",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "进一步提升了我部政府网站的安全性和稳定性。",
+      "category": "attribute",
+      "raw_target": "提升政府网站安全性和稳定性"
+    },
+    {
+      "id": "a69c5923",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "提升政府网站应急处置速度",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "你公司技术人员的主动服务，进一步提高了我部政府网站应急处置速度。",
+      "category": "attribute",
+      "raw_target": "提升政府网站应急处置速度"
+    },
+    {
+      "id": "4b7e1152",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "提供及时主动贴切的服务",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "也感受到来自你公司有关人员及时、主动和贴切的服务。",
+      "category": "attribute",
+      "raw_target": "提供及时主动贴切的服务"
+    },
+    {
+      "id": "ac7de2c7",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "提供强有力的支撑服务",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "为央视网提供了强有力的支撑服务。",
+      "category": "attribute",
+      "raw_target": "提供强有力的支撑服务"
+    },
+    {
+      "id": "0caafbd7",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "技术重保团队由江桂林、胡晓行、李越、陈腾飞组成",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "尤其是由江桂林、胡晓行、李越、陈腾飞组成的技术重保团队能迅速适应工作，认真负责，恪尽职守，连续奋战在一线",
+      "category": "attribute",
+      "raw_target": "技术重保团队由江桂林、胡晓行、李越、陈腾飞组成"
+    },
+    {
+      "id": "b6640718",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "你公司销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪等同志表现出了高度的责任感和专",
+      "category": "attribute",
+      "raw_target": "销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万法、牛朝倩、安全专家陈伟豪"
+    },
+    {
+      "id": "fe4b6338",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "技术人员路建伟、帅红霞、蒙旭东、陈杰军、郭丽茜、杨港港、王凤珍",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "你公司路建伟、帅红霞、蒙旭东、陈杰军、郭丽茜、杨港港、王凤珍等多名技术人员与我部网络安全技术人员通力协作",
+      "category": "attribute",
+      "raw_target": "技术人员路建伟、帅红霞、蒙旭东、陈杰军、郭丽茜、杨港港、王凤珍"
+    },
+    {
+      "id": "35cadf25",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "服务领域包括互联网、电商、音视频、游戏、在线教育、资讯、生活服务",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "表格：互联网 电商 音视频 游戏 在线教育 资讯 生活服务 荔枝 看联招聘",
+      "category": "attribute",
+      "raw_target": "服务领域包括互联网、电商、音视频、游戏、在线教育、资讯、生活服务"
+    },
+    {
+      "id": "be55c2b3",
+      "source": "白山云",
+      "relation": "used_in",
+      "target": "音视频",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "音视频为荔枝",
+      "category": "use_case",
+      "raw_target": "音视频"
+    },
+    {
+      "id": "70bf3e77",
+      "source": "白山云",
+      "relation": "used_in",
+      "target": "资讯",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "资讯为看联招聘",
+      "category": "use_case",
+      "raw_target": "资讯"
+    },
+    {
+      "id": "b6d7fc70",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "使命是用技术的力量突破渴望",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "用技术的力量，突破你的渴望",
+      "category": "attribute",
+      "raw_target": "使命是用技术的力量突破渴望"
+    },
+    {
+      "id": "0a97bb14",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "成立于2015年",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf",
+      "context": "Copyright © 2015-2023 Baishan. All rights reserved.",
+      "category": "attribute",
+      "raw_target": "成立于2015年"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 3064,
+    "output_tokens": 1684,
+    "total_tokens": 4748,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9202,
+    "finish_reason": "stop"
+  }
+}

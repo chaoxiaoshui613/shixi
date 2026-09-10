@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "饮水机:part_of:宠物喂食器",
+      "source": "饮水机",
+      "relation": "part_of",
+      "target": "宠物喂食器",
+      "confidence": "low",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "除味器:part_of:宠物喂食器",
+      "source": "除味器",
+      "relation": "part_of",
+      "target": "宠物喂食器",
+      "confidence": "low",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶:part_of:宠物喂食器",
+      "source": "储粮桶",
+      "relation": "part_of",
+      "target": "宠物喂食器",
+      "confidence": "low",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 956,
+    "output_tokens": 179,
+    "total_tokens": 1135,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1969,
+    "finish_reason": "stop"
+  }
+}

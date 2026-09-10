@@ -1,0 +1,56 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.rag_build.build_rag --client-dir E:\work\doc2geo\clients\tailntail_8_14_1 --milvus-host 192.168.77.187 --milvus-port 19530 --skip-test --embedding-model C:\Users\galaxyleap\.cache\huggingface\hub\models--BAAI--bge-base-zh\snapshots\0e5f83d4895db7955e4cb9ed37ab73f7ded339b6
+
+============================================================
+🚀 RAG 知识库构建工具
+============================================================
+📁 客户端目录: E:\work\doc2geo\clients\tailntail_8_14_1
+🔗 Milvus: 192.168.77.187:19530
+📦 Collection: tailntail_8_14_1_rag
+============================================================
+🔄 加载 Embedding 模型...
+E:\work\doc2geo\ingest\rag_build\build_rag.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  print(f"✅ 模型加载完成，向量维度: {self.model.get_sentence_embedding_dimension()}")
+✅ 模型加载完成，向量维度: 768
+
+🔄 加载切片: E:\work\doc2geo\clients\tailntail_8_14_1\knowledge\chunks\text_sections.json
+✅ 共 187 个切片
+
+🔄 提取有效文本...
+✅ 提取 386 个文本块（正文 308，表格 78）
+
+🔄 生成向量...
+
+Batches:   0%|          | 0/13 [00:00<?, ?it/s]
+Batches:   8%|▊         | 1/13 [00:13<02:38, 13.22s/it]
+Batches:  15%|█▌        | 2/13 [00:24<02:11, 11.93s/it]
+Batches:  23%|██▎       | 3/13 [00:36<01:59, 11.93s/it]
+Batches:  31%|███       | 4/13 [00:43<01:29,  9.94s/it]
+Batches:  38%|███▊      | 5/13 [00:49<01:08,  8.57s/it]
+Batches:  46%|████▌     | 6/13 [00:56<00:57,  8.24s/it]
+Batches:  54%|█████▍    | 7/13 [01:03<00:46,  7.77s/it]
+Batches:  62%|██████▏   | 8/13 [01:09<00:35,  7.14s/it]
+Batches:  69%|██████▉   | 9/13 [01:14<00:26,  6.64s/it]
+Batches:  77%|███████▋  | 10/13 [01:18<00:17,  5.78s/it]
+Batches:  85%|████████▍ | 11/13 [01:21<00:09,  4.91s/it]
+Batches:  92%|█████████▏| 12/13 [01:23<00:04,  4.03s/it]
+Batches: 100%|██████████| 13/13 [01:23<00:00,  6.45s/it]
+✅ 完成，生成 386 条向量
+
+🔄 连接 Milvus: 192.168.77.187:19530
+E:\work\doc2geo\ingest\rag_build\build_rag.py:214: PyMilvusDeprecationWarning: `connections.connect` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  connections.connect(host=self.milvus_host, port=self.milvus_port)
+E:\work\doc2geo\ingest\rag_build\build_rag.py:216: PyMilvusDeprecationWarning: `utility.has_collection` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  if utility.has_collection(self.collection_name):
+E:\work\doc2geo\ingest\rag_build\build_rag.py:221: PyMilvusDeprecationWarning: `Collection` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection = Collection(self.collection_name)
+E:\work\doc2geo\ingest\rag_build\build_rag.py:222: PyMilvusDeprecationWarning: `Collection.load` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.load()
+⚠️ 已存在的文本块会保持原向量；如需应用新的标题增强/切分策略，请使用 --rebuild
+E:\work\doc2geo\ingest\rag_build\build_rag.py:226: PyMilvusDeprecationWarning: `Collection.query` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  for row in collection.query(
+✅ 复用已有 Collection: tailntail_8_14_1_rag（已有 386 条）
+
+🔄 插入数据...
+✅ 没有需要新增的文本块
+
+✅ 完成!

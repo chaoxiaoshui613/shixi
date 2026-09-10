@@ -1,0 +1,106 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.rag_build.build_rag --client-dir E:\work\doc2geo\clients\baishan8_17 --milvus-host 192.168.77.187 --milvus-port 19530 --skip-test --embedding-model C:\Users\galaxyleap\.cache\huggingface\hub\models--BAAI--bge-base-zh\snapshots\0e5f83d4895db7955e4cb9ed37ab73f7ded339b6
+
+============================================================
+🚀 RAG 知识库构建工具
+============================================================
+📁 客户端目录: E:\work\doc2geo\clients\baishan8_17
+🔗 Milvus: 192.168.77.187:19530
+📦 Collection: baishan8_17_rag
+============================================================
+🔄 加载 Embedding 模型...
+E:\work\doc2geo\ingest\rag_build\build_rag.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  print(f"✅ 模型加载完成，向量维度: {self.model.get_sentence_embedding_dimension()}")
+✅ 模型加载完成，向量维度: 768
+
+🔄 加载切片: E:\work\doc2geo\clients\baishan8_17\knowledge\chunks\text_sections.json
+✅ 共 834 个切片
+
+🔄 提取有效文本...
+✅ 提取 1121 个文本块（正文 990，表格 131）
+
+🔄 生成向量...
+
+Batches:   0%|          | 0/36 [00:00<?, ?it/s]
+Batches:   3%|▎         | 1/36 [00:13<07:41, 13.17s/it]
+Batches:   6%|▌         | 2/36 [00:25<07:13, 12.76s/it]
+Batches:   8%|▊         | 3/36 [00:37<06:53, 12.53s/it]
+Batches:  11%|█         | 4/36 [00:47<06:00, 11.27s/it]
+Batches:  14%|█▍        | 5/36 [00:55<05:20, 10.33s/it]
+Batches:  17%|█▋        | 6/36 [01:04<04:52,  9.76s/it]
+Batches:  19%|█▉        | 7/36 [01:12<04:29,  9.31s/it]
+Batches:  22%|██▏       | 8/36 [01:21<04:11,  8.97s/it]
+Batches:  25%|██▌       | 9/36 [01:29<03:55,  8.71s/it]
+Batches:  28%|██▊       | 10/36 [01:37<03:41,  8.51s/it]
+Batches:  31%|███       | 11/36 [01:45<03:26,  8.26s/it]
+Batches:  33%|███▎      | 12/36 [01:52<03:13,  8.07s/it]
+Batches:  36%|███▌      | 13/36 [01:59<02:59,  7.81s/it]
+Batches:  39%|███▉      | 14/36 [02:07<02:46,  7.59s/it]
+Batches:  42%|████▏     | 15/36 [02:13<02:33,  7.32s/it]
+Batches:  44%|████▍     | 16/36 [02:19<02:19,  6.99s/it]
+Batches:  47%|████▋     | 17/36 [02:25<02:05,  6.62s/it]
+Batches:  50%|█████     | 18/36 [02:31<01:52,  6.23s/it]
+Batches:  53%|█████▎    | 19/36 [02:35<01:38,  5.78s/it]
+Batches:  56%|█████▌    | 20/36 [02:40<01:25,  5.35s/it]
+Batches:  58%|█████▊    | 21/36 [02:44<01:16,  5.09s/it]
+Batches:  61%|██████    | 22/36 [02:47<01:03,  4.53s/it]
+Batches:  64%|██████▍   | 23/36 [02:50<00:52,  4.06s/it]
+Batches:  67%|██████▋   | 24/36 [02:53<00:44,  3.67s/it]
+Batches:  69%|██████▉   | 25/36 [02:56<00:36,  3.36s/it]
+Batches:  72%|███████▏  | 26/36 [02:58<00:30,  3.08s/it]
+Batches:  75%|███████▌  | 27/36 [03:00<00:24,  2.78s/it]
+Batches:  78%|███████▊  | 28/36 [03:02<00:20,  2.56s/it]
+Batches:  81%|████████  | 29/36 [03:04<00:17,  2.45s/it]
+Batches:  83%|████████▎ | 30/36 [03:06<00:13,  2.33s/it]
+Batches:  86%|████████▌ | 31/36 [03:08<00:11,  2.22s/it]
+Batches:  89%|████████▉ | 32/36 [03:10<00:08,  2.10s/it]
+Batches:  92%|█████████▏| 33/36 [03:12<00:05,  1.95s/it]
+Batches:  94%|█████████▍| 34/36 [03:13<00:03,  1.81s/it]
+Batches:  97%|█████████▋| 35/36 [03:15<00:01,  1.68s/it]
+Batches: 100%|██████████| 36/36 [03:15<00:00,  5.42s/it]
+✅ 完成，生成 1121 条向量
+
+🔄 连接 Milvus: 192.168.77.187:19530
+E:\work\doc2geo\ingest\rag_build\build_rag.py:214: PyMilvusDeprecationWarning: `connections.connect` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  connections.connect(host=self.milvus_host, port=self.milvus_port)
+E:\work\doc2geo\ingest\rag_build\build_rag.py:216: PyMilvusDeprecationWarning: `utility.has_collection` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  if utility.has_collection(self.collection_name):
+E:\work\doc2geo\ingest\rag_build\build_rag.py:244: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  dim=self.model.get_sentence_embedding_dimension(),
+E:\work\doc2geo\ingest\rag_build\build_rag.py:249: PyMilvusDeprecationWarning: `Collection` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection = Collection(self.collection_name, schema)
+E:\work\doc2geo\ingest\rag_build\build_rag.py:256: PyMilvusDeprecationWarning: `Collection.create_index` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.create_index("embedding", index_params)
+✅ Collection 创建成功
+
+🔄 插入数据...
+E:\work\doc2geo\ingest\rag_build\build_rag.py:283: PyMilvusDeprecationWarning: `Collection.insert` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.insert(insert_data)
+E:\work\doc2geo\ingest\rag_build\build_rag.py:284: PyMilvusDeprecationWarning: `Collection.flush` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.flush()
+  ✅ 已插入 64/1121
+  ✅ 已插入 128/1121
+  ✅ 已插入 192/1121
+  ✅ 已插入 256/1121
+  ✅ 已插入 320/1121
+  ✅ 已插入 384/1121
+  ✅ 已插入 448/1121
+  ✅ 已插入 512/1121
+  ✅ 已插入 576/1121
+  ✅ 已插入 640/1121
+  ✅ 已插入 704/1121
+  ✅ 已插入 768/1121
+  ✅ 已插入 832/1121
+  ✅ 已插入 896/1121
+  ✅ 已插入 960/1121
+  ✅ 已插入 1024/1121
+  ✅ 已插入 1088/1121
+  ✅ 已插入 1121/1121
+E:\work\doc2geo\ingest\rag_build\build_rag.py:287: PyMilvusDeprecationWarning: `Collection.load` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.load()
+E:\work\doc2geo\ingest\rag_build\build_rag.py:289: PyMilvusDeprecationWarning: `Collection.num_entities` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  print(f"✅ 插入完成: {total} 条，Collection 当前共 {collection.num_entities} 条")
+✅ 插入完成: 1121 条，Collection 当前共 1121 条
+
+🎉 构建完成! Collection: baishan8_17_rag
+
+✅ 完成!

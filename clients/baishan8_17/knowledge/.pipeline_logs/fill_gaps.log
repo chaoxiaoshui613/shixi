@@ -1,0 +1,332 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.fill_gaps --client-dir E:\work\doc2geo\clients\baishan8_17 --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash --gap-scope core --force
+
+📖 读取知识图谱: E:\work\doc2geo\clients\baishan8_17\knowledge\knowledge_graph.json
+📖 读取 gaps: E:\work\doc2geo\clients\baishan8_17\knowledge\knowledge_gaps.json
+
+📊 统计:
+   实体总数: 1610
+   关系总数: 6485
+   Gaps 总数: 2187
+   模型: deepseek-v4-flash
+   优先级 0 (定义缺失): 0 个
+   优先级 1 (孤立实体): 0 个
+   优先级 2 (缺少语义关系): 74 个
+   优先级 3 (连接度过低): 684 个
+   优先级 4 (缺少别名): 1429 个
+   Gap fill scope: core (74 in scope, 2113 skipped by scope)
+
+🔄 --force 模式: 忽略检查点和旧结果，从头开始
+
+🚀 待处理 gaps: 74
+
+[1/2187] YUNDUNV1.0 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[2/2187] 上海申康医院发展中心 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[3/2187] 福建省公安厅 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[4/2187] 四川省公安厅 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[5/2187] CCRC-2025-ISV-SM3886 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[6/2187] 立即扫描 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[7/2187] 初始化SDK | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[8/2187] appvest_framework | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[9/2187] AppVest | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[10/2187] WindowsSDK | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (10/74)
+
+[11/2187] 全网实时下发 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[12/2187] 三个零服务 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[13/2187] 付费版套餐 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[14/2187] 模糊匹配 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[15/2187] 游客缓存类型 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[16/2187] 异步加载 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[17/2187] 默认源站错误页面 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[18/2187] TLS | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +3 edges
+
+[19/2187] 可信开源合规能力要求 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[20/2187] 专有云综合能力技术要求 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (20/74)
+
+[21/2187] 上海久事公共交通集团有限公司 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[22/2187] 统一社会信用代码 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[23/2187] 法定代表人 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[24/2187] 登记状态 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[25/2187] 注册资本 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[26/2187] 实缴资本 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[27/2187] 企业类型 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[28/2187] 组织机构代码 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[29/2187] 工商注册号 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[30/2187] 纳税人识别号 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (30/74)
+
+[31/2187] 纳税人资质 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[32/2187] 国标行业 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[33/2187] 企查查行业 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[34/2187] 所属集团 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[35/2187] 产品信息 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[36/2187] 注册地址 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[37/2187] 通信地址 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[38/2187] 经营范围 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[39/2187] 品牌定位 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[40/2187] 核心价值观 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (40/74)
+
+[41/2187] 企业描述 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[42/2187] 阿里云SDK加固 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[43/2187] 腾讯云乐固 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[44/2187] 阿里云WAF | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[45/2187] 腾讯云WAF | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[46/2187] 阿里云DDoS高防国际版 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[47/2187] API安全防护 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[48/2187] ZTNA | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[49/2187] 奇安信资产测绘 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[50/2187] 绿盟互联网暴露面管理 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (50/74)
+
+[51/2187] KnowBe4 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[52/2187] Cofense | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[53/2187] 网站钓鱼 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[54/2187] 病毒木马传播 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[55/2187] PCI-DSS | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[56/2187] OWASP_Testing_Guide_v4 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[57/2187] OWASP_Development_Guide_2017 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[58/2187] OWASP_Top_10_2017_Chinese_V1.0 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[59/2187] TerminalService | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[60/2187] Apache反序列化 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (60/74)
+
+[61/2187] 数据安全保护 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[62/2187] ForresterResearch | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[63/2187] 零信任框架 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[64/2187] LOG4J2 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[65/2187] SAP | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[66/2187] Salesforce | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[67/2187] 关键信息基础设施安全保护要求 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[68/2187] 央视网 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[69/2187] 法制网传媒北京有限公司 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[70/2187] 在线教育 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (70/74)
+
+[71/2187] 荔枝 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[72/2187] 看联招聘 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[73/2187] Web安全加速技术白皮书 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[74/2187] OSSTMM_Web_App_Alpha | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+==================================================
+🎉 全部补齐完成!
+   输出文件: E:\work\doc2geo\clients\baishan8_17\knowledge\knowledge_graph_enhanced.json
+   新增 observations: 0
+   新增 edges: 4
+   Prompt tokens: 206436
+   Completion tokens: 1047
+==================================================

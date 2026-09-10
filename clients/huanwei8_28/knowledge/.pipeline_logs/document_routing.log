@@ -1,0 +1,20 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.document_routing.orchestrator --client-dir E:\work\doc2geo\clients\huanwei8_28 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Document routing - huanwei8_28
+============================================================
+  12 document(s) detected
+  [1/12] 0913环卫基地宣传片.txt ... full (llm)
+  [2/12] 公司资料.md ... full (llm)
+  [3/12] 冯爱灵讲解视频2.txt ... full (llm)
+  [4/12] 小环物联推介4月9日.txt ... full (llm)
+  [5/12] 汪俊讲解视频4.txt ... full (llm)
+  [6/12] 王亚文讲解视频6(1).txt ... full (llm)
+  [7/12] 环卫说-健康数据.txt ... full (llm)
+  [8/12] 环卫超脑V1.4.txt ... full (llm)
+  [9/12] 胡灿讲解视频1(1).txt ... full (llm)
+  [10/12] 解读车辆AI安全系统.txt ... full (llm)
+  [11/12] 许倩讲解视频3.txt ... full (llm)
+  [12/12] 陈丽讲解视频5(1).txt ... full (llm)
+  Routed sections: 22
+  Summary: full=12, brief=0, fallback_full=0

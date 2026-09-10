@@ -1,0 +1,342 @@
+{
+  "edges": [
+    {
+      "id": "a2899708",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "1+3核心防护体系",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "漏洞防护核心体系主要由“1+3”防护体系构成，“1”指的是自动机算法驱动机制，“3”则指的是由规则检测引擎、语义检测引擎、机器学习模型检测引擎这三大引擎组成。",
+      "category": "architecture",
+      "raw_target": "1+3核心防护体系"
+    },
+    {
+      "id": "6157c531",
+      "source": "规则检测引擎",
+      "relation": "has_attribute",
+      "target": "用于紧急漏洞、新型漏洞、0day漏洞等快速响应",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "规则检测引擎，主要用于紧急漏洞、新型漏洞、0day漏洞等快速响应、有效实施防护",
+      "category": "attribute",
+      "raw_target": "用于紧急漏洞、新型漏洞、0day漏洞等快速响应"
+    },
+    {
+      "id": "a6e08df3",
+      "source": "规则检测引擎",
+      "relation": "has_attribute",
+      "target": "具备可靠性、可控性、灵活性",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "之所以仍保留规则检测引擎，正是由于其具备天生的可靠性、可控性、灵活性。",
+      "category": "attribute",
+      "raw_target": "具备可靠性、可控性、灵活性"
+    },
+    {
+      "id": "3bfd60d3",
+      "source": "语义检测引擎",
+      "relation": "has_attribute",
+      "target": "支持sql注入语义检测和xss注入语义检测",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "语义检测引擎，主要用于应对各种绕过手法，目前支持SQL注入语义检测和XSS注入语义检测。",
+      "category": "capability",
+      "raw_target": "支持SQL注入语义检测和XSS注入语义检测"
+    },
+    {
+      "id": "ac5d7c5c",
+      "source": "语义检测引擎",
+      "relation": "prevents",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "语义检测，是不同于规则检测SQL注入防护、XSS注入防护的另外一种检测方法，在对抗SQL注入、XSS注入的各类奇葩绕过上具有天然的抗干扰能力",
+      "category": "use_case",
+      "raw_target": "SQL注入"
+    },
+    {
+      "id": "2a9fcd20",
+      "source": "语义检测引擎",
+      "relation": "prevents",
+      "target": "xss注入",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "语义检测，是不同于规则检测SQL注入防护、XSS注入防护的另外一种检测方法，在对抗SQL注入、XSS注入的各类奇葩绕过上具有天然的抗干扰能力",
+      "category": "use_case",
+      "raw_target": "XSS注入"
+    },
+    {
+      "id": "0fb81e3b",
+      "source": "机器学习模型检测引擎",
+      "relation": "has_attribute",
+      "target": "内置三种攻击类型检测",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "目前，机器学习模型检测引擎中内置了三种攻击类型的检测：SQL注入防护、XSS注入防护、命令执行防护。",
+      "category": "capability",
+      "raw_target": "内置三种攻击类型检测"
+    },
+    {
+      "id": "28991125",
+      "source": "机器学习模型检测引擎",
+      "relation": "has_attribute",
+      "target": "作为实时漏洞防护体系中最后一道防线",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "机器学习模型检测引擎，则主要作为实时漏洞防护体系中最后一道主要防线，弥补剩下的、极小概率未知的攻击威胁。",
+      "category": "architecture",
+      "raw_target": "作为实时漏洞防护体系中最后一道防线"
+    },
+    {
+      "id": "6131bae1",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "uses",
+      "target": "有限状态机",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "自动机算法核心驱动引擎，通过构造出的一个有限状态机，对请求报文内容，从前向后，游标式扫描",
+      "category": "architecture",
+      "raw_target": "有限状态机"
+    },
+    {
+      "id": "410f92b3",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "has_attribute",
+      "target": "类似epoll机制",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "我们最终实现的一种类似epoll机制思想的核心驱动引擎----自动机算法核心驱动引擎。",
+      "category": "attribute",
+      "raw_target": "类似epoll机制"
+    },
+    {
+      "id": "f6d82f22",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "has_attribute",
+      "target": "时间复杂度约o_n+m",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "该算法均摊情况下，具有近似于线性的时间复杂度，即给定一个长度为n的字符串，其中含有感兴趣的项数为m，则时间复杂度约为O（n+m）。",
+      "category": "attribute",
+      "raw_target": "时间复杂度约O(n+m)"
+    },
+    {
+      "id": "7347d9ad",
+      "source": "事项表",
+      "relation": "has_attribute",
+      "target": "绑定在感兴趣项上的检测动作映射表",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "感兴趣项上绑定注册好的事项表，也是我们在构造有限状态机时，构建的一个具备映射关系的事项表。",
+      "category": "architecture",
+      "raw_target": "绑定在感兴趣项上的检测动作映射表"
+    },
+    {
+      "id": "efc56776",
+      "source": "风险决策模块",
+      "relation": "has_attribute",
+      "target": "完成打分机制、风险评估",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "风险决策模块，在三大引擎实时的检测中实时地与之交互，完成打分机制、风险评估等工作。",
+      "category": "attribute",
+      "raw_target": "完成打分机制、风险评估"
+    },
+    {
+      "id": "c518dede",
+      "source": "风险处理模块",
+      "relation": "has_attribute",
+      "target": "根据业务配置执行处置动作",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "风险处理模块，主要是根据业务系统配置的处置动作做相应的处理，如阻断请求并返回阻断响应页面或者观察模式下的日志采集等。",
+      "category": "attribute",
+      "raw_target": "根据业务配置执行处置动作"
+    },
+    {
+      "id": "ad800f9a",
+      "source": "智能解码引擎",
+      "relation": "uses",
+      "target": "自动机算法核心驱动引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "智能解码引擎的驱动仍然是依靠自动机算法核心驱动引擎，发现感兴趣的项，进而驱动相应的解码器工作。",
+      "category": "architecture",
+      "raw_target": "自动机算法核心驱动引擎"
+    },
+    {
+      "id": "742a7867",
+      "source": "智能解码引擎",
+      "relation": "has_attribute",
+      "target": "递进式解码解决嵌套编码",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "每次解码后的内容输出，将作为下次解码扫描的输入，这样的实现主要是为了解决嵌套编码的问题。",
+      "category": "attribute",
+      "raw_target": "递进式解码解决嵌套编码"
+    },
+    {
+      "id": "__Webshell__--f4ce8c86",
+      "source": "智能webshell识别",
+      "relation": "has_attribute",
+      "target": "精确度可达99%以上",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "因为该Webshell识别功能，完全基于机器学习模型进行预测检测，在识别真正的Webshell上精确度可到达99%以上。",
+      "category": "attribute",
+      "raw_target": "精确度可达99%以上"
+    },
+    {
+      "id": "__Webshell__--e86bb2f4",
+      "source": "智能webshell识别",
+      "relation": "uses",
+      "target": "机器学习模型",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "智能Webshell识别，基于响应流量，通过引入机器学习模型做识别",
+      "category": "architecture",
+      "raw_target": "机器学习模型"
+    },
+    {
+      "id": "Webshell______--c3140fb5",
+      "source": "webshell检测标识模块",
+      "relation": "has_attribute",
+      "target": "标记可疑请求并排除静态资源",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "此模块的作用主要是标记有嫌疑的请求，将诸如静态文件资源【图片、js文件、css文件】等无嫌疑的资源请求排除",
+      "category": "attribute",
+      "raw_target": "标记可疑请求并排除静态资源"
+    },
+    {
+      "id": "11a92ad8",
+      "source": "响应处理引擎",
+      "relation": "has_attribute",
+      "target": "根据webshell检测标识决定是否检测",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "在从源上接受到响应后进入响应处理引擎中，会根据之前的Webshell检测标识来决定是否需要进行处理。",
+      "category": "attribute",
+      "raw_target": "根据Webshell检测标识决定是否检测"
+    },
+    {
+      "id": "772efa18",
+      "source": "向量化模块",
+      "relation": "uses",
+      "target": "词袋文件",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "在向量化模块中，将会依据Webshell的训练时生成的词袋文件，进行向量化矩阵转换，即将文本数据转为数字数据；",
+      "category": "architecture",
+      "raw_target": "词袋文件"
+    },
+    {
+      "id": "WebshellLightGBM__--6bc18a28",
+      "source": "webshelllightgbm模块",
+      "relation": "has_attribute",
+      "target": "输出0-1之间的概率值",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "转换好的向量化矩阵数据，会输入到Webshell LightGBM模块中，根据已经提前训练好的模型文件，进行相应的计算，最终会计算出一个0-1之间的值",
+      "category": "attribute",
+      "raw_target": "输出0-1之间的概率值"
+    },
+    {
+      "id": "546ff2c8",
+      "source": "日志收集模块",
+      "relation": "provides",
+      "target": "将数据传送到大数据中心",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "相关的数据最终会经由日志收集模块传送到大数据中心，可触发告警、数据计算后用于数据报表展示、以及训练再利用等等",
+      "category": "architecture",
+      "raw_target": "将数据传送到大数据中心"
+    },
+    {
+      "id": "3d5a3290",
+      "source": "全网实时下发",
+      "relation": "has_attribute",
+      "target": "策略更新在2-5分钟内完成",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "该机制，可以保证全网安全防护策略更新在2-5分钟之内完成，一键下发，快速下发，及时响应。",
+      "category": "attribute",
+      "raw_target": "策略更新在2-5分钟内完成"
+    },
+    {
+      "id": "cfb02db6",
+      "source": "安全策略管理系统",
+      "relation": "has_attribute",
+      "target": "承担安全防护策略总控角色",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "安全策略管理系统，承担着安全防护策略的总控角色。",
+      "category": "attribute",
+      "raw_target": "承担安全防护策略总控角色"
+    },
+    {
+      "id": "3d861b97",
+      "source": "安全策略的自定义制定模块",
+      "relation": "has_attribute",
+      "target": "快速构建自定义安全策略",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "通过安全策略的制定模块，可以快速的构建自定义安全策略，该功能特别是在应急响应场景下，针对暴露出的新型漏洞，能够做到快速响应、快速防护。",
+      "category": "capability",
+      "raw_target": "快速构建自定义安全策略"
+    },
+    {
+      "id": "ce0b8332",
+      "source": "安全策略的发布功能模块",
+      "relation": "has_attribute",
+      "target": "发布到生产环境配置集群",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "安全策略发布时，会发布到生产环境中的配置集群。",
+      "category": "architecture",
+      "raw_target": "发布到生产环境配置集群"
+    },
+    {
+      "id": "___timer--d0b74676",
+      "source": "定时器timer",
+      "relation": "has_attribute",
+      "target": "定期向配置集群询问策略更新",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "防护节点内部维护了一个定时器timer，会定时的向配管集群询问是否需要进程防护策略更新。",
+      "category": "attribute",
+      "raw_target": "定期向配置集群询问策略更新"
+    },
+    {
+      "id": "756072ad",
+      "source": "安全策略的测试验证模块",
+      "relation": "requires",
+      "target": "测试环境验证通过",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "新增或修改的安全策略发布到正式的生产环境中，会强制经过严格的工作流，即必须经过测试环境验证，且验证通过后才有可能进入到生产环境中。",
+      "category": "requirement",
+      "raw_target": "测试环境验证通过"
+    },
+    {
+      "id": "39789389",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "webshell防护采用纵深防御机制",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx",
+      "context": "Webshell的防护是一个纵深防御的机制，在请求检测阶段和响应检测阶段都有检测模块介入",
+      "category": "architecture",
+      "raw_target": "Webshell防护采用纵深防御机制"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 5440,
+    "output_tokens": 2173,
+    "total_tokens": 7613,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11530,
+    "finish_reason": "stop"
+  }
+}

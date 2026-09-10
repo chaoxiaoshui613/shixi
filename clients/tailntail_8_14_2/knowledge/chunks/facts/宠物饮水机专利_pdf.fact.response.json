@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "3723da08",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "宠物饮水器外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的宠物饮水器外观设计专利证书",
+      "category": "compliance"
+    },
+    {
+      "id": "d62c602c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "part_of",
+      "target": "东莞",
+      "confidence": "medium",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的宠物饮水器外观设计专利证书",
+      "category": "architecture"
+    },
+    {
+      "id": "0d70e4e7",
+      "source": "宠物喂水器",
+      "relation": "certifies",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的宠物饮水器外观设计专利证书",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 963,
+    "output_tokens": 190,
+    "total_tokens": 1153,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1967,
+    "finish_reason": "stop"
+  }
+}

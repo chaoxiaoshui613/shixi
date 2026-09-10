@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:多云bgp节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "上文：输、全球加速等技术，取代DNS解析确保服务的低延迟和高可靠。• - 取代DNS解析 • - 1000+多云BGP节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns解析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "上文：输、全球加速等技术，取代DNS解析确保服务的低延迟和高可靠。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:安全防御",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "安全防御",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "安全加速SDK不基于流量收费，套餐内兜底防御，极具性价比，用户无差别对待，均享受全力防御保障。• - 低防御成本 • - 高防御能力",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:网络安全",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "基于安全加速SDK，构建可信安全网络，杜绝未经认证的一切流量，有效解决针对APP的各类安全威胁，阻断非法入侵",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:精细化访问控制",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "提供精准访问控制能力，日均命中规则6000+次，日均访问量500w+，安全数据可视化展示，助力精准运营。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:数据可视化",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "数据可视化",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "安全数据可视化展示，助力精准运营。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:精准运营",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "精准运营",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "安全数据可视化展示，助力精准运营。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:competes_with:高防ip",
+      "source": "安全加速sdk",
+      "relation": "competes_with",
+      "target": "高防ip",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "接入前超大DDoS攻击，使用传统高防，防御成本高昂，防御效果差，CC几乎无解。接入安全加速SDK后，成功抵御黑客长达一个月的各种DDoS和CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:competes_with:高防",
+      "source": "安全加速sdk",
+      "relation": "competes_with",
+      "target": "高防",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "接入前超大DDoS攻击，使用传统高防，防御成本高昂，防御效果差，CC几乎无解。接入安全加速SDK后，成功抵御黑客长达一个月的各种DDoS和CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "antiddos-sdk",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "安全加速SDK中嵌入到APP的SDK组件，用于终端环境检测和应用安全管控。",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:is_a:拒绝服务攻击",
+      "source": "ddos攻击",
+      "relation": "is_a",
+      "target": "拒绝服务攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "分布式拒绝服务攻击，一种常见的网络攻击类型。",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击:is_a:拒绝服务攻击",
+      "source": "cc攻击",
+      "relation": "is_a",
+      "target": "拒绝服务攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "针对APP的大流量CC攻击，一种应用层DDoS攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "cc:synonym_of:cc攻击",
+      "source": "cc",
+      "relation": "synonym_of",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "CC — 挑战黑洞攻击，一种应用层DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:part_of:高防",
+      "source": "高防ip",
+      "relation": "part_of",
+      "target": "高防",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "高防 — 高防IP或高防服务",
+      "category": "relation"
+    },
+    {
+      "id": "多云bgp节点:part_of:多云",
+      "source": "多云bgp节点",
+      "relation": "part_of",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "跨多个云服务商的BGP网络节点",
+      "category": "relation"
+    },
+    {
+      "id": "多云bgp节点:depends_on:bgp",
+      "source": "多云bgp节点",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "跨多个云服务商的BGP网络节点",
+      "category": "relation"
+    },
+    {
+      "id": "dns解析:depends_on:dns",
+      "source": "dns解析",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "将域名转换为IP地址的过程。",
+      "category": "relation"
+    },
+    {
+      "id": "dns解析:depends_on:ip",
+      "source": "dns解析",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "将域名转换为IP地址的过程。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:游戏",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "游戏",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 7]",
+      "context": "接入安全加速SDK后，成功抵御黑客长达一个月的各种DDoS和CC攻击，峰值分别达1.8T和200万QPS以上，防御非常稳定。游戏接入至今完美防御各类攻击，稳定运营",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1501,
+    "output_tokens": 1062,
+    "total_tokens": 2563,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5500,
+    "finish_reason": "stop"
+  }
+}

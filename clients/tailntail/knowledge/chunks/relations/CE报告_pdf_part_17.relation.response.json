@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "electrostaticdischargeesd:depends_on:standard",
+      "source": "electrostaticdischargeesd",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "第1列为Electrostatic discharge (ESD)；第2列为EN 61000-4-2: 2009",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:standard",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "Electrical fast transient (EFT)；第2列为EN 61000-4-4: 2012",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:standard",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "Surge (Input a.c. power ports)；第2列为EN 61000-4-5: 2014+A1：2017",
+      "category": "relation"
+    },
+    {
+      "id": "electrostaticdischargeesd:is_a:emission",
+      "source": "electrostaticdischargeesd",
+      "relation": "is_a",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "EMISSION (EN 55014-1: 2017)为Electrostatic discharge (ESD)",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:is_a:emission",
+      "source": "electricalfasttransienteft",
+      "relation": "is_a",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "EMISSION (EN 55014-1: 2017)为Electrical fast transient (EFT)",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:is_a:emission",
+      "source": "surgeinputa.c.powerports",
+      "relation": "is_a",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "EMISSION (EN 55014-1: 2017)为Surge (Input a.c. power ports)",
+      "category": "relation"
+    },
+    {
+      "id": "electrostaticdischargeesd:depends_on:testresult",
+      "source": "electrostaticdischargeesd",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "第4列为PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:testresult",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "第4列为PASS",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:testresult",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 17]",
+      "context": "第4列为PASS",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1940,
+    "output_tokens": 577,
+    "total_tokens": 2517,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3639,
+    "finish_reason": "stop"
+  }
+}

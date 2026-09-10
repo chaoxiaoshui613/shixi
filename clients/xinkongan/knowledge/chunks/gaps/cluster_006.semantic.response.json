@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_006",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_006______0",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "秸秆焚烧检测算法支持哪些具体场景（如农田、林缘地带）？其检测精度、误报率及响应时间指标是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '秸秆焚烧' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______1",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "森林防火算法如何识别烟雾与明火？支持的最大监测距离、最小火源尺寸及告警延迟是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '森林防火' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________2",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "车辆违法监测覆盖哪些违法行为（如违停、压线、逆行）？各行为的抓拍准确率和证据链完整性如何保证？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '车辆违法监测' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________3",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "道路隐患排查算法能识别哪些具体隐患类型（如抛洒物、坑洼、动物闯入）？各类别的识别精度和最小可识别尺寸是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '道路隐患排查' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________4",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "消防通道占用检测如何区分临时停靠与长期占用？误报率如何控制？是否支持实时告警和证据留存？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '消防通道占用' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________5",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "人员聚集检测的判定阈值（如人数、密度）如何设置？在人群密集场景下的准确率和漏报率是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '人员聚集检测' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______6",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "工地监管覆盖哪些违规行为（如未戴安全帽、区域闯入）？检测精度和实时性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '工地监管' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______7",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "河堤养护算法监测哪些异常（如裂缝、渗漏、水位变化）？监测频率和预警机制是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '河堤养护' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______8",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "防盗巡查算法如何识别异常行为（如入侵、破坏）？支持哪些巡查路线规划和告警方式？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防盗巡查' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_______9",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "自进化引擎的数据采集-标注-训练-发布全链路自动化具体如何实现？各环节的耗时和人工介入点有哪些？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自进化引擎' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______10",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "全域感知的网格化覆盖如何实现？无人机巡航的航线规划、覆盖范围和实时数据传输机制是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全域感知' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______11",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "智能识别中AI算法初筛与多模态大模型复核的协作流程是怎样的？大模型复核的准确率和延迟指标如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能识别' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________12",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "事前预防风险前置具体包含哪些场景（如道路隐患、非法闯入、拥堵态势）？各场景的预警响应时间和处置流程如何？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '事前预防风险前置' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________13",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "事中处置高效管控涵盖哪些具体执法场景（如违法稽查、事故快处、秩序劝导）？各场景的自动化程度和人工介入点是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '事中处置高效管控' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________14",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "事后追溯全链可查支持哪些数据追溯维度（如时间、地点、人员）？数据保留期限和合规性如何保证？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '事后追溯全链可查' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_____ai___15",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "全栈自研AI算法覆盖的20+算法具体有哪些？各算法的适用场景和性能指标（如准确率、召回率）如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全栈自研AI算法' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________16",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "全自动执法闭环中违停连续取证、压线自动抓拍、合规水印叠加、数据自动上传的流程如何衔接？各环节的自动化程度和异常处理机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全自动执法闭环' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________17",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "国标级事故勘察如何符合GA/T49-2019标准？自动生成的勘察图包含哪些要素？精度和生成时间如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国标级事故勘察' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________18",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "智能指挥调度支持哪些航线绘制方式（自动/手动）？警情秒级下发的延迟指标和人机协同处置流程是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能指挥调度' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________19",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "全链路数据打通如何无缝对接交管集指平台？数据同步的实时性、安全性和私有化部署的具体方案是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路数据打通' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________20",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "功能操作智能指引支持哪些交互方式（如语音、文本）？知识库覆盖范围和更新机制如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '功能操作智能指引' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________21",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "多模态大模型支持哪些输入模态（图像、视频、文本）？在二次复核中的准确率和误报过滤能力如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多模态大模型' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______22",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "飞轮效应中算法精度如何随实战数据迭代优化？数据反馈闭环的具体流程和迭代周期是怎样的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '飞轮效应' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________23",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "数据资产化管理支持哪些检索维度（如时间、地点、类型）？自动生成的飞行报告包含哪些内容？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据资产化管理' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_________24",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "全流程合规审计记录哪些日志（操作、设备、告警）？审计数据的存储时长和合规性标准是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全流程合规审计' in cluster 'cluster_006'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1320,
+    "output_tokens": 1384,
+    "total_tokens": 2704,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12046
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "大数据分析:depends_on:大数据",
+      "source": "大数据分析",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "用户的访问及防护日志会实时上传至大数据平台，结合多年的互联网防护安全日志沉淀，对访问及防护日志进行大数据分析",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析:enhances:防护策略",
+      "source": "大数据分析",
+      "relation": "enhances",
+      "target": "防护策略",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "对访问及防护日志进行大数据分析，从日志中挖掘威胁情报、进行安全数据分析、运营数据分析，主动完善防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析:enhances:攻击溯源",
+      "source": "大数据分析",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "不断提高防护能力、攻击溯源能力、全景运营报告数据支持能力",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析:depends_on:设备信誉等级",
+      "source": "大数据分析",
+      "relation": "depends_on",
+      "target": "设备信誉等级",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "大数据分析可获取每个玩家的活跃度、终端到防护节点的网络链路、设备信誉等级等信息，给智能分析决策提供了重要参考",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析:enhances:攻击事件关联",
+      "source": "大数据分析",
+      "relation": "enhances",
+      "target": "攻击事件关联",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "海量的数据分析和攻击事件关联能力还能根据节点受攻击情况，进一步确定黑客抓包设备，精准隔离攻击设备",
+      "category": "relation"
+    },
+    {
+      "id": "攻击事件关联:enhances:攻击溯源",
+      "source": "攻击事件关联",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "海量的数据分析和攻击事件关联能力还能根据节点受攻击情况，进一步确定黑客抓包设备，精准隔离攻击设备，并为攻击溯源提供重要情报",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度系统:depends_on:ip",
+      "source": "智能调度系统",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "智能调度系统详细记录节点调度信息，因每个 IP节点属于每个终端独用资源，因此若被分配到的IP遭受攻击，根据调度信息可快速定位攻击设备",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度系统:enhances:攻击溯源",
+      "source": "智能调度系统",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "智能调度系统详细记录节点调度信息，因每个 IP节点属于每个终端独用资源，因此若被分配到的IP遭受攻击，根据调度信息可快速定位攻击设备，实时分析僵尸网络、C2控制端",
+      "category": "relation"
+    },
+    {
+      "id": "攻击溯源:depends_on:僵尸网络",
+      "source": "攻击溯源",
+      "relation": "depends_on",
+      "target": "僵尸网络",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "实时分析僵尸网络、C2控制端（C2家族、C2域名、C2IP），同时依靠威胁数据分析可以极大提升攻击溯源成功机率",
+      "category": "relation"
+    },
+    {
+      "id": "攻击溯源:depends_on:c2控制端",
+      "source": "攻击溯源",
+      "relation": "depends_on",
+      "target": "c2控制端",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "实时分析僵尸网络、C2控制端（C2家族、C2域名、C2IP），同时依靠威胁数据分析可以极大提升攻击溯源成功机率",
+      "category": "relation"
+    },
+    {
+      "id": "威胁数据分析:enhances:攻击溯源",
+      "source": "威胁数据分析",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 5]",
+      "context": "同时依靠威胁数据分析可以极大提升攻击溯源成功机率",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1087,
+    "output_tokens": 688,
+    "total_tokens": 1775,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3641,
+    "finish_reason": "stop"
+  }
+}

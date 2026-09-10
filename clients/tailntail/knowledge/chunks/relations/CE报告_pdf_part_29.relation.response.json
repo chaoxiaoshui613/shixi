@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "espi:part_of:r&s",
+      "source": "espi",
+      "relation": "part_of",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI",
+      "category": "relation"
+    },
+    {
+      "id": "env216:part_of:r&s",
+      "source": "env216",
+      "relation": "part_of",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "第2列为Artificial Mains；第3列为R&S；第4列为ENV216",
+      "category": "relation"
+    },
+    {
+      "id": "mts-imp-136:part_of:schwarzbeck",
+      "source": "mts-imp-136",
+      "relation": "part_of",
+      "target": "schwarzbeck",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136",
+      "category": "relation"
+    },
+    {
+      "id": "ez-emc:part_of:ez",
+      "source": "ez-emc",
+      "relation": "part_of",
+      "target": "ez",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "第2列为EMI Test Software；第3列为EZ；第4列为EZ-EMC",
+      "category": "relation"
+    },
+    {
+      "id": "espi:depends_on:ez-emc",
+      "source": "espi",
+      "relation": "depends_on",
+      "target": "ez-emc",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "测试设备列表中包含EMI Test Software和EMI Test Receiver，暗示接收机依赖软件进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "env216:depends_on:ez-emc",
+      "source": "env216",
+      "relation": "depends_on",
+      "target": "ez-emc",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "测试设备列表中包含EMI Test Software和Artificial Mains，暗示人工电源网络依赖软件进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "mts-imp-136:depends_on:ez-emc",
+      "source": "mts-imp-136",
+      "relation": "depends_on",
+      "target": "ez-emc",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "测试设备列表中包含EMI Test Software和10dB Attenuator，暗示衰减器依赖软件进行测试",
+      "category": "relation"
+    },
+    {
+      "id": "expandeduncertaintyulab:is_a:expandeduncertainty",
+      "source": "expandeduncertaintyulab",
+      "relation": "is_a",
+      "target": "expandeduncertainty",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "Expandeduncertainty (Ulab)为±0.510%，Ulab是实验室扩展不确定度，属于扩展不确定度的一种",
+      "category": "relation"
+    },
+    {
+      "id": "ucispr:is_a:expandeduncertainty",
+      "source": "ucispr",
+      "relation": "is_a",
+      "target": "expandeduncertainty",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "Expandeduncertainty(Ucispr)为N/A，Ucispr是CISPR规定的扩展不确定度，属于扩展不确定度的一种",
+      "category": "relation"
+    },
+    {
+      "id": "espi:depends_on:env216",
+      "source": "espi",
+      "relation": "depends_on",
+      "target": "env216",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "在传导骚扰测试中，EMI测试接收机与人工电源网络配合使用",
+      "category": "relation"
+    },
+    {
+      "id": "espi:depends_on:mts-imp-136",
+      "source": "espi",
+      "relation": "depends_on",
+      "target": "mts-imp-136",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 29]",
+      "context": "在传导骚扰测试中，EMI测试接收机与10dB衰减器配合使用",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2363,
+    "output_tokens": 643,
+    "total_tokens": 3006,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4578,
+    "finish_reason": "stop"
+  }
+}

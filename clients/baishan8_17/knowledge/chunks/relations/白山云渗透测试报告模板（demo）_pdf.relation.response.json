@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "渗透测试报告模板:part_of:白山云",
+      "source": "渗透测试报告模板",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "该文档是白山云科技提供的渗透测试报告模板（demo）",
+      "category": "relation"
+    },
+    {
+      "id": "测试声明:part_of:渗透测试报告模板",
+      "source": "测试声明",
+      "relation": "part_of",
+      "target": "渗透测试报告模板",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包含测试声明、概述、步骤、漏洞详情及安全建议等章节",
+      "category": "relation"
+    },
+    {
+      "id": "概述:part_of:渗透测试报告模板",
+      "source": "概述",
+      "relation": "part_of",
+      "target": "渗透测试报告模板",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包含测试声明、概述、步骤、漏洞详情及安全建议等章节",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞详情:part_of:渗透测试报告模板",
+      "source": "漏洞详情",
+      "relation": "part_of",
+      "target": "渗透测试报告模板",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包含测试声明、概述、步骤、漏洞详情及安全建议等章节",
+      "category": "relation"
+    },
+    {
+      "id": "安全建议:part_of:渗透测试报告模板",
+      "source": "安全建议",
+      "relation": "part_of",
+      "target": "渗透测试报告模板",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包含测试声明、概述、步骤、漏洞详情及安全建议等章节",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试报告模板:depends_on:渗透测试",
+      "source": "渗透测试报告模板",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "用于记录对XX公司XX系统的渗透测试过程与结果",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 671,
+    "output_tokens": 296,
+    "total_tokens": 967,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2235,
+    "finish_reason": "stop"
+  }
+}

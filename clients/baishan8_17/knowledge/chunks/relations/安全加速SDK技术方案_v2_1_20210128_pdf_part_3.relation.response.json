@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:sase",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "安全加速SDK基于SASE架构，天生具备WAF和业务安全防护能力。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:is_a:waf",
+      "source": "安全加速sdk",
+      "relation": "is_a",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "安全加速SDK基于SASE架构，天生具备WAF和业务安全防护能力。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备风险识别",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备风险识别",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "依托设备风险识别和可信访问，杜绝一切未经认证的流量",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "依托设备风险识别和可信访问，杜绝一切未经认证的流量",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:业务安全",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "安全加速SDK基于SASE架构，天生具备WAF和业务安全防护能力。依托设备风险识别和可信访问，杜绝一切未经认证的流量，可高效解决恶意注册、撞库、暴力破解、针对APP的大流量CC攻击、短信/验证码接口被刷、机器批量投票、灌水/恶意评论、渠道刷量作弊等业务问题。",
+      "category": "relation"
+    },
+    {
+      "id": "antiddos-sdk:part_of:安全加速sdk",
+      "source": "antiddos-sdk",
+      "relation": "part_of",
+      "target": "安全加速sdk",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "APP在集成AntiDDoS-SDK后，终端在启用APP应用时，全部业务数据在发送前会通过自研加密算法对数据进行加密处理",
+      "category": "relation"
+    },
+    {
+      "id": "业务数据:depends_on:自研加密算法",
+      "source": "业务数据",
+      "relation": "depends_on",
+      "target": "自研加密算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "全部业务数据在发送前会通过自研加密算法对数据进行加密处理",
+      "category": "relation"
+    },
+    {
+      "id": "节点:depends_on:全局恶意ip信誉库",
+      "source": "节点",
+      "relation": "depends_on",
+      "target": "全局恶意ip信誉库",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "未通过校验的连接会被丢弃，并且此次连接会被记录为非法连接并进入全局恶意IP信誉库",
+      "category": "relation"
+    },
+    {
+      "id": "业务数据:depends_on:节点",
+      "source": "业务数据",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "当数据传输至分布式节点后由节点进行数据解密及校验",
+      "category": "relation"
+    },
+    {
+      "id": "节点:depends_on:业务服务器",
+      "source": "节点",
+      "relation": "depends_on",
+      "target": "业务服务器",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "通过校验的数据会被转发至业务服务器",
+      "category": "relation"
+    },
+    {
+      "id": "数据加密传输:enhances:业务安全",
+      "source": "数据加密传输",
+      "relation": "enhances",
+      "target": "业务安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "加密数据在网络中进行传播时可防止数据遭受监听、嗅探，黑客无法抓包获取域名、URL、API等业务相关内容数据，无法做任何伪造和重放攻击请求。即使通过破解应用包获取URL也无法直接访问，可有效防护系统漏洞、恶意爬虫、薅羊毛等业务场景。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "安全加速SDK通过与防护节点建立加密隧道，接管客户端与服务器端网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:加密隧道",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "安全加速SDK通过与防护节点建立加密隧道，接管客户端与服务器端网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "加密隧道:depends_on:一链一密",
+      "source": "加密隧道",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "一链一密，对每一个TCP连接都会进行身份认证",
+      "category": "relation"
+    },
+    {
+      "id": "tcp连接校验:depends_on:一链一密",
+      "source": "tcp连接校验",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "一链一密，对每一个TCP连接都会进行身份认证，可准确识别攻击者与正常访客。非正常访客发送的数据包由于无法通过TCP连接校验而被直接丢弃",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:cc攻击防护",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "cc攻击防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "结合精准访问访问控制可实现CC100%识别防御，从根本上解决CC攻击问题，做到零误防、零漏防",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问访问控制:depends_on:tcp连接校验",
+      "source": "精准访问访问控制",
+      "relation": "depends_on",
+      "target": "tcp连接校验",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "非正常访客发送的数据包由于无法通过TCP连接校验而被直接丢弃，黑客更无法攻击到应用层业务，肉鸡仅可以使用一次便被精准识别，结合精准访问访问控制可实现CC100%识别防御",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加固:enhances:antiddos-sdk",
+      "source": "sdk安全加固",
+      "relation": "enhances",
+      "target": "antiddos-sdk",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "对AntiDDoS-SDK进行了高强度安全加固，防止黑客进行反编译、逆向分析",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加固:depends_on:反调试技术",
+      "source": "sdk安全加固",
+      "relation": "depends_on",
+      "target": "反调试技术",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "反调试技术可保障业务防护逻辑不被破解",
+      "category": "relation"
+    },
+    {
+      "id": "安全加固:is_a:sdk安全加固",
+      "source": "安全加固",
+      "relation": "is_a",
+      "target": "sdk安全加固",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 3]",
+      "context": "对AntiDDoS-SDK进行了高强度安全加固",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1973,
+    "output_tokens": 1207,
+    "total_tokens": 3180,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6030,
+    "finish_reason": "stop"
+  }
+}

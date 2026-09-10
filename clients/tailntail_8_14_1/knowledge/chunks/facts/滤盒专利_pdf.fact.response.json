@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "b699ec9c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利号zl_2022_3_0037951.1",
+      "confidence": "high",
+      "source_file": "滤盒专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的滤盒外观设计专利证书，专利号ZL 2022 3 0037951.1",
+      "category": "attribute",
+      "raw_target": "专利号ZL 2022 3 0037951.1"
+    },
+    {
+      "id": "e43fa292",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "滤盒外观设计专利申请",
+      "confidence": "high",
+      "source_file": "滤盒专利.pdf",
+      "context": "申请日2022年01月20日",
+      "category": "event",
+      "raw_target": "滤盒外观设计专利申请"
+    },
+    {
+      "id": "175ae970",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "滤盒外观设计专利授权公告",
+      "confidence": "high",
+      "source_file": "滤盒专利.pdf",
+      "context": "授权公告日2022年04月15日",
+      "category": "event",
+      "raw_target": "滤盒外观设计专利授权公告"
+    },
+    {
+      "id": "1e180200",
+      "source": "滤盒",
+      "relation": "has_attribute",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "滤盒专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的滤盒外观设计专利证书",
+      "category": "attribute",
+      "raw_target": "外观设计专利"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1223,
+    "output_tokens": 261,
+    "total_tokens": 1484,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2265,
+    "finish_reason": "stop"
+  }
+}

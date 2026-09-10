@@ -1,0 +1,272 @@
+{
+  "edges": [
+    {
+      "id": "颂量itniotech:depends_on:cpaas平台",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "颂量ITNIO TECH一站式CPaaS平台，将短信、语音等多种通信渠道集合在一起",
+      "category": "relation"
+    },
+    {
+      "id": "cpaas平台:part_of:云通讯",
+      "source": "cpaas平台",
+      "relation": "part_of",
+      "target": "云通讯",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "为企业提供智能认证、营销推广和信息通知等云通讯解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "智能路由:part_of:cpaas平台",
+      "source": "智能路由",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "断网自动重连:part_of:cpaas平台",
+      "source": "断网自动重连",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "防盗刷:part_of:cpaas平台",
+      "source": "防盗刷",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "加密存储:part_of:cpaas平台",
+      "source": "加密存储",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "sip中继:part_of:cpaas平台",
+      "source": "sip中继",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "自动生成统计报表:part_of:cpaas平台",
+      "source": "自动生成统计报表",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "api:part_of:cpaas平台",
+      "source": "api",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "支持API接入方式",
+      "category": "relation"
+    },
+    {
+      "id": "国际语音:part_of:cpaas平台",
+      "source": "国际语音",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "颂量ITNIO TECH一站式CPaaS平台，将短信、语音等多种通信渠道集合在一起",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:is_a:国际语音",
+      "source": "云呼叫中心",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 云呼叫中心 网页端话机，人工拨打电话或系统自动外呼号码人工接听外呼成功的通话",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:is_a:国际语音",
+      "source": "语音群呼",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 语音群呼 自行上传的录音文件进行批量外呼",
+      "category": "relation"
+    },
+    {
+      "id": "did全球虚拟号码:is_a:国际语音",
+      "source": "did全球虚拟号码",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 DID号码 号码自带线路",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:is_a:国际语音",
+      "source": "ai语音",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 AI语音 机器人代替人工打电话",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:is_a:国际语音",
+      "source": "语音验证码",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 语音验证码 通过语音电话的形式播报验证码",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:depends_on:智能路由",
+      "source": "语音验证码",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "语音验证码 短信、语音 智能切换验证方式 智能调度 多通道",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:depends_on:api",
+      "source": "语音验证码",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "语音验证码 对接方式 API",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:depends_on:sip中继",
+      "source": "云呼叫中心",
+      "relation": "depends_on",
+      "target": "sip中继",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "云呼叫中心 对接方式 SIP/API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:depends_on:api",
+      "source": "语音群呼",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "语音群呼 对接方式 API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "did全球虚拟号码:depends_on:sip中继",
+      "source": "did全球虚拟号码",
+      "relation": "depends_on",
+      "target": "sip中继",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "DID号码 对接方式 SIP/API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:depends_on:sip中继",
+      "source": "ai语音",
+      "relation": "depends_on",
+      "target": "sip中继",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "AI语音 对接方式 SIP/API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:depends_on:api",
+      "source": "ai语音",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "AI语音 对接方式 SIP/API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:depends_on:cpaas平台",
+      "source": "语音验证码",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "语音验证码 短信、语音 智能切换验证方式 智能调度 多通道 智能简化对接代码",
+      "category": "relation"
+    },
+    {
+      "id": "金融科技:depends_on:cpaas平台",
+      "source": "金融科技",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "主要行业 金融科技 跨境电商 出海游戏 社交泛娱乐 国际物流 终端制造",
+      "category": "relation"
+    },
+    {
+      "id": "跨境电商:depends_on:cpaas平台",
+      "source": "跨境电商",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "主要行业 金融科技 跨境电商 出海游戏 社交泛娱乐 国际物流 终端制造",
+      "category": "relation"
+    },
+    {
+      "id": "社交泛娱乐:depends_on:cpaas平台",
+      "source": "社交泛娱乐",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "主要行业 金融科技 跨境电商 出海游戏 社交泛娱乐 国际物流 终端制造",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1209,
+    "output_tokens": 1420,
+    "total_tokens": 2629,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8452,
+    "finish_reason": "stop"
+  }
+}

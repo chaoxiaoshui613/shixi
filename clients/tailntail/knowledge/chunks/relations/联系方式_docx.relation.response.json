@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "tailntail宠物用品旗舰店:part_of:天猫",
+      "source": "tailntail宠物用品旗舰店",
+      "relation": "part_of",
+      "target": "天猫",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "天猫旗舰店：TAILNTAIL宠物用品旗舰店",
+      "category": "relation"
+    },
+    {
+      "id": "tailntail宠物用品旗舰店:part_of:电商渠道",
+      "source": "tailntail宠物用品旗舰店",
+      "relation": "part_of",
+      "target": "电商渠道",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "电商渠道：陈女士 18028222607 店铺：天猫旗舰店：TAILNTAIL宠物用品旗舰店",
+      "category": "relation"
+    },
+    {
+      "id": "公司地址:part_of:东莞",
+      "source": "公司地址",
+      "relation": "part_of",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "联系方式.docx",
+      "context": "公司地址：广东省东莞市万江街道坝新路177号2栋",
+      "category": "relation"
+    },
+    {
+      "id": "公司电话:0769-22283585:part_of:公司地址",
+      "source": "公司电话:0769-22283585",
+      "relation": "part_of",
+      "target": "公司地址",
+      "confidence": "medium",
+      "source_file": "联系方式.docx",
+      "context": "公司电话：0769-22283585 公司地址：广东省东莞市万江街道坝新路177号2栋",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1393,
+    "output_tokens": 276,
+    "total_tokens": 1669,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2593,
+    "finish_reason": "stop"
+  }
+}

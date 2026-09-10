@@ -1,0 +1,272 @@
+{
+  "edges": [
+    {
+      "id": "精细化访问控制:depends_on:匹配字段",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "精准访问控制支持的匹配字段及逻辑 表格：匹配字段 字段描述 匹配逻辑 URL 访问请求的 URL 地址...",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:depends_on:匹配逻辑",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "匹配逻辑",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "精准访问控制支持的匹配字段及逻辑 表格：匹配字段 字段描述 匹配逻辑 URL 访问请求的 URL 地址...",
+      "category": "relation"
+    },
+    {
+      "id": "url:part_of:匹配字段",
+      "source": "url",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "表格：匹配字段 字段描述 匹配逻辑 URL 访问请求的 URL 地址 包含不包含等于不等于",
+      "category": "relation"
+    },
+    {
+      "id": "ip:part_of:匹配字段",
+      "source": "ip",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "表格：匹配字段 字段描述 匹配逻辑 URL 访问请求的 URL 地址 包含不包含等于不等于 IP 访问请求的来源IP，支持填写IP或IP段 等于不等于",
+      "category": "relation"
+    },
+    {
+      "id": "referer:part_of:匹配字段",
+      "source": "referer",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "表格：匹配字段 字段描述 匹配逻辑 URL 访问请求的 URL 地址 包含不包含等于不等于 IP 访问请求的来源IP，支持填写IP或IP段 等于不等于 Referer 访问请求的来源网址，即该访问请求是从哪个页面跳转产生的 包含不包含不存在长度大于长度等于长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "来路域名:part_of:匹配字段",
+      "source": "来路域名",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "来路域名 访客通过该域名搜索或浏览目标域名 等于不等于",
+      "category": "relation"
+    },
+    {
+      "id": "访客区域:part_of:匹配字段",
+      "source": "访客区域",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "访客区域 访客所在区域 属于不属于",
+      "category": "relation"
+    },
+    {
+      "id": "ua:part_of:匹配字段",
+      "source": "ua",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "User-Agent 发起访问请求的客户端的浏览器标识、渲染引擎标识和版本信息等浏览器相关信息 包含不包含等于不等于不存在长度大于长度等于长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "url请求参数:part_of:匹配字段",
+      "source": "url请求参数",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "URL 请求参数 URL地址中的参数部分，包括 Host、Content-Type、Cookie、Content-Length 等 包含不包含等于不等于不存在长度大于长度等于长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "post请求参数:part_of:匹配字段",
+      "source": "post请求参数",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "POST 请求参数 请求的 content-type 为x-www-form-urlencoded 时，请求Body 里的参数键值对 包含不包含等于不等于不存在长度大于长度等于长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "url查询字符串:part_of:匹配字段",
+      "source": "url查询字符串",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "URL 查询字符串 URL 查询字符串：请求URL“？”之后的部分，如a=1&b=2 包含不包含等于不等于不存在长度大于长度等于长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "请求头:part_of:匹配字段",
+      "source": "请求头",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "请求头 HTTP 请求头部字段，可指定某一个字段设置策略 包含不包含等于不等于不存在长度大于",
+      "category": "relation"
+    },
+    {
+      "id": "请求时间:part_of:匹配字段",
+      "source": "请求时间",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "请求时间 访问云安全节点的请求 长度等于 长度小于 属于 不属于",
+      "category": "relation"
+    },
+    {
+      "id": "请求方法:part_of:匹配字段",
+      "source": "请求方法",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "请求方法 发起时间 访问云安全节点的请求 方法，如 HEAD、GET、 等于 不等于",
+      "category": "relation"
+    },
+    {
+      "id": "请求协议:part_of:匹配字段",
+      "source": "请求协议",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "请求协议 POST、PUT等 访问云安全节点的请求 协议，如HTTP、HTTPS、 Websocket 等 属于 不属于",
+      "category": "relation"
+    },
+    {
+      "id": "设备类型:part_of:匹配字段",
+      "source": "设备类型",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "设备类型 访问云安全节点的终端 应用类型，如 QQ 浏览 器、微信浏览器、PC浏 览器等 等于 不等于",
+      "category": "relation"
+    },
+    {
+      "id": "ip类型:part_of:匹配字段",
+      "source": "ip类型",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "IP类型 访问云安全节点的客户 端IP的属性，如搜索引 擎、合作伙伴、IDC、僵 等于 不等于",
+      "category": "relation"
+    },
+    {
+      "id": "后缀:part_of:匹配字段",
+      "source": "后缀",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "后缀 尸网络等 请求 URL 的文件名后缀， 如jpg、png、css、php等 等于 不等于",
+      "category": "relation"
+    },
+    {
+      "id": "端口:part_of:匹配字段",
+      "source": "端口",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "服务端口 请求的云安全节点的服 务器端口，如 80，443 等于 不等于",
+      "category": "relation"
+    },
+    {
+      "id": "ip请求频率:part_of:匹配字段",
+      "source": "ip请求频率",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "IP请求频率 单IP 单 URL 请求频率 客户端发出请求的频率 客户端发出单个 URL 的 • 大于 X秒Y次",
+      "category": "relation"
+    },
+    {
+      "id": "单ip单url请求频率:synonym_of:ip请求频率",
+      "source": "单ip单url请求频率",
+      "relation": "synonym_of",
+      "target": "ip请求频率",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "IP请求频率 单IP 单 URL 请求频率 客户端发出请求的频率 客户端发出单个 URL 的 • 大于 X秒Y次",
+      "category": "relation"
+    },
+    {
+      "id": "url查询字符串:part_of:url",
+      "source": "url查询字符串",
+      "relation": "part_of",
+      "target": "url",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "URL 查询字符串：请求URL“？”之后的部分，如a=1&b=2",
+      "category": "relation"
+    },
+    {
+      "id": "url请求参数:part_of:url",
+      "source": "url请求参数",
+      "relation": "part_of",
+      "target": "url",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "URL 请求参数 URL地址中的参数部分，包括 Host、Content-Type、Cookie、Content-Length 等",
+      "category": "relation"
+    },
+    {
+      "id": "请求协议:depends_on:http2",
+      "source": "请求协议",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "请求协议 POST、PUT等 访问云安全节点的请求 协议，如HTTP、HTTPS、 Websocket 等 属于 不属于",
+      "category": "relation"
+    },
+    {
+      "id": "请求协议:depends_on:https",
+      "source": "请求协议",
+      "relation": "depends_on",
+      "target": "https",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "请求协议 POST、PUT等 访问云安全节点的请求 协议，如HTTP、HTTPS、 Websocket 等 属于 不属于",
+      "category": "relation"
+    },
+    {
+      "id": "请求协议:depends_on:websocket",
+      "source": "请求协议",
+      "relation": "depends_on",
+      "target": "websocket",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 16]",
+      "context": "请求协议 POST、PUT等 访问云安全节点的请求 协议，如HTTP、HTTPS、 Websocket 等 属于 不属于",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1680,
+    "output_tokens": 1612,
+    "total_tokens": 3292,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8187,
+    "finish_reason": "stop"
+  }
+}

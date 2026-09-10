@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "存储型xss:is_a:跨站类",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 11]",
+      "context": "安全通信测评为跨站类；不安全的HTTP协议为存储型XSS；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:is_a:跨站类",
+      "source": "反射型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 11]",
+      "context": "安全通信测评为反射型XSS；不安全的HTTP协议为中。",
+      "category": "relation"
+    },
+    {
+      "id": "dom型xss:is_a:跨站类",
+      "source": "dom型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 11]",
+      "context": "安全通信测评为DOM型XSS；不安全的HTTP协议为中。",
+      "category": "relation"
+    },
+    {
+      "id": "csrf跨站:is_a:跨站类",
+      "source": "csrf跨站",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 11]",
+      "context": "安全通信测评为CSRF跨站；不安全的HTTP协议为中。",
+      "category": "relation"
+    },
+    {
+      "id": "ssrf服务器端请求伪造:is_a:跨站类",
+      "source": "ssrf服务器端请求伪造",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 11]",
+      "context": "安全通信测评为SSRF服务器端请求伪造；不安全的HTTP协议为中。",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的http协议:depends_on:http2",
+      "source": "不安全的http协议",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 11]",
+      "context": "不安全的HTTP协议为高。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:app类-渗透测试检查项",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "app类-渗透测试检查项",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 11]",
+      "context": "APP类-渗透测试检查项",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 915,
+    "output_tokens": 414,
+    "total_tokens": 1329,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2094,
+    "finish_reason": "stop"
+  }
+}

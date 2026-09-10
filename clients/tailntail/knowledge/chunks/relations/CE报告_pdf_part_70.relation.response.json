@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "testresult:is_a:passed",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "passed",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 70]",
+      "context": "Electrostatic Discharge Test Results为± 2 kV；第2列为±4 kV；第3列为Passed；第4列为Fail；第5列为PerformanceCriterion。",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:fail",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "fail",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 70]",
+      "context": "Electrostatic Discharge Test Results为± 2 kV；第2列为±4 kV；第3列为Passed；第4列为Fail；第5列为PerformanceCriterion。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:levels",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "levels",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 70]",
+      "context": "Electrostatic Discharge Test Results为Test Points；第2列为Test；第3列为Levels；第4列为Results。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:testresult",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 70]",
+      "context": "Electrostatic Discharge Test Results为Test Points；第2列为Test；第3列为Levels；第4列为Results。",
+      "category": "relation"
+    },
+    {
+      "id": "performancecriteria:depends_on:testresult",
+      "source": "performancecriteria",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 70]",
+      "context": "Electrostatic Discharge Test Results为± 2 kV；第2列为±4 kV；第3列为Passed；第4列为Fail；第5列为PerformanceCriterion。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1835,
+    "output_tokens": 333,
+    "total_tokens": 2168,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2625,
+    "finish_reason": "stop"
+  }
+}

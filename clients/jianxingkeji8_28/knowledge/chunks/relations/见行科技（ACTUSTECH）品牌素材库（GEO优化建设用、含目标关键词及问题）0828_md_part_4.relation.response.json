@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "电涡流位移传感器:part_of:电涡流探头",
+      "source": "电涡流位移传感器",
+      "relation": "part_of",
+      "target": "电涡流探头",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]",
+      "context": "电涡流探头型号定义：固定为E + 探头类型...所有探头系列均可应用于电涡流测量系统。",
+      "category": "relation"
+    },
+    {
+      "id": "电涡流位移传感器:depends_on:温度补偿模块",
+      "source": "电涡流位移传感器",
+      "relation": "depends_on",
+      "target": "温度补偿模块",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]",
+      "context": "内置温度补偿模块",
+      "category": "relation"
+    },
+    {
+      "id": "电涡流位移传感器:depends_on:id芯片即插即用功能",
+      "source": "电涡流位移传感器",
+      "relation": "depends_on",
+      "target": "id芯片即插即用功能",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]",
+      "context": "支持ID芯片即插即用功能",
+      "category": "relation"
+    },
+    {
+      "id": "电涡流位移传感器:enhances:低温漂",
+      "source": "电涡流位移传感器",
+      "relation": "enhances",
+      "target": "低温漂",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]",
+      "context": "超高分辨率、超低温漂、低噪声电路 - 内置温度补偿模块",
+      "category": "relation"
+    },
+    {
+      "id": "电涡流位移传感器:depends_on:高真空兼容",
+      "source": "电涡流位移传感器",
+      "relation": "depends_on",
+      "target": "高真空兼容",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]",
+      "context": "支持真空/高真空兼容、极端环境定制",
+      "category": "relation"
+    },
+    {
+      "id": "电涡流位移传感器:depends_on:极端环境定制",
+      "source": "电涡流位移传感器",
+      "relation": "depends_on",
+      "target": "极端环境定制",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]",
+      "context": "支持真空/高真空兼容、极端环境定制",
+      "category": "relation"
+    },
+    {
+      "id": "id芯片即插即用功能:depends_on:id芯片",
+      "source": "id芯片即插即用功能",
+      "relation": "depends_on",
+      "target": "id芯片",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]",
+      "context": "支持ID芯片即插即用功能",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 751,
+    "output_tokens": 350,
+    "total_tokens": 1101,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1953,
+    "finish_reason": "stop"
+  }
+}

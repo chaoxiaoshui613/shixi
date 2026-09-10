@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_035",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_035________0",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What specific techniques or algorithms are used to detect and mitigate channel traffic fraud, and what are the key performance indicators for measuring detection accuracy?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渠道刷量作弊' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035________1",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the technical specifications of the self-developed encryption algorithm (e.g., key length, block size, mode of operation) and how does it compare to industry-standard algorithms like AES in terms of security and performance?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自研加密算法' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_____ip____2",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "How is the global malicious IP reputation database updated in real-time, and what criteria are used to classify an IP as malicious?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全局恶意IP信誉库' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_tcp_____3",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What specific authentication mechanisms are used in TCP connection validation (e.g., SYN cookies, challenge-response), and how do they prevent spoofing and replay attacks?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP连接校验' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035__________4",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the specific algorithms or rules used for precise access control to identify and mitigate CC attacks, and how do they differentiate between legitimate and malicious traffic?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精准访问访问控制' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_sdk_____5",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What specific hardening techniques are applied to the AntiDDoS-SDK (e.g., code obfuscation, integrity checks, anti-tampering) and how do they protect against reverse engineering?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SDK安全加固' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_____6",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the common methods used to decompile the SDK, and what specific countermeasures are in place to prevent or hinder decompilation?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反编译' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035______7",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the typical goals of reverse engineering the SDK, and what specific protections are implemented to mitigate the risk of successful reverse engineering?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '逆向分析' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_______8",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What specific anti-debugging techniques are used (e.g., ptrace detection, timing checks, debugger detection) and how effective are they against common debugging tools?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反调试技术' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035______9",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the inputs and decision logic of the scheduling algorithm for allocating service nodes based on terminal reputation and attack conditions, and how does it balance load and security?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '调度算法' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_bgp_____10",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the performance characteristics of BGP acceleration nodes (e.g., latency reduction, throughput) and how are they deployed across different geographic regions?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'BGP加速节点' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_______11",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "How is the device reputation value calculated, what factors contribute to it (e.g., historical behavior, device fingerprint), and what is the range of possible values?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备信誉值' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035______12",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "How are fake nodes deployed and integrated into the network to mislead attackers, and what mechanisms ensure they do not affect legitimate traffic?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '虚假节点' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035________13",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What specific technologies are used for cross-border acceleration (e.g., dedicated lines, CDN, protocol optimization) and what are the typical performance improvements for international users?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨国跨境加速' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_dns___14",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What is the TTL strategy for DNS caching, and how does it balance resolution speed with the need to reflect changes in IP reputation or node availability?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DNS缓存' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_______15",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What specific data sources and analytical models are used in big data analysis to enhance attack tracing and event correlation, and what is the processing latency?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大数据分析' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035______16",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the key steps and data sources used in attack tracing to identify the true source of an attack, and how accurate is the attribution?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击溯源' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035________17",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the defined levels of device reputation (e.g., trusted, suspicious, malicious) and what actions are taken for each level?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备信誉等级' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035________18",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "How are attack events correlated with risk terminals, and what specific algorithms or heuristics are used to establish the association?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击事件关联' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035______19",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What are the common characteristics of botnets used in attacks, and how does the system detect and mitigate botnet traffic?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '僵尸网络' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_c2____20",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "How are C2 servers identified and tracked, and what techniques are used to disrupt communication between bots and C2 servers?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'C2控制端' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035________21",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What specific threat data sources are analyzed (e.g., malware signatures, attack patterns) and how does this analysis improve attack tracing accuracy?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '威胁数据分析' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035________22",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What constitutes independent user information (e.g., device ID, IP, cookies) and how is it used to distinguish unique users in analytics?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '独立用户信息' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035_______23",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "What metrics are used to measure player activity (e.g., login frequency, session length, in-game actions) and how are they aggregated?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '玩家活跃度' in cluster 'cluster_035'"
+    },
+    {
+      "id": "semantic_cluster_035________24",
+      "gap_id": "semantic_cluster_035_cluster_035",
+      "question": "How is user online duration measured (e.g., session-based, cumulative) and what are the typical thresholds for classifying user engagement?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户在线时长' in cluster 'cluster_035'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1171,
+    "output_tokens": 1377,
+    "total_tokens": 2548,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10641
+  }
+}

@@ -1,0 +1,44 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.gap_detection.orchestrator --client-dir E:\work\doc2geo\clients\tailntail_8_14_1 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Knowledge Gap Detection — tailntail_8_14_1
+============================================================
+
+[0] Loaded graph: 185 entities, 495 edges
+
+[1/4] Detecting structural gaps...
+  258 structural gap(s) found
+    low_connectivity              :   94
+    missing_variant               :  140
+    no_semantic_relations         :   24
+    severity=low    :  140
+    severity=medium :  118
+
+[2/4] Generating client questions...
+  258 question(s) from structural gaps
+
+[3/4] Semantic gap analysis via LLM...
+  10 entity cluster(s)
+  [1/10] cluster 1/10 (product, 25 entities) ... cached (32 questions)
+  [2/10] cluster 2/10 (product, 25 entities) ... cached (25 questions)
+  [3/10] cluster 3/10 (product, 13 entities) ... cached (21 questions)
+  [4/10] cluster 4/10 (concept, 25 entities) ... cached (25 questions)
+  [5/10] cluster 5/10 (concept, 25 entities) ... cached (25 questions)
+  [6/10] cluster 6/10 (concept, 25 entities) ... cached (25 questions)
+  [7/10] cluster 7/10 (concept, 14 entities) ... cached (15 questions)
+  [8/10] cluster 8/10 (acronym, 11 entities) ... cached (12 questions)
+  [9/10] cluster 9/10 (jargon, 4 entities) ... cached (10 questions)
+  [10/10] cluster 10/10 (contact, 1 entities) ... cached (15 questions)
+
+  Total semantic questions: 205
+  Token cost — Input: 9,846, Output: 10,448
+
+[4/4] Building gap report...
+  Saved: E:\work\doc2geo\clients\tailntail_8_14_1\knowledge\knowledge_gaps.json
+
+--- Summary ---
+  Structural gaps: 258
+  Client questions: 463
+  High priority: 0
+  Time: 0s
+Done. -> knowledge_gaps.json

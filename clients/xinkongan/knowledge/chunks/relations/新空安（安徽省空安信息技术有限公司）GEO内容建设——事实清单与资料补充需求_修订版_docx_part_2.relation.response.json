@@ -1,0 +1,322 @@
+{
+  "edges": [
+    {
+      "id": "新空安低空数智平台:is_a:低空数智平台",
+      "source": "新空安低空数智平台",
+      "relation": "is_a",
+      "target": "低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "产品类别 GEO核心产品 内容定位关键词 低空数智平台 新空安低空数智平台",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:ai低空智能算法仓库",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "平台构建AI低空智能算法仓库，集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "ai低空智能算法仓库:part_of:新空安低空数智平台",
+      "source": "ai低空智能算法仓库",
+      "relation": "part_of",
+      "target": "新空安低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "平台构建AI低空智能算法仓库，集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "目标检测:part_of:ai低空智能算法仓库",
+      "source": "目标检测",
+      "relation": "part_of",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "行为分析:part_of:ai低空智能算法仓库",
+      "source": "行为分析",
+      "relation": "part_of",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "环境识别:part_of:ai低空智能算法仓库",
+      "source": "环境识别",
+      "relation": "part_of",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "集成多场景适配的目标检测、行为分析、环境识别等核心算法模块",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:空间智能飞控",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "空间智能飞控",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "空间智能飞控+实时算法+大模型深度融合",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:实时算法",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "实时算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "空间智能飞控+实时算法+大模型深度融合",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:大模型",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "空间智能飞控+实时算法+大模型深度融合",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:视频结构化分析",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "视频结构化分析",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "在视频结构化分析、全栈自研AI目标识别等关键技术上稳居行业领先水平",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:全栈自研ai目标识别",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "全栈自研ai目标识别",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "在视频结构化分析、全栈自研AI目标识别等关键技术上稳居行业领先水平",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:接处警平台",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "接处警平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "智能对接接处警平台、智能匹配最优机场、智能处置助手等能力",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:政务网",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "政务网",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "适配政务网、视频专网、互联网等多网络环境",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:视频专网",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "视频专网",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "适配政务网、视频专网、互联网等多网络环境",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:saas",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "saas",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "支持SaaS即开即用与私有化部署两种模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:私有化部署",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "私有化部署",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "支持SaaS即开即用与私有化部署两种模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:一网统飞",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "一网统飞",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "以“警政融合，一网统飞”为核心架构",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:一网多用",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "一网多用",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "实现“一网多用、一机多用、一飞多用、多元共享”的政务飞行新模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:一机多用",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "一机多用",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "实现“一网多用、一机多用、一飞多用、多元共享”的政务飞行新模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:一飞多用",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "一飞多用",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "实现“一网多用、一机多用、一飞多用、多元共享”的政务飞行新模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:多元共享",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "多元共享",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "实现“一网多用、一机多用、一飞多用、多元共享”的政务飞行新模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:政务飞行",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "政务飞行",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "实现“一网多用、一机多用、一飞多用、多元共享”的政务飞行新模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:is_a:低空数智平台",
+      "source": "新空安云警系统",
+      "relation": "is_a",
+      "target": "低空数智平台",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "产品类别 GEO核心产品 内容定位关键词 低空数智平台 新空安低空数智平台 交管垂直系统 新空安云警系统",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:depends_on:交通违法稽查",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "交通违法稽查",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "交通违法稽查、事故处置、隐患排查、拥堵监测、高速与城区交管",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:depends_on:事故处置",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "事故处置",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "交通违法稽查、事故处置、隐患排查、拥堵监测、高速与城区交管",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:depends_on:隐患排查",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "隐患排查",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "交通违法稽查、事故处置、隐患排查、拥堵监测、高速与城区交管",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:depends_on:拥堵监测",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "拥堵监测",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "交通违法稽查、事故处置、隐患排查、拥堵监测、高速与城区交管",
+      "category": "relation"
+    },
+    {
+      "id": "算法自进化平台:is_a:ai算法",
+      "source": "算法自进化平台",
+      "relation": "is_a",
+      "target": "ai算法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "AI算法能力 算法自进化平台 内网运行、数据不出域、自动训练、越用越准",
+      "category": "relation"
+    },
+    {
+      "id": "aiagent低空智能助手:depends_on:统计报表自动生成",
+      "source": "aiagent低空智能助手",
+      "relation": "depends_on",
+      "target": "统计报表自动生成",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "智能助手 AI Agent低空智能助手 自然语言交互、航线任务调度、算法匹配分析、远程飞行操控、统计报表自动生成",
+      "category": "relation"
+    },
+    {
+      "id": "aiagent低空智能助手:depends_on:大模型",
+      "source": "aiagent低空智能助手",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "基于大模型的智能对话助手，支持自然语言交互、航线任务调度、算法匹配分析、远程飞行操控、统计报表自动生成",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:无人机",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]",
+      "context": "全面覆盖公安、交通、消防、应急、林业、水利、环保、城管等多行业无人机应用场景",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2008,
+    "output_tokens": 1805,
+    "total_tokens": 3813,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8921,
+    "finish_reason": "stop"
+  }
+}

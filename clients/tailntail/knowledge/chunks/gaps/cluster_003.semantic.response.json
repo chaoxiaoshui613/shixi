@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_003_fsp40_0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "FSP40频谱分析仪的关键技术指标（如频率范围、分辨率带宽、相位噪声、显示平均噪声电平）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FSP40' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_broadbandpreamplifier_1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "宽带前置放大器的主要功能是什么，它通常用于哪些测试场景（如EMC预兼容测试、信号增强）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'BroadbandPreamplifier' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_bp-01m18g_2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "BP-01M18G宽带前置放大器的频率范围、增益、噪声系数和最大输入功率等关键参数是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'BP-01M18G' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_rfcable-r03m_3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "RFCable-R03m射频电缆的特性阻抗、频率范围、插入损耗和最大承受功率是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RFCable-R03m' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_jyebao_4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "JyeBao作为射频电缆制造商，其产品线中除了RG142外还有哪些型号，以及这些电缆的典型应用场景是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'JyeBao' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_rg142_5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "RG142射频电缆的特性阻抗、频率范围、衰减特性和适用连接器类型是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RG142' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_rfcable-high_6",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "高频射频电缆通常指频率范围在多少以上的电缆，其与普通射频电缆的主要区别是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RFCable-HIGH' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_suhner_7",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "SUHNER作为高频射频电缆制造商，其产品系列（如SUCOFLEX）中还有哪些型号，以及这些电缆的典型应用领域是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SUHNER' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sucoflex106_8",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "SUCOFLEX106高频射频电缆的频率范围、插入损耗、相位稳定性和机械弯曲半径等关键参数是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SUCOFLEX106' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_blackplasticshell_9",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "黑色塑料外壳在送检样品中起什么作用，其材质和阻燃等级是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Blackplasticshell' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_whiteplastic_10",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "白色塑料部件在送检样品中的具体功能是什么，其材质和耐热性能如何？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'whiteplastic' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_button_11",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "按钮在送检样品中的功能是什么，其电气规格（如额定电压、电流）和机械寿命是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Button' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_metalspring_12",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "金属弹簧在送检样品中的用途是什么，其材质、线径和弹性系数等参数是多少？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'metalspring' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_ic_13",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "集成电路在送检样品中的具体功能是什么，其型号、封装和工作电压范围是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IC' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_diode_14",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "二极管在送检样品中的用途是什么，其型号、最大反向电压和正向电流等参数是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Diode' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_chipsofresistance_15",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "电阻芯片的阻值范围、精度和功率额定值是多少，它们在送检样品中的具体作用是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Chipsofresistance' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_chipsofcapacitance_16",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "电容芯片的容值范围、耐压和温度系数是多少，它们在送检样品中的具体作用是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Chipsofcapacitance' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_pcb_17",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "印刷电路板的层数、材质、厚度和表面处理工艺是什么，其设计如何支持送检样品的整体功能？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PCB' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____________18",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "这种可伸缩调节的夹取器的具体应用场景是什么（如宠物用品、工业夹持），其伸缩调节范围和夹持力是多少？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种可伸缩调节的夹取器' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_zl202122674553_3_19",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "专利号ZL202122674553.3对应的专利类型（实用新型）和授权日期是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ZL202122674553.3' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_________________20",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "东莞市优普宠爱电子科技有限公司的主要产品线有哪些，其研发能力和市场定位如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '东莞市优普宠爱电子科技有限公司' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_cn216130039u_21",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "授权公告号CN216130039U对应的专利名称和授权公告日期是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CN216130039U' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_________22",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "国家知识产权局在专利审查过程中通常需要多长时间，其审查流程的关键环节有哪些？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国家知识产权局' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____23",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "班尉翔作为发明人，其专业背景和在该专利中的具体贡献是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '班尉翔' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______________24",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "这种可旋转排污的宠物饮水器的具体功能和工作原理是什么，其与现有宠物饮水器相比有哪些创新点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种可旋转排污的宠物饮水器' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1140,
+    "output_tokens": 1271,
+    "total_tokens": 2411,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10328
+  }
+}

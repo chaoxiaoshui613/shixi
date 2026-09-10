@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "measure-ment:depends_on:test",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 13]",
+      "context": "The measurement uncertainty was calculated for all measurements listed in this test report",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:electromagneticcompatibility",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "electromagneticcompatibility",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 13]",
+      "context": "Uncertainty in EMC Measurements",
+      "category": "relation"
+    },
+    {
+      "id": "manufacturer:depends_on:testresult",
+      "source": "manufacturer",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 13]",
+      "context": "The manufacturer has the sole responsibility of continued compliance of the device",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1129,
+    "output_tokens": 138,
+    "total_tokens": 1267,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1343,
+    "finish_reason": "stop"
+  }
+}

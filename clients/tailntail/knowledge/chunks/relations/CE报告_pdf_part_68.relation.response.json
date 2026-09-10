@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "pst:depends_on:reading",
+      "source": "pst",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "表格中Pst列对应的Reading 1值为0.096，表明Pst测量基于读取值",
+      "category": "relation"
+    },
+    {
+      "id": "dmax:depends_on:reading",
+      "source": "dmax",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "表格中dmax列对应的Reading 1值为0.024，表明DMAX测量基于读取值",
+      "category": "relation"
+    },
+    {
+      "id": "tmax:depends_on:reading",
+      "source": "tmax",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "表格中Tmax列对应的Reading 1值为0，表明Tmax测量基于读取值",
+      "category": "relation"
+    },
+    {
+      "id": "pst:depends_on:limit",
+      "source": "pst",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "表格中Limit为1.000，Reading 1为0.096，表明Pst结果与限值比较",
+      "category": "relation"
+    },
+    {
+      "id": "dmax:depends_on:limit",
+      "source": "dmax",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "表格中Limit为3.300，Reading 1为0.024，表明DMAX结果与限值比较",
+      "category": "relation"
+    },
+    {
+      "id": "tmax:depends_on:limit",
+      "source": "tmax",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "表格中Limit为500，Reading 1为0，表明Tmax结果与限值比较",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:pst",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "pst",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "Overall Result:PASS，表明测试结果基于Pst等指标判定",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:dmax",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "dmax",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "Overall Result:PASS，表明测试结果基于DMAX等指标判定",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:tmax",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "tmax",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "Overall Result:PASS，表明测试结果基于Tmax等指标判定",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "Overall Result:PASS，PASS是测试结果的一种判定",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:part_of:test",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "Test Voltage:为Test Model:；DC为P9-K-1，表明P9-K-1是测试型号",
+      "category": "relation"
+    },
+    {
+      "id": "dc:depends_on:p9-k-1",
+      "source": "dc",
+      "relation": "depends_on",
+      "target": "p9-k-1",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 68]",
+      "context": "表格中DC列包含P9-K-1，但DC为测试电压类型，关系不明确",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1430,
+    "output_tokens": 627,
+    "total_tokens": 2057,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4203,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:is_a:remark",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Remark列标注检测器类型，如QP和AVG，说明QP是Remark的一种取值",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:remark",
+      "source": "average",
+      "relation": "is_a",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Remark列标注检测器类型，如QP和AVG，说明AVG是Remark的一种取值",
+      "category": "relation"
+    },
+    {
+      "id": "reading:depends_on:freq",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中每一行对应一个频率点，Reading列给出该频率下的原始测量值，说明Reading依赖于Freq",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:freq",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中每一行对应一个频率点，Correct列给出该频率下的校正因子，说明Correct依赖于Freq",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:reading",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Result列（测量值）由Reading和Correct计算得出，说明Measure-ment依赖于Reading",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:correct",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Result列（测量值）由Reading和Correct计算得出，说明Measure-ment依赖于Correct",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:measure-ment",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Margin列由Result（测量值）和Limit计算得出，说明Margin依赖于Measure-ment",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:limit",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Margin列由Result（测量值）和Limit计算得出，说明Margin依赖于Limit",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:clamp",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "clamp",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格标题中提及Clamp(QP)和Clamp(AVG)，说明QP检测模式使用电流钳",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:clamp",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "clamp",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格标题中提及Clamp(QP)和Clamp(AVG)，说明AVG检测模式使用电流钳",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:quasi-peak",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "quasi-peak",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格标题为POWER LINE CONDUCTED EMISSION MEASUREMENT，测量中使用QP和AVG检测器，说明发射测量依赖QP",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:average",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "average",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格标题为POWER LINE CONDUCTED EMISSION MEASUREMENT，测量中使用QP和AVG检测器，说明发射测量依赖AVG",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:depends_on:dc",
+      "source": "p9-k-1",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "环境条件中注明Test Voltage: DC，测试型号为P9-K-1，说明该型号测试使用直流电压",
+      "category": "relation"
+    },
+    {
+      "id": "rh:depends_on:emission",
+      "source": "rh",
+      "relation": "depends_on",
+      "target": "emission",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "环境条件中记录相对湿度53.7% RH，作为发射测量的环境参数，暗示发射测量依赖环境湿度",
+      "category": "relation"
+    },
+    {
+      "id": "en5501:depends_on:quasi-peak",
+      "source": "en5501",
+      "relation": "depends_on",
+      "target": "quasi-peak",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中提及EN5501 4-1 Clamp(QP)，说明EN5501标准使用QP检测器",
+      "category": "relation"
+    },
+    {
+      "id": "en55014:depends_on:average",
+      "source": "en55014",
+      "relation": "depends_on",
+      "target": "average",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中提及EN55014 -1 Clamp(AVG)，说明EN55014标准使用AVG检测器",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:depends_on:freq",
+      "source": "mhz",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中频率列单位为MHz，说明MHz是Freq的测量单位",
+      "category": "relation"
+    },
+    {
+      "id": "dbpw:depends_on:reading",
+      "source": "dbpw",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Reading列单位为dBpW，说明dBpW是Reading的测量单位",
+      "category": "relation"
+    },
+    {
+      "id": "dbpw:depends_on:correct",
+      "source": "dbpw",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Correct列单位为dB，但Result列单位为dBpW，说明dBpW与Correct相关",
+      "category": "relation"
+    },
+    {
+      "id": "dbpw:depends_on:measure-ment",
+      "source": "dbpw",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Result列（测量值）单位为dBpW，说明dBpW是Measure-ment的测量单位",
+      "category": "relation"
+    },
+    {
+      "id": "db:depends_on:correct",
+      "source": "db",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Correct列单位为dB，说明dB是Correct的测量单位",
+      "category": "relation"
+    },
+    {
+      "id": "db:depends_on:margin",
+      "source": "db",
+      "relation": "depends_on",
+      "target": "margin",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Margin列单位为dB，说明dB是Margin的测量单位",
+      "category": "relation"
+    },
+    {
+      "id": "db:depends_on:limit",
+      "source": "db",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格中Limit列单位为dBpW，但Margin为dB，暗示Limit与dB相关",
+      "category": "relation"
+    },
+    {
+      "id": "line:depends_on:emission",
+      "source": "line",
+      "relation": "depends_on",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格标题为POWER LINE CONDUCTED EMISSION MEASUREMENT，说明Line是发射测量的模式",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:p9-k-1",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "p9-k-1",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "环境条件中注明Test Model: P9-K-1，说明测试对象为P9-K-1型号",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:emission",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 56]",
+      "context": "表格标题为POWER LINE CONDUCTED EMISSION MEASUREMENT，说明测试项目为发射测量",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2546,
+    "output_tokens": 1417,
+    "total_tokens": 3963,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7827,
+    "finish_reason": "stop"
+  }
+}

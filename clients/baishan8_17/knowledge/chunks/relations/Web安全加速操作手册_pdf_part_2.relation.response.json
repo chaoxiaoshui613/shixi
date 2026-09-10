@@ -1,0 +1,352 @@
+{
+  "edges": [
+    {
+      "id": "添加网站:depends_on:加速域名",
+      "source": "添加网站",
+      "relation": "depends_on",
+      "target": "加速域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "4.1. 添加网站 . . 6 4.1.1. 添加网站 . . 6 4.1.2. 加速域名说明",
+      "category": "relation"
+    },
+    {
+      "id": "添加网站:depends_on:源站配置",
+      "source": "添加网站",
+      "relation": "depends_on",
+      "target": "源站配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "4.2. 设置源站配置. 4.2.1. 配置源站信息 4.2.2. 源站配置说明",
+      "category": "relation"
+    },
+    {
+      "id": "添加网站:depends_on:域名审核",
+      "source": "添加网站",
+      "relation": "depends_on",
+      "target": "域名审核",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "4.3. 开启加速开关 .. 9 4.3.1. 域名审核 . .. 9",
+      "category": "relation"
+    },
+    {
+      "id": "添加网站:depends_on:接入方式",
+      "source": "添加网站",
+      "relation": "depends_on",
+      "target": "接入方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "4.3.2. 接入方式 . .. 9",
+      "category": "relation"
+    },
+    {
+      "id": "业务列表:part_of:添加网站",
+      "source": "业务列表",
+      "relation": "part_of",
+      "target": "添加网站",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1. 业务列表 .. 11 5.1.1. 显隐性转发. ... 11 5.1.2. 回源配置 ... 12",
+      "category": "relation"
+    },
+    {
+      "id": "显隐性转发:part_of:业务列表",
+      "source": "显隐性转发",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.1. 显隐性转发. ... 11",
+      "category": "relation"
+    },
+    {
+      "id": "回源配置:part_of:业务列表",
+      "source": "回源配置",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.2. 回源配置 ... 12",
+      "category": "relation"
+    },
+    {
+      "id": "性能优化:part_of:业务列表",
+      "source": "性能优化",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.3. 性能优化 . ... 14",
+      "category": "relation"
+    },
+    {
+      "id": "高级缓存:part_of:业务列表",
+      "source": "高级缓存",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.4. 高级缓存 . ... 17",
+      "category": "relation"
+    },
+    {
+      "id": "内容安全:part_of:业务列表",
+      "source": "内容安全",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.6. 内容安全 .22",
+      "category": "relation"
+    },
+    {
+      "id": "业务安全:part_of:业务列表",
+      "source": "业务安全",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.7. 业务安全 . ... 25",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:part_of:业务列表",
+      "source": "精细化访问控制",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.8. 精准访问控制 .. 27",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全:part_of:业务列表",
+      "source": "网络安全",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.9. 网络安全 . ... 32",
+      "category": "relation"
+    },
+    {
+      "id": "批量配置:part_of:业务列表",
+      "source": "批量配置",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.10. 批量操作 . .. 33",
+      "category": "relation"
+    },
+    {
+      "id": "分组管理:part_of:业务列表",
+      "source": "分组管理",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.2. 分组管理 . .. 48",
+      "category": "relation"
+    },
+    {
+      "id": "分组批量配置:part_of:分组管理",
+      "source": "分组批量配置",
+      "relation": "part_of",
+      "target": "分组管理",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.2.2. 分组批量配置 . ... 48",
+      "category": "relation"
+    },
+    {
+      "id": "分组清理缓存:part_of:分组管理",
+      "source": "分组清理缓存",
+      "relation": "part_of",
+      "target": "分组管理",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.2.3. 分组清理缓存 . ... 49",
+      "category": "relation"
+    },
+    {
+      "id": "删除分组:part_of:分组管理",
+      "source": "删除分组",
+      "relation": "part_of",
+      "target": "分组管理",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.2.5. 删除分组 . ... 50",
+      "category": "relation"
+    },
+    {
+      "id": "预热刷新:part_of:业务列表",
+      "source": "预热刷新",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.3. 预热刷新 .. ... 50",
+      "category": "relation"
+    },
+    {
+      "id": "清理缓存:part_of:预热刷新",
+      "source": "清理缓存",
+      "relation": "part_of",
+      "target": "预热刷新",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.3.1. 清理缓存 . ... 51",
+      "category": "relation"
+    },
+    {
+      "id": "缓存预热:part_of:预热刷新",
+      "source": "缓存预热",
+      "relation": "part_of",
+      "target": "预热刷新",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.3.2. 缓存预热 . ... 52",
+      "category": "relation"
+    },
+    {
+      "id": "证书管理:part_of:业务列表",
+      "source": "证书管理",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.5. 证书管理 . ... 54",
+      "category": "relation"
+    },
+    {
+      "id": "统计报表:part_of:业务列表",
+      "source": "统计报表",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.7. 统计报表 . ... 58",
+      "category": "relation"
+    },
+    {
+      "id": "操作记录:part_of:业务列表",
+      "source": "操作记录",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.8. 操作记录 . ... 60",
+      "category": "relation"
+    },
+    {
+      "id": "回源配置:depends_on:源站配置",
+      "source": "回源配置",
+      "relation": "depends_on",
+      "target": "源站配置",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "5.1.2. 回源配置 ... 12 回源配置涉及源站相关设置",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:源站",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "回源是安全节点向源站请求数据的过程",
+      "category": "relation"
+    },
+    {
+      "id": "缓存预热:enhances:性能优化",
+      "source": "缓存预热",
+      "relation": "enhances",
+      "target": "性能优化",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "缓存预热是一种预先将内容缓存到节点以提升访问速度的功能",
+      "category": "relation"
+    },
+    {
+      "id": "高级缓存:depends_on:缓存",
+      "source": "高级缓存",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "高级缓存是针对不同资源进行服务器缓存设置的配置项",
+      "category": "relation"
+    },
+    {
+      "id": "分组批量配置:depends_on:批量配置",
+      "source": "分组批量配置",
+      "relation": "depends_on",
+      "target": "批量配置",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "分组批量配置是按分组进行批量配置的功能",
+      "category": "relation"
+    },
+    {
+      "id": "分组清理缓存:depends_on:清理缓存",
+      "source": "分组清理缓存",
+      "relation": "depends_on",
+      "target": "清理缓存",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "分组清理缓存是按分组清理缓存的功能",
+      "category": "relation"
+    },
+    {
+      "id": "源站配置:depends_on:源站信息",
+      "source": "源站配置",
+      "relation": "depends_on",
+      "target": "源站信息",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "4.2.1. 配置源站信息 4.2.2. 源站配置说明",
+      "category": "relation"
+    },
+    {
+      "id": "源配置:synonym_of:源站配置",
+      "source": "源配置",
+      "relation": "synonym_of",
+      "target": "源站配置",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "源配置是配置回源IP及对应回源端口，与源站配置相关",
+      "category": "relation"
+    },
+    {
+      "id": "域名:part_of:加速域名",
+      "source": "域名",
+      "relation": "part_of",
+      "target": "加速域名",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "加速域名是用于加速的域名，支持泛域名",
+      "category": "relation"
+    },
+    {
+      "id": "分组:part_of:分组管理",
+      "source": "分组",
+      "relation": "part_of",
+      "target": "分组管理",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 2]",
+      "context": "分组管理是对域名分组进行管理的功能",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1694,
+    "output_tokens": 1938,
+    "total_tokens": 3632,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9250,
+    "finish_reason": "stop"
+  }
+}

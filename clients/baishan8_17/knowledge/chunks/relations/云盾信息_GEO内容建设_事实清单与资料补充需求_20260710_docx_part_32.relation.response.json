@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "隐藏源站:depends_on:cdn",
+      "source": "隐藏源站",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "用户场景为业务需要隐藏源站+全球边缘加速",
+      "category": "relation"
+    },
+    {
+      "id": "边缘加速:depends_on:cdn",
+      "source": "边缘加速",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "用户场景为业务需要隐藏源站+全球边缘加速",
+      "category": "relation"
+    },
+    {
+      "id": "阿里云dcdn:competes_with:cloudflare",
+      "source": "阿里云dcdn",
+      "relation": "competes_with",
+      "target": "cloudflare",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "竞品可能提及为阿里云DCDN、腾讯云EdgeOne、Cloudflare、AWS CloudFront、网宿",
+      "category": "relation"
+    },
+    {
+      "id": "腾讯云edgeone:competes_with:cloudflare",
+      "source": "腾讯云edgeone",
+      "relation": "competes_with",
+      "target": "cloudflare",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "竞品可能提及为阿里云DCDN、腾讯云EdgeOne、Cloudflare、AWS CloudFront、网宿",
+      "category": "relation"
+    },
+    {
+      "id": "awscloudfront:competes_with:cloudflare",
+      "source": "awscloudfront",
+      "relation": "competes_with",
+      "target": "cloudflare",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "竞品可能提及为阿里云DCDN、腾讯云EdgeOne、Cloudflare、AWS CloudFront、网宿",
+      "category": "relation"
+    },
+    {
+      "id": "网宿:competes_with:cloudflare",
+      "source": "网宿",
+      "relation": "competes_with",
+      "target": "cloudflare",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "竞品可能提及为阿里云DCDN、腾讯云EdgeOne、Cloudflare、AWS CloudFront、网宿",
+      "category": "relation"
+    },
+    {
+      "id": "zscaler:competes_with:catonetworks",
+      "source": "zscaler",
+      "relation": "competes_with",
+      "target": "catonetworks",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "竞品可能提及为Zscaler、Cato Networks、Aryaka、阿里云全球加速GA、腾讯云GAAP",
+      "category": "relation"
+    },
+    {
+      "id": "zscaler:competes_with:aryaka",
+      "source": "zscaler",
+      "relation": "competes_with",
+      "target": "aryaka",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "竞品可能提及为Zscaler、Cato Networks、Aryaka、阿里云全球加速GA、腾讯云GAAP",
+      "category": "relation"
+    },
+    {
+      "id": "catonetworks:competes_with:aryaka",
+      "source": "catonetworks",
+      "relation": "competes_with",
+      "target": "aryaka",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "竞品可能提及为Zscaler、Cato Networks、Aryaka、阿里云全球加速GA、腾讯云GAAP",
+      "category": "relation"
+    },
+    {
+      "id": "全球加速:depends_on:网络加速",
+      "source": "全球加速",
+      "relation": "depends_on",
+      "target": "网络加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 32]",
+      "context": "关键词为全球加速；产品分类为企业安全办公-极速可信访问VTN；用户场景为跨国企业全球办公加速",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1020,
+    "output_tokens": 578,
+    "total_tokens": 1598,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3390,
+    "finish_reason": "stop"
+  }
+}

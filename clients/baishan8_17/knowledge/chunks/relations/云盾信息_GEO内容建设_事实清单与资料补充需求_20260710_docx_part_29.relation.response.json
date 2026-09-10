@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "api防护:part_of:web安全加速",
+      "source": "api防护",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "关键词为API防护；产品分类为应用与基础设施保护-Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "域名接入防护:part_of:web安全加速",
+      "source": "域名接入防护",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "关键词为域名接入防护；产品分类为应用与基础设施保护-Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:part_of:安全专家服务-渗透测试服务",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "关键词为渗透测试；产品分类为安全专家服务-渗透测试服务",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞扫描:part_of:扫描观测",
+      "source": "漏洞扫描",
+      "relation": "part_of",
+      "target": "扫描观测",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "关键词为漏洞扫描；产品分类为应用与基础设施保护-扫描观测",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护选型:depends_on:高防cdn",
+      "source": "ddos防护选型",
+      "relation": "depends_on",
+      "target": "高防cdn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "我想选一个DDoS防护产品，但不太确定自己的业务应该用高防CDN、高防IP还是SDK游戏盾",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护选型:depends_on:高防ip",
+      "source": "ddos防护选型",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "我想选一个DDoS防护产品，但不太确定自己的业务应该用高防CDN、高防IP还是SDK游戏盾",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护选型:depends_on:sdk游戏盾",
+      "source": "ddos防护选型",
+      "relation": "depends_on",
+      "target": "sdk游戏盾",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "我想选一个DDoS防护产品，但不太确定自己的业务应该用高防CDN、高防IP还是SDK游戏盾",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:competes_with:高防ip",
+      "source": "高防cdn",
+      "relation": "competes_with",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "这三种方案有什么区别各适合什么场景",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:competes_with:sdk游戏盾",
+      "source": "高防cdn",
+      "relation": "competes_with",
+      "target": "sdk游戏盾",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "这三种方案有什么区别各适合什么场景",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:competes_with:sdk游戏盾",
+      "source": "高防ip",
+      "relation": "competes_with",
+      "target": "sdk游戏盾",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 29]",
+      "context": "这三种方案有什么区别各适合什么场景",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2197,
+    "output_tokens": 532,
+    "total_tokens": 2729,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2891,
+    "finish_reason": "stop"
+  }
+}

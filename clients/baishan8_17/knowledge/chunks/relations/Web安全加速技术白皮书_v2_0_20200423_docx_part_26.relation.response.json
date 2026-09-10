@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "新网dns:depends_on:域名管理",
+      "source": "新网dns",
+      "relation": "depends_on",
+      "target": "域名管理",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 26]",
+      "context": "第一步，登陆http://dcp.xinnet.com，打开域名管理。第二步，点击修改域名DNS为YUNDUNDNS",
+      "category": "relation"
+    },
+    {
+      "id": "万网dns:depends_on:域名管理",
+      "source": "万网dns",
+      "relation": "depends_on",
+      "target": "域名管理",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 26]",
+      "context": "第一步，登陆到万网账号，进入域名列表。第二步，选择域名，点击修改DNS",
+      "category": "relation"
+    },
+    {
+      "id": "域名:depends_on:解析记录",
+      "source": "域名",
+      "relation": "depends_on",
+      "target": "解析记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 26]",
+      "context": "经审核通过并等待解析记录生效后，可测试接入状况。测试方法：本地ping 您的域名，返回Web安全加速节点IP即表明已接入YUNDUN",
+      "category": "relation"
+    },
+    {
+      "id": "域名:depends_on:web安全加速节点ip",
+      "source": "域名",
+      "relation": "depends_on",
+      "target": "web安全加速节点ip",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 26]",
+      "context": "本地ping 您的域名，返回Web安全加速节点IP即表明已接入YUNDUN",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1029,
+    "output_tokens": 244,
+    "total_tokens": 1273,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1733,
+    "finish_reason": "stop"
+  }
+}

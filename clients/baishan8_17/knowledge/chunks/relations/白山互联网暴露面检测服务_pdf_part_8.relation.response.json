@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "web安全网络应用集成科技产品:enhances:网络安全",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 8]",
+      "context": "进一步提升了我部政府网站的安全性和稳定性。据监测，我部政府网站近期出现了多次DDOS攻击，你公司WEB 安全网络应用集成科技产品对该攻击进行了有效防范",
+      "category": "relation"
+    },
+    {
+      "id": "web安全网络应用集成科技产品:enhances:应急处置",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "enhances",
+      "target": "应急处置",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 8]",
+      "context": "你公司技术人员的主动服务，进一步提高了我部政府网站应急处置速度。在发生DDOS攻击和其它类型的网络攻击时，你公司第一时间向我们发出通知，提出防范措施建议。",
+      "category": "relation"
+    },
+    {
+      "id": "web安全网络应用集成科技产品:depends_on:ddos攻击",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "low",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 8]",
+      "context": "据监测，我部政府网站近期出现了多次DDOS攻击，你公司WEB 安全网络应用集成科技产品对该攻击进行了有效防范",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1531,
+    "output_tokens": 222,
+    "total_tokens": 1753,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1625,
+    "finish_reason": "stop"
+  }
+}

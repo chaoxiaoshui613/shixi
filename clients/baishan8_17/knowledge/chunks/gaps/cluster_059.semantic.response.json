@@ -1,0 +1,133 @@
+{
+  "cluster": "cluster_059",
+  "entity_count": 15,
+  "questions": [
+    {
+      "id": "semantic_cluster_059_saml_0",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What are the key technical specifications and supported authentication flows (e.g., SP-initiated vs IdP-initiated) for SAML in your environment?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SAML' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_cas_1",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "How does CAS integrate with existing identity providers and what are the main components of its architecture?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CAS' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_mfa_2",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "Which MFA methods (e.g., TOTP, SMS, biometrics) are supported and what are the recommended configurations for different user groups?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MFA' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_sso_3",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What are the primary use cases for SSO in your organization, and which applications are currently integrated with it?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SSO' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_ueba_4",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What specific behavioral analytics and anomaly detection capabilities does UEBA provide, and what data sources does it analyze?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'UEBA' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_sap_5",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "Which SAP modules (e.g., FI, CO, MM, SD) are deployed in your organization, and what are their primary business functions?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SAP' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_iso_6",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "Which ISO standards (e.g., ISO 27001, ISO 9001) are relevant to your organization, and how do they relate to your security and quality management systems?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_gdpr_7",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What specific GDPR compliance measures are implemented in your data processing activities, and how do they affect cross-border data transfers?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GDPR' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_ipsec_8",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What are the main components and modes (transport vs tunnel) of IPSec, and how is it configured in your network infrastructure?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IPSec' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_gre_9",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What are the key capabilities and limitations of GRE tunneling, and in which scenarios is it preferred over other tunneling protocols?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GRE' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_iaas_10",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What are the primary use cases for IaaS in your organization, and which cloud providers are you using for IaaS services?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IaaS' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_paas_11",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What are the primary use cases for PaaS in your organization, and which development frameworks or platforms are supported?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PaaS' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_____12",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What specific certifications or evaluations does 信通院 provide that are relevant to your products or services?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '信通院' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_____13",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "Which regulations or guidelines issued by 工信部 directly impact your organization's operations, and how do you ensure compliance?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '工信部' in cluster 'cluster_059'"
+    },
+    {
+      "id": "semantic_cluster_059_______14",
+      "gap_id": "semantic_cluster_059_cluster_059",
+      "question": "What policies or programs from 农业农村部 are relevant to your organization, and how do they affect your agricultural or rural initiatives?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '农业农村部' in cluster 'cluster_059'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 589,
+    "output_tokens": 749,
+    "total_tokens": 1338,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6296
+  }
+}

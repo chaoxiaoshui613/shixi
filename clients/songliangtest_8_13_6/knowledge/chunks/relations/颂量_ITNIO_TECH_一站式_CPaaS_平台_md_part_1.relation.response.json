@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "颂量itniotech:is_a:cpaas平台",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "颂量 ITNIO TECH 一站式 CPaaS 平台，整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:云通讯",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "云通讯",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "为出海企业提供智能身份认证、营销推广、全场景信息通知等标准化云通讯解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:api",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "短信验证码对接方式为API；通知短信、营销短信、双向短信对接方式为API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "国际短信:part_of:cpaas平台",
+      "source": "国际短信",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "颂量 ITNIO TECH 一站式 CPaaS 平台，整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:is_a:国际短信",
+      "source": "短信验证码",
+      "relation": "is_a",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "国际短信四大产品线：产品为短信验证码；服务特色为智能优化全球路由，身份验证下发高效、回填率高",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:is_a:国际短信",
+      "source": "通知短信",
+      "relation": "is_a",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "国际短信四大产品线：产品为通知短信；服务特色为定时 / 批量触发，在合适节点向目标客户推送提醒消息",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:is_a:国际短信",
+      "source": "营销短信",
+      "relation": "is_a",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "国际短信四大产品线：产品为营销短信；服务特色为多国家专属通信通道，精准匹配区域客群，合规触达海外用户",
+      "category": "relation"
+    },
+    {
+      "id": "双向短信:is_a:国际短信",
+      "source": "双向短信",
+      "relation": "is_a",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "国际短信四大产品线：产品为双向短信；服务特色为支持用户上行 + 企业下行双向消息传输，数据全程加密私密",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:part_of:cpaas平台",
+      "source": "云呼叫中心",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:part_of:cpaas平台",
+      "source": "ai语音",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "整合短信、语音、双向消息、云呼叫中心等全渠道通信能力（AI语音属于语音能力）",
+      "category": "relation"
+    },
+    {
+      "id": "出海企业:depends_on:颂量itniotech",
+      "source": "出海企业",
+      "relation": "depends_on",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "为出海企业提供智能身份认证、营销推广、全场景信息通知等标准化云通讯解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:depends_on:api",
+      "source": "短信验证码",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "短信验证码对接方式为API",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:depends_on:api",
+      "source": "通知短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "通知短信对接方式为API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:depends_on:api",
+      "source": "营销短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "营销短信对接方式为API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "双向短信:depends_on:api",
+      "source": "双向短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "双向短信对接方式为API / 开箱即用后台",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1212,
+    "output_tokens": 838,
+    "total_tokens": 2050,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5421,
+    "finish_reason": "stop"
+  }
+}

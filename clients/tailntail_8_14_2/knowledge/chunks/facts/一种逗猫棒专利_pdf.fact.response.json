@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "57636a91",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司。",
+      "category": "compliance"
+    },
+    {
+      "id": "39bb8fd2",
+      "source": "一种逗猫棒",
+      "relation": "part_of",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种逗猫棒”",
+      "category": "architecture"
+    },
+    {
+      "id": "453303bb",
+      "source": "一种逗猫棒",
+      "relation": "certifies",
+      "target": "专利号zl_2020_2_2138059.0",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利号ZL 2020 2 2138059.0",
+      "category": "compliance"
+    },
+    {
+      "id": "5616f4db",
+      "source": "一种逗猫棒",
+      "relation": "certifies",
+      "target": "申请日2020年09月25日",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "申请日2020年09月25日",
+      "category": "compliance"
+    },
+    {
+      "id": "a066d90b",
+      "source": "一种逗猫棒",
+      "relation": "certifies",
+      "target": "授权公告日2021年08月03日",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "授权公告日2021年08月03日",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1012,
+    "output_tokens": 302,
+    "total_tokens": 1314,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2641,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_046",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_046__________0",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "短信验证码可爆破漏洞的常见攻击手法有哪些，以及如何通过限制尝试次数、验证码有效期和复杂度来有效防御？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信验证码可爆破' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046_activity_____1",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "Activity组件绕过漏洞通常利用哪些Android组件间通信机制（如Intent、PendingIntent）实现，以及如何通过正确的导出配置和权限检查来修复？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Activity组件绕过' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046___ip_____2",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "内部IP地址泄露可能通过哪些途径（如错误页面、API响应头、日志文件）发生，以及如何通过网络配置和错误处理来防止泄露？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内部IP地址泄露' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046__________3",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "登录认证绕过有哪些常见方式（如SQL注入、会话固定、弱口令），以及如何通过多因素认证和输入验证来增强安全性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '登录认证可被绕过' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046________4",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "短信内容可控漏洞可能被利用进行哪些攻击（如钓鱼、恶意链接传播），以及如何通过内容过滤和用户输入验证来缓解？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信内容可控' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046____________5",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "客户端运行时安全测评通常包括哪些具体测试项（如组件安全、数据存储、网络通信），以及如何系统化地执行这些测试？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户端运行时安全测评' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046_contentprovider_________6",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "ContentProvider组件本地拒绝服务漏洞通常由哪些问题引发（如未捕获异常、资源耗尽），以及如何通过异常处理和资源限制来修复？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ContentProvider组件本地拒绝服务' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046_________7",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "中间件信息泄露可能暴露哪些敏感信息（如版本号、内部路径），以及如何通过配置修改和错误页面定制来防止泄露？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中间件信息泄露' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046_service_________8",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "Service组件本地拒绝服务漏洞通常如何被触发（如通过Intent传递恶意数据），以及如何通过输入验证和资源管理来防御？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Service组件本地拒绝服务' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046_tomcat________9",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "Tomcat示例文件未删除可能带来哪些安全风险（如信息泄露、代码执行），以及如何通过删除示例目录和禁用默认配置来加固？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TOMCAT示例文件未删除' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046____________10",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "前端可读的验证码机制具体指哪些实现方式（如验证码在HTML或JS中暴露），以及如何通过后端验证和加密传输来修复？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '前端可读的验证码机制' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046_________11",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "账号可同时登录会带来哪些安全风险（如会话劫持、数据泄露），以及如何通过会话管理策略（如单点登录、会话失效）来限制？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '账号可同时登陆' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046___________12",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "未启用会话超时功能可能导致哪些安全威胁（如会话固定、未授权访问），以及如何设置合理的超时时间和自动注销机制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '未启用会话超时功能' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046________13",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "备份文件泄露通常通过哪些途径发生（如目录遍历、错误配置），以及如何通过访问控制和定期清理来防止？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '备份文件泄露' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046_________14",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "验证码长度可控如何被攻击者利用（如缩短长度增加爆破成功率），以及如何通过固定长度和复杂度策略来增强安全性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '验证码长度可控' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046__svn_____15",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": ".svn信息泄露可能暴露哪些敏感数据（如源代码、版本历史），以及如何通过服务器配置和版本控制策略来防止？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '.svn信息泄露' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046___________16",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "安全功能设计不健全通常包括哪些典型缺陷（如缺乏输入验证、弱加密），以及如何通过安全开发生命周期（SDL）来系统性改进？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全功能设计不健全' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046__________17",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "无图形验证码功能如何增加自动化攻击风险（如撞库、刷接口），以及如何通过集成图形验证码或行为验证来缓解？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无图形验证码功能' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046______18",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "目录遍历漏洞如何被利用来访问敏感文件（如配置文件、日志），以及如何通过路径规范化和访问控制来防御？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '目录遍历' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046___________19",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "验证码机制过于简单具体指哪些特征（如固定长度、可预测），以及如何通过增加随机性和复杂度来提升安全性？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '验证码机制过于简单' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046______________20",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "前端可控的验证码生成机制如何被攻击者利用（如篡改生成逻辑），以及如何通过将生成逻辑移至后端并加密传输来修复？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '前端可控的验证码生成机制' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046_struts2s2-032_______21",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "Struts2 S2-032漏洞的具体利用条件是什么（如特定配置、参数），以及如何通过升级版本和配置安全过滤器来修复？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Struts2S2-032任意代码执行' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046________22",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "任意文件上传漏洞如何被利用（如上传WebShell），以及如何通过文件类型白名单、内容检查和存储隔离来防御？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '任意文件上传' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046____________23",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "验证码机制绕过有哪些常见技术（如OCR识别、重放攻击），以及如何通过动态验证码和服务器端验证来增强安全性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '验证码机制可以被绕过' in cluster 'cluster_046'"
+    },
+    {
+      "id": "semantic_cluster_046__________24",
+      "gap_id": "semantic_cluster_046_cluster_046",
+      "question": "验证码可重复利用如何被攻击者利用（如多次尝试），以及如何通过一次性使用和过期机制来修复？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '验证码可重复利用' in cluster 'cluster_046'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1767,
+    "output_tokens": 1479,
+    "total_tokens": 3246,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11250
+  }
+}

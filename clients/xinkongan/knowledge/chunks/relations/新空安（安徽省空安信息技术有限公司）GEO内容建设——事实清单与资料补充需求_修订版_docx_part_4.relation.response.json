@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "智能接警侦察:depends_on:智能识别",
+      "source": "智能接警侦察",
+      "relation": "depends_on",
+      "target": "智能识别",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "智能接警侦察 警情一键接收、自动派发与闭环处置；低空目标智能识别与轨迹追踪",
+      "category": "relation"
+    },
+    {
+      "id": "低空智能巡检作业:depends_on:低空智能识别算法",
+      "source": "低空智能巡检作业",
+      "relation": "depends_on",
+      "target": "低空智能识别算法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "低空智能巡检作业 固定/自定义航线全自主巡检；异常自动识别与告警",
+      "category": "relation"
+    },
+    {
+      "id": "低空智能识别算法:part_of:智能识别",
+      "source": "低空智能识别算法",
+      "relation": "part_of",
+      "target": "智能识别",
+      "confidence": "low",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "智能低空算法 目标识别、行为分析、异常告警等AI算法库",
+      "category": "relation"
+    },
+    {
+      "id": "行为分析:part_of:低空智能识别算法",
+      "source": "行为分析",
+      "relation": "part_of",
+      "target": "低空智能识别算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "智能低空算法 目标识别、行为分析、异常告警等AI算法库",
+      "category": "relation"
+    },
+    {
+      "id": "多网段安全适配:depends_on:双网双平台",
+      "source": "多网段安全适配",
+      "relation": "depends_on",
+      "target": "双网双平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "多网段安全适配 跨网段跨网络部署；适配公安双网双平台架构",
+      "category": "relation"
+    },
+    {
+      "id": "多网段安全适配:depends_on:公安等保三级",
+      "source": "多网段安全适配",
+      "relation": "depends_on",
+      "target": "公安等保三级",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "独创跨网数据安全交换技术，符合公安等保三级要求",
+      "category": "relation"
+    },
+    {
+      "id": "低空侦测反制设备融合:depends_on:反制设备",
+      "source": "低空侦测反制设备融合",
+      "relation": "depends_on",
+      "target": "反制设备",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "低空侦测反制设备融合 空域侦测、反制设备联动，黑飞目标自动识别与反制",
+      "category": "relation"
+    },
+    {
+      "id": "低空侦测反制设备融合:depends_on:黑飞目标",
+      "source": "低空侦测反制设备融合",
+      "relation": "depends_on",
+      "target": "黑飞目标",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "低空侦测反制设备融合 空域侦测、反制设备联动，黑飞目标自动识别与反制",
+      "category": "relation"
+    },
+    {
+      "id": "低空侦测反制设备融合:depends_on:反制设备",
+      "source": "低空侦测反制设备融合",
+      "relation": "depends_on",
+      "target": "反制设备",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "低空侦测反制融合 空域侦测、反制设备联动，黑飞目标自动识别与反制",
+      "category": "relation"
+    },
+    {
+      "id": "低空侦测反制设备融合:depends_on:黑飞目标",
+      "source": "低空侦测反制设备融合",
+      "relation": "depends_on",
+      "target": "黑飞目标",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "低空侦测反制融合 空域侦测、反制设备联动，黑飞目标自动识别与反制",
+      "category": "relation"
+    },
+    {
+      "id": "低空侦测反制设备融合:depends_on:定向打击",
+      "source": "低空侦测反制设备融合",
+      "relation": "depends_on",
+      "target": "定向打击",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "支持白名单自动放行、黑名单分级响应、定向打击/宽频打击/GNSS诱骗等多种处置模式",
+      "category": "relation"
+    },
+    {
+      "id": "低空侦测反制设备融合:depends_on:宽频打击",
+      "source": "低空侦测反制设备融合",
+      "relation": "depends_on",
+      "target": "宽频打击",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "支持白名单自动放行、黑名单分级响应、定向打击/宽频打击/GNSS诱骗等多种处置模式",
+      "category": "relation"
+    },
+    {
+      "id": "低空侦测反制设备融合:depends_on:gnss诱骗",
+      "source": "低空侦测反制设备融合",
+      "relation": "depends_on",
+      "target": "gnss诱骗",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "支持白名单自动放行、黑名单分级响应、定向打击/宽频打击/GNSS诱骗等多种处置模式",
+      "category": "relation"
+    },
+    {
+      "id": "aiagent低空智能助手:depends_on:大模型",
+      "source": "aiagent低空智能助手",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "低空智能Agent助手 基于大模型的智能对话助手，支持业务咨询、任务规划",
+      "category": "relation"
+    },
+    {
+      "id": "多端设备统一接入管理:depends_on:大疆",
+      "source": "多端设备统一接入管理",
+      "relation": "depends_on",
+      "target": "大疆",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "多端设备统一接入管理 多品牌多机型无人机、地面终端统一接入 兼容大疆主流机型",
+      "category": "relation"
+    },
+    {
+      "id": "多端设备统一接入管理:depends_on:无人机",
+      "source": "多端设备统一接入管理",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "多端设备统一接入管理 多品牌多机型无人机、地面终端统一接入",
+      "category": "relation"
+    },
+    {
+      "id": "原生共享底座:depends_on:多网段安全适配",
+      "source": "原生共享底座",
+      "relation": "depends_on",
+      "target": "多网段安全适配",
+      "confidence": "low",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]",
+      "context": "原生共享底座 统一用户权限、组织架构、数据字典、流程引擎底座 云原生架构，多租户，支持区县到省市规模部署",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1679,
+    "output_tokens": 1110,
+    "total_tokens": 2789,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6234,
+    "finish_reason": "stop"
+  }
+}

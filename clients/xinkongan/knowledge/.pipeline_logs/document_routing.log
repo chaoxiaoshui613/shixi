@@ -1,0 +1,10 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.document_routing.orchestrator --client-dir E:\work\doc2geo\clients\xinkongan --resume --execute --model deepseek-v4-flash
+
+============================================================
+Document routing - xinkongan
+============================================================
+  2 document(s) detected
+  [1/2] 新空安画册.pdf ... full (llm)
+  [2/2] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx ... full (llm)
+  Routed sections: 124
+  Summary: full=2, brief=0, fallback_full=0

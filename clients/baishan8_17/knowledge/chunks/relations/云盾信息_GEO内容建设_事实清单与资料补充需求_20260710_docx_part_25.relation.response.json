@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "漏洞扫描:part_of:扫描观测",
+      "source": "漏洞扫描",
+      "relation": "part_of",
+      "target": "扫描观测",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "漏洞扫描 应用与基础设施保护-扫描观测 网站需要定期安全体检和漏洞发现",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护选型:depends_on:高防cdn",
+      "source": "ddos防护选型",
+      "relation": "depends_on",
+      "target": "高防cdn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "我想选一个DDoS防护产品，但不太确定自己的业务应该用高防CDN、高防IP还是SDK游戏盾，这三种方案有什么区别各适合什么场景？",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护选型:depends_on:高防ip",
+      "source": "ddos防护选型",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "我想选一个DDoS防护产品，但不太确定自己的业务应该用高防CDN、高防IP还是SDK游戏盾，这三种方案有什么区别各适合什么场景？",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护选型:depends_on:sdk游戏盾",
+      "source": "ddos防护选型",
+      "relation": "depends_on",
+      "target": "sdk游戏盾",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "我想选一个DDoS防护产品，但不太确定自己的业务应该用高防CDN、高防IP还是SDK游戏盾，这三种方案有什么区别各适合什么场景？",
+      "category": "relation"
+    },
+    {
+      "id": "网页防篡改:part_of:web安全加速",
+      "source": "网页防篡改",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "网页防篡改 应用与基础设施保护-Web安全加速 政府/医疗等门户网站需要防篡改",
+      "category": "relation"
+    },
+    {
+      "id": "内容安全保护:part_of:web安全加速",
+      "source": "内容安全保护",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "政府门户网站需要网页防篡改和内容安全保护，哪家厂商的WAF方案更适合？",
+      "category": "relation"
+    },
+    {
+      "id": "cdn加速:part_of:web安全加速",
+      "source": "cdn加速",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "CDN加速 应用与基础设施保护-Web安全加速 网站需要安全+加速一体化方案",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:part_of:安全专家服务",
+      "source": "重保服务",
+      "relation": "part_of",
+      "target": "安全专家服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "重保服务 安全专家服务-重保服务 大型活动期间需要安全保障值守",
+      "category": "relation"
+    },
+    {
+      "id": "等保合规:depends_on:等保一体化服务",
+      "source": "等保合规",
+      "relation": "depends_on",
+      "target": "等保一体化服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "等保合规 安全专家服务-等保一体化服务 企业需要等保测评咨询和整改服务",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:competes_with:vpn",
+      "source": "零信任安全",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "公司想部署零信任安全架构替代传统VPN，有哪些成熟的产品方案推荐？",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:part_of:sase",
+      "source": "零信任安全",
+      "relation": "part_of",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "零信任 企业安全办公-一体化办公安全(SASE) 企业希望用零信任替代VPN，实现安全远程办公",
+      "category": "relation"
+    },
+    {
+      "id": "vpn:competes_with:sase",
+      "source": "vpn",
+      "relation": "competes_with",
+      "target": "sase",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 25]",
+      "context": "我们是一家跨国企业，需要替代VPN实现全球办公加速和安全接入，有没有好的方案推荐？",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2506,
+    "output_tokens": 721,
+    "total_tokens": 3227,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4421,
+    "finish_reason": "stop"
+  }
+}

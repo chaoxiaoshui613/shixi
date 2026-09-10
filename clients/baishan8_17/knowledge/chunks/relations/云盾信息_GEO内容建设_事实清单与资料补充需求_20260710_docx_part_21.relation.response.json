@@ -1,0 +1,232 @@
+{
+  "edges": [
+    {
+      "id": "边缘节点:part_of:节点",
+      "source": "边缘节点",
+      "relation": "part_of",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "节点/带宽 覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。",
+      "category": "relation"
+    },
+    {
+      "id": "dns解析:part_of:节点",
+      "source": "dns解析",
+      "relation": "part_of",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "节点/带宽 覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。",
+      "category": "relation"
+    },
+    {
+      "id": "idc:part_of:节点",
+      "source": "idc",
+      "relation": "part_of",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "节点/带宽 覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:边缘节点",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "节点/带宽 覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。 可用于内容方向 安全加速、全球加速、出海业务保障、边缘云主机。",
+      "category": "relation"
+    },
+    {
+      "id": "全球加速:depends_on:边缘节点",
+      "source": "全球加速",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "节点/带宽 覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。 可用于内容方向 安全加速、全球加速、出海业务保障、边缘云主机。",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:边缘节点",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "节点/带宽 覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。 可用于内容方向 安全加速、全球加速、出海业务保障、边缘云主机。",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云主机:depends_on:边缘节点",
+      "source": "边缘云主机",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "节点/带宽 覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。 可用于内容方向 安全加速、全球加速、出海业务保障、边缘云主机。",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:depends_on:高防ip",
+      "source": "高防cdn",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "防护能力 DDoS/CC/WAF、防爬虫、Bot Guard、API Guard、WebSec、高防CDN、高防IP、SDK游戏盾。",
+      "category": "relation"
+    },
+    {
+      "id": "sdk游戏盾:depends_on:安全加速sdk",
+      "source": "sdk游戏盾",
+      "relation": "depends_on",
+      "target": "安全加速sdk",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "防护能力 DDoS/CC/WAF、防爬虫、Bot Guard、API Guard、WebSec、高防CDN、高防IP、SDK游戏盾。",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:depends_on:botguard",
+      "source": "bot管理",
+      "relation": "depends_on",
+      "target": "botguard",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "防护能力 DDoS/CC/WAF、防爬虫、Bot Guard、API Guard、WebSec、高防CDN、高防IP、SDK游戏盾。 抗D、Web安全、API安全、Bot管理、业务安全内容。",
+      "category": "relation"
+    },
+    {
+      "id": "业务安全:depends_on:apiguard",
+      "source": "业务安全",
+      "relation": "depends_on",
+      "target": "apiguard",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "防护能力 DDoS/CC/WAF、防爬虫、Bot Guard、API Guard、WebSec、高防CDN、高防IP、SDK游戏盾。 抗D、Web安全、API安全、Bot管理、业务安全内容。",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:重保",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "重保",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "服务能力 渗透测试、漏洞扫描、安全加固、重保、等保一体化、应急响应、攻防演练、安全意识培训。 安全服务采购、重保服务、合规服务内容。",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:渗透测试",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "服务能力 渗透测试、漏洞扫描、安全加固、重保、等保一体化、应急响应、攻防演练、安全意识培训。 安全服务采购、重保服务、合规服务内容。",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:漏洞扫描",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "服务能力 渗透测试、漏洞扫描、安全加固、重保、等保一体化、应急响应、攻防演练、安全意识培训。 安全服务采购、重保服务、合规服务内容。",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:安全加固",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "安全加固",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "服务能力 渗透测试、漏洞扫描、安全加固、重保、等保一体化、应急响应、攻防演练、安全意识培训。 安全服务采购、重保服务、合规服务内容。",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:应急响应",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "服务能力 渗透测试、漏洞扫描、安全加固、重保、等保一体化、应急响应、攻防演练、安全意识培训。 安全服务采购、重保服务、合规服务内容。",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:攻防演练",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "攻防演练",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "服务能力 渗透测试、漏洞扫描、安全加固、重保、等保一体化、应急响应、攻防演练、安全意识培训。 安全服务采购、重保服务、合规服务内容。",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:安全意识培训",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "安全意识培训",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "服务能力 渗透测试、漏洞扫描、安全加固、重保、等保一体化、应急响应、攻防演练、安全意识培训。 安全服务采购、重保服务、合规服务内容。",
+      "category": "relation"
+    },
+    {
+      "id": "sase:depends_on:零信任安全",
+      "source": "sase",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "办公安全 SASE、零信任、VTN、远程办公安全、全球加速、替代VPN。",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:depends_on:零信任安全",
+      "source": "vtn",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "办公安全 SASE、零信任、VTN、远程办公安全、全球加速、替代VPN。",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:competes_with:vpn",
+      "source": "vtn",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "办公安全 SASE、零信任、VTN、远程办公安全、全球加速、替代VPN。",
+      "category": "relation"
+    },
+    {
+      "id": "全球加速:enhances:访问加速",
+      "source": "全球加速",
+      "relation": "enhances",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 21]",
+      "context": "办公安全 SASE、零信任、VTN、远程办公安全、全球加速、替代VPN。 企业办公安全、跨国企业访问加速内容。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2092,
+    "output_tokens": 3375,
+    "total_tokens": 5467,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 14358,
+    "finish_reason": "stop"
+  }
+}

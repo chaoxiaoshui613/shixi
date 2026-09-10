@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 72]",
+      "context": "Electrostatic Discharge Test Results为Side of EUT；第2列为Test Levels；第3列为Results。",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:levels",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "levels",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 72]",
+      "context": "Electrostatic Discharge Test Results为Side of EUT；第2列为Test Levels；第3列为Results。",
+      "category": "relation"
+    },
+    {
+      "id": "passed:is_a:testresult",
+      "source": "passed",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 72]",
+      "context": "第3列为Passed；第4列为Fail；第5列为PerformanceCriterion。",
+      "category": "relation"
+    },
+    {
+      "id": "fail:is_a:testresult",
+      "source": "fail",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 72]",
+      "context": "第3列为Passed；第4列为Fail；第5列为PerformanceCriterion。",
+      "category": "relation"
+    },
+    {
+      "id": "performancecriteria:depends_on:testresult",
+      "source": "performancecriteria",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 72]",
+      "context": "第3列为Passed；第4列为Fail；第5列为PerformanceCriterion。",
+      "category": "relation"
+    },
+    {
+      "id": "eut:part_of:test",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 72]",
+      "context": "Electrostatic Discharge Test Results为Side of EUT；第2列为Test Levels；第3列为Results。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1316,
+    "output_tokens": 377,
+    "total_tokens": 1693,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3187,
+    "finish_reason": "stop"
+  }
+}

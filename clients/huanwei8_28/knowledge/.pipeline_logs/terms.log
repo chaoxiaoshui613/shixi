@@ -1,0 +1,52 @@
+$ C:\Users\galaxyleap\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\python\python.exe -m ingest.term_extraction.orchestrator --client-dir E:\work\doc2geo\clients\huanwei8_28 --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Orchestrator: huanwei8_28
+============================================================
+  Extraction input: routed_text_sections.json
+
+[1/3] Building extraction prompts...
+  15 prompt(s) generated
+  Saved to E:\work\doc2geo\clients\huanwei8_28\knowledge\chunks\prompts/
+  Total content: 17,002 chars
+     1,437 chars | 0913环卫基地宣传片.txt
+     1,990 chars | 公司资料.md [part 1]
+     1,965 chars | 公司资料.md [part 2]
+     1,314 chars | 公司资料.md [part 3]
+       943 chars | 冯爱灵讲解视频2.txt
+       337 chars | 小环物联推介4月9日.txt
+       788 chars | 汪俊讲解视频4.txt
+       609 chars | 王亚文讲解视频6(1).txt
+        10 chars | 环卫说-健康数据.txt [part 1]
+     2,558 chars | 环卫说-健康数据.txt [part 2]
+       772 chars | 环卫超脑V1.4.txt
+     1,044 chars | 胡灿讲解视频1(1).txt
+     1,693 chars | 解读车辆AI安全系统.txt
+       758 chars | 许倩讲解视频3.txt
+       784 chars | 陈丽讲解视频5(1).txt
+
+[2/3] Executing via OpenAI-compatible API (model: deepseek-v4-flash)...
+  [1/15] 0913环卫基地宣传片.txt ... 17 terms OK
+  [2/15] 公司资料.md [part 1] ... 30 terms OK
+  [3/15] 公司资料.md [part 2] ... 20 terms OK
+  [4/15] 公司资料.md [part 3] ... 14 terms OK
+  [5/15] 冯爱灵讲解视频2.txt ... 17 terms OK
+  [6/15] 小环物联推介4月9日.txt ... 10 terms OK
+  [7/15] 汪俊讲解视频4.txt ... 20 terms OK
+  [8/15] 王亚文讲解视频6(1).txt ... 30 terms OK
+  [9/15] 环卫说-健康数据.txt [part 1] ... [WARN] 环卫说-健康数据.txt [part 1]: extracted 0 terms (finish_reason=stop)
+0 terms OK
+  [10/15] 环卫说-健康数据.txt [part 2] ... 19 terms OK
+  [11/15] 环卫超脑V1.4.txt ... 30 terms OK
+  [12/15] 胡灿讲解视频1(1).txt ... 30 terms OK
+  [13/15] 解读车辆AI安全系统.txt ... 30 terms OK
+  [14/15] 许倩讲解视频3.txt ... 30 terms OK
+  [15/15] 陈丽讲解视频5(1).txt ... 20 terms OK
+
+  Merging 15 LLM outputs...
+  Recovered 4 explicit contact endpoint(s) from source text
+
+[3/3] Dedup and save...
+  225 terms saved to term_glossary.json
+
+Done. 15 prompt(s) in E:\work\doc2geo\clients\huanwei8_28\knowledge\chunks\prompts

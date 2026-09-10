@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_047",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_047_struts2s2-019_______0",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "S2-019漏洞具体影响哪些Struts2版本，攻击者利用该漏洞可以实现哪些操作（如执行系统命令、读取文件等）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'struts2s2-019远程代码执行' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047____sdk______1",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "第三方SDK安全性检测通常包括哪些检测项目（如权限滥用、数据泄露、恶意行为等），以及如何评估SDK的风险等级？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '第三方sdk安全性检测' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047________2",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "任意文件删除漏洞通常存在于哪些类型的应用或组件中，攻击者利用该漏洞可能造成哪些具体危害（如系统崩溃、数据丢失）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '任意文件删除' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047________3",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "手势密码在移动应用中的安全存储和验证机制通常如何实现，常见的风险点有哪些（如本地存储加密、暴力破解防护）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '手势密码安全' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047____________4",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "测试后遗留的组件或信息通常包括哪些类型（如测试账号、调试接口、备份文件），这些遗留物可能带来哪些安全风险？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '留存的测试组件或信息' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_______http___5",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "哪些HTTP方法（如PUT、DELETE、TRACE）被视为不安全，启用它们可能被攻击者利用进行哪些攻击（如文件上传、跨站追踪）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '启用不安全的HTTP方法' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_______________6",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "在哪些业务场景下允许不验证原密码修改密码（如忘记密码流程），这种设计可能带来哪些安全风险（如账户劫持）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '更改密码时不需要输入原密码' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047___________7",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "内网地址信息泄露可能被攻击者用于哪些攻击（如内网渗透、端口扫描），如何检测和防止此类信息泄露？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '保留的内网地址信息' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047__________8",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "针对用户凭证暴力破解，常见的防护措施有哪些（如验证码、锁定策略、速率限制），以及如何评估暴力破解的难易程度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户凭证暴力破解' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_________9",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "手势密码的复杂度通常如何定义（如最少连接点数、是否允许重复点），复杂度不足可能带来哪些安全风险？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '手势密码复杂度' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047__________10",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "敏感信息明文传输通常涉及哪些协议（如HTTP、FTP），如何检测和修复此类问题（如启用TLS）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感信息明文传输' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_______11",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "单因素认证在哪些场景下风险较高，常见的多因素认证方式有哪些（如短信验证码、生物识别）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '单因素认证' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_____get___12",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "敏感数据通过GET方法传输会带来哪些具体风险（如日志泄露、浏览器历史记录），如何检测和修复此类问题？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感数据GET传输' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047__________13",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "不安全的数据传输具体包括哪些类型（如明文传输、弱加密），如何评估数据传输的安全性？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '不安全的数据传输' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_________14",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "允许创建重复用户账户可能带来哪些安全风险（如身份混淆、数据泄露），如何检测和防止此类问题？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户账户可重复' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047____________15",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "手势密码在本地保存时通常采用哪些存储方式（如SharedPreferences、数据库），如何确保其安全性（如加密存储）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '手势密码本地信息保存' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_________url_16",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "会话令牌写入URL会带来哪些风险（如泄露、CSRF），如何检测和修复此类问题（如改用POST或Header）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '会话令牌不应写入URL' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_________url_17",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "登录信息写入URL会带来哪些风险（如日志泄露、浏览器历史），如何检测和修复此类问题？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '登录信息不应写入URL' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047__________18",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "不安全的错误提示（如区分用户不存在和密码错误）可能被攻击者利用进行哪些攻击（如用户名枚举），如何设计安全的错误提示？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '不安全的错误提示' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_xml___19",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "XML注入攻击通常发生在哪些场景（如XML解析、SOAP请求），攻击者可能利用其实现哪些操作（如读取文件、执行命令）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'xml注入' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_________20",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "哪些加密算法或密钥长度被视为脆弱（如DES、MD5），如何评估加密方式的强度并选择安全的替代方案？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '脆弱的加密方式' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047______21",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "命令注入漏洞通常存在于哪些函数或接口（如system、exec），攻击者可能利用其执行哪些恶意命令，如何检测和防护？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '命令注入' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_______22",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "云安全服务通常包括哪些具体功能（如DDoS防护、WAF、数据加密），企业如何选择适合自身需求的云安全服务？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云安全服务' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_anti-ddos_23",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "Anti-DDoS防护技术有哪些常见类型（如流量清洗、速率限制），如何评估其有效性并应对新型DDoS攻击？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'anti-ddos' in cluster 'cluster_047'"
+    },
+    {
+      "id": "semantic_cluster_047_______24",
+      "gap_id": "semantic_cluster_047_cluster_047",
+      "question": "大数据安全涉及哪些关键技术（如数据加密、访问控制、审计），如何确保大数据平台（如Hadoop、Spark）的安全性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大数据安全' in cluster 'cluster_047'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1283,
+    "output_tokens": 1423,
+    "total_tokens": 2706,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10547
+  }
+}

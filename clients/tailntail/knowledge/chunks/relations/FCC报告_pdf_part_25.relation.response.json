@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "e3:depends_on:audix",
+      "source": "e3",
+      "relation": "depends_on",
+      "target": "audix",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第1项：EMI Test Software AUDIX E3，表明E3是AUDIX公司的软件产品",
+      "category": "relation"
+    },
+    {
+      "id": "sac-3m:depends_on:sidtfrankonia",
+      "source": "sac-3m",
+      "relation": "depends_on",
+      "target": "sidtfrankonia",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第2项：3m Semi Anechoic Chamber SIDTFRANKONIA SAC-3M，表明SAC-3M是SIDTFRANKONIA公司的产品",
+      "category": "relation"
+    },
+    {
+      "id": "mf-7082:depends_on:mf",
+      "source": "mf-7082",
+      "relation": "depends_on",
+      "target": "mf",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第3项：Positioning Controller MF MF-7082，表明MF-7082是MF公司的产品",
+      "category": "relation"
+    },
+    {
+      "id": "vulb9163:depends_on:schwarzbeck",
+      "source": "vulb9163",
+      "relation": "depends_on",
+      "target": "schwarzbeck",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第4项：By-log Antenna SCHWARZBECK VULB9163，表明VULB9163是SCHWARZBECK公司的产品",
+      "category": "relation"
+    },
+    {
+      "id": "fsp40:depends_on:r&s",
+      "source": "fsp40",
+      "relation": "depends_on",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第7项：RS SPECTRUM ANALYZER R&S FSP40，表明FSP40是R&S公司的产品",
+      "category": "relation"
+    },
+    {
+      "id": "bp-01m18g:depends_on:manufacturer",
+      "source": "bp-01m18g",
+      "relation": "depends_on",
+      "target": "manufacturer",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第8项：Broadband Preamplifier 1 BP-01M18G，制造商未明确列出，但属于测试设备",
+      "category": "relation"
+    },
+    {
+      "id": "rg142:depends_on:jyebao",
+      "source": "rg142",
+      "relation": "depends_on",
+      "target": "jyebao",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第9项：RF Cable-R03m Jye Bao RG142，表明RG142是Jye Bao公司的产品，但Jye Bao不在术语列表中",
+      "category": "relation"
+    },
+    {
+      "id": "suhner:depends_on:manufacturer",
+      "source": "suhner",
+      "relation": "depends_on",
+      "target": "manufacturer",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第10项：RF Cable-HIGH SUHNER SUCOFLEX 106，SUHNER是制造商，但SUCOFLEX 106不在术语列表中",
+      "category": "relation"
+    },
+    {
+      "id": "sac-3m:part_of:3m",
+      "source": "sac-3m",
+      "relation": "part_of",
+      "target": "3m",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 25]",
+      "context": "表格中第2项：3m Semi Anechoic Chamber SIDTFRANKONIA SAC-3M，SAC-3M是3米半电波暗室，3m表示测试距离",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2215,
+    "output_tokens": 628,
+    "total_tokens": 2843,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5750,
+    "finish_reason": "stop"
+  }
+}

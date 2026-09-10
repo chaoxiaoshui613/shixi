@@ -1,0 +1,292 @@
+{
+  "edges": [
+    {
+      "id": "宠物喂食器b:is_a:宠物喂食器",
+      "source": "宠物喂食器b",
+      "relation": "is_a",
+      "target": "宠物喂食器",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'宠物喂食器（B）'，对应产品功能为'宠物喂食器'，表明其为宠物喂食器的一种型号。",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机4l:is_a:宠物喂水器",
+      "source": "宠物饮水机4l",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'宠物饮水机（4L）'，对应产品功能为'宠物饮水机'，表明其为宠物饮水机的一种容量型号。",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机6l:is_a:宠物喂水器",
+      "source": "宠物饮水机6l",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'宠物饮水机（6L）'，对应产品功能为'宠物饮水机'，表明其为宠物饮水机的一种容量型号。",
+      "category": "relation"
+    },
+    {
+      "id": "智能抽真空储粮器:is_a:储粮桶",
+      "source": "智能抽真空储粮器",
+      "relation": "is_a",
+      "target": "储粮桶",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'智能抽真空储粮器'，对应产品功能为'储粮桶'，表明其为储粮桶的一种智能类型。",
+      "category": "relation"
+    },
+    {
+      "id": "智能真空储粮桶:is_a:储粮桶",
+      "source": "智能真空储粮桶",
+      "relation": "is_a",
+      "target": "储粮桶",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'智能真空储粮桶'，对应产品功能为'储粮桶'，表明其为储粮桶的一种智能类型。",
+      "category": "relation"
+    },
+    {
+      "id": "易于开启的真空储粮桶:is_a:储粮桶",
+      "source": "易于开启的真空储粮桶",
+      "relation": "is_a",
+      "target": "储粮桶",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'易于开启的真空储粮桶'，对应产品功能为'储粮桶'，表明其为储粮桶的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶的密封结构:part_of:储粮桶",
+      "source": "储粮桶的密封结构",
+      "relation": "part_of",
+      "target": "储粮桶",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'储粮桶的密封结构'，表明该专利是储粮桶的组成部分。",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机的水位视窗结构:part_of:宠物喂水器",
+      "source": "宠物饮水机的水位视窗结构",
+      "relation": "part_of",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'宠物饮水机的水位视窗结构'，表明该专利是宠物饮水机的组成部分。",
+      "category": "relation"
+    },
+    {
+      "id": "智能抽真空储粮器:depends_on:抽真空",
+      "source": "智能抽真空储粮器",
+      "relation": "depends_on",
+      "target": "抽真空",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'智能抽真空储粮器'，其功能涉及抽真空技术。",
+      "category": "relation"
+    },
+    {
+      "id": "智能真空储粮桶:depends_on:抽真空",
+      "source": "智能真空储粮桶",
+      "relation": "depends_on",
+      "target": "抽真空",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'智能真空储粮桶'，其功能涉及真空技术。",
+      "category": "relation"
+    },
+    {
+      "id": "易于开启的真空储粮桶:depends_on:抽真空",
+      "source": "易于开启的真空储粮桶",
+      "relation": "depends_on",
+      "target": "抽真空",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'易于开启的真空储粮桶'，其功能涉及真空技术。",
+      "category": "relation"
+    },
+    {
+      "id": "一种可伸缩调节的夹取器:is_a:拾取器的夹头装置",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "is_a",
+      "target": "拾取器的夹头装置",
+      "confidence": "low",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'一种可伸缩调节的夹取器'，与'一种拾取器的夹头装置'同属拾取器相关专利，但未明确说明子类关系。",
+      "category": "relation"
+    },
+    {
+      "id": "用于拾取器的伸缩管:part_of:一种伸缩式拾便器",
+      "source": "用于拾取器的伸缩管",
+      "relation": "part_of",
+      "target": "一种伸缩式拾便器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'用于拾取器的伸缩管'，与'一种伸缩式拾便器'相关，伸缩管可能是拾便器的组成部分。",
+      "category": "relation"
+    },
+    {
+      "id": "伸缩杆的按压式手柄:part_of:一种伸缩式拾便器",
+      "source": "伸缩杆的按压式手柄",
+      "relation": "part_of",
+      "target": "一种伸缩式拾便器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'伸缩杆的按压式手柄'，与'一种伸缩式拾便器'相关，手柄可能是拾便器的组成部分。",
+      "category": "relation"
+    },
+    {
+      "id": "一种软胶气密性密封贴合机构:part_of:储粮桶",
+      "source": "一种软胶气密性密封贴合机构",
+      "relation": "part_of",
+      "target": "储粮桶",
+      "confidence": "low",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'一种软胶气密性密封贴合机构'，可能用于储粮桶的密封，但未明确说明。",
+      "category": "relation"
+    },
+    {
+      "id": "一种软胶气密性密封贴合机构:part_of:储粮桶的密封结构",
+      "source": "一种软胶气密性密封贴合机构",
+      "relation": "part_of",
+      "target": "储粮桶的密封结构",
+      "confidence": "low",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'一种软胶气密性密封贴合机构'，与'储粮桶的密封结构'相关，可能为其组成部分。",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机4l:is_a:宠物喂水器",
+      "source": "宠物饮水机4l",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'宠物饮水机（4L）'，对应产品功能为'宠物饮水机'，表明其为宠物饮水机的一种容量型号。",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机6l:is_a:宠物喂水器",
+      "source": "宠物饮水机6l",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "表格中专利名称为'宠物饮水机（6L）'，对应产品功能为'宠物饮水机'，表明其为宠物饮水机的一种容量型号。",
+      "category": "relation"
+    },
+    {
+      "id": "集成式宠物饮水机:is_a:宠物喂水器",
+      "source": "集成式宠物饮水机",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'集成式宠物饮水机'，表明其为宠物饮水机的一种类型。",
+      "category": "relation"
+    },
+    {
+      "id": "线控宠物饮水机:is_a:宠物喂水器",
+      "source": "线控宠物饮水机",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'线控宠物饮水机'，表明其为宠物饮水机的一种类型。",
+      "category": "relation"
+    },
+    {
+      "id": "监控水温的宠物饮水机:is_a:宠物喂水器",
+      "source": "监控水温的宠物饮水机",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'监控水温的宠物饮水机'，表明其为宠物饮水机的一种类型。",
+      "category": "relation"
+    },
+    {
+      "id": "一种感应式宠物饮水机:is_a:宠物喂水器",
+      "source": "一种感应式宠物饮水机",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'一种感应式宠物饮水机'，表明其为宠物饮水机的一种类型。",
+      "category": "relation"
+    },
+    {
+      "id": "一种宠物脚踏智能饮水机:is_a:宠物喂水器",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'一种宠物脚踏智能饮水机'，表明其为宠物饮水机的一种类型。",
+      "category": "relation"
+    },
+    {
+      "id": "一种可旋转排污的宠物饮水器:is_a:宠物喂水器",
+      "source": "一种可旋转排污的宠物饮水器",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'一种可旋转排污的宠物饮水器'，对应产品功能为'宠物饮水机'，表明其为宠物饮水机的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "一种打翻后不溢水的宠物喂水装置:is_a:宠物喂水器",
+      "source": "一种打翻后不溢水的宠物喂水装置",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'一种打翻后不溢水的宠物喂水装置'，对应产品功能为'宠物饮水机'，表明其为宠物饮水机的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "饮水机旋涡式:is_a:宠物喂水器",
+      "source": "饮水机旋涡式",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'饮水机（漩涡式）'，对应产品功能为'宠物饮水机'，表明其为宠物饮水机的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "一种新型宠物喂食器:is_a:宠物喂食器",
+      "source": "一种新型宠物喂食器",
+      "relation": "is_a",
+      "target": "宠物喂食器",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'一种新型宠物喂食器'，表明其为宠物喂食器的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "一种宠物投食器用倾倒警报装置:part_of:宠物喂食器",
+      "source": "一种宠物投食器用倾倒警报装置",
+      "relation": "part_of",
+      "target": "宠物喂食器",
+      "confidence": "low",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 1]",
+      "context": "专利名称为'一种宠物投食器用倾倒警报装置'，可能为宠物喂食器的组成部分，但未明确说明。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1868,
+    "output_tokens": 4554,
+    "total_tokens": 6422,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 23405,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_021",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_021_range___0",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the specific conditions or configurations under which Range回源 is enabled, and what are the typical performance improvements in cache hit rate and response time observed in production?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'range回源' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021________1",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the default value and configurable range for the TCP connection timeout during origin fetch, and how does it interact with the overall request timeout settings?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源请求时长' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021________2",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the recommended thresholds for failure count, statistical interval, and disable duration in origin health checks, and how do these settings affect availability and failover behavior?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源健康检查' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_________3",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the requirements for the origin server to support keepalive, and what are the performance benefits and potential pitfalls of enabling persistent connections for origin fetch?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源保持长连接' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021______4",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the typical use cases for advanced cache rules, and how do they differ from default static resource caching in terms of configuration complexity and performance impact?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高级缓存' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021__________5",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the default static resource cache rules applied by the console, and what file extensions or MIME types are included by default?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '静态资源缓存规则' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_________6",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "How are cache policy priorities evaluated when multiple rules match a request, and what is the exact order of precedence among exact match, fuzzy match, and other rule types?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '缓存策略优先级' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021______7",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the exact matching criteria for cache rules (e.g., full URL, path, query parameters), and how does it differ from fuzzy matching in terms of performance and cache hit rate?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精确匹配' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021______8",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What patterns are supported for fuzzy matching in cache rules (e.g., wildcards, regex), and what are the performance implications of using fuzzy matching?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '模糊匹配' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021________9",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the '游客缓存类型' in cache rules, and how does it handle caching for unauthenticated or anonymous users?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '游客缓存类型' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021________10",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the default threshold for the number of origin fetch failures that triggers disabling an IP, and what is the recommended value based on typical network conditions?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源失败次数' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021____________11",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the default time interval for counting origin fetch failures, and how does it affect the sensitivity of health checks?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源失败统计时间间隔' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021__________ip___12",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the default duration for which an unavailable origin IP is disabled after exceeding failure thresholds, and how does this duration impact failover and recovery?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源失败禁用不可用IP时间' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_tcp_____13",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the default TCP connection timeout value, and what are the recommended settings for high-latency or unreliable networks?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP建连超时' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_keepalive_14",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the keepalive parameters (e.g., idle timeout, probe interval) that the origin server must support for persistent connections, and how do they affect connection reuse efficiency?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'keepalive' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021____15",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the complete flow of an origin fetch request, including how health checks, connection reuse, and timeout settings interact, and what are the common failure modes?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021__ip_16",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "How are multiple source IPs configured and prioritized for origin fetch, and what is the failover mechanism when one IP becomes unavailable?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源IP' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_______17",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the typical cache hit rate benchmarks for different content types, and how can cache hit rate be improved beyond Range回源 and parameter order recognition?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '缓存命中率' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021______18",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the measurable improvements in response time achieved by enabling Range回源, and what other factors influence response speed in the CDN context?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '响应速度' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_______19",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "How is the cache priority order determined when multiple cache rules apply, and what is the exact mechanism for resolving conflicts between rules?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '缓存优先级' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_cache-control_20",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "How does the CDN handle Cache-Control headers from the origin server, and what are the supported directives (e.g., max-age, no-cache) and their precedence over CDN cache settings?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Cache-Control' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_pragma_21",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "How does the CDN interpret the Pragma header (e.g., no-cache) and does it override Cache-Control or other cache settings?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Pragma' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021______url_____22",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the implications of ignoring URL parameters for caching, and how does it affect cache hit rate and content freshness for dynamic resources?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '缓存时忽略URL中的参数' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021________23",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "How does parameter order recognition work in practice, and what are the limitations when parameters have different values or are used for tracking?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '参数顺序识别' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021______________24",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the specific rules for following origin response headers (e.g., Cache-Control, Expires) and how do they interact with CDN-level cache settings?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '遵循源站响应头部缓存规则' in cluster 'cluster_021'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1397,
+    "output_tokens": 1401,
+    "total_tokens": 2798,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11202
+  }
+}

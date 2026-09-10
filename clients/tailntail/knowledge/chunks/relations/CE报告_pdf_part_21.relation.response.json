@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Test Model : P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "stc-02:is_a:eut",
+      "source": "stc-02",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "relation"
+    },
+    {
+      "id": "stc-03:is_a:eut",
+      "source": "stc-03",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "relation"
+    },
+    {
+      "id": "wfc-01:is_a:eut",
+      "source": "wfc-01",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "relation"
+    },
+    {
+      "id": "wfc-02:is_a:eut",
+      "source": "wfc-02",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "relation"
+    },
+    {
+      "id": "wfc-03:is_a:eut",
+      "source": "wfc-03",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "relation"
+    },
+    {
+      "id": "nfc-01:is_a:eut",
+      "source": "nfc-01",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:dc",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Power Supply : DC 5V, 1A",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:1a",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "1a",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "Power Supply : DC 5V, 1A",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:freq",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "EUT Clock Frequency : ≤15MHz",
+      "category": "relation"
+    },
+    {
+      "id": "freq:depends_on:mhz",
+      "source": "freq",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 21]",
+      "context": "EUT Clock Frequency : ≤15MHz",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1235,
+    "output_tokens": 607,
+    "total_tokens": 1842,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4078,
+    "finish_reason": "stop"
+  }
+}

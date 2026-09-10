@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "一种宠物脚踏智能饮水机:is_a:实用新型专利",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "该文件为一份实用新型专利证书，专利名称为“一种宠物脚踏智能饮水机”",
+      "category": "relation"
+    },
+    {
+      "id": "一种宠物脚踏智能饮水机:is_a:宠物喂水器",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "一种为宠物提供饮用水的设备，是本实用新型专利的名称",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "东莞市优普宠爱电子科技有限公司，公司总部所在地为东莞",
+      "category": "relation"
+    },
+    {
+      "id": "一种宠物脚踏智能饮水机:depends_on:专利号",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利号为ZL2020 2 2134759.2",
+      "category": "relation"
+    },
+    {
+      "id": "一种宠物脚踏智能饮水机:depends_on:授权公告日",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "授权公告日为2021年08月03日",
+      "category": "relation"
+    },
+    {
+      "id": "一种宠物脚踏智能饮水机:depends_on:专利权人",
+      "source": "一种宠物脚踏智能饮水机",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种宠物脚踏智能饮水机专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 586,
+    "output_tokens": 302,
+    "total_tokens": 888,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2671,
+    "finish_reason": "stop"
+  }
+}

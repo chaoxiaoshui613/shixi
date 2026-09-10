@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "一网统飞:depends_on:低空数智平台",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "依托低空数智平台打造的 “一网统飞” 应用",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:is_a:低空数字底座",
+      "source": "一网统飞",
+      "relation": "is_a",
+      "target": "低空数字底座",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "成为支撑城市精细化治理的低空数字底座",
+      "category": "relation"
+    },
+    {
+      "id": "一飞多用:part_of:一网统飞",
+      "source": "一飞多用",
+      "relation": "part_of",
+      "target": "一网统飞",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "以 “一网统飞、一机多飞、一飞多用”为核心理念",
+      "category": "relation"
+    },
+    {
+      "id": "统筹中枢:part_of:低空数智平台",
+      "source": "统筹中枢",
+      "relation": "part_of",
+      "target": "低空数智平台",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "统筹中枢 统一服务系统 全场景统一入口与服务中枢，实现平台资源集中管控",
+      "category": "relation"
+    },
+    {
+      "id": "统一飞行控制:part_of:低空数智平台",
+      "source": "统一飞行控制",
+      "relation": "part_of",
+      "target": "低空数智平台",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "系统核心 统一飞行控制 无人机飞行调度的中枢大脑",
+      "category": "relation"
+    },
+    {
+      "id": "统一数据管理:part_of:低空数智平台",
+      "source": "统一数据管理",
+      "relation": "part_of",
+      "target": "低空数智平台",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "应用中枢统一数据管理 低空数据（视频、图像）的处理与分发中枢",
+      "category": "relation"
+    },
+    {
+      "id": "统一智能分析:part_of:低空数智平台",
+      "source": "统一智能分析",
+      "relation": "part_of",
+      "target": "低空数智平台",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "统一智能分析 低空智能分析的核心引擎",
+      "category": "relation"
+    },
+    {
+      "id": "统一智能分析:depends_on:智能识别",
+      "source": "统一智能分析",
+      "relation": "depends_on",
+      "target": "智能识别",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "支持智能识别配置、模型训练与迭代优化",
+      "category": "relation"
+    },
+    {
+      "id": "智能识别:depends_on:大模型",
+      "source": "智能识别",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "大模型自动完成目标识别、框选、分类，大幅减少人工工作量",
+      "category": "relation"
+    },
+    {
+      "id": "ai辅助自动标注:depends_on:大模型",
+      "source": "ai辅助自动标注",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "大模型自动完成目标识别、框选、分类，大幅减少人工工作量",
+      "category": "relation"
+    },
+    {
+      "id": "自动化训练流水线:depends_on:智能数据筛选",
+      "source": "自动化训练流水线",
+      "relation": "depends_on",
+      "target": "智能数据筛选",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "自动过滤模糊、逆光、无效画面，只保留高价值训练样本",
+      "category": "relation"
+    },
+    {
+      "id": "自动化训练流水线:depends_on:ai辅助自动标注",
+      "source": "自动化训练流水线",
+      "relation": "depends_on",
+      "target": "ai辅助自动标注",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "AI 辅助自动标注",
+      "category": "relation"
+    },
+    {
+      "id": "自动化训练流水线:depends_on:增量训练能力",
+      "source": "自动化训练流水线",
+      "relation": "depends_on",
+      "target": "增量训练能力",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "增量训练能力",
+      "category": "relation"
+    },
+    {
+      "id": "自动化训练流水线:depends_on:模型评测体系",
+      "source": "自动化训练流水线",
+      "relation": "depends_on",
+      "target": "模型评测体系",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "模型评测体系",
+      "category": "relation"
+    },
+    {
+      "id": "自动化训练流水线:depends_on:灰度发布机制",
+      "source": "自动化训练流水线",
+      "relation": "depends_on",
+      "target": "灰度发布机制",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "灰度发布机制",
+      "category": "relation"
+    },
+    {
+      "id": "自动化训练流水线:depends_on:全流程无人值守",
+      "source": "自动化训练流水线",
+      "relation": "depends_on",
+      "target": "全流程无人值守",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "全流程无人值守",
+      "category": "relation"
+    },
+    {
+      "id": "增量训练能力:enhances:模型评测体系",
+      "source": "增量训练能力",
+      "relation": "enhances",
+      "target": "模型评测体系",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "不丢失原有模型能力，只在新数据上持续优化，越训越准",
+      "category": "relation"
+    },
+    {
+      "id": "灰度发布机制:enhances:模型评测体系",
+      "source": "灰度发布机制",
+      "relation": "enhances",
+      "target": "模型评测体系",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "支持小范围试点验证，稳定后再全量推送，保障业务不间断、无风险",
+      "category": "relation"
+    },
+    {
+      "id": "内网专属标注工具:depends_on:ai辅助自动标注",
+      "source": "内网专属标注工具",
+      "relation": "depends_on",
+      "target": "ai辅助自动标注",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "在内网环境独立运行，数据不出域、安全合规，支持框选、分类、打点等多元标注方式",
+      "category": "relation"
+    },
+    {
+      "id": "低空数智平台:part_of:低空数字底座",
+      "source": "低空数智平台",
+      "relation": "part_of",
+      "target": "低空数字底座",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 8]",
+      "context": "成为支撑城市精细化治理的低空数字底座",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1476,
+    "output_tokens": 970,
+    "total_tokens": 2446,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5358,
+    "finish_reason": "stop"
+  }
+}

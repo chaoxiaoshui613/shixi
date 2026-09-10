@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "DENANStatementofConf--7927df2d",
+      "source": "denanstatementofconformityassessment",
+      "relation": "certifies",
+      "target": "dcpowersupplyunit",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "This document is a DENAN Statement of Conformity Assessment (PSE certificate) issued by UL Japan for a DC Power Supply Unit",
+      "category": "compliance",
+      "raw_target": "DCPowerSupplyUnit"
+    },
+    {
+      "id": "DCPowerSupplyUnit--a8201004",
+      "source": "dcpowersupplyunit",
+      "relation": "complies_with",
+      "target": "japaneseelectricalappliancesafetystandards",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "confirming compliance with Japanese electrical appliance safety standards",
+      "category": "compliance",
+      "raw_target": "Japaneseelectricalappliancesafetystandards"
+    },
+    {
+      "id": "DENANStatementofConf--bae5d2ee",
+      "source": "denanstatementofconformityassessment",
+      "relation": "has_attribute",
+      "target": "pse_certificate",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "This document is a DENAN Statement of Conformity Assessment (PSE certificate)",
+      "category": "attribute",
+      "raw_target": "PSE certificate"
+    },
+    {
+      "id": "DCPowerSupplyUnit--585c047a",
+      "source": "dcpowersupplyunit",
+      "relation": "has_attribute",
+      "target": "manufactured_by_shenzhen_andsmps",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "manufactured by Shenzhen Andsmps Electronic Technology Co., Ltd.",
+      "category": "attribute",
+      "raw_target": "manufactured by Shenzhen Andsmps"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1342,
+    "output_tokens": 319,
+    "total_tokens": 1661,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2219,
+    "finish_reason": "stop"
+  }
+}

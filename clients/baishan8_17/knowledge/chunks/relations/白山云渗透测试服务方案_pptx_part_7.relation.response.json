@@ -1,0 +1,332 @@
+{
+  "edges": [
+    {
+      "id": "sql注入:is_a:注入类",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "注入类 SQL注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "xml注入:is_a:注入类",
+      "source": "xml注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "注入类 xml注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "命令注入:is_a:注入类",
+      "source": "命令注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "注入类 命令注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "xpath注入:is_a:注入类",
+      "source": "xpath注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "注入类 Xpath注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "链接注入:is_a:注入类",
+      "source": "链接注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "注入类 链接注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行:is_a:注入类",
+      "source": "远程代码执行",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "注入类 远程代码执行 高",
+      "category": "relation"
+    },
+    {
+      "id": "存储型xss:is_a:跨站类",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "跨站类 存储型XSS 高",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:is_a:跨站类",
+      "source": "反射型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "跨站类 反射型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "dom型xss:is_a:跨站类",
+      "source": "dom型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "跨站类 DOM型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "csrf跨站:is_a:跨站类",
+      "source": "csrf跨站",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "跨站类 CSRF跨站 中",
+      "category": "relation"
+    },
+    {
+      "id": "ssrf服务器端请求伪造:is_a:跨站类",
+      "source": "ssrf服务器端请求伪造",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "跨站类 SSRF服务器端请求伪造 中",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的http协议:part_of:安全通信测评",
+      "source": "不安全的http协议",
+      "relation": "part_of",
+      "target": "安全通信测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "安全通信测评 不安全的HTTP协议 高",
+      "category": "relation"
+    },
+    {
+      "id": "证书校验:part_of:安全通信测评",
+      "source": "证书校验",
+      "relation": "part_of",
+      "target": "安全通信测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "安全通信测评 服务端证书校验 中",
+      "category": "relation"
+    },
+    {
+      "id": "软键盘安全:part_of:键盘键入安全性测评",
+      "source": "软键盘安全",
+      "relation": "part_of",
+      "target": "键盘键入安全性测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "键盘键入安全性测评 软键盘安全 中",
+      "category": "relation"
+    },
+    {
+      "id": "activity组件本地拒绝服务:part_of:客户端运行时安全测评",
+      "source": "activity组件本地拒绝服务",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 Activity组件本地拒绝服务 中",
+      "category": "relation"
+    },
+    {
+      "id": "activity劫持:part_of:客户端运行时安全测评",
+      "source": "activity劫持",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 Activity劫持 高",
+      "category": "relation"
+    },
+    {
+      "id": "activity组件绕过:part_of:客户端运行时安全测评",
+      "source": "activity组件绕过",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 Activity组件绕过 中",
+      "category": "relation"
+    },
+    {
+      "id": "contentprovider组件本地拒绝服务:part_of:客户端运行时安全测评",
+      "source": "contentprovider组件本地拒绝服务",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 Content Provider组件本地拒绝服务 中",
+      "category": "relation"
+    },
+    {
+      "id": "service组件本地拒绝服务:part_of:客户端运行时安全测评",
+      "source": "service组件本地拒绝服务",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 Service组件本地拒绝服务 中",
+      "category": "relation"
+    },
+    {
+      "id": "第三方sdk安全性检测:part_of:客户端运行时安全测评",
+      "source": "第三方sdk安全性检测",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 第三方SDK安全性检测 中",
+      "category": "relation"
+    },
+    {
+      "id": "留存的测试组件或信息:part_of:客户端运行时安全测评",
+      "source": "留存的测试组件或信息",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 留存的测试组件或信息 中",
+      "category": "relation"
+    },
+    {
+      "id": "保留的内网地址信息:part_of:客户端运行时安全测评",
+      "source": "保留的内网地址信息",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 保留的内网地址信息 中",
+      "category": "relation"
+    },
+    {
+      "id": "手势密码复杂度:part_of:手势密码安全",
+      "source": "手势密码复杂度",
+      "relation": "part_of",
+      "target": "手势密码安全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "手势密码安全 手势密码复杂度 中",
+      "category": "relation"
+    },
+    {
+      "id": "手势密码本地信息保存:part_of:手势密码安全",
+      "source": "手势密码本地信息保存",
+      "relation": "part_of",
+      "target": "手势密码安全",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "手势密码安全 手势密码本地信息保存 高",
+      "category": "relation"
+    },
+    {
+      "id": "安全通信测评:part_of:app类-渗透测试检查项",
+      "source": "安全通信测评",
+      "relation": "part_of",
+      "target": "app类-渗透测试检查项",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "APP类-渗透测试检查项 表格：安全通信测评",
+      "category": "relation"
+    },
+    {
+      "id": "键盘键入安全性测评:part_of:app类-渗透测试检查项",
+      "source": "键盘键入安全性测评",
+      "relation": "part_of",
+      "target": "app类-渗透测试检查项",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "APP类-渗透测试检查项 键盘键入安全性测评",
+      "category": "relation"
+    },
+    {
+      "id": "客户端运行时安全测评:part_of:app类-渗透测试检查项",
+      "source": "客户端运行时安全测评",
+      "relation": "part_of",
+      "target": "app类-渗透测试检查项",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "APP类-渗透测试检查项 客户端运行时安全测评",
+      "category": "relation"
+    },
+    {
+      "id": "手势密码安全:part_of:app类-渗透测试检查项",
+      "source": "手势密码安全",
+      "relation": "part_of",
+      "target": "app类-渗透测试检查项",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "APP类-渗透测试检查项 手势密码安全",
+      "category": "relation"
+    },
+    {
+      "id": "注入类:part_of:app类-渗透测试检查项",
+      "source": "注入类",
+      "relation": "part_of",
+      "target": "app类-渗透测试检查项",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "APP类-渗透测试检查项 注入类",
+      "category": "relation"
+    },
+    {
+      "id": "跨站类:part_of:app类-渗透测试检查项",
+      "source": "跨站类",
+      "relation": "part_of",
+      "target": "app类-渗透测试检查项",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "APP类-渗透测试检查项 跨站类",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:app类-渗透测试检查项",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "app类-渗透测试检查项",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "APP类-渗透测试检查项 针对APP专属特性提供全方位渗透",
+      "category": "relation"
+    },
+    {
+      "id": "逆向分析:part_of:客户端运行时安全测评",
+      "source": "逆向分析",
+      "relation": "part_of",
+      "target": "客户端运行时安全测评",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 7]",
+      "context": "客户端运行时安全测评 逆向分析 中",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1597,
+    "output_tokens": 1498,
+    "total_tokens": 3095,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6625,
+    "finish_reason": "stop"
+  }
+}

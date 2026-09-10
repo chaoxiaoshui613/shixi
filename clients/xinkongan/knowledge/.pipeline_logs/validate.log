@@ -1,0 +1,25 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.cli --client-dir E:\work\doc2geo\clients\xinkongan --validate
+
+
+============================================================
+Validation Report — xinkongan
+============================================================
+Files processed: 2, failed: 0
+
+  [DOCX] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx
+    Sections: 1 (0 empty, 0%)
+    Paragraphs: 130 (19357 chars, median 33)
+    Tables: 28 (0 poor quality)
+    Levels: {0: 1}
+
+  [PDF] 新空安画册.pdf
+    Sections: 123 (0 empty, 0%)
+    Paragraphs: 313 (10959 chars, median 18)
+    Tables: 0 (0 poor quality)
+    Levels: {1: 5, 2: 118}
+    Issues:
+      ⚠ High short-paragraph ratio: 168/313 ≤20 chars
+
+  Verdict: ISSUES (1 critical, 0 warnings)
+============================================================
+

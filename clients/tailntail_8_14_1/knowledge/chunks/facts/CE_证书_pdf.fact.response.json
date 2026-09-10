@@ -1,0 +1,177 @@
+{
+  "edges": [
+    {
+      "id": "smartpetfeeder--afa80d3f",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "emc_directive_2014/30/eu",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "confirming compliance with the EMC directive 2014/30/EU based on the listed test standards",
+      "category": "compliance",
+      "raw_target": "EMC directive 2014/30/EU"
+    },
+    {
+      "id": "smartpetfeeder--c5cb7498",
+      "source": "smartpetfeeder",
+      "relation": "certifies",
+      "target": "ce",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "This is a CE Attestation of Compliance certificate issued by Shenzhen HUT Testing Technology Co., Ltd. to Dongguan Eursin Pet Electionic Technology Co., Ltd. for the smart pet feeder models",
+      "category": "compliance",
+      "raw_target": "CE"
+    },
+    {
+      "id": "P9-K-1--4209a88c",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-K-2--e77d5f10",
+      "source": "p9-k-2",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-K-3--ce61778a",
+      "source": "p9-k-3",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "PT03K--cb6e8af8",
+      "source": "pt03k",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-W-1--eeb1ab16",
+      "source": "p9-w-1",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-W-2--6ee32d89",
+      "source": "p9-w-2",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-W-3--566377bb",
+      "source": "p9-w-3",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "PT03--9d39a36a",
+      "source": "pt03",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "P9-V-1--7cf60116",
+      "source": "p9-v-1",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "PT03V--7bc8a73a",
+      "source": "pt03v",
+      "relation": "part_of",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "for the smart pet feeder models P9-K-1, P9-K-2, P9-K-3, PT03K, P9-W-1, P9-W-2, P9-W-3, PT03, P9-V-1, PT03V",
+      "category": "architecture",
+      "raw_target": "smartpetfeeder"
+    },
+    {
+      "id": "2a4a6de8",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_event",
+      "target": "获得ce认证",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "This is a CE Attestation of Compliance certificate issued by Shenzhen HUT Testing Technology Co., Ltd. to Dongguan Eursin Pet Electionic Technology Co., Ltd. ... with certificate number HUT2012522-1EC issued on May 22, 2021.",
+      "category": "event",
+      "raw_target": "获得CE认证"
+    },
+    {
+      "id": "HUT2012522-1EC--da541757",
+      "source": "hut2012522-1ec",
+      "relation": "has_attribute",
+      "target": "证书编号",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "with certificate number HUT2012522-1EC issued on May 22, 2021",
+      "category": "attribute",
+      "raw_target": "证书编号"
+    },
+    {
+      "id": "HUT2012522-1EC--99a617c9",
+      "source": "hut2012522-1ec",
+      "relation": "has_event",
+      "target": "证书签发",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf",
+      "context": "with certificate number HUT2012522-1EC issued on May 22, 2021",
+      "category": "event",
+      "raw_target": "证书签发"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1483,
+    "output_tokens": 1554,
+    "total_tokens": 3037,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7796,
+    "finish_reason": "stop"
+  }
+}

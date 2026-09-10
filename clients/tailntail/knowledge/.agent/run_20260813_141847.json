@@ -1,0 +1,49 @@
+[
+  {
+    "at": "2026-08-13T14:18:47",
+    "event": "agent_started",
+    "command": [
+      "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+      "-m",
+      "ingest.pipeline",
+      "--env-file",
+      "E:\\work\\doc2geo\\.env",
+      "--client-dir",
+      "E:\\work\\doc2geo\\clients\\tailntail"
+    ],
+    "mode": "auto"
+  },
+  {
+    "at": "2026-08-13T14:18:48",
+    "event": "pipeline_run",
+    "attempt": 0,
+    "result": {
+      "returncode": 1,
+      "output_tail": "========================================================================\ndoc2geo pipeline: tailntail\n状态文件: E:\\work\\doc2geo\\clients\\tailntail\\knowledge\\.pipeline_state.json\n日志目录: E:\\work\\doc2geo\\clients\\tailntail\\knowledge\\.pipeline_logs\n========================================================================\n\n[ingest] 解析 raw_docs 中的 PDF/DOCX/PPTX/XLSX，生成结构化 JSON\nError: raw_docs directory not found: E:\\work\\doc2geo\\clients\\tailntail\\raw_docs\n\n步骤失败: ingest\n修复问题后重新运行同一命令，默认会从失败步骤继续。\n",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.pipeline",
+        "--env-file",
+        "E:\\work\\doc2geo\\.env",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\tailntail"
+      ]
+    }
+  },
+  {
+    "at": "2026-08-13T14:18:48",
+    "event": "diagnosis",
+    "diagnosis": {
+      "failed_step": "ingest",
+      "error_class": "delegate_to_pi",
+      "confidence": 0.5,
+      "evidence": [
+        "log available, delegating to Pi"
+      ],
+      "recommended_action": "invoke_pi",
+      "requires_human": true,
+      "details": {}
+    }
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "高速应急车道占用检测:is_a:应急车道占用",
+      "source": "高速应急车道占用检测",
+      "relation": "is_a",
+      "target": "应急车道占用",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为6；算法名称为高速应急车道占用检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "高速应急车道占用检测:depends_on:高速应急车道",
+      "source": "高速应急车道占用检测",
+      "relation": "depends_on",
+      "target": "高速应急车道",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "算法名称为高速应急车道占用检测，用于检测高速应急车道被占用的算法。",
+      "category": "relation"
+    },
+    {
+      "id": "高速抛洒物检测:depends_on:抛洒物",
+      "source": "高速抛洒物检测",
+      "relation": "depends_on",
+      "target": "抛洒物",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "算法名称为高速抛洒物检测，用于检测高速路面抛洒物的算法。",
+      "category": "relation"
+    },
+    {
+      "id": "红外车辆检测:is_a:车辆检测",
+      "source": "红外车辆检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为2；算法名称为红外车辆检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "红外事故监测:is_a:事故监测",
+      "source": "红外事故监测",
+      "relation": "is_a",
+      "target": "事故监测",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为17；算法名称为红外事故监测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "车流量检测:is_a:车辆检测",
+      "source": "车流量检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为3；算法名称为车流量检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "工程车辆检测:is_a:车辆检测",
+      "source": "工程车辆检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为4；算法名称为工程车辆检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "车速异常检测:is_a:车辆检测",
+      "source": "车速异常检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为5；算法名称为车速异常检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "车牌识别检测:is_a:车辆检测",
+      "source": "车牌识别检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为11；算法名称为车牌识别检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "车辆压线检测:is_a:车辆检测",
+      "source": "车辆压线检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为12；算法名称为车辆压线检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "车辆违停检测:is_a:车辆检测",
+      "source": "车辆违停检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为13；算法名称为车辆违停检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "高速非机动车检测:is_a:车辆检测",
+      "source": "高速非机动车检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为9；算法名称为高速非机动车检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "电瓶车安全检测:is_a:车辆检测",
+      "source": "电瓶车安全检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为10；算法名称为电瓶车安全检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "高速施工安全检测:is_a:车辆检测",
+      "source": "高速施工安全检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为14；算法名称为高速施工安全检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "流动摊位检测:is_a:城市管理",
+      "source": "流动摊位检测",
+      "relation": "is_a",
+      "target": "城市管理",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "序号为15；算法名称为流动摊位检测。类别为交通道路类。",
+      "category": "relation"
+    },
+    {
+      "id": "无人机:part_of:机巢",
+      "source": "无人机",
+      "relation": "part_of",
+      "target": "机巢",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "浙江地区54台无人机机巢；79个应用场景。",
+      "category": "relation"
+    },
+    {
+      "id": "城市管理:competes_with:基层治理",
+      "source": "城市管理",
+      "relation": "competes_with",
+      "target": "基层治理",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 38]",
+      "context": "项目为竞争领域；内容为城市管理、基层治理无人机巡检。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1605,
+    "output_tokens": 875,
+    "total_tokens": 2480,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5265,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "合肥工业大学:part_of:中国科学技术大学",
+      "source": "合肥工业大学",
+      "relation": "part_of",
+      "target": "中国科学技术大学",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 31]",
+      "context": "核心研发团队均毕业中国科学技术大学，与中国科学技术大学、合肥工业大学、安徽大学相关技术领域实验室保持高度一致的产学研关系。",
+      "category": "relation"
+    },
+    {
+      "id": "安徽大学:part_of:中国科学技术大学",
+      "source": "安徽大学",
+      "relation": "part_of",
+      "target": "中国科学技术大学",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 31]",
+      "context": "核心研发团队均毕业中国科学技术大学，与中国科学技术大学、合肥工业大学、安徽大学相关技术领域实验室保持高度一致的产学研关系。",
+      "category": "relation"
+    },
+    {
+      "id": "位移传感器:depends_on:中国科学技术大学",
+      "source": "位移传感器",
+      "relation": "depends_on",
+      "target": "中国科学技术大学",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 31]",
+      "context": "核心研发团队均毕业中国科学技术大学，与中国科学技术大学、合肥工业大学、安徽大学相关技术领域实验室保持高度一致的产学研关系。十年以上位移传感器领域研发经验。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 584,
+    "output_tokens": 259,
+    "total_tokens": 843,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1546,
+    "finish_reason": "stop"
+  }
+}

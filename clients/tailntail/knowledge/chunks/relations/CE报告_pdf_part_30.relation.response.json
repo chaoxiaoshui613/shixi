@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "ez-emc:depends_on:espi",
+      "source": "ez-emc",
+      "relation": "depends_on",
+      "target": "espi",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 30]",
+      "context": "3.1.Conducted Disturbance为1；第2列为EMI Test Software；第3列为EZ；第4列为EZ-EMC；第5列为1；第6列为N/A；第7列为N/A。3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "relation"
+    },
+    {
+      "id": "ez-emc:depends_on:r&s",
+      "source": "ez-emc",
+      "relation": "depends_on",
+      "target": "r&s",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 30]",
+      "context": "3.1.Conducted Disturbance为1；第2列为EMI Test Software；第3列为EZ；第4列为EZ-EMC；第5列为1；第6列为N/A；第7列为N/A。3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "relation"
+    },
+    {
+      "id": "espi:depends_on:r&s",
+      "source": "espi",
+      "relation": "depends_on",
+      "target": "r&s",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 30]",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "relation"
+    },
+    {
+      "id": "pm6000:depends_on:voltech",
+      "source": "pm6000",
+      "relation": "depends_on",
+      "target": "voltech",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 30]",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "relation"
+    },
+    {
+      "id": "50fp-006-h3b:depends_on:r&s",
+      "source": "50fp-006-h3b",
+      "relation": "depends_on",
+      "target": "r&s",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 30]",
+      "context": "3.1.Conducted Disturbance为4；第2列为6dB Attenuator；第3列为1；第4列为1；第5列为50FP-006-H3B；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "relation"
+    },
+    {
+      "id": "clamp:depends_on:r&s",
+      "source": "clamp",
+      "relation": "depends_on",
+      "target": "r&s",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 30]",
+      "context": "3.1.Conducted Disturbance为3；第2列为Absorbing clamp；第3列为R&S；第4列为MDS 21；第5列为4033；第6列为2020-07-22；第7列为2021-07-21。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1915,
+    "output_tokens": 718,
+    "total_tokens": 2633,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4608,
+    "finish_reason": "stop"
+  }
+}

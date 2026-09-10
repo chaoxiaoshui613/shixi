@@ -1,0 +1,312 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:competes_with:高防ip",
+      "source": "安全加速sdk",
+      "relation": "competes_with",
+      "target": "高防ip",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "与传统高防 IP 产品相比，上海云盾安全加速SDK优势如下",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:is_a:去中心化防护",
+      "source": "安全加速sdk",
+      "relation": "is_a",
+      "target": "去中心化防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "去中心化防护，理论上无上限的抗攻击能力",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:is_a:中心化防护",
+      "source": "高防ip",
+      "relation": "is_a",
+      "target": "中心化防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "中心化防护，抗攻击能力有限",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云bgp节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "1000+多云BGP节点，秒级调度切换",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链路监控",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链路监控",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "大量节点，完善的链路监控，客户端最快链路调度，网络加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:网络加速",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "网络加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "大量节点，完善的链路监控，客户端最快链路调度，网络加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:cc攻击防护",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "cc攻击防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "100%CC防护能力，0误杀漏杀",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "溯源成功率将大大提升",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:弹性防护",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "弹性防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "弹性扩展，成本很低",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度能力",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度能力",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "秒级调度，快速切换节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度策略",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度策略",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "多维度，调度策略很灵活，风险隔离，攻击隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:风险隔离",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "风险隔离",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "多维度，调度策略很灵活，风险隔离，攻击隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:攻击隔离",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "攻击隔离",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "多维度，调度策略很灵活，风险隔离，攻击隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:业务安全",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "天生具有防外挂、欺诈作弊等业务安全能力",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:防外挂",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "防外挂",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "天生具有防外挂、欺诈作弊等业务安全能力",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:欺诈作弊",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "欺诈作弊",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "天生具有防外挂、欺诈作弊等业务安全能力",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:waf",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "天生具有WAF能力，无需配置WAF规则",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:精准运营",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "精准运营",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "可精确统计用户数量、分布区域、历史在线，实现精准运营",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链路加密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链路加密",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "链路加密，黑客找不到攻击URL",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:抗攻击能力",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "抗攻击能力",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "去中心化防护，理论上无上限的抗攻击能力",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:part_of:高防服务",
+      "source": "高防ip",
+      "relation": "part_of",
+      "target": "高防服务",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "与传统高防 IP 产品相比，上海云盾安全加速SDK优势如下",
+      "category": "relation"
+    },
+    {
+      "id": "高防服务:depends_on:dns解析",
+      "source": "高防服务",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "接入方式 需要 DNS 解析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度切换",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度切换",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "1000+多云BGP节点，秒级调度切换",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:攻击目标",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "攻击目标",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "黑客很难找到攻击目标",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:攻击url",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "攻击url",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "链路加密，黑客找不到攻击URL",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:运营数据",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "运营数据",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "可精确统计用户数量、分布区域、历史在线，实现精准运营",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:历史在线",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "历史在线",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "可精确统计用户数量、分布区域、历史在线，实现精准运营",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:安全运维",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "安全运维",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "无需防护策略，一次接入，终身免疫",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:防护策略",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "防护策略",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "无需配置防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:防护节点",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "防护节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 8]",
+      "context": "用户分散到不同节点上，每个客户分配的节点都不通",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1881,
+    "output_tokens": 1365,
+    "total_tokens": 3246,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7125,
+    "finish_reason": "stop"
+  }
+}

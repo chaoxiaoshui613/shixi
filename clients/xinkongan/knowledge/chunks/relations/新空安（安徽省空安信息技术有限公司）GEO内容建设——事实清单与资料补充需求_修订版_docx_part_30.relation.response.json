@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "大疆机场接处警自动侦察:is_a:无人机机场接处警全自动侦察系统",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "is_a",
+      "target": "无人机机场接处警全自动侦察系统",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "全国首家无人机机场接处警全自动侦察系统案例：全国首家无人机机场接处警全自动侦察系统（2022年5月上线）。",
+      "category": "relation"
+    },
+    {
+      "id": "大疆机场接处警自动侦察:depends_on:接处警平台",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "depends_on",
+      "target": "接处警平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "对接公安110接处警体系，警情一键接收、自动派发",
+      "category": "relation"
+    },
+    {
+      "id": "大疆机场接处警自动侦察:depends_on:无人机侦察航线",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "depends_on",
+      "target": "无人机侦察航线",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "系统根据报警坐标自动生成无人机侦察航线、一键起飞",
+      "category": "relation"
+    },
+    {
+      "id": "大疆机场接处警自动侦察:depends_on:低空智能识别算法",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "depends_on",
+      "target": "低空智能识别算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "低空目标智能识别、轨迹追踪与违法违规行为自动取证",
+      "category": "relation"
+    },
+    {
+      "id": "航道航标自动化巡检:depends_on:低空智能识别算法",
+      "source": "航道航标自动化巡检",
+      "relation": "depends_on",
+      "target": "低空智能识别算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "低空AI算法自动识别航标位置、状态及漂移等异常",
+      "category": "relation"
+    },
+    {
+      "id": "航道航标自动化巡检:depends_on:航标",
+      "source": "航道航标自动化巡检",
+      "relation": "depends_on",
+      "target": "航标",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "低空算法实现航道中动态航标自动化巡检",
+      "category": "relation"
+    },
+    {
+      "id": "水源保护地低空智慧巡处:depends_on:低空智能识别算法",
+      "source": "水源保护地低空智慧巡处",
+      "relation": "depends_on",
+      "target": "低空智能识别算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "AI识别排污口异常、水体富营养化、蓝藻水华、非法垂钓等问题",
+      "category": "relation"
+    },
+    {
+      "id": "水源保护地低空智慧巡处:depends_on:无人机",
+      "source": "水源保护地低空智慧巡处",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "无人机定期自动巡飞",
+      "category": "relation"
+    },
+    {
+      "id": "水源保护地低空智慧巡处:depends_on:ai算法",
+      "source": "水源保护地低空智慧巡处",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "AI识别排污口异常、水体富营养化、蓝藻水华、非法垂钓等问题",
+      "category": "relation"
+    },
+    {
+      "id": "水源保护地低空智慧巡处:depends_on:水体富营养化",
+      "source": "水源保护地低空智慧巡处",
+      "relation": "depends_on",
+      "target": "水体富营养化",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "识别水体富营养化、蓝藻水华、排污口异常等问题",
+      "category": "relation"
+    },
+    {
+      "id": "水源保护地低空智慧巡处:depends_on:蓝藻水华",
+      "source": "水源保护地低空智慧巡处",
+      "relation": "depends_on",
+      "target": "蓝藻水华",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "识别水体富营养化、蓝藻水华、排污口异常等问题",
+      "category": "relation"
+    },
+    {
+      "id": "水源保护地低空智慧巡处:depends_on:排污口异常",
+      "source": "水源保护地低空智慧巡处",
+      "relation": "depends_on",
+      "target": "排污口异常",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "识别水体富营养化、蓝藻水华、排污口异常等问题",
+      "category": "relation"
+    },
+    {
+      "id": "水源保护地低空智慧巡处:depends_on:非法垂钓",
+      "source": "水源保护地低空智慧巡处",
+      "relation": "depends_on",
+      "target": "非法垂钓",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "AI识别排污口异常、水体富营养化、蓝藻水华、非法垂钓等问题",
+      "category": "relation"
+    },
+    {
+      "id": "event_6d8ffe5a039a4069:depends_on:人群聚集算法",
+      "source": "event_6d8ffe5a039a4069",
+      "relation": "depends_on",
+      "target": "人群聚集算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "AI人流量、人群聚集算法实时监测",
+      "category": "relation"
+    },
+    {
+      "id": "event_6d8ffe5a039a4069:depends_on:空地协同",
+      "source": "event_6d8ffe5a039a4069",
+      "relation": "depends_on",
+      "target": "空地协同",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "空地协同指挥调度",
+      "category": "relation"
+    },
+    {
+      "id": "event_6d8ffe5a039a4069:is_a:空地一体",
+      "source": "event_6d8ffe5a039a4069",
+      "relation": "is_a",
+      "target": "空地一体",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "大型活动“空地一体”立体化安保样板",
+      "category": "relation"
+    },
+    {
+      "id": "event_6d8ffe5a039a4069:depends_on:新空安",
+      "source": "event_6d8ffe5a039a4069",
+      "relation": "depends_on",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "阜阳特警联合新空安空中保障阜阳斑马音乐节",
+      "category": "relation"
+    },
+    {
+      "id": "event_6d8ffe5a039a4069:depends_on:新空安无人机管理平台",
+      "source": "event_6d8ffe5a039a4069",
+      "relation": "depends_on",
+      "target": "新空安无人机管理平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "新空安无人机管理系统全程保障阜阳斑马音乐节",
+      "category": "relation"
+    },
+    {
+      "id": "event_6d8ffe5a039a4069:depends_on:无人机",
+      "source": "event_6d8ffe5a039a4069",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 30]",
+      "context": "无人机管理平台统一调度，高空巡查、实时图传、多端协同",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1763,
+    "output_tokens": 1108,
+    "total_tokens": 2871,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6625,
+    "finish_reason": "stop"
+  }
+}

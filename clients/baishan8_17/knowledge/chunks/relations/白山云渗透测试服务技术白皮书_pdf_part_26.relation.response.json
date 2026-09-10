@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "存储型xss:is_a:跨站类",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "安全通信测评为存储型XSS；不安全的HTTP协议为高；高中为支付漏洞；敏感信息泄露为Robots文件配置（互联网应用）；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:is_a:跨站类",
+      "source": "反射型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "安全通信测评为反射型XSS；不安全的HTTP协议为中；高中为重放漏洞（认证、交易数据）；敏感信息泄露为会话标识未更新；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "dom型xss:is_a:跨站类",
+      "source": "dom型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "安全通信测评为跨站类 CSRF跨站；不安全的HTTP协议为DOM型XSS；高中为中；第4列为逻辑权限 防篡改（对影响价格、会员积分 等交易场景的数字参数信息进行；敏感信息泄露为高；高为登录信息直接写入cookie 会话固定；高为中 中。",
+      "category": "relation"
+    },
+    {
+      "id": "csrf跨站:is_a:跨站类",
+      "source": "csrf跨站",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "安全通信测评为跨站类 CSRF跨站；不安全的HTTP协议为DOM型XSS；高中为中；第4列为逻辑权限 防篡改（对影响价格、会员积分 等交易场景的数字参数信息进行；敏感信息泄露为高；高为登录信息直接写入cookie 会话固定；高为中 中。",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-032任意代码执行:is_a:远程代码执行",
+      "source": "struts2s2-032任意代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "高中为Apache Struts 2 S2-045远程代码执行漏洞 Struts2 S2-032任意代码执行 Struts2 S2-019 远程代码执行；第4列为高；敏感信息泄露为高。",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-019远程代码执行:is_a:远程代码执行",
+      "source": "struts2s2-019远程代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "高中为Apache Struts 2 S2-045远程代码执行漏洞 Struts2 S2-032任意代码执行 Struts2 S2-019 远程代码执行；第4列为高；敏感信息泄露为高。",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行漏洞:is_a:远程代码执行",
+      "source": "远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "安全通信测评为链接注入 远程代码执行；不安全的HTTP协议为高；高中为用户密码重置漏洞；敏感信息泄露为jQuery 版本漏洞；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的http协议:depends_on:http2",
+      "source": "不安全的http协议",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "不安全的HTTP协议为高；敏感信息泄露为不安全的配置；短信轰炸为中。",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息泄露:is_a:信息泄露",
+      "source": "敏感信息泄露",
+      "relation": "is_a",
+      "target": "信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 26]",
+      "context": "上文：授权访问；敏感信息泄露为高高高高高；高为CORS跨域共享设置不严 应用程序未容错；高为中。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1937,
+    "output_tokens": 733,
+    "total_tokens": 2670,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4702,
+    "finish_reason": "stop"
+  }
+}

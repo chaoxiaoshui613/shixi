@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "轮询:is_a:负载均衡方式",
+      "source": "轮询",
+      "relation": "is_a",
+      "target": "负载均衡方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "添加多源站地址时，支持以下三种方式取源。表格：负载均衡方式 说明 轮询 选择该模式时，将根据源站设置的优先级进行取源",
+      "category": "relation"
+    },
+    {
+      "id": "ip哈希:is_a:负载均衡方式",
+      "source": "ip哈希",
+      "relation": "is_a",
+      "target": "负载均衡方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "添加多源站地址时，支持以下三种方式取源。表格：负载均衡方式 说明 轮询 ... IP哈希 客户端请求时，Web安全加速节点随机将请求发送到一个源站",
+      "category": "relation"
+    },
+    {
+      "id": "cookie粘住:is_a:负载均衡方式",
+      "source": "cookie粘住",
+      "relation": "is_a",
+      "target": "负载均衡方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "添加多源站地址时，支持以下三种方式取源。表格：负载均衡方式 说明 轮询 ... COOKIE 粘住 类似IP哈希，随机将客户端请求发送到一个源站",
+      "category": "relation"
+    },
+    {
+      "id": "ip:is_a:源站类型",
+      "source": "ip",
+      "relation": "is_a",
+      "target": "源站类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "网站回源支持 IP和域名类型。表格：源站类型 说明 IP 支持多个外网IP",
+      "category": "relation"
+    },
+    {
+      "id": "域名:is_a:源站类型",
+      "source": "域名",
+      "relation": "is_a",
+      "target": "源站类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "网站回源支持 IP和域名类型。表格：源站类型 说明 IP 支持多个外网IP 域名 支持单个源站域名",
+      "category": "relation"
+    },
+    {
+      "id": "主备线路:is_a:源站线路类型",
+      "source": "主备线路",
+      "relation": "is_a",
+      "target": "源站线路类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "源站线路类型分主备线路，节点取源根据负载均衡方式取主线路源，当取主线路源站均失败时，才会取备用线路源",
+      "category": "relation"
+    },
+    {
+      "id": "回源设置:depends_on:源站类型",
+      "source": "回源设置",
+      "relation": "depends_on",
+      "target": "源站类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "网站回源支持 IP和域名类型。表格：源站类型 说明 IP 支持多个外网IP 域名 支持单个源站域名",
+      "category": "relation"
+    },
+    {
+      "id": "回源设置:depends_on:源站线路类型",
+      "source": "回源设置",
+      "relation": "depends_on",
+      "target": "源站线路类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "源站线路类型分主备线路，节点取源根据负载均衡方式取主线路源，当取主线路源站均失败时，才会取备用线路源",
+      "category": "relation"
+    },
+    {
+      "id": "节点:depends_on:负载均衡方式",
+      "source": "节点",
+      "relation": "depends_on",
+      "target": "负载均衡方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "节点取源时将智能检测链路速度，配合负载均衡方式保障最优取源链路",
+      "category": "relation"
+    },
+    {
+      "id": "节点:depends_on:主备线路",
+      "source": "节点",
+      "relation": "depends_on",
+      "target": "主备线路",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "源站线路类型分主备线路，节点取源根据负载均衡方式取主线路源，当取主线路源站均失败时，才会取备用线路源",
+      "category": "relation"
+    },
+    {
+      "id": "域名审核:depends_on:回源设置",
+      "source": "域名审核",
+      "relation": "depends_on",
+      "target": "回源设置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 5]",
+      "context": "添加完域名和回源设置后，需待网站人工审核通过，最长时间需要 1 天。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1308,
+    "output_tokens": 738,
+    "total_tokens": 2046,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4170,
+    "finish_reason": "stop"
+  }
+}

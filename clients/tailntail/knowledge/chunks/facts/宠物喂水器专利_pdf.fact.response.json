@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "id": "a890e276",
+      "source": "宠物喂水器",
+      "relation": "part_of",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "外观设计名称：宠物喂水器",
+      "category": "architecture"
+    },
+    {
+      "id": "c9640bad",
+      "source": "杨友明",
+      "relation": "part_of",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "设计人：杨友明；侯超",
+      "category": "architecture"
+    },
+    {
+      "id": "15ec290b",
+      "source": "侯超",
+      "relation": "part_of",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "设计人：杨友明；侯超",
+      "category": "architecture"
+    },
+    {
+      "id": "3292d86d",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "compliance"
+    },
+    {
+      "id": "3797a2c5",
+      "source": "国家知识产权局",
+      "relation": "certifies",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "compliance"
+    },
+    {
+      "id": "71cfa193",
+      "source": "外观设计专利",
+      "relation": "complies_with",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查",
+      "category": "compliance"
+    },
+    {
+      "id": "5b7d1afe",
+      "source": "外观设计专利",
+      "relation": "complies_with",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "compliance"
+    },
+    {
+      "id": "ee9f9e28",
+      "source": "外观设计专利",
+      "relation": "has_capability",
+      "target": "专利权自授权公告之日起生效",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权自授权公告之日起生效",
+      "category": "capability"
+    },
+    {
+      "id": "daacd68f",
+      "source": "外观设计专利",
+      "relation": "has_capability",
+      "target": "专利权期限为十年",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权期限为十年，自申请日起算",
+      "category": "capability"
+    },
+    {
+      "id": "0a04744c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "地址:523000",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "地 址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "contact"
+    },
+    {
+      "id": "9a352cd3",
+      "source": "国家知识产权局",
+      "relation": "has_contact",
+      "target": "局长",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "局长 申占雨 申长雨",
+      "category": "contact"
+    },
+    {
+      "id": "be4e5642",
+      "source": "外观设计专利",
+      "relation": "requires",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "requirement"
+    },
+    {
+      "id": "0da214f9",
+      "source": "外观设计专利",
+      "relation": "requires",
+      "target": "每年11月13日前缴纳年费",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "本专利的年费应当在每年11月13日前缴纳",
+      "category": "requirement"
+    },
+    {
+      "id": "5fd2fed0",
+      "source": "外观设计专利",
+      "relation": "prevents",
+      "target": "未缴纳年费导致专利权终止",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "未按照规定缴纳年费的，专利权自应当缴纳年费期满之日起终止",
+      "category": "requirement"
+    },
+    {
+      "id": "5662621a",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "16b99a61",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "41ca0861",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "0cc1700d",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "6f379c40",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "18444e2b",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "2882a6c0",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "6aeaa070",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "815dc1f1",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "architecture"
+    },
+    {
+      "id": "0a04744c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "地址:523000",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "地 址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2514,
+    "output_tokens": 1480,
+    "total_tokens": 3994,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7812,
+    "finish_reason": "stop"
+  }
+}

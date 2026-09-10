@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "宠物饮水器:is_a:宠物饮水机",
+      "source": "宠物饮水器",
+      "relation": "is_a",
+      "target": "宠物饮水机",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为宠物饮水器（带口腔清洁功能）。专利号为9218834；专利类型为外观设计专利证书；专利名称为宠物饮水机（C011A）。",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机:part_of:宠物饮水器",
+      "source": "宠物饮水机",
+      "relation": "part_of",
+      "target": "宠物饮水器",
+      "confidence": "low",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为宠物饮水器（带口腔清洁功能）。专利号为9218834；专利类型为外观设计专利证书；专利名称为宠物饮水机（C011A）。",
+      "category": "relation"
+    },
+    {
+      "id": "水泵:part_of:宠物饮水机",
+      "source": "水泵",
+      "relation": "part_of",
+      "target": "宠物饮水机",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利号为23946890；专利类型为实用新型专利证书；专利名称为用于宠物饮水机的水泵。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1570,
+    "output_tokens": 381,
+    "total_tokens": 1951,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2171,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "edges": [
+    {
+      "id": "智慧环卫:depends_on:环卫信息化建设引擎",
+      "source": "智慧环卫",
+      "relation": "depends_on",
+      "target": "环卫信息化建设引擎",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "今天我要讲解的内容是智慧环卫环卫信息化建设引擎。随着信息技术的飞速发展，智慧环卫应运而生，成为推动环卫行业转型升级，提升城市管理水平的强大引擎。",
+      "category": "relation"
+    },
+    {
+      "id": "作业云图:part_of:智慧环卫",
+      "source": "作业云图",
+      "relation": "part_of",
+      "target": "智慧环卫",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "通过作业云图，我们可以直观看到南北标段的作业区域、车辆分布以及道路保洁作业进度",
+      "category": "relation"
+    },
+    {
+      "id": "南北标段:part_of:作业云图",
+      "source": "南北标段",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "通过作业云图，我们可以直观看到南北标段的作业区域、车辆分布以及道路保洁作业进度",
+      "category": "relation"
+    },
+    {
+      "id": "作业进度:part_of:作业云图",
+      "source": "作业进度",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "通过作业云图，我们可以直观看到南北标段的作业区域、车辆分布以及道路保洁作业进度",
+      "category": "relation"
+    },
+    {
+      "id": "作业进度:depends_on:作业云图",
+      "source": "作业进度",
+      "relation": "depends_on",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "通过作业云图，我们可以直观看到南北标段的作业区域、车辆分布以及道路保洁作业进度，不同的颜色代表不同的进度",
+      "category": "relation"
+    },
+    {
+      "id": "分时段作业趟数:part_of:道路基本信息",
+      "source": "分时段作业趟数",
+      "relation": "part_of",
+      "target": "道路基本信息",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击某条道路，我们可以查看分时段作业趟数，点击右侧可以查看道路基本信息以及作业要求、当日额定趟数、完成套数以及覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "作业要求:part_of:道路基本信息",
+      "source": "作业要求",
+      "relation": "part_of",
+      "target": "道路基本信息",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击右侧可以查看道路基本信息以及作业要求、当日额定趟数、完成套数以及覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "当日额定趟数:part_of:道路基本信息",
+      "source": "当日额定趟数",
+      "relation": "part_of",
+      "target": "道路基本信息",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击右侧可以查看道路基本信息以及作业要求、当日额定趟数、完成套数以及覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "完成套数:part_of:道路基本信息",
+      "source": "完成套数",
+      "relation": "part_of",
+      "target": "道路基本信息",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击右侧可以查看道路基本信息以及作业要求、当日额定趟数、完成套数以及覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "覆盖率:part_of:道路基本信息",
+      "source": "覆盖率",
+      "relation": "part_of",
+      "target": "道路基本信息",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击右侧可以查看道路基本信息以及作业要求、当日额定趟数、完成套数以及覆盖率。",
+      "category": "relation"
+    },
+    {
+      "id": "作业路线:depends_on:作业车辆",
+      "source": "作业路线",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "点击作业车辆查看作业路线，系统对车辆进行自动识别，每5秒更新一次轨迹。",
+      "category": "relation"
+    },
+    {
+      "id": "自动识别:depends_on:作业车辆",
+      "source": "自动识别",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "系统对车辆进行自动识别，每5秒更新一次轨迹。",
+      "category": "relation"
+    },
+    {
+      "id": "轨迹:depends_on:作业车辆",
+      "source": "轨迹",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "系统对车辆进行自动识别，每5秒更新一次轨迹。",
+      "category": "relation"
+    },
+    {
+      "id": "抓拍:depends_on:作业车辆",
+      "source": "抓拍",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "车辆在作业过程中，系统会每3分钟进行一次抓拍。",
+      "category": "relation"
+    },
+    {
+      "id": "空保:depends_on:抓拍",
+      "source": "空保",
+      "relation": "depends_on",
+      "target": "抓拍",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "对拍到的图片会进行自动分析是否有空保或存在质量不达标的行为",
+      "category": "relation"
+    },
+    {
+      "id": "质量不达标:depends_on:抓拍",
+      "source": "质量不达标",
+      "relation": "depends_on",
+      "target": "抓拍",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "对拍到的图片会进行自动分析是否有空保或存在质量不达标的行为",
+      "category": "relation"
+    },
+    {
+      "id": "扫地机扫盘不落地:is_a:质量不达标",
+      "source": "扫地机扫盘不落地",
+      "relation": "is_a",
+      "target": "质量不达标",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "比方说，当出现扫地机扫盘不落地，水车喷洒力度不够时，系统会显示异常",
+      "category": "relation"
+    },
+    {
+      "id": "水车喷洒力度不够:is_a:质量不达标",
+      "source": "水车喷洒力度不够",
+      "relation": "is_a",
+      "target": "质量不达标",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "比方说，当出现扫地机扫盘不落地，水车喷洒力度不够时，系统会显示异常",
+      "category": "relation"
+    },
+    {
+      "id": "日台账:part_of:智慧环卫",
+      "source": "日台账",
+      "relation": "part_of",
+      "target": "智慧环卫",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "进入页面选择日台账。可以查看两家公司每日的出车数据",
+      "category": "relation"
+    },
+    {
+      "id": "出车数据:part_of:日台账",
+      "source": "出车数据",
+      "relation": "part_of",
+      "target": "日台账",
+      "confidence": "high",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "进入页面选择日台账。可以查看两家公司每日的出车数据",
+      "category": "relation"
+    },
+    {
+      "id": "组织机构:depends_on:日台账",
+      "source": "组织机构",
+      "relation": "depends_on",
+      "target": "日台账",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "也可以通过组织机构选择公司查看相应数据。",
+      "category": "relation"
+    },
+    {
+      "id": "库蛙:is_a:组织机构",
+      "source": "库蛙",
+      "relation": "is_a",
+      "target": "组织机构",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "以库蛙为例，可以看到该公司所有车辆的上班时间、下班时间、行驶里程、工出勤时长、工作时长、作业时长等数据",
+      "category": "relation"
+    },
+    {
+      "id": "上班时间:part_of:出车数据",
+      "source": "上班时间",
+      "relation": "part_of",
+      "target": "出车数据",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "以库蛙为例，可以看到该公司所有车辆的上班时间、下班时间、行驶里程、工出勤时长、工作时长、作业时长等数据",
+      "category": "relation"
+    },
+    {
+      "id": "下班时间:part_of:出车数据",
+      "source": "下班时间",
+      "relation": "part_of",
+      "target": "出车数据",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "以库蛙为例，可以看到该公司所有车辆的上班时间、下班时间、行驶里程、工出勤时长、工作时长、作业时长等数据",
+      "category": "relation"
+    },
+    {
+      "id": "行驶里程:part_of:出车数据",
+      "source": "行驶里程",
+      "relation": "part_of",
+      "target": "出车数据",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "以库蛙为例，可以看到该公司所有车辆的上班时间、下班时间、行驶里程、工出勤时长、工作时长、作业时长等数据",
+      "category": "relation"
+    },
+    {
+      "id": "工出勤时长:part_of:出车数据",
+      "source": "工出勤时长",
+      "relation": "part_of",
+      "target": "出车数据",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "以库蛙为例，可以看到该公司所有车辆的上班时间、下班时间、行驶里程、工出勤时长、工作时长、作业时长等数据",
+      "category": "relation"
+    },
+    {
+      "id": "工作时长:part_of:出车数据",
+      "source": "工作时长",
+      "relation": "part_of",
+      "target": "出车数据",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "以库蛙为例，可以看到该公司所有车辆的上班时间、下班时间、行驶里程、工出勤时长、工作时长、作业时长等数据",
+      "category": "relation"
+    },
+    {
+      "id": "作业时长:part_of:出车数据",
+      "source": "作业时长",
+      "relation": "part_of",
+      "target": "出车数据",
+      "confidence": "medium",
+      "source_file": "王亚文讲解视频6(1).txt",
+      "context": "以库蛙为例，可以看到该公司所有车辆的上班时间、下班时间、行驶里程、工出勤时长、工作时长、作业时长等数据",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1369,
+    "output_tokens": 1575,
+    "total_tokens": 2944,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6483,
+    "finish_reason": "stop"
+  }
+}

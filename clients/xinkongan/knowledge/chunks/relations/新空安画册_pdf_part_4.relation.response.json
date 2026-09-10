@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "新空安:depends_on:ai低空智能算法仓库",
+      "source": "新空安",
+      "relation": "depends_on",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "ai低空智能算法仓库:part_of:新空安",
+      "source": "ai低空智能算法仓库",
+      "relation": "part_of",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域",
+      "category": "relation"
+    },
+    {
+      "id": "一机多用:depends_on:新空安",
+      "source": "一机多用",
+      "relation": "depends_on",
+      "target": "新空安",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "同一机场在不同时间段执行多种任务，提高设备使用效能。各部门设备多样化接入，任务计划与设备状态公开，各部门统筹分配设备",
+      "category": "relation"
+    },
+    {
+      "id": "多模态大模型算法接入:depends_on:多模态大模型",
+      "source": "多模态大模型算法接入",
+      "relation": "depends_on",
+      "target": "多模态大模型",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "平台深度接入大模型算法，在直播监控与远程控制界面支持自定义算法识别目标",
+      "category": "relation"
+    },
+    {
+      "id": "多模态大模型:enhances:ai低空智能算法仓库",
+      "source": "多模态大模型",
+      "relation": "enhances",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "依托大模型对算法自动识别的异常结果进行二次复核与智能研判，精准过滤误报、核验真实隐患，大幅提升异常识别准确率",
+      "category": "relation"
+    },
+    {
+      "id": "车流量检测:is_a:ai低空智能算法仓库",
+      "source": "车流量检测",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "应急车道占用:is_a:ai低空智能算法仓库",
+      "source": "应急车道占用",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "人员聚集检测:is_a:ai低空智能算法仓库",
+      "source": "人员聚集检测",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "人流量算法:is_a:ai低空智能算法仓库",
+      "source": "人流量算法",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "车辆检测:is_a:ai低空智能算法仓库",
+      "source": "车辆检测",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "红外车辆检测:is_a:ai低空智能算法仓库",
+      "source": "红外车辆检测",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "工程车辆检测:is_a:ai低空智能算法仓库",
+      "source": "工程车辆检测",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "高速应急车道占用检测:is_a:ai低空智能算法仓库",
+      "source": "高速应急车道占用检测",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "高速应急车道占用检测:depends_on:高速应急车道",
+      "source": "高速应急车道占用检测",
+      "relation": "depends_on",
+      "target": "高速应急车道",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "高速应急车道占用检测用于检测高速应急车道被占用的算法",
+      "category": "relation"
+    },
+    {
+      "id": "抛洒物:is_a:ai低空智能算法仓库",
+      "source": "抛洒物",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "水体异常:is_a:ai低空智能算法仓库",
+      "source": "水体异常",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "烟火:is_a:ai低空智能算法仓库",
+      "source": "烟火",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "流动摊位检测:is_a:ai低空智能算法仓库",
+      "source": "流动摊位检测",
+      "relation": "is_a",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "新空安自研30+AI识别算法，覆盖交通、安防、环保等多领域，支持机载端实时识别和云端深度分析",
+      "category": "relation"
+    },
+    {
+      "id": "交通管理:depends_on:ai低空智能算法仓库",
+      "source": "交通管理",
+      "relation": "depends_on",
+      "target": "ai低空智能算法仓库",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "交通管理类……高速应急车道占用检测、抛洒物检测、路面缺陷检测、红外事故检测、红外车速检测、车流量计数、道路事故检测",
+      "category": "relation"
+    },
+    {
+      "id": "多模态大模型算法接入:enhances:ai低空智能算法仓库",
+      "source": "多模态大模型算法接入",
+      "relation": "enhances",
+      "target": "ai低空智能算法仓库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 4]",
+      "context": "平台深度接入大模型算法，在直播监控与远程控制界面支持自定义算法识别目标，无需提前固化配置",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1472,
+    "output_tokens": 1326,
+    "total_tokens": 2798,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6594,
+    "finish_reason": "stop"
+  }
+}

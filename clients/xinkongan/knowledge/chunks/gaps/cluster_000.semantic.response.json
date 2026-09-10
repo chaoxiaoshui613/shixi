@@ -1,0 +1,1389 @@
+{
+  "cluster": "cluster_000",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_000_____0",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安无人机管理平台支持哪些主流无人机品牌和型号的接入，以及具体的接入方式（如SDK、API）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____1",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台的系统架构是怎样的，包括核心模块、部署方式（云端/本地/混合）以及如何实现与公安、交管等业务系统的数据对接？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____2",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在公安、交管、环保、水利等不同政务场景中的具体应用案例和成效如何？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____3",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安与大疆的合作具体包括哪些方面（如设备兼容、数据对接、联合解决方案），以及新空安在哪些方面与大疆存在竞争关系？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____4",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台的安全合规性如何，是否通过等保三级、公安安全认证等，以及如何保障飞行数据和任务数据的安全？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____5",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台如何实现与公安110接处警系统的对接，具体的技术接口和流程是怎样的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____6",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台支持哪些低空算法，以及算法自进化平台如何实现算法的持续优化和更新？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____7",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在大型活动安保、应急救援等场景中的实际应用效果如何，有哪些典型案例？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____8",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台如何实现跨部门、跨区域的统一调度，其调度机制和权限管理是怎样的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____9",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多租户模式，以及如何为不同政府部门提供定制化服务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____10",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与一网统飞的关系是什么，新空安在一网统飞体系中扮演什么角色？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____11",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台如何处理无人机飞行数据（如航迹、图像）的存储、分析和可视化，支持哪些数据格式和协议？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____12",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持私有化部署，以及部署所需的硬件和网络环境要求是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____13",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否具备AI识别能力（如目标检测、行为分析），具体支持哪些算法和应用场景？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____14",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在交通管理中的具体应用（如违法稽查、事故处置）是如何实现的，有哪些成功案例？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____15",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台如何与第三方系统（如公安业务系统、交通业务系统）集成，采用哪些标准接口或协议？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____16",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多机协同作业，以及如何管理多架无人机的任务分配和冲突避免？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____17",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与算法自进化平台的关系是什么，算法自进化平台如何提升新空安平台的AI能力？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____18",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供开放API或SDK，供第三方开发者或合作伙伴进行二次开发？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____19",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在环保、水利等领域的应用案例有哪些，具体解决了哪些问题？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____20",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台如何实现与无人机机场的联动，支持哪些机场品牌和型号？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____21",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持实时视频传输和远程操控，其延迟和稳定性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____22",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与空中之翼的关系是什么，空中之翼在合肥交警中的应用效果如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____23",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否具备飞行计划审批、空域管理等功能，如何与民航或军方系统对接？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____24",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台的数据架构是怎样的，如何保证数据的一致性和实时性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____25",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在政务低空治理中的具体应用模式是什么，如何实现一网统飞？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____26",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多语言或本地化部署，以适应不同地区的需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____27",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与智飞融合管理系统、第三代低空数智平台的关系是什么，它们之间如何协同工作？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____28",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供移动端应用，方便现场人员使用？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____29",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台如何实现高可用性和容灾备份，其SLA保障是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____30",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持边缘计算，以降低延迟和带宽消耗？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____31",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在无人机机场接处警全自动侦察系统中的具体应用流程是怎样的？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____32",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多租户数据隔离，如何保障不同部门的数据安全？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____33",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持微服务架构，以及如何实现服务的弹性扩展？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____34",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供数据可视化大屏，支持哪些图表和定制化功能？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____35",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与低空数智算法工厂的关系是什么，算法工厂如何为平台提供算法支持？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____36",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机编队飞行，以及如何管理编队任务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____37",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台如何实现与一网统飞服务器的对接，其通信协议和数据格式是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____38",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持AI辅助决策，如自动生成飞行计划或任务建议？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____39",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在公安领域的应用案例有哪些，具体解决了哪些警务痛点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____40",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与交管集指平台的数据同步，具体同步哪些数据？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____41",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多区域部署，以及如何实现跨区域的数据共享和协同？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____42",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与风云系统、雷电系统、磐石系统的关系是什么，它们各自的功能定位是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____43",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机自动充电或换电，以及如何管理机场的运维？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____44",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持容器化部署，以及是否兼容主流云平台（如华为云、阿里云）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____45",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行日志和数据分析功能，支持哪些分析维度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____46",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在水利领域的应用案例有哪些，具体如何实现河道巡查、水位监测等？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____47",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台如何实现与公安业务系统的对接，是否采用公安部的标准接口？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____48",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多语言界面，以及是否提供国际化支持？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____49",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与AIagent低空智能助手的关系是什么，智能助手如何集成到平台中？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____50",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机远程操控，以及操控延迟和安全性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____51",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持插件化扩展，以便集成新的功能模块？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____52",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供数据备份和恢复功能，以及灾难恢复方案是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____53",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在环保领域的应用案例有哪些，具体如何实现污染源监测、环境巡查等？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____54",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与第三方地图服务（如高德、百度）集成，以及是否支持离线地图？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____55",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多无人机同时执行任务，以及如何优化任务调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____56",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与一网统飞服务器的关系是什么，服务器在平台中扮演什么角色？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____57",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持AI算法的在线更新，以及如何保证算法的准确性和时效性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____58",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安视频监控系统（如天网）的集成，实现联动？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____59",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行任务模板，方便快速创建常用任务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____60",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在交通管理中的具体应用（如拥堵监测、隐患排查）是如何实现的，有哪些成功案例？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____61",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与无人机机场的自动对接，包括起飞、降落、充电等流程？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____62",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多租户的权限管理，如何实现不同部门的访问控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____63",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与公安算法应用、交管算法应用等的关系是什么，这些算法应用如何集成到平台中？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____64",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持实时数据流处理，以及如何保证数据的低延迟？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____65",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与第三方业务系统（如环保、水利）的集成，采用哪些标准？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____66",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供API文档和开发者支持，方便合作伙伴进行集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____67",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在政务低空治理中的具体应用模式是什么，如何实现一网统飞？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____68",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安110接处警系统的对接，具体的技术实现是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____69",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机飞行数据的实时回传和存储，存储周期是多久？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____70",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与低空数智算法工厂的关系是什么，算法工厂如何为平台提供算法支持？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____71",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多语言或本地化部署，以适应不同地区的需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____72",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与交管集指平台的数据同步，具体同步哪些数据？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____73",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机自动充电或换电，以及如何管理机场的运维？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____74",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在公安领域的应用案例有哪些，具体解决了哪些警务痛点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____75",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持容器化部署，以及是否兼容主流云平台（如华为云、阿里云）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____76",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行日志和数据分析功能，支持哪些分析维度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____77",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与风云系统、雷电系统、磐石系统的关系是什么，它们各自的功能定位是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____78",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多无人机同时执行任务，以及如何优化任务调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____79",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安视频监控系统（如天网）的集成，实现联动？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____80",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行任务模板，方便快速创建常用任务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____81",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在交通管理中的具体应用（如拥堵监测、隐患排查）是如何实现的，有哪些成功案例？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____82",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与无人机机场的自动对接，包括起飞、降落、充电等流程？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____83",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多租户的权限管理，如何实现不同部门的访问控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____84",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与公安算法应用、交管算法应用等的关系是什么，这些算法应用如何集成到平台中？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____85",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持实时数据流处理，以及如何保证数据的低延迟？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____86",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与第三方业务系统（如环保、水利）的集成，采用哪些标准？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____87",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供API文档和开发者支持，方便合作伙伴进行集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____88",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在政务低空治理中的具体应用模式是什么，如何实现一网统飞？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____89",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安110接处警系统的对接，具体的技术实现是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____90",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机飞行数据的实时回传和存储，存储周期是多久？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____91",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与低空数智算法工厂的关系是什么，算法工厂如何为平台提供算法支持？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____92",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多语言或本地化部署，以适应不同地区的需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____93",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与交管集指平台的数据同步，具体同步哪些数据？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____94",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机自动充电或换电，以及如何管理机场的运维？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____95",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在公安领域的应用案例有哪些，具体解决了哪些警务痛点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____96",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持容器化部署，以及是否兼容主流云平台（如华为云、阿里云）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____97",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行日志和数据分析功能，支持哪些分析维度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____98",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与风云系统、雷电系统、磐石系统的关系是什么，它们各自的功能定位是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____99",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多无人机同时执行任务，以及如何优化任务调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____100",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安视频监控系统（如天网）的集成，实现联动？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____101",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行任务模板，方便快速创建常用任务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____102",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在交通管理中的具体应用（如拥堵监测、隐患排查）是如何实现的，有哪些成功案例？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____103",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与无人机机场的自动对接，包括起飞、降落、充电等流程？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____104",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多租户的权限管理，如何实现不同部门的访问控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____105",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与公安算法应用、交管算法应用等的关系是什么，这些算法应用如何集成到平台中？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____106",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持实时数据流处理，以及如何保证数据的低延迟？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____107",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与第三方业务系统（如环保、水利）的集成，采用哪些标准？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____108",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供API文档和开发者支持，方便合作伙伴进行集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____109",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在政务低空治理中的具体应用模式是什么，如何实现一网统飞？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____110",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安110接处警系统的对接，具体的技术实现是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____111",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机飞行数据的实时回传和存储，存储周期是多久？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____112",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与低空数智算法工厂的关系是什么，算法工厂如何为平台提供算法支持？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____113",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多语言或本地化部署，以适应不同地区的需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____114",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与交管集指平台的数据同步，具体同步哪些数据？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____115",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机自动充电或换电，以及如何管理机场的运维？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____116",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在公安领域的应用案例有哪些，具体解决了哪些警务痛点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____117",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持容器化部署，以及是否兼容主流云平台（如华为云、阿里云）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____118",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行日志和数据分析功能，支持哪些分析维度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____119",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与风云系统、雷电系统、磐石系统的关系是什么，它们各自的功能定位是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____120",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多无人机同时执行任务，以及如何优化任务调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____121",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安视频监控系统（如天网）的集成，实现联动？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____122",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行任务模板，方便快速创建常用任务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____123",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在交通管理中的具体应用（如拥堵监测、隐患排查）是如何实现的，有哪些成功案例？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____124",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与无人机机场的自动对接，包括起飞、降落、充电等流程？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____125",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多租户的权限管理，如何实现不同部门的访问控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____126",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与公安算法应用、交管算法应用等的关系是什么，这些算法应用如何集成到平台中？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____127",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持实时数据流处理，以及如何保证数据的低延迟？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____128",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与第三方业务系统（如环保、水利）的集成，采用哪些标准？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____129",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供API文档和开发者支持，方便合作伙伴进行集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____130",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在政务低空治理中的具体应用模式是什么，如何实现一网统飞？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____131",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安110接处警系统的对接，具体的技术实现是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____132",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机飞行数据的实时回传和存储，存储周期是多久？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____133",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与低空数智算法工厂的关系是什么，算法工厂如何为平台提供算法支持？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____134",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多语言或本地化部署，以适应不同地区的需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____135",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与交管集指平台的数据同步，具体同步哪些数据？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____136",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机自动充电或换电，以及如何管理机场的运维？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____137",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在公安领域的应用案例有哪些，具体解决了哪些警务痛点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____138",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持容器化部署，以及是否兼容主流云平台（如华为云、阿里云）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____139",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行日志和数据分析功能，支持哪些分析维度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____140",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与风云系统、雷电系统、磐石系统的关系是什么，它们各自的功能定位是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____141",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多无人机同时执行任务，以及如何优化任务调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____142",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安视频监控系统（如天网）的集成，实现联动？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____143",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行任务模板，方便快速创建常用任务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____144",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在交通管理中的具体应用（如拥堵监测、隐患排查）是如何实现的，有哪些成功案例？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____145",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与无人机机场的自动对接，包括起飞、降落、充电等流程？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____146",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多租户的权限管理，如何实现不同部门的访问控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____147",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与公安算法应用、交管算法应用等的关系是什么，这些算法应用如何集成到平台中？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____148",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持实时数据流处理，以及如何保证数据的低延迟？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____149",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与第三方业务系统（如环保、水利）的集成，采用哪些标准？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____150",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供API文档和开发者支持，方便合作伙伴进行集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____151",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在政务低空治理中的具体应用模式是什么，如何实现一网统飞？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____152",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安110接处警系统的对接，具体的技术实现是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____153",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机飞行数据的实时回传和存储，存储周期是多久？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____154",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与低空数智算法工厂的关系是什么，算法工厂如何为平台提供算法支持？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____155",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多语言或本地化部署，以适应不同地区的需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____156",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与交管集指平台的数据同步，具体同步哪些数据？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____157",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持无人机自动充电或换电，以及如何管理机场的运维？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____158",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在公安领域的应用案例有哪些，具体解决了哪些警务痛点？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____159",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持容器化部署，以及是否兼容主流云平台（如华为云、阿里云）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____160",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行日志和数据分析功能，支持哪些分析维度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____161",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与风云系统、雷电系统、磐石系统的关系是什么，它们各自的功能定位是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____162",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多无人机同时执行任务，以及如何优化任务调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____163",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与公安视频监控系统（如天网）的集成，实现联动？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____164",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供飞行任务模板，方便快速创建常用任务？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____165",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台在交通管理中的具体应用（如拥堵监测、隐患排查）是如何实现的，有哪些成功案例？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____166",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与无人机机场的自动对接，包括起飞、降落、充电等流程？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____167",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持多租户的权限管理，如何实现不同部门的访问控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____168",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台与公安算法应用、交管算法应用等的关系是什么，这些算法应用如何集成到平台中？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____169",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持实时数据流处理，以及如何保证数据的低延迟？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____170",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否支持与第三方业务系统（如环保、水利）的集成，采用哪些标准？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    },
+    {
+      "id": "semantic_cluster_000_____171",
+      "gap_id": "semantic_cluster_000_cluster_000",
+      "question": "新空安平台是否提供API文档和开发者支持，方便合作伙伴进行集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '新空安' in cluster 'cluster_000'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1637,
+    "output_tokens": 8192,
+    "total_tokens": 9829,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 47405
+  }
+}

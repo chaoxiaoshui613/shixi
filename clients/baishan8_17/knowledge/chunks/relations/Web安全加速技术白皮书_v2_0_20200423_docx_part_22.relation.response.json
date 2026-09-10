@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "云安全节点:depends_on:集团cdn",
+      "source": "云安全节点",
+      "relation": "depends_on",
+      "target": "集团cdn",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "YUNDUN的资源依附于集团资源能力，集团CDN的资源能力覆盖全球",
+      "category": "relation"
+    },
+    {
+      "id": "yundun云安全节点:part_of:云安全节点",
+      "source": "yundun云安全节点",
+      "relation": "part_of",
+      "target": "云安全节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "YUNDUN的云安全节点还拥有应用于CDN动态加速的链路优化技术和内容优化技术",
+      "category": "relation"
+    },
+    {
+      "id": "链路优化技术:part_of:cdn动态加速",
+      "source": "链路优化技术",
+      "relation": "part_of",
+      "target": "cdn动态加速",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "应用于CDN动态加速的链路优化技术和内容优化技术",
+      "category": "relation"
+    },
+    {
+      "id": "内容优化技术:part_of:cdn动态加速",
+      "source": "内容优化技术",
+      "relation": "part_of",
+      "target": "cdn动态加速",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "应用于CDN动态加速的链路优化技术和内容优化技术",
+      "category": "relation"
+    },
+    {
+      "id": "tcp防拥塞:part_of:链路优化技术",
+      "source": "tcp防拥塞",
+      "relation": "part_of",
+      "target": "链路优化技术",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "可依据算法实现TCP防拥塞，并配合动态路由选路以及内容压缩技术共同实现链路优化",
+      "category": "relation"
+    },
+    {
+      "id": "动态路由选路:part_of:链路优化技术",
+      "source": "动态路由选路",
+      "relation": "part_of",
+      "target": "链路优化技术",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "配合动态路由选路以及内容压缩技术共同实现链路优化",
+      "category": "relation"
+    },
+    {
+      "id": "内容压缩技术:part_of:链路优化技术",
+      "source": "内容压缩技术",
+      "relation": "part_of",
+      "target": "链路优化技术",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "配合动态路由选路以及内容压缩技术共同实现链路优化",
+      "category": "relation"
+    },
+    {
+      "id": "精细化cache能力:part_of:yundun云安全节点",
+      "source": "精细化cache能力",
+      "relation": "part_of",
+      "target": "yundun云安全节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "YUNDUN云安全节点也提供精细化Cache能力",
+      "category": "relation"
+    },
+    {
+      "id": "秒刷技术:part_of:cdn",
+      "source": "秒刷技术",
+      "relation": "part_of",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "利用CDN自带的秒刷技术",
+      "category": "relation"
+    },
+    {
+      "id": "递归dns:depends_on:权威dns",
+      "source": "递归dns",
+      "relation": "depends_on",
+      "target": "权威dns",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "LDNS检查缓存中是否有www.demo.com的IP地址记录。如果有，则直接返回给终端；如果没有，则向权威DNS查询",
+      "category": "relation"
+    },
+    {
+      "id": "权威dns:depends_on:cname",
+      "source": "权威dns",
+      "relation": "depends_on",
+      "target": "cname",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "当权威DNS解析www.demo.com时，返回域名CNAME 649977d7.demo.com.cname.yunduncdn.com对应IP地址",
+      "category": "relation"
+    },
+    {
+      "id": "yundundns调度系统:depends_on:边缘节点",
+      "source": "yundundns调度系统",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "域名解析请求发送至YUNDUN DNS调度系统，并为请求分配最佳边缘节点IP地址",
+      "category": "relation"
+    },
+    {
+      "id": "边缘节点:depends_on:缓存",
+      "source": "边缘节点",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "如果该边缘节点已缓存该资源，则会将数据直接返回给用户",
+      "category": "relation"
+    },
+    {
+      "id": "边缘节点:depends_on:源站",
+      "source": "边缘节点",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "如果该边缘节点未缓存该资源，则节点向源站发起对该资源的请求",
+      "category": "relation"
+    },
+    {
+      "id": "缓存策略:depends_on:控制台",
+      "source": "缓存策略",
+      "relation": "depends_on",
+      "target": "控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "根据控制台自定义配置的缓存策略，将资源缓存至节点",
+      "category": "relation"
+    },
+    {
+      "id": "回源:depends_on:源站",
+      "source": "回源",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "云安全节点无法对于请求回源和内容分发做出优化",
+      "category": "relation"
+    },
+    {
+      "id": "cdn动态加速:depends_on:链路优化技术",
+      "source": "cdn动态加速",
+      "relation": "depends_on",
+      "target": "链路优化技术",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "应用于CDN动态加速的链路优化技术和内容优化技术",
+      "category": "relation"
+    },
+    {
+      "id": "cdn动态加速:depends_on:内容优化技术",
+      "source": "cdn动态加速",
+      "relation": "depends_on",
+      "target": "内容优化技术",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 22]",
+      "context": "应用于CDN动态加速的链路优化技术和内容优化技术",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1861,
+    "output_tokens": 1083,
+    "total_tokens": 2944,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5187,
+    "finish_reason": "stop"
+  }
+}

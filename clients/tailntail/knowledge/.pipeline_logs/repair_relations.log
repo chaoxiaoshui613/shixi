@@ -1,0 +1,24 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.repair_relations --client-dir E:\work\doc2geo\clients\tailntail --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash
+
+Repair candidates: 20 rejected edge(s)
+  [1/20] emitestreceiver --[is_a]--> espi ... candidate: espi --[is_a]--> emitestreceiver
+  [2/20] emitestreceiver --[is_a]--> esr7 ... drop (invalid candidate)
+  [3/20] artificialmains --[is_a]--> env216 ... candidate: env216 --[is_a]--> artificialmains
+  [4/20] 10dbattenuator --[is_a]--> mts-imp-136 ... candidate: mts-imp-136 --[is_a]--> 10dbattenuator
+  [5/20] 6dbattenuator --[is_a]--> 50fp-006-h3b ... candidate: 50fp-006-h3b --[is_a]--> 6dbattenuator
+  [6/20] 6dbattenuator --[is_a]--> dam25w ... candidate: dam25w --[is_a]--> 6dbattenuator
+  [7/20] poweranalyzertestsystem --[part_of]--> pm6000 ... candidate: pm6000 --[is_a]--> poweranalyzertestsystem
+  [8/20] sesd230 --[is_a]--> esdsimulator ... candidate: sesd230 --[is_a]--> esdsimulator
+  [9/20] sesd230 --[part_of]--> schloder ... candidate: sesd230 --[provides]--> schloder
+  [10/20] householdandsimilarappliances --[is_a]--> electromagneticcompatibility ... drop
+  [11/20] householdandsimilarappliances --[part_of]--> emctestreport ... drop
+  [12/20] emissionandimmunitytestresults --[part_of]--> emission ... drop
+  [13/20] emissionandimmunitytestresults --[part_of]--> immunity ... drop
+  [14/20] result+ --[is_a]--> testresult ... drop
+  [15/20] fccpart15 --[supports]--> n ... drop
+  [16/20] 3msemianechoicchamber --[provides]--> sidtfrankonia ... candidate: 3msemianechoicchamber --[part_of]--> sidtfrankonia
+  [17/20] rfcable-r03m --[part_of]--> jyebao ... candidate: rfcable-r03m --[provides]--> jyebao
+  [18/20] iec62321-3-1:2013 --[part_of]--> iec62321-5:2013 ... drop
+  [19/20] iec62321-3-1:2013 --[part_of]--> iec62321-6:2015 ... drop
+  [20/20] iec62321-3-1:2013 --[part_of]--> iec62321-8:2017 ... drop
+Repair complete: 10 candidate(s), 10 dropped

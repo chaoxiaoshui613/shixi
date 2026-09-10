@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "低空警务应用:is_a:空地一体立体化巡逻",
+      "source": "低空警务应用",
+      "relation": "is_a",
+      "target": "空地一体立体化巡逻",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "低空警务应用 空地一体立体化巡逻",
+      "category": "relation"
+    },
+    {
+      "id": "可视化接处警:depends_on:无人机",
+      "source": "可视化接处警",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "接警后，无人机机场0时差响应，自动起飞前往侦察，快速定位。",
+      "category": "relation"
+    },
+    {
+      "id": "交通巡逻:depends_on:应急车道占用",
+      "source": "交通巡逻",
+      "relation": "depends_on",
+      "target": "应急车道占用",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "搭载车流量、应急车道占用、违法停车、违规驾驶等算法",
+      "category": "relation"
+    },
+    {
+      "id": "交通巡逻:is_a:交通管理",
+      "source": "交通巡逻",
+      "relation": "is_a",
+      "target": "交通管理",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "交通巡逻 搭载车流量、应急车道占用、违法停车、违规驾驶等算法，实现 事故快处快撤，违法违停取证，事故现场报告，缓解路面拥堵等 功能。 交通管理",
+      "category": "relation"
+    },
+    {
+      "id": "重点区域布控:depends_on:无人机",
+      "source": "重点区域布控",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "通过规划好的航线，对辖区内重点区域开展巡逻，重点目标定期拍照，进行日检，时检.",
+      "category": "relation"
+    },
+    {
+      "id": "专题宣传:depends_on:无人机",
+      "source": "专题宣传",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "利用无人机移动速度快、覆盖区域广等优势，在各居民区、集市等人流较密集的区域开展反诈等专题宣传。",
+      "category": "relation"
+    },
+    {
+      "id": "态势感知:depends_on:电子沙盘",
+      "source": "态势感知",
+      "relation": "depends_on",
+      "target": "电子沙盘",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "行动指挥实时调整方案远程控制电子沙盘策略",
+      "category": "relation"
+    },
+    {
+      "id": "信息共享:enhances:空地协同",
+      "source": "信息共享",
+      "relation": "enhances",
+      "target": "空地协同",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "信息共享、空地协同 实时同步/现场态势全员共享多通路、多终端、低延时",
+      "category": "relation"
+    },
+    {
+      "id": "多端设备一体化接入:depends_on:无人机",
+      "source": "多端设备一体化接入",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "平台打破设备壁垒，实现无人机、机场设备、无人车、机器狗、反制设备的统一接入与协同调度",
+      "category": "relation"
+    },
+    {
+      "id": "多端设备一体化接入:depends_on:无人车",
+      "source": "多端设备一体化接入",
+      "relation": "depends_on",
+      "target": "无人车",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "平台打破设备壁垒，实现无人机、机场设备、无人车、机器狗、反制设备的统一接入与协同调度",
+      "category": "relation"
+    },
+    {
+      "id": "多端设备一体化接入:depends_on:机器狗",
+      "source": "多端设备一体化接入",
+      "relation": "depends_on",
+      "target": "机器狗",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "平台打破设备壁垒，实现无人机、机场设备、无人车、机器狗、反制设备的统一接入与协同调度",
+      "category": "relation"
+    },
+    {
+      "id": "多端设备一体化接入:depends_on:反制设备",
+      "source": "多端设备一体化接入",
+      "relation": "depends_on",
+      "target": "反制设备",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "平台打破设备壁垒，实现无人机、机场设备、无人车、机器狗、反制设备的统一接入与协同调度",
+      "category": "relation"
+    },
+    {
+      "id": "统一指挥调度:depends_on:空地协同",
+      "source": "统一指挥调度",
+      "relation": "depends_on",
+      "target": "空地协同",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "指挥中心可一键发起空地协同任务，自动调度多类设备联动作业",
+      "category": "relation"
+    },
+    {
+      "id": "统一指挥调度:depends_on:多端设备一体化接入",
+      "source": "统一指挥调度",
+      "relation": "depends_on",
+      "target": "多端设备一体化接入",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "指挥中心可一键发起空地协同任务，自动调度多类设备联动作业，实现从空中侦察到地面处置的全流程闭环",
+      "category": "relation"
+    },
+    {
+      "id": "联合行动:depends_on:反制设备",
+      "source": "联合行动",
+      "relation": "depends_on",
+      "target": "反制设备",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "一种协同处置模式，可关联反制设备并支持一键反制。",
+      "category": "relation"
+    },
+    {
+      "id": "空地一体:synonym_of:空地协同",
+      "source": "空地一体",
+      "relation": "synonym_of",
+      "target": "空地协同",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 10]",
+      "context": "空地一体立体化巡逻 空地协同",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1510,
+    "output_tokens": 900,
+    "total_tokens": 2410,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5109,
+    "finish_reason": "stop"
+  }
+}

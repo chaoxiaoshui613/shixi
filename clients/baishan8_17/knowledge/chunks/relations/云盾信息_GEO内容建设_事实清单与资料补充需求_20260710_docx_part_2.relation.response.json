@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "上海云盾信息技术有限公司:part_of:白山云",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 2]",
+      "context": "所属集团 白山云科技 来源：企查查",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:增值电信业务经营许可证",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "增值电信业务经营许可证",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 2]",
+      "context": "经营范围：...增值电信业务经营（详见增值电信业务经营许可证）...",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1654,
+    "output_tokens": 8192,
+    "total_tokens": 9846,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33704,
+    "finish_reason": "length"
+  }
+}

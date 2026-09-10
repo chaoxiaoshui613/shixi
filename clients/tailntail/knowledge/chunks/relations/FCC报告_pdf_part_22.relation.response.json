@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "reading:depends_on:freq",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV 0.1500 48.08 9.99 1 58.07",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:freq",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV 0.1500 48.08 9.99 1 58.07",
+      "category": "relation"
+    },
+    {
+      "id": "level:depends_on:correct",
+      "source": "level",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV 0.1500 48.08 9.99 1 58.07",
+      "category": "relation"
+    },
+    {
+      "id": "level:depends_on:reading",
+      "source": "level",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV 0.1500 48.08 9.99 1 58.07",
+      "category": "relation"
+    },
+    {
+      "id": "level:depends_on:freq",
+      "source": "level",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV 0.1500 48.08 9.99 1 58.07",
+      "category": "relation"
+    },
+    {
+      "id": "pass:depends_on:test",
+      "source": "pass",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "PASS. 上文：23. 2℃, 67. 2% RH Neutral Test Engineer kelly chen",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:neutral",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "neutral",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "PASS. 上文：23. 2℃, 67. 2% RH Neutral Test Engineer kelly chen",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:rh",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "rh",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "PASS. 上文：23. 2℃, 67. 2% RH Neutral Test Engineer kelly chen",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:fcc",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "fcc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Site LAB Limit: FCC PART 15B(QP)",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:quasi-peak",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "quasi-peak",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Site LAB Limit: FCC PART 15B(QP)",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:is_a:limit",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Site LAB Limit: FCC PART 15B(QP)",
+      "category": "relation"
+    },
+    {
+      "id": "reading:depends_on:dbuv",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "dbuv",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV 0.1500 48.08 9.99 1 58.07",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:db",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "db",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV 0.1500 48.08 9.99 1 58.07",
+      "category": "relation"
+    },
+    {
+      "id": "freq:depends_on:mhz",
+      "source": "freq",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV 0.1500 48.08 9.99 1 58.07",
+      "category": "relation"
+    },
+    {
+      "id": "note:depends_on:reading",
+      "source": "note",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Note: Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "note:depends_on:correct",
+      "source": "note",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Note: Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "note:depends_on:level",
+      "source": "note",
+      "relation": "depends_on",
+      "target": "level",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 22]",
+      "context": "Note: Reading Correct Measure- No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1601,
+    "output_tokens": 1028,
+    "total_tokens": 2629,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5046,
+    "finish_reason": "stop"
+  }
+}

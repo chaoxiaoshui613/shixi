@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:is_a:peak",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "peak",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "Quasi-peak Level 列，准峰值检波器，用于电磁兼容测试中的峰值检测模式",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:peak",
+      "source": "average",
+      "relation": "is_a",
+      "target": "peak",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "Average Level 列，平均值检测器，用于电磁兼容测量中的平均值检测模式",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:freq",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "H Frequency(MHz)为0.15；Limit (dBμV)为～；第3列为0.50；第4列为66.0~56.0*；第5列为56.0~46.0*",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:quasi-peak",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "quasi-peak",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "H Frequency(MHz)为Quasi-peak Level；Limit (dBμV)为Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:average",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "average",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "H Frequency(MHz)为Quasi-peak Level；Limit (dBμV)为Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "freq:depends_on:mhz",
+      "source": "freq",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "H Frequency(MHz)为0.15；Limit (dBμV)为～；第3列为0.50；第4列为66.0~56.0*；第5列为56.0~46.0*",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:freq",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "H Frequency(MHz)为Quasi-peak Level；Limit (dBμV)为Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:freq",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "H Frequency(MHz)为Quasi-peak Level；Limit (dBμV)为Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:limit",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "H Frequency(MHz)为Quasi-peak Level；Limit (dBμV)为Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:limit",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "H Frequency(MHz)为Quasi-peak Level；Limit (dBμV)为Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "3.1.3.Test Standard 表格：H Frequency(MHz) Limit (dBμV) Quasi-peak Level Average Level",
+      "category": "relation"
+    },
+    {
+      "id": "note:depends_on:limit",
+      "source": "note",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "NOTE1-The lower limit shall apply at the transition frequencies. HUTNOTE2-The limit decreases linearly with the logarithm of thefrequency in the range 0.15MHz to 0.50MHz.",
+      "category": "relation"
+    },
+    {
+      "id": "note:depends_on:freq",
+      "source": "note",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "NOTE1-The lower limit shall apply at the transition frequencies. HUTNOTE2-The limit decreases linearly with the logarithm of thefrequency in the range 0.15MHz to 0.50MHz.",
+      "category": "relation"
+    },
+    {
+      "id": "hut:depends_on:note",
+      "source": "hut",
+      "relation": "depends_on",
+      "target": "note",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "HUTNOTE2-The limit decreases linearly with the logarithm of thefrequency in the range 0.15MHz to 0.50MHz.",
+      "category": "relation"
+    },
+    {
+      "id": "hut:depends_on:test",
+      "source": "hut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "HUTNOTE2-The limit decreases linearly with the logarithm of thefrequency in the range 0.15MHz to 0.50MHz.",
+      "category": "relation"
+    },
+    {
+      "id": "kellyhut:synonym_of:hut",
+      "source": "kellyhut",
+      "relation": "synonym_of",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 18]",
+      "context": "kellyHUT — 测试执行人员姓名及签名标识，HUT — 测试实验室名称的缩写",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1398,
+    "output_tokens": 1118,
+    "total_tokens": 2516,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8140,
+    "finish_reason": "stop"
+  }
+}

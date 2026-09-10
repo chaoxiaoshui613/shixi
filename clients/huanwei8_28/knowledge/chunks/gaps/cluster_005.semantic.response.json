@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_005",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_005____0",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "抓拍功能支持哪些触发方式（如定时、事件触发、人工操作）以及抓拍图片的分辨率和存储格式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '抓拍' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________1",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "驾驶行为分析具体检测哪些行为（如疲劳驾驶、分心、超速），以及分析结果的输出形式（如实时告警、报告）和准确率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '驾驶行为分析' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______2",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "南北标段的划分依据是什么（如地理边界、行政区划），以及每个标段包含哪些具体道路或区域？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '南北标段' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______3",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "作业进度用哪些颜色表示不同状态（如进行中、已完成、未开始），以及颜色对应的具体含义和更新频率是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业进度' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________4",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "道路基本信息包含哪些具体字段（如道路等级、长度、宽度、车道数），以及这些信息如何获取和更新？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '道路基本信息' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______5",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "作业要求具体包括哪些标准（如清扫频次、质量标准、安全规范），以及这些要求由谁制定和如何监督执行？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业要求' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________6",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "当日额定趟数是如何确定的（如根据道路等级、季节、天气），以及不同道路或区域的额定趟数是否有差异？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '当日额定趟数' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______7",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "实际趟数是如何统计的（如通过GPS、传感器），以及统计数据的实时性和准确性如何保证？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实际趟数' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______8",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "作业路线是如何规划的（如基于算法优化、人工设定），以及路线是否支持动态调整以应对交通或突发情况？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业路线' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_____9",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "作业量具体衡量哪些指标（如清扫面积、垃圾收集量、作业趟数），以及这些指标如何量化和汇总？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业量' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______10",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "作业质量评估采用哪些标准（如清洁度评分、检查频次），以及质量数据如何采集和反馈给作业人员？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业质量' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______11",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "作业行为包括哪些具体行为（如规范操作、违规行为），以及这些行为如何被监测和记录？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业行为' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______12",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "督查考核的流程是怎样的（如定期检查、随机抽查），以及考核结果如何与奖惩机制挂钩？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '督查考核' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005___________13",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "环卫信息化建设引擎包含哪些核心模块（如数据采集、分析、可视化），以及它如何与其他系统（如车辆管理系统）集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫信息化建设引擎' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_________14",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "分时段作业趟数按哪些时间段划分（如早高峰、晚高峰、夜间），以及不同时段的趟数要求有何不同？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分时段作业趟数' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______15",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "完成套数中的'套'具体指什么（如一套完整作业流程、一组设备），以及完成套数如何统计和上报？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '完成套数' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______16",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "作业车辆有哪些类型（如扫地车、洒水车、垃圾车），以及每类车辆的作业能力和维护要求是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业车辆' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______17",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "自动识别功能采用哪些技术（如车牌识别、RFID），以及识别准确率和在恶劣天气下的表现如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自动识别' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_______18",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "质量不达标的具体判定标准是什么（如清洁度评分低于多少分），以及不达标后的处理流程是怎样的？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '质量不达标' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005__________19",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "扫地机扫盘不落地是如何被检测的（如传感器、视觉识别），以及检测到后系统会采取什么措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '扫地机扫盘不落地' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005__________20",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "水车喷洒力度不够是如何被量化的（如压力值、流量），以及系统如何判断并告警？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '水车喷洒力度不够' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_____21",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "日台账包含哪些具体字段（如车辆编号、出勤时间、作业路线），以及台账数据如何录入和存储？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '日台账' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______22",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "出车数据具体包括哪些信息（如出车时间、收车时间、行驶里程），以及这些数据如何与作业绩效关联？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出车数据' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______23",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "组织机构的结构是怎样的（如层级、部门划分），以及不同层级在系统中的权限和职责是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '组织机构' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005______24",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "上班时间是如何定义的（如固定时间、弹性时间），以及迟到早退如何记录和处理？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '上班时间' in cluster 'cluster_005'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1282,
+    "output_tokens": 1314,
+    "total_tokens": 2596,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9796
+  }
+}

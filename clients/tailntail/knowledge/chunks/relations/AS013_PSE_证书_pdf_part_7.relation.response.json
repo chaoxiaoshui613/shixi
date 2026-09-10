@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "定格入力电压:part_of:型式の区分",
+      "source": "定格入力电压",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "表格：Factor 要素 Classification 区分 定格入力电压(Rated input voltage) 125V以下のもの (125V or less)125Vを超えるもの (Exceeding 125V)",
+      "category": "relation"
+    },
+    {
+      "id": "入力侧の定格容量:part_of:型式の区分",
+      "source": "入力侧の定格容量",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "入力侧の定格容量(Rated Input Capacity(VA)) 20VAを超え30VA以下のもの(Exceeding 20VA, and less thanor equal to 30VA)",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:part_of:型式の区分",
+      "source": "定格周波数",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "定格周波数（変圧器を有するものの場合に限る）(Rated Frequency (Limited to those with transformer)) 50Hzのもの(50Hz)60Hzのもの(60Hz)",
+      "category": "relation"
+    },
+    {
+      "id": "交流用端子:part_of:型式の区分",
+      "source": "交流用端子",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "交流用端子(AC Terminal) ないもの(Without A.C. terminal)",
+      "category": "relation"
+    },
+    {
+      "id": "直流定格电压:part_of:型式の区分",
+      "source": "直流定格电压",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "直流定格电压(Rated DC Voltage) 15V以下のもの(15V or less)",
+      "category": "relation"
+    },
+    {
+      "id": "变压器:part_of:型式の区分",
+      "source": "变压器",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "变压器(Transformer) あるもの(With transformer)",
+      "category": "relation"
+    },
+    {
+      "id": "変圧器の巻線の絶縁の種類:part_of:型式の区分",
+      "source": "変圧器の巻線の絶縁の種類",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "変圧器の巻線の絶縁の種類(Insulation class of Transformerwinding) B種のもの(Class B)",
+      "category": "relation"
+    },
+    {
+      "id": "直流電圧の調整装置:part_of:型式の区分",
+      "source": "直流電圧の調整装置",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "直流電圧の調整装置(D.C. voltage adjusting mechanism)",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:depends_on:变压器",
+      "source": "定格周波数",
+      "relation": "depends_on",
+      "target": "变压器",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "定格周波数（変圧器を有するものの場合に限る）(Rated Frequency (Limited to those with transformer))",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:part_of:50hz",
+      "source": "定格周波数",
+      "relation": "part_of",
+      "target": "50hz",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "定格周波数（変圧器を有するものの場合に限る）(Rated Frequency (Limited to those with transformer)) 50Hzのもの(50Hz)",
+      "category": "relation"
+    },
+    {
+      "id": "定格周波数:part_of:60hz",
+      "source": "定格周波数",
+      "relation": "part_of",
+      "target": "60hz",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "定格周波数（変圧器を有するものの場合に限る）(Rated Frequency (Limited to those with transformer)) 60Hzのもの(60Hz)",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:depends_on:denan",
+      "source": "statementofconformityassessment",
+      "relation": "depends_on",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "DENAN STATEMENT OF CONFORMITY ASSESSMENT電気用品安全法適合性同等検查合格書",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:part_of:発行年月日",
+      "source": "statementofconformityassessment",
+      "relation": "part_of",
+      "target": "発行年月日",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "発行年月日/Issue Date 2019/11/06(年/月/日)",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:part_of:型式の区分",
+      "source": "statementofconformityassessment",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 7]",
+      "context": "型式の区分/Type Classification 表格：Factor 要素 Classification 区分",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1881,
+    "output_tokens": 992,
+    "total_tokens": 2873,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6328,
+    "finish_reason": "stop"
+  }
+}

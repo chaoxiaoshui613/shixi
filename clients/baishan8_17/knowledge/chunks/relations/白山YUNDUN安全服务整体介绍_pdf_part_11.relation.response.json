@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "web安全网络应用集成科技产品:enhances:cdn加速",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "enhances",
+      "target": "cdn加速",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "我部政府网站页面浏览速度、文件下载速度等浏览情况与未部署WEB安全加速的网站相比大幅提升",
+      "category": "relation"
+    },
+    {
+      "id": "web安全网络应用集成科技产品:enhances:网络安全",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "进一步提升了我部政府网站的安全性和稳定性，据监测，我部政府网站近期出现了多次DDOS攻击，你公司WEB安全网络应用集成科技产品对该攻击进行了有效防范",
+      "category": "relation"
+    },
+    {
+      "id": "web安全网络应用集成科技产品:depends_on:ddos攻击",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "我部政府网站近期出现了多次DDOS攻击，你公司WEB安全网络应用集成科技产品对该攻击进行了有效防范",
+      "category": "relation"
+    },
+    {
+      "id": "技术重保团队:part_of:白山云",
+      "source": "技术重保团队",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "贵公司作为央视网的技术服务商，积极派出精兵强将，精心组织筹备，为卖视网提供了强有力的支撑服务，最终按时保质完成了各项技术保障任务。尤其是由江桂林，胡晓行、李越、陈腾飞组成的技术重保团队",
+      "category": "relation"
+    },
+    {
+      "id": "技术重保团队:enhances:重保",
+      "source": "技术重保团队",
+      "relation": "enhances",
+      "target": "重保",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "为庆祝建党百年活动技术重保工作有序推进做出了积极努力和重要贡献",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:provides:cdn加速",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "cdn加速",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "我部网站提供了CDN加速、智能备源等服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:provides:智能备源",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "智能备源",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "我部网站提供了CDN加速、智能备源等服务",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:provides:web安全网络应用集成科技产品",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "web安全网络应用集成科技产品",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "你公司免费为农业农村部政府网站部署了WEB安全网络应用集成科技产品",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:provides:技术支持",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "技术支持",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "你公司技术人员的主动服务，进一步提高了我部政府网站应急处置速度",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:provides:应急处置",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "应急处置",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "你公司技术人员的主动服务，进一步提高了我部政府网站应急处置速度",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:provides:技术重保团队",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "技术重保团队",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "贵公司作为央视网的技术服务商，积极派出精兵强将，精心组织筹备，为卖视网提供了强有力的支撑服务，尤其是由江桂林，胡晓行、李越、陈腾飞组成的技术重保团队",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:provides:重保",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "重保",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "为庆祝建党百年活动技术重保工作有序推进做出了积极努力和重要贡献",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:provides:网络安全保卫工作",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "网络安全保卫工作",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "关于对建党100周年庆祝活动网络安全保卫工作表现突出技术支持单位进行通报表扬的通知",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:is_a:技术支持单位",
+      "source": "白山云",
+      "relation": "is_a",
+      "target": "技术支持单位",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "关于对建党100周年庆祝活动网络安全保卫工作表现突出技术支持单位进行通报表扬的通知",
+      "category": "relation"
+    },
+    {
+      "id": "销售总监:part_of:白山云",
+      "source": "销售总监",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "category": "relation"
+    },
+    {
+      "id": "销售经理:part_of:白山云",
+      "source": "销售经理",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "category": "relation"
+    },
+    {
+      "id": "售前工程师:part_of:白山云",
+      "source": "售前工程师",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "category": "relation"
+    },
+    {
+      "id": "项目工程师:part_of:白山云",
+      "source": "项目工程师",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:is_a:网络攻击",
+      "source": "ddos攻击",
+      "relation": "is_a",
+      "target": "网络攻击",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "在发生DDOS攻击和其它类型的网络攻击时，你公司第一时间向我们发出通知，提出防范措施建议",
+      "category": "relation"
+    },
+    {
+      "id": "web安全网络应用集成科技产品:enhances:应急处置",
+      "source": "web安全网络应用集成科技产品",
+      "relation": "enhances",
+      "target": "应急处置",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 11]",
+      "context": "你公司技术人员的主动服务，进一步提高了我部政府网站应急处置速度，在发生DDOS攻击和其它类型的网络攻击时，你公司第一时间向我们发出通知，提出防范措施建议",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1561,
+    "output_tokens": 1203,
+    "total_tokens": 2764,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6407,
+    "finish_reason": "stop"
+  }
+}

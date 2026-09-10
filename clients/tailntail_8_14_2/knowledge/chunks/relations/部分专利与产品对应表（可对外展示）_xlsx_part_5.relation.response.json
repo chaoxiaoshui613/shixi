@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "宠物饮水器带口腔清洁功能:is_a:外观设计专利",
+      "source": "宠物饮水器带口腔清洁功能",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为宠物饮水器（带口腔清洁功能）。专利号为9218834；专利类型为外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂水器:is_a:外观设计专利",
+      "source": "宠物喂水器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为宠物饮水机（C011A）。专利号为23768990；专利类型为外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶:is_a:实用新型专利",
+      "source": "储粮桶",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为真空储粮桶。专利号为9588514；专利类型为实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂水器:is_a:外观设计专利",
+      "source": "宠物喂水器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为宠物饮水机（素洁）。专利号为9873709；专利类型为外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂水器:is_a:外观设计专利",
+      "source": "宠物喂水器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为宠物饮水机控制模组（C015）。专利号为9282253；专利类型为外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂水器:is_a:外观设计专利",
+      "source": "宠物喂水器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为宠物饮水机（016）。专利号为23946890；专利类型为外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "水泵:is_a:实用新型专利",
+      "source": "水泵",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为用于宠物饮水机的水泵。专利号为9585466；专利类型为实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂食器:is_a:外观设计专利",
+      "source": "宠物喂食器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为喂食器（冰封）。专利号为9585466；专利类型为外观设计专利证书",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 728,
+    "output_tokens": 468,
+    "total_tokens": 1196,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3125,
+    "finish_reason": "stop"
+  }
+}

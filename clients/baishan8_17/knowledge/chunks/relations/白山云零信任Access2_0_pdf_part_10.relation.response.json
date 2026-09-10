@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "边缘节点:part_of:边缘云",
+      "source": "边缘节点",
+      "relation": "part_of",
+      "target": "边缘云",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 10]",
+      "context": "覆盖全球的节点是边缘云的基石，已下沉到城域网，解决全球访问“最后一公里”的问题",
+      "category": "relation"
+    },
+    {
+      "id": "城域网:part_of:边缘云",
+      "source": "城域网",
+      "relation": "part_of",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 10]",
+      "context": "覆盖全球的节点是边缘云的基石，已下沉到城域网，解决全球访问“最后一公里”的问题",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云:depends_on:节点",
+      "source": "边缘云",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 10]",
+      "context": "覆盖全球的节点是边缘云的基石，已下沉到城域网，解决全球访问“最后一公里”的问题",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:enhances:混合办公",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "混合办公",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 10]",
+      "context": "Access助力便捷混合办公随时随地开展混合办公",
+      "category": "relation"
+    },
+    {
+      "id": "统一门户:enhances:混合办公",
+      "source": "统一门户",
+      "relation": "enhances",
+      "target": "混合办公",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 10]",
+      "context": "统一门户精细化集中管控：千人千面：从混乱的个人管理应用，升级为在云端统一门户授权管理。管理方式的升级，从个人管理，转换成由企业统一集中管控。",
+      "category": "relation"
+    },
+    {
+      "id": "阻断:depends_on:cc攻击",
+      "source": "阻断",
+      "relation": "depends_on",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 10]",
+      "context": "5000万+ 次 每日阻断CC攻击",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1518,
+    "output_tokens": 326,
+    "total_tokens": 1844,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1968,
+    "finish_reason": "stop"
+  }
+}

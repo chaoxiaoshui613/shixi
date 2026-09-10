@@ -1,0 +1,115 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.fact_extraction.orchestrator --client-dir E:\work\doc2geo\clients\tailntail_8_14_1 --resume --execute --force --model deepseek-v4-flash
+
+============================================================
+Fact Extraction — tailntail_8_14_1
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Importing from term_glossary.json...
+  → 184 entities, 184 edges
+
+[1/4] Building prompts...
+  40 prompt(s)
+       304 chars |   8 terms | AS013 PSE 证书.pdf
+     1,282 chars |  19 terms | C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx
+       453 chars |  13 terms | CE 证书.pdf
+       422 chars |  17 terms | CE报告.pdf
+       174 chars |  10 terms | FCC报告.pdf
+       402 chars |   9 terms | ROHS 证书.pdf
+       117 chars |  11 terms | ROHS报告.pdf
+       133 chars |   7 terms | 一种可伸缩调节的夹取器.pdf
+       159 chars |  11 terms | 一种可旋转排污的宠物饮水器.pdf
+       160 chars |   8 terms | 一种宠物投食器用倾倒警报装置专利.pdf
+       130 chars |   7 terms | 一种宠物烘干箱专利.pdf
+       137 chars |   8 terms | 一种宠物脚踏智能饮水机专利.pdf
+       153 chars |  11 terms | 一种感应式宠物饮水机.pdf
+       180 chars |  10 terms | 一种打翻后不溢水的宠物喂水装置.pdf
+       162 chars |  10 terms | 一种拾取器的夹头装置新型专利.pdf
+       161 chars |  11 terms | 一种新型宠物喂食器专利.pdf
+       137 chars |   8 terms | 一种逗猫棒专利.pdf
+       495 chars |  14 terms | 公司简介.docx
+     1,737 chars |  20 terms | 典型合作客户画像&地域分布.xlsx
+        86 chars |   3 terms | 品牌愿景.docx
+       106 chars |   4 terms | 实验室测试数据摘要.xlsx
+       117 chars |   6 terms | 宠物喂养用水粮碗专利.pdf
+       120 chars |   7 terms | 宠物喂水器专利.pdf
+       128 chars |   7 terms | 宠物喂食器专利.pdf
+       140 chars |   8 terms | 宠物喂食器（B）专利.pdf
+       113 chars |   6 terms | 宠物饮水机专利.pdf
+       151 chars |   8 terms | 宠物饮水机新型专利.pdf
+       870 chars |  12 terms | 客户成功故事素材.xlsx
+       328 chars |  23 terms | 智造实力.docx
+       644 chars |  36 terms | 核心优势.docx
+       152 chars |  10 terms | 海外仓布局&交货周期&售后框架.xlsx
+       120 chars |   7 terms | 滤盒专利.pdf
+       251 chars |   8 terms | 现有国际认证清单.xlsx
+       150 chars |   8 terms | 用于拾取器的伸缩管专利.pdf
+       109 chars |   6 terms | 电源盒专利.pdf
+     1,864 chars |   9 terms | 简述&里程碑&故事.xlsx
+       172 chars |  12 terms | 联系方式.docx
+     3,738 chars |  42 terms | 部分专利与产品对应表（可对外展示）.xlsx
+       123 chars |   7 terms | 除臭盒可充电专利.pdf
+       157 chars |  10 terms | 饮水机（旋涡式）专利.pdf
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/40] AS013 PSE 证书.pdf ... 4 facts (1464 tok, 2921ms)
+  [2/40] C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx ... 17 facts (3091 tok, 6467ms)
+  [3/40] CE 证书.pdf ... 12 facts (2576 tok, 6860ms)
+  [4/40] CE报告.pdf ... 6 facts (1819 tok, 3671ms)
+  [5/40] FCC报告.pdf ... 3 facts (1460 tok, 2842ms)
+  [6/40] ROHS 证书.pdf ... 6 facts (1604 tok, 3719ms)
+  [7/40] ROHS报告.pdf ... 2 facts (1341 tok, 2030ms)
+  [8/40] 一种可伸缩调节的夹取器.pdf ... 3 facts (1186 tok, 1953ms)
+  [9/40] 一种可旋转排污的宠物饮水器.pdf ... 4 facts (1417 tok, 3375ms)
+  [10/40] 一种宠物投食器用倾倒警报装置专利.pdf ... 5 facts (1380 tok, 2969ms)
+  [11/40] 一种宠物烘干箱专利.pdf ... 2 facts (1106 tok, 1937ms)
+  [12/40] 一种宠物脚踏智能饮水机专利.pdf ... 3 facts (1226 tok, 2202ms)
+  [13/40] 一种感应式宠物饮水机.pdf ... 4 facts (1403 tok, 2765ms)
+  [14/40] 一种打翻后不溢水的宠物喂水装置.pdf ... 4 facts (1355 tok, 2375ms)
+  [15/40] 一种拾取器的夹头装置新型专利.pdf ... 6 facts (1508 tok, 3250ms)
+  [16/40] 一种新型宠物喂食器专利.pdf ... 1 facts (1226 tok, 1796ms)
+  [17/40] 一种逗猫棒专利.pdf ... 5 facts (1314 tok, 2641ms)
+  [18/40] 公司简介.docx ... 14 facts (2352 tok, 5328ms)
+  [19/40] 典型合作客户画像&地域分布.xlsx ... 17 facts (3341 tok, 5500ms)
+  [20/40] 品牌愿景.docx ... 5 facts (1208 tok, 2530ms)
+  [21/40] 实验室测试数据摘要.xlsx ... 3 facts (1064 tok, 2094ms)
+  [22/40] 宠物喂养用水粮碗专利.pdf ... 4 facts (1227 tok, 2641ms)
+  [23/40] 宠物喂水器专利.pdf ... 3 facts (1229 tok, 2577ms)
+  [24/40] 宠物喂食器专利.pdf ... 2 facts (1155 tok, 2281ms)
+  [25/40] 宠物喂食器（B）专利.pdf ... 3 facts (1259 tok, 2437ms)
+  [26/40] 宠物饮水机专利.pdf ... 3 facts (1153 tok, 1967ms)
+  [27/40] 宠物饮水机新型专利.pdf ... 2 facts (1267 tok, 2407ms)
+  [28/40] 客户成功故事素材.xlsx ... 14 facts (2422 tok, 4546ms)
+  [29/40] 智造实力.docx ... 23 facts (2949 tok, 7812ms)
+  [30/40] 核心优势.docx ... 45 facts (5024 tok, 13827ms)
+  [31/40] 海外仓布局&交货周期&售后框架.xlsx ... 9 facts (1729 tok, 4016ms)
+  [32/40] 滤盒专利.pdf ... 3 facts (1147 tok, 2125ms)
+  [33/40] 现有国际认证清单.xlsx ... 7 facts (1598 tok, 3062ms)
+  [34/40] 用于拾取器的伸缩管专利.pdf ... 3 facts (1198 tok, 2155ms)
+  [35/40] 电源盒专利.pdf ... 3 facts (1161 tok, 2141ms)
+  [36/40] 简述&里程碑&故事.xlsx ... 18 facts (3329 tok, 6375ms)
+  [37/40] 联系方式.docx ... 9 facts (1673 tok, 3718ms)
+  [38/40] 部分专利与产品对应表（可对外展示）.xlsx ... 52 facts (7332 tok, 15312ms)
+  [39/40] 除臭盒可充电专利.pdf ... 3 facts (1206 tok, 2218ms)
+  [40/40] 饮水机（旋涡式）专利.pdf ... 2 facts (1355 tok, 2765ms)
+
+  Raw edges: 334
+
+[3/4] Deduplicating...
+  334 -> 283
+  [INFO] expanded list-like fact objects: 283 -> 284
+
+[4/4] Merging into graph...
+  [INFO] added 1 deterministic contact edge(s)
+  [INFO] 115 literal fact object(s) stored as observations
+
+  Graph: 184 entities, 345 edges (+283 new)
+
+── Token / Cost ──
+  Input:    50,259
+  Output:   23,595
+  Total:    73,854
+  Cost:   ¥0.14  (DeepSeek Flash ¥1/¥4 per M)
+  Time:   158s
+
+Done. → knowledge_graph.json

@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "4868a4c8",
+      "source": "水泵",
+      "relation": "requires",
+      "target": "测试仪器距离30cm",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "测试仪器与水泵距离为30cm，噪音≤26 dB",
+      "category": "requirement"
+    },
+    {
+      "id": "8c755266",
+      "source": "水泵",
+      "relation": "has_capability",
+      "target": "噪音≤26_db",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "测试仪器与水泵距离为30cm，噪音≤26 dB",
+      "category": "capability"
+    },
+    {
+      "id": "67c50323",
+      "source": "水泵",
+      "relation": "has_capability",
+      "target": "连续运行10000h无衰减",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "水泵寿命，连续运行10000h无衰减",
+      "category": "capability"
+    },
+    {
+      "id": "75ef97d8",
+      "source": "水泵",
+      "relation": "certifies",
+      "target": "fda认证",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "已取得FDA认证，详见认证与合规文件",
+      "category": "compliance"
+    },
+    {
+      "id": "5f427e4d",
+      "source": "水泵",
+      "relation": "used_in",
+      "target": "老化测试",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "上述是水泵的老化测试数据",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1228,
+    "output_tokens": 267,
+    "total_tokens": 1495,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2531,
+    "finish_reason": "stop"
+  }
+}

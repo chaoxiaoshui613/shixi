@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "id": "零信任安全:depends_on:边缘节点",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "白山全球弹性边缘网络-零信任网络基石，覆盖全球，已下沉到城域网，满足5G下互联网和物联网的需求，1000+全球边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "零信任网络:depends_on:边缘节点",
+      "source": "零信任网络",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "白山全球弹性边缘网络-零信任网络基石，覆盖全球，已下沉到城域网，满足5G下互联网和物联网的需求，1000+全球边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "边缘节点:part_of:城域网",
+      "source": "边缘节点",
+      "relation": "part_of",
+      "target": "城域网",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "覆盖全球，已下沉到城域网，满足5G下互联网和物联网的需求",
+      "category": "relation"
+    },
+    {
+      "id": "云原生serverless架构:is_a:云原生",
+      "source": "云原生serverless架构",
+      "relation": "is_a",
+      "target": "云原生",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "边缘节点即服务：云原生Serverless架构",
+      "category": "relation"
+    },
+    {
+      "id": "hiwan软件定义网络:part_of:边缘节点",
+      "source": "hiwan软件定义网络",
+      "relation": "part_of",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "边缘节点即服务：云原生Serverless架构、HiWAN软件定义网络、超大规模资源纳管",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:depends_on:安全专家",
+      "source": "安全服务",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "汇聚白山云顶尖安全专家，作为值守团队上升响应通道。为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "售后服务:is_a:安全服务",
+      "source": "售后服务",
+      "relation": "is_a",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "产品托管:is_a:安全服务",
+      "source": "产品托管",
+      "relation": "is_a",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:安全服务",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "应急响应:is_a:安全服务",
+      "source": "应急响应",
+      "relation": "is_a",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "重保护航:is_a:安全服务",
+      "source": "重保护航",
+      "relation": "is_a",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "为客户提供7*24小时的售后服务、产品托管、渗透测试、应急响应、重保护航等专家级安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "重保护航:synonym_of:重保",
+      "source": "重保护航",
+      "relation": "synonym_of",
+      "target": "重保",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "重保护航，指重要活动期间的安全保障服务；重保为重大活动安全保障服务",
+      "category": "relation"
+    },
+    {
+      "id": "sase成熟度能力:depends_on:sase",
+      "source": "sase成熟度能力",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "获评信通院SASE成熟度能力先进级（全国6家之一）",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全能力评估:depends_on:零信任安全",
+      "source": "零信任安全能力评估",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "通过信通院零信任安全能力评估（全国九家之一）",
+      "category": "relation"
+    },
+    {
+      "id": "baishancanvas平台:depends_on:白山云",
+      "source": "baishancanvas平台",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "白山云凭借其Baishan Canvas平台强大的「网络+安全+算力」能力",
+      "category": "relation"
+    },
+    {
+      "id": "sase成熟度:depends_on:sase",
+      "source": "sase成熟度",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "获评信通院SASE成熟度能力先进级（全国6家之一）",
+      "category": "relation"
+    },
+    {
+      "id": "sase成熟度能力:is_a:sase成熟度",
+      "source": "sase成熟度能力",
+      "relation": "is_a",
+      "target": "sase成熟度",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "获评信通院SASE成熟度能力先进级（全国6家之一）",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:baishancanvas平台",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "baishancanvas平台",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "白山云凭借其Baishan Canvas平台强大的「网络+安全+算力」能力，获评信通院SASE成熟度能力先进级；作为广域网用户零信任访问的代表厂商，通过信通院零信任安全能力评估",
+      "category": "relation"
+    },
+    {
+      "id": "云平台等级保护:depends_on:iso",
+      "source": "云平台等级保护",
+      "relation": "depends_on",
+      "target": "iso",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "云平台等级保护，ISO、SOC2、GDPR认证",
+      "category": "relation"
+    },
+    {
+      "id": "云平台等级保护:depends_on:soc2",
+      "source": "云平台等级保护",
+      "relation": "depends_on",
+      "target": "soc2",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "云平台等级保护，ISO、SOC2、GDPR认证",
+      "category": "relation"
+    },
+    {
+      "id": "云平台等级保护:depends_on:gdpr",
+      "source": "云平台等级保护",
+      "relation": "depends_on",
+      "target": "gdpr",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "云平台等级保护，ISO、SOC2、GDPR认证",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:baishancanvas平台",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "baishancanvas平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "白山云凭借其Baishan Canvas平台强大的「网络+安全+算力」能力",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:安全专家",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "汇聚白山云顶尖安全专家，作为值守团队上升响应通道。",
+      "category": "relation"
+    },
+    {
+      "id": "jumei.com:depends_on:白山云",
+      "source": "jumei.com",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "low",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 4]",
+      "context": "大型互联网 JUMEI.COM",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1780,
+    "output_tokens": 1589,
+    "total_tokens": 3369,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7093,
+    "finish_reason": "stop"
+  }
+}

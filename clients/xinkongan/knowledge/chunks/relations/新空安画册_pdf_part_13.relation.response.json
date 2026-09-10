@@ -1,0 +1,332 @@
+{
+  "edges": [
+    {
+      "id": "新空安:depends_on:无人机",
+      "source": "新空安",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "新空安以无人机+AI技术赋能生态文明建设",
+      "category": "relation"
+    },
+    {
+      "id": "新空安:depends_on:ai算法",
+      "source": "新空安",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "新空安以无人机+AI技术赋能生态文明建设",
+      "category": "relation"
+    },
+    {
+      "id": "无人机:depends_on:气体传感器",
+      "source": "无人机",
+      "relation": "depends_on",
+      "target": "气体传感器",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "无人机搭载气体传感器，可对PM2.5、SO2、NOx等污染物进行空间分布监测",
+      "category": "relation"
+    },
+    {
+      "id": "红外热成像无人机:is_a:无人机",
+      "source": "红外热成像无人机",
+      "relation": "is_a",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "红外热成像无人机可实现大范围、高频次的火情监测",
+      "category": "relation"
+    },
+    {
+      "id": "红外热成像无人机:depends_on:红外热成像",
+      "source": "红外热成像无人机",
+      "relation": "depends_on",
+      "target": "红外热成像",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "红外热成像无人机可实现大范围、高频次的火情监测",
+      "category": "relation"
+    },
+    {
+      "id": "森林防火:depends_on:红外热成像无人机",
+      "source": "森林防火",
+      "relation": "depends_on",
+      "target": "红外热成像无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "在森林防火方面，红外热成像无人机可实现大范围、高频次的火情监测",
+      "category": "relation"
+    },
+    {
+      "id": "森林火灾智能巡检:is_a:森林防火",
+      "source": "森林火灾智能巡检",
+      "relation": "is_a",
+      "target": "森林防火",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "应用于森林火灾智能巡检、自然灾害应急救援、林地变化监测、违法行为监查、林区管理宣传警示",
+      "category": "relation"
+    },
+    {
+      "id": "林地变化监测:depends_on:无人机",
+      "source": "林地变化监测",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "解决森林火灾频发、非法砍伐盗猎、林地变化监测难等问题，应用于森林火灾智能巡检、自然灾害应急救援、林地变化监测",
+      "category": "relation"
+    },
+    {
+      "id": "应急救援:depends_on:无人机",
+      "source": "应急救援",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "应用于森林火灾智能巡检、自然灾害应急救援、林地变化监测",
+      "category": "relation"
+    },
+    {
+      "id": "水利水务:depends_on:无人机",
+      "source": "水利水务",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "新空安为水利部门提供覆盖河道巡检、排污口识别、非法采砂监测、防汛巡查等场景的无人机解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "河道三维数字档案:depends_on:无人机",
+      "source": "河道三维数字档案",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "通过定期自动飞行和高清影像采集，系统可建立河道三维数字档案",
+      "category": "relation"
+    },
+    {
+      "id": "防汛巡查:depends_on:无人机",
+      "source": "防汛巡查",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "在防汛巡查方面，汛期高频次自动飞行可实时监测水位变化、堤坝渗漏、滑坡隐患等风险点",
+      "category": "relation"
+    },
+    {
+      "id": "防汛巡查:depends_on:ai算法",
+      "source": "防汛巡查",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "AI算法自动分析影像并推送预警信息",
+      "category": "relation"
+    },
+    {
+      "id": "非法采砂监管:depends_on:红外巡查",
+      "source": "非法采砂监管",
+      "relation": "depends_on",
+      "target": "红外巡查",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "在非法采砂监管方面，无人机可夜间执行红外巡查，有效打击非法采砂行为",
+      "category": "relation"
+    },
+    {
+      "id": "工矿安全:depends_on:固定机库",
+      "source": "工矿安全",
+      "relation": "depends_on",
+      "target": "固定机库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "聚焦矿山管道人工巡检效率低、数据信息化不足等问题，通过固定机库部署，实现全天候高频巡飞",
+      "category": "relation"
+    },
+    {
+      "id": "高频巡飞:depends_on:固定机库",
+      "source": "高频巡飞",
+      "relation": "depends_on",
+      "target": "固定机库",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "通过固定机库部署，实现全天候高频巡飞",
+      "category": "relation"
+    },
+    {
+      "id": "管道基础墩沉降:part_of:矿山管道",
+      "source": "管道基础墩沉降",
+      "relation": "part_of",
+      "target": "矿山管道",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "覆盖管道基础墩沉降、支架倾斜等重点巡检场景",
+      "category": "relation"
+    },
+    {
+      "id": "支架倾斜:part_of:矿山管道",
+      "source": "支架倾斜",
+      "relation": "part_of",
+      "target": "矿山管道",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "覆盖管道基础墩沉降、支架倾斜等重点巡检场景",
+      "category": "relation"
+    },
+    {
+      "id": "异常识别派单:part_of:工矿安全",
+      "source": "异常识别派单",
+      "relation": "part_of",
+      "target": "工矿安全",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "应用流程涵盖选址、航线规划、任务执行、异常识别派单及处置回溯全链条",
+      "category": "relation"
+    },
+    {
+      "id": "处置回溯:part_of:工矿安全",
+      "source": "处置回溯",
+      "relation": "part_of",
+      "target": "工矿安全",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "应用流程涵盖选址、航线规划、任务执行、异常识别派单及处置回溯全链条",
+      "category": "relation"
+    },
+    {
+      "id": "伊春森工:depends_on:大疆机场",
+      "source": "伊春森工",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "伊春森工带岭林业局公司使用大疆机场和新空安智能巡检系统",
+      "category": "relation"
+    },
+    {
+      "id": "伊春森工:depends_on:新空安智能巡检平台",
+      "source": "伊春森工",
+      "relation": "depends_on",
+      "target": "新空安智能巡检平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "伊春森工带岭林业局公司使用大疆机场和新空安智能巡检系统",
+      "category": "relation"
+    },
+    {
+      "id": "带岭林业局公司:part_of:伊春森工",
+      "source": "带岭林业局公司",
+      "relation": "part_of",
+      "target": "伊春森工",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "伊春森工带岭林业局公司使用大疆机场和新空安智能巡检系统",
+      "category": "relation"
+    },
+    {
+      "id": "森林防火数字化巡护:depends_on:大疆机场",
+      "source": "森林防火数字化巡护",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "实现了“人机协同，空地互补”的森林防火数字化巡护模式",
+      "category": "relation"
+    },
+    {
+      "id": "森林防火数字化巡护:depends_on:新空安智能巡检平台",
+      "source": "森林防火数字化巡护",
+      "relation": "depends_on",
+      "target": "新空安智能巡检平台",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "实现了“人机协同，空地互补”的森林防火数字化巡护模式",
+      "category": "relation"
+    },
+    {
+      "id": "鄞江镇:part_of:宁波市海曙区基层治理",
+      "source": "鄞江镇",
+      "relation": "part_of",
+      "target": "宁波市海曙区基层治理",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "鄞江镇将无人机项目与镇域基层治理进行了创新结合",
+      "category": "relation"
+    },
+    {
+      "id": "镇域基层治理:is_a:基层治理",
+      "source": "镇域基层治理",
+      "relation": "is_a",
+      "target": "基层治理",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "鄞江镇将无人机项目与镇域基层治理进行了创新结合",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:国际先进技术应用推进中心合肥",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "国际先进技术应用推进中心合肥",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "合肥市依托国际先进技术应用推进中心（合肥），全国率先落地政务融合“一网统飞”平台",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:政务飞行",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "政务飞行",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "畅通政务飞行“堵点”，实现低空经济与城市治理的有效结合",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:enhances:低空经济",
+      "source": "一网统飞",
+      "relation": "enhances",
+      "target": "低空经济",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "实现低空经济与城市治理的有效结合",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:enhances:城市级智能体",
+      "source": "一网统飞",
+      "relation": "enhances",
+      "target": "城市级智能体",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "从“单机作战”到“城市级智能体”，合肥正以“一网统飞”重构空域管理新模式",
+      "category": "relation"
+    },
+    {
+      "id": "新空安:depends_on:大疆",
+      "source": "新空安",
+      "relation": "depends_on",
+      "target": "大疆",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 13]",
+      "context": "伊春森工带岭林业局公司使用大疆机场和新空安智能巡检系统",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2183,
+    "output_tokens": 1684,
+    "total_tokens": 3867,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8889,
+    "finish_reason": "stop"
+  }
+}

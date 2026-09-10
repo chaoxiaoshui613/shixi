@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "源站设置:part_of:回源配置",
+      "source": "源站设置",
+      "relation": "part_of",
+      "target": "回源配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "5.1.10.2..3. 回源配置-源站设置 可批量修改所选网站的源站设置",
+      "category": "relation"
+    },
+    {
+      "id": "监听端口:depends_on:web安全加速",
+      "source": "监听端口",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "若用户仅使用 Web 安全加速体验版、高级版，用户网站所能添加的监听端口为 80、443；若用户使用 Web 安全加速商业版及以上或高防 IP 旗舰版及以上套餐，用户网站可添加非标端口",
+      "category": "relation"
+    },
+    {
+      "id": "非标端口:depends_on:高防ip",
+      "source": "非标端口",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "若用户使用 Web 安全加速商业版及以上或高防 IP 旗舰版及以上套餐，用户网站可添加非标端口",
+      "category": "relation"
+    },
+    {
+      "id": "源站配置:depends_on:监听端口",
+      "source": "源站配置",
+      "relation": "depends_on",
+      "target": "监听端口",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "修改-回源设置变更：基于监听端口修改源站配置，当所选网站未添加该端口时无效",
+      "category": "relation"
+    },
+    {
+      "id": "线路设置:depends_on:监听端口",
+      "source": "线路设置",
+      "relation": "depends_on",
+      "target": "监听端口",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "当变更后监听端口为多个时，线路设置中端口配置无效",
+      "category": "relation"
+    },
+    {
+      "id": "追加:part_of:线路设置",
+      "source": "追加",
+      "relation": "part_of",
+      "target": "线路设置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "当回源设置变更时，线路设置的添加策略分为追加、覆盖添加；追加：在当前端口已有源站的基础上新增主线路或备线路",
+      "category": "relation"
+    },
+    {
+      "id": "源ip:part_of:源站配置",
+      "source": "源ip",
+      "relation": "part_of",
+      "target": "源站配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "覆盖添加：删除当前端口已配置的源站，重新添加源 IP",
+      "category": "relation"
+    },
+    {
+      "id": "保留原配置:part_of:高级缓存",
+      "source": "保留原配置",
+      "relation": "part_of",
+      "target": "高级缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "高级缓存开关新增保留原配置选项，即不对所选网站是否开启做调整",
+      "category": "relation"
+    },
+    {
+      "id": "追加:part_of:缓存",
+      "source": "追加",
+      "relation": "part_of",
+      "target": "缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "缓存或不缓存的添加方式分为追加、覆盖添加两种；追加：即在当前的基础上新增缓存或不缓存的数据",
+      "category": "relation"
+    },
+    {
+      "id": "不缓存:part_of:缓存",
+      "source": "不缓存",
+      "relation": "part_of",
+      "target": "缓存",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "缓存或不缓存的添加方式分为追加、覆盖添加两种；追加：即在当前的基础上新增缓存或不缓存的数据",
+      "category": "relation"
+    },
+    {
+      "id": "移动端跳转:depends_on:保留原配置",
+      "source": "移动端跳转",
+      "relation": "depends_on",
+      "target": "保留原配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "移动端跳转新增保留原配置选择项；用户仅能在开启移动端跳转时才能进行配置",
+      "category": "relation"
+    },
+    {
+      "id": "http跳转https:part_of:https",
+      "source": "http跳转https",
+      "relation": "part_of",
+      "target": "https",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "ON：支持证书保留原配置或选择新的证书，且支持对 HTTP 跳转 HTTPS、HTTP2、HSTS、支持的最小 TLS版本进行修改",
+      "category": "relation"
+    },
+    {
+      "id": "http2:part_of:https",
+      "source": "http2",
+      "relation": "part_of",
+      "target": "https",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "ON：支持证书保留原配置或选择新的证书，且支持对 HTTP 跳转 HTTPS、HTTP2、HSTS、支持的最小 TLS版本进行修改",
+      "category": "relation"
+    },
+    {
+      "id": "hsts:part_of:https",
+      "source": "hsts",
+      "relation": "part_of",
+      "target": "https",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "ON：支持证书保留原配置或选择新的证书，且支持对 HTTP 跳转 HTTPS、HTTP2、HSTS、支持的最小 TLS版本进行修改",
+      "category": "relation"
+    },
+    {
+      "id": "ssl&tls:part_of:https",
+      "source": "ssl&tls",
+      "relation": "part_of",
+      "target": "https",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "ON：支持证书保留原配置或选择新的证书，且支持对 HTTP 跳转 HTTPS、HTTP2、HSTS、支持的最小 TLS版本进行修改",
+      "category": "relation"
+    },
+    {
+      "id": "保留原配置:part_of:自定义http响应头",
+      "source": "保留原配置",
+      "relation": "part_of",
+      "target": "自定义http响应头",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "设置 HTTP自定义响应头，批量操作时开关项新增保留原配置项",
+      "category": "relation"
+    },
+    {
+      "id": "追加:part_of:自定义http响应头",
+      "source": "追加",
+      "relation": "part_of",
+      "target": "自定义http响应头",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 21]",
+      "context": "在添加自定义响应头时，存在追加、覆盖添加两种添加方式",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1786,
+    "output_tokens": 1083,
+    "total_tokens": 2869,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5313,
+    "finish_reason": "stop"
+  }
+}

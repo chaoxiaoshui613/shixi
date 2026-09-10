@@ -1,0 +1,352 @@
+{
+  "edges": [
+    {
+      "id": "344bb206",
+      "source": "国家知识产权局",
+      "relation": "certifies",
+      "target": "外观设计专利证书",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发外观设计专利证书并在专利登记簿上予以登记。",
+      "category": "compliance"
+    },
+    {
+      "id": "11c5b19c",
+      "source": "饮水机",
+      "relation": "part_of",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "外观设计名称：饮水机（漩涡式）",
+      "category": "architecture"
+    },
+    {
+      "id": "571eb738",
+      "source": "杨友明",
+      "relation": "part_of",
+      "target": "设计人",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "设计人：杨友明",
+      "category": "architecture"
+    },
+    {
+      "id": "820a4497",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "part_of",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "architecture"
+    },
+    {
+      "id": "38b0cbaa",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "part_of",
+      "target": "申请人",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "architecture"
+    },
+    {
+      "id": "7d2f024a",
+      "source": "专利号",
+      "relation": "provides",
+      "target": "zl_2022_3_0044140.4",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利号：ZL 2022 3 0044140.4",
+      "category": "capability"
+    },
+    {
+      "id": "692d4895",
+      "source": "专利申请日",
+      "relation": "provides",
+      "target": "2022年01月21日",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利申请日：2022年01月21日",
+      "category": "capability"
+    },
+    {
+      "id": "03dffd3e",
+      "source": "授权公告日",
+      "relation": "provides",
+      "target": "2022年04月26日",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "授权公告日：2022年04月26日",
+      "category": "capability"
+    },
+    {
+      "id": "89a0cecf",
+      "source": "授权公告号",
+      "relation": "provides",
+      "target": "cn_307297462_s",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "授权公告号：CN 307297462 S",
+      "category": "capability"
+    },
+    {
+      "id": "990e6bbf",
+      "source": "证书号",
+      "relation": "provides",
+      "target": "第7319848号",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "证书号第7319848号",
+      "category": "capability"
+    },
+    {
+      "id": "f2b4f7db",
+      "source": "专利权",
+      "relation": "part_of",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权自授权公告之日起生效。",
+      "category": "architecture"
+    },
+    {
+      "id": "83c93a74",
+      "source": "专利权期限",
+      "relation": "provides",
+      "target": "十五年",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权期限为十五年，自申请日起算。",
+      "category": "capability"
+    },
+    {
+      "id": "3eca512f",
+      "source": "专利年费",
+      "relation": "requires",
+      "target": "每年01月21日前缴纳",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "本专利的年费应当在每年01月21日前缴纳。",
+      "category": "requirement"
+    },
+    {
+      "id": "86939716",
+      "source": "专利年费",
+      "relation": "prevents",
+      "target": "专利权终止",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "未按照规定缴纳年费的，专利权自应当缴纳年费期满之日起终止。",
+      "category": "requirement"
+    },
+    {
+      "id": "5662621a",
+      "source": "专利登记簿",
+      "relation": "part_of",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "da2dadf7",
+      "source": "专利权的转移",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "267a4f4d",
+      "source": "质押",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "99ef9391",
+      "source": "无效",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "de54663c",
+      "source": "终止",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "792d3ee7",
+      "source": "恢复",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "ce86a130",
+      "source": "专利权人的姓名或名称",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "4336e38b",
+      "source": "国籍",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "8181f178",
+      "source": "地址变更",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "architecture"
+    },
+    {
+      "id": "0a04744c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "地址:523000",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "地 址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "contact"
+    },
+    {
+      "id": "552f07ff",
+      "source": "国家知识产权局",
+      "relation": "complies_with",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "compliance"
+    },
+    {
+      "id": "7abdac05",
+      "source": "国家知识产权局",
+      "relation": "complies_with",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "compliance"
+    },
+    {
+      "id": "822320ad",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "complies_with",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "compliance"
+    },
+    {
+      "id": "edfb9794",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "complies_with",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "compliance"
+    },
+    {
+      "id": "133818c3",
+      "source": "国家知识产权局",
+      "relation": "provides",
+      "target": "外观设计专利证书",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发外观设计专利证书并在专利登记簿上予以登记。",
+      "category": "capability"
+    },
+    {
+      "id": "3586f3be",
+      "source": "国家知识产权局",
+      "relation": "provides",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发外观设计专利证书并在专利登记簿上予以登记。",
+      "category": "capability"
+    },
+    {
+      "id": "ef7d6fd0",
+      "source": "国家知识产权局",
+      "relation": "uses",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "architecture"
+    },
+    {
+      "id": "4c579dce",
+      "source": "印花税",
+      "relation": "part_of",
+      "target": "专利证书",
+      "confidence": "medium",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "国家税务总局北京市海淀区税务局 印花税 代扣专用章",
+      "category": "architecture"
+    },
+    {
+      "id": "d30753f0",
+      "source": "代扣专用章",
+      "relation": "part_of",
+      "target": "专利证书",
+      "confidence": "medium",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "国家税务总局北京市海淀区税务局 印花税 代扣专用章",
+      "category": "architecture"
+    },
+    {
+      "id": "0a04744c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "地址:523000",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "地 址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2416,
+    "output_tokens": 2082,
+    "total_tokens": 4498,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10046,
+    "finish_reason": "stop"
+  }
+}

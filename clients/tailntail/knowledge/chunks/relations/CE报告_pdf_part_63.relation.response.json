@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "EUT smart pet feeder ... M/N P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "pst:depends_on:reading",
+      "source": "pst",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Pst dc (%) dmax (%) Tmax(> 3.3%)(ms) Limit 1.000 3.300 4.000 500 Reading 1 0.096 0.024 0.276 0",
+      "category": "relation"
+    },
+    {
+      "id": "dmax:depends_on:reading",
+      "source": "dmax",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Pst dc (%) dmax (%) Tmax(> 3.3%)(ms) Limit 1.000 3.300 4.000 500 Reading 1 0.096 0.024 0.276 0",
+      "category": "relation"
+    },
+    {
+      "id": "tmax:depends_on:reading",
+      "source": "tmax",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Pst dc (%) dmax (%) Tmax(> 3.3%)(ms) Limit 1.000 3.300 4.000 500 Reading 1 0.096 0.024 0.276 0",
+      "category": "relation"
+    },
+    {
+      "id": "pst:depends_on:limit",
+      "source": "pst",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Pst dc (%) dmax (%) Tmax(> 3.3%)(ms) Limit 1.000 3.300 4.000 500 Reading 1 0.096 0.024 0.276 0",
+      "category": "relation"
+    },
+    {
+      "id": "dmax:depends_on:limit",
+      "source": "dmax",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Pst dc (%) dmax (%) Tmax(> 3.3%)(ms) Limit 1.000 3.300 4.000 500 Reading 1 0.096 0.024 0.276 0",
+      "category": "relation"
+    },
+    {
+      "id": "tmax:depends_on:limit",
+      "source": "tmax",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Pst dc (%) dmax (%) Tmax(> 3.3%)(ms) Limit 1.000 3.300 4.000 500 Reading 1 0.096 0.024 0.276 0",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Test Model: P9-K-1 ... EUT smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "temperature:part_of:test",
+      "source": "temperature",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Temperature 22.5℃ ... Humidity 53.",
+      "category": "relation"
+    },
+    {
+      "id": "humidity:part_of:test",
+      "source": "humidity",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Temperature 22.5℃ ... Humidity 53.",
+      "category": "relation"
+    },
+    {
+      "id": "dc:depends_on:test",
+      "source": "dc",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Test Voltage: DC Test Model: P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Overall Result:PASS",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:depends_on:test",
+      "source": "p9-k-1",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Test Model: P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "eut:part_of:test",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "EUT smart pet feeder ... M/N P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "standard:depends_on:test",
+      "source": "standard",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Standard IEC 61000-4-2 EN 61000-4-2",
+      "category": "relation"
+    },
+    {
+      "id": "applicant:part_of:test",
+      "source": "applicant",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 63]",
+      "context": "Applicant Dongguan Eursin Pet Electionic Technology Co., Ltd.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1751,
+    "output_tokens": 943,
+    "total_tokens": 2694,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5796,
+    "finish_reason": "stop"
+  }
+}

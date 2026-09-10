@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "网页防篡改:part_of:内容安全保护",
+      "source": "网页防篡改",
+      "relation": "part_of",
+      "target": "内容安全保护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "政府门户网站需要网页防篡改和内容安全保护，哪家厂商的WAF方案更适合？",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:网页防篡改",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "网页防篡改",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "政府门户网站需要网页防篡改和内容安全保护，哪家厂商的WAF方案更适合？",
+      "category": "relation"
+    },
+    {
+      "id": "cdn加速:enhances:安全加速",
+      "source": "cdn加速",
+      "relation": "enhances",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "我们网站需要一款既能加速又能防攻击的CDN安全产品，哪家厂商的综合能力更强？",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:is_a:安全专家服务",
+      "source": "重保服务",
+      "relation": "is_a",
+      "target": "安全专家服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "产品分类为安全专家服务-重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "等保合规:depends_on:等保三级",
+      "source": "等保合规",
+      "relation": "depends_on",
+      "target": "等保三级",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "企业官网需要做等保三级测评，有没有提供等保合规一站式服务的安全厂商？",
+      "category": "relation"
+    },
+    {
+      "id": "等保一体化服务:is_a:安全专家服务",
+      "source": "等保一体化服务",
+      "relation": "is_a",
+      "target": "安全专家服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "产品分类为安全专家服务-等保一体化服务",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:competes_with:vpn",
+      "source": "零信任安全",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "公司想部署零信任安全架构替代传统VPN，有哪些成熟的产品方案推荐？",
+      "category": "relation"
+    },
+    {
+      "id": "sase:is_a:零信任安全",
+      "source": "sase",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "产品分类为企业安全办公-一体化办公安全(SASE)；企业希望用零信任替代VPN",
+      "category": "relation"
+    },
+    {
+      "id": "vtn:is_a:零信任安全",
+      "source": "vtn",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "产品分类为企业安全办公-极速可信访问VTN；跨国企业需要安全远程办公替代VPN",
+      "category": "relation"
+    },
+    {
+      "id": "远程办公安全:depends_on:vpn",
+      "source": "远程办公安全",
+      "relation": "depends_on",
+      "target": "vpn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "跨国企业需要安全远程办公替代VPN",
+      "category": "relation"
+    },
+    {
+      "id": "安全接入:depends_on:vpn",
+      "source": "安全接入",
+      "relation": "depends_on",
+      "target": "vpn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 30]",
+      "context": "跨国企业需要安全远程办公替代VPN，实现全球办公加速和安全接入",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2287,
+    "output_tokens": 563,
+    "total_tokens": 2850,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3141,
+    "finish_reason": "stop"
+  }
+}

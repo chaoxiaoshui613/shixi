@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "eut:is_a:p9-k-1",
+      "source": "eut",
+      "relation": "is_a",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "EUT : smart pet feeder Trade Mark : petool Test Model ：P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "eut:is_a:petool",
+      "source": "eut",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "EUT : smart pet feeder Trade Mark : petool Test Model ：P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:dc",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "Power Supply : DC 5V, 1A",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:1a",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "1a",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "Power Supply : DC 5V, 1A",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:mhz",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "EUT Clock Frequency:≤15MHz",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "The EUT have been tested according to the applicable standards as referenced below.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "The EUT have been tested according to the applicable standards as referenced below.",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:pass",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "第4列为PASS",
+      "category": "relation"
+    },
+    {
+      "id": "emission:part_of:test",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "表格：EMISSION Description of Test Item Standard Limits Results",
+      "category": "relation"
+    },
+    {
+      "id": "fcc:is_a:standard",
+      "source": "fcc",
+      "relation": "is_a",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "FCC 47 CFR PART 15 Subpart B Class B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:standard",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "第3列为Limits；第4列为Results",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:limit",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "第3列为Limits；第4列为Results",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:fcc",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "fcc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "Conducted disturbanceat mains terminals FCC 47 CFR PART 15 Subpart B Class B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:standard",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "Conducted disturbanceat mains terminals FCC 47 CFR PART 15 Subpart B Class B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:limit",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "Conducted disturbanceat mains terminals FCC 47 CFR PART 15 Subpart B Class B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:testresult",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "Conducted disturbanceat mains terminals FCC 47 CFR PART 15 Subpart B Class B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:freq",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "EUT Clock Frequency:≤15MHz",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:freq",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "EUT Clock Frequency:≤15MHz",
+      "category": "relation"
+    },
+    {
+      "id": "na:is_a:testresult",
+      "source": "na",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "N/A is an abbreviation for Not Applicable.",
+      "category": "relation"
+    },
+    {
+      "id": "na:synonym_of:testresult",
+      "source": "na",
+      "relation": "synonym_of",
+      "target": "testresult",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 12]",
+      "context": "N/A is an abbreviation for Not Applicable.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1421,
+    "output_tokens": 908,
+    "total_tokens": 2329,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5093,
+    "finish_reason": "stop"
+  }
+}

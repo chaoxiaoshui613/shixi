@@ -1,0 +1,133 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 2,
+  "questions": [
+    {
+      "id": "semantic_cluster_003_sdk_0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What programming languages and platforms (e.g., iOS, Android, web) does the SDK support, and what are the minimum OS versions required?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sdk_1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the key components and modules of the SDK (e.g., authentication, payment, analytics), and how do they interact with the developer's backend?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sdk_2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the primary use cases for the SDK, such as user authentication, in-app purchases, or push notifications, and can you provide example integration scenarios?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sdk_3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Which developer services or APIs does the SDK integrate with, and are there any dependencies on external libraries or frameworks?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sdk_4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the SDK's performance benchmarks, such as initialization time, memory footprint, and network latency impact?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sdk_5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "How does the SDK handle security, including data encryption, token management, and secure storage of credentials?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sdk_6",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the SDK's versioning and update policies, and how do developers handle backward compatibility when upgrading?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sdk_7",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the SDK's licensing terms, pricing models (e.g., free, freemium, paid tiers), and any usage limits or rate constraints?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_gsma_8",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are the specific roles and responsibilities of GSMA in setting global mobile communication standards, and which committees or working groups oversee these efforts?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'gsma' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_gsma_9",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Which major mobile operators, device manufacturers, and technology vendors are members of GSMA, and how does membership influence industry practices?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'gsma' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_gsma_10",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What key initiatives or programs does GSMA run, such as Mobile for Development, spectrum policy advocacy, or IoT security guidelines?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'gsma' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_gsma_11",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "How do companies leverage GSMA's standards (e.g., eSIM, RCS, or API specifications) in their products, and what are the benefits of compliance?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'gsma' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_gsma_12",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What is the organizational structure of GSMA, including its governance model, decision-making processes, and how it collaborates with other standards bodies like 3GPP or ITU?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'gsma' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_gsma_13",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "How does GSMA's work relate to the SDK, particularly in terms of mobile network APIs or authentication standards that the SDK might implement?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'gsma' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_gsma_14",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "What are GSMA's key publications or technical specifications (e.g., GSMA TS.06 for eSIM) that developers should reference for compliance?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'gsma' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 273,
+    "output_tokens": 783,
+    "total_tokens": 1056,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8186
+  }
+}

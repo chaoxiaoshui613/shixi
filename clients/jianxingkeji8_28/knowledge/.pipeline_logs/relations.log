@@ -1,0 +1,128 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\jianxingkeji8_28 --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Relation Extraction — jianxingkeji8_28
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Loaded graph: 420 entities, 528 edges
+
+[1/4] Building prompts...
+  46 prompt(s)
+       374 chars |   3 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 1]
+       670 chars |  46 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 2]
+       927 chars |  19 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 3]
+       271 chars |   8 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]
+       972 chars |  10 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]
+       272 chars |   5 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 6]
+       819 chars |  13 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]
+       419 chars |   5 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 8]
+       976 chars |  17 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 9]
+       876 chars |  25 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 10]
+       837 chars |  20 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 11]
+       851 chars |  22 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 12]
+     1,013 chars |  26 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 13]
+       672 chars |  19 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 14]
+       999 chars |  23 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 15]
+       905 chars |  27 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 16]
+       803 chars |  26 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 17]
+       746 chars |  16 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18]
+       951 chars |  19 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 19]
+       882 chars |  14 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]
+       451 chars |   9 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21]
+       656 chars |  24 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 22]
+       986 chars |  16 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 23]
+     1,041 chars |  12 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 24]
+     1,077 chars |  15 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 25]
+       589 chars |  10 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 26]
+       596 chars |  11 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 27]
+       662 chars |   7 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 28]
+     1,016 chars |  13 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 29]
+       873 chars |   8 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 30]
+       201 chars |   4 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 31]
+       976 chars |  27 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 32]
+       931 chars |  20 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 33]
+       889 chars |  19 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 34]
+       934 chars |  20 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 35]
+       964 chars |  23 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 36]
+       282 chars |   3 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 37]
+       749 chars |  40 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 38]
+       955 chars |  13 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]
+       675 chars |  11 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40]
+       914 chars |  21 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 41]
+       925 chars |   7 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 42]
+       865 chars |  14 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43]
+       900 chars |  17 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 44]
+       956 chars |  38 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45]
+       442 chars |   3 entities | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 46]
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 1] ... 1 relations (795 tok, 1141ms)
+  [2/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 2] ... 81 relations (7446 tok, 23342ms)
+  [3/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 3] ... 18 relations (2537 tok, 5766ms)
+  [4/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4] ... 7 relations (1101 tok, 1953ms)
+  [5/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5] ... 8 relations (1676 tok, 2406ms)
+  [6/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 6] ... 3 relations (901 tok, 1578ms)
+  [7/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7] ... 9 relations (1624 tok, 2405ms)
+  [8/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 8] ... 4 relations (1065 tok, 1968ms)
+  [9/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 9] ... 45 relations (6644 tok, 21969ms)
+  [10/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 10] ... 11 relations (2503 tok, 5296ms)
+  [11/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 11] ... 39 relations (4507 tok, 14140ms)
+  [12/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 12] ... 60 relations (9612 tok, 36891ms)
+  [13/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 13] ... 34 relations (7279 tok, 27265ms)
+  [14/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 14] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+12 relations (1958 tok, 3765ms)
+  [15/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 15] ... 15 relations (2434 tok, 3985ms)
+  [16/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 16] ... 38 relations (3436 tok, 9016ms)
+  [17/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 17] ... 25 relations (2630 tok, 5250ms)
+  [18/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+7 relations (1594 tok, 2405ms)
+  [19/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 19] ... 21 relations (2595 tok, 5828ms)
+  [20/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20] ... 15 relations (2226 tok, 4890ms)
+  [21/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 21] ... 8 relations (1424 tok, 3125ms)
+  [22/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 22] ... 20 relations (3320 tok, 8984ms)
+  [23/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 23] ... 0 relations (1416 tok, 828ms)
+  [24/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 24] ... 0 relations (1374 tok, 437ms)
+  [25/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 25] ... 8 relations (1971 tok, 3342ms)
+  [26/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 26] ... 6 relations (1395 tok, 2390ms)
+  [27/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 27] ... 0 relations (1132 tok, 546ms)
+  [28/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 28] ... 6 relations (1488 tok, 3093ms)
+  [29/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 29] ... 0 relations (1334 tok, 453ms)
+  [30/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 30] ... 0 relations (1085 tok, 500ms)
+  [31/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 31] ...   [WARN] 1 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+3 relations (843 tok, 1546ms)
+  [32/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 32] ... 58 relations (4768 tok, 14983ms)
+  [33/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 33] ... 18 relations (2487 tok, 5453ms)
+  [34/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 34] ... 16 relations (2335 tok, 4766ms)
+  [35/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 35] ... 15 relations (2454 tok, 5921ms)
+  [36/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 36] ... 15 relations (2599 tok, 5062ms)
+  [37/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 37] ... 1 relations (711 tok, 1296ms)
+  [38/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 38] ... 19 relations (3026 tok, 5264ms)
+  [39/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39] ... 8 relations (1905 tok, 3358ms)
+  [40/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40] ... 7 relations (1540 tok, 2625ms)
+  [41/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 41] ... 13 relations (2363 tok, 4140ms)
+  [42/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 42] ... 4 relations (1432 tok, 1967ms)
+  [43/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 43] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+8 relations (1862 tok, 3390ms)
+  [44/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 44] ... 17 relations (2268 tok, 4608ms)
+  [45/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 45] ...   [WARN] 18 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+15 relations (3770 tok, 8437ms)
+  [46/46] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 46] ... 2 relations (890 tok, 1203ms)
+
+  Raw relations: 720
+
+[3/4] Deduplicating...
+  720 -> 694
+  [INFO] dropped 27 dated co-occurrence relation(s)
+
+[4/4] Merging into graph...
+
+  Graph: 420 entities, 1195 edges (+667 new)
+
+--- Token / Cost ---
+  Input:    59,109
+  Output:   56,646
+  Total:   115,755
+  Cost:   0.29 (DeepSeek Flash 1/4 per M)
+  Time:   290s
+Done. -> knowledge_graph.json

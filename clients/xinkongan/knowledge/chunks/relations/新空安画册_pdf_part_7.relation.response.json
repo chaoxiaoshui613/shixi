@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "统计报表自动生成:depends_on:aiagent低空智能助手",
+      "source": "统计报表自动生成",
+      "relation": "depends_on",
+      "target": "aiagent低空智能助手",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 7]",
+      "context": "只需用对话方式提出查询需求，AI Agent 自动汇总飞行记录、识别告警、设备状态、任务台账等全维度数据；自主做多维度汇总、智能分析，自动生成可视化统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "ai辅助自动标注:depends_on:自动采集驱动",
+      "source": "ai辅助自动标注",
+      "relation": "depends_on",
+      "target": "自动采集驱动",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 7]",
+      "context": "飞行任务自动采集海量真实数据 → 系统智能筛选有效样本 →AI 辅助自动标注与纠错 → 自动化增量训练与模型优化",
+      "category": "relation"
+    },
+    {
+      "id": "自动采集驱动:depends_on:ai辅助自动标注",
+      "source": "自动采集驱动",
+      "relation": "depends_on",
+      "target": "ai辅助自动标注",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 7]",
+      "context": "飞行任务自动采集海量真实数据 → 系统智能筛选有效样本 →AI 辅助自动标注与纠错 → 自动化增量训练与模型优化",
+      "category": "relation"
+    },
+    {
+      "id": "人工标注驱动:depends_on:公安网",
+      "source": "人工标注驱动",
+      "relation": "depends_on",
+      "target": "公安网",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 7]",
+      "context": "飞行任务采集现场数据 → 用户在公安网等内网环境内使用专用标注工具手动标注 → 系统自动化训练与模型优化",
+      "category": "relation"
+    },
+    {
+      "id": "aiagent低空智能助手:depends_on:大模型",
+      "source": "aiagent低空智能助手",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 7]",
+      "context": "大模型实时解析现场画面，自动锁定重点目标、抓拍留存",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 919,
+    "output_tokens": 342,
+    "total_tokens": 1261,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3125,
+    "finish_reason": "stop"
+  }
+}

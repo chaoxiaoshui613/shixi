@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "denanstatementofconformityassessment:is_a:pse",
+      "source": "denanstatementofconformityassessment",
+      "relation": "is_a",
+      "target": "pse",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "This document is a DENAN Statement of Conformity Assessment (PSE certificate)",
+      "category": "relation"
+    },
+    {
+      "id": "denanstatementofconformityassessment:depends_on:japaneseelectricalappliancesafetystandards",
+      "source": "denanstatementofconformityassessment",
+      "relation": "depends_on",
+      "target": "japaneseelectricalappliancesafetystandards",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "confirming compliance with Japanese electrical appliance safety standards",
+      "category": "relation"
+    },
+    {
+      "id": "uljapan:is_a:pse",
+      "source": "uljapan",
+      "relation": "is_a",
+      "target": "pse",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "issued by UL Japan for a DC Power Supply Unit ... confirming compliance with Japanese electrical appliance safety standards",
+      "category": "relation"
+    },
+    {
+      "id": "dcpowersupplyunit:depends_on:japaneseelectricalappliancesafetystandards",
+      "source": "dcpowersupplyunit",
+      "relation": "depends_on",
+      "target": "japaneseelectricalappliancesafetystandards",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "for a DC Power Supply Unit ... confirming compliance with Japanese electrical appliance safety standards",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 549,
+    "output_tokens": 233,
+    "total_tokens": 782,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1687,
+    "finish_reason": "stop"
+  }
+}

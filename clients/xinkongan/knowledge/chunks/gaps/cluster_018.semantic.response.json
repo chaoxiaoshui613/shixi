@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_018",
+  "entity_count": 2,
+  "questions": [
+    {
+      "id": "semantic_cluster_018________________________________0",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该电话号码对应的具体产品或服务名称是什么？它属于哪个公司或组织？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '科技,共筑公共安全核心理念智能·共享·安全核心架构警政融合,一网统飞官方电话技术咨询:19155120970' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018________________________________1",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "通过该技术咨询电话，客户可以获得哪些具体的技术支持或服务？例如，是否涵盖无人机、警用装备或公共安全解决方案？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '科技,共筑公共安全核心理念智能·共享·安全核心架构警政融合,一网统飞官方电话技术咨询:19155120970' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018________________________________2",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该电话主要面向哪些客户群体？是政府机构、企业还是个人？典型的使用场景有哪些？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '科技,共筑公共安全核心理念智能·共享·安全核心架构警政融合,一网统飞官方电话技术咨询:19155120970' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018____www_xinkongan_cn_3",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该官网的正式名称是什么？它属于哪个公司或组织？主要提供哪些产品或服务？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官网:www.xinkongan.cn' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018____www_xinkongan_cn_4",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该官网提供哪些核心功能？例如，是否支持在线咨询、产品展示、解决方案介绍或客户案例？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官网:www.xinkongan.cn' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018____www_xinkongan_cn_5",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该官网主要面向哪些用户？他们通常通过官网获取什么信息或完成什么操作？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官网:www.xinkongan.cn' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018____www_xinkongan_cn_6",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该官网的技术架构是什么？例如，是否采用云服务、微服务架构，或集成了哪些第三方系统？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官网:www.xinkongan.cn' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018________________________________7",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该电话与官网www.xinkongan.cn之间是什么关系？是否属于同一组织或产品线？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '科技,共筑公共安全核心理念智能·共享·安全核心架构警政融合,一网统飞官方电话技术咨询:19155120970' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018________________________________8",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该电话所代表的产品或服务的技术架构是什么？例如，是否基于无人机平台、大数据分析或人工智能？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '科技,共筑公共安全核心理念智能·共享·安全核心架构警政融合,一网统飞官方电话技术咨询:19155120970' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018____www_xinkongan_cn_9",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "该官网与“警政融合,一网统飞”这一核心理念有何关联？是否是该理念的官方展示平台？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '官网:www.xinkongan.cn' in cluster 'cluster_018'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 380,
+    "output_tokens": 667,
+    "total_tokens": 1047,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6250
+  }
+}

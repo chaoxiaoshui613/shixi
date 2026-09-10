@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "pse证书:depends_on:denan",
+      "source": "pse证书",
+      "relation": "depends_on",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 5]",
+      "context": "PSEマーク及び検査機関の略称を表示する製品は電気用品安全法及び技術基準に適合しなければなりません。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:depends_on:技術基準",
+      "source": "pse证书",
+      "relation": "depends_on",
+      "target": "技術基準",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 5]",
+      "context": "PSEマーク及び検査機関の略称を表示する製品は電気用品安全法及び技術基準に適合しなければなりません。",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:is_a:pse证书",
+      "source": "statementofconformityassessment",
+      "relation": "is_a",
+      "target": "pse证书",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 5]",
+      "context": "This DENAN Staternent of Conformity Assessment does not indicate acceptability of the product(s) for Listing, Classification or Recognition by UL LLC or any other certifications or marks authorized by UL LLC or its affiliates",
+      "category": "relation"
+    },
+    {
+      "id": "conformityassessmentbody:depends_on:技術基準",
+      "source": "conformityassessmentbody",
+      "relation": "depends_on",
+      "target": "技術基準",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 5]",
+      "context": "定する技術基準及び同法第9条第2項の経済産業省令で定める基準(法第9条第1項第2号に係る検査に係るものに限る)に適合していることを下記の検査機関が確認しました。",
+      "category": "relation"
+    },
+    {
+      "id": "pse:synonym_of:pse证书",
+      "source": "pse",
+      "relation": "synonym_of",
+      "target": "pse证书",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 5]",
+      "context": "PSEマーク及び検査機関の略称を表示する製品は電気用品安全法及び技術基準に適合しなければなりません。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1249,
+    "output_tokens": 365,
+    "total_tokens": 1614,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2983,
+    "finish_reason": "stop"
+  }
+}

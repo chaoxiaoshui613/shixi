@@ -1,0 +1,322 @@
+{
+  "edges": [
+    {
+      "id": "bot:depends_on:精细化访问控制",
+      "source": "bot",
+      "relation": "depends_on",
+      "target": "精细化访问控制",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "提供蜜网、观察、阻断、封禁、人机识别等多种管控手段，结合精准访问控制，按需进行流量管理",
+      "category": "relation"
+    },
+    {
+      "id": "匹配条件:part_of:精细化访问控制",
+      "source": "匹配条件",
+      "relation": "part_of",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "### 匹配条件 支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "处置方式:part_of:精细化访问控制",
+      "source": "处置方式",
+      "relation": "part_of",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "### 处置动作 支持阻断、封禁、放行、人机验证、蜜网牵引、重定向、加白等处置方式",
+      "category": "relation"
+    },
+    {
+      "id": "url:part_of:匹配条件",
+      "source": "url",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "ip:part_of:匹配条件",
+      "source": "ip",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "来路域名:part_of:匹配条件",
+      "source": "来路域名",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "区域:part_of:匹配条件",
+      "source": "区域",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "referer:part_of:匹配条件",
+      "source": "referer",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "ua:part_of:匹配条件",
+      "source": "ua",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "url请求参数:part_of:匹配条件",
+      "source": "url请求参数",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "post请求参数:part_of:匹配条件",
+      "source": "post请求参数",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "url查询字符串:part_of:匹配条件",
+      "source": "url查询字符串",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "请求头:part_of:匹配条件",
+      "source": "请求头",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "请求时间:part_of:匹配条件",
+      "source": "请求时间",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "请求方法:part_of:匹配条件",
+      "source": "请求方法",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "请求协议:part_of:匹配条件",
+      "source": "请求协议",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "设备类型:part_of:匹配条件",
+      "source": "设备类型",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "ip类型:part_of:匹配条件",
+      "source": "ip类型",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "后缀:part_of:匹配条件",
+      "source": "后缀",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "ip请求频率:part_of:匹配条件",
+      "source": "ip请求频率",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "单ip请求频率:part_of:匹配条件",
+      "source": "单ip请求频率",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "源响应码:part_of:匹配条件",
+      "source": "源响应码",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持URL、IP、来路域名、区域、Referer、UA、URL请求参数、POST请求参数、URL查询字符串、请求头、请求时间、请求方法、请求协议、设备类型、IP类型、后缀、IP请求频率、单IP请求频率、源响应码等进行精准访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "阻断:part_of:处置方式",
+      "source": "阻断",
+      "relation": "part_of",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持阻断、封禁、放行、人机验证、蜜网牵引、重定向、加白等处置方式",
+      "category": "relation"
+    },
+    {
+      "id": "封禁:part_of:处置方式",
+      "source": "封禁",
+      "relation": "part_of",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持阻断、封禁、放行、人机验证、蜜网牵引、重定向、加白等处置方式",
+      "category": "relation"
+    },
+    {
+      "id": "放行:part_of:处置方式",
+      "source": "放行",
+      "relation": "part_of",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持阻断、封禁、放行、人机验证、蜜网牵引、重定向、加白等处置方式",
+      "category": "relation"
+    },
+    {
+      "id": "人机验证:part_of:处置方式",
+      "source": "人机验证",
+      "relation": "part_of",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持阻断、封禁、放行、人机验证、蜜网牵引、重定向、加白等处置方式",
+      "category": "relation"
+    },
+    {
+      "id": "蜜网牵引:part_of:处置方式",
+      "source": "蜜网牵引",
+      "relation": "part_of",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持阻断、封禁、放行、人机验证、蜜网牵引、重定向、加白等处置方式",
+      "category": "relation"
+    },
+    {
+      "id": "重定向:part_of:处置方式",
+      "source": "重定向",
+      "relation": "part_of",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持阻断、封禁、放行、人机验证、蜜网牵引、重定向、加白等处置方式",
+      "category": "relation"
+    },
+    {
+      "id": "加白:part_of:处置方式",
+      "source": "加白",
+      "relation": "part_of",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "支持阻断、封禁、放行、人机验证、蜜网牵引、重定向、加白等处置方式",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:part_of:waf",
+      "source": "精细化访问控制",
+      "relation": "part_of",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "**Web应用防火墙-精准访问控制**",
+      "category": "relation"
+    },
+    {
+      "id": "中国国际进口博览会:part_of:互联网",
+      "source": "中国国际进口博览会",
+      "relation": "part_of",
+      "target": "互联网",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 5]",
+      "context": "**互联网** **中国国际进口博览会**",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1767,
+    "output_tokens": 2714,
+    "total_tokens": 4481,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11218,
+    "finish_reason": "stop"
+  }
+}

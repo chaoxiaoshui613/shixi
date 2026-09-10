@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "afebc4db",
+      "source": "一种打翻后不溢水的宠物喂水装置",
+      "relation": "part_of",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种打翻后不溢水的宠物喂水装置”",
+      "category": "architecture"
+    },
+    {
+      "id": "877c2f0a",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "专利号zl_2020_2_1596135.6",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "compliance"
+    },
+    {
+      "id": "e55c72cf",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_capability",
+      "target": "拥有实用新型专利",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "capability"
+    },
+    {
+      "id": "101f7eaf",
+      "source": "杨友明",
+      "relation": "part_of",
+      "target": "一种打翻后不溢水的宠物喂水装置",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "发明人杨友明",
+      "category": "architecture"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1105,
+    "output_tokens": 250,
+    "total_tokens": 1355,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2375,
+    "finish_reason": "stop"
+  }
+}

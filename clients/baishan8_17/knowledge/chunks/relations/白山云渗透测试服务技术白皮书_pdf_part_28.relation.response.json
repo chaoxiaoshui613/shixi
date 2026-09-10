@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "metasploit:is_a:溢出及口令破解工具",
+      "source": "metasploit",
+      "relation": "is_a",
+      "target": "溢出及口令破解工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 28]",
+      "context": "表格：工具名称 官方地址 Metasploit http://www.metasploit.com/ PowerSploit https://github.com/mattifestation/PowerSploit Hydra http://freeworld.thc.org/thc-hydra/ John the Ripper http://www.openwall.com/john/ mimikatz http://blog.gentilkiwi.com/mimikatz",
+      "category": "relation"
+    },
+    {
+      "id": "powersploit:is_a:溢出及口令破解工具",
+      "source": "powersploit",
+      "relation": "is_a",
+      "target": "溢出及口令破解工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 28]",
+      "context": "表格：工具名称 官方地址 Metasploit http://www.metasploit.com/ PowerSploit https://github.com/mattifestation/PowerSploit Hydra http://freeworld.thc.org/thc-hydra/ John the Ripper http://www.openwall.com/john/ mimikatz http://blog.gentilkiwi.com/mimikatz",
+      "category": "relation"
+    },
+    {
+      "id": "hydra:is_a:溢出及口令破解工具",
+      "source": "hydra",
+      "relation": "is_a",
+      "target": "溢出及口令破解工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 28]",
+      "context": "表格：工具名称 官方地址 Metasploit http://www.metasploit.com/ PowerSploit https://github.com/mattifestation/PowerSploit Hydra http://freeworld.thc.org/thc-hydra/ John the Ripper http://www.openwall.com/john/ mimikatz http://blog.gentilkiwi.com/mimikatz",
+      "category": "relation"
+    },
+    {
+      "id": "johntheripper:is_a:溢出及口令破解工具",
+      "source": "johntheripper",
+      "relation": "is_a",
+      "target": "溢出及口令破解工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 28]",
+      "context": "表格：工具名称 官方地址 Metasploit http://www.metasploit.com/ PowerSploit https://github.com/mattifestation/PowerSploit Hydra http://freeworld.thc.org/thc-hydra/ John the Ripper http://www.openwall.com/john/ mimikatz http://blog.gentilkiwi.com/mimikatz",
+      "category": "relation"
+    },
+    {
+      "id": "mimikatz:is_a:溢出及口令破解工具",
+      "source": "mimikatz",
+      "relation": "is_a",
+      "target": "溢出及口令破解工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 28]",
+      "context": "表格：工具名称 官方地址 Metasploit http://www.metasploit.com/ PowerSploit https://github.com/mattifestation/PowerSploit Hydra http://freeworld.thc.org/thc-hydra/ John the Ripper http://www.openwall.com/john/ mimikatz http://blog.gentilkiwi.com/mimikatz",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 923,
+    "output_tokens": 599,
+    "total_tokens": 1522,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4032,
+    "finish_reason": "stop"
+  }
+}

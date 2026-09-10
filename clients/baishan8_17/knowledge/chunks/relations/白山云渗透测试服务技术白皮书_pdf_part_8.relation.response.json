@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "渗透测试:depends_on:网络安全扫描工具",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "网络安全扫描工具",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "渗透测试利用网络安全扫描工具、安全测试专业软件以及具备丰富测试经验的安全工程师对网络中的重要网络设备进行非破坏性质的模拟黑客攻击",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:安全测试专业软件",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "安全测试专业软件",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "渗透测试利用网络安全扫描工具、安全测试专业软件以及具备丰富测试经验的安全工程师对网络中的重要网络设备进行非破坏性质的模拟黑客攻击",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:网络设备",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "网络设备",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "渗透测试利用网络安全扫描工具、安全测试专业软件以及具备丰富测试经验的安全工程师对网络中的重要网络设备，包括服务器、网络设备、安全设备等进行非破坏性质的模拟黑客攻击",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:黑客攻击",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "黑客攻击",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "对网络中的重要网络设备，包括服务器、网络设备、安全设备等进行非破坏性质的模拟黑客攻击",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:脆弱性评估",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "脆弱性评估",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "由于主持渗透测试的测试人员一般都具备丰富的网络安全经验和技能，所以其针对性比常见的脆弱性评估会更强、粒度也会更为细致。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:威胁路径",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "威胁路径",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "渗透测试的攻击路径及手段不同于常见的安全产品，所以它往往能暴露出一条甚至多条被人们所忽视的威胁路径，从而暴露整个系统或网络的威胁所在。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:客户收益",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "客户收益",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "对于客户而言，渗透测试可以带来以下收益",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:安全隐患点",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "安全隐患点",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "协助客户发现系统组织中的安全短板以此明确整体系统中的安全隐患点。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:安全意识",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "安全意识",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "渗透测试服务可有效督促管理人员杜绝任何一处小的缺陷，从而降低整体风险。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:安全短板",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "安全短板",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "协助客户发现系统组织中的安全短板以此明确整体系统中的安全隐患点。",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:渗透测试",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "白山云的渗透测试人员却可以靠其丰富的经验和技能将它们进行串联并展示出来。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试的必要性:depends_on:渗透测试",
+      "source": "渗透测试的必要性",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 8]",
+      "context": "渗透测试的必要性 渗透测试利用网络安全扫描工具、安全测试专业软件以及具备丰富测试经验的安全工程师对网络中的重要网络设备进行非破坏性质的模拟黑客攻击",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1196,
+    "output_tokens": 697,
+    "total_tokens": 1893,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4171,
+    "finish_reason": "stop"
+  }
+}

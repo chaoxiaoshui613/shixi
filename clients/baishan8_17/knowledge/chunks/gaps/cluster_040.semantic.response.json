@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_040",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_040________0",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "应急处置团队通常由哪些角色组成（如应急响应经理、安全分析师、取证专家等），以及他们的具体职责和所需技能是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '应急处置团队' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______1",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "应急预案通常包含哪些关键组成部分（如响应流程、角色分工、通信计划、恢复步骤等），以及如何确保其有效性和定期更新？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '应急预案' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______2",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "钓鱼演练通常如何设计和执行（如选择钓鱼场景、发送模拟邮件、评估员工点击率），以及如何根据演练结果改进员工安全意识培训？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '钓鱼演练' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______3",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "暴露站点通常通过哪些技术手段进行发现和监测（如网络扫描、搜索引擎枚举、证书透明度日志），以及如何评估其安全风险等级？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '暴露站点' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040________4",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "判定一个资产为高危敏感资产的具体标准是什么（如数据敏感度、系统关键性、暴露程度），以及如何对这些资产进行优先级排序和重点防护？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高危敏感资产' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______5",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "企业通常如何发现和管理影子资产（如通过网络流量分析、云资产发现、员工访谈），以及如何将其纳入正式的安全管理流程？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '影子资产' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______6",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "边界资产通常包括哪些类型（如VPN网关、防火墙、邮件服务器），以及如何对这些资产进行安全加固和持续监控？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边界资产' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______7",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "暴露代码通常通过哪些渠道泄露（如公开代码仓库、云存储配置错误、第三方代码托管），以及如何检测和防止源代码泄露？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '暴露代码' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______8",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "高危漏洞的判定标准是什么（如CVSS评分、可利用性、影响范围），以及针对高危漏洞的应急响应流程和修复时限要求是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高危漏洞' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______9",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "中危漏洞的典型特征和修复优先级是什么，以及如何与高危和低危漏洞进行区分和管理？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中危漏洞' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______10",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "低危漏洞的典型特征和修复策略是什么，以及如何在不影响业务的前提下进行批量修复和跟踪？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低危漏洞' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______11",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "网站入侵的常见攻击手法有哪些（如SQL注入、文件上传漏洞、暴力破解），以及如何通过日志分析和入侵检测系统及时发现和响应？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网站入侵' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______12",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "网站钓鱼的常见手法有哪些（如域名仿冒、页面克隆、恶意重定向），以及如何通过威胁情报和用户举报进行主动侦测和处置？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网站钓鱼' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040________13",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "病毒木马传播的常见途径有哪些（如恶意附件、漏洞利用、供应链攻击），以及如何通过终端防护和网络隔离进行阻断？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '病毒木马传播' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040________14",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "社会工程攻击的常见类型有哪些（如钓鱼、 pretexting、baiting），以及如何通过员工培训和模拟演练提升防范能力？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '社会工程攻击' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040____________15",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "安全事件应急处置流程的各个阶段（如准备、检测、遏制、根除、恢复、总结）具体包含哪些操作步骤和关键决策点？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全事件应急处置流程' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040__________16",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "假冒钓鱼网站侦测通常采用哪些技术手段（如域名相似度检测、内容指纹、证书分析），以及如何与浏览器和搜索引擎合作进行快速下架？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '假冒钓鱼网站侦测' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040________17",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "安全事件评估阶段通常评估哪些方面（如影响范围、严重程度、紧急程度），以及如何根据评估结果确定响应优先级和资源分配？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全事件评估' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040________18",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "安全事件分析阶段通常使用哪些工具和方法（如日志关联分析、内存取证、恶意代码分析），以及如何确定攻击者的入侵路径和目的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全事件分析' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040________19",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "安全事件处理阶段通常采取哪些措施（如隔离受感染系统、清除恶意代码、修补漏洞），以及如何确保处理过程不影响业务连续性？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全事件处理' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040__________20",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "应急服务总结汇报通常包含哪些内容（如事件时间线、根因分析、改进建议），以及如何向管理层和客户进行有效沟通？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '应急服务总结汇报' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040_______21",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "脆弱性挖掘通常采用哪些方法（如静态代码分析、动态渗透测试、模糊测试），以及如何与漏洞挖掘流程衔接？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '脆弱性挖掘' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______22",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "漏洞挖掘通常使用哪些工具和技术（如漏洞扫描器、手动测试、代码审计），以及如何确保挖掘过程的合规性和安全性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞挖掘' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______23",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "战后总结阶段通常如何组织（如复盘会议、报告撰写、经验教训提炼），以及如何将总结结果转化为安全改进措施？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '战后总结' in cluster 'cluster_040'"
+    },
+    {
+      "id": "semantic_cluster_040______24",
+      "gap_id": "semantic_cluster_040_cluster_040",
+      "question": "战前巩固阶段通常包括哪些准备工作（如资产盘点、漏洞修复、安全加固、人员培训），以及如何评估巩固效果？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '战前巩固' in cluster 'cluster_040'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1212,
+    "output_tokens": 1415,
+    "total_tokens": 2627,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11125
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "重传认证:depends_on:synflood攻击",
+      "source": "重传认证",
+      "relation": "depends_on",
+      "target": "synflood攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "当ADS检测到某被防御IP 的syn 报文的速率超过阈值后，此IP进入syn flood攻击防御状态，防御syn flood主要分为以下步骤：1. 重传认证",
+      "category": "relation"
+    },
+    {
+      "id": "syncookie认证:depends_on:重传认证",
+      "source": "syncookie认证",
+      "relation": "depends_on",
+      "target": "重传认证",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "因为有的伪造的syn报文可以突破重传认证，所以需要对syn报文进行syn cookie认证。",
+      "category": "relation"
+    },
+    {
+      "id": "ip信誉库过滤:depends_on:syncookie认证",
+      "source": "ip信誉库过滤",
+      "relation": "depends_on",
+      "target": "syncookie认证",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "当syn报文突破重传认证和syn cookie认证后，可以认为此报文的源IP为一个真实的IP。有的syn flood攻击，是大规模的僵尸网络用真实IP发起的攻击，可以突破重传认证和syn cookie认证，此时通过IP信誉库识别此IP是否为僵尸网络IP，过滤掉僵尸网络IP发起的syn攻击报文。",
+      "category": "relation"
+    },
+    {
+      "id": "源ip阈值过滤:depends_on:ip信誉库过滤",
+      "source": "源ip阈值过滤",
+      "relation": "depends_on",
+      "target": "ip信誉库过滤",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "有的僵尸网络不在IP信誉库中，大部分僵尸网络IP发送的syn 报文频率都明显高于正常用户IP发起的syn报文频率。可以通过设置源IP阈值，将超过阈值的IP进行限速或者加入黑名单。",
+      "category": "relation"
+    },
+    {
+      "id": "ip信誉库过滤:depends_on:ip信誉库",
+      "source": "ip信誉库过滤",
+      "relation": "depends_on",
+      "target": "ip信誉库",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "此时通过IP信誉库识别此IP是否为僵尸网络IP，过滤掉僵尸网络IP发起的syn攻击报文。",
+      "category": "relation"
+    },
+    {
+      "id": "源ip阈值过滤:depends_on:黑名单",
+      "source": "源ip阈值过滤",
+      "relation": "depends_on",
+      "target": "黑名单",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "可以通过设置源IP阈值，将超过阈值的IP进行限速或者加入黑名单。",
+      "category": "relation"
+    },
+    {
+      "id": "ip信誉库过滤:depends_on:僵尸网络",
+      "source": "ip信誉库过滤",
+      "relation": "depends_on",
+      "target": "僵尸网络",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "有的syn flood攻击，是大规模的僵尸网络用真实IP发起的攻击，可以突破重传认证和syn cookie认证，此时通过IP信誉库识别此IP是否为僵尸网络IP，过滤掉僵尸网络IP发起的syn攻击报文。",
+      "category": "relation"
+    },
+    {
+      "id": "源ip阈值过滤:depends_on:僵尸网络",
+      "source": "源ip阈值过滤",
+      "relation": "depends_on",
+      "target": "僵尸网络",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "有的僵尸网络不在IP信誉库中，大部分僵尸网络IP发送的syn 报文频率都明显高于正常用户IP发起的syn报文频率。",
+      "category": "relation"
+    },
+    {
+      "id": "syncookie认证:part_of:synflood攻击",
+      "source": "syncookie认证",
+      "relation": "part_of",
+      "target": "synflood攻击",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "防御syn flood主要分为以下步骤：1. 重传认证 2. syn cookie认证 3. IP信誉库过滤 4. 源IP阈值过滤",
+      "category": "relation"
+    },
+    {
+      "id": "重传认证:part_of:synflood攻击",
+      "source": "重传认证",
+      "relation": "part_of",
+      "target": "synflood攻击",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "防御syn flood主要分为以下步骤：1. 重传认证 2. syn cookie认证 3. IP信誉库过滤 4. 源IP阈值过滤",
+      "category": "relation"
+    },
+    {
+      "id": "ip信誉库过滤:part_of:synflood攻击",
+      "source": "ip信誉库过滤",
+      "relation": "part_of",
+      "target": "synflood攻击",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "防御syn flood主要分为以下步骤：1. 重传认证 2. syn cookie认证 3. IP信誉库过滤 4. 源IP阈值过滤",
+      "category": "relation"
+    },
+    {
+      "id": "源ip阈值过滤:part_of:synflood攻击",
+      "source": "源ip阈值过滤",
+      "relation": "part_of",
+      "target": "synflood攻击",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "防御syn flood主要分为以下步骤：1. 重传认证 2. syn cookie认证 3. IP信誉库过滤 4. 源IP阈值过滤",
+      "category": "relation"
+    },
+    {
+      "id": "rightseq:is_a:syncookie认证",
+      "source": "rightseq",
+      "relation": "is_a",
+      "target": "syncookie认证",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "syn cookie认证分为right seq和error seq两种。",
+      "category": "relation"
+    },
+    {
+      "id": "errorseq:is_a:syncookie认证",
+      "source": "errorseq",
+      "relation": "is_a",
+      "target": "syncookie认证",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 21]",
+      "context": "syn cookie认证分为right seq和error seq两种。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1111,
+    "output_tokens": 971,
+    "total_tokens": 2082,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4813,
+    "finish_reason": "stop"
+  }
+}

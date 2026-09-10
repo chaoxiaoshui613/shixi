@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "init接口:depends_on:accesskey",
+      "source": "init接口",
+      "relation": "depends_on",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 6]",
+      "context": "初始化（将获取到的 accesskey 跟 uuid 传入接口）int rc = init(\"$accesskey\", \"$uuid\");",
+      "category": "relation"
+    },
+    {
+      "id": "init接口:depends_on:uuid",
+      "source": "init接口",
+      "relation": "depends_on",
+      "target": "uuid",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 6]",
+      "context": "初始化（将获取到的 accesskey 跟 uuid 传入接口）int rc = init(\"$accesskey\", \"$uuid\");",
+      "category": "relation"
+    },
+    {
+      "id": "getserveripandport接口:depends_on:安全代理",
+      "source": "getserveripandport接口",
+      "relation": "depends_on",
+      "target": "安全代理",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 6]",
+      "context": "获取安全代理的 IP 和端口（这里以对接配置为七层转发为例，如为四层转发则第一个参数传空字符串即可）",
+      "category": "relation"
+    },
+    {
+      "id": "getserveripandport接口:depends_on:七层转发",
+      "source": "getserveripandport接口",
+      "relation": "depends_on",
+      "target": "七层转发",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 6]",
+      "context": "获取安全代理的 IP 和端口（这里以对接配置为七层转发为例，如为四层转发则第一个参数传空字符串即可）",
+      "category": "relation"
+    },
+    {
+      "id": "getserveripandport接口:depends_on:四层转发",
+      "source": "getserveripandport接口",
+      "relation": "depends_on",
+      "target": "四层转发",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 6]",
+      "context": "获取安全代理的 IP 和端口（这里以对接配置为七层转发为例，如为四层转发则第一个参数传空字符串即可）",
+      "category": "relation"
+    },
+    {
+      "id": "安全代理:part_of:安全加速sdk",
+      "source": "安全代理",
+      "relation": "part_of",
+      "target": "安全加速sdk",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 6]",
+      "context": "获取安全代理的 IP 和端口（这里以对接配置为七层转发为例，如为四层转发则第一个参数传空字符串即可）",
+      "category": "relation"
+    },
+    {
+      "id": "业务数据:depends_on:安全代理",
+      "source": "业务数据",
+      "relation": "depends_on",
+      "target": "安全代理",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 6]",
+      "context": "通②中的IP 和端口建立连接，发送接收业务数据。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1127,
+    "output_tokens": 451,
+    "total_tokens": 1578,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2454,
+    "finish_reason": "stop"
+  }
+}

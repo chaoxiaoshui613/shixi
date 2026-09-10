@@ -1,0 +1,262 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:part_of:eut",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格：Test Model P9-K-1 Test Mode Mode 1 Environmental Conditions Pol 23.2℃, 67.2% RH Test Engineer kelly chen",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "上文：The test result please refer to the next page.",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "## PASS.",
+      "category": "relation"
+    },
+    {
+      "id": "freq:part_of:test",
+      "source": "freq",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中列出频率列，如0.1724 MHz等",
+      "category": "relation"
+    },
+    {
+      "id": "limit:part_of:test",
+      "source": "limit",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Limit列，如FCC PART 15B(QP)",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:part_of:detector",
+      "source": "quasi-peak",
+      "relation": "part_of",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Detector列包含QP和AVG",
+      "category": "relation"
+    },
+    {
+      "id": "average:part_of:detector",
+      "source": "average",
+      "relation": "part_of",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Detector列包含QP和AVG",
+      "category": "relation"
+    },
+    {
+      "id": "reading:part_of:test",
+      "source": "reading",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Reading列，如10.02 dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "correct:part_of:test",
+      "source": "correct",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Correct Factor列，如10.02 dB",
+      "category": "relation"
+    },
+    {
+      "id": "over:depends_on:reading",
+      "source": "over",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Over列，如-10.90 dB，表示测量值与限值差值",
+      "category": "relation"
+    },
+    {
+      "id": "over:depends_on:limit",
+      "source": "over",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Over列，如-10.90 dB，表示测量值与限值差值",
+      "category": "relation"
+    },
+    {
+      "id": "line:part_of:test",
+      "source": "line",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Line测试模式，表示在电源线上测量",
+      "category": "relation"
+    },
+    {
+      "id": "neutral:part_of:test",
+      "source": "neutral",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Neutral测试模式，表示在中性线上测量",
+      "category": "relation"
+    },
+    {
+      "id": "rh:part_of:test",
+      "source": "rh",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Environmental Conditions包含67.2% RH",
+      "category": "relation"
+    },
+    {
+      "id": "humidity:synonym_of:rh",
+      "source": "humidity",
+      "relation": "synonym_of",
+      "target": "rh",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Humidity: 67.2 % Note: Reading Correct No.",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中频率列单位为MHz，如0.1724 MHz",
+      "category": "relation"
+    },
+    {
+      "id": "dbuv:part_of:reading",
+      "source": "dbuv",
+      "relation": "part_of",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Reading列单位为dBuV，如10.02 dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:correct",
+      "source": "db",
+      "relation": "part_of",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Correct Factor列单位为dB，如10.02 dB",
+      "category": "relation"
+    },
+    {
+      "id": "fcc:part_of:limit",
+      "source": "fcc",
+      "relation": "part_of",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Limit列包含FCC PART 15B(QP)",
+      "category": "relation"
+    },
+    {
+      "id": "phase:part_of:test",
+      "source": "phase",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Phase: Site LAB Limit: FCC PART 15B(QP)",
+      "category": "relation"
+    },
+    {
+      "id": "pol:part_of:test",
+      "source": "pol",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Pol列，如23.2℃, 67.2% RH",
+      "category": "relation"
+    },
+    {
+      "id": "note:part_of:test",
+      "source": "note",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Note列，如Reading Correct No.",
+      "category": "relation"
+    },
+    {
+      "id": "comment:part_of:test",
+      "source": "comment",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Comment列，如AVG QP",
+      "category": "relation"
+    },
+    {
+      "id": "level:part_of:test",
+      "source": "level",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Level列，如43.94 dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "detector:part_of:test",
+      "source": "detector",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 21]",
+      "context": "表格中Detector列包含QP和AVG",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2306,
+    "output_tokens": 1208,
+    "total_tokens": 3514,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7186,
+    "finish_reason": "stop"
+  }
+}

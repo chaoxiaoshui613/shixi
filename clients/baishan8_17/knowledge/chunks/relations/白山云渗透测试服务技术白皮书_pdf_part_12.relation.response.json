@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "灰盒测试:is_a:测试方式",
+      "source": "灰盒测试",
+      "relation": "is_a",
+      "target": "测试方式",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "灰盒测试也叫作隐秘测试，隐秘测试是对被测单位而言的，通常情况下，接受渗透测试的单位网络管理部门会收到通知：在某些时段进行测试。",
+      "category": "relation"
+    },
+    {
+      "id": "单次服务:is_a:单次服务和年度服务",
+      "source": "单次服务",
+      "relation": "is_a",
+      "target": "单次服务和年度服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "单次服务是指白山云一次性为客户的被测系统提供渗透测试服务，服务完成后提交测试报告并指导客户进行问题修复。",
+      "category": "relation"
+    },
+    {
+      "id": "年度服务:is_a:单次服务和年度服务",
+      "source": "年度服务",
+      "relation": "is_a",
+      "target": "单次服务和年度服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "年度服务是指白山云以一定的时长（可以是半年、年等）为单位向客户提供有限次数（每月/双月/季度/半年）的渗透测试服务，每次测试均会提供详细的渗透报告。",
+      "category": "relation"
+    },
+    {
+      "id": "前期准备阶段:part_of:渗透测试",
+      "source": "前期准备阶段",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "白山云渗透测试服务主要分为四个阶段，包括测试前期准备阶段、测试阶段实施、复测阶段实施以及成果汇报阶段",
+      "category": "relation"
+    },
+    {
+      "id": "测试阶段实施:part_of:渗透测试",
+      "source": "测试阶段实施",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "白山云渗透测试服务主要分为四个阶段，包括测试前期准备阶段、测试阶段实施、复测阶段实施以及成果汇报阶段",
+      "category": "relation"
+    },
+    {
+      "id": "复测阶段实施:part_of:渗透测试",
+      "source": "复测阶段实施",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "白山云渗透测试服务主要分为四个阶段，包括测试前期准备阶段、测试阶段实施、复测阶段实施以及成果汇报阶段",
+      "category": "relation"
+    },
+    {
+      "id": "成果汇报阶段:part_of:渗透测试",
+      "source": "成果汇报阶段",
+      "relation": "part_of",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "白山云渗透测试服务主要分为四个阶段，包括测试前期准备阶段、测试阶段实施、复测阶段实施以及成果汇报阶段",
+      "category": "relation"
+    },
+    {
+      "id": "测试阶段实施:depends_on:安全扫描",
+      "source": "测试阶段实施",
+      "relation": "depends_on",
+      "target": "安全扫描",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "在测试实施过程中，白山云测试人员首先使用自动化的安全扫描工具，完成初步的信息收集、服务判断、版本判断、补丁判断等工作。",
+      "category": "relation"
+    },
+    {
+      "id": "复测阶段实施:depends_on:测试阶段实施",
+      "source": "复测阶段实施",
+      "relation": "depends_on",
+      "target": "测试阶段实施",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "在经过第一次渗透测试报告提交和沟通后，等待客户针对渗透测试发现的问题整改或加固。经整改或加固后，测试人员进行回归测试，即二次复测。",
+      "category": "relation"
+    },
+    {
+      "id": "灰盒测试:enhances:应急响应",
+      "source": "灰盒测试",
+      "relation": "enhances",
+      "target": "应急响应",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "但隐秘测试则被测单位也仅有极少数人知晓测试的存在，因此能够有效地检验单位中的信息安全事件监控、响应、恢复是否符合预期应急响应效果。",
+      "category": "relation"
+    },
+    {
+      "id": "年度服务:enhances:安全专家服务-渗透测试服务",
+      "source": "年度服务",
+      "relation": "enhances",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 12]",
+      "context": "年度服务能够持续跟进系统的安全情况，在服务期限内最大限度保证系统的安全。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1343,
+    "output_tokens": 721,
+    "total_tokens": 2064,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3672,
+    "finish_reason": "stop"
+  }
+}

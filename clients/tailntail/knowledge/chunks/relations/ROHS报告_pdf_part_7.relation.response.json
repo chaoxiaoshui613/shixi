@@ -1,0 +1,322 @@
+{
+  "edges": [
+    {
+      "id": "leadpb:is_a:testitems",
+      "source": "leadpb",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为Lead(Pb)；Lead(Pb)为ppm；Lead(Pb)为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "cadmiumcd:is_a:testitems",
+      "source": "cadmiumcd",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为Cadmium(Cd)；Cadmium(Cd)为ppm；Cadmium(Cd)为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "mercuryhg:is_a:testitems",
+      "source": "mercuryhg",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为Mercury(Hg)；Mercury(Hg)为ppm；Mercury(Hg)为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "polybrominatedbiphenyispbbs:is_a:testitems",
+      "source": "polybrominatedbiphenyispbbs",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为PBBs；PBBs为ppm；PBBs为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "polybrominateddiphenyletherspbdes:is_a:testitems",
+      "source": "polybrominateddiphenyletherspbdes",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为PBDEs；PBDEs为ppm；PBDEs为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "butylbenzylphthalatebbp:is_a:testitems",
+      "source": "butylbenzylphthalatebbp",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为BBP；BBP为ppm；BBP为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "dibutylphthalatedbp:is_a:testitems",
+      "source": "dibutylphthalatedbp",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为DBP；DBP为ppm；DBP为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "bis2-ethylhexylphthalatedehp:is_a:testitems",
+      "source": "bis2-ethylhexylphthalatedehp",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为DEHP；DEHP为ppm；DEHP为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "diisobutylphthalatedibp:is_a:testitems",
+      "source": "diisobutylphthalatedibp",
+      "relation": "is_a",
+      "target": "testitems",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为DIBP；DIBP为ppm；DIBP为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "leadpb:depends_on:unit",
+      "source": "leadpb",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Lead(Pb)为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "cadmiumcd:depends_on:unit",
+      "source": "cadmiumcd",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Cadmium(Cd)为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "mercuryhg:depends_on:unit",
+      "source": "mercuryhg",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Mercury(Hg)为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "polybrominatedbiphenyispbbs:depends_on:unit",
+      "source": "polybrominatedbiphenyispbbs",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "PBBs为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "polybrominateddiphenyletherspbdes:depends_on:unit",
+      "source": "polybrominateddiphenyletherspbdes",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "PBDEs为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "butylbenzylphthalatebbp:depends_on:unit",
+      "source": "butylbenzylphthalatebbp",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "BBP为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "dibutylphthalatedbp:depends_on:unit",
+      "source": "dibutylphthalatedbp",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "DBP为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "bis2-ethylhexylphthalatedehp:depends_on:unit",
+      "source": "bis2-ethylhexylphthalatedehp",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "DEHP为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "diisobutylphthalatedibp:depends_on:unit",
+      "source": "diisobutylphthalatedibp",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "DIBP为ppm",
+      "category": "relation"
+    },
+    {
+      "id": "unit:is_a:ppm",
+      "source": "unit",
+      "relation": "is_a",
+      "target": "ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为Unit；Lead(Pb)为ppm；Cadmium(Cd)为ppm；Mercury(Hg)为ppm；HexavalentChromiumCr(VI)为ppm；PBBs为ppm；PBDEs为ppm；BBP为ppm；DBP为ppm；DEHP为ppm；DIBP为ppm。",
+      "category": "relation"
+    },
+    {
+      "id": "leadpb:depends_on:n.d",
+      "source": "leadpb",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Lead(Pb)为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "cadmiumcd:depends_on:n.d",
+      "source": "cadmiumcd",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Cadmium(Cd)为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "mercuryhg:depends_on:n.d",
+      "source": "mercuryhg",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Mercury(Hg)为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "polybrominatedbiphenyispbbs:depends_on:n.d",
+      "source": "polybrominatedbiphenyispbbs",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "PBBs为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "polybrominateddiphenyletherspbdes:depends_on:n.d",
+      "source": "polybrominateddiphenyletherspbdes",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "PBDEs为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "butylbenzylphthalatebbp:depends_on:n.d",
+      "source": "butylbenzylphthalatebbp",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "BBP为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "dibutylphthalatedbp:depends_on:n.d",
+      "source": "dibutylphthalatedbp",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "DBP为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "bis2-ethylhexylphthalatedehp:depends_on:n.d",
+      "source": "bis2-ethylhexylphthalatedehp",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "DEHP为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "diisobutylphthalatedibp:depends_on:n.d",
+      "source": "diisobutylphthalatedibp",
+      "relation": "depends_on",
+      "target": "n.d",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "DIBP为N.D.",
+      "category": "relation"
+    },
+    {
+      "id": "testitems:depends_on:test",
+      "source": "testitems",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "Testitems为Unit；Testitems为1；Testitems为2；Testitems为3；Testitems为4。",
+      "category": "relation"
+    },
+    {
+      "id": "testitems:depends_on:hut",
+      "source": "testitems",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "medium",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "上文：ntradicts any other terms and conditions of HUT, this disclaimer will prevail.",
+      "category": "relation"
+    },
+    {
+      "id": "disclaimer:depends_on:hut",
+      "source": "disclaimer",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "medium",
+      "source_file": "ROHS报告.pdf [part 7]",
+      "context": "上文：ntradicts any other terms and conditions of HUT, this disclaimer will prevail.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1692,
+    "output_tokens": 1839,
+    "total_tokens": 3531,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8781,
+    "finish_reason": "stop"
+  }
+}

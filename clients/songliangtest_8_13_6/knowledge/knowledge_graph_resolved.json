@@ -1,0 +1,3604 @@
+{
+  "meta": {
+    "format_version": "1.0",
+    "generated_at": "2026-08-13",
+    "source_docs": [
+      "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "颂量ITNIO TECH-2026.05.15.pptx"
+    ],
+    "entity_count": 73,
+    "edge_count": 291,
+    "enhanced_at": "2026-08-13 13:43:30",
+    "enhanced_by": "fill_gaps_v2 (deepseek-v4-flash)",
+    "total_gaps_processed": 1,
+    "gap_fill_scope": "core",
+    "total_gaps_in_scope": 1,
+    "added_observations": 0,
+    "added_edges": 0,
+    "prompt_tokens": 2464,
+    "completion_tokens": 12,
+    "processed_gap_ids": [
+      "nosem_httpbasicauthentication"
+    ],
+    "repair_candidates_created": 0,
+    "repair_candidates_dropped": 0
+  },
+  "entities": [
+    {
+      "id": "颂量itniotech",
+      "name": "颂量ITNIOTECH",
+      "type": "product",
+      "observations": [
+        "颂量（ITNIO TECH）品牌名称，指代该公司的产品与服务。",
+        "变体: ITNIOTECH, 颂量, 颂量ITNIO",
+        "事实证据(provides): 一站式全球通讯服务平台；证据: 官网：颂量ITNIO-国际短信|AI语音|短信验证|一站式全球通讯服务平台",
+        "事实证据(provides): 智能身份认证、营销推广、全场景信息通知等标准化云通讯解决方案；证据: 为出海企业提供智能身份认证、营销推广、全场景信息通知等标准化云通讯解决方案",
+        "事实证据(provides): 低成本、高稳定、全覆盖的用户触达工具；证据: 提供低成本、高稳定、全覆盖的用户触达工具，助力企业高效连接全球终端用户",
+        "事实证据(deployed_in): 全球10+国家与地区；证据: 全球分支机构：全球 10 + 国家与地区设立线下分支",
+        "事实证据(has_capability): 业务辐射全球200+国家和地区；证据: 业务辐射全球 200 + 国家和地区，聚焦东南亚、非洲、中东、拉美、南亚五大热门出海赛道",
+        "事实证据(has_capability): 20年云通讯行业沉淀；证据: 行业沉淀：20年云通讯行业沉淀，核心团队深耕行业近20年",
+        "事实证据(has_capability): 集合近1000家运营商资源；证据: 资源规模：全球优质通讯资源，集合近1000家运营商资源，快速匹配需求",
+        "事实证据(has_capability): 多区域多节点部署架构,短信、语音业务统一集成；证据: 高效、安全的CPaaS平台，多区域多节点部署架构，短信、语音业务统一集成",
+        "事实证据(has_capability): 系统稳定运行保障99.99%可用性；证据: 数据加密存储，内置反欺诈风控体系，系统稳定运行保障 99.99% 可用性",
+        "事实证据(provides): 7/24/365+客户服务,全天候专属商务+技术顾问对接；证据: 客户服务：7/24/365+客户服务，全天候专属商务 + 技术顾问对接",
+        "事实证据(certifies): 菲律宾vasp证书、印度尼西亚pse证书；证据: 区域运营商合规证书：菲律宾 VASP 证书、印度尼西亚 PSE 证书",
+        "事实证据(certifies): 中国通信企业协会会员、云安全联盟大中华区会员、深圳市跨境电子商务协会理事单位；证据: 行业协会资质：中国通信企业协会会员、云安全联盟大中华区会员、深圳市跨境电子商务协会理事单位",
+        "事实证据(certifies): 2026年4月正式加入gsma；证据: 国际行业组织：2026 年 4 月正式加入 GSMA",
+        "事实证据(certifies): meta whatsapp select等级bmp；证据: 2025 年 1 月成为 Meta WhatsApp Select 等级 BMP（国内少数获此资质服务商）",
+        "事实证据(has_capability): 全球服务5000+出海企业客户；证据: 全球服务 5000 + 出海企业客户，覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+        "事实证据(has_capability): 短信/语音通道综合送达率稳定99%；证据: 短信 / 语音通道综合送达率稳定 99%，全球专线保障通道稳定性",
+        "事实证据(provides): 7×24全年无休技术&商务服务,一对一专属售后顾问；证据: 服务支持：7×24 全年无休技术 & 商务服务，一对一专属售后顾问",
+        "事实证据(provides): 全链路数据加密存储,分布式节点架构,风控预警防盗刷；证据: 数据安全：全链路数据加密存储，分布式节点架构，风控预警防盗刷，用户数据真实可追溯",
+        "事实证据(provides): 一站式多渠道智能验证、营销及通知解决方案；证据: 专注于为全球出海企业提供一站式多渠道智能验证、营销及通知解决方案。",
+        "事实证据(has_capability): 服务全球200+国家和地区；证据: 业务覆盖全球200+国家和地区",
+        "事实证据(has_capability): 服务5000+企业；证据: 目前，颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+        "事实证据(has_capability): 600+团队；证据: 员工人数高达600+人，其中研发团队250+人、策略运营团队150+人",
+        "事实证据(has_capability): 10+全球分支机构；证据: 已在香港、美国、新加坡、菲律宾、印度尼西亚、尼日利亚等10多个国家和地区设立了分支机构",
+        "事实证据(has_capability): 7*24*365专业客户服务；证据: 7*24*365 专业客户服务",
+        "事实证据(has_capability): 东南亚各国回填率提升至80%以上；证据: 使用颂量短信验证码，东南亚各国回填率提升至80%以上",
+        "事实证据(has_capability): 用户数据真实性提高60%；证据: 颂量短信验证码，留存更多真实用户数据和信息，用户数据真实性提高60%",
+        "事实证据(has_capability): 二次沟通成功率提高至80%；证据: 通过电话与用户沟通，二次沟通的成功率提高至80%",
+        "事实证据(has_capability): 验证信息回填率提高至80%；证据: 短信+语音结合，验证信息回填率提高至80%",
+        "事实证据(has_capability): 催收/营销效率提升；证据: 语音群呼向客户传递营销/通知信息，催收/营销效率提升",
+        "事实证据(has_capability): 节省人工外呼成本；证据: 节省人工外呼成本",
+        "事实证据(has_capability): 满足偏远地区通信需求；证据: 借助颂量通讯资源，信息触达范围更广，满足更多偏远地区通信需求",
+        "事实证据(has_capability): 多区域多节点分布式加密存储；证据: 多区域多节点分布式加密存储",
+        "事实证据(has_capability): 重点国家直连资源；证据: 东南亚、中东、南美洲、非洲等热门出海市场100+直连资源",
+        "事实证据(has_capability): 顾问式客户服务；证据: 顾问式客户服务快速解决问题",
+        "事实证据(deployed_in): 深圳；证据: 颂量的总部坐落于中国创新之都深圳",
+        "事实证据(deployed_in): 香港；证据: 已在香港、美国、新加坡、菲律宾、印度尼西亚、尼日利亚等10多个国家和地区设立了分支机构",
+        "事实证据(deployed_in): 美国；证据: 已在香港、美国、新加坡、菲律宾、印度尼西亚、尼日利亚等10多个国家和地区设立了分支机构",
+        "事实证据(deployed_in): 新加坡；证据: 已在香港、美国、新加坡、菲律宾、印度尼西亚、尼日利亚等10多个国家和地区设立了分支机构",
+        "事实证据(deployed_in): 菲律宾；证据: 已在香港、美国、新加坡、菲律宾、印度尼西亚、尼日利亚等10多个国家和地区设立了分支机构",
+        "事实证据(deployed_in): 印度尼西亚；证据: 已在香港、美国、新加坡、菲律宾、印度尼西亚、尼日利亚等10多个国家和地区设立了分支机构",
+        "事实证据(deployed_in): 尼日利亚；证据: 已在香港、美国、新加坡、菲律宾、印度尼西亚、尼日利亚等10多个国家和地区设立了分支机构",
+        "事实证据(deployed_in): 越南；证据: 北宁（越南）",
+        "事实证据(deployed_in): 孟加拉；证据: 达卡（孟加拉）",
+        "事实证据(deployed_in): 泰国；证据: 曼谷（泰国）",
+        "事实证据(deployed_in): 印度；证据: 印度",
+        "事实证据(deployed_in): 巴西；证据: 圣保罗（巴西）",
+        "事实证据(deployed_in): 肯尼亚；证据: 内罗毕（肯尼亚）"
+      ]
+    },
+    {
+      "id": "cpaas平台",
+      "name": "CPaaS平台",
+      "type": "concept",
+      "observations": [
+        "通信平台即服务，提供短信、语音等通讯能力的云平台",
+        "变体: CPaaS, 一站式CPaas平台",
+        "事实证据(provides): 覆盖200+国家和地区；证据: 覆盖范围：覆盖200+国家和地区",
+        "事实证据(has_capability): 拥有100+家运营商直连,整合全球500+优质运营商资源；证据: 运营商资源：拥有100+家运营商直连，整合全球500+优质运营商资源",
+        "事实证据(provides): 智能认证、营销推广和信息通知解决方案；证据: 将短信、语音等多种通信渠道集合在一起，为企业提供智能认证、营销推广和信息通知等云通讯解决方案",
+        "事实证据(has_capability): 防盗刷和预警机制；证据: 防盗刷和预警机制"
+      ]
+    },
+    {
+      "id": "国际短信",
+      "name": "国际短信",
+      "type": "product",
+      "observations": [
+        "一种跨国短信发送服务，属于通讯产品。",
+        "事实证据(provides): 短信验证码服务；证据: 短信验证码 优化路由设置，让身份验证更高效",
+        "事实证据(provides): 通知短信服务；证据: 通知短信 在恰当的时机给客户和目标人群发送短信通知提醒",
+        "事实证据(provides): 营销短信服务；证据: 营销短信 多种通道精准触达目标客户群体",
+        "事实证据(provides): 双向短信服务；证据: 双向短信 双向消息传递，以安全、私密、双向的方式建立客户联系"
+      ]
+    },
+    {
+      "id": "短信验证码",
+      "name": "短信验证码",
+      "type": "product",
+      "observations": [
+        "通过短信发送的验证码服务，用于身份验证。",
+        "事实证据(provides): 智能优化全球路由,身份验证下发高效、回填率高；证据: 产品为短信验证码；服务特色为智能优化全球路由，身份验证下发高效、回填率高",
+        "事实证据(used_in): 海外用户注册、账号身份确认、找回密码、随机安全密码、跨境交易核验；证据: 落地应用场景为海外用户注册、账号身份确认、找回密码、随机安全密码、跨境交易核验",
+        "事实证据(used_in): 用户注册/身份确认/找回密码/随机密码/交易确认；证据: 用户注册/身份确认/找回密码/随机密码/交易确认等"
+      ]
+    },
+    {
+      "id": "通知短信",
+      "name": "通知短信",
+      "type": "product",
+      "observations": [
+        "用于向用户发送通知类信息的短信服务",
+        "事实证据(provides): 定时/批量触发,在合适节点向目标客户推送提醒消息；证据: 产品为通知短信；服务特色为定时 / 批量触发，在合适节点向目标客户推送提醒消息",
+        "事实证据(used_in): 物流节点通知、支付交易通知、会员活动确认、系统运维通知、会员关怀触达；证据: 落地应用场景为物流节点通知、支付交易通知、会员活动确认、系统运维通知、会员关怀触达",
+        "事实证据(uses): api / 开箱即用后台；证据: 对接方式为API / 开箱即用后台",
+        "事实证据(used_in): 服务通知/物流通知/支付通知/活动确认/系统通知/会员关怀；证据: 服务通知/物流通知/支付通知/活动确认/系统通知/会员关怀等"
+      ]
+    },
+    {
+      "id": "营销短信",
+      "name": "营销短信",
+      "type": "product",
+      "observations": [
+        "用于营销推广的短信服务类型。",
+        "事实证据(provides): 多国家专属通信通道,精准匹配区域客群,合规触达海外用户；证据: 产品为营销短信；服务特色为多国家专属通信通道，精准匹配区域客群，合规触达海外用户",
+        "事实证据(used_in): 新品上市推广、拉新获客、店铺活动促销、存量客户二次营销；证据: 落地应用场景为新口上市推广、拉新获客、店铺活动促销、存量客户二次营销",
+        "事实证据(uses): api / 开箱即用后台；证据: 对接方式为API / 开箱即用后台",
+        "事实证据(used_in): 推广获客/新品上市/活动促销/二次营销；证据: 推广获客/新品上市/活动促销/二次营销等"
+      ]
+    },
+    {
+      "id": "双向短信",
+      "name": "双向短信",
+      "type": "product",
+      "observations": [
+        "支持用户上行和企业下行双向消息传输的短信服务",
+        "事实证据(provides): 支持用户上行+企业下行双向消息传输,数据全程加密私密；证据: 产品为双向短信；服务特色为支持用户上行 + 企业下行双向消息传输，数据全程加密私密",
+        "事实证据(used_in): 线下预约确认、用户意见反馈、线上问卷信息收集、客户主动咨询回复；证据: 落地应用场景为线下预约确认、用户意见反馈、线上问卷信息收集、客户主动咨询回复",
+        "事实证据(uses): api / 开箱即用后台；证据: 对接方式为API / 开箱即用后台",
+        "事实证据(used_in): 预约确认/客户反馈/信息收集；证据: 预约确认/客户反馈/信息收集等"
+      ]
+    },
+    {
+      "id": "国际语音",
+      "name": "国际语音",
+      "type": "product",
+      "observations": [
+        "一种跨国语音通话服务，属于通讯产品。",
+        "事实证据(provides): 云呼叫中心服务；证据: 云呼叫中心 网页端话机，人工拨打电话或系统自动外呼号码人工接听外呼成功的通话",
+        "事实证据(provides): 语音群呼服务；证据: 语音群呼 自行上传的录音文件进行批量外呼，支持群呼后发送短信和转接人工",
+        "事实证据(provides): did号码服务；证据: DID号码 “号码自带线路” 指定固定号码作为呼叫的外显和接听号码",
+        "事实证据(provides): ai语音服务；证据: AI语音 机器人代替人工打电话，与客户对话",
+        "事实证据(provides): 语音验证码服务；证据: 语音验证码 通过语音电话的形式播报验证码"
+      ]
+    },
+    {
+      "id": "云呼叫中心",
+      "name": "云呼叫中心",
+      "type": "product",
+      "observations": [
+        "基于云的呼叫中心服务，支持人工和自动外呼。",
+        "事实证据(provides): 网页端内置软电话,支持人工主动外呼、系统自动外呼；证据: 产品为云呼叫中心；服务特色为网页端内置软电话，支持人工主动外呼、系统自动外呼",
+        "事实证据(used_in): 跨境客户双向客服沟通、海外营销推广、用户调研回访；证据: 落地应用场景为跨境客户双向客服沟通、海外营销推广、用户调研回访",
+        "事实证据(uses): sip / api / 开箱即用后台；证据: 对接方式为SIP / API / 开箱即用后台",
+        "事实证据(used_in): 客户服务/营销推广/客服调研；证据: 客户服务/营销推广客服调研等",
+        "事实证据(supports): sip/api/开箱即用；证据: SIP/API/开箱即用"
+      ]
+    },
+    {
+      "id": "语音群呼",
+      "name": "语音群呼",
+      "type": "product",
+      "observations": [
+        "批量外呼服务，支持群呼后发送短信和转接人工。",
+        "事实证据(provides): 企业自主上传录音文件批量外呼,群呼完成后可自动补发短信、一键转接人工坐席；证据: 产品为语音群呼；服务特色为企业自主上传录音文件批量外呼，群呼完成后可自动补发短信、一键转接人工坐席",
+        "事实证据(used_in): 单向消息通知、营销拉新、海外活动推广、账单提醒通知；证据: 落地应用场景为单向消息通知、营销拉新、海外活动推广、账单提醒通知",
+        "事实证据(uses): api / 开箱即用后台；证据: 对接方式为API / 开箱即用后台",
+        "事实证据(used_in): 营销拉新/活动推广/消息通知；证据: 营销拉新/活动推广/消息通知类等",
+        "事实证据(supports): api/开箱即用；证据: API/开箱即用"
+      ]
+    },
+    {
+      "id": "did全球虚拟号码",
+      "name": "DID全球虚拟号码",
+      "type": "product",
+      "observations": [
+        "全球虚拟电话号码服务，支持主叫和被叫。",
+        "变体: DID号码",
+        "事实证据(used_in): 营销推广/售后 技术咨询与客诉；证据: 营销推广/售后（技术咨询与客诉等）",
+        "事实证据(supports): sip/api/开箱即用；证据: SIP/API/开箱即用"
+      ]
+    },
+    {
+      "id": "ai语音",
+      "name": "AI语音",
+      "type": "product",
+      "observations": [
+        "使用AI机器人代替人工进行电话对话的服务。",
+        "事实证据(provides): 智能机器人替代人工外呼,自动和海外客户对话交互,识别客户意向并后台自动生成意向数据；证据: 产品为AI 语音；服务特色为智能机器人替代人工外呼，自动和海外客户对话交互，识别客户意向并后台自动生成意向数据",
+        "事实证据(used_in): 智能自动客服、精准电话营销、存量客户回访调研；证据: 落地应用场景为智能自动客服、精准电话营销、存量客户回访调研",
+        "事实证据(uses): sip / api / 开箱即用后台；证据: 对接方式为SIP / API / 开箱即用后台",
+        "事实证据(used_in): 智能客服/精准营销/客户回访；证据: 智能客服/精准营销/客户回访等",
+        "事实证据(supports): sip/api/开箱即用；证据: SIP/API/开箱即用"
+      ]
+    },
+    {
+      "id": "语音验证码",
+      "name": "语音验证码",
+      "type": "product",
+      "observations": [
+        "通过语音电话播报的验证码，用于身份验证",
+        "事实证据(provides): 通过境外语音电话播报数字验证码,作为短信验证补充渠道；证据: 产品为语音验证码；服务特色为通过境外语音电话播报数字验证码，作为短信验证补充渠道",
+        "事实证据(used_in): 海外账号注册、密码找回、高安全等级身份核验；证据: 落地应用场景为海外账号注册、密码找回、高安全等级身份核验",
+        "事实证据(used_in): 身份验证/注册/密码找回；证据: 身份验证 注册/密码找回等"
+      ]
+    },
+    {
+      "id": "api",
+      "name": "API",
+      "type": "concept",
+      "observations": [
+        "应用程序编程接口，用于开发者调用服务",
+        "变体: API接入方式",
+        "事实证据(provides): 完善api与易用sdk,可在短时间内启动并运行服务；证据: 提供完善API与易用SDK，可在短时间内启动并运行我们的服务",
+        "事实证据(supports): http basic authentication；证据: 支持HTTP Basic Authentication"
+      ]
+    },
+    {
+      "id": "sdk",
+      "name": "SDK",
+      "type": "acronym",
+      "observations": [
+        "软件开发工具包，用于集成开发者服务",
+        "变体: 软件开发工具包"
+      ]
+    },
+    {
+      "id": "智能路由",
+      "name": "智能路由",
+      "type": "concept",
+      "observations": [
+        "平台功能，用于优化通信路由。",
+        "变体: 智能路由调度",
+        "事实证据(provides): 自研智能路由与通道自动切换,保障高到达率；证据: 自研智能路由与通道自动切换，保障高到达率"
+      ]
+    },
+    {
+      "id": "反欺诈保护",
+      "name": "反欺诈保护",
+      "type": "concept",
+      "observations": [
+        "防止欺诈行为的保护机制",
+        "事实证据(provides): 内建反欺诈保护机制；证据: 内建反欺诈保护机制"
+      ]
+    },
+    {
+      "id": "分布式加密存储",
+      "name": "分布式加密存储",
+      "type": "concept",
+      "observations": [
+        "分布式架构下的加密数据存储方式"
+      ]
+    },
+    {
+      "id": "httpbasicauthentication",
+      "name": "HTTPBasicAuthentication",
+      "type": "concept",
+      "observations": [
+        "HTTP基本认证，一种简单的身份验证方法"
+      ]
+    },
+    {
+      "id": "可视化统计报表",
+      "name": "可视化统计报表",
+      "type": "concept",
+      "observations": [
+        "以可视化形式呈现的统计数据报表",
+        "事实证据(provides): 自动生成可视化统计报表；证据: 自动生成可视化统计报表"
+      ]
+    },
+    {
+      "id": "云通讯",
+      "name": "云通讯",
+      "type": "concept",
+      "observations": [
+        "基于云计算的通信服务"
+      ]
+    },
+    {
+      "id": "出海企业",
+      "name": "出海企业",
+      "type": "concept",
+      "observations": [
+        "面向海外市场拓展业务的企业"
+      ]
+    },
+    {
+      "id": "运营商直连",
+      "name": "运营商直连",
+      "type": "concept",
+      "observations": [
+        "与运营商直接连接的通信资源通道。",
+        "变体: 运营商直连通道",
+        "事实证据(provides): 重点国家直连资源,东南亚、中东、南美洲、非洲等热门出海市场拥有100+直连资源；证据: 直连优势：重点国家直连资源，东南亚、中东、南美洲、非洲等热门出海市场拥有100+直连资源",
+        "事实证据(used_in): 东南亚；证据: 重点优势资源国家与地区（运营商直连通道） 东南亚 印尼、越南、菲律宾、泰国",
+        "事实证据(used_in): 中东；证据: 中东 沙特、阿联酋、土耳其",
+        "事实证据(used_in): 拉美；证据: 拉美 墨西哥、巴西、秘鲁、哥伦比亚",
+        "事实证据(used_in): 非洲；证据: 非洲 尼日利亚、肯尼亚、加纳、埃及",
+        "事实证据(used_in): 南亚；证据: 南亚 印度、孟加拉、巴基斯坦",
+        "直接连接的运营商通信线路资源",
+        "变体: 运营商专线, 运营商直连通道"
+      ]
+    },
+    {
+      "id": "断网自动重连",
+      "name": "断网自动重连",
+      "type": "concept",
+      "observations": [
+        "平台功能，网络断开后自动重连。",
+        "变体: 断网重连"
+      ]
+    },
+    {
+      "id": "防盗刷",
+      "name": "防盗刷",
+      "type": "concept",
+      "observations": [
+        "防止恶意刷取或滥用的机制",
+        "事实证据(provides): 防盗刷 + 风险预警机制；证据: 防盗刷 + 风险预警机制"
+      ]
+    },
+    {
+      "id": "风险预警",
+      "name": "风险预警",
+      "type": "concept",
+      "observations": [
+        "对潜在风险进行提前警示的机制",
+        "变体: 风控预警"
+      ]
+    },
+    {
+      "id": "请求频率控制",
+      "name": "请求频率控制",
+      "type": "concept",
+      "observations": [
+        "限制请求频率以保障系统安全的功能",
+        "事实证据(provides): 请求频率控制等安全功能；证据: 具备请求频率控制等安全功能"
+      ]
+    },
+    {
+      "id": "免费试用",
+      "name": "免费试用",
+      "type": "concept",
+      "observations": [
+        "允许用户免费体验服务的模式"
+      ]
+    },
+    {
+      "id": "sender-id",
+      "name": "Sender-ID",
+      "type": "concept",
+      "observations": [
+        "短信发送者标识，用于品牌展示。",
+        "事实证据(used_in): 提升品牌影响力；证据: 通过品牌专属Sender-ID发送信息，培养用户心智，提升品牌影响力"
+      ]
+    },
+    {
+      "id": "技威时代",
+      "name": "技威时代",
+      "type": "product",
+      "observations": [
+        "客户公司名称，专注于移动互联智能安全产品。",
+        "变体: GWELLTIMES, GWELTIMES, 技威时代GWELLTIMES",
+        "事实证据(uses): 短信验证码、通知短信、营销短信；证据: 采用颂量方案：短信验证码、通知短信、营销短信",
+        "事实证据(deployed_in): 东南亚地区；证据: 落地区域：东南亚地区",
+        "事实证据(uses): 品牌专属sender-id下发短信；证据: 品牌专属 Sender-ID 下发短信，强化海外用户品牌认知，提升品牌影响力",
+        "事实证据(has_capability): 东南亚各国用户验证码回填率提升至80%以上；证据: 短信验证服务落地后，东南亚各国用户验证码回填率提升至 80% 以上",
+        "事实证据(provides): 移动互联智能安全产品及解决方案；证据: 致力于移动互联智能安全产品及解决方案研发",
+        "事实证据(has_capability): 服务全球209个国家和地区；证据: 服务遍布全球209个国和地区",
+        "事实证据(has_capability): app用户超过8000万；证据: 公司旗下App有看头用户超过8000万"
+      ]
+    },
+    {
+      "id": "智能摄像头",
+      "name": "智能摄像头",
+      "type": "product",
+      "observations": [
+        "具备智能功能的摄像头产品"
+      ]
+    },
+    {
+      "id": "可视门铃",
+      "name": "可视门铃",
+      "type": "product",
+      "observations": [
+        "具备可视功能的门铃产品"
+      ]
+    },
+    {
+      "id": "智能泛光灯",
+      "name": "智能泛光灯",
+      "type": "product",
+      "observations": [
+        "具备智能功能的泛光灯产品"
+      ]
+    },
+    {
+      "id": "bigseller",
+      "name": "BigSeller",
+      "type": "product",
+      "observations": [
+        "店小秘旗下专为东南亚卖家打造的本土电商ERP产品。",
+        "变体: 店小秘ERP",
+        "事实证据(deployed_in): 东南亚地区；证据: 落地区域：东南亚地区",
+        "事实证据(has_capability): 平台用户数据真实性提升60%；证据: 短信验证筛选真实海外买家，平台用户数据真实性提升 60%",
+        "事实证据(uses): 国际语音外呼工具；证据: 配套国际语音外呼工具，订单售后二次客户沟通成功率提升至 80%",
+        "事实证据(has_capability): 年处理订单量超15亿；证据: 目前年处理订单量超15亿",
+        "事实证据(has_capability): 年处理订单交易额超134亿美金；证据: 年处理订单交易额超过134亿美金"
+      ]
+    },
+    {
+      "id": "本土电商erp",
+      "name": "本土电商ERP",
+      "type": "concept",
+      "observations": [
+        "专为特定地区卖家设计的电商企业资源计划系统。",
+        "变体: ERP"
+      ]
+    },
+    {
+      "id": "商品采集刊登",
+      "name": "商品采集刊登",
+      "type": "concept",
+      "observations": [
+        "电商ERP中的商品采集和刊登功能",
+        "变体: 产品刊登"
+      ]
+    },
+    {
+      "id": "订单处理",
+      "name": "订单处理",
+      "type": "concept",
+      "observations": [
+        "电商ERP中用于处理订单的功能。"
+      ]
+    },
+    {
+      "id": "进销存",
+      "name": "进销存",
+      "type": "concept",
+      "observations": [
+        "电商ERP中用于进货、销售和库存管理的功能。",
+        "变体: 进销存管理"
+      ]
+    },
+    {
+      "id": "澎贝数科",
+      "name": "澎贝数科",
+      "type": "product",
+      "observations": [
+        "服务于非洲用户的电子支付平台，金融科技企业。",
+        "变体: PalmPay, 澎贝数科PalmPay",
+        "事实证据(uses): 短信 验证码/营销/通知 、语音验证码、语音群呼、云呼叫中心；证据: 采用颂量方案：短信（验证码 / 营销 / 通知）、语音验证码、语音群呼、云呼叫中心",
+        "事实证据(deployed_in): 非洲全区域；证据: 落地区域：非洲全区域",
+        "事实证据(has_capability): 支付验证码用户回填率提升至80%；证据: 短信 + 语音双渠道验证结合，支付验证码用户回填率提升至 80%",
+        "事实证据(has_capability): 大幅减少人工外呼人力成本；证据: 语音群呼批量推送催收、营销通知，大幅减少人工外呼人力成本"
+      ]
+    },
+    {
+      "id": "电子支付平台",
+      "name": "电子支付平台",
+      "type": "concept",
+      "observations": [
+        "提供电子支付服务的平台。"
+      ]
+    },
+    {
+      "id": "跨境转账",
+      "name": "跨境转账",
+      "type": "concept",
+      "observations": [
+        "跨越国境的资金转账服务"
+      ]
+    },
+    {
+      "id": "话费流量充值",
+      "name": "话费流量充值",
+      "type": "concept",
+      "observations": [
+        "为手机话费和流量进行充值服务"
+      ]
+    },
+    {
+      "id": "水电有线电视缴费",
+      "name": "水电有线电视缴费",
+      "type": "concept",
+      "observations": [
+        "缴纳水电费和有线电视费用的服务"
+      ]
+    },
+    {
+      "id": "数字化营销服务",
+      "name": "数字化营销服务",
+      "type": "concept",
+      "observations": [
+        "利用数字技术进行的营销服务。"
+      ]
+    },
+    {
+      "id": "亚马逊云科技",
+      "name": "亚马逊云科技",
+      "type": "product",
+      "observations": [
+        "亚马逊旗下的云计算服务平台",
+        "变体: AWS"
+      ]
+    },
+    {
+      "id": "vasp证书",
+      "name": "VASP证书",
+      "type": "concept",
+      "observations": [
+        "菲律宾虚拟资产服务提供商证书，行业认证。",
+        "变体: 菲律宾VASP证书"
+      ]
+    },
+    {
+      "id": "印度尼西亚pse证书",
+      "name": "印度尼西亚PSE证书",
+      "type": "jargon",
+      "observations": [
+        "印度尼西亚PSE证书，行业认证。",
+        "变体: PSE证书"
+      ]
+    },
+    {
+      "id": "iso27001信息安全管理体系认证",
+      "name": "ISO27001信息安全管理体系认证",
+      "type": "jargon",
+      "observations": [
+        "信息安全管理体系的国际标准认证。",
+        "变体: ISO27001"
+      ]
+    },
+    {
+      "id": "iso9001质量管理体系认证",
+      "name": "ISO9001质量管理体系认证",
+      "type": "jargon",
+      "observations": [
+        "质量管理体系的国际标准认证。",
+        "变体: ISO9001"
+      ]
+    },
+    {
+      "id": "gsma",
+      "name": "GSMA",
+      "type": "acronym",
+      "observations": [
+        "全球移动通信系统协会"
+      ]
+    },
+    {
+      "id": "第三方通道",
+      "name": "第三方通道",
+      "type": "concept",
+      "observations": [
+        "非直连的第三方通信通道资源"
+      ]
+    },
+    {
+      "id": "送达率",
+      "name": "送达率",
+      "type": "concept",
+      "observations": [
+        "消息成功送达的比例指标"
+      ]
+    },
+    {
+      "id": "全链路数据加密",
+      "name": "全链路数据加密",
+      "type": "concept",
+      "observations": [
+        "整个数据链路进行加密处理的安全措施"
+      ]
+    },
+    {
+      "id": "分布式节点架构",
+      "name": "分布式节点架构",
+      "type": "concept",
+      "observations": [
+        "采用分布式节点部署的系统架构"
+      ]
+    },
+    {
+      "id": "深圳市颂量科技有限公司",
+      "name": "深圳市颂量科技有限公司",
+      "type": "product",
+      "observations": [
+        "颂量ITNIO TECH的注册公司全称。",
+        "事实证据(has_contact): 地址:深圳市龙华区利金城科技工业园t2座21楼；证据: 深圳市龙华区利金城科技工业园T2座21楼"
+      ]
+    },
+    {
+      "id": "加密存储",
+      "name": "加密存储",
+      "type": "concept",
+      "observations": [
+        "平台数据加密存储功能。"
+      ]
+    },
+    {
+      "id": "sip中继",
+      "name": "SIP中继",
+      "type": "concept",
+      "observations": [
+        "SIP协议的中继服务，用于语音通信。"
+      ]
+    },
+    {
+      "id": "自动生成统计报表",
+      "name": "自动生成统计报表",
+      "type": "concept",
+      "observations": [
+        "平台功能，自动生成统计报表。"
+      ]
+    },
+    {
+      "id": "跨境电商",
+      "name": "跨境电商",
+      "type": "concept",
+      "observations": [
+        "行业类别，指跨境电子商务。"
+      ]
+    },
+    {
+      "id": "金融科技",
+      "name": "金融科技",
+      "type": "concept",
+      "observations": [
+        "行业类别，指金融与科技结合。"
+      ]
+    },
+    {
+      "id": "社交泛娱乐",
+      "name": "社交泛娱乐",
+      "type": "concept",
+      "observations": [
+        "行业类别，指社交和泛娱乐领域。"
+      ]
+    },
+    {
+      "id": "采集搬家",
+      "name": "采集搬家",
+      "type": "concept",
+      "observations": [
+        "电商ERP中用于商品采集和迁移的功能。"
+      ]
+    },
+    {
+      "id": "电子支付",
+      "name": "电子支付",
+      "type": "concept",
+      "observations": [
+        "通过电子方式进行的支付服务。"
+      ]
+    },
+    {
+      "id": "转账汇款",
+      "name": "转账汇款",
+      "type": "concept",
+      "observations": [
+        "通过电子方式进行的转账和汇款服务。"
+      ]
+    },
+    {
+      "id": "中国通信企业协会会员单位",
+      "name": "中国通信企业协会会员单位",
+      "type": "jargon",
+      "observations": [
+        "中国通信企业协会的会员单位资格。"
+      ]
+    },
+    {
+      "id": "云安全联盟大中华区会员单位",
+      "name": "云安全联盟大中华区会员单位",
+      "type": "jargon",
+      "observations": [
+        "云安全联盟大中华区的会员单位资格。"
+      ]
+    },
+    {
+      "id": "深圳市跨境电子商务协会理事单位",
+      "name": "深圳市跨境电子商务协会理事单位",
+      "type": "jargon",
+      "observations": [
+        "深圳市跨境电子商务协会的理事单位资格。"
+      ]
+    },
+    {
+      "id": "全国咨询热线:400-999-8488",
+      "name": "全国咨询热线:400-999-8488",
+      "type": "contact",
+      "observations": [
+        "公开联系方式：全国咨询热线=400-999-8488",
+        "变体: 全国咨询热线"
+      ]
+    },
+    {
+      "id": "客户技术服务邮箱:service@itniotech.com",
+      "name": "客户技术服务邮箱:service@itniotech.com",
+      "type": "contact",
+      "observations": [
+        "公开联系方式：客户技术服务邮箱=service@itniotech.com",
+        "变体: 客户技术服务邮箱"
+      ]
+    },
+    {
+      "id": "商务合作洽谈邮箱:marketing@itniotech.com",
+      "name": "商务合作洽谈邮箱:marketing@itniotech.com",
+      "type": "contact",
+      "observations": [
+        "公开联系方式：商务合作洽谈邮箱=marketing@itniotech.com",
+        "变体: 商务合作洽谈邮箱"
+      ]
+    },
+    {
+      "id": "媒体采访联络邮箱:press@itniotech.com",
+      "name": "媒体采访联络邮箱:press@itniotech.com",
+      "type": "contact",
+      "observations": [
+        "公开联系方式：媒体采访联络邮箱=press@itniotech.com",
+        "变体: 媒体采访联络邮箱"
+      ]
+    },
+    {
+      "id": "手机话费及流量充值",
+      "name": "手机话费及流量充值",
+      "type": "contact",
+      "observations": [
+        "为手机充值话费和流量的服务。"
+      ]
+    },
+    {
+      "id": "网址:www.itniotech.cn",
+      "name": "网址:www.itniotech.cn",
+      "type": "contact",
+      "observations": [
+        "自动从事实抽取创建: 网址:www.itniotech.cn"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "颂量itniotech:has_definition:__text__",
+      "source": "颂量itniotech",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量（ITNIO TECH）品牌名称，指代该公司的产品与服务。"
+    },
+    {
+      "id": "cpaas平台:has_definition:__text__",
+      "source": "cpaas平台",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "通信平台即服务，提供短信、语音等通讯能力的云平台"
+    },
+    {
+      "id": "国际短信:has_definition:__text__",
+      "source": "国际短信",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "一种跨国短信发送服务，属于通讯产品。"
+    },
+    {
+      "id": "短信验证码:has_definition:__text__",
+      "source": "短信验证码",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "通过短信发送的验证码服务，用于身份验证。"
+    },
+    {
+      "id": "通知短信:has_definition:__text__",
+      "source": "通知短信",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "用于向用户发送通知类信息的短信服务"
+    },
+    {
+      "id": "营销短信:has_definition:__text__",
+      "source": "营销短信",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "用于营销推广的短信服务类型。"
+    },
+    {
+      "id": "双向短信:has_definition:__text__",
+      "source": "双向短信",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "支持用户上行和企业下行双向消息传输的短信服务"
+    },
+    {
+      "id": "国际语音:has_definition:__text__",
+      "source": "国际语音",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "一种跨国语音通话服务，属于通讯产品。"
+    },
+    {
+      "id": "云呼叫中心:has_definition:__text__",
+      "source": "云呼叫中心",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "基于云的呼叫中心服务，支持人工和自动外呼。"
+    },
+    {
+      "id": "语音群呼:has_definition:__text__",
+      "source": "语音群呼",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "批量外呼服务，支持群呼后发送短信和转接人工。"
+    },
+    {
+      "id": "did全球虚拟号码:has_definition:__text__",
+      "source": "did全球虚拟号码",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx, 颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球虚拟电话号码服务，支持主叫和被叫。"
+    },
+    {
+      "id": "ai语音:has_definition:__text__",
+      "source": "ai语音",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "使用AI机器人代替人工进行电话对话的服务。"
+    },
+    {
+      "id": "语音验证码:has_definition:__text__",
+      "source": "语音验证码",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "通过语音电话播报的验证码，用于身份验证"
+    },
+    {
+      "id": "api:has_definition:__text__",
+      "source": "api",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "应用程序编程接口，用于开发者调用服务"
+    },
+    {
+      "id": "sdk:has_definition:__text__",
+      "source": "sdk",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "软件开发工具包，用于集成开发者服务"
+    },
+    {
+      "id": "智能路由:has_definition:__text__",
+      "source": "智能路由",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "平台功能，用于优化通信路由。"
+    },
+    {
+      "id": "反欺诈保护:has_definition:__text__",
+      "source": "反欺诈保护",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "防止欺诈行为的保护机制"
+    },
+    {
+      "id": "分布式加密存储:has_definition:__text__",
+      "source": "分布式加密存储",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "分布式架构下的加密数据存储方式"
+    },
+    {
+      "id": "httpbasicauthentication:has_definition:__text__",
+      "source": "httpbasicauthentication",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "HTTP基本认证，一种简单的身份验证方法"
+    },
+    {
+      "id": "可视化统计报表:has_definition:__text__",
+      "source": "可视化统计报表",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "以可视化形式呈现的统计数据报表"
+    },
+    {
+      "id": "云通讯:has_definition:__text__",
+      "source": "云通讯",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "基于云计算的通信服务"
+    },
+    {
+      "id": "出海企业:has_definition:__text__",
+      "source": "出海企业",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "面向海外市场拓展业务的企业"
+    },
+    {
+      "id": "运营商直连:has_definition:__text__",
+      "source": "运营商直连",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "与运营商直接连接的通信资源通道。"
+    },
+    {
+      "id": "断网自动重连:has_definition:__text__",
+      "source": "断网自动重连",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "平台功能，网络断开后自动重连。"
+    },
+    {
+      "id": "防盗刷:has_definition:__text__",
+      "source": "防盗刷",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "防止恶意刷取或滥用的机制"
+    },
+    {
+      "id": "风险预警:has_definition:__text__",
+      "source": "风险预警",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对潜在风险进行提前警示的机制"
+    },
+    {
+      "id": "请求频率控制:has_definition:__text__",
+      "source": "请求频率控制",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "限制请求频率以保障系统安全的功能"
+    },
+    {
+      "id": "免费试用:has_definition:__text__",
+      "source": "免费试用",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "允许用户免费体验服务的模式"
+    },
+    {
+      "id": "sender-id:has_definition:__text__",
+      "source": "sender-id",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "短信发送者标识，用于品牌展示。"
+    },
+    {
+      "id": "技威时代:has_definition:__text__",
+      "source": "技威时代",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "客户公司名称，专注于移动互联智能安全产品。"
+    },
+    {
+      "id": "智能摄像头:has_definition:__text__",
+      "source": "智能摄像头",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "具备智能功能的摄像头产品"
+    },
+    {
+      "id": "可视门铃:has_definition:__text__",
+      "source": "可视门铃",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "具备可视功能的门铃产品"
+    },
+    {
+      "id": "智能泛光灯:has_definition:__text__",
+      "source": "智能泛光灯",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "具备智能功能的泛光灯产品"
+    },
+    {
+      "id": "bigseller:has_definition:__text__",
+      "source": "bigseller",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "店小秘旗下专为东南亚卖家打造的本土电商ERP产品。"
+    },
+    {
+      "id": "本土电商erp:has_definition:__text__",
+      "source": "本土电商erp",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx, 颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "专为特定地区卖家设计的电商企业资源计划系统。"
+    },
+    {
+      "id": "商品采集刊登:has_definition:__text__",
+      "source": "商品采集刊登",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "电商ERP中的商品采集和刊登功能"
+    },
+    {
+      "id": "订单处理:has_definition:__text__",
+      "source": "订单处理",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "电商ERP中用于处理订单的功能。"
+    },
+    {
+      "id": "进销存:has_definition:__text__",
+      "source": "进销存",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "电商ERP中用于进货、销售和库存管理的功能。"
+    },
+    {
+      "id": "澎贝数科:has_definition:__text__",
+      "source": "澎贝数科",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "服务于非洲用户的电子支付平台，金融科技企业。"
+    },
+    {
+      "id": "电子支付平台:has_definition:__text__",
+      "source": "电子支付平台",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "提供电子支付服务的平台。"
+    },
+    {
+      "id": "跨境转账:has_definition:__text__",
+      "source": "跨境转账",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "跨越国境的资金转账服务"
+    },
+    {
+      "id": "话费流量充值:has_definition:__text__",
+      "source": "话费流量充值",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "为手机话费和流量进行充值服务"
+    },
+    {
+      "id": "水电有线电视缴费:has_definition:__text__",
+      "source": "水电有线电视缴费",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "缴纳水电费和有线电视费用的服务"
+    },
+    {
+      "id": "数字化营销服务:has_definition:__text__",
+      "source": "数字化营销服务",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "利用数字技术进行的营销服务。"
+    },
+    {
+      "id": "亚马逊云科技:has_definition:__text__",
+      "source": "亚马逊云科技",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "亚马逊旗下的云计算服务平台"
+    },
+    {
+      "id": "vasp证书:has_definition:__text__",
+      "source": "vasp证书",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "菲律宾虚拟资产服务提供商证书，行业认证。"
+    },
+    {
+      "id": "印度尼西亚pse证书:has_definition:__text__",
+      "source": "印度尼西亚pse证书",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx, 颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "印度尼西亚PSE证书，行业认证。"
+    },
+    {
+      "id": "iso27001信息安全管理体系认证:has_definition:__text__",
+      "source": "iso27001信息安全管理体系认证",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx, 颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "信息安全管理体系的国际标准认证。"
+    },
+    {
+      "id": "iso9001质量管理体系认证:has_definition:__text__",
+      "source": "iso9001质量管理体系认证",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx, 颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "质量管理体系的国际标准认证。"
+    },
+    {
+      "id": "gsma:has_definition:__text__",
+      "source": "gsma",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全球移动通信系统协会"
+    },
+    {
+      "id": "第三方通道:has_definition:__text__",
+      "source": "第三方通道",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "非直连的第三方通信通道资源"
+    },
+    {
+      "id": "送达率:has_definition:__text__",
+      "source": "送达率",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "消息成功送达的比例指标"
+    },
+    {
+      "id": "全链路数据加密:has_definition:__text__",
+      "source": "全链路数据加密",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "整个数据链路进行加密处理的安全措施"
+    },
+    {
+      "id": "分布式节点架构:has_definition:__text__",
+      "source": "分布式节点架构",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "采用分布式节点部署的系统架构"
+    },
+    {
+      "id": "深圳市颂量科技有限公司:has_definition:__text__",
+      "source": "深圳市颂量科技有限公司",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "颂量ITNIO TECH的注册公司全称。"
+    },
+    {
+      "id": "加密存储:has_definition:__text__",
+      "source": "加密存储",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "平台数据加密存储功能。"
+    },
+    {
+      "id": "sip中继:has_definition:__text__",
+      "source": "sip中继",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "SIP协议的中继服务，用于语音通信。"
+    },
+    {
+      "id": "自动生成统计报表:has_definition:__text__",
+      "source": "自动生成统计报表",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "平台功能，自动生成统计报表。"
+    },
+    {
+      "id": "跨境电商:has_definition:__text__",
+      "source": "跨境电商",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "行业类别，指跨境电子商务。"
+    },
+    {
+      "id": "金融科技:has_definition:__text__",
+      "source": "金融科技",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "行业类别，指金融与科技结合。"
+    },
+    {
+      "id": "社交泛娱乐:has_definition:__text__",
+      "source": "社交泛娱乐",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "行业类别，指社交和泛娱乐领域。"
+    },
+    {
+      "id": "采集搬家:has_definition:__text__",
+      "source": "采集搬家",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "电商ERP中用于商品采集和迁移的功能。"
+    },
+    {
+      "id": "电子支付:has_definition:__text__",
+      "source": "电子支付",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "通过电子方式进行的支付服务。"
+    },
+    {
+      "id": "转账汇款:has_definition:__text__",
+      "source": "转账汇款",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "通过电子方式进行的转账和汇款服务。"
+    },
+    {
+      "id": "中国通信企业协会会员单位:has_definition:__text__",
+      "source": "中国通信企业协会会员单位",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "中国通信企业协会的会员单位资格。"
+    },
+    {
+      "id": "云安全联盟大中华区会员单位:has_definition:__text__",
+      "source": "云安全联盟大中华区会员单位",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "云安全联盟大中华区的会员单位资格。"
+    },
+    {
+      "id": "深圳市跨境电子商务协会理事单位:has_definition:__text__",
+      "source": "深圳市跨境电子商务协会理事单位",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "深圳市跨境电子商务协会的理事单位资格。"
+    },
+    {
+      "id": "全国咨询热线:400-999-8488:has_definition:__text__",
+      "source": "全国咨询热线:400-999-8488",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "公开联系方式：全国咨询热线=400-999-8488"
+    },
+    {
+      "id": "客户技术服务邮箱:service@itniotech.com:has_definition:__text__",
+      "source": "客户技术服务邮箱:service@itniotech.com",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "公开联系方式：客户技术服务邮箱=service@itniotech.com"
+    },
+    {
+      "id": "商务合作洽谈邮箱:marketing@itniotech.com:has_definition:__text__",
+      "source": "商务合作洽谈邮箱:marketing@itniotech.com",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "公开联系方式：商务合作洽谈邮箱=marketing@itniotech.com"
+    },
+    {
+      "id": "媒体采访联络邮箱:press@itniotech.com:has_definition:__text__",
+      "source": "媒体采访联络邮箱:press@itniotech.com",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "公开联系方式：媒体采访联络邮箱=press@itniotech.com"
+    },
+    {
+      "id": "手机话费及流量充值:has_definition:__text__",
+      "source": "手机话费及流量充值",
+      "relation": "has_definition",
+      "target": "__text__",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "为手机充值话费和流量的服务。"
+    },
+    {
+      "id": "短信验证码:uses:api",
+      "source": "短信验证码",
+      "relation": "uses",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对接方式为API",
+      "category": "architecture"
+    },
+    {
+      "id": "通知短信:uses:api",
+      "source": "通知短信",
+      "relation": "uses",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对接方式为API / 开箱即用后台",
+      "category": "architecture"
+    },
+    {
+      "id": "营销短信:uses:api",
+      "source": "营销短信",
+      "relation": "uses",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对接方式为API / 开箱即用后台",
+      "category": "architecture"
+    },
+    {
+      "id": "双向短信:uses:api",
+      "source": "双向短信",
+      "relation": "uses",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对接方式为API / 开箱即用后台",
+      "category": "architecture"
+    },
+    {
+      "id": "云呼叫中心:uses:api",
+      "source": "云呼叫中心",
+      "relation": "uses",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对接方式为SIP / API / 开箱即用后台",
+      "category": "architecture"
+    },
+    {
+      "id": "语音群呼:uses:api",
+      "source": "语音群呼",
+      "relation": "uses",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对接方式为API / 开箱即用后台",
+      "category": "architecture"
+    },
+    {
+      "id": "ai语音:uses:api",
+      "source": "ai语音",
+      "relation": "uses",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对接方式为SIP / API / 开箱即用后台",
+      "category": "architecture"
+    },
+    {
+      "id": "语音验证码:uses:api",
+      "source": "语音验证码",
+      "relation": "uses",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "对接方式为API",
+      "category": "architecture"
+    },
+    {
+      "id": "技威时代:uses:短信验证码",
+      "source": "技威时代",
+      "relation": "uses",
+      "target": "短信验证码",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "采用颂量方案：短信验证码、通知短信、营销短信",
+      "category": "use_case"
+    },
+    {
+      "id": "技威时代:uses:通知短信",
+      "source": "技威时代",
+      "relation": "uses",
+      "target": "通知短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "采用颂量方案：短信验证码、通知短信、营销短信",
+      "category": "use_case"
+    },
+    {
+      "id": "技威时代:uses:营销短信",
+      "source": "技威时代",
+      "relation": "uses",
+      "target": "营销短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "采用颂量方案：短信验证码、通知短信、营销短信",
+      "category": "use_case"
+    },
+    {
+      "id": "bigseller:uses:短信验证码",
+      "source": "bigseller",
+      "relation": "uses",
+      "target": "短信验证码",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "采用颂量方案：短信验证码",
+      "category": "use_case"
+    },
+    {
+      "id": "澎贝数科:uses:语音验证码",
+      "source": "澎贝数科",
+      "relation": "uses",
+      "target": "语音验证码",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "采用颂量方案：短信（验证码 / 营销 / 通知）、语音验证码、语音群呼、云呼叫中心",
+      "category": "use_case"
+    },
+    {
+      "id": "澎贝数科:uses:语音群呼",
+      "source": "澎贝数科",
+      "relation": "uses",
+      "target": "语音群呼",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "采用颂量方案：短信（验证码 / 营销 / 通知）、语音验证码、语音群呼、云呼叫中心",
+      "category": "use_case"
+    },
+    {
+      "id": "澎贝数科:uses:云呼叫中心",
+      "source": "澎贝数科",
+      "relation": "uses",
+      "target": "云呼叫中心",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "采用颂量方案：短信（验证码 / 营销 / 通知）、语音验证码、语音群呼、云呼叫中心",
+      "category": "use_case"
+    },
+    {
+      "id": "颂量itniotech:uses:亚马逊云科技",
+      "source": "颂量itniotech",
+      "relation": "uses",
+      "target": "亚马逊云科技",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "底层搭载亚马逊云科技 AWS，系统稳定运行 99.99%",
+      "category": "architecture"
+    },
+    {
+      "id": "颂量itniotech:complies_with:iso27001信息安全管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "complies_with",
+      "target": "iso27001信息安全管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "国际标准化认证：ISO27001 信息安全管理体系、ISO9001 质量管理体系",
+      "category": "compliance"
+    },
+    {
+      "id": "颂量itniotech:complies_with:iso9001质量管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "complies_with",
+      "target": "iso9001质量管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "国际标准化认证：ISO27001 信息安全管理体系、ISO9001 质量管理体系",
+      "category": "compliance"
+    },
+    {
+      "id": "颂量itniotech:certifies:vasp证书",
+      "source": "颂量itniotech",
+      "relation": "certifies",
+      "target": "vasp证书",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "区域运营商合规证书：菲律宾 VASP 证书、印度尼西亚 PSE 证书",
+      "category": "compliance"
+    },
+    {
+      "id": "颂量itniotech:certifies:印度尼西亚pse证书",
+      "source": "颂量itniotech",
+      "relation": "certifies",
+      "target": "印度尼西亚pse证书",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "区域运营商合规证书：菲律宾 VASP 证书、印度尼西亚 PSE 证书",
+      "category": "compliance"
+    },
+    {
+      "id": "颂量itniotech:certifies:深圳市跨境电子商务协会理事单位",
+      "source": "颂量itniotech",
+      "relation": "certifies",
+      "target": "深圳市跨境电子商务协会理事单位",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md, 颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "行业协会资质：中国通信企业协会会员、云安全联盟大中华区会员、深圳市跨境电子商务协会理事单位",
+      "category": "compliance"
+    },
+    {
+      "id": "颂量itniotech:provides:分布式节点架构",
+      "source": "颂量itniotech",
+      "relation": "provides",
+      "target": "分布式节点架构",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "数据安全：全链路数据加密存储，分布式节点架构，风控预警防盗刷，用户数据真实可追溯",
+      "category": "capability"
+    },
+    {
+      "id": "颂量itniotech:has_contact:全国咨询热线:400-999-8488",
+      "source": "颂量itniotech",
+      "relation": "has_contact",
+      "target": "全国咨询热线:400-999-8488",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "全国咨询热线：400-999-8488",
+      "category": "contact"
+    },
+    {
+      "id": "颂量itniotech:has_contact:客户技术服务邮箱:service@itniotech.com",
+      "source": "颂量itniotech",
+      "relation": "has_contact",
+      "target": "客户技术服务邮箱:service@itniotech.com",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "客户技术服务邮箱：service@itniotech.com",
+      "category": "contact"
+    },
+    {
+      "id": "颂量itniotech:has_contact:商务合作洽谈邮箱:marketing@itniotech.com",
+      "source": "颂量itniotech",
+      "relation": "has_contact",
+      "target": "商务合作洽谈邮箱:marketing@itniotech.com",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "商务合作洽谈邮箱：marketing@itniotech.com",
+      "category": "contact"
+    },
+    {
+      "id": "颂量itniotech:has_contact:媒体采访联络邮箱:press@itniotech.com",
+      "source": "颂量itniotech",
+      "relation": "has_contact",
+      "target": "媒体采访联络邮箱:press@itniotech.com",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md",
+      "context": "媒体采访联络邮箱：press@itniotech.com",
+      "category": "contact"
+    },
+    {
+      "id": "颂量itniotech:provides:国际短信",
+      "source": "颂量itniotech",
+      "relation": "provides",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "capability"
+    },
+    {
+      "id": "颂量itniotech:provides:国际语音",
+      "source": "颂量itniotech",
+      "relation": "provides",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "capability"
+    },
+    {
+      "id": "颂量itniotech:provides:did全球虚拟号码",
+      "source": "颂量itniotech",
+      "relation": "provides",
+      "target": "did全球虚拟号码",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "capability"
+    },
+    {
+      "id": "颂量itniotech:provides:云呼叫中心",
+      "source": "颂量itniotech",
+      "relation": "provides",
+      "target": "云呼叫中心",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "capability"
+    },
+    {
+      "id": "颂量itniotech:used_in:跨境电商",
+      "source": "颂量itniotech",
+      "relation": "used_in",
+      "target": "跨境电商",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "目前，颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "use_case"
+    },
+    {
+      "id": "颂量itniotech:used_in:金融科技",
+      "source": "颂量itniotech",
+      "relation": "used_in",
+      "target": "金融科技",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "目前，颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "use_case"
+    },
+    {
+      "id": "颂量itniotech:used_in:社交泛娱乐",
+      "source": "颂量itniotech",
+      "relation": "used_in",
+      "target": "社交泛娱乐",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "目前，颂量已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "use_case"
+    },
+    {
+      "id": "颂量itniotech:used_in:出海企业",
+      "source": "颂量itniotech",
+      "relation": "used_in",
+      "target": "出海企业",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "专注于为全球出海企业提供一站式多渠道智能验证、营销及通知解决方案",
+      "category": "use_case"
+    },
+    {
+      "id": "颂量itniotech:part_of:深圳市颂量科技有限公司",
+      "source": "颂量itniotech",
+      "relation": "part_of",
+      "target": "深圳市颂量科技有限公司",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx, 颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量的总部坐落于中国创新之都深圳...深圳市颂量科技有限公司",
+      "category": "architecture"
+    },
+    {
+      "id": "cpaas平台:has_capability:智能路由",
+      "source": "cpaas平台",
+      "relation": "has_capability",
+      "target": "智能路由",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "智能路由调度",
+      "category": "capability"
+    },
+    {
+      "id": "cpaas平台:has_capability:断网自动重连",
+      "source": "cpaas平台",
+      "relation": "has_capability",
+      "target": "断网自动重连",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "断网重连",
+      "category": "capability"
+    },
+    {
+      "id": "cpaas平台:has_capability:加密存储",
+      "source": "cpaas平台",
+      "relation": "has_capability",
+      "target": "加密存储",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "加密存储",
+      "category": "capability"
+    },
+    {
+      "id": "cpaas平台:has_capability:sip中继",
+      "source": "cpaas平台",
+      "relation": "has_capability",
+      "target": "sip中继",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "SIP中继",
+      "category": "capability"
+    },
+    {
+      "id": "cpaas平台:has_capability:自动生成统计报表",
+      "source": "cpaas平台",
+      "relation": "has_capability",
+      "target": "自动生成统计报表",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "自动生成统计报表",
+      "category": "capability"
+    },
+    {
+      "id": "cpaas平台:supports:api",
+      "source": "cpaas平台",
+      "relation": "supports",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "支持API接入方式",
+      "category": "capability"
+    },
+    {
+      "id": "云呼叫中心:supports:api",
+      "source": "云呼叫中心",
+      "relation": "supports",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "SIP/API/开箱即用",
+      "category": "capability"
+    },
+    {
+      "id": "语音群呼:supports:api",
+      "source": "语音群呼",
+      "relation": "supports",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "API/开箱即用",
+      "category": "capability"
+    },
+    {
+      "id": "did全球虚拟号码:supports:api",
+      "source": "did全球虚拟号码",
+      "relation": "supports",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "SIP/API/开箱即用",
+      "category": "capability"
+    },
+    {
+      "id": "ai语音:supports:api",
+      "source": "ai语音",
+      "relation": "supports",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "SIP/API/开箱即用",
+      "category": "capability"
+    },
+    {
+      "id": "语音验证码:supports:api",
+      "source": "语音验证码",
+      "relation": "supports",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "API",
+      "category": "capability"
+    },
+    {
+      "id": "颂量itniotech:used_in:技威时代",
+      "source": "颂量itniotech",
+      "relation": "used_in",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "use_case"
+    },
+    {
+      "id": "颂量itniotech:used_in:bigseller",
+      "source": "颂量itniotech",
+      "relation": "used_in",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "use_case"
+    },
+    {
+      "id": "颂量itniotech:used_in:澎贝数科",
+      "source": "颂量itniotech",
+      "relation": "used_in",
+      "target": "澎贝数科",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "use_case"
+    },
+    {
+      "id": "技威时代:provides:智能摄像头",
+      "source": "技威时代",
+      "relation": "provides",
+      "target": "智能摄像头",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "产品主要为智能摄像头、可视门铃、智能泛光灯等",
+      "category": "capability"
+    },
+    {
+      "id": "技威时代:provides:可视门铃",
+      "source": "技威时代",
+      "relation": "provides",
+      "target": "可视门铃",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "产品主要为智能摄像头、可视门铃、智能泛光灯等",
+      "category": "capability"
+    },
+    {
+      "id": "技威时代:provides:智能泛光灯",
+      "source": "技威时代",
+      "relation": "provides",
+      "target": "智能泛光灯",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "产品主要为智能摄像头、可视门铃、智能泛光灯等",
+      "category": "capability"
+    },
+    {
+      "id": "bigseller:provides:本土电商erp",
+      "source": "bigseller",
+      "relation": "provides",
+      "target": "本土电商erp",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "店小秘旗下专为东南亚卖家打造的本土电商ERP",
+      "category": "capability"
+    },
+    {
+      "id": "bigseller:provides:采集搬家",
+      "source": "bigseller",
+      "relation": "provides",
+      "target": "采集搬家",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "capability"
+    },
+    {
+      "id": "bigseller:provides:商品采集刊登",
+      "source": "bigseller",
+      "relation": "provides",
+      "target": "商品采集刊登",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "capability"
+    },
+    {
+      "id": "bigseller:provides:订单处理",
+      "source": "bigseller",
+      "relation": "provides",
+      "target": "订单处理",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "capability"
+    },
+    {
+      "id": "bigseller:provides:进销存",
+      "source": "bigseller",
+      "relation": "provides",
+      "target": "进销存",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "capability"
+    },
+    {
+      "id": "澎贝数科:provides:电子支付平台",
+      "source": "澎贝数科",
+      "relation": "provides",
+      "target": "电子支付平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "服务于非洲用户的电子支付平台",
+      "category": "capability"
+    },
+    {
+      "id": "澎贝数科:provides:电子支付",
+      "source": "澎贝数科",
+      "relation": "provides",
+      "target": "电子支付",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "capability"
+    },
+    {
+      "id": "澎贝数科:provides:转账汇款",
+      "source": "澎贝数科",
+      "relation": "provides",
+      "target": "转账汇款",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "capability"
+    },
+    {
+      "id": "澎贝数科:provides:手机话费及流量充值",
+      "source": "澎贝数科",
+      "relation": "provides",
+      "target": "手机话费及流量充值",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "capability"
+    },
+    {
+      "id": "澎贝数科:provides:数字化营销服务",
+      "source": "澎贝数科",
+      "relation": "provides",
+      "target": "数字化营销服务",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "满足多方位支付需求并提供数字化营销服务",
+      "category": "capability"
+    },
+    {
+      "id": "颂量itniotech:certifies:iso27001信息安全管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "certifies",
+      "target": "iso27001信息安全管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "ISO27001信息安全管理体系认证",
+      "category": "compliance"
+    },
+    {
+      "id": "颂量itniotech:certifies:iso9001质量管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "certifies",
+      "target": "iso9001质量管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "ISO9001质量管理体系认证",
+      "category": "compliance"
+    },
+    {
+      "id": "颂量itniotech:certifies:中国通信企业协会会员单位",
+      "source": "颂量itniotech",
+      "relation": "certifies",
+      "target": "中国通信企业协会会员单位",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "中国通信企业协会会员单位",
+      "category": "compliance"
+    },
+    {
+      "id": "颂量itniotech:certifies:云安全联盟大中华区会员单位",
+      "source": "颂量itniotech",
+      "relation": "certifies",
+      "target": "云安全联盟大中华区会员单位",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "云安全联盟大中华区会员单位",
+      "category": "compliance"
+    },
+    {
+      "id": "深圳市颂量科技有限公司:has_contact:商务合作洽谈邮箱:marketing@itniotech.com",
+      "source": "深圳市颂量科技有限公司",
+      "relation": "has_contact",
+      "target": "商务合作洽谈邮箱:marketing@itniotech.com",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "marketing@itniotech.com",
+      "category": "contact"
+    },
+    {
+      "id": "深圳市颂量科技有限公司:has_contact:全国咨询热线:400-999-8488",
+      "source": "深圳市颂量科技有限公司",
+      "relation": "has_contact",
+      "target": "全国咨询热线:400-999-8488",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "400-999-8488",
+      "category": "contact"
+    },
+    {
+      "id": "深圳市颂量科技有限公司:has_contact:网址:www.itniotech.cn",
+      "source": "深圳市颂量科技有限公司",
+      "relation": "has_contact",
+      "target": "网址:www.itniotech.cn",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "www.itniotech.cn",
+      "category": "contact"
+    },
+    {
+      "id": "颂量itniotech:has_contact:手机话费及流量充值",
+      "source": "颂量itniotech",
+      "relation": "has_contact",
+      "target": "手机话费及流量充值",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx",
+      "context": "原文明确列出：手机话费及流量充值",
+      "category": "contact"
+    },
+    {
+      "id": "颂量itniotech:is_a:cpaas平台",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1], 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "颂量 ITNIO TECH 一站式 CPaaS 平台，整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:云通讯",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "云通讯",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1], 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "为出海企业提供智能身份认证、营销推广、全场景信息通知等标准化云通讯解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:api",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1], 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5], 颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "短信验证码对接方式为API；通知短信、营销短信、双向短信对接方式为API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "国际短信:part_of:cpaas平台",
+      "source": "国际短信",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "颂量 ITNIO TECH 一站式 CPaaS 平台，整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:is_a:国际短信",
+      "source": "短信验证码",
+      "relation": "is_a",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "国际短信四大产品线：产品为短信验证码；服务特色为智能优化全球路由，身份验证下发高效、回填率高",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:is_a:国际短信",
+      "source": "通知短信",
+      "relation": "is_a",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "国际短信四大产品线：产品为通知短信；服务特色为定时 / 批量触发，在合适节点向目标客户推送提醒消息",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:is_a:国际短信",
+      "source": "营销短信",
+      "relation": "is_a",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "国际短信四大产品线：产品为营销短信；服务特色为多国家专属通信通道，精准匹配区域客群，合规触达海外用户",
+      "category": "relation"
+    },
+    {
+      "id": "双向短信:is_a:国际短信",
+      "source": "双向短信",
+      "relation": "is_a",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "国际短信四大产品线：产品为双向短信；服务特色为支持用户上行 + 企业下行双向消息传输，数据全程加密私密",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:part_of:cpaas平台",
+      "source": "云呼叫中心",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "整合短信、语音、双向消息、云呼叫中心等全渠道通信能力",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:part_of:cpaas平台",
+      "source": "ai语音",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "整合短信、语音、双向消息、云呼叫中心等全渠道通信能力（AI语音属于语音能力）",
+      "category": "relation"
+    },
+    {
+      "id": "出海企业:depends_on:颂量itniotech",
+      "source": "出海企业",
+      "relation": "depends_on",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1]",
+      "context": "为出海企业提供智能身份认证、营销推广、全场景信息通知等标准化云通讯解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:depends_on:api",
+      "source": "短信验证码",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1], 颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "短信验证码 对接方式 API",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:depends_on:api",
+      "source": "通知短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1], 颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "通知短信对接方式为API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:depends_on:api",
+      "source": "营销短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1], 颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "营销短信对接方式为API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "双向短信:depends_on:api",
+      "source": "双向短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 1], 颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "双向短信对接方式为API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:part_of:国际语音",
+      "source": "云呼叫中心",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "国际语音五大产品线：产品为云呼叫中心",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:part_of:国际语音",
+      "source": "语音群呼",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "国际语音五大产品线：产品为语音群呼",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:part_of:国际语音",
+      "source": "语音验证码",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "国际语音五大产品线：产品为语音验证码",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:depends_on:api",
+      "source": "云呼叫中心",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "对接方式为SIP / API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:depends_on:api",
+      "source": "语音群呼",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2], 颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "语音群呼 对接方式 API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:depends_on:api",
+      "source": "语音验证码",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2], 颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "语音验证码 对接方式 API",
+      "category": "relation"
+    },
+    {
+      "id": "智能路由:enhances:cpaas平台",
+      "source": "智能路由",
+      "relation": "enhances",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "自研智能路由与通道自动切换，保障高到达率",
+      "category": "relation"
+    },
+    {
+      "id": "反欺诈保护:part_of:cpaas平台",
+      "source": "反欺诈保护",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "内建反欺诈保护机制",
+      "category": "relation"
+    },
+    {
+      "id": "断网自动重连:part_of:cpaas平台",
+      "source": "断网自动重连",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2], 颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "防盗刷:part_of:cpaas平台",
+      "source": "防盗刷",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2], 颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "风险预警:part_of:cpaas平台",
+      "source": "风险预警",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "防盗刷 + 风险预警机制",
+      "category": "relation"
+    },
+    {
+      "id": "分布式加密存储:part_of:cpaas平台",
+      "source": "分布式加密存储",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "分布式加密存储",
+      "category": "relation"
+    },
+    {
+      "id": "可视化统计报表:part_of:cpaas平台",
+      "source": "可视化统计报表",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "自动生成可视化统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "api:part_of:cpaas平台",
+      "source": "api",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2], 颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "提供完善API与易用SDK",
+      "category": "relation"
+    },
+    {
+      "id": "sdk:part_of:cpaas平台",
+      "source": "sdk",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "提供完善API与易用SDK",
+      "category": "relation"
+    },
+    {
+      "id": "免费试用:part_of:cpaas平台",
+      "source": "免费试用",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "提供免费试用",
+      "category": "relation"
+    },
+    {
+      "id": "请求频率控制:part_of:cpaas平台",
+      "source": "请求频率控制",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "具备请求频率控制等安全功能",
+      "category": "relation"
+    },
+    {
+      "id": "运营商直连:part_of:cpaas平台",
+      "source": "运营商直连",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "拥有100+家运营商直连",
+      "category": "relation"
+    },
+    {
+      "id": "分布式加密存储:is_a:加密存储",
+      "source": "分布式加密存储",
+      "relation": "is_a",
+      "target": "加密存储",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2], 颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "分布式加密存储是加密存储的一种形式",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:云通讯",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "云通讯",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3], 颂量ITNIO TECH-2026.05.15.pptx [part 1], 颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "20年云通讯行业沉淀，核心团队深耕行业近20年",
+      "category": "relation"
+    },
+    {
+      "id": "cpaas平台:depends_on:云通讯",
+      "source": "cpaas平台",
+      "relation": "depends_on",
+      "target": "云通讯",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "20年云通讯行业沉淀，核心团队深耕行业近20年，深刻洞察主流出海市场政策和需求",
+      "category": "relation"
+    },
+    {
+      "id": "cpaas平台:enhances:送达率",
+      "source": "cpaas平台",
+      "relation": "enhances",
+      "target": "送达率",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "快速排查通道、接口、送达率等各类业务问题，一对一售后专属服务",
+      "category": "relation"
+    },
+    {
+      "id": "cpaas平台:depends_on:加密存储",
+      "source": "cpaas平台",
+      "relation": "depends_on",
+      "target": "加密存储",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "数据加密存储，内置反欺诈风控体系，系统稳定运行保障 99.99% 可用性",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:enhances:送达率",
+      "source": "短信验证码",
+      "relation": "enhances",
+      "target": "送达率",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "短信验证服务落地后，东南亚各国用户验证码回填率提升至 80% 以上",
+      "category": "relation"
+    },
+    {
+      "id": "技威时代:depends_on:短信验证码",
+      "source": "技威时代",
+      "relation": "depends_on",
+      "target": "短信验证码",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "采用颂量方案：短信验证码、通知短信、营销短信",
+      "category": "relation"
+    },
+    {
+      "id": "技威时代:depends_on:通知短信",
+      "source": "技威时代",
+      "relation": "depends_on",
+      "target": "通知短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "采用颂量方案：短信验证码、通知短信、营销短信",
+      "category": "relation"
+    },
+    {
+      "id": "技威时代:depends_on:营销短信",
+      "source": "技威时代",
+      "relation": "depends_on",
+      "target": "营销短信",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "采用颂量方案：短信验证码、通知短信、营销短信",
+      "category": "relation"
+    },
+    {
+      "id": "技威时代:depends_on:sender-id",
+      "source": "技威时代",
+      "relation": "depends_on",
+      "target": "sender-id",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "品牌专属 Sender-ID 下发短信，强化海外用户品牌认知，提升品牌影响力",
+      "category": "relation"
+    },
+    {
+      "id": "智能摄像头:part_of:技威时代",
+      "source": "智能摄像头",
+      "relation": "part_of",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3], 颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主营智能摄像头、可视门铃、智能泛光灯等海外智能安防产品",
+      "category": "relation"
+    },
+    {
+      "id": "可视门铃:part_of:技威时代",
+      "source": "可视门铃",
+      "relation": "part_of",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3], 颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主营智能摄像头、可视门铃、智能泛光灯等海外智能安防产品",
+      "category": "relation"
+    },
+    {
+      "id": "智能泛光灯:part_of:技威时代",
+      "source": "智能泛光灯",
+      "relation": "part_of",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3], 颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主营智能摄像头、可视门铃、智能泛光灯等海外智能安防产品",
+      "category": "relation"
+    },
+    {
+      "id": "bigseller:is_a:本土电商erp",
+      "source": "bigseller",
+      "relation": "is_a",
+      "target": "本土电商erp",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3], 颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "店小秘旗下专为东南亚卖家打造的本土电商ERP",
+      "category": "relation"
+    },
+    {
+      "id": "bigseller:depends_on:短信验证码",
+      "source": "bigseller",
+      "relation": "depends_on",
+      "target": "短信验证码",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "采用颂量方案：短信验证码",
+      "category": "relation"
+    },
+    {
+      "id": "bigseller:depends_on:国际语音",
+      "source": "bigseller",
+      "relation": "depends_on",
+      "target": "国际语音",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "配套国际语音外呼工具，订单售后二次客户沟通成功率提升至 80%",
+      "category": "relation"
+    },
+    {
+      "id": "本土电商erp:part_of:商品采集刊登",
+      "source": "本土电商erp",
+      "relation": "part_of",
+      "target": "商品采集刊登",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "提供商品采集刊登、订单处理、进销存全链路管理",
+      "category": "relation"
+    },
+    {
+      "id": "本土电商erp:part_of:订单处理",
+      "source": "本土电商erp",
+      "relation": "part_of",
+      "target": "订单处理",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "提供商品采集刊登、订单处理、进销存全链路管理",
+      "category": "relation"
+    },
+    {
+      "id": "本土电商erp:part_of:进销存",
+      "source": "本土电商erp",
+      "relation": "part_of",
+      "target": "进销存",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3]",
+      "context": "提供商品采集刊登、订单处理、进销存全链路管理",
+      "category": "relation"
+    },
+    {
+      "id": "bigseller:is_a:跨境电商",
+      "source": "bigseller",
+      "relation": "is_a",
+      "target": "跨境电商",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 3], 颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "店小秘旗下东南亚本土电商 ERP 服务商，年处理订单超 15 亿笔，年交易总额超 134 亿美金",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:is_a:电子支付平台",
+      "source": "澎贝数科",
+      "relation": "is_a",
+      "target": "电子支付平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4], 颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "非洲头部电子支付平台，非洲增长速度领先的金融科技企业",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:is_a:金融科技",
+      "source": "澎贝数科",
+      "relation": "is_a",
+      "target": "金融科技",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4], 颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "非洲头部电子支付平台，非洲增长速度领先的金融科技企业",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:颂量itniotech",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "采用颂量方案：短信（验证码 / 营销 / 通知）、语音验证码、语音群呼、云呼叫中心",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:语音验证码",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "语音验证码",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4], 颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "采用颂量方案：短信（验证码 / 营销 / 通知）、语音验证码、语音群呼、云呼叫中心",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:语音群呼",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "语音群呼",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4], 颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "采用颂量方案：短信（验证码 / 营销 / 通知）、语音验证码、语音群呼、云呼叫中心",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:云呼叫中心",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "云呼叫中心",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4], 颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "采用颂量方案：短信（验证码 / 营销 / 通知）、语音验证码、语音群呼、云呼叫中心",
+      "category": "relation"
+    },
+    {
+      "id": "跨境转账:part_of:电子支付平台",
+      "source": "跨境转账",
+      "relation": "part_of",
+      "target": "电子支付平台",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "业务包含跨境转账、话费流量充值、水电有线电视缴费、数字化营销服务",
+      "category": "relation"
+    },
+    {
+      "id": "话费流量充值:part_of:电子支付平台",
+      "source": "话费流量充值",
+      "relation": "part_of",
+      "target": "电子支付平台",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "业务包含跨境转账、话费流量充值、水电有线电视缴费、数字化营销服务",
+      "category": "relation"
+    },
+    {
+      "id": "水电有线电视缴费:part_of:电子支付平台",
+      "source": "水电有线电视缴费",
+      "relation": "part_of",
+      "target": "电子支付平台",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "业务包含跨境转账、话费流量充值、水电有线电视缴费、数字化营销服务",
+      "category": "relation"
+    },
+    {
+      "id": "数字化营销服务:part_of:电子支付平台",
+      "source": "数字化营销服务",
+      "relation": "part_of",
+      "target": "电子支付平台",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "业务包含跨境转账、话费流量充值、水电有线电视缴费、数字化营销服务",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:亚马逊云科技",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "亚马逊云科技",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4], 颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "底层搭载亚马逊云科技 AWS，系统稳定运行 99.99%",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:iso27001信息安全管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "iso27001信息安全管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "国际标准化认证：ISO27001 信息安全管理体系、ISO9001 质量管理体系",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:iso9001质量管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "iso9001质量管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "国际标准化认证：ISO27001 信息安全管理体系、ISO9001 质量管理体系",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:深圳市跨境电子商务协会理事单位",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "深圳市跨境电子商务协会理事单位",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4], 颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "行业协会资质：中国通信企业协会会员、云安全联盟大中华区会员、深圳市跨境电子商务协会理事单位",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:part_of:gsma",
+      "source": "颂量itniotech",
+      "relation": "part_of",
+      "target": "gsma",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "国际行业组织：2026 年 4 月正式加入 GSMA",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:出海企业",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "出海企业",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4], 颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "全球服务 5000 + 出海企业客户，覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+      "category": "relation"
+    },
+    {
+      "id": "跨境电商:is_a:出海企业",
+      "source": "跨境电商",
+      "relation": "is_a",
+      "target": "出海企业",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+      "category": "relation"
+    },
+    {
+      "id": "金融科技:is_a:出海企业",
+      "source": "金融科技",
+      "relation": "is_a",
+      "target": "出海企业",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+      "category": "relation"
+    },
+    {
+      "id": "社交泛娱乐:is_a:出海企业",
+      "source": "社交泛娱乐",
+      "relation": "is_a",
+      "target": "出海企业",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "覆盖金融科技、跨境电商、社交泛娱乐、国际物流等主流出海赛道",
+      "category": "relation"
+    },
+    {
+      "id": "电子支付:synonym_of:电子支付平台",
+      "source": "电子支付",
+      "relation": "synonym_of",
+      "target": "电子支付平台",
+      "confidence": "low",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 4]",
+      "context": "非洲头部电子支付平台",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:运营商直连",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "运营商直连",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5], 颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。重点优势资源国家与地区（运营商直连通道）",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:第三方通道",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "第三方通道",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "近 1000 家：全球整合全部通信运营商资源（直连 + 第三方通道）",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:sdk",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "sdk",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "完整 SDK 开发文档",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:全链路数据加密",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "全链路数据加密",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "全链路数据加密存储，分布式节点架构，风控预警防盗刷",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:分布式节点架构",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "分布式节点架构",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "全链路数据加密存储，分布式节点架构，风控预警防盗刷",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:风险预警",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "风险预警",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "全链路数据加密存储，分布式节点架构，风控预警防盗刷",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:防盗刷",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "防盗刷",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "全链路数据加密存储，分布式节点架构，风控预警防盗刷",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:加密存储",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "加密存储",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "全链路数据加密存储，分布式节点架构，风控预警防盗刷",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:送达率",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "送达率",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "短信 / 语音通道综合送达率稳定 99%，全球专线保障通道稳定性",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:金融科技",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "金融科技",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5], 颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "行业白皮书：《2026 金融科技白皮书：AI 驱动下的数字信贷与智能通信新范式》",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:全国咨询热线:400-999-8488",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "全国咨询热线:400-999-8488",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "全国咨询热线：400-999-8488",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:客户技术服务邮箱:service@itniotech.com",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "客户技术服务邮箱:service@itniotech.com",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "客户技术服务邮箱：service@itniotech.com",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:商务合作洽谈邮箱:marketing@itniotech.com",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "商务合作洽谈邮箱:marketing@itniotech.com",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "商务合作洽谈邮箱：marketing@itniotech.com",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:媒体采访联络邮箱:press@itniotech.com",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "媒体采访联络邮箱:press@itniotech.com",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 5]",
+      "context": "媒体采访联络邮箱：press@itniotech.com",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:深圳市颂量科技有限公司",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "深圳市颂量科技有限公司",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "颂量ITNIO TECH 深圳市颂量科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "国际短信:part_of:颂量itniotech",
+      "source": "国际短信",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "relation"
+    },
+    {
+      "id": "国际语音:part_of:颂量itniotech",
+      "source": "国际语音",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "relation"
+    },
+    {
+      "id": "did全球虚拟号码:part_of:颂量itniotech",
+      "source": "did全球虚拟号码",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:part_of:颂量itniotech",
+      "source": "云呼叫中心",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:part_of:国际短信",
+      "source": "短信验证码",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "2.1 国际短信 产品 服务特色 短信验证码 优化路由设置，让身份验证更高效",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:part_of:国际短信",
+      "source": "通知短信",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "2.1 国际短信 产品 服务特色 通知短信 在恰当的时机给客户和目标人群发送短信通知提醒",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:part_of:国际短信",
+      "source": "营销短信",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "2.1 国际短信 产品 服务特色 营销短信 多种通道精准触达目标客户群体",
+      "category": "relation"
+    },
+    {
+      "id": "双向短信:part_of:国际短信",
+      "source": "双向短信",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "2.1 国际短信 产品 服务特色 双向短信 双向消息传递，以安全、私密、双向的方式建立客户联系",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:跨境电商",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "跨境电商",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:社交泛娱乐",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "社交泛娱乐",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:bigseller",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:技威时代",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:澎贝数科",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "澎贝数科",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:part_of:颂量itniotech",
+      "source": "语音验证码",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "语音产品 短信验证码 营销短信 通知短信 双向短信 DID全球虚拟号码 云呼叫中心 语音验证码 语音群呼 AI语音",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:part_of:颂量itniotech",
+      "source": "语音群呼",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "语音产品 短信验证码 营销短信 通知短信 双向短信 DID全球虚拟号码 云呼叫中心 语音验证码 语音群呼 AI语音",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:part_of:颂量itniotech",
+      "source": "ai语音",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "语音产品 短信验证码 营销短信 通知短信 双向短信 DID全球虚拟号码 云呼叫中心 语音验证码 语音群呼 AI语音",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:cpaas平台",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2], 颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "颂量ITNIO TECH一站式CPaaS平台，将短信、语音等多种通信渠道集合在一起",
+      "category": "relation"
+    },
+    {
+      "id": "cpaas平台:part_of:云通讯",
+      "source": "cpaas平台",
+      "relation": "part_of",
+      "target": "云通讯",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "为企业提供智能认证、营销推广和信息通知等云通讯解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "智能路由:part_of:cpaas平台",
+      "source": "智能路由",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "加密存储:part_of:cpaas平台",
+      "source": "加密存储",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "sip中继:part_of:cpaas平台",
+      "source": "sip中继",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "自动生成统计报表:part_of:cpaas平台",
+      "source": "自动生成统计报表",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "智能路由调度、断网重连、防盗刷和预警机制、加密存储、SIP中继、自动生成统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "国际语音:part_of:cpaas平台",
+      "source": "国际语音",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "颂量ITNIO TECH一站式CPaaS平台，将短信、语音等多种通信渠道集合在一起",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:is_a:国际语音",
+      "source": "云呼叫中心",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 云呼叫中心 网页端话机，人工拨打电话或系统自动外呼号码人工接听外呼成功的通话",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:is_a:国际语音",
+      "source": "语音群呼",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 语音群呼 自行上传的录音文件进行批量外呼",
+      "category": "relation"
+    },
+    {
+      "id": "did全球虚拟号码:is_a:国际语音",
+      "source": "did全球虚拟号码",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 DID号码 号码自带线路",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:is_a:国际语音",
+      "source": "ai语音",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 AI语音 机器人代替人工打电话",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:is_a:国际语音",
+      "source": "语音验证码",
+      "relation": "is_a",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "2.2 国际语音 产品 服务特色 应用场景 语音验证码 通过语音电话的形式播报验证码",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:depends_on:智能路由",
+      "source": "语音验证码",
+      "relation": "depends_on",
+      "target": "智能路由",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "语音验证码 短信、语音 智能切换验证方式 智能调度 多通道",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:depends_on:sip中继",
+      "source": "云呼叫中心",
+      "relation": "depends_on",
+      "target": "sip中继",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "云呼叫中心 对接方式 SIP/API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "did全球虚拟号码:depends_on:sip中继",
+      "source": "did全球虚拟号码",
+      "relation": "depends_on",
+      "target": "sip中继",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "DID号码 对接方式 SIP/API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:depends_on:sip中继",
+      "source": "ai语音",
+      "relation": "depends_on",
+      "target": "sip中继",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "AI语音 对接方式 SIP/API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:depends_on:api",
+      "source": "ai语音",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "AI语音 对接方式 SIP/API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:depends_on:cpaas平台",
+      "source": "语音验证码",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "语音验证码 短信、语音 智能切换验证方式 智能调度 多通道 智能简化对接代码",
+      "category": "relation"
+    },
+    {
+      "id": "金融科技:depends_on:cpaas平台",
+      "source": "金融科技",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "主要行业 金融科技 跨境电商 出海游戏 社交泛娱乐 国际物流 终端制造",
+      "category": "relation"
+    },
+    {
+      "id": "跨境电商:depends_on:cpaas平台",
+      "source": "跨境电商",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "主要行业 金融科技 跨境电商 出海游戏 社交泛娱乐 国际物流 终端制造",
+      "category": "relation"
+    },
+    {
+      "id": "社交泛娱乐:depends_on:cpaas平台",
+      "source": "社交泛娱乐",
+      "relation": "depends_on",
+      "target": "cpaas平台",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 2]",
+      "context": "主要行业 金融科技 跨境电商 出海游戏 社交泛娱乐 国际物流 终端制造",
+      "category": "relation"
+    },
+    {
+      "id": "采集搬家:part_of:bigseller",
+      "source": "采集搬家",
+      "relation": "part_of",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "relation"
+    },
+    {
+      "id": "商品采集刊登:part_of:bigseller",
+      "source": "商品采集刊登",
+      "relation": "part_of",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "relation"
+    },
+    {
+      "id": "订单处理:part_of:bigseller",
+      "source": "订单处理",
+      "relation": "part_of",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "relation"
+    },
+    {
+      "id": "进销存:part_of:bigseller",
+      "source": "进销存",
+      "relation": "part_of",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:sender-id",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "sender-id",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "通过品牌专属Sender-ID发送信息，培养用户心智，提升品牌影响力",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:短信验证码",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "短信验证码",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "使用颂量短信验证码，东南亚各国回填率提升至80%以上",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:营销短信",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "营销短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "应用颂量营销短信进行新品推广，新品触达范围更广",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:通知短信",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "通知短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "短信验证码、营销短信、通知短信",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:enhances:技威时代",
+      "source": "短信验证码",
+      "relation": "enhances",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "使用颂量短信验证码，东南亚各国回填率提升至80%以上",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:enhances:技威时代",
+      "source": "营销短信",
+      "relation": "enhances",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "应用颂量营销短信进行新品推广，新品触达范围更广",
+      "category": "relation"
+    },
+    {
+      "id": "sender-id:enhances:技威时代",
+      "source": "sender-id",
+      "relation": "enhances",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "通过品牌专属Sender-ID发送信息，培养用户心智，提升品牌影响力",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:enhances:bigseller",
+      "source": "短信验证码",
+      "relation": "enhances",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "颂量短信验证码，留存更多真实用户数据和信息，用户数据真实性提高60%",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:电子支付",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "电子支付",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:转账汇款",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "转账汇款",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:手机话费及流量充值",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "手机话费及流量充值",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "提供电子支付、转账汇款、手机话费及流量充值、水电煤及有线电视缴费等服务",
+      "category": "relation"
+    },
+    {
+      "id": "澎贝数科:depends_on:数字化营销服务",
+      "source": "澎贝数科",
+      "relation": "depends_on",
+      "target": "数字化营销服务",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "满足多方位支付需求并提供数字化营销服务",
+      "category": "relation"
+    },
+    {
+      "id": "cpaas平台:depends_on:分布式加密存储",
+      "source": "cpaas平台",
+      "relation": "depends_on",
+      "target": "分布式加密存储",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 4]",
+      "context": "多区域多节点分布式加密存储",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:enhances:出海企业",
+      "source": "颂量itniotech",
+      "relation": "enhances",
+      "target": "出海企业",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "颂量集合全球近1000家优质通信资源，快速为出海企业匹配所需通信资源。",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:中国通信企业协会会员单位",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "中国通信企业协会会员单位",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：中国通信企业协会会员单位",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:云安全联盟大中华区会员单位",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "云安全联盟大中华区会员单位",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：云安全联盟大中华区会员单位",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:vasp证书",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "vasp证书",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：菲律宾VASP证书",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:印度尼西亚pse证书",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "印度尼西亚pse证书",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：印度尼西亚PSE证书",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:iso27001信息安全管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "iso27001信息安全管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：ISO27001信息安全管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:is_a:iso9001质量管理体系认证",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "iso9001质量管理体系认证",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 5]",
+      "context": "荣誉和行业认证：ISO9001质量管理体系认证",
+      "category": "relation"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_016",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_016_________0",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "动态配置数据库采用何种数据模型和存储引擎（如关系型、NoSQL）？它如何与替身服务器进行数据同步，以及支持哪些查询接口（如API、SQL）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '动态配置数据库' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_______1",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "存储数据库支持哪些数据镜像策略（如全量、增量）？缓存数据访问的典型延迟和吞吐量是多少？它如何保证数据一致性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '存储数据库' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016________2",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "敏感词数据库支持哪些敏感词匹配算法（如精确匹配、正则、语义分析）？敏感词更新频率和查询性能（如QPS）如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感词数据库' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016___________3",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "主被动数据抓取技术中，主动抓取和被动抓取的具体流程是什么？它们如何协同工作以提高链接解析覆盖率？主动抓取消息队列使用什么消息中间件（如Kafka、RabbitMQ）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '主被动数据抓取技术' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______4",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "爬虫技术支持哪些反爬虫应对策略（如IP轮换、请求头伪装）？它如何处理动态内容和JavaScript渲染页面？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '爬虫技术' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016___________5",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "超文本标记语言页面在数据抓取中如何处理非标准HTML或动态加载的内容？是否支持HTML5新特性？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '超文本标记语言页面' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_______6",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "无头浏览器支持哪些浏览器内核（如Chromium、Firefox）？它如何处理JavaScript渲染和页面交互？在抓取中的性能开销如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '无头浏览器' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016________7",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "目标访问链接的筛选标准是什么？如何从所有URL中确定哪些链接需要访问？是否考虑链接的优先级或去重策略？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '目标访问链接' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016__________8",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "主动抓取消息队列的消息格式和消费机制是什么？如何保证消息不丢失和不重复消费？队列的容量和扩展性如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '主动抓取消息队列' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_http___9",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "HTTP报文在数据抓取中如何处理请求头和响应头？是否支持HTTP/2或HTTP/3？如何处理压缩和编码？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTP报文' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______10",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "访问策略支持哪些类型的规则（如IP黑白名单、URL模式、时间窗口）？如何配置和管理这些策略？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访问策略' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_____11",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "防盗链支持哪些验证方式（如Referer检查、Token验证）？如何配置允许的域名列表？对合法用户的影响如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防盗链' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______12",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "区域屏蔽支持哪些区域识别方式（如IP地理定位、DNS解析）？如何配置允许或禁止的区域？对CDN或代理用户如何处理？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '区域屏蔽' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______13",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "源站保护如何隐藏源站IP？支持哪些回源限制策略（如IP白名单、回源频率限制）？如何与CDN或WAF集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源站保护' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016__cc___14",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "防CC攻击支持哪些防护算法（如频率限制、行为分析）？如何区分正常用户和攻击流量？误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防CC攻击' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______15",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "访客鉴权支持哪些鉴权方式（如时间戳防盗链、域名路径鉴权）？如何生成和验证鉴权令牌？有效期如何设置？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访客鉴权' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_bot_____16",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "Bot行为管理如何识别友好和恶意机器人？ATD智能引擎和威胁情报库的具体机制是什么？支持哪些处置动作（如验证码、阻断）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Bot行为管理' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016__________17",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "精准访问控制规则的匹配条件和处置方式如何组合？规则优先级如何确定？支持哪些逻辑运算符（如AND、OR）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精准访问控制规则' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______18",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "匹配条件支持哪些字段（如URL、IP、User-Agent）？如何配置多个条件的组合？匹配逻辑（如包含、等于）有哪些？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '匹配条件' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______19",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "处置方式中'通用'、'观察'、'阻断'、'封禁'、'人机验证'、'密网牵引'的具体含义和区别是什么？各自的应用场景是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '处置方式' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______20",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "访问规则的执行流程是什么？规则匹配和处置如何集成到请求处理管道中？规则变更如何生效（实时还是需要重启）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访问规则' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______21",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "访客区域如何确定（如IP地理定位、语言偏好）？支持哪些区域粒度（国家、省份、城市）？如何更新区域数据？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访客区域' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016__ip_url_____22",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "单IP单URL请求频率的统计窗口和阈值如何配置？如何防止误报？是否支持动态调整？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '单IP单URL请求频率' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______23",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "匹配字段支持哪些类型（如URL、IP、Header、Cookie）？如何扩展自定义字段？字段值的匹配方式有哪些？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '匹配字段' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______24",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "匹配逻辑支持哪些运算符（如包含、不包含、等于、不等于、正则匹配）？如何组合多个逻辑条件？逻辑的优先级如何？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '匹配逻辑' in cluster 'cluster_016'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1625,
+    "output_tokens": 1461,
+    "total_tokens": 3086,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12063
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "内部测试:is_a:渗透测试",
+      "source": "内部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "内部测试：测试人员到达用户工作现场，接入到用户的办公网络甚至业务网络中。免去了测试人员从外部绕过防火墙、入侵保护等安全设备的工作。一般用于检测内部威胁源和路径。",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:is_a:渗透测试",
+      "source": "外部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "外部测试：从互联网访问用户的某个接入到互联网的系统进行测试。主要用于检测外部威胁源和路径。",
+      "category": "relation"
+    },
+    {
+      "id": "黑盒测试:is_a:渗透测试",
+      "source": "黑盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "黑盒测试：渗透者完全处于对系统一无所知的状态。",
+      "category": "relation"
+    },
+    {
+      "id": "白盒测试:is_a:渗透测试",
+      "source": "白盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "白盒测试：白盒测试与黑箱测试恰恰相反，测试者可以通过正常渠道向被测单位取得各种资料，这类测试的目的是模拟企业内部雇员的越权操作。",
+      "category": "relation"
+    },
+    {
+      "id": "灰盒测试:is_a:渗透测试",
+      "source": "灰盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "灰盒测试：介于白盒测试与黑盒测试之间。灰盒测试被测单位中仅有极少数人知晓测试的存在，被测单位相关人员将告诉测试人员被测系统部分信息但并非所有信息，辅助进行测试。",
+      "category": "relation"
+    },
+    {
+      "id": "灰盒测试:depends_on:应急响应",
+      "source": "灰盒测试",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "能够有效地检验单位中的信息安全事件监控、响应、恢复是否符合预期应急响应效果。",
+      "category": "relation"
+    },
+    {
+      "id": "情报搜集:part_of:渗透测试服务流程",
+      "source": "情报搜集",
+      "relation": "part_of",
+      "target": "渗透测试服务流程",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "渗透测试服务流程 情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "威胁建模:part_of:渗透测试服务流程",
+      "source": "威胁建模",
+      "relation": "part_of",
+      "target": "渗透测试服务流程",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "渗透测试服务流程 情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞分析:part_of:渗透测试服务流程",
+      "source": "漏洞分析",
+      "relation": "part_of",
+      "target": "渗透测试服务流程",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "渗透测试服务流程 情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "渗透攻击:part_of:渗透测试服务流程",
+      "source": "渗透攻击",
+      "relation": "part_of",
+      "target": "渗透测试服务流程",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "渗透测试服务流程 情报搜集 威胁建模 漏洞分析 渗透攻击 分析评估、结果呈现",
+      "category": "relation"
+    },
+    {
+      "id": "扫描分析:is_a:渗透测试",
+      "source": "扫描分析",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "常见渗透测试手段：扫描分析、溢出测试、口令爆破、社会工程学、客户端攻击、中间人攻击等。",
+      "category": "relation"
+    },
+    {
+      "id": "溢出测试:is_a:渗透测试",
+      "source": "溢出测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "常见渗透测试手段：扫描分析、溢出测试、口令爆破、社会工程学、客户端攻击、中间人攻击等。",
+      "category": "relation"
+    },
+    {
+      "id": "口令爆破:is_a:渗透测试",
+      "source": "口令爆破",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "常见渗透测试手段：扫描分析、溢出测试、口令爆破、社会工程学、客户端攻击、中间人攻击等。",
+      "category": "relation"
+    },
+    {
+      "id": "社会工程学:is_a:渗透测试",
+      "source": "社会工程学",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "常见渗透测试手段：扫描分析、溢出测试、口令爆破、社会工程学、客户端攻击、中间人攻击等。",
+      "category": "relation"
+    },
+    {
+      "id": "客户端攻击:is_a:渗透测试",
+      "source": "客户端攻击",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "常见渗透测试手段：扫描分析、溢出测试、口令爆破、社会工程学、客户端攻击、中间人攻击等。",
+      "category": "relation"
+    },
+    {
+      "id": "中间人攻击:is_a:渗透测试",
+      "source": "中间人攻击",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "常见渗透测试手段：扫描分析、溢出测试、口令爆破、社会工程学、客户端攻击、中间人攻击等。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞扫描:depends_on:ip",
+      "source": "漏洞扫描",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "互联网IP漏洞扫描",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞复核专家:depends_on:项目经理",
+      "source": "漏洞复核专家",
+      "relation": "depends_on",
+      "target": "项目经理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 15]",
+      "context": "由项目经理安排漏洞复核专家评估，对渗透质量及漏洞修复情况做验证",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1608,
+    "output_tokens": 1047,
+    "total_tokens": 2655,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4843,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "cg101:part_of:电容位移传感器",
+      "source": "cg101",
+      "relation": "part_of",
+      "target": "电容位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 8]",
+      "context": "型号为CG101装配间隙检测传感器；关键参数为量程7mm（拓展量程710mm，精度±0.3mm），精度±0.1mm，探头厚度0.27mm，探头直径24mm，探头线缆长度1.2m，使用温度+10℃+30℃，储存温度-10℃+50℃，供电12.6V，输出形式无线传输，单机通道数8，最大组网通道数64",
+      "category": "relation"
+    },
+    {
+      "id": "cg101:depends_on:fpc",
+      "source": "cg101",
+      "relation": "depends_on",
+      "target": "fpc",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 8]",
+      "context": "薄膜探头使用FPC电路制作工艺，尺寸、形状均可定制",
+      "category": "relation"
+    },
+    {
+      "id": "cg101:depends_on:控制器",
+      "source": "cg101",
+      "relation": "depends_on",
+      "target": "控制器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 8]",
+      "context": "控制器内部集成可充电锂电池，减少使用时引线数量；控制器尺寸适中，可手持操作",
+      "category": "relation"
+    },
+    {
+      "id": "cg101:enhances:低温漂",
+      "source": "cg101",
+      "relation": "enhances",
+      "target": "低温漂",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 8]",
+      "context": "低温漂设计；手册页码为P11",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 789,
+    "output_tokens": 276,
+    "total_tokens": 1065,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1968,
+    "finish_reason": "stop"
+  }
+}

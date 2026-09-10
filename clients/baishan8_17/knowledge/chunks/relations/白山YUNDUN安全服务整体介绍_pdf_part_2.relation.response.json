@@ -1,0 +1,402 @@
+{
+  "edges": [
+    {
+      "id": "等保一体化服务:depends_on:国家等级保护测评",
+      "source": "等保一体化服务",
+      "relation": "depends_on",
+      "target": "国家等级保护测评",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "等保一体化服务：帮助企业客户通过国家等级保护测评，提供等保咨询并协调属地测评机构对系统等级进行测评，辅导进行差距整改加固。",
+      "category": "relation"
+    },
+    {
+      "id": "等保一体化服务:depends_on:等保咨询",
+      "source": "等保一体化服务",
+      "relation": "depends_on",
+      "target": "等保咨询",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "等保一体化服务：帮助企业客户通过国家等级保护测评，提供等保咨询并协调属地测评机构对系统等级进行测评，辅导进行差距整改加固。",
+      "category": "relation"
+    },
+    {
+      "id": "等保一体化服务:depends_on:整改加固",
+      "source": "等保一体化服务",
+      "relation": "depends_on",
+      "target": "整改加固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "等保一体化服务：帮助企业客户通过国家等级保护测评，提供等保咨询并协调属地测评机构对系统等级进行测评，辅导进行差距整改加固。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:it资产",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "it资产",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "互联网暴露面检测服务：对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:域名",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "互联网暴露面检测服务：对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:移动应用",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "移动应用",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "互联网暴露面检测服务：对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:平台代码",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "平台代码",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "互联网暴露面检测服务：对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:文档",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "文档",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "互联网暴露面检测服务：对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:云盘",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "云盘",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "互联网暴露面检测服务：对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:社区",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "社区",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "互联网暴露面检测服务：对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:信息泄露",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "互联网暴露面检测服务：对互联网中暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞扫描服务:depends_on:漏洞库",
+      "source": "漏洞扫描服务",
+      "relation": "depends_on",
+      "target": "漏洞库",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "漏洞扫描服务：基于强大漏洞库，提供全面的主机、数据库、应用系统的漏洞扫描，帮助组织及时发现已知漏洞，以便修补系统和应用程序，提高安全性。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞扫描服务:enhances:安全防御",
+      "source": "漏洞扫描服务",
+      "relation": "enhances",
+      "target": "安全防御",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "漏洞扫描服务：基于强大漏洞库，提供全面的主机、数据库、应用系统的漏洞扫描，帮助组织及时发现已知漏洞，以便修补系统和应用程序，提高安全性。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:depends_on:安全建议",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "depends_on",
+      "target": "安全建议",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "渗透测试服务是一种模拟真实攻击手法，评估目标系统和应用程序的安全性的测试方法，并提供安全建议和修复方案的服务。",
+      "category": "relation"
+    },
+    {
+      "id": "反钓鱼监测和关停服务:depends_on:反钓鱼网站",
+      "source": "反钓鱼监测和关停服务",
+      "relation": "depends_on",
+      "target": "反钓鱼网站",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "反钓鱼监测和关停服务：一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务。",
+      "category": "relation"
+    },
+    {
+      "id": "反钓鱼监测和关停服务:depends_on:仿冒app",
+      "source": "反钓鱼监测和关停服务",
+      "relation": "depends_on",
+      "target": "仿冒app",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "反钓鱼监测和关停服务：一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务。",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检与加固服务:depends_on:基线检查",
+      "source": "安全巡检与加固服务",
+      "relation": "depends_on",
+      "target": "基线检查",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "安全巡检与加固服务：针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检与加固服务:depends_on:日志审计",
+      "source": "安全巡检与加固服务",
+      "relation": "depends_on",
+      "target": "日志审计",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "安全巡检与加固服务：针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检与加固服务:depends_on:暴露面梳理",
+      "source": "安全巡检与加固服务",
+      "relation": "depends_on",
+      "target": "暴露面梳理",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "安全巡检与加固服务：针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检与加固服务:depends_on:漏洞发现",
+      "source": "安全巡检与加固服务",
+      "relation": "depends_on",
+      "target": "漏洞发现",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "安全巡检与加固服务：针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检与加固服务:enhances:安全加固",
+      "source": "安全巡检与加固服务",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "通过安全巡检，帮助客户进行安全加固。",
+      "category": "relation"
+    },
+    {
+      "id": "攻防演练服务:depends_on:应急响应能力",
+      "source": "攻防演练服务",
+      "relation": "depends_on",
+      "target": "应急响应能力",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "攻防演练服务：模拟攻击行为，检验企业信息系统安全性能和应急响应能力的服务，通过针对性的测试和演练，有效提高企业的安全防御和应对能力。",
+      "category": "relation"
+    },
+    {
+      "id": "攻防演练服务:enhances:安全防御",
+      "source": "攻防演练服务",
+      "relation": "enhances",
+      "target": "安全防御",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "攻防演练服务：模拟攻击行为，检验企业信息系统安全性能和应急响应能力的服务，通过针对性的测试和演练，有效提高企业的安全防御和应对能力。",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:hvv",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "hvv",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "重保服务：重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:黑客攻击",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "黑客攻击",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "重保服务：重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生。",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:网站篡改",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "网站篡改",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "重保服务：重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生。",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:depends_on:勒索病毒",
+      "source": "重保服务",
+      "relation": "depends_on",
+      "target": "勒索病毒",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "重保服务：重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-应急响应服务:depends_on:应急预案",
+      "source": "安全专家服务-应急响应服务",
+      "relation": "depends_on",
+      "target": "应急预案",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "应急响应服务：事前梳理应急预案并进行演练，在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响扩散。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-应急响应服务:depends_on:黑客攻击",
+      "source": "安全专家服务-应急响应服务",
+      "relation": "depends_on",
+      "target": "黑客攻击",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "应急响应服务：事前梳理应急预案并进行演练，在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响扩散。",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识培训:enhances:安全意识",
+      "source": "安全意识培训",
+      "relation": "enhances",
+      "target": "安全意识",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "安全意识培训：一种针对企业员工进行网络安全知识和技能培训的服务，提高员工的安全意识和防范能力，降低企业的安全风险。",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识培训:enhances:安全防御",
+      "source": "安全意识培训",
+      "relation": "enhances",
+      "target": "安全防御",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "安全意识培训：一种针对企业员工进行网络安全知识和技能培训的服务，提高员工的安全意识和防范能力，降低企业的安全风险。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:is_a:渗透测试",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "渗透测试服务是一种模拟真实攻击手法，评估目标系统和应用程序的安全性的测试方法，并提供安全建议和修复方案的服务。",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-应急响应服务:is_a:应急响应",
+      "source": "安全专家服务-应急响应服务",
+      "relation": "is_a",
+      "target": "应急响应",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "应急响应服务：事前梳理应急预案并进行演练，在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响扩散。",
+      "category": "relation"
+    },
+    {
+      "id": "攻防演练服务:is_a:攻防演练",
+      "source": "攻防演练服务",
+      "relation": "is_a",
+      "target": "攻防演练",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "攻防演练服务：模拟攻击行为，检验企业信息系统安全性能和应急响应能力的服务，通过针对性的测试和演练，有效提高企业的安全防御和应对能力。",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:is_a:重保",
+      "source": "重保服务",
+      "relation": "is_a",
+      "target": "重保",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "重保服务：重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。",
+      "category": "relation"
+    },
+    {
+      "id": "反网络钓鱼安全服务:depends_on:反钓鱼网站",
+      "source": "反网络钓鱼安全服务",
+      "relation": "depends_on",
+      "target": "反钓鱼网站",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "反钓鱼监测和关停服务：一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务。",
+      "category": "relation"
+    },
+    {
+      "id": "反网络钓鱼安全服务:depends_on:仿冒app",
+      "source": "反网络钓鱼安全服务",
+      "relation": "depends_on",
+      "target": "仿冒app",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "反钓鱼监测和关停服务：一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务。",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:part_of:白山yundun安全服务",
+      "source": "安全服务",
+      "relation": "part_of",
+      "target": "白山yundun安全服务",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "白山YUNDUN安全服务体系，表格中列出各类安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "白山yundun安全服务:part_of:白山云",
+      "source": "白山yundun安全服务",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 2]",
+      "context": "白山YUNDUN安全服务体系，由白山云科技提供。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2223,
+    "output_tokens": 2830,
+    "total_tokens": 5053,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12250,
+    "finish_reason": "stop"
+  }
+}

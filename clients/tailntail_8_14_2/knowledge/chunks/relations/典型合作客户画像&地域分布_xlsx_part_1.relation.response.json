@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "宠物喂水器:synonym_of:宠物喂食器",
+      "source": "宠物喂水器",
+      "relation": "synonym_of",
+      "target": "宠物喂食器",
+      "confidence": "low",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂水器:part_of:合作品类",
+      "source": "宠物喂水器",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂食器:part_of:合作品类",
+      "source": "宠物喂食器",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "除味器:part_of:合作品类",
+      "source": "除味器",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶:part_of:合作品类",
+      "source": "储粮桶",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "亚马逊:part_of:客户类型",
+      "source": "亚马逊",
+      "relation": "part_of",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "客户类型：主要写客户销货的方式（亚马逊、线下连锁宠物店等等）",
+      "category": "relation"
+    },
+    {
+      "id": "线下连锁宠物店:part_of:客户类型",
+      "source": "线下连锁宠物店",
+      "relation": "part_of",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "客户类型：主要写客户销货的方式（亚马逊、线下连锁宠物店等等）",
+      "category": "relation"
+    },
+    {
+      "id": "美国:part_of:销往国家",
+      "source": "美国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "德国:part_of:销往国家",
+      "source": "德国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "英国:part_of:销往国家",
+      "source": "英国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "韩国:part_of:销往国家",
+      "source": "韩国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "加拿大:part_of:销往国家",
+      "source": "加拿大",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "澳大利亚:part_of:销往国家",
+      "source": "澳大利亚",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "天猫:part_of:销往国家",
+      "source": "天猫",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "国内（MA) 天猫/京东 储粮桶",
+      "category": "relation"
+    },
+    {
+      "id": "京东:part_of:销往国家",
+      "source": "京东",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "国内（MA) 天猫/京东 储粮桶",
+      "category": "relation"
+    },
+    {
+      "id": "乐天:part_of:客户类型",
+      "source": "乐天",
+      "relation": "part_of",
+      "target": "客户类型",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "乐天 日本 饮水机",
+      "category": "relation"
+    },
+    {
+      "id": "合作年限:depends_on:客户类型",
+      "source": "合作年限",
+      "relation": "depends_on",
+      "target": "客户类型",
+      "confidence": "low",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 1]",
+      "context": "合作年限：按合作年限的实际情况填写，注意单位，不足1年，换算小数表示",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1069,
+    "output_tokens": 885,
+    "total_tokens": 1954,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4843,
+    "finish_reason": "stop"
+  }
+}

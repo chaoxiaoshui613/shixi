@@ -1,0 +1,222 @@
+{
+  "edges": [
+    {
+      "id": "关键信息基础设施安全保护要求:depends_on:关键信息基础设施",
+      "source": "关键信息基础设施安全保护要求",
+      "relation": "depends_on",
+      "target": "关键信息基础设施",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "《关键信息基础设施安全保护要求》2022年10月12日发布，2023年5月1日起实施：第十章：主动防御，10.1节：收敛暴露面",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:互联网暴露面",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "互联网暴露面",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "收敛暴露面要求包括：a）应识别和减少互联网和内网资产的互联网协议地址、端口、应用服务等暴露面，压缩互联网出口数量",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:互联网协议地址",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "互联网协议地址",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "应识别和减少互联网和内网资产的互联网协议地址、端口、应用服务等暴露面，压缩互联网出口数量",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:端口",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "应识别和减少互联网和内网资产的互联网协议地址、端口、应用服务等暴露面，压缩互联网出口数量",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:社会工程学",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "社会工程学",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "应减少对外暴露组织架构、邮箱账号、组织通信录等内部信息，防范社会工程学攻击",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:代码托管平台",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "代码托管平台",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "不应在公共存储空间（例如∶代码托管平台、文库、网盘等）存储可能被攻击者利用的技术文档",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:云盘",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "云盘",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "不应在公共存储空间（例如∶代码托管平台、文库、网盘等）存储可能被攻击者利用的技术文档",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:网络拓扑图",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "网络拓扑图",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "不应在公共存储空间（例如∶代码托管平台、文库、网盘等）存储可能被攻击者利用的技术文档。例如∶网络拓扑图、源代码、互联网协议地址规划等",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:平台代码",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "平台代码",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "不应在公共存储空间（例如∶代码托管平台、文库、网盘等）存储可能被攻击者利用的技术文档。例如∶网络拓扑图、源代码、互联网协议地址规划等",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:it资产",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "it资产",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:域名",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:移动应用",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "移动应用",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:平台代码",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "平台代码",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:文档",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "文档",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:云盘",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "云盘",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:社区",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "社区",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:信息泄露",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:暴露面收敛",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "暴露面收敛",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "个人信息保护法:depends_on:信息泄露",
+      "source": "个人信息保护法",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "《中华人民共和国个人信息保护法》2021年11月1日起实施：履行部门具有保护职责，对信息泄露要有汇报、通知、应急、减轻危害等预案",
+      "category": "relation"
+    },
+    {
+      "id": "数据安全法:depends_on:数据安全",
+      "source": "数据安全法",
+      "relation": "depends_on",
+      "target": "数据安全",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "《中华人民共和国数据安全法》已由中华人民共和国第十三届全国人民代表大会常务委员会第二十九次会议于2021年6月10日通过，现予公布，自2021年9月1日起施行。",
+      "category": "relation"
+    },
+    {
+      "id": "关键信息基础设施安全保护要求:depends_on:暴露面收敛",
+      "source": "关键信息基础设施安全保护要求",
+      "relation": "depends_on",
+      "target": "暴露面收敛",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 4]",
+      "context": "《关键信息基础设施安全保护要求》2022年10月12日发布，2023年5月1日起实施：第十章：主动防御，10.1节：收敛暴露面",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1518,
+    "output_tokens": 1440,
+    "total_tokens": 2958,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6156,
+    "finish_reason": "stop"
+  }
+}

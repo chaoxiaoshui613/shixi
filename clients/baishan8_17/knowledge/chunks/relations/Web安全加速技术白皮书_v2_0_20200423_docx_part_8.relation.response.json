@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "web蜜罐系统:part_of:云waf检测防御模块",
+      "source": "web蜜罐系统",
+      "relation": "part_of",
+      "target": "云waf检测防御模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "WEB蜜罐系统包括云WAF检测防御模块、诱导模块、WEB蜜罐系统和大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜罐系统:part_of:诱导模块",
+      "source": "web蜜罐系统",
+      "relation": "part_of",
+      "target": "诱导模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "WEB蜜罐系统包括云WAF检测防御模块、诱导模块、WEB蜜罐系统和大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜罐系统:part_of:大数据分析模块",
+      "source": "web蜜罐系统",
+      "relation": "part_of",
+      "target": "大数据分析模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "WEB蜜罐系统包括云WAF检测防御模块、诱导模块、WEB蜜罐系统和大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "诱导模块:part_of:指定目录诱导",
+      "source": "诱导模块",
+      "relation": "part_of",
+      "target": "指定目录诱导",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "诱导方案主要分为两种模式，一种是“指定目录诱导”",
+      "category": "relation"
+    },
+    {
+      "id": "诱导模块:part_of:威胁设备诱导",
+      "source": "诱导模块",
+      "relation": "part_of",
+      "target": "威胁设备诱导",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "第二种诱捕方式为“威胁设备诱导”",
+      "category": "relation"
+    },
+    {
+      "id": "云waf检测防御模块:depends_on:ai模型",
+      "source": "云waf检测防御模块",
+      "relation": "depends_on",
+      "target": "ai模型",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "对访客发起的请求body体及响应数据通过AI模型+规则双引擎进行检测",
+      "category": "relation"
+    },
+    {
+      "id": "云waf检测防御模块:depends_on:规则双引擎",
+      "source": "云waf检测防御模块",
+      "relation": "depends_on",
+      "target": "规则双引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "对访客发起的请求body体及响应数据通过AI模型+规则双引擎进行检测",
+      "category": "relation"
+    },
+    {
+      "id": "规则双引擎:depends_on:cnnvd",
+      "source": "规则双引擎",
+      "relation": "depends_on",
+      "target": "cnnvd",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "模型及规则来源于多年的经验积累、国内外权威系统如CNNVD、CVE、OWASP等。",
+      "category": "relation"
+    },
+    {
+      "id": "规则双引擎:depends_on:cve",
+      "source": "规则双引擎",
+      "relation": "depends_on",
+      "target": "cve",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "模型及规则来源于多年的经验积累、国内外权威系统如CNNVD、CVE、OWASP等。",
+      "category": "relation"
+    },
+    {
+      "id": "规则双引擎:depends_on:owasp",
+      "source": "规则双引擎",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "模型及规则来源于多年的经验积累、国内外权威系统如CNNVD、CVE、OWASP等。",
+      "category": "relation"
+    },
+    {
+      "id": "威胁设备诱导:depends_on:ip",
+      "source": "威胁设备诱导",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "云WAF检测模块判断某IP请求中是否有攻击风险",
+      "category": "relation"
+    },
+    {
+      "id": "威胁设备诱导:depends_on:恶意扫描",
+      "source": "威胁设备诱导",
+      "relation": "depends_on",
+      "target": "恶意扫描",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "检测其是否进行了恶意扫描或恶意攻击",
+      "category": "relation"
+    },
+    {
+      "id": "威胁设备诱导:depends_on:webshell",
+      "source": "威胁设备诱导",
+      "relation": "depends_on",
+      "target": "webshell",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "有对Webshell进行访问等类型的高危动作均会被识别为高风险攻击",
+      "category": "relation"
+    },
+    {
+      "id": "云waf检测防御模块:depends_on:阻断",
+      "source": "云waf检测防御模块",
+      "relation": "depends_on",
+      "target": "阻断",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 8]",
+      "context": "主要用来检测访客访问是否有攻击行为，需要进行阻断等。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1555,
+    "output_tokens": 743,
+    "total_tokens": 2298,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3516,
+    "finish_reason": "stop"
+  }
+}

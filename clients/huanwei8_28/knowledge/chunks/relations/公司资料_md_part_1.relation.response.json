@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "安徽环城科技有限公司:is_a:大数据应用服务商",
+      "source": "安徽环城科技有限公司",
+      "relation": "is_a",
+      "target": "大数据应用服务商",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 1]",
+      "context": "环城科技是一家专注于城乡人居环境治理的大数据应用服务商。",
+      "category": "relation"
+    },
+    {
+      "id": "安徽环城科技有限公司:depends_on:人工智能",
+      "source": "安徽环城科技有限公司",
+      "relation": "depends_on",
+      "target": "人工智能",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 1]",
+      "context": "深度融合人工智能、物联网、机器学习、云计算、行为AI 等多维技术矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "安徽环城科技有限公司:depends_on:物联网",
+      "source": "安徽环城科技有限公司",
+      "relation": "depends_on",
+      "target": "物联网",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 1]",
+      "context": "深度融合人工智能、物联网、机器学习、云计算、行为AI 等多维技术矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "安徽环城科技有限公司:depends_on:机器学习",
+      "source": "安徽环城科技有限公司",
+      "relation": "depends_on",
+      "target": "机器学习",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 1]",
+      "context": "深度融合人工智能、物联网、机器学习、云计算、行为AI 等多维技术矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "安徽环城科技有限公司:depends_on:云计算",
+      "source": "安徽环城科技有限公司",
+      "relation": "depends_on",
+      "target": "云计算",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 1]",
+      "context": "深度融合人工智能、物联网、机器学习、云计算、行为AI 等多维技术矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "安徽环城科技有限公司:depends_on:行为ai",
+      "source": "安徽环城科技有限公司",
+      "relation": "depends_on",
+      "target": "行为ai",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 1]",
+      "context": "深度融合人工智能、物联网、机器学习、云计算、行为AI 等多维技术矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "安徽环城科技有限公司:depends_on:算法模型",
+      "source": "安徽环城科技有限公司",
+      "relation": "depends_on",
+      "target": "算法模型",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 1]",
+      "context": "建立算法模型，深度融合人工智能、物联网、机器学习、云计算、行为AI 等多维技术矩阵",
+      "category": "relation"
+    },
+    {
+      "id": "城乡人居环境治理:part_of:城市管家",
+      "source": "城乡人居环境治理",
+      "relation": "part_of",
+      "target": "城市管家",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 1]",
+      "context": "实现城乡人居环境管理数据应用覆盖，包含城市管家、道路保洁、垃圾收转运、垃圾转运、农环农厕管理等。",
+      "category": "relation"
+    },
+    {
+      "id": "城乡人居环境治理:part_of:道路保洁",
+      "source": "城乡人居环境治理",
+      "relation": "part_of",
+      "target": "道路保洁",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 1]",
+      "context": "实现城乡人居环境管理数据应用覆盖，包含城市管家、道路保洁、垃圾收转运、垃圾转运、农环农厕管理等。",
+      "category": "relation"
+    },
+    {
+      "id": "城乡人居环境治理:part_of:垃圾收转运",
+      "source": "城乡人居环境治理",
+      "relation": "part_of",
+      "target": "垃圾收转运",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 1]",
+      "context": "实现城乡人居环境管理数据应用覆盖，包含城市管家、道路保洁、垃圾收转运、垃圾转运、农环农厕管理等。",
+      "category": "relation"
+    },
+    {
+      "id": "城乡人居环境治理:part_of:垃圾转运",
+      "source": "城乡人居环境治理",
+      "relation": "part_of",
+      "target": "垃圾转运",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 1]",
+      "context": "实现城乡人居环境管理数据应用覆盖，包含城市管家、道路保洁、垃圾收转运、垃圾转运、农环农厕管理等。",
+      "category": "relation"
+    },
+    {
+      "id": "城乡人居环境治理:part_of:农环农厕管理",
+      "source": "城乡人居环境治理",
+      "relation": "part_of",
+      "target": "农环农厕管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 1]",
+      "context": "实现城乡人居环境管理数据应用覆盖，包含城市管家、道路保洁、垃圾收转运、垃圾转运、农环农厕管理等。",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:算法模型",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "算法模型",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 1]",
+      "context": "看看我们的系统是如何精确定位每一辆车、监控每一滴油、核实每一位保洁员出勤情况的。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1331,
+    "output_tokens": 727,
+    "total_tokens": 2058,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3500,
+    "finish_reason": "stop"
+  }
+}

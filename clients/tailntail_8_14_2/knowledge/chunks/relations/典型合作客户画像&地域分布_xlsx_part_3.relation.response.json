@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "宠物喂水器:synonym_of:宠物喂食器",
+      "source": "宠物喂水器",
+      "relation": "synonym_of",
+      "target": "宠物喂食器",
+      "confidence": "low",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂水器:part_of:合作品类",
+      "source": "宠物喂水器",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "宠物喂食器:part_of:合作品类",
+      "source": "宠物喂食器",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "除味器:part_of:合作品类",
+      "source": "除味器",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶:part_of:合作品类",
+      "source": "储粮桶",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "relation"
+    },
+    {
+      "id": "亚马逊:part_of:客户类型",
+      "source": "亚马逊",
+      "relation": "part_of",
+      "target": "客户类型",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "客户类型：主要写客户销货的方式（亚马逊、线下连锁宠物店等等）",
+      "category": "relation"
+    },
+    {
+      "id": "线下连锁宠物店:part_of:客户类型",
+      "source": "线下连锁宠物店",
+      "relation": "part_of",
+      "target": "客户类型",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "客户类型：主要写客户销货的方式（亚马逊、线下连锁宠物店等等）",
+      "category": "relation"
+    },
+    {
+      "id": "美国:part_of:销往国家",
+      "source": "美国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "德国:part_of:销往国家",
+      "source": "德国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "英国:part_of:销往国家",
+      "source": "英国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "韩国:part_of:销往国家",
+      "source": "韩国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    },
+    {
+      "id": "加拿大:part_of:销往国家",
+      "source": "加拿大",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "medium",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 3]",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 927,
+    "output_tokens": 653,
+    "total_tokens": 1580,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3780,
+    "finish_reason": "stop"
+  }
+}

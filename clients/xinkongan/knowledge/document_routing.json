@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "input_sections": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\chunks\\text_sections.json",
+  "routed_sections": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\chunks\\routed_text_sections.json",
+  "summary": {
+    "full": 2,
+    "brief": 0,
+    "fallback_full": 0
+  },
+  "documents": [
+    {
+      "source_file": "新空安画册.pdf",
+      "title": "新空安画册",
+      "input_sections": 123,
+      "output_sections": 123,
+      "mode": "full",
+      "document_type": "company brochure",
+      "brief": "",
+      "evidence": [],
+      "reason": "The document is a comprehensive company brochure that introduces the company, its products, technology, and various application scenarios. It contains detailed explanations of the platform, solutions, and multiple case studies, making it valuable for its explanatory content and individual entries.",
+      "decision_source": "llm"
+    },
+    {
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx",
+      "title": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版",
+      "input_sections": 1,
+      "output_sections": 1,
+      "mode": "full",
+      "document_type": "事实清单与资料补充需求",
+      "brief": "",
+      "evidence": [],
+      "reason": "该文档是用于GEO内容建设的事实清单与资料补充需求，包含企业基础信息、核心产品体系、软件著作权列表等大量具体条目，价值在于提供可复用的详细事实数据，而非单一记录，因此选择full模式。",
+      "decision_source": "llm"
+    }
+  ]
+}

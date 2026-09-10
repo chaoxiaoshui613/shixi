@@ -1,0 +1,210 @@
+{
+  "edges": [
+    {
+      "id": "24ccc0d4",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_attribute",
+      "target": "水泵噪音≤25db",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "C04不锈钢饮水机为水泵噪音；第3列为≤25dB",
+      "category": "attribute",
+      "raw_target": "水泵噪音≤25dB"
+    },
+    {
+      "id": "f1ac89e1",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "无刷直流电机",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "与泵厂联合开发，无刷直流电机+减震结构，低于行业主流10dB",
+      "category": "architecture",
+      "raw_target": "无刷直流电机"
+    },
+    {
+      "id": "670d00db",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "减震结构",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "与泵厂联合开发，无刷直流电机+减震结构，低于行业主流10dB",
+      "category": "architecture",
+      "raw_target": "减震结构"
+    },
+    {
+      "id": "e07e086b",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_attribute",
+      "target": "水泵寿命≥100000h,良率95%",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "C04不锈钢饮水机为水泵寿命；第3列为≥100000h，良率95%",
+      "category": "attribute",
+      "raw_target": "水泵寿命≥100000h，良率95%"
+    },
+    {
+      "id": "224c989a",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "内卷边工艺",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "不锈钢桶桶身使用内卷边工艺；为了外观更美观，行业首创内卷边工艺",
+      "category": "architecture",
+      "raw_target": "内卷边工艺"
+    },
+    {
+      "id": "a16aa5b8",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_attribute",
+      "target": "余氯去除率≥90%,3-4周衰减≤10%",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "C04不锈钢饮水机为滤芯过滤效果；第3列为余氯去除率≥90%，3-4周衰减≤10%",
+      "category": "attribute",
+      "raw_target": "余氯去除率≥90%，3-4周衰减≤10%"
+    },
+    {
+      "id": "cea21041",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "活性炭+pp棉复合滤芯",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "活性炭+PP棉复合滤芯，余氯去除率初始约80%，2周后衰减至50%以下",
+      "category": "architecture",
+      "raw_target": "活性炭+PP棉复合滤芯"
+    },
+    {
+      "id": "cfff9d00",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_attribute",
+      "target": "优化滤材配比与流道设计",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "优化滤材配比与流道设计，延长有效过滤周期",
+      "category": "attribute",
+      "raw_target": "优化滤材配比与流道设计"
+    },
+    {
+      "id": "cee04b4f",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "has_attribute",
+      "target": "水泵噪音≤26db",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "C019素洁净污分离饮水机为水泵噪音；第3列为≤26dB",
+      "category": "attribute",
+      "raw_target": "水泵噪音≤26dB"
+    },
+    {
+      "id": "e1dd12bd",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "uses",
+      "target": "净污分离",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "污水箱与净水箱物理分离，互不串流",
+      "category": "architecture",
+      "raw_target": "净污分离"
+    },
+    {
+      "id": "86a6c009",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "has_attribute",
+      "target": "0滤芯设计,物理结构过滤",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "0滤芯设计，物理结构过滤；消除滤芯寿命不可控痛点",
+      "category": "attribute",
+      "raw_target": "0滤芯设计，物理结构过滤"
+    },
+    {
+      "id": "b6b7dbe7",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "uses",
+      "target": "污水箱",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "污水箱与净水箱物理分离，互不串流",
+      "category": "architecture",
+      "raw_target": "污水箱"
+    },
+    {
+      "id": "3ad8c357",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "uses",
+      "target": "净水箱",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "污水箱与净水箱物理分离，互不串流",
+      "category": "architecture",
+      "raw_target": "净水箱"
+    },
+    {
+      "id": "4b919081",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "uses",
+      "target": "物理结构过滤",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "0滤芯设计，物理结构过滤",
+      "category": "architecture",
+      "raw_target": "物理结构过滤"
+    },
+    {
+      "id": "db573077",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_attribute",
+      "target": "行业首创内卷边工艺",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "为了外观更美观，行业首创内卷边工艺",
+      "category": "attribute",
+      "raw_target": "行业首创内卷边工艺"
+    },
+    {
+      "id": "e5105270",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_attribute",
+      "target": "低于行业主流10db",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "与泵厂联合开发，无刷直流电机+减震结构，低于行业主流10dB",
+      "category": "attribute",
+      "raw_target": "低于行业主流10dB"
+    },
+    {
+      "id": "974a68b2",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_attribute",
+      "target": "实测寿命翻倍",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "行业标称虚标严重，我司联合泵厂定制开发，实测寿命翻倍",
+      "category": "attribute",
+      "raw_target": "实测寿命翻倍"
+    },
+    {
+      "id": "b2f4ee54",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "has_attribute",
+      "target": "彻底隔离回流水污染",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "行业通病是回流水污染净水，我司彻底隔离",
+      "category": "attribute",
+      "raw_target": "彻底隔离回流水污染"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2299,
+    "output_tokens": 1331,
+    "total_tokens": 3630,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7468,
+    "finish_reason": "stop"
+  }
+}

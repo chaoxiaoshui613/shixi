@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "P9-K-1--078381ca",
+      "source": "p9-k-1",
+      "relation": "complies_with",
+      "target": "iec_61000-4-5_en_61000-4-5",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Surge Immunity Test Result HU为Standard；第2列为IEC 61000-4-5 EN 61000-4-5。",
+      "category": "compliance"
+    },
+    {
+      "id": "P9-K-1--8d767549",
+      "source": "p9-k-1",
+      "relation": "complies_with",
+      "target": "iec_61000-4-6_en_61000-4-6",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Injected Currents Susceptibility Test Results为Standard；第2列为IEC 61000-4-6 EN 61000-4-6。",
+      "category": "compliance"
+    },
+    {
+      "id": "P9-K-1--e40d8b66",
+      "source": "p9-k-1",
+      "relation": "complies_with",
+      "target": "iec_61000-4-11_en_61000-4-11",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage Dips And Interruptions Test Results为Standard Applicant；第2列为IEC 61000-4-11 EN 61000-4-11 Dongguan Eursin Pet Electionic Technology Co.,Ltd.。",
+      "category": "compliance"
+    },
+    {
+      "id": "P9-K-1--22325aed",
+      "source": "p9-k-1",
+      "relation": "has_capability",
+      "target": "通过浪涌抗扰度测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Surge Immunity Test Result HU为HUHUTHUT；第2列为+；第3列为90°；第4列为5；第5列为1.0；第6列为PASS；第7列为」。",
+      "category": "capability"
+    },
+    {
+      "id": "P9-K-1--06ea00d1",
+      "source": "p9-k-1",
+      "relation": "has_capability",
+      "target": "通过注入电流敏感度测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Injected Currents Susceptibility Test Results为0.15~230；第2列为AC Mains；第3列为3V；第4列为A；第5列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "P9-K-1--28db3ea0",
+      "source": "p9-k-1",
+      "relation": "has_capability",
+      "target": "通过电压暂降和中断测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage Dips And Interruptions Test Results为40；第2列为% Uτ 60；第3列为10P；第4列为12P；第5列为C；第6列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "P9-K-1--28db3ea0",
+      "source": "p9-k-1",
+      "relation": "has_capability",
+      "target": "通过电压暂降和中断测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage Dips And Interruptions Test Results为70；第3列为25P；第4列为60P；第5列为C；第6列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "P9-K-1--28db3ea0",
+      "source": "p9-k-1",
+      "relation": "has_capability",
+      "target": "通过电压暂降和中断测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage Dips And Interruptions Test Results为0；第2列为30 100；第3列为0.5P；第4列为0.6P；第5列为LU C；第6列为PASS HU。",
+      "category": "capability"
+    },
+    {
+      "id": "CIT-10--07c0ec87",
+      "source": "cit-10",
+      "relation": "used_in",
+      "target": "注入电流敏感度测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Injected Currents Susceptibility Test Results为Remark: HUT HUHUT H HUT HU1. Modulation Signal:1kHz 80% AM2. Measurement Equipment :Simulator: CIT-10 (FRANKONIA)CDN : CDN-M2 (SWITZERLAND EMTEST)CDN-M3 (SWITZERLAND EMTEST)。",
+      "category": "use_case"
+    },
+    {
+      "id": "CDN-M2--1ad4e619",
+      "source": "cdn-m2",
+      "relation": "used_in",
+      "target": "注入电流敏感度测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Injected Currents Susceptibility Test Results为Remark: HUT HUHUT H HUT HU1. Modulation Signal:1kHz 80% AM2. Measurement Equipment :Simulator: CIT-10 (FRANKONIA)CDN : CDN-M2 (SWITZERLAND EMTEST)CDN-M3 (SWITZERLAND EMTEST)。",
+      "category": "use_case"
+    },
+    {
+      "id": "CDN-M3--de725e23",
+      "source": "cdn-m3",
+      "relation": "used_in",
+      "target": "注入电流敏感度测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Injected Currents Susceptibility Test Results为Remark: HUT HUHUT H HUT HU1. Modulation Signal:1kHz 80% AM2. Measurement Equipment :Simulator: CIT-10 (FRANKONIA)CDN : CDN-M2 (SWITZERLAND EMTEST)CDN-M3 (SWITZERLAND EMTEST)。",
+      "category": "use_case"
+    },
+    {
+      "id": "CIT-10--46b5cb56",
+      "source": "cit-10",
+      "relation": "part_of",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Simulator: CIT-10 (FRANKONIA)",
+      "category": "architecture"
+    },
+    {
+      "id": "CDN-M2--13e55a8b",
+      "source": "cdn-m2",
+      "relation": "part_of",
+      "target": "emtest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "CDN : CDN-M2 (SWITZERLAND EMTEST)",
+      "category": "architecture"
+    },
+    {
+      "id": "CDN-M3--941268c5",
+      "source": "cdn-m3",
+      "relation": "part_of",
+      "target": "emtest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "CDN-M3 (SWITZERLAND EMTEST)",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--cb9a2bbf",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "test_engineer:kelly_chen",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Surge Immunity Test Result HU为Test Engineer；第2列为kelly chen；第3列为Test Voltage；第4列为DC。",
+      "category": "contact"
+    },
+    {
+      "id": "P9-K-1--cb9a2bbf",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "test_engineer:kelly_chen",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Injected Currents Susceptibility Test Results为Test Engineer；第2列为kelly chen；第3列为Test Voltage；第4列为DC。",
+      "category": "contact"
+    },
+    {
+      "id": "P9-K-1--cb9a2bbf",
+      "source": "p9-k-1",
+      "relation": "has_contact",
+      "target": "test_engineer:kelly_chen",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Voltage Dips And Interruptions Test Results为Test Engineer；第2列为kelly chen；第4列为Test Voltage DC。",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 4016,
+    "output_tokens": 1525,
+    "total_tokens": 5541,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7593,
+    "finish_reason": "stop"
+  }
+}

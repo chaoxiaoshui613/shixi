@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "button:part_of:pcb",
+      "source": "button",
+      "relation": "part_of",
+      "target": "pcb",
+      "confidence": "low",
+      "source_file": "ROHS报告.pdf [part 4]",
+      "context": "表格中Button和PCB均为送检样品的部件名称，但未明确说明Button是PCB的组成部分，仅从产品结构推断。",
+      "category": "relation"
+    },
+    {
+      "id": "ic:part_of:pcb",
+      "source": "ic",
+      "relation": "part_of",
+      "target": "pcb",
+      "confidence": "low",
+      "source_file": "ROHS报告.pdf [part 4]",
+      "context": "表格中IC和PCB均为送检样品的部件名称，但未明确说明IC是PCB的组成部分，仅从产品结构推断。",
+      "category": "relation"
+    },
+    {
+      "id": "diode:part_of:pcb",
+      "source": "diode",
+      "relation": "part_of",
+      "target": "pcb",
+      "confidence": "low",
+      "source_file": "ROHS报告.pdf [part 4]",
+      "context": "表格中Diode和PCB均为送检样品的部件名称，但未明确说明Diode是PCB的组成部分，仅从产品结构推断。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1813,
+    "output_tokens": 212,
+    "total_tokens": 2025,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2250,
+    "finish_reason": "stop"
+  }
+}

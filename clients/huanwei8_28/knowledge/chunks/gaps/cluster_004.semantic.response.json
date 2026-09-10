@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_004",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_004______0",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "月度考核的具体考核指标有哪些？例如，覆盖率、额定次数和实际完成情况分别如何量化，考核结果如何影响绩效或奖惩？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '月度考核' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____1",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "覆盖率的具体计算公式是什么？它基于哪些数据源（如车辆轨迹、传感器数据）计算，以及考核周期内如何统计？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '覆盖率' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______2",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "额定次数是如何确定的？是否根据路段类型、季节或历史数据动态调整，以及不同标段的额定次数有何差异？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '额定次数' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004________3",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "实际完成情况如何记录和验证？是否依赖车辆传感器、摄像头或人工上报，以及如何处理数据缺失或异常？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实际完成情况' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004__________4",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "三位一体工作模式中车辆端、云计算后台和智慧化大屏之间如何协同工作？数据流和指令流的具体路径是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '三位一体工作模式' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____5",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "探测器具体能检测哪些参数（如垃圾满溢、温度、湿度）？其数据如何传输至云平台，以及探测器的精度和维护要求是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '探测器' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____6",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "垃圾桶上的传感器具体类型有哪些（如超声波、红外）？它们如何触发告警，以及电池寿命和更换周期是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '传感器' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____7",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "摄像头的分辨率、夜视能力、存储方式等关键参数是什么？视频数据如何用于作业监管和事件追溯？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '摄像头' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______8",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "云图模块在实际操作中如何帮助管理人员监控作业进度？它支持哪些交互操作（如缩放、筛选、实时更新）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云图模块' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______9",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "车辆围栏的边界是如何定义的？是否支持动态调整，以及围栏内外的车辆行为如何被监控和告警？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '车辆围栏' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____10",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "标段的划分标准是什么？是否基于道路等级、保洁难度或行政区划，以及标段之间如何衔接？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '标段' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______11",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "车辆点位的更新频率是多少？定位精度如何，以及点位数据如何用于车辆围栏的判定？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '车辆点位' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______12",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "作业云图如何展示作业进度？它是否支持按时间、路段或车辆筛选，以及如何与其他模块（如月度考核）联动？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业云图' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______13",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "保洁路段的优先级如何确定？是否根据人流量、季节或特殊事件调整，以及路段信息如何更新？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '保洁路段' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______14",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "完成趟数的统计口径是什么？是否包括部分完成或返工的情况，以及数据来源是自动记录还是人工确认？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '完成趟数' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______15",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "保洁趟数的目标值如何设定？是否与额定次数一致，以及如何衡量趟数的质量而不只是数量？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '保洁趟数' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______16",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "选机路段功能如何帮助用户选择特定路段查看作业详情？它支持哪些筛选条件（如时间、车辆、状态）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '选机路段' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______17",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "作业详情包含哪些具体信息（如开始时间、结束时间、作业轨迹、异常事件）？这些信息如何生成和存储？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业详情' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______18",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "细分模块具体分析哪些数据问题？例如，是否包括效率分析、异常检测或趋势预测，以及分析结果如何呈现？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '细分模块' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______19",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "智慧交通与当前系统（如车辆调度、实时监控）有何具体关联？系统如何融入智慧交通的整体架构？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智慧交通' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______20",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "环境监测数据（如空气质量、噪音）如何与作业管理结合？是否用于优化保洁计划或评估效果？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环境监测' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______21",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "工业互联技术（如工业物联网、边缘计算）如何应用于本系统？是否涉及设备互联或数据集成？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '工业互联' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_________22",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "本系统在长三角智慧城市中扮演什么角色？是否与其他城市系统（如交通、环保）有数据共享或协同？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '长三角智慧城市' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______23",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "系统如何支持低碳城市目标？例如，是否通过优化路线减少油耗，或通过监测数据减少资源浪费？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '低碳城市' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______24",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "实时视频的抓拍、对讲和驾驶行为分析具体如何实现？视频数据如何存储和检索，以及隐私保护措施是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实时视频' in cluster 'cluster_004'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1716,
+    "output_tokens": 1311,
+    "total_tokens": 3027,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10515
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_025",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_025________0",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "分组清理缓存支持哪些分组维度（如按域名、目录、URL前缀）？清理时是仅清除指定分组的缓存还是同时影响相关分组？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分组清理缓存' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______1",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "清理缓存操作在CDN节点上是如何执行的？是直接删除缓存文件还是通过标记失效？清理后首次请求是否会触发回源？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '清理缓存' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______2",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "整站刷新是否支持定时任务或自动化触发？刷新整个网站缓存通常需要多长时间？对源站和CDN节点会产生哪些影响？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '整站刷新' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______3",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "删除分组时，该分组下的缓存内容如何处理？是自动清理还是保留？删除操作是否可撤销？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '删除分组' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______4",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "预热刷新支持哪些预热方式（如URL列表、目录、正则表达式）？预热任务是否有并发限制或速率控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '预热刷新' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______5",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "缓存预热支持哪些内容类型（如静态文件、动态页面、API响应）？预热后缓存的有效期是多久？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '缓存预热' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______6",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "统计报表支持哪些时间粒度和自定义时间范围？是否支持导出为CSV或Excel格式？报表数据可以保留多长时间？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统计报表' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______7",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "流量带宽指标中，带宽峰值是如何计算的（如5分钟平均、1分钟峰值）？是否区分国内和国际流量？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '流量带宽' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025________8",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "命中缓存流量的统计口径是什么？是否包含边缘节点和中间层节点的命中流量？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '命中缓存流量' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_______9",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "回源总流量是否包括所有回源请求（如缓存未命中、缓存刷新、预热）？是否区分HTTP和HTTPS回源？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源总流量' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_cdn___10",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "CDN流量是否包括边缘节点和中间层节点的所有流量？是否区分上行和下行流量？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CDN流量' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______11",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "带宽峰值是否按节点单独统计还是全局汇总？是否支持按域名或分组查看带宽峰值？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '带宽峰值' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______12",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "访问分析中的总请求数是否包含所有HTTP/HTTPS请求？是否排除健康检查或监控请求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '访问分析' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______13",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "总请求数是否包括缓存命中和未命中的请求？是否区分边缘节点和中间层节点的请求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '总请求数' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_______14",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "加速请求数具体指哪些请求？是否包括动态加速和静态加速？如何区分加速请求和非加速请求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加速请求数' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025___ip___15",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "独立IP个数是基于客户端IP还是边缘节点IP？是否支持IPv4和IPv6统计？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '独立IP个数' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_______16",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "页面浏览量的统计口径是什么？是否包括AJAX请求或SPA页面路由变化？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '页面浏览量' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025______17",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "请求分布是否支持按地域（如省份、国家）统计？是否支持按时间段（如小时、天）查看分布变化？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '请求分布' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_______18",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "浏览器分布统计基于User-Agent解析，是否支持自定义浏览器分类规则？是否包含移动端浏览器？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '浏览器分布' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_isp___19",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "ISP分布统计覆盖哪些运营商（如电信、联通、移动）？是否支持按地域细分ISP？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISP分布' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025________20",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "操作系统分布是否区分桌面和移动操作系统？是否支持自定义操作系统分类？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '操作系统分布' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_______21",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "状态码分析是否区分边缘节点和源站返回的状态码？是否支持按域名或分组筛选状态码？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '状态码分析' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_______22",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "状态码总数是否包括所有HTTP状态码（如1xx、2xx、3xx、4xx、5xx）？是否支持按状态码类别查看？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '状态码总数' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_______23",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "错误码总数具体包含哪些状态码（如4xx、5xx）？是否区分客户端错误和服务器错误？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '错误码总数' in cluster 'cluster_025'"
+    },
+    {
+      "id": "semantic_cluster_025_____24",
+      "gap_id": "semantic_cluster_025_cluster_025",
+      "question": "错误率的计算公式是什么？是错误码总数除以总请求数还是仅除以成功请求数？是否区分不同错误类型？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '错误率' in cluster 'cluster_025'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1489,
+    "output_tokens": 1271,
+    "total_tokens": 2760,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11187
+  }
+}

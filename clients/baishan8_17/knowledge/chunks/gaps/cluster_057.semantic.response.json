@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_057",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_057_cnnvd_0",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What specific vulnerability data fields does CNNVD provide (e.g., CVSS scores, affected versions, patch information) and how frequently is it updated?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CNNVD' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_shcert_1",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What is the exact relationship between SHCERT and CNCERT/CC, and what specific services does SHCERT provide to organizations in the Shanghai region?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SHCERT' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_cdn_2",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the key performance metrics (e.g., latency reduction, cache hit ratio, throughput) and security features (e.g., DDoS mitigation, WAF) of Baishan Cloud's CDN offering?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CDN' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_cve_3",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "How does CVE numbering relate to other vulnerability databases like CNNVD and CNVD, and what is the process for assigning a CVE ID?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CVE' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_ua_4",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What specific information can be extracted from a User-Agent string (e.g., browser type, version, OS, device type) and how is it used for device fingerprinting or bot detection?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'UA' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_ccrc_5",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the main functions of CCRC in cybersecurity review and market regulation, and how does it interact with other Chinese cybersecurity authorities?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CCRC' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_uuid_6",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "In what contexts are UUIDs used in the system (e.g., device identification, session tracking, log correlation) and what are the best practices for generating and managing them?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'UUID' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_tcp_7",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the key TCP parameters (e.g., window size, congestion control algorithms, retransmission timeout) that affect performance and reliability in high-latency or lossy networks?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_owasp_8",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "Which OWASP projects (e.g., Top 10, ASVS, ZAP) are most relevant to web application security testing, and how do they map to compliance standards like ISO 27001?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OWASP' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_ads_9",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the specific DDoS mitigation techniques used by ADS (e.g., rate limiting, traffic scrubbing, behavioral analysis) and what is the maximum attack volume it can handle?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ADS' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_bgp_10",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "How is BGP used in DDoS mitigation (e.g., route blackholing, BGP Flowspec) and what are the risks of BGP hijacking and how can they be prevented?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'BGP' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_ospf_11",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "How does OSPF differ from BGP in terms of use cases, scalability, and convergence speed, and in what network scenarios is OSPF preferred?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OSPF' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_http2_12",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the key performance benefits of HTTP/2 (e.g., multiplexing, header compression, server push) and what are the common implementation challenges or security considerations?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTP2' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_saas_13",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the typical deployment models for SaaS in cybersecurity (e.g., cloud-based WAF, SIEM) and what are the key considerations for data privacy and compliance?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SaaS' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_bot_14",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the common types of malicious bots (e.g., credential stuffing, web scraping, DDoS bots) and what techniques are used to detect and mitigate them?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Bot' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_ipv4_15",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the main challenges of IPv4 exhaustion and how does IPv6 transition mechanisms (e.g., NAT64, tunneling) work in practice?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IPv4' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_ipv6_16",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the key features of IPv6 (e.g., larger address space, auto-configuration, security improvements) and what are the common deployment challenges?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IPv6' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_http_17",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the main differences between HTTP/1.1 and HTTP/2 in terms of performance and security, and what are the common HTTP security headers?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTP' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_https_18",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the key components of HTTPS (e.g., TLS handshake, certificate validation, cipher suites) and what are the best practices for configuring HTTPS on web servers?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTPS' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_sni_19",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "How is SNI used in TLS to enable hosting multiple HTTPS sites on a single IP address, and what are the privacy implications of SNI (e.g., SNI encryption)?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SNI' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_ocsp_20",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "How does OCSP work for certificate revocation checking, and what are the alternatives (e.g., OCSP stapling, CRL) and their performance/security trade-offs?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OCSP' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_dns_21",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the common DNS record types (e.g., A, AAAA, CNAME, MX, TXT) and how do DNS security extensions (DNSSEC) work to prevent spoofing?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DNS' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_hsts_22",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "How does HSTS work to enforce HTTPS, what are the preload lists, and what are the risks of misconfiguration (e.g., HSTS errors)?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HSTS' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_tls_23",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the main TLS versions (1.2, 1.3) and their differences in security and performance, and what are the recommended cipher suites and key exchange algorithms?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TLS' in cluster 'cluster_057'"
+    },
+    {
+      "id": "semantic_cluster_057_iso27001_24",
+      "gap_id": "semantic_cluster_057_cluster_057",
+      "question": "What are the key requirements of ISO 27001 for information security management, and how does it relate to other standards like NIST CSF or GDPR?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO27001' in cluster 'cluster_057'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1068,
+    "output_tokens": 1483,
+    "total_tokens": 2551,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11641
+  }
+}

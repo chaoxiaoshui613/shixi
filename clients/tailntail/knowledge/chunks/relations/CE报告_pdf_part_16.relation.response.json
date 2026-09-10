@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "ce:depends_on:standard",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "CE认证需要依据相关标准进行测试，如EN 55014-1: 2017等。",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:standard",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "EMISSION (EN 55014-1: 2017)为Conducted disturbanceat mains terminals；第2列为EN 55014-1: 2017。",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:standard",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "IMMUNITY (EN 55014-2: 2015)为Description of Test Item；第2列为Basic Standard。",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "第4列为Results，表示测试完成后得到的结论或数据。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "第4列为PASS，表示测试结果判定为通过。",
+      "category": "relation"
+    },
+    {
+      "id": "na:is_a:testresult",
+      "source": "na",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "第4列为N/A，表示不适用标记。",
+      "category": "relation"
+    },
+    {
+      "id": "electrostaticdischargeesd:is_a:immunity",
+      "source": "electrostaticdischargeesd",
+      "relation": "is_a",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "Electrostatic discharge (ESD)属于IMMUNITY (EN 55014-2: 2015)测试项目。",
+      "category": "relation"
+    },
+    {
+      "id": "performancecriteria:depends_on:immunity",
+      "source": "performancecriteria",
+      "relation": "depends_on",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "第3列为PerformanceCriteria，用于评估设备在电磁兼容测试中的性能等级。",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:standard",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 16]",
+      "context": "第3列为Limits，标准规定的骚扰限值。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1615,
+    "output_tokens": 476,
+    "total_tokens": 2091,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3532,
+    "finish_reason": "stop"
+  }
+}

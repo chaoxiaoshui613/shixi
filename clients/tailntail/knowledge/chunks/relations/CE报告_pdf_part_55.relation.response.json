@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "reading:depends_on:freq",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "表格中Frequency列与Reading列对应，每个频率对应一个读数",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:freq",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "表格中Frequency列与Correct列对应，每个频率对应一个校正因子",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:reading",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Result列由Reading和Correct计算得出，即测量值=读数+校正因子",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:correct",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Result列由Reading和Correct计算得出，即测量值=读数+校正因子",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:measure-ment",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Margin列由Result和Limit计算得出，即余量=测量值-限值",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:limit",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Margin列由Result和Limit计算得出，即余量=测量值-限值",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:is_a:remark",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Remark列标注QP，表示准峰值检测器",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:remark",
+      "source": "average",
+      "relation": "is_a",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Remark列标注AVG，表示平均值检测器",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:measure-ment",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "传导发射测量中，测量值用于评估发射水平",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:limit",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "发射测量结果与限值比较以判断合规性",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Test Model: P9-K-1，表明被测设备型号为P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "neutral:part_of:line",
+      "source": "neutral",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Pol: Neutral，表示在中性线上进行测量，属于电源线测试",
+      "category": "relation"
+    },
+    {
+      "id": "rh:depends_on:test",
+      "source": "rh",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Environmental Conditions: 53.7% RH，环境条件影响测试",
+      "category": "relation"
+    },
+    {
+      "id": "dc:depends_on:test",
+      "source": "dc",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 55]",
+      "context": "Test Voltage: DC，测试电压类型为直流",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2445,
+    "output_tokens": 777,
+    "total_tokens": 3222,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4546,
+    "finish_reason": "stop"
+  }
+}

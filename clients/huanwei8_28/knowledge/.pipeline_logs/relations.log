@@ -1,0 +1,75 @@
+$ C:\Users\galaxyleap\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\vm\tools\python\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\huanwei8_28 --resume --execute --force --model deepseek-v4-flash
+
+============================================================
+Relation Extraction — huanwei8_28
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Loaded graph: 228 entities, 308 edges
+
+[1/4] Building prompts...
+  22 prompt(s)
+       975 chars |  14 entities | 0913环卫基地宣传片.txt [part 1]
+       582 chars |  12 entities | 0913环卫基地宣传片.txt [part 2]
+       967 chars |  17 entities | 公司资料.md [part 1]
+       934 chars |  24 entities | 公司资料.md [part 2]
+       968 chars |  17 entities | 公司资料.md [part 3]
+       890 chars |  18 entities | 公司资料.md [part 4]
+     1,056 chars |  24 entities | 公司资料.md [part 5]
+       824 chars |  12 entities | 公司资料.md [part 6]
+       942 chars |  24 entities | 冯爱灵讲解视频2.txt
+       336 chars |  13 entities | 小环物联推介4月9日.txt
+       787 chars |  29 entities | 汪俊讲解视频4.txt
+       608 chars |  32 entities | 王亚文讲解视频6(1).txt
+       982 chars |   5 entities | 环卫说-健康数据.txt [part 1]
+     1,012 chars |  14 entities | 环卫说-健康数据.txt [part 2]
+       814 chars |   9 entities | 环卫说-健康数据.txt [part 3]
+       771 chars |  29 entities | 环卫超脑V1.4.txt
+       960 chars |  31 entities | 胡灿讲解视频1(1).txt [part 1]
+       202 chars |   4 entities | 胡灿讲解视频1(1).txt [part 2]
+       992 chars |  16 entities | 解读车辆AI安全系统.txt [part 1]
+       858 chars |  14 entities | 解读车辆AI安全系统.txt [part 2]
+       757 chars |  32 entities | 许倩讲解视频3.txt
+       783 chars |  28 entities | 陈丽讲解视频5(1).txt
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/22] 0913环卫基地宣传片.txt [part 1] ... 16 relations (2233 tok, 4516ms)
+  [2/22] 0913环卫基地宣传片.txt [part 2] ... 12 relations (1746 tok, 3671ms)
+  [3/22] 公司资料.md [part 1] ... 13 relations (2058 tok, 3500ms)
+  [4/22] 公司资料.md [part 2] ... 20 relations (2700 tok, 5047ms)
+  [5/22] 公司资料.md [part 3] ... 8 relations (1962 tok, 3578ms)
+  [6/22] 公司资料.md [part 4] ... 11 relations (2058 tok, 3452ms)
+  [7/22] 公司资料.md [part 5] ... 19 relations (3042 tok, 5546ms)
+  [8/22] 公司资料.md [part 6] ... 6 relations (1711 tok, 2453ms)
+  [9/22] 冯爱灵讲解视频2.txt ... 18 relations (2417 tok, 4625ms)
+  [10/22] 小环物联推介4月9日.txt ... 10 relations (1427 tok, 2594ms)
+  [11/22] 汪俊讲解视频4.txt ... 24 relations (2684 tok, 5766ms)
+  [12/22] 王亚文讲解视频6(1).txt ... 28 relations (2944 tok, 6483ms)
+  [13/22] 环卫说-健康数据.txt [part 1] ... 5 relations (1368 tok, 1921ms)
+  [14/22] 环卫说-健康数据.txt [part 2] ... 15 relations (2159 tok, 3671ms)
+  [15/22] 环卫说-健康数据.txt [part 3] ... 7 relations (1533 tok, 2421ms)
+  [16/22] 环卫超脑V1.4.txt ... 33 relations (3170 tok, 7609ms)
+  [17/22] 胡灿讲解视频1(1).txt [part 1] ... 28 relations (2946 tok, 5733ms)
+  [18/22] 胡灿讲解视频1(1).txt [part 2] ... 5 relations (808 tok, 1266ms)
+  [19/22] 解读车辆AI安全系统.txt [part 1] ... 13 relations (2006 tok, 3859ms)
+  [20/22] 解读车辆AI安全系统.txt [part 2] ... 11 relations (1667 tok, 3202ms)
+  [21/22] 许倩讲解视频3.txt ... 28 relations (2771 tok, 5844ms)
+  [22/22] 陈丽讲解视频5(1).txt ... 24 relations (2688 tok, 5500ms)
+
+  Raw relations: 354
+
+[3/4] Deduplicating...
+  354 -> 322
+  [INFO] dropped 5 dated co-occurrence relation(s)
+
+[4/4] Merging into graph...
+
+  Graph: 228 entities, 625 edges (+317 new)
+
+--- Token / Cost ---
+  Input:    28,410
+  Output:   19,688
+  Total:    48,098
+  Cost:   0.11 (DeepSeek Flash 1/4 per M)
+  Time:   96s
+Done. -> knowledge_graph.json

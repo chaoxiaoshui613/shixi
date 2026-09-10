@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:is_a:emission",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "emission",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 58]",
+      "context": "第10列为QP。23.3℃, 53.7% RH为4；第3列为0.4351；第4列为8.89；第6列为19.32；第7列为28.21；第8列为47.50；第9列为-19.29；第10列为AVG。",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:emission",
+      "source": "average",
+      "relation": "is_a",
+      "target": "emission",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 58]",
+      "context": "第10列为AVG。23.3℃, 53.7% RH为3；第3列为0.4111；第4列为20.13；第6列为19.32；第7列为39.45；第8列为57.63；第9列为-18.18；第10列为QP。",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:line",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 58]",
+      "context": "A.1 POWER LINE CONDUCTED EMISSION MEASUREMENT 上文：.7% RH为2；第3列为0.2341；第4列为10.56；第6列为19.21；第7列为29.77；第8列为54.19；第9列为-24.42；第10列为AVG。",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:line",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 58]",
+      "context": "A.1 POWER LINE CONDUCTED EMISSION MEASUREMENT 上文：.7% RH为2；第3列为0.2341；第4列为10.56；第6列为19.21；第7列为29.77；第8列为54.19；第9列为-24.42；第10列为AVG。",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:rh",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "rh",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 58]",
+      "context": "23.3℃, 53.7% RH为3；第3列为0.4111；第4列为20.13；第6列为19.32；第7列为39.45；第8列为57.63；第9列为-18.18；第10列为QP。",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:rh",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "rh",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 58]",
+      "context": "23.3℃, 53.7% RH为4；第3列为0.4351；第4列为8.89；第6列为19.32；第7列为28.21；第8列为47.50；第9列为-19.29；第10列为AVG。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2219,
+    "output_tokens": 667,
+    "total_tokens": 2886,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3750,
+    "finish_reason": "stop"
+  }
+}

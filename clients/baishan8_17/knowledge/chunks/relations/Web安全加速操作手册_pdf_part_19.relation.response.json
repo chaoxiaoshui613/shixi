@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "精细化访问控制:depends_on:匹配字段",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "精准访问控制支持的匹配字段及逻辑，匹配字段为请求协议；字段描述为POST、PUT等访问云安全节点的请求协议",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:depends_on:匹配逻辑",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "匹配逻辑",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "精准访问控制支持的匹配字段及逻辑，匹配逻辑为属于不属于",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:请求协议",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "请求协议",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "匹配字段为请求协议；字段描述为POST、PUT等访问云安全节点的请求协议",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:设备类型",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "设备类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "匹配字段为设备类型；字段描述为访问云安全节点的终端应用类型",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:ip类型",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "ip类型",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "匹配字段为IP类型；字段描述为访问云安全节点的客户端IP的属性",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:后缀",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "后缀",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "匹配字段为后缀；字段描述为请求URL的文件名后缀",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:端口",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "匹配字段为服务端口；字段描述为请求的云安全节点的服务器端口",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:ip请求频率",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "ip请求频率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "匹配字段为IP请求频率单IP单URL请求频率；字段描述为客户端发出请求的频率",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:源响应状态码",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "源响应状态码",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "匹配字段为源响应状态码；字段描述为源服务器响应的请求状态码",
+      "category": "relation"
+    },
+    {
+      "id": "ip请求频率:depends_on:单ip单url请求频率",
+      "source": "ip请求频率",
+      "relation": "depends_on",
+      "target": "单ip单url请求频率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "匹配字段为IP请求频率单IP单URL请求频率；字段描述为客户端发出请求的频率客户端发出单个URL的",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制策略:depends_on:控制台",
+      "source": "精准访问控制策略",
+      "relation": "depends_on",
+      "target": "控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "针对七层提供精准化访问控制台，可以根据业务情况定制专有防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制策略:depends_on:防护策略",
+      "source": "精准访问控制策略",
+      "relation": "depends_on",
+      "target": "防护策略",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "针对七层提供精准化访问控制台，可以根据业务情况定制专有防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "管理规则:depends_on:处置方式",
+      "source": "管理规则",
+      "relation": "depends_on",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "用户可对已添加的规则进行暂停、启用、删除、刷新、优先级排序等操作、以及通过处置方式或者匹配条件进行搜索",
+      "category": "relation"
+    },
+    {
+      "id": "管理规则:depends_on:匹配条件",
+      "source": "管理规则",
+      "relation": "depends_on",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "用户可对已添加的规则进行暂停、启用、删除、刷新、优先级排序等操作、以及通过处置方式或者匹配条件进行搜索",
+      "category": "relation"
+    },
+    {
+      "id": "匹配记录:depends_on:统计报表",
+      "source": "匹配记录",
+      "relation": "depends_on",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "点击匹配记录按钮，将跳转至统计报表-精准访问控制页面，并默认筛选该规则的命中记录",
+      "category": "relation"
+    },
+    {
+      "id": "防ddos:depends_on:ddos攻击",
+      "source": "防ddos",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "体验版不支持防DDoS，如遇DDoS攻击，YUNDUN会将域名解析回源停止服务",
+      "category": "relation"
+    },
+    {
+      "id": "防ddos:depends_on:域名",
+      "source": "防ddos",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "如遇DDoS攻击，YUNDUN会将域名解析回源停止服务",
+      "category": "relation"
+    },
+    {
+      "id": "防ddos:depends_on:回源",
+      "source": "防ddos",
+      "relation": "depends_on",
+      "target": "回源",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "如遇DDoS攻击，YUNDUN会将域名解析回源停止服务",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全:depends_on:dns",
+      "source": "网络安全",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "基于DNS安全流量接管，隐藏源服务器IP",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全:depends_on:ip",
+      "source": "网络安全",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 19]",
+      "context": "基于DNS安全流量接管，隐藏源服务器IP",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1737,
+    "output_tokens": 1050,
+    "total_tokens": 2787,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5108,
+    "finish_reason": "stop"
+  }
+}

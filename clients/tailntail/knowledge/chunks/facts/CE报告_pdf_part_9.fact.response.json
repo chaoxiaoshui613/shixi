@@ -1,0 +1,772 @@
+{
+  "edges": [
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "Electricalfasttransi--c35f483e",
+      "source": "electricalfasttransienteft",
+      "relation": "requires",
+      "target": "level_2:1kv",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "requirement"
+    },
+    {
+      "id": "Electricalfasttransi--dd1987c7",
+      "source": "electricalfasttransienteft",
+      "relation": "requires",
+      "target": "performance_criterion_b",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.3.2.Performance criterion: B",
+      "category": "requirement"
+    },
+    {
+      "id": "Electricalfasttransi--d6c6eee0",
+      "source": "electricalfasttransienteft",
+      "relation": "requires",
+      "target": "test_duration_2_mins",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Both polarities of the test voltage should be applied during compliance test and the duration of the test is 2 mins.",
+      "category": "requirement"
+    },
+    {
+      "id": "Electricalfasttransi--07f1fe41",
+      "source": "electricalfasttransienteft",
+      "relation": "requires",
+      "target": "both_polarities_of_test_voltage",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Both polarities of the test voltage should be applied during compliance test and the duration of the test is 2 mins.",
+      "category": "requirement"
+    },
+    {
+      "id": "Electricalfasttransi--c65411b9",
+      "source": "electricalfasttransienteft",
+      "relation": "used_in",
+      "target": "ac_power_ports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "For input and output AC power ports: The EUT is connected to the power mains by using a coupling device which couples the EFT interference signal to AC power lines.",
+      "category": "use_case"
+    },
+    {
+      "id": "Electricalfasttransi--372bb4ba",
+      "source": "electricalfasttransienteft",
+      "relation": "used_in",
+      "target": "signal_lines_and_control_lines_ports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "For signal lines and control lines ports: No l/O ports. It's unnecessary to test.",
+      "category": "use_case"
+    },
+    {
+      "id": "Electricalfasttransi--8000ab09",
+      "source": "electricalfasttransienteft",
+      "relation": "used_in",
+      "target": "dc_output_line_ports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "For DC output line ports: No DC output ports. It's unnecessary to test",
+      "category": "use_case"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it.",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--07d9afb7",
+      "source": "eut",
+      "relation": "requires",
+      "target": "table_0.8_meter_high",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The EUT is put on the table which is 0.8 meter high above the ground.",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--4b922eed",
+      "source": "eut",
+      "relation": "requires",
+      "target": "reference_ground_plane",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This reference ground plane shall project beyond the EUT by at least 0.1m on all sides and the minimum distance between EUT and all other conductive structure, except the ground plane beneath the EUT, shall be more than 0.5m.",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--5c78354f",
+      "source": "eut",
+      "relation": "requires",
+      "target": "minimum_distance_0.5m_from_conductive_structures",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "the minimum distance between EUT and all other conductive structure, except the ground plane beneath the EUT, shall be more than 0.5m.",
+      "category": "requirement"
+    },
+    {
+      "id": "HorizontalCouplingPl--2444d458",
+      "source": "horizontalcouplingplane",
+      "relation": "requires",
+      "target": "at_least_10_single_discharges",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "At least 10 single discharges (in the most sensitive polarity) shall be applied at the front edge of each HCP opposite the center point of each unit (if applicable) of the EUT and 0.1m from the front of the EUT.",
+      "category": "requirement"
+    },
+    {
+      "id": "HorizontalCouplingPl--8f28792a",
+      "source": "horizontalcouplingplane",
+      "relation": "requires",
+      "target": "discharge_electrode_perpendicular_to_front_edge",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The long axis of the discharge electrode shall be in the plane of the HCP and perpendicular to its front edge during the discharge.",
+      "category": "requirement"
+    },
+    {
+      "id": "Vertical--22291664",
+      "source": "vertical",
+      "relation": "requires",
+      "target": "at_least_10_single_discharges",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "At least 10 single discharges (in the most sensitive polarity) shall be applied to the center of one vertical edge of the coupling plane.",
+      "category": "requirement"
+    },
+    {
+      "id": "Vertical--1c6c9bf7",
+      "source": "vertical",
+      "relation": "requires",
+      "target": "coupling_plane_0.5m_x_0.5m",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The coupling plane, of dimensions 0.5m X 0.5m, is placed parallel to, and positioned at a distance of 0.1m from the EUT.",
+      "category": "requirement"
+    },
+    {
+      "id": "Vertical--e21f710f",
+      "source": "vertical",
+      "relation": "requires",
+      "target": "distance_0.1m_from_eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The coupling plane, of dimensions 0.5m X 0.5m, is placed parallel to, and positioned at a distance of 0.1m from the EUT.",
+      "category": "requirement"
+    },
+    {
+      "id": "TestResult--7ece3ab6",
+      "source": "testresult",
+      "relation": "provides",
+      "target": "pass_for_esd_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.5.7. Test Results PASS. Refer to attached Annex A.5",
+      "category": "capability"
+    },
+    {
+      "id": "TestResult--d4ce5a67",
+      "source": "testresult",
+      "relation": "provides",
+      "target": "pass_for_eft_test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.7. Test Results PASS. Refer to attached Annex A.6",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dfd5ceb3",
+      "source": "eut",
+      "relation": "requires",
+      "target": "air_discharge_test_on_non-conductive_surface",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "This test is done on a non-conductive surface. The round discharge tip of the discharge electrode shall be approached as fast as possible to touch the EUT.",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--0748c114",
+      "source": "eut",
+      "relation": "requires",
+      "target": "10_repetitions_per_test_point_for_air_discharge",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The generator is then re-triggered for a new single discharge and repeated 10 times for each pre-selected test point.",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--d54d8bd7",
+      "source": "eut",
+      "relation": "requires",
+      "target": "contact_discharge_electrode_touch_before_switch",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "All the procedure shall be same as Section 4.5.6.1. except that the tip of the discharge electrode shall touch the EUT before the discharge switch is operated.",
+      "category": "requirement"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--f393f987",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-5:2014+a1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.7.2. Test Standard EN 55014-2: 2015 (EN 61000-4-5: 2014+A1: 2017, Severity Level: Level 2, Line to Line: 1.0KV; Level 3: Line to Ground: 2.0KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--3ff025f3",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--95e9695c",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_61000-4-4:2012",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4.6.2. Test Standard EN 55014-2: 2015 (EN 61000-4-4: 2012, Severity Level: Level 2: 1KV)",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 3369,
+    "output_tokens": 8192,
+    "total_tokens": 11561,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 31719,
+    "finish_reason": "length"
+  }
+}

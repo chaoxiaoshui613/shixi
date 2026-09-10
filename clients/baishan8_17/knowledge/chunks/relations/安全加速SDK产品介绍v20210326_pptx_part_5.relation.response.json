@@ -1,0 +1,2022 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "SDK与防护节点建立加密隧道，接管客户端与服务端的网络连接",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:加密隧道",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "SDK与防护节点建立加密隧道，一机一密、一链一密，先校验后连接",
+      "category": "relation"
+    },
+    {
+      "id": "加密隧道:depends_on:自研加密算法",
+      "source": "加密隧道",
+      "relation": "depends_on",
+      "target": "自研加密算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "使用自研加密算法对数据进行加密",
+      "category": "relation"
+    },
+    {
+      "id": "加密隧道:depends_on:一机一密",
+      "source": "加密隧道",
+      "relation": "depends_on",
+      "target": "一机一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "SDK与防护节点建立加密隧道，一机一密、一链一密",
+      "category": "relation"
+    },
+    {
+      "id": "加密隧道:depends_on:一链一密",
+      "source": "加密隧道",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "SDK与防护节点建立加密隧道，一机一密、一链一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "对每一个 TCP 连接都会进行身份认证，丢弃未通过验证的非法连接",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:数据安全",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "数据安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据加密传输，攻击者无法抓包获取业务相关数据，无法进行伪造和重放攻击请求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:访问加速",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "访问加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球1000+多云BGP节点，就近调度；智能调度取代DNS解析，无解析延时",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:设备信誉值",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "设备信誉值",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "实时分析调度隔离智能调度AI安全大脑设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:ai安全大脑",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "实时分析调度隔离智能调度AI安全大脑设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:设备指纹",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备指纹唯一，可实现攻击设备回溯，攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:环境检测",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "环境检测",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备指纹、终端环境信息上报",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:边缘节点",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘节点组防护节点组1防护节点组2防护节点组3",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:防护节点",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘节点组防护节点组1防护节点组2防护节点组3",
+      "category": "relation"
+    },
+    {
+      "id": "智能选路:part_of:全网安全加速",
+      "source": "智能选路",
+      "relation": "part_of",
+      "target": "全网安全加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "结合智能选路、UDP多路传输、拥塞调度、全球加速等技术，实现APP全球访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "udp多路传输:part_of:全网安全加速",
+      "source": "udp多路传输",
+      "relation": "part_of",
+      "target": "全网安全加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "结合智能选路、UDP多路传输、拥塞调度、全球加速等技术，实现APP全球访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "拥塞调度:part_of:全网安全加速",
+      "source": "拥塞调度",
+      "relation": "part_of",
+      "target": "全网安全加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "结合智能选路、UDP多路传输、拥塞调度、全球加速等技术，实现APP全球访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "全球加速:part_of:全网安全加速",
+      "source": "全球加速",
+      "relation": "part_of",
+      "target": "全网安全加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "结合智能选路、UDP多路传输、拥塞调度、全球加速等技术，实现APP全球访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:competes_with:dns解析",
+      "source": "智能调度模块",
+      "relation": "competes_with",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能调度取代DNS解析，无解析延时",
+      "category": "relation"
+    },
+    {
+      "id": "多云bgp节点:part_of:边缘云",
+      "source": "多云bgp节点",
+      "relation": "part_of",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球1000+多云BGP节点，就近调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云bgp节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球1000+多云BGP节点，就近调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:弱网加速",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "弱网加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "UDP多路传输弱网加速智能选路全球加速拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:业务服务器",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "业务服务器",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "业务服务器",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:业务流量",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "业务流量",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "业务流量",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:cc攻击",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "cc攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "免疫CC攻击SDK与防护节点建立加密隧道，接管客户端与服务端的网络连接，使用自研加密算法对数据进行加密，对每一个 TCP 连接都会进行身份认证，丢弃未通过验证的非法连接，100%防御CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:黑客攻击",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "黑客攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "黑客攻击一次，攻击IP将被精确识别，攻击设备和IP将不再可用，打破防护资源不对称问题，具备0漏防、0误伤的精准防护能力",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备指纹",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备指纹唯一，可实现攻击设备回溯，攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ai安全大脑",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "实时分析调度隔离智能调度AI安全大脑设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉值",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉值",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "实时分析调度隔离智能调度AI安全大脑设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘节点组防护节点组1防护节点组2防护节点组3",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "高防资源兜底硬性带宽资源储备，即使节点被攻击也可无限兜底对抗",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能选路",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "结合智能选路、UDP多路传输、拥塞调度、全球加速等技术，实现APP全球访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:udp多路传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "结合智能选路、UDP多路传输、拥塞调度、全球加速等技术，实现APP全球访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拥塞调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "结合智能选路、UDP多路传输、拥塞调度、全球加速等技术，实现APP全球访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全球加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "结合智能选路、UDP多路传输、拥塞调度、全球加速等技术，实现APP全球访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:环境检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "环境检测",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "终端环境检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IOS Android Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IOS Android Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IOS Android Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IOS Andorid Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据加密传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据加密传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据加密传输，攻击者无法抓包获取业务相关数据，无法进行伪造和重放攻击请求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备指纹唯一，可实现攻击设备回溯，攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "依托白山全球边缘云网络，实现就近网络节点接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球1000+多云BGP节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球1000+多云BGP节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能调度取代DNS解析，无解析延时",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "攻击IP将被精确识别",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "调度，节点切换秒级生效",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "免疫CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "无直接提及，但作为网络协议可能相关",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns解析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能调度取代DNS解析，无解析延时",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:访问加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全网安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全网安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全网安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:弱网加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "弱网加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "弱网加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研加密算法",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研加密算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "使用自研加密算法对数据进行加密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一机一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一机一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "一机一密、一链一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一链一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "一机一密、一链一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "对每一个 TCP 连接都会进行身份认证",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "SDK与防护节点建立加密隧道",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:加密隧道",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "SDK与防护节点建立加密隧道",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备指纹",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备指纹唯一",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ai安全大脑",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "AI安全大脑",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉值",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉值",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘节点组",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "高防资源兜底",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能选路",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能选路",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:udp多路传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "UDP多路传输",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拥塞调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全球加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:环境检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "环境检测",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "终端环境检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据加密传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据加密传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "DNS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "CC",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns解析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "DNS解析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能调度模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:访问加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全网安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全网安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全网安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:弱网加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "弱网加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "弱网加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研加密算法",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研加密算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "自研加密算法",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一机一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一机一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "一机一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一链一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "一链一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "TCP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:加密隧道",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "加密隧道",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备指纹",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备指纹",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ai安全大脑",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "AI安全大脑",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉值",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉值",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能选路",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能选路",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:udp多路传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "UDP多路传输",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拥塞调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全球加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:环境检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "环境检测",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "环境检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据加密传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据加密传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "DNS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "CC",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns解析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "DNS解析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能调度模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:访问加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全网安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全网安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全网安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:弱网加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "弱网加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "弱网加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研加密算法",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研加密算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "自研加密算法",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一机一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一机一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "一机一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一链一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "一链一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "TCP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:加密隧道",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "加密隧道",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备指纹",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备指纹",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ai安全大脑",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "AI安全大脑",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉值",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉值",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能选路",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能选路",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:udp多路传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "UDP多路传输",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拥塞调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全球加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:环境检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "环境检测",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "环境检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据加密传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据加密传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "DNS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "CC",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns解析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "DNS解析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能调度模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据安全",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:访问加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全网安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全网安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全网安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:弱网加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "弱网加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "弱网加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研加密算法",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研加密算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "自研加密算法",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一机一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一机一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "一机一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一链一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "一链一密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "TCP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:加密隧道",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "加密隧道",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备指纹",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备指纹",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ai安全大脑",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ai安全大脑",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "AI安全大脑",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉值",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉值",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉值",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能选路",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "智能选路",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:udp多路传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "UDP多路传输",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拥塞调度",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "拥塞调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全球加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "全球加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:环境检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "环境检测",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "环境检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:数据加密传输",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "数据加密传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "数据加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备信誉",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "设备信誉",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "边缘云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "DNS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "IP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 5]",
+      "context": "节点",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1845,
+    "output_tokens": 8192,
+    "total_tokens": 10037,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32202,
+    "finish_reason": "length"
+  }
+}

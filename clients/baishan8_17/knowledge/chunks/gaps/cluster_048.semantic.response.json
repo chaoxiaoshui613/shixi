@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_048",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_048________0",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "智慧城市安全具体涵盖哪些关键基础设施（如交通、能源、政务）的安全防护，以及有哪些针对性的安全标准和合规要求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智慧城市安全' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048________1",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "远程代码执行漏洞通常影响哪些类型的系统或组件（如Web服务器、应用框架），以及有哪些常见的利用方式和缓解措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '远程代码执行' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048_csrf___2",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "CSRF攻击通常针对哪些类型的Web应用功能（如状态变更操作），以及有哪些有效的防御机制（如CSRF Token、SameSite Cookie）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CSRF跨站' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048________3",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "垂直越权访问漏洞通常出现在哪些权限管理场景中，以及有哪些最佳实践来防止低权限用户访问高权限功能？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '垂直越权访问' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048________4",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "水平越权访问漏洞在Web应用中如何被利用，以及有哪些有效的检测方法和防护措施（如对象级授权检查）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '水平越权访问' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048_______5",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "未授权访问漏洞通常影响哪些类型的资源（如管理后台、API接口），以及有哪些常见的检测和修复策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '未授权访问' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______6",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "支付漏洞常见类型有哪些（如金额篡改、重放攻击），以及有哪些安全措施来保障支付流程的完整性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '支付漏洞' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048_________7",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "安装文件未删除漏洞可能带来哪些安全风险（如信息泄露、被利用），以及有哪些最佳实践来确保安装文件及时清理？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安装文件未删除' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______8",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "文件遍历漏洞通常如何被利用（如路径穿越），以及有哪些有效的输入验证和路径规范化措施来防止此类攻击？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '文件遍历' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______9",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "会话固定攻击的典型利用场景是什么，以及有哪些防御措施（如会话ID重新生成）来防止会话固定？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '会话固定' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048_cookie_____10",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "Cookie属性安全设置不当会带来哪些风险（如XSS、会话劫持），以及有哪些最佳实践来配置HttpOnly、Secure、SameSite等属性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cookie属性安全' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048_app_-________11",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "针对移动APP的渗透测试检查项通常包括哪些具体内容（如客户端存储、通信安全、组件安全），以及有哪些常用的测试工具和方法？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'APP类-渗透测试检查项' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048___________12",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "内网接口无校验访问漏洞通常如何被利用（如绕过认证），以及有哪些有效的访问控制和校验机制来保护内网接口？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内网接口无校验访问' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______13",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "白盒测试与黑盒测试在渗透测试中的具体区别是什么，以及白盒测试通常适用于哪些场景和有哪些优缺点？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白盒测试' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048__________14",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "渗透测试服务流程中各阶段（情报搜集、威胁建模、漏洞分析、渗透攻击）的具体输入输出和常用工具是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渗透测试服务流程' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______15",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "情报搜集阶段通常使用哪些技术和方法（如被动侦察、主动扫描），以及有哪些关键信息需要收集？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '情报搜集' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______16",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "威胁建模阶段通常采用哪些方法论（如STRIDE、DREAD），以及如何将威胁建模结果用于指导后续渗透测试？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '威胁建模' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______17",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "漏洞分析阶段如何对已发现的漏洞进行验证和风险评估，以及有哪些常用的漏洞分析工具和框架？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞分析' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______18",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "渗透攻击阶段通常使用哪些攻击技术（如漏洞利用、权限提升），以及如何确保攻击测试的安全性和可控性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渗透攻击' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048____________19",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "渗透测试实施过程规划中如何安排信息收集、漏洞利用、复测等步骤，以及有哪些关键的时间节点和资源分配策略？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渗透测试实施过程规划' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______20",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "扫描分析通常使用哪些工具（如Nmap、Nessus），以及如何解读扫描结果并区分误报和真实漏洞？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '扫描分析' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______21",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "溢出测试主要针对哪些类型的漏洞（如缓冲区溢出、整数溢出），以及有哪些常用的测试方法和防护措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '溢出测试' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048______22",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "口令爆破攻击通常针对哪些认证系统，以及有哪些有效的防御措施（如账户锁定、多因素认证）来防止口令爆破？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '口令爆破' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048_______23",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "社会工程学攻击的常见形式有哪些（如钓鱼、 pretexting），以及组织如何通过培训和流程来降低此类风险？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '社会工程学' in cluster 'cluster_048'"
+    },
+    {
+      "id": "semantic_cluster_048_______24",
+      "gap_id": "semantic_cluster_048_cluster_048",
+      "question": "客户端攻击通常针对哪些客户端应用（如浏览器、移动应用），以及有哪些常见的攻击向量和防护措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户端攻击' in cluster 'cluster_048'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1196,
+    "output_tokens": 1359,
+    "total_tokens": 2555,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10188
+  }
+}

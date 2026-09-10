@@ -1,0 +1,1422 @@
+{
+  "edges": [
+    {
+      "id": "EUT--53c174ac",
+      "source": "eut",
+      "relation": "uses",
+      "target": "lineimpedancestabilitynetwork",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The EUT system is connected to the power mains through a line impedance stabilization network (L.I.S.N.).",
+      "category": "architecture"
+    },
+    {
+      "id": "LineImpedanceStabili--c715fbf3",
+      "source": "lineimpedancestabilitynetwork",
+      "relation": "provides",
+      "target": "50ohm_coupling_impedance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "This provides 50ohm coupling impedance for the EUT system.",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--70df7042",
+      "source": "eut",
+      "relation": "complies_with",
+      "target": "fcc/ansi_c63.4-2014",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "the relative positions of equipment and all of the interface cables shall be changed according to FCC/ANSI C63.4-2014 on Conducted Emission Measurement.",
+      "category": "compliance"
+    },
+    {
+      "id": "Test--53b913e8",
+      "source": "test",
+      "relation": "uses",
+      "target": "bandwidth_of_9khz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The bandwidth of the test receiver is set at 9kHz.",
+      "category": "requirement"
+    },
+    {
+      "id": "Test--0fcd4fdc",
+      "source": "test",
+      "relation": "uses",
+      "target": "frequency_range_150khz_to_30mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "requirement"
+    },
+    {
+      "id": "P9-K-1--5b7abf34",
+      "source": "p9-k-1",
+      "relation": "complies_with",
+      "target": "fcc_part_15b_qp",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit: FCC PART 15B(QP)",
+      "category": "compliance"
+    },
+    {
+      "id": "P9-K-1--1dfca080",
+      "source": "p9-k-1",
+      "relation": "has_capability",
+      "target": "operate_in_mode_1",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Let the EUT work in measuring Mode 1 and measure it.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--d7db9544",
+      "source": "test",
+      "relation": "uses",
+      "target": "quasi-peak_detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit (dBμV)为Quasi-peak Level",
+      "category": "requirement"
+    },
+    {
+      "id": "Test--64ab3906",
+      "source": "test",
+      "relation": "uses",
+      "target": "average_detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit (dBμV)为Average Level",
+      "category": "requirement"
+    },
+    {
+      "id": "Test--422d11cd",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_conducted_emission",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Both sides of AC line are checked to find out the maximum conducted emission.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--159db854",
+      "source": "test",
+      "relation": "requires",
+      "target": "eut_configuration_per_section_3.1.2",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf",
+      "context": "Setup the EUT as shown on Section 3.1.2",
+      "category": "requirement"
+    },
+    {
+      "id": "Test--0eb392f1",
+      "source": "test",
+      "relation": "requires",
+      "target": "turn_on_power_of_all_equipments",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Turn on the power of all equipments.",
+      "category": "requirement"
+    },
+    {
+      "id": "Test--32377c69",
+      "source": "test",
+      "relation": "requires",
+      "target": "eut_work_in_mode_1",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Let the EUT work in measuring Mode 1 and measure it.",
+      "category": "requirement"
+    },
+    {
+      "id": "Test--6ebd63d6",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "maximize_emission_characteristics",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf",
+      "context": "which tends to maximize its emission characteristics in a normal application.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--fd3739a0",
+      "source": "test",
+      "relation": "complies_with",
+      "target": "fcc_part_15b",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit: FCC PART 15B(QP)",
+      "category": "compliance"
+    },
+    {
+      "id": "Test--81e25a9b",
+      "source": "test",
+      "relation": "uses",
+      "target": "line_test_mode",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Line 30.000 23.2 60 50 FCC PART 15B(QP)",
+      "category": "use_case"
+    },
+    {
+      "id": "Test--fd337765",
+      "source": "test",
+      "relation": "uses",
+      "target": "neutral_test_mode",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "23.2℃, 67.2% RH Neutral",
+      "category": "use_case"
+    },
+    {
+      "id": "Test--45e4b59f",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_in_frequency_range_0.15-30mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "capability"
+    },
+    {
+      "id": "Test--c7ea6926",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_quasi-peak_and_average_detectors",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit (dBμV) Quasi-peak Level Average Level",
+      "category": "capability"
+    },
+    {
+      "id": "Test--55821ebe",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_9khz_bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The bandwidth of the test receiver is set at 9kHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--85d6bda7",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_on_both_ac_line_sides",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Both sides of AC line are checked to find out the maximum conducted emission.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--0f7c2ba7",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "change_cable_positions_for_max_emission",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "the relative positions of equipment and all of the interface cables shall be changed according to FCC/ANSI C63.4-2014",
+      "category": "capability"
+    },
+    {
+      "id": "Test--353b317a",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "provide_50ohm_coupling_impedance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "This provides 50ohm coupling impedance for the EUT system.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--af8886dc",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "isolate_power_noise",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf",
+      "context": "This provides 50ohm coupling impedance for the EUT system.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--54ae987b",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_line_and_neutral_modes",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Line 30.000 23.2 60 50 FCC PART 15B(QP) ... Neutral",
+      "category": "capability"
+    },
+    {
+      "id": "Test--cfcbc64e",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_qp_and_avg_detectors",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "AVG QP ... QP",
+      "category": "capability"
+    },
+    {
+      "id": "Test--ae9c5c24",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_correction_factor",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2a899bd2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_limit_and_over_values",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit Over dB dBuV dBu∨ dB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--7b5a8a3a",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_detector_and_comment",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Detector Comment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a9623d9c",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_and_level",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "capability"
+    },
+    {
+      "id": "Test--894f5ba2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_phase_and_site",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "(MHz) Phase: Site LAB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--718df253",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_humidity_and_temperature",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Humidity: 67.2 % ... 23.2℃",
+      "category": "capability"
+    },
+    {
+      "id": "Test--0b089565",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_engineer",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Engineer kelly chen",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a2b02e75",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_model_and_mode",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Model P9-K-1 Test Mode Mode 1",
+      "category": "capability"
+    },
+    {
+      "id": "Test--f578a1db",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_environmental_conditions",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Environmental Conditions Pol 23.2℃, 67.2% RH",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5af5bd79",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_polarity",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol",
+      "category": "capability"
+    },
+    {
+      "id": "Test--47a7d7ae",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_note",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Note: Reading Correct",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e3e10243",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.15-0.50_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.15 ～ 0.50 66.0~56.0* 56.0~46.0*",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5d278b2b",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.50-5.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.50 ～ 5.00 56.0 46.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--fe4f06c1",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_5.00-30.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "5.00 ～ 30.00 60.0 50.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--46910fef",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "apply_lower_limit_at_transition_frequencies",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The lower limit shall apply at the transition frequencies.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--c2d3e046",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "decrease_limit_linearly_with_log_frequency",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The limit decreases linearly with the logarithm of the frequency in the range 0.15MHz to 0.50MHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2bd4ee33",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_50ohm_impedance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "This provides 50ohm coupling impedance for the EUT system.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--55821ebe",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_9khz_bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The bandwidth of the test receiver is set at 9kHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e6a359f3",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_150khz_to_30mhz_range",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "capability"
+    },
+    {
+      "id": "Test--cfcbc64e",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_qp_and_avg_detectors",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "AVG QP ... QP",
+      "category": "capability"
+    },
+    {
+      "id": "Test--ae9c5c24",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_correction_factor",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2a899bd2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_limit_and_over_values",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit Over dB dBuV dBu∨ dB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--7b5a8a3a",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_detector_and_comment",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Detector Comment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a9623d9c",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_and_level",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "capability"
+    },
+    {
+      "id": "Test--894f5ba2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_phase_and_site",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "(MHz) Phase: Site LAB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--718df253",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_humidity_and_temperature",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Humidity: 67.2 % ... 23.2℃",
+      "category": "capability"
+    },
+    {
+      "id": "Test--0b089565",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_engineer",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Engineer kelly chen",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a2b02e75",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_model_and_mode",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Model P9-K-1 Test Mode Mode 1",
+      "category": "capability"
+    },
+    {
+      "id": "Test--f578a1db",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_environmental_conditions",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Environmental Conditions Pol 23.2℃, 67.2% RH",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5af5bd79",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_polarity",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol",
+      "category": "capability"
+    },
+    {
+      "id": "Test--47a7d7ae",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_note",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Note: Reading Correct",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e3e10243",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.15-0.50_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.15 ～ 0.50 66.0~56.0* 56.0~46.0*",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5d278b2b",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.50-5.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.50 ～ 5.00 56.0 46.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--fe4f06c1",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_5.00-30.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "5.00 ～ 30.00 60.0 50.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--46910fef",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "apply_lower_limit_at_transition_frequencies",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The lower limit shall apply at the transition frequencies.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--c2d3e046",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "decrease_limit_linearly_with_log_frequency",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The limit decreases linearly with the logarithm of the frequency in the range 0.15MHz to 0.50MHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2bd4ee33",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_50ohm_impedance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "This provides 50ohm coupling impedance for the EUT system.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--55821ebe",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_9khz_bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The bandwidth of the test receiver is set at 9kHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e6a359f3",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_150khz_to_30mhz_range",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "capability"
+    },
+    {
+      "id": "Test--cfcbc64e",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_qp_and_avg_detectors",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "AVG QP ... QP",
+      "category": "capability"
+    },
+    {
+      "id": "Test--ae9c5c24",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_correction_factor",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2a899bd2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_limit_and_over_values",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit Over dB dBuV dBu∨ dB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--7b5a8a3a",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_detector_and_comment",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Detector Comment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a9623d9c",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_and_level",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "capability"
+    },
+    {
+      "id": "Test--894f5ba2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_phase_and_site",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "(MHz) Phase: Site LAB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--718df253",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_humidity_and_temperature",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Humidity: 67.2 % ... 23.2℃",
+      "category": "capability"
+    },
+    {
+      "id": "Test--0b089565",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_engineer",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Engineer kelly chen",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a2b02e75",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_model_and_mode",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Model P9-K-1 Test Mode Mode 1",
+      "category": "capability"
+    },
+    {
+      "id": "Test--f578a1db",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_environmental_conditions",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Environmental Conditions Pol 23.2℃, 67.2% RH",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5af5bd79",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_polarity",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol",
+      "category": "capability"
+    },
+    {
+      "id": "Test--47a7d7ae",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_note",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Note: Reading Correct",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e3e10243",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.15-0.50_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.15 ～ 0.50 66.0~56.0* 56.0~46.0*",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5d278b2b",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.50-5.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.50 ～ 5.00 56.0 46.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--fe4f06c1",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_5.00-30.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "5.00 ～ 30.00 60.0 50.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--46910fef",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "apply_lower_limit_at_transition_frequencies",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The lower limit shall apply at the transition frequencies.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--c2d3e046",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "decrease_limit_linearly_with_log_frequency",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The limit decreases linearly with the logarithm of the frequency in the range 0.15MHz to 0.50MHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2bd4ee33",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_50ohm_impedance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "This provides 50ohm coupling impedance for the EUT system.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--55821ebe",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_9khz_bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The bandwidth of the test receiver is set at 9kHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e6a359f3",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_150khz_to_30mhz_range",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "capability"
+    },
+    {
+      "id": "Test--cfcbc64e",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_qp_and_avg_detectors",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "AVG QP ... QP",
+      "category": "capability"
+    },
+    {
+      "id": "Test--ae9c5c24",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_correction_factor",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2a899bd2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_limit_and_over_values",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit Over dB dBuV dBu∨ dB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--7b5a8a3a",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_detector_and_comment",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Detector Comment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a9623d9c",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_and_level",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "capability"
+    },
+    {
+      "id": "Test--894f5ba2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_phase_and_site",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "(MHz) Phase: Site LAB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--718df253",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_humidity_and_temperature",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Humidity: 67.2 % ... 23.2℃",
+      "category": "capability"
+    },
+    {
+      "id": "Test--0b089565",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_engineer",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Engineer kelly chen",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a2b02e75",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_model_and_mode",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Model P9-K-1 Test Mode Mode 1",
+      "category": "capability"
+    },
+    {
+      "id": "Test--f578a1db",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_environmental_conditions",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Environmental Conditions Pol 23.2℃, 67.2% RH",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5af5bd79",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_polarity",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol",
+      "category": "capability"
+    },
+    {
+      "id": "Test--47a7d7ae",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_note",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Note: Reading Correct",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e3e10243",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.15-0.50_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.15 ～ 0.50 66.0~56.0* 56.0~46.0*",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5d278b2b",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.50-5.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.50 ～ 5.00 56.0 46.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--fe4f06c1",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_5.00-30.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "5.00 ～ 30.00 60.0 50.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--46910fef",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "apply_lower_limit_at_transition_frequencies",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The lower limit shall apply at the transition frequencies.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--c2d3e046",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "decrease_limit_linearly_with_log_frequency",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The limit decreases linearly with the logarithm of the frequency in the range 0.15MHz to 0.50MHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2bd4ee33",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_50ohm_impedance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "This provides 50ohm coupling impedance for the EUT system.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--55821ebe",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_9khz_bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The bandwidth of the test receiver is set at 9kHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e6a359f3",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_150khz_to_30mhz_range",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "capability"
+    },
+    {
+      "id": "Test--cfcbc64e",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_qp_and_avg_detectors",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "AVG QP ... QP",
+      "category": "capability"
+    },
+    {
+      "id": "Test--ae9c5c24",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_correction_factor",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2a899bd2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_limit_and_over_values",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit Over dB dBuV dBu∨ dB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--7b5a8a3a",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_detector_and_comment",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Detector Comment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a9623d9c",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_and_level",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "capability"
+    },
+    {
+      "id": "Test--894f5ba2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_phase_and_site",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "(MHz) Phase: Site LAB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--718df253",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_humidity_and_temperature",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Humidity: 67.2 % ... 23.2℃",
+      "category": "capability"
+    },
+    {
+      "id": "Test--0b089565",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_engineer",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Engineer kelly chen",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a2b02e75",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_model_and_mode",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Model P9-K-1 Test Mode Mode 1",
+      "category": "capability"
+    },
+    {
+      "id": "Test--f578a1db",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_environmental_conditions",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Environmental Conditions Pol 23.2℃, 67.2% RH",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5af5bd79",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_polarity",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol",
+      "category": "capability"
+    },
+    {
+      "id": "Test--47a7d7ae",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_note",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Note: Reading Correct",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e3e10243",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.15-0.50_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.15 ～ 0.50 66.0~56.0* 56.0~46.0*",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5d278b2b",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.50-5.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.50 ～ 5.00 56.0 46.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--fe4f06c1",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_5.00-30.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "5.00 ～ 30.00 60.0 50.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--46910fef",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "apply_lower_limit_at_transition_frequencies",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The lower limit shall apply at the transition frequencies.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--c2d3e046",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "decrease_limit_linearly_with_log_frequency",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The limit decreases linearly with the logarithm of the frequency in the range 0.15MHz to 0.50MHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2bd4ee33",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_50ohm_impedance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "This provides 50ohm coupling impedance for the EUT system.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--55821ebe",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_9khz_bandwidth",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The bandwidth of the test receiver is set at 9kHz.",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e6a359f3",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_150khz_to_30mhz_range",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "capability"
+    },
+    {
+      "id": "Test--cfcbc64e",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_qp_and_avg_detectors",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "AVG QP ... QP",
+      "category": "capability"
+    },
+    {
+      "id": "Test--ae9c5c24",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_correction_factor",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Reading Correct Measure- No. Mk. Freq. Level Factor ment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--2a899bd2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_limit_and_over_values",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Limit Over dB dBuV dBu∨ dB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--7b5a8a3a",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_detector_and_comment",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Detector Comment",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a9623d9c",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_and_level",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "No. Mk. Freq. Level Factor ment MHz dB dBuV",
+      "category": "capability"
+    },
+    {
+      "id": "Test--894f5ba2",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_phase_and_site",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "(MHz) Phase: Site LAB",
+      "category": "capability"
+    },
+    {
+      "id": "Test--718df253",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_humidity_and_temperature",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Humidity: 67.2 % ... 23.2℃",
+      "category": "capability"
+    },
+    {
+      "id": "Test--0b089565",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_engineer",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Engineer kelly chen",
+      "category": "capability"
+    },
+    {
+      "id": "Test--a2b02e75",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_test_model_and_mode",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Test Model P9-K-1 Test Mode Mode 1",
+      "category": "capability"
+    },
+    {
+      "id": "Test--f578a1db",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_environmental_conditions",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Environmental Conditions Pol 23.2℃, 67.2% RH",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5af5bd79",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_polarity",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Pol",
+      "category": "capability"
+    },
+    {
+      "id": "Test--47a7d7ae",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_note",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Note: Reading Correct",
+      "category": "capability"
+    },
+    {
+      "id": "Test--e3e10243",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.15-0.50_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.15 ～ 0.50 66.0~56.0* 56.0~46.0*",
+      "category": "capability"
+    },
+    {
+      "id": "Test--5d278b2b",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_0.50-5.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "0.50 ～ 5.00 56.0 46.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--fe4f06c1",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "measure_with_frequency_range_5.00-30.00_mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "5.00 ～ 30.00 60.0 50.0",
+      "category": "capability"
+    },
+    {
+      "id": "Test--46910fef",
+      "source": "test",
+      "relation": "has_capability",
+      "target": "apply_lower_limit_at_transition_frequencies",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The lower limit shall apply at the transition frequencies.",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 4523,
+    "output_tokens": 8192,
+    "total_tokens": 12715,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 34671,
+    "finish_reason": "length"
+  }
+}

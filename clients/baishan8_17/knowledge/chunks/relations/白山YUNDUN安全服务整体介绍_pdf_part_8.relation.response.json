@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "安全事件应急处置流程:part_of:安全事件管理",
+      "source": "安全事件应急处置流程",
+      "relation": "part_of",
+      "target": "安全事件管理",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "客户为集团企业，有较多二三级子公司，安全事件管理不统一，存在安全事件定义不标准、上报不及时、处理不快速、分析不到位、总结不彻底等问题。客户收益沉淀了一套可行性强的安全事件应急处置流程",
+      "category": "relation"
+    },
+    {
+      "id": "安全事件评估:part_of:安全事件应急处置流程",
+      "source": "安全事件评估",
+      "relation": "part_of",
+      "target": "安全事件应急处置流程",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "安全事件评估•授权委托•5分钟响应•评估影响•恢复目标",
+      "category": "relation"
+    },
+    {
+      "id": "安全事件分析:part_of:安全事件应急处置流程",
+      "source": "安全事件分析",
+      "relation": "part_of",
+      "target": "安全事件应急处置流程",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "安全事件分析•分析原因•还原攻击路径",
+      "category": "relation"
+    },
+    {
+      "id": "安全事件处理:part_of:安全事件应急处置流程",
+      "source": "安全事件处理",
+      "relation": "part_of",
+      "target": "安全事件应急处置流程",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "安全事件处理•恢复系统•消除威胁",
+      "category": "relation"
+    },
+    {
+      "id": "应急服务总结汇报:part_of:安全事件应急处置流程",
+      "source": "应急服务总结汇报",
+      "relation": "part_of",
+      "target": "安全事件应急处置流程",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "应急服务总结汇报•总结结果•安全加固",
+      "category": "relation"
+    },
+    {
+      "id": "脆弱性挖掘:part_of:安全专家服务-应急响应服务",
+      "source": "脆弱性挖掘",
+      "relation": "part_of",
+      "target": "安全专家服务-应急响应服务",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "01.脆弱性挖掘•暴露面梳理•漏洞挖掘•渗透测试•安全巡检",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面梳理:part_of:脆弱性挖掘",
+      "source": "暴露面梳理",
+      "relation": "part_of",
+      "target": "脆弱性挖掘",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "01.脆弱性挖掘•暴露面梳理•漏洞挖掘•渗透测试•安全巡检",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞挖掘:part_of:脆弱性挖掘",
+      "source": "漏洞挖掘",
+      "relation": "part_of",
+      "target": "脆弱性挖掘",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "01.脆弱性挖掘•暴露面梳理•漏洞挖掘•渗透测试•安全巡检",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:part_of:脆弱性挖掘",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "脆弱性挖掘",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "01.脆弱性挖掘•暴露面梳理•漏洞挖掘•渗透测试•安全巡检",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检:part_of:脆弱性挖掘",
+      "source": "安全巡检",
+      "relation": "part_of",
+      "target": "脆弱性挖掘",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "01.脆弱性挖掘•暴露面梳理•漏洞挖掘•渗透测试•安全巡检",
+      "category": "relation"
+    },
+    {
+      "id": "战后总结:part_of:安全专家服务-应急响应服务",
+      "source": "战后总结",
+      "relation": "part_of",
+      "target": "安全专家服务-应急响应服务",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "04.战后总结•总结报告•安全加固",
+      "category": "relation"
+    },
+    {
+      "id": "安全加固:part_of:战后总结",
+      "source": "安全加固",
+      "relation": "part_of",
+      "target": "战后总结",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "04.战后总结•总结报告•安全加固",
+      "category": "relation"
+    },
+    {
+      "id": "假冒钓鱼网站侦测:part_of:钓鱼网站监测",
+      "source": "假冒钓鱼网站侦测",
+      "relation": "part_of",
+      "target": "钓鱼网站监测",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "对互联网网站实施主动的假冒钓鱼网站侦测",
+      "category": "relation"
+    },
+    {
+      "id": "仿冒app:part_of:钓鱼网站监测",
+      "source": "仿冒app",
+      "relation": "part_of",
+      "target": "钓鱼网站监测",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "对公开渠道的应用商店、下载站、分发平台等实施监测，并覆盖国内外的主要APP",
+      "category": "relation"
+    },
+    {
+      "id": "钓鱼关停:depends_on:钓鱼网站监测",
+      "source": "钓鱼关停",
+      "relation": "depends_on",
+      "target": "钓鱼网站监测",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "相关产品：钓鱼网站监测、仿冒App及公众号监测、钓鱼关停、7*24小时专家服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全事件管理:enhances:安全意识",
+      "source": "安全事件管理",
+      "relation": "enhances",
+      "target": "安全意识",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "提升了集团安全意识及安全规范",
+      "category": "relation"
+    },
+    {
+      "id": "安全加固:enhances:安全服务",
+      "source": "安全加固",
+      "relation": "enhances",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 8]",
+      "context": "辅导客户持续安全加固",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1546,
+    "output_tokens": 954,
+    "total_tokens": 2500,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5202,
+    "finish_reason": "stop"
+  }
+}

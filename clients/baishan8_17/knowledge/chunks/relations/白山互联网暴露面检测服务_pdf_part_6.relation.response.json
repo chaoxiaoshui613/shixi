@@ -1,0 +1,232 @@
+{
+  "edges": [
+    {
+      "id": "零信任产品:depends_on:零信任安全",
+      "source": "零信任产品",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "零信任产品获评信通院“可信云2021-2022年度技术最佳实践”奖",
+      "category": "relation"
+    },
+    {
+      "id": "零信任产品:is_a:零信任安全",
+      "source": "零信任产品",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "零信任产品获评信通院“可信云2021-2022年度技术最佳实践”奖",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan方案:is_a:sd-wan",
+      "source": "sd-wan方案",
+      "relation": "is_a",
+      "target": "sd-wan",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "SD-WAN方案入选信通院 “2021年度SD-WAN优秀评选”方案奖",
+      "category": "relation"
+    },
+    {
+      "id": "sase成熟度:depends_on:sase",
+      "source": "sase成熟度",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "2021年荣获信通院可信云 SASE成熟度（首批）先进级 认证",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:depends_on:cdn加速",
+      "source": "cdn",
+      "relation": "depends_on",
+      "target": "cdn加速",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "2019年起，连续4年蝉联工信部可信云 CDN AAA级 最高级别认证",
+      "category": "relation"
+    },
+    {
+      "id": "cdn加速:is_a:cdn",
+      "source": "cdn加速",
+      "relation": "is_a",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "2019年起，连续4年蝉联工信部可信云 CDN AAA级 最高级别认证",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全攻防实战演练:is_a:攻防实战演练",
+      "source": "网络安全攻防实战演练",
+      "relation": "is_a",
+      "target": "攻防实战演练",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "在2022年 网络安全攻防实战演练 中，为20余家企事业单位及政府部门一站式解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全攻防实战演练:is_a:攻防演练",
+      "source": "网络安全攻防实战演练",
+      "relation": "is_a",
+      "target": "攻防演练",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "在2022年 网络安全攻防实战演练 中，为20余家企事业单位及政府部门一站式解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "攻防实战演练:is_a:攻防演练",
+      "source": "攻防实战演练",
+      "relation": "is_a",
+      "target": "攻防演练",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "在2022年 网络安全攻防实战演练 中，为20余家企事业单位及政府部门一站式解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "iso27001:is_a:iso",
+      "source": "iso27001",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "ISO 27001 信息安全管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso27017:is_a:iso",
+      "source": "iso27017",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "ISO 27017 云服务信息安全控制实施指引",
+      "category": "relation"
+    },
+    {
+      "id": "iso27701:is_a:iso",
+      "source": "iso27701",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "ISO 27701 隐私信息管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso20000:is_a:iso",
+      "source": "iso20000",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "ISO 20000 IT服务管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso22301:is_a:iso",
+      "source": "iso22301",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "ISO 22301 业务连续性管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso9001:is_a:iso",
+      "source": "iso9001",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "ISO 9001 质量管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso27018:is_a:iso",
+      "source": "iso27018",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "ISO 27018 个人可识别(PII)信息安全管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso37301:is_a:iso",
+      "source": "iso37301",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "ISO 37301 合规管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "可信云:depends_on:信通院",
+      "source": "可信云",
+      "relation": "depends_on",
+      "target": "信通院",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "零信任产品获评信通院“可信云2021-2022年度技术最佳实践”奖",
+      "category": "relation"
+    },
+    {
+      "id": "sase成熟度:depends_on:可信云",
+      "source": "sase成熟度",
+      "relation": "depends_on",
+      "target": "可信云",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "2021年荣获信通院可信云 SASE成熟度（首批）先进级 认证",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:depends_on:可信云",
+      "source": "cdn",
+      "relation": "depends_on",
+      "target": "可信云",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "2019年起，连续4年蝉联工信部可信云 CDN AAA级 最高级别认证",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云:depends_on:idc",
+      "source": "边缘云",
+      "relation": "depends_on",
+      "target": "idc",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "入选 IDC 首次发布的边缘云报告-《中国边缘云研究2021》",
+      "category": "relation"
+    },
+    {
+      "id": "互联网百强:depends_on:互联网",
+      "source": "互联网百强",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 6]",
+      "context": "入选“2020年度中国 互联网百强 企业”",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1417,
+    "output_tokens": 1104,
+    "total_tokens": 2521,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5047,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "云呼叫中心:part_of:国际语音",
+      "source": "云呼叫中心",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "国际语音五大产品线：产品为云呼叫中心",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:part_of:国际语音",
+      "source": "语音群呼",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "国际语音五大产品线：产品为语音群呼",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:part_of:国际语音",
+      "source": "语音验证码",
+      "relation": "part_of",
+      "target": "国际语音",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "国际语音五大产品线：产品为语音验证码",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:depends_on:api",
+      "source": "云呼叫中心",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "对接方式为SIP / API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:depends_on:api",
+      "source": "语音群呼",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "对接方式为API / 开箱即用后台",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:depends_on:api",
+      "source": "语音验证码",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "对接方式为API",
+      "category": "relation"
+    },
+    {
+      "id": "智能路由:enhances:cpaas平台",
+      "source": "智能路由",
+      "relation": "enhances",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "自研智能路由与通道自动切换，保障高到达率",
+      "category": "relation"
+    },
+    {
+      "id": "反欺诈保护:part_of:cpaas平台",
+      "source": "反欺诈保护",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "内建反欺诈保护机制",
+      "category": "relation"
+    },
+    {
+      "id": "断网自动重连:part_of:cpaas平台",
+      "source": "断网自动重连",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "断网自动重连",
+      "category": "relation"
+    },
+    {
+      "id": "防盗刷:part_of:cpaas平台",
+      "source": "防盗刷",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "防盗刷 + 风险预警机制",
+      "category": "relation"
+    },
+    {
+      "id": "风险预警:part_of:cpaas平台",
+      "source": "风险预警",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "防盗刷 + 风险预警机制",
+      "category": "relation"
+    },
+    {
+      "id": "分布式加密存储:part_of:cpaas平台",
+      "source": "分布式加密存储",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "分布式加密存储",
+      "category": "relation"
+    },
+    {
+      "id": "可视化统计报表:part_of:cpaas平台",
+      "source": "可视化统计报表",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "自动生成可视化统计报表",
+      "category": "relation"
+    },
+    {
+      "id": "api:part_of:cpaas平台",
+      "source": "api",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "提供完善API与易用SDK",
+      "category": "relation"
+    },
+    {
+      "id": "sdk:part_of:cpaas平台",
+      "source": "sdk",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "提供完善API与易用SDK",
+      "category": "relation"
+    },
+    {
+      "id": "免费试用:part_of:cpaas平台",
+      "source": "免费试用",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "提供免费试用",
+      "category": "relation"
+    },
+    {
+      "id": "请求频率控制:part_of:cpaas平台",
+      "source": "请求频率控制",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "具备请求频率控制等安全功能",
+      "category": "relation"
+    },
+    {
+      "id": "运营商直连:part_of:cpaas平台",
+      "source": "运营商直连",
+      "relation": "part_of",
+      "target": "cpaas平台",
+      "confidence": "high",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "拥有100+家运营商直连",
+      "category": "relation"
+    },
+    {
+      "id": "分布式加密存储:is_a:加密存储",
+      "source": "分布式加密存储",
+      "relation": "is_a",
+      "target": "加密存储",
+      "confidence": "medium",
+      "source_file": "颂量 ITNIO TECH 一站式 CPaaS 平台.md [part 2]",
+      "context": "分布式加密存储是加密存储的一种形式",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1256,
+    "output_tokens": 789,
+    "total_tokens": 2045,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5014,
+    "finish_reason": "stop"
+  }
+}

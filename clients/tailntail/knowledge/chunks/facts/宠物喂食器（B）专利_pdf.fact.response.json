@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "91f51f89",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "宠物喂食器_b_外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发外观设计专利证书并在专利登记簿上予以登记。",
+      "category": "compliance"
+    },
+    {
+      "id": "b123ec41",
+      "source": "宠物喂食器",
+      "relation": "part_of",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "architecture"
+    },
+    {
+      "id": "eeaa94fa",
+      "source": "杨友明",
+      "relation": "part_of",
+      "target": "宠物喂食器_b_设计",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "设计人：杨友明;侯超",
+      "category": "architecture"
+    },
+    {
+      "id": "51588ebe",
+      "source": "侯超",
+      "relation": "part_of",
+      "target": "宠物喂食器_b_设计",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "设计人：杨友明;侯超",
+      "category": "architecture"
+    },
+    {
+      "id": "0a04744c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "地址:523000",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "地 址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "contact"
+    },
+    {
+      "id": "822320ad",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "complies_with",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权",
+      "category": "compliance"
+    },
+    {
+      "id": "edfb9794",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "complies_with",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。",
+      "category": "compliance"
+    },
+    {
+      "id": "3b6e1741",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "requires",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。本专利的年费应当在每年12月09日前缴纳。",
+      "category": "requirement"
+    },
+    {
+      "id": "2b93d9e5",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_capability",
+      "target": "享有专利权",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "capability"
+    },
+    {
+      "id": "16c0812c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "局长",
+      "confidence": "medium",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "局长 申占雨 申长雨",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2547,
+    "output_tokens": 611,
+    "total_tokens": 3158,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4046,
+    "finish_reason": "stop"
+  }
+}

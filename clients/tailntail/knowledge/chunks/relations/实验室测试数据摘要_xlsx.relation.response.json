@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "水泵:depends_on:老化测试",
+      "source": "水泵",
+      "relation": "depends_on",
+      "target": "老化测试",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "上述是水泵的老化测试数据，略去中间的过程数据，只关注开始和结束时间的数据",
+      "category": "relation"
+    },
+    {
+      "id": "水泵:depends_on:fda认证",
+      "source": "水泵",
+      "relation": "depends_on",
+      "target": "fda认证",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "已取得FDA认证，详见认证与合规文件",
+      "category": "relation"
+    },
+    {
+      "id": "水泵:depends_on:db",
+      "source": "水泵",
+      "relation": "depends_on",
+      "target": "db",
+      "confidence": "medium",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "测试仪器与水泵距离为30cm，噪音≤26 dB",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 922,
+    "output_tokens": 145,
+    "total_tokens": 1067,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1843,
+    "finish_reason": "stop"
+  }
+}

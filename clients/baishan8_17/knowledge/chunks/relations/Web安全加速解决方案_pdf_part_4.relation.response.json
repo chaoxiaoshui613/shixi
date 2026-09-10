@@ -1,0 +1,502 @@
+{
+  "edges": [
+    {
+      "id": "漏洞攻击防护:depends_on:ai引擎",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "ai引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "网页基础防护：基于AI引擎+语义分析引擎+智能规则多引擎驱动",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:语义分析引擎",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "语义分析引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "网页基础防护：基于AI引擎+语义分析引擎+智能规则多引擎驱动",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:定向威胁诱捕",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "定向威胁诱捕",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持定向威胁诱捕，有效治理漏洞入侵、数据泄漏、CC攻击等安全风险",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:is_a:网页基础防护",
+      "source": "漏洞攻击防护",
+      "relation": "is_a",
+      "target": "网页基础防护",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "网页基础防护：基于AI引擎+语义分析引擎+智能规则多引擎驱动，支持定向威胁诱捕，有效治理漏洞入侵、数据泄漏、CC攻击等安全风险",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:part_of:漏洞攻击防护",
+      "source": "sql注入",
+      "relation": "part_of",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "全面防护：SQL注入、XSS攻击、恶意扫描等各种攻击",
+      "category": "relation"
+    },
+    {
+      "id": "xss攻击:part_of:漏洞攻击防护",
+      "source": "xss攻击",
+      "relation": "part_of",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "全面防护：SQL注入、XSS攻击、恶意扫描等各种攻击",
+      "category": "relation"
+    },
+    {
+      "id": "恶意扫描:part_of:漏洞攻击防护",
+      "source": "恶意扫描",
+      "relation": "part_of",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "全面防护：SQL注入、XSS攻击、恶意扫描等各种攻击",
+      "category": "relation"
+    },
+    {
+      "id": "cve:part_of:漏洞攻击防护",
+      "source": "cve",
+      "relation": "part_of",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "涵盖CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "owasp:part_of:漏洞攻击防护",
+      "source": "owasp",
+      "relation": "part_of",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "涵盖CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "cnvd:part_of:漏洞攻击防护",
+      "source": "cnvd",
+      "relation": "part_of",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "涵盖CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "0day漏洞:part_of:漏洞攻击防护",
+      "source": "0day漏洞",
+      "relation": "part_of",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "涵盖CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "webshell检测:depends_on:ai引擎",
+      "source": "webshell检测",
+      "relation": "depends_on",
+      "target": "ai引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "智能算法模型• 私有Webshell特征库• 支持双向流量Webshell检测",
+      "category": "relation"
+    },
+    {
+      "id": "webshell检测:depends_on:webshell",
+      "source": "webshell检测",
+      "relation": "depends_on",
+      "target": "webshell",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "私有Webshell特征库• 支持双向流量Webshell检测",
+      "category": "relation"
+    },
+    {
+      "id": "内容防盗链:depends_on:ip",
+      "source": "内容防盗链",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持IP、Referer、UA等多种黑白名单策略",
+      "category": "relation"
+    },
+    {
+      "id": "内容防盗链:depends_on:referer",
+      "source": "内容防盗链",
+      "relation": "depends_on",
+      "target": "referer",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持IP、Referer、UA等多种黑白名单策略",
+      "category": "relation"
+    },
+    {
+      "id": "内容防盗链:depends_on:ua",
+      "source": "内容防盗链",
+      "relation": "depends_on",
+      "target": "ua",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持IP、Referer、UA等多种黑白名单策略",
+      "category": "relation"
+    },
+    {
+      "id": "内容防盗链:depends_on:白名单",
+      "source": "内容防盗链",
+      "relation": "depends_on",
+      "target": "白名单",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持IP、Referer、UA等多种黑白名单策略",
+      "category": "relation"
+    },
+    {
+      "id": "区域屏蔽:depends_on:区域",
+      "source": "区域屏蔽",
+      "relation": "depends_on",
+      "target": "区域",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "允许或禁止指定区域的用户访问• 支持国家、国内各省市等维度",
+      "category": "relation"
+    },
+    {
+      "id": "源站保护:depends_on:回源请求",
+      "source": "源站保护",
+      "relation": "depends_on",
+      "target": "回源请求",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "限制回源请求数，降低源站压力",
+      "category": "relation"
+    },
+    {
+      "id": "源站保护:depends_on:隐藏源站",
+      "source": "源站保护",
+      "relation": "depends_on",
+      "target": "隐藏源站",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "隐藏源站地址，防止绕过攻击",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:depends_on:人机验证",
+      "source": "cc攻击防护",
+      "relation": "depends_on",
+      "target": "人机验证",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持人机验证模式• 支持不同防护力度级别，适配多种场景",
+      "category": "relation"
+    },
+    {
+      "id": "ip行为分析:depends_on:大数据",
+      "source": "ip行为分析",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "大数据机器学习+千站千面",
+      "category": "relation"
+    },
+    {
+      "id": "访客鉴权:depends_on:域名",
+      "source": "访客鉴权",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持域名路径维度的鉴权开关",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:威胁情报库",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "私有威胁情报库，区分正常Bot和恶意Bot流量",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:ai引擎",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "ai引擎",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "智能分析引擎，识别低频爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:depends_on:内容防篡改",
+      "source": "网站快照",
+      "relation": "depends_on",
+      "target": "内容防篡改",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "通过网站快照保障内容安全，实现内容防篡改和源站永久在线",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:depends_on:源站",
+      "source": "网站快照",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "实现内容防篡改和源站永久在线",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:depends_on:区域",
+      "source": "网站快照",
+      "relation": "depends_on",
+      "target": "区域",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持分区域开启快照访问，区域细化到国家、省市粒度",
+      "category": "relation"
+    },
+    {
+      "id": "网页基础防护:depends_on:cdn",
+      "source": "网页基础防护",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "可结合CDN做安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "流量攻击治理:depends_on:ddos攻击",
+      "source": "流量攻击治理",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "为Web、APP等业务提供DDoS攻击等治理服务",
+      "category": "relation"
+    },
+    {
+      "id": "流量攻击治理:depends_on:态势感知",
+      "source": "流量攻击治理",
+      "relation": "depends_on",
+      "target": "态势感知",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "可结合态势感知做爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "网页内容安全:depends_on:防篡改",
+      "source": "网页内容安全",
+      "relation": "depends_on",
+      "target": "防篡改",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "避免重点时期因黑客入侵导致网页内容被恶意篡改的风险",
+      "category": "relation"
+    },
+    {
+      "id": "网页内容安全:depends_on:内容安全",
+      "source": "网页内容安全",
+      "relation": "depends_on",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "过滤和替换网页敏感信息，全面提升内容安全性",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:封禁",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "封禁",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "灵活处置：支持观察、拦截、封禁多种模式",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:0day",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "0day",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "涵盖CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:webshell",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "webshell",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "Webshell• 全面防护：SQL注入、XSS攻击、恶意扫描等各种攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:webshell检测",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "webshell检测",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "支持双向流量Webshell检测",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:定向威胁诱捕",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "定向威胁诱捕",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "高风险攻击诱捕技术，防护未知威胁",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:威胁情报",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "新型攻击分析和针对性防护",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:is_a:cc攻击",
+      "source": "cc攻击防护",
+      "relation": "is_a",
+      "target": "cc攻击",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "CC防护• 支持人机验证模式• 支持不同防护力度级别，适配多种场景",
+      "category": "relation"
+    },
+    {
+      "id": "内容防盗链:synonym_of:防盗链",
+      "source": "内容防盗链",
+      "relation": "synonym_of",
+      "target": "防盗链",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "内容防盗链• 保护网站资源不被盗用",
+      "category": "relation"
+    },
+    {
+      "id": "内容防盗链:is_a:内容安全",
+      "source": "内容防盗链",
+      "relation": "is_a",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "内容防盗链• 保护网站资源不被盗用",
+      "category": "relation"
+    },
+    {
+      "id": "区域屏蔽:is_a:内容安全",
+      "source": "区域屏蔽",
+      "relation": "is_a",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "区域屏蔽• 根据特定业务需求，允许或禁止指定区域的用户访问",
+      "category": "relation"
+    },
+    {
+      "id": "源站保护:is_a:内容安全",
+      "source": "源站保护",
+      "relation": "is_a",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "源站保护• 限制回源请求数，降低源站压力",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:is_a:内容安全",
+      "source": "cc攻击防护",
+      "relation": "is_a",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "CC防护• 支持人机验证模式",
+      "category": "relation"
+    },
+    {
+      "id": "ip行为分析:is_a:内容安全",
+      "source": "ip行为分析",
+      "relation": "is_a",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "IP行为分析• 大数据机器学习+千站千面",
+      "category": "relation"
+    },
+    {
+      "id": "访客鉴权:is_a:内容安全",
+      "source": "访客鉴权",
+      "relation": "is_a",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "访客鉴权• 支持定制时间戳防盗链",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:is_a:内容安全",
+      "source": "bot行为管理",
+      "relation": "is_a",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "Bot行为管理• 私有威胁情报库，区分正常Bot和恶意Bot流量",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:is_a:内容安全",
+      "source": "网站快照",
+      "relation": "is_a",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 4]",
+      "context": "网站快照• 通过网站快照保障内容安全",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2470,
+    "output_tokens": 2309,
+    "total_tokens": 4779,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10875,
+    "finish_reason": "stop"
+  }
+}

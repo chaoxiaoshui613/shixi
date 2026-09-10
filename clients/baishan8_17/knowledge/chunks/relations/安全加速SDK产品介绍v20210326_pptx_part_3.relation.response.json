@@ -1,0 +1,1102 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:端边云一体化架构",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "端边云一体化架构",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "基于端边云一体化架构，解决PC客户端、移动端、IoT新场景下的DDoS/CC攻击和业务安全问题。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:设备风险识别",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "设备风险识别",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "设备风险识别 精准识别调试/注入/Hook/DUMP、设备篡改、系统Root、网络环境、App篡改、模拟器运行、多开运行、群控运行，提供精准访问控制能力",
+      "category": "relation"
+    },
+    {
+      "id": "设备风险识别:enhances:精细化访问控制",
+      "source": "设备风险识别",
+      "relation": "enhances",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "设备风险识别 精准识别调试/注入/Hook/DUMP、设备篡改、系统Root、网络环境、App篡改、模拟器运行、多开运行、群控运行，提供精准访问控制能力",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链路加密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链路加密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "链路加密和可信通信 高强度动态加密算法实现一机一密，一链一密，加密隧道保证数据传输安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信通信",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信通信",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "链路加密和可信通信 高强度动态加密算法实现一机一密，一链一密，加密隧道保证数据传输安全",
+      "category": "relation"
+    },
+    {
+      "id": "链路加密:depends_on:一机一密",
+      "source": "链路加密",
+      "relation": "depends_on",
+      "target": "一机一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "高强度动态加密算法实现一机一密，一链一密，加密隧道保证数据传输安全",
+      "category": "relation"
+    },
+    {
+      "id": "链路加密:depends_on:一链一密",
+      "source": "链路加密",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "高强度动态加密算法实现一机一密，一链一密，加密隧道保证数据传输安全",
+      "category": "relation"
+    },
+    {
+      "id": "链路加密:depends_on:加密隧道",
+      "source": "链路加密",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "加密隧道保证数据传输安全，黑客无法抓包获取业务相关数据",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全网安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全网安全加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全网安全加速 全球 1000+多云BGP分布式节点，实现就近网络节点接入",
+      "category": "relation"
+    },
+    {
+      "id": "全网安全加速:depends_on:多云bgp分布式节点",
+      "source": "全网安全加速",
+      "relation": "depends_on",
+      "target": "多云bgp分布式节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球 1000+多云BGP分布式节点，实现就近网络节点接入",
+      "category": "relation"
+    },
+    {
+      "id": "全网安全加速:depends_on:智能选路",
+      "source": "全网安全加速",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "全网安全加速:depends_on:弱网加速",
+      "source": "全网安全加速",
+      "relation": "depends_on",
+      "target": "弱网加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "全网安全加速:depends_on:udp多路传输",
+      "source": "全网安全加速",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "全网安全加速:depends_on:全球加速",
+      "source": "全网安全加速",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "全网安全加速:depends_on:拥塞调度",
+      "source": "全网安全加速",
+      "relation": "depends_on",
+      "target": "拥塞调度",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "结合智能选路、弱网加速、UDP多路传输、全球加速、拥塞调度等技术，确保服务超低延时和高可靠性",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟，支持基于SDK的设备粒度调度，按需定制调度策略",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:dns解析",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:设备粒度调度",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "设备粒度调度",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "支持基于SDK的设备粒度调度，按需定制调度策略",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:调度策略",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "调度策略",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "支持基于SDK的设备粒度调度，按需定制调度策略",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:融合边缘平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "融合边缘平台",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "融合边缘平台:part_of:智能调度模块",
+      "source": "融合边缘平台",
+      "relation": "part_of",
+      "target": "智能调度模块",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "融合边缘平台:part_of:节点资源池",
+      "source": "融合边缘平台",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "节点资源池:part_of:加速节点池",
+      "source": "节点资源池",
+      "relation": "part_of",
+      "target": "加速节点池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "节点资源池:part_of:高防节点池",
+      "source": "节点资源池",
+      "relation": "part_of",
+      "target": "高防节点池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos流量清洗",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos流量清洗",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS流量清洗 流量压制 黑洞牵引 ……",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:业务服务器",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "业务服务器",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "业务系统 业务服务器 实时分析 云平台 配置管理 运营分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "以全新算法、终端风险检测、大数据分析技术、海量分布式节点为基础，为游戏、金融、电商等行业APP应用推出的端安全解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "以全新算法、终端风险检测、大数据分析技术、海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:业务安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "解决PC客户端、移动端、IoT新场景下的DDoS/CC攻击和业务安全问题。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加固",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加固",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "业务安全 安全加固 链路加密 可信访问 1机1密 1链1密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "业务安全 安全加固 链路加密 可信访问 1机1密 1链1密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos/cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "解决PC客户端、移动端、IoT新场景下的DDoS/CC攻击和业务安全问题。",
+      "category": "relation"
+    },
+    {
+      "id": "ddos/cc:is_a:ddos攻击",
+      "source": "ddos/cc",
+      "relation": "is_a",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS/CC攻击，DDoS/CC是DDoS攻击和CC攻击的合称",
+      "category": "relation"
+    },
+    {
+      "id": "ddos/cc:is_a:cc攻击",
+      "source": "ddos/cc",
+      "relation": "is_a",
+      "target": "cc攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS/CC攻击，DDoS/CC是DDoS攻击和CC攻击的合称",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:is_a:ddos/cc",
+      "source": "ddos攻击",
+      "relation": "is_a",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS/CC攻击，DDoS/CC是DDoS攻击和CC攻击的合称",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击:is_a:ddos/cc",
+      "source": "cc攻击",
+      "relation": "is_a",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS/CC攻击，DDoS/CC是DDoS攻击和CC攻击的合称",
+      "category": "relation"
+    },
+    {
+      "id": "cc:synonym_of:cc攻击",
+      "source": "cc",
+      "relation": "synonym_of",
+      "target": "cc攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "CC攻击，一种应用层DDoS攻击，CC是挑战黑洞攻击的缩写",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:节点",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟，支持基于SDK的设备粒度调度，按需定制调度策略",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:节点池",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟，支持基于SDK的设备粒度调度，按需定制调度策略",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:分组",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能分组调度、拥塞调度，取代DNS解析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:原生app",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "原生app",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "原生APP IOS 安卓 Win SDK 环境检查 数据加密 应用检查 数据混淆",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "原生APP IOS 安卓 Win SDK 环境检查 数据加密 应用检查 数据混淆",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "以全新算法、终端风险检测、大数据分析技术、海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "高防节点池 提供高防御能力的节点集合",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "高防节点池 提供高防御能力的节点集合",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球 1000+多云BGP分布式节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球 1000+多云BGP分布式节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:互联网",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "解决PC客户端、移动端、IoT新场景下的DDoS/CC攻击和业务安全问题。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "为游戏、金融、电商等行业APP应用推出的端安全解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "为游戏、金融、电商等行业APP应用推出的端安全解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "无直接证据，但HTTP2是网络传输协议，可能用于加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度取代DNS解析，无解析延迟",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:competes_with:dns解析",
+      "source": "智能调度模块",
+      "relation": "competes_with",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:is_a:安全加速",
+      "source": "安全加速sdk",
+      "relation": "is_a",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "安全加速SDK是白山云盾推出的移动端安全防护与加速产品，属于安全加速服务的一种",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:is_a:全网安全加速",
+      "source": "安全加速",
+      "relation": "is_a",
+      "target": "全网安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全网安全加速 提供全网范围内的安全加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:is_a:全球加速",
+      "source": "安全加速",
+      "relation": "is_a",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球加速 为跨国企业提供全球网络加速的方案",
+      "category": "relation"
+    },
+    {
+      "id": "节点资源池:synonym_of:节点池",
+      "source": "节点资源池",
+      "relation": "synonym_of",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点资源池 由多个节点组成的资源集合，节点池 由多个防护节点组成的资源池",
+      "category": "relation"
+    },
+    {
+      "id": "加速节点池:part_of:节点资源池",
+      "source": "加速节点池",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "高防节点池:part_of:节点资源池",
+      "source": "高防节点池",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:part_of:节点池",
+      "source": "防护节点",
+      "relation": "part_of",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点池 由多个防护节点组成的资源池",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:part_of:节点资源池",
+      "source": "防护节点",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点资源池 由多个节点组成的资源集合",
+      "category": "relation"
+    },
+    {
+      "id": "节点:part_of:节点池",
+      "source": "节点",
+      "relation": "part_of",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点池 由多个防护节点组成的资源池",
+      "category": "relation"
+    },
+    {
+      "id": "节点:part_of:节点资源池",
+      "source": "节点",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点资源池 由多个节点组成的资源集合",
+      "category": "relation"
+    },
+    {
+      "id": "多云bgp分布式节点:part_of:节点",
+      "source": "多云bgp分布式节点",
+      "relation": "part_of",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球 1000+多云BGP分布式节点，实现就近网络节点接入",
+      "category": "relation"
+    },
+    {
+      "id": "ddos流量清洗:depends_on:ddos攻击",
+      "source": "ddos流量清洗",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS流量清洗 对DDoS攻击流量进行清洗的技术",
+      "category": "relation"
+    },
+    {
+      "id": "ddos流量清洗:depends_on:cc攻击",
+      "source": "ddos流量清洗",
+      "relation": "depends_on",
+      "target": "cc攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS流量清洗 对DDoS攻击流量进行清洗的技术，CC攻击是应用层DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "ddos流量清洗:depends_on:cc",
+      "source": "ddos流量清洗",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS流量清洗 对DDoS攻击流量进行清洗的技术，CC是挑战黑洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟，支持基于SDK的设备粒度调度，按需定制调度策略",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:链路加密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "链路加密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "链路加密和可信通信 高强度动态加密算法实现一机一密，一链一密，加密隧道保证数据传输安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信通信",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信通信",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "链路加密和可信通信 高强度动态加密算法实现一机一密，一链一密，加密隧道保证数据传输安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一机一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一机一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "高强度动态加密算法实现一机一密，一链一密，加密隧道保证数据传输安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:一链一密",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "一链一密",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "高强度动态加密算法实现一机一密，一链一密，加密隧道保证数据传输安全",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:加密隧道",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "加密隧道",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "加密隧道保证数据传输安全，黑客无法抓包获取业务相关数据",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos流量清洗",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos流量清洗",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS流量清洗 流量压制 黑洞牵引 ……",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:业务服务器",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "业务服务器",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "业务系统 业务服务器 实时分析 云平台 配置管理 运营分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "以全新算法、终端风险检测、大数据分析技术、海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "以全新算法、终端风险检测、大数据分析技术、海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:业务安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "解决PC客户端、移动端、IoT新场景下的DDoS/CC攻击和业务安全问题。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加固",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加固",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "业务安全 安全加固 链路加密 可信访问 1机1密 1链1密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "业务安全 安全加固 链路加密 可信访问 1机1密 1链1密",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos/cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "解决PC客户端、移动端、IoT新场景下的DDoS/CC攻击和业务安全问题。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:原生app",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "原生app",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "原生APP IOS 安卓 Win SDK 环境检查 数据加密 应用检查 数据混淆",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "原生APP IOS 安卓 Win SDK 环境检查 数据加密 应用检查 数据混淆",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "以全新算法、终端风险检测、大数据分析技术、海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "高防节点池 提供高防御能力的节点集合",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "高防节点池 提供高防御能力的节点集合",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球 1000+多云BGP分布式节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球 1000+多云BGP分布式节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:互联网",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "解决PC客户端、移动端、IoT新场景下的DDoS/CC攻击和业务安全问题。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "为游戏、金融、电商等行业APP应用推出的端安全解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "为游戏、金融、电商等行业APP应用推出的端安全解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "无直接证据，但HTTP2是网络传输协议，可能用于加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:dns",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度取代DNS解析，无解析延迟",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:competes_with:dns解析",
+      "source": "智能调度模块",
+      "relation": "competes_with",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:is_a:安全加速",
+      "source": "安全加速sdk",
+      "relation": "is_a",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "安全加速SDK是白山云盾推出的移动端安全防护与加速产品，属于安全加速服务的一种",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:is_a:全网安全加速",
+      "source": "安全加速",
+      "relation": "is_a",
+      "target": "全网安全加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全网安全加速 提供全网范围内的安全加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:is_a:全球加速",
+      "source": "安全加速",
+      "relation": "is_a",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球加速 为跨国企业提供全球网络加速的方案",
+      "category": "relation"
+    },
+    {
+      "id": "节点资源池:synonym_of:节点池",
+      "source": "节点资源池",
+      "relation": "synonym_of",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点资源池 由多个节点组成的资源集合，节点池 由多个防护节点组成的资源池",
+      "category": "relation"
+    },
+    {
+      "id": "加速节点池:part_of:节点资源池",
+      "source": "加速节点池",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "高防节点池:part_of:节点资源池",
+      "source": "高防节点池",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "融合边缘平台 智能调度 节点资源池 加速节点池 高防节点池",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:part_of:节点池",
+      "source": "防护节点",
+      "relation": "part_of",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点池 由多个防护节点组成的资源池",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:part_of:节点资源池",
+      "source": "防护节点",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点资源池 由多个节点组成的资源集合",
+      "category": "relation"
+    },
+    {
+      "id": "节点:part_of:节点池",
+      "source": "节点",
+      "relation": "part_of",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点池 由多个防护节点组成的资源池",
+      "category": "relation"
+    },
+    {
+      "id": "节点:part_of:节点资源池",
+      "source": "节点",
+      "relation": "part_of",
+      "target": "节点资源池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "节点资源池 由多个节点组成的资源集合",
+      "category": "relation"
+    },
+    {
+      "id": "多云bgp分布式节点:part_of:节点",
+      "source": "多云bgp分布式节点",
+      "relation": "part_of",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "全球 1000+多云BGP分布式节点，实现就近网络节点接入",
+      "category": "relation"
+    },
+    {
+      "id": "ddos流量清洗:depends_on:ddos攻击",
+      "source": "ddos流量清洗",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS流量清洗 对DDoS攻击流量进行清洗的技术",
+      "category": "relation"
+    },
+    {
+      "id": "ddos流量清洗:depends_on:cc攻击",
+      "source": "ddos流量清洗",
+      "relation": "depends_on",
+      "target": "cc攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS流量清洗 对DDoS攻击流量进行清洗的技术，CC攻击是应用层DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "ddos流量清洗:depends_on:cc",
+      "source": "ddos流量清洗",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "DDoS流量清洗 对DDoS攻击流量进行清洗的技术，CC是挑战黑洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 3]",
+      "context": "智能调度 融合风控、网络状态等多维度数据，智能分组调度、拥塞调度，取代DNS解析，无解析延迟，支持基于SDK的设备粒度调度，按需定制调度策略",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1975,
+    "output_tokens": 6018,
+    "total_tokens": 7993,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 26561,
+    "finish_reason": "stop"
+  }
+}

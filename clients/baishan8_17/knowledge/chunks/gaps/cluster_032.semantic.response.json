@@ -1,0 +1,221 @@
+{
+  "cluster": "cluster_032",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_032___saas_0",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "高防SaaS服务通常提供哪些级别的DDoS防护能力（如清洗带宽、QPS阈值）以及如何计费（按流量、按峰值、按包年）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防saas' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032___saas_1",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "高防SaaS服务主要适用于哪些行业或场景（如游戏、金融、电商）？在这些场景中，它如何与现有的安全基础设施（如WAF、CDN）协同工作？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防saas' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032________2",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "边缘防护节点的典型硬件配置和性能指标（如处理能力、并发连接数、清洗带宽）是什么？它们如何实现水平扩展以应对突发流量？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘防护节点' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______3",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "在高防SaaS架构中，反向代理如何与边缘防护节点和节点池协同工作？它是否支持负载均衡、缓存或SSL终止等高级功能？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反向代理' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_____4",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "节点池中的节点是如何进行健康检查和故障转移的？节点池的容量规划策略是什么（如基于流量预测或弹性伸缩）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '节点池' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______5",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "调度系统如何实现实时流量调度和节点分配？它支持哪些调度算法（如轮询、最少连接、基于延迟）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '调度系统' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032________6",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "人机识别算法具体采用哪些技术（如验证码、行为分析、设备指纹）？其准确率和误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '人机识别算法' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_dns___7",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "DNS解析在高防SaaS中如何与智能调度模块协同？它是否支持智能DNS解析（如基于地理位置或网络状况）？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'dns解析' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_dns_____8",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "高防SaaS如何检测和防御DNS解析劫持？是否提供DNS安全扩展（如DNSSEC）或备用解析路径？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'dns解析劫持' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032__________9",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "端边云一体化架构在高防SaaS中如何具体实现？终端、边缘和云端各自承担哪些安全功能，它们之间如何协同？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '端边云一体化架构' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032________10",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "设备风险识别主要检测哪些风险（如root、模拟器、恶意软件）？它如何与调度系统联动以隔离高风险设备？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备风险识别' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______11",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "链路加密采用哪些加密协议（如TLS、DTLS）和密钥长度？它对性能的影响如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '链路加密' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______12",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "可信通信的具体定义是什么？它如何确保通信双方的身份可信和内容完整性？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可信通信' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______13",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "一机一密机制中，设备密钥是如何生成、分发和轮换的？密钥存储在哪里以确保安全？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一机一密' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______14",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "一链一密机制中，每个TCP连接的密钥是如何协商和管理的？它如何防止重放攻击？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一链一密' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______15",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "加密隧道使用什么协议（如IPsec、WireGuard）？它如何与一机一密和一链一密结合？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加密隧道' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032________16",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "全网安全加速的典型加速效果（如延迟降低百分比、吞吐量提升）是什么？它如何与DDoS防护结合？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全网安全加速' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032___bgp______17",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "多云BGP分布式节点如何实现跨云部署？它如何利用BGP协议进行路由优化和故障切换？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多云bgp分布式节点' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______18",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "智能选路基于哪些指标（如延迟、丢包率、带宽）进行路径选择？它是否支持动态调整？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能选路' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______19",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "弱网加速采用哪些技术（如FEC、ARQ、协议优化）？在2G/3G网络下的效果如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '弱网加速' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_udp_____20",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "UDP多路传输如何保证可靠性？它是否支持拥塞控制和数据重传？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'udp多路传输' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______21",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "拥塞调度如何实时监测网络拥塞？它采用哪些算法（如BBR、Cubic）来调整发送速率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '拥塞调度' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032________22",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "智能调度模块如何实现设备粒度调度？它如何与DNS解析和UDP多路传输协同？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能调度模块' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032________23",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "设备粒度调度如何识别和区分设备？它如何根据设备属性（如地理位置、网络类型）进行调度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备粒度调度' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_ddos_____24",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "DDoS流量清洗支持哪些攻击类型（如SYN Flood、UDP Flood）？清洗能力（如带宽、包速率）的典型值是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ddos流量清洗' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_________25",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "全链路纵深对抗在客户端、网络、服务端各层分别部署哪些防御措施？它们如何协同应对复杂攻击？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路纵深对抗' in cluster 'cluster_032'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1652,
+    "output_tokens": 1429,
+    "total_tokens": 3081,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11468
+  }
+}

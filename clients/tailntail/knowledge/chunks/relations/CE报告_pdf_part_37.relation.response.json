@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:depends_on:mhz",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 37]",
+      "context": "FrequencyMHz为Quasi-peak Value；Limits dB(pW)为Average Value。FrequencyMHz为30~300",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:mhz",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 37]",
+      "context": "FrequencyMHz为Quasi-peak Value；Limits dB(pW)为Average Value。FrequencyMHz为30~300",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:quasi-peak",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "quasi-peak",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 37]",
+      "context": "FrequencyMHz为Quasi-peak Value；Limits dB(pW)为Average Value。",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:average",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "average",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 37]",
+      "context": "FrequencyMHz为Quasi-peak Value；Limits dB(pW)为Average Value。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1045,
+    "output_tokens": 223,
+    "total_tokens": 1268,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2437,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "edges": [
+    {
+      "id": "EUT--ef6c40d1",
+      "source": "eut",
+      "relation": "used_in",
+      "target": "radiated_emission_measurement",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "The following equipment are installed on Radiated Emission Measurement to meet the commission requirements and operating regulations in a manner which tends to maximize its emission characteristics in normal application.",
+      "category": "use_case"
+    },
+    {
+      "id": "EUT--ce4ffb55",
+      "source": "eut",
+      "relation": "requires",
+      "target": "test_mode_1",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Let the EUT work in test Mode 1 and measure it.",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--59084069",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test_setup",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf",
+      "context": "Setup the EUT as shown in Section 3.2.2.",
+      "category": "architecture"
+    },
+    {
+      "id": "E3--bc4714bd",
+      "source": "e3",
+      "relation": "provides",
+      "target": "emi测试软件功能",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Item为1；Equipment为EMI Test Software；Manufacturer为AUDIX；Model No.为E3；Serial No.为1；Cal Date为N/A；Due Date为N/A。",
+      "category": "capability"
+    },
+    {
+      "id": "SAC-3M--362f13c5",
+      "source": "sac-3m",
+      "relation": "provides",
+      "target": "3米半电波暗室",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Item为2；Equipment为3m Semi Anechoic Chamber；Manufacturer为SIDTFRANKONIA；Model No.为SAC-3M；Serial No.为03CH03-HY；Cal Date为2020-06-12；Due Date为2021-06-11。",
+      "category": "capability"
+    },
+    {
+      "id": "MF-7082--b4d33958",
+      "source": "mf-7082",
+      "relation": "provides",
+      "target": "定位控制功能",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Item为3；Equipment为Positioning Controller；Manufacturer为MF；Model No.为MF-7082；Serial No.为1；Cal Date为2020-06-12；Due Date为2021-06-11。",
+      "category": "capability"
+    },
+    {
+      "id": "VULB9163--d7be23ef",
+      "source": "vulb9163",
+      "relation": "provides",
+      "target": "双锥对数周期天线功能",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Item为4；Equipment为By-log Antenna；Manufacturer为SCHWARZBECK；Model No.为VULB9163；Serial No.为9163-470；Cal Date为2020-07-26；Due Date为2021-07-25。",
+      "category": "capability"
+    },
+    {
+      "id": "FSP40--2feb549a",
+      "source": "fsp40",
+      "relation": "provides",
+      "target": "频谱分析功能",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Item为7；Equipment为RS SPECTRUM ANALYZER；Manufacturer为R&S；Model No.为FSP40；Serial No.为100503；Cal Date为2020-11-22；Due Date为2021-11-21。",
+      "category": "capability"
+    },
+    {
+      "id": "BP-01M18G--2f93295b",
+      "source": "bp-01m18g",
+      "relation": "provides",
+      "target": "宽带前置放大功能",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Item为8；Equipment为Broadband Preamplifier；Manufacturer为1；Model No.为BP-01M18G；Serial No.为P190501；Cal Date为2020-07-01；Due Date为2021-06-30。",
+      "category": "capability"
+    },
+    {
+      "id": "RG142--d395aace",
+      "source": "rg142",
+      "relation": "provides",
+      "target": "射频电缆连接功能",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Item为9；Equipment为RF Cable-R03m；Manufacturer为Jye Bao；Model No.为RG142；Serial No.为CB021；Cal Date为2020-06-12；Due Date为2021-06-11。",
+      "category": "capability"
+    },
+    {
+      "id": "SUHNER--89a33abc",
+      "source": "suhner",
+      "relation": "provides",
+      "target": "高频射频电缆",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Item为10；Equipment为RF Cable-HIGH；Manufacturer为SUHNER；Model No.为SUCOFLEX 106；Serial No.为03CH03-HY；Cal Date为2020-06-12；Due Date为2021-06-11。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--f0b7a047",
+      "source": "eut",
+      "relation": "complies_with",
+      "target": "class_b辐射发射限值",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "## 3.2.3. Radiated Emission Limit (Class B)",
+      "category": "compliance"
+    },
+    {
+      "id": "Limit--7fab5b70",
+      "source": "limit",
+      "relation": "provides",
+      "target": "30~88mhz频段限值40dbμv/m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "FREQUENCYMHz为30~88；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为100；第4列为40。",
+      "category": "capability"
+    },
+    {
+      "id": "Limit--c0d0ade4",
+      "source": "limit",
+      "relation": "provides",
+      "target": "88~216mhz频段限值43.5dbμv/m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "FREQUENCYMHz为88~216；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为150；第4列为43.5。",
+      "category": "capability"
+    },
+    {
+      "id": "Limit--4ac3a70f",
+      "source": "limit",
+      "relation": "provides",
+      "target": "216~960mhz频段限值46dbμv/m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "FREQUENCYMHz为216~960；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为200；第4列为46。",
+      "category": "capability"
+    },
+    {
+      "id": "Limit--f98afc64",
+      "source": "limit",
+      "relation": "provides",
+      "target": "960~1000mhz频段限值54dbμv/m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "FREQUENCYMHz为960~1000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为500；第4列为54。",
+      "category": "capability"
+    },
+    {
+      "id": "Limit--3034c37a",
+      "source": "limit",
+      "relation": "provides",
+      "target": "1-3ghz峰值限值70dbμv/m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "FREQUENCYMHz为1000~3000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为70；第4列为42~35。",
+      "category": "capability"
+    },
+    {
+      "id": "Limit--6c3ade88",
+      "source": "limit",
+      "relation": "provides",
+      "target": "3-6ghz峰值限值74dbμv/m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "FREQUENCYMHz为3000~6000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为74；第4列为42。",
+      "category": "capability"
+    },
+    {
+      "id": "Limit--eccb4c3b",
+      "source": "limit",
+      "relation": "provides",
+      "target": "1-3ghz平均值限值42~35dbμv/m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "FREQUENCYMHz为1000~3000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为70；第4列为42~35。",
+      "category": "capability"
+    },
+    {
+      "id": "Limit--30090fb6",
+      "source": "limit",
+      "relation": "provides",
+      "target": "3-6ghz平均值限值42dbμv/m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "FREQUENCYMHz为3000~6000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为74；第4列为42。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--7ed35a32",
+      "source": "eut",
+      "relation": "requires",
+      "target": "测试距离3米",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "DISTANCEMeters为3",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--b538f9bf",
+      "source": "eut",
+      "relation": "complies_with",
+      "target": "fcc辐射发射要求",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf",
+      "context": "The following equipment are installed on Radiated Emission Measurement to meet the commission requirements and operating regulations in a manner which tends to maximize its emission characteristics in normal application.",
+      "category": "compliance"
+    },
+    {
+      "id": "EUT--af8ee2ea",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "在正常应用中最大化发射特性",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf",
+      "context": "The following equipment are installed on Radiated Emission Measurement to meet the commission requirements and operating regulations in a manner which tends to maximize its emission characteristics in normal application.",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 4201,
+    "output_tokens": 1915,
+    "total_tokens": 6116,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9500,
+    "finish_reason": "stop"
+  }
+}

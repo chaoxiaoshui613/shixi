@@ -1,0 +1,72 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.rag_build.build_rag --client-dir E:\work\doc2geo\clients\tailntail --milvus-host 192.168.77.187 --milvus-port 19530 --skip-test --embedding-model C:\Users\galaxyleap\.cache\huggingface\hub\models--BAAI--bge-base-zh\snapshots\0e5f83d4895db7955e4cb9ed37ab73f7ded339b6
+
+============================================================
+🚀 RAG 知识库构建工具
+============================================================
+📁 客户端目录: E:\work\doc2geo\clients\tailntail
+🔗 Milvus: 192.168.77.187:19530
+📦 Collection: tailntail_rag
+============================================================
+🔄 加载 Embedding 模型...
+E:\work\doc2geo\ingest\rag_build\build_rag.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  print(f"✅ 模型加载完成，向量维度: {self.model.get_sentence_embedding_dimension()}")
+✅ 模型加载完成，向量维度: 768
+
+🔄 加载切片: E:\work\doc2geo\clients\tailntail\knowledge\chunks\text_sections.json
+✅ 共 187 个切片
+
+🔄 提取有效文本...
+✅ 提取 386 个文本块（正文 308，表格 78）
+
+🔄 生成向量...
+
+Batches:   0%|          | 0/13 [00:00<?, ?it/s]
+Batches:   8%|▊         | 1/13 [00:14<02:48, 14.04s/it]
+Batches:  15%|█▌        | 2/13 [00:27<02:28, 13.50s/it]
+Batches:  23%|██▎       | 3/13 [00:39<02:10, 13.02s/it]
+Batches:  31%|███       | 4/13 [00:48<01:42, 11.41s/it]
+Batches:  38%|███▊      | 5/13 [00:56<01:21, 10.13s/it]
+Batches:  46%|████▌     | 6/13 [01:04<01:05,  9.42s/it]
+Batches:  54%|█████▍    | 7/13 [01:11<00:51,  8.66s/it]
+Batches:  62%|██████▏   | 8/13 [01:17<00:39,  7.82s/it]
+Batches:  69%|██████▉   | 9/13 [01:23<00:28,  7.15s/it]
+Batches:  77%|███████▋  | 10/13 [01:27<00:19,  6.40s/it]
+Batches:  85%|████████▍ | 11/13 [01:30<00:10,  5.37s/it]
+Batches:  92%|█████████▏| 12/13 [01:33<00:04,  4.37s/it]
+Batches: 100%|██████████| 13/13 [01:33<00:00,  7.17s/it]
+✅ 完成，生成 386 条向量
+
+🔄 连接 Milvus: 192.168.77.187:19530
+E:\work\doc2geo\ingest\rag_build\build_rag.py:214: PyMilvusDeprecationWarning: `connections.connect` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  connections.connect(host=self.milvus_host, port=self.milvus_port)
+E:\work\doc2geo\ingest\rag_build\build_rag.py:216: PyMilvusDeprecationWarning: `utility.has_collection` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  if utility.has_collection(self.collection_name):
+E:\work\doc2geo\ingest\rag_build\build_rag.py:244: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  dim=self.model.get_sentence_embedding_dimension(),
+E:\work\doc2geo\ingest\rag_build\build_rag.py:249: PyMilvusDeprecationWarning: `Collection` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection = Collection(self.collection_name, schema)
+E:\work\doc2geo\ingest\rag_build\build_rag.py:256: PyMilvusDeprecationWarning: `Collection.create_index` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.create_index("embedding", index_params)
+✅ Collection 创建成功
+
+🔄 插入数据...
+E:\work\doc2geo\ingest\rag_build\build_rag.py:283: PyMilvusDeprecationWarning: `Collection.insert` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.insert(insert_data)
+E:\work\doc2geo\ingest\rag_build\build_rag.py:284: PyMilvusDeprecationWarning: `Collection.flush` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.flush()
+  ✅ 已插入 64/386
+  ✅ 已插入 128/386
+  ✅ 已插入 192/386
+  ✅ 已插入 256/386
+  ✅ 已插入 320/386
+  ✅ 已插入 384/386
+  ✅ 已插入 386/386
+E:\work\doc2geo\ingest\rag_build\build_rag.py:287: PyMilvusDeprecationWarning: `Collection.load` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  collection.load()
+E:\work\doc2geo\ingest\rag_build\build_rag.py:289: PyMilvusDeprecationWarning: `Collection.num_entities` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  print(f"✅ 插入完成: {total} 条，Collection 当前共 {collection.num_entities} 条")
+✅ 插入完成: 386 条，Collection 当前共 386 条
+
+🎉 构建完成! Collection: tailntail_rag
+
+✅ 完成!

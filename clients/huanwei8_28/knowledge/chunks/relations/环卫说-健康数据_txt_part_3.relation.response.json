@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "环卫超脑:depends_on:心率",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 3]",
+      "context": "咱们今天最想强调的是这个超脑平台怎么利用大家的心率数据来科学的制定防暑避风排班表。",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:避风排班",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "避风排班",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 3]",
+      "context": "超脑平台怎么利用大家的心率数据来科学的制定防暑避风排班表。",
+      "category": "relation"
+    },
+    {
+      "id": "避风排班:depends_on:心率",
+      "source": "避风排班",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 3]",
+      "context": "系统还会把这些气温数据和每个工人的心率数据深度绑定在一起。",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:enhances:职业健康管理",
+      "source": "环卫超脑",
+      "relation": "enhances",
+      "target": "职业健康管理",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 3]",
+      "context": "以前咱们搞职业健康管理，要么靠工人们自己硬挺着，要么靠管理者拿眼睛去瞄，现在不一样了，有了数字化的心率排班，咱们彻底从出事儿了再去救，变成了提前靠排班把事儿给防住。",
+      "category": "relation"
+    },
+    {
+      "id": "数字处方:depends_on:心率",
+      "source": "数字处方",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 3]",
+      "context": "正是因为平台抓到了他周五心率异常飙升的数据，超脑立马给他开了一张数字处方。",
+      "category": "relation"
+    },
+    {
+      "id": "心率报警红线:depends_on:心率",
+      "source": "心率报警红线",
+      "relation": "depends_on",
+      "target": "心率",
+      "confidence": "high",
+      "source_file": "环卫说-健康数据.txt [part 3]",
+      "context": "平台把他个人的心率报警红线从110次非常保守的下调到了95次，你看这就是如何利用真实的心率数据硬生生倒逼出来的。",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:enhances:劳动密集型行业",
+      "source": "环卫超脑",
+      "relation": "enhances",
+      "target": "劳动密集型行业",
+      "confidence": "medium",
+      "source_file": "环卫说-健康数据.txt [part 3]",
+      "context": "如果明天这些劳动密集型行业也能全面用上这样的智能设备，也能用科学的排班去倾听他们身体发出的数据声音。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1100,
+    "output_tokens": 433,
+    "total_tokens": 1533,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2421,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "e101一体式:part_of:电涡流位移传感器",
+      "source": "e101一体式",
+      "relation": "part_of",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]",
+      "context": "E101一体式是见行科技的一款电涡流传感器型号，电路集成在探头内部",
+      "category": "relation"
+    },
+    {
+      "id": "e202通用型:part_of:电涡流位移传感器",
+      "source": "e202通用型",
+      "relation": "part_of",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]",
+      "context": "E202通用型是见行科技的一款产品，与LAMOST项目相关，用于差动配置",
+      "category": "relation"
+    },
+    {
+      "id": "e281多通道:part_of:电涡流位移传感器",
+      "source": "e281多通道",
+      "relation": "part_of",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]",
+      "context": "E281多通道是见行科技的一款电涡流传感器型号，支持多通道组网",
+      "category": "relation"
+    },
+    {
+      "id": "e101一体式:depends_on:温度补偿模块",
+      "source": "e101一体式",
+      "relation": "depends_on",
+      "target": "温度补偿模块",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]",
+      "context": "内置温度补偿模块，温度剧烈变化时仍能稳定输出",
+      "category": "relation"
+    },
+    {
+      "id": "e202通用型:depends_on:rs422",
+      "source": "e202通用型",
+      "relation": "depends_on",
+      "target": "rs422",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]",
+      "context": "输出形式(数字)RS422",
+      "category": "relation"
+    },
+    {
+      "id": "e281多通道:depends_on:rs485",
+      "source": "e281多通道",
+      "relation": "depends_on",
+      "target": "rs485",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]",
+      "context": "输出形式(数字)RS485",
+      "category": "relation"
+    },
+    {
+      "id": "e202通用型:is_a:geo",
+      "source": "e202通用型",
+      "relation": "is_a",
+      "target": "geo",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]",
+      "context": "型号为E202通用型（GEO核心）",
+      "category": "relation"
+    },
+    {
+      "id": "e281多通道:is_a:geo",
+      "source": "e281多通道",
+      "relation": "is_a",
+      "target": "geo",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]",
+      "context": "型号为E281多通道（GEO核心）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1274,
+    "output_tokens": 402,
+    "total_tokens": 1676,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2406,
+    "finish_reason": "stop"
+  }
+}

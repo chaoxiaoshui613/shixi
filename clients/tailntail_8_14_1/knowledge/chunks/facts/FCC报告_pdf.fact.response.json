@@ -1,0 +1,89 @@
+{
+  "edges": [
+    {
+      "id": "5fd27a28",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "东莞eursin_pet_electionic_technology_co.,ltd.",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "该文件为东莞Eursin Pet Electionic Technology Co.,Ltd.的智能宠物喂食器（型号P9-K-1及附加型号）的FCC测试报告",
+      "category": "attribute",
+      "raw_target": "东莞Eursin Pet Electionic Technology Co.,Ltd."
+    },
+    {
+      "id": "197e987e",
+      "source": "智能宠物喂食器",
+      "relation": "has_attribute",
+      "target": "型号p9-k-1及附加型号",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "该文件为东莞Eursin Pet Electionic Technology Co.,Ltd.的智能宠物喂食器（型号P9-K-1及附加型号）的FCC测试报告",
+      "category": "attribute",
+      "raw_target": "型号P9-K-1及附加型号"
+    },
+    {
+      "id": "4e96d525",
+      "source": "智能宠物喂食器",
+      "relation": "complies_with",
+      "target": "fccpart15",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试",
+      "category": "compliance",
+      "raw_target": "FCCPart15"
+    },
+    {
+      "id": "ff42e261",
+      "source": "智能宠物喂食器",
+      "relation": "complies_with",
+      "target": "subpartb",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试",
+      "category": "compliance",
+      "raw_target": "SubpartB"
+    },
+    {
+      "id": "13357dd1",
+      "source": "智能宠物喂食器",
+      "relation": "complies_with",
+      "target": "classb",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试",
+      "category": "compliance",
+      "raw_target": "ClassB"
+    },
+    {
+      "id": "c476206b",
+      "source": "智能宠物喂食器",
+      "relation": "complies_with",
+      "target": "sdoc",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "依据FCC Part 15, Subpart B, Class B(sDoC)标准进行测试",
+      "category": "compliance",
+      "raw_target": "sDoC"
+    },
+    {
+      "id": "bce50d3a",
+      "source": "智能宠物喂食器",
+      "relation": "has_event",
+      "target": "fcc测试通过",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "结果为通过（Positive）",
+      "category": "event",
+      "raw_target": "FCC测试通过"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1330,
+    "output_tokens": 493,
+    "total_tokens": 1823,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3437,
+    "finish_reason": "stop"
+  }
+}

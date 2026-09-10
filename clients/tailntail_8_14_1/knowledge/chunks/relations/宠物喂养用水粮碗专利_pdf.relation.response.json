@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "宠物喂养用水粮碗:is_a:外观设计专利",
+      "source": "宠物喂养用水粮碗",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂养用水粮碗专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司持有的宠物喂养用水粮碗外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "medium",
+      "source_file": "宠物喂养用水粮碗专利.pdf",
+      "context": "东莞市优普宠爱电子科技有限公司，公司总部所在地为东莞",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 565,
+    "output_tokens": 126,
+    "total_tokens": 691,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1843,
+    "finish_reason": "stop"
+  }
+}

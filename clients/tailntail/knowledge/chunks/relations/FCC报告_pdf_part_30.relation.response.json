@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 30]",
+      "context": "3.2.5.2.Let the EUT work in test Mode 1 and measure it.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:eut",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 30]",
+      "context": "The following equipment are installed on Radiated Emission Measurement to meet the commission requirements and operating regulations in a manner which tends to maximize its emission characteristics in normal application.",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:freq",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 30]",
+      "context": "FREQUENCYMHz为1000~3000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为70；第4列为42~35。FREQUENCYMHz为3000~6000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为74；第4列为42。",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:distance",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "distance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 30]",
+      "context": "FREQUENCYMHz为1000~3000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为70；第4列为42~35。FREQUENCYMHz为3000~6000；DISTANCEMeters为3；FIELD STRENGTHS LIMIT为74；第4列为42。",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:eut",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 30]",
+      "context": "3.2.5.2.Let the EUT work in test Mode 1 and measure it.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:test",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 30]",
+      "context": "3.2.5.2.Let the EUT work in test Mode 1 and measure it.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1393,
+    "output_tokens": 436,
+    "total_tokens": 1829,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3250,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "白山云零信任access2.0:is_a:白山云零信任",
+      "source": "白山云零信任access2.0",
+      "relation": "is_a",
+      "target": "白山云零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "白山云零信任Access2.0 基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:is_a:白山云access",
+      "source": "白山云零信任access2.0",
+      "relation": "is_a",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "白山云零信任Access2.0 基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:is_a:零信任安全",
+      "source": "白山云零信任",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任access2.0:depends_on:零信任安全",
+      "source": "白山云零信任access2.0",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全:part_of:总则",
+      "source": "网络安全",
+      "relation": "part_of",
+      "target": "总则",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "第一章总则",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全:part_of:附则",
+      "source": "网络安全",
+      "relation": "part_of",
+      "target": "附则",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "第七章附则",
+      "category": "relation"
+    },
+    {
+      "id": "网络运行安全:part_of:网络安全",
+      "source": "网络运行安全",
+      "relation": "part_of",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "第三章网络运行安全",
+      "category": "relation"
+    },
+    {
+      "id": "网络信息安全:part_of:网络安全",
+      "source": "网络信息安全",
+      "relation": "part_of",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "第四章网络信息安全",
+      "category": "relation"
+    },
+    {
+      "id": "监测预警:part_of:网络安全",
+      "source": "监测预警",
+      "relation": "part_of",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "第五章监测预警与应急处置",
+      "category": "relation"
+    },
+    {
+      "id": "应急处置:part_of:网络安全",
+      "source": "应急处置",
+      "relation": "part_of",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "第五章监测预警与应急处置",
+      "category": "relation"
+    },
+    {
+      "id": "法律责任:part_of:网络安全",
+      "source": "法律责任",
+      "relation": "part_of",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "第六章法律责任",
+      "category": "relation"
+    },
+    {
+      "id": "关键信息基础设施:part_of:网络运行安全",
+      "source": "关键信息基础设施",
+      "relation": "part_of",
+      "target": "网络运行安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "第二节关键信息基础设施的运行安全",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全保障体系:depends_on:网络安全",
+      "source": "网络安全保障体系",
+      "relation": "depends_on",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "建立健全网络安全保障体系，提高网络安全保护能力",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全保护能力:depends_on:网络安全保障体系",
+      "source": "网络安全保护能力",
+      "relation": "depends_on",
+      "target": "网络安全保障体系",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "建立健全网络安全保障体系，提高网络安全保护能力",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全战略:depends_on:网络安全",
+      "source": "网络安全战略",
+      "relation": "depends_on",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "国家制定并不断完善网络安全战略",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全政策:depends_on:网络安全战略",
+      "source": "网络安全政策",
+      "relation": "depends_on",
+      "target": "网络安全战略",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "提出重点领域的网络安全政策、工作任务和措施",
+      "category": "relation"
+    },
+    {
+      "id": "网络安全风险:depends_on:网络安全",
+      "source": "网络安全风险",
+      "relation": "depends_on",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "监测、防御、处置来源于中华人民共和国境内外的网络安全风险",
+      "category": "relation"
+    },
+    {
+      "id": "网络空间主权:depends_on:网络安全",
+      "source": "网络空间主权",
+      "relation": "depends_on",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 1]",
+      "context": "维护网络空间主权和国家安全、社会公共利益",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1406,
+    "output_tokens": 809,
+    "total_tokens": 2215,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4046,
+    "finish_reason": "stop"
+  }
+}

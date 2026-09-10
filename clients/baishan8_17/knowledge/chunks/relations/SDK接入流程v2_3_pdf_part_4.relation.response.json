@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:accesskey",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "初始化 SDK（将获取到的 accesskey 跟 uuid 传入接口）",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:uuid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "uuid",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "初始化 SDK（将获取到的 accesskey 跟 uuid 传入接口）",
+      "category": "relation"
+    },
+    {
+      "id": "init接口:depends_on:accesskey",
+      "source": "init接口",
+      "relation": "depends_on",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "初始化 SDK（将获取到的 accesskey 跟 uuid 传入接口）",
+      "category": "relation"
+    },
+    {
+      "id": "init接口:depends_on:uuid",
+      "source": "init接口",
+      "relation": "depends_on",
+      "target": "uuid",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "初始化 SDK（将获取到的 accesskey 跟 uuid 传入接口）",
+      "category": "relation"
+    },
+    {
+      "id": "getserveripandport接口:depends_on:安全代理ip",
+      "source": "getserveripandport接口",
+      "relation": "depends_on",
+      "target": "安全代理ip",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "获取安全代理的 IP 和端口",
+      "category": "relation"
+    },
+    {
+      "id": "getserveripandport接口:depends_on:端口",
+      "source": "getserveripandport接口",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "获取安全代理的 IP 和端口",
+      "category": "relation"
+    },
+    {
+      "id": "安全代理:depends_on:安全代理ip",
+      "source": "安全代理",
+      "relation": "depends_on",
+      "target": "安全代理ip",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "获取安全代理的 IP 和端口",
+      "category": "relation"
+    },
+    {
+      "id": "安全代理:depends_on:端口",
+      "source": "安全代理",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "获取安全代理的 IP 和端口",
+      "category": "relation"
+    },
+    {
+      "id": "七层转发:depends_on:getserveripandport接口",
+      "source": "七层转发",
+      "relation": "depends_on",
+      "target": "getserveripandport接口",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "这里以对接配置为七层转发为例，如为四层转发则第一个参数传空字符串即可",
+      "category": "relation"
+    },
+    {
+      "id": "四层转发:depends_on:getserveripandport接口",
+      "source": "四层转发",
+      "relation": "depends_on",
+      "target": "getserveripandport接口",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "这里以对接配置为七层转发为例，如为四层转发则第一个参数传空字符串即可",
+      "category": "relation"
+    },
+    {
+      "id": "iossdk:part_of:framework",
+      "source": "iossdk",
+      "relation": "part_of",
+      "target": "framework",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "IOS SDK 提供 framework 和.a 两个版本",
+      "category": "relation"
+    },
+    {
+      "id": "iossdk:part_of:.a",
+      "source": "iossdk",
+      "relation": "part_of",
+      "target": ".a",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "IOS SDK 提供 framework 和.a 两个版本",
+      "category": "relation"
+    },
+    {
+      "id": "iossdk:depends_on:libz",
+      "source": "iossdk",
+      "relation": "depends_on",
+      "target": "libz",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "由于我们的SDK依赖于 libz，需要将这个库也添加进来",
+      "category": "relation"
+    },
+    {
+      "id": "libappvest.a:is_a:.a",
+      "source": "libappvest.a",
+      "relation": "is_a",
+      "target": ".a",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "将 appvest_framework 或者 libappvest.a 添加到工程中",
+      "category": "relation"
+    },
+    {
+      "id": "appvest.jar:part_of:android",
+      "source": "appvest.jar",
+      "relation": "part_of",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "表格：名称 上 修改日期 类型 大小 armeabi ... appvest.jar",
+      "category": "relation"
+    },
+    {
+      "id": "armeabi:part_of:android",
+      "source": "armeabi",
+      "relation": "part_of",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "表格：名称 上 修改日期 类型 大小 armeabi ... appvest.jar",
+      "category": "relation"
+    },
+    {
+      "id": "armeabi-v7a:part_of:android",
+      "source": "armeabi-v7a",
+      "relation": "part_of",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "表格：名称 上 修改日期 类型 大小 armeabi-v7a ... appvest.jar",
+      "category": "relation"
+    },
+    {
+      "id": "x86:part_of:android",
+      "source": "x86",
+      "relation": "part_of",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "表格：名称 上 修改日期 类型 大小 x86 ... appvest.jar",
+      "category": "relation"
+    },
+    {
+      "id": "xcode:depends_on:iossdk",
+      "source": "xcode",
+      "relation": "depends_on",
+      "target": "iossdk",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 4]",
+      "context": "使用 XCode 打开应用工程，将 appvest_framework 或者 libappvest.a 添加到工程中",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1401,
+    "output_tokens": 937,
+    "total_tokens": 2338,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4516,
+    "finish_reason": "stop"
+  }
+}

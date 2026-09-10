@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "称重喂食碗:part_of:高新技术企业",
+      "source": "称重喂食碗",
+      "relation": "part_of",
+      "target": "高新技术企业",
+      "confidence": "low",
+      "source_file": "简述&里程碑&故事.xlsx",
+      "context": "2018.9.19 起点标记（公司成立/首款产品启动）— 首款产品：称重喂食碗；2023.1 取得高新技术企业认定至今",
+      "category": "relation"
+    },
+    {
+      "id": "1.0代饮水机:part_of:高新技术企业",
+      "source": "1.0代饮水机",
+      "relation": "part_of",
+      "target": "高新技术企业",
+      "confidence": "low",
+      "source_file": "简述&里程碑&故事.xlsx",
+      "context": "2019.8.8 1.0代饮水机；2023.1 取得高新技术企业认定至今",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶:part_of:高新技术企业",
+      "source": "储粮桶",
+      "relation": "part_of",
+      "target": "高新技术企业",
+      "confidence": "low",
+      "source_file": "简述&里程碑&故事.xlsx",
+      "context": "2022.8.10 全球爆款储粮桶研发成功；2023.1 取得高新技术企业认定至今",
+      "category": "relation"
+    },
+    {
+      "id": "素洁饮水机:depends_on:用户体验",
+      "source": "素洁饮水机",
+      "relation": "depends_on",
+      "target": "用户体验",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx",
+      "context": "素洁饮水机初期用户体验并非最佳，交期在即，为了将产品完善好，创始人杨友明先生和团队，一起到客户处解释情况，争取时间完善产品",
+      "category": "relation"
+    },
+    {
+      "id": "素洁饮水机:depends_on:杨友明",
+      "source": "素洁饮水机",
+      "relation": "depends_on",
+      "target": "杨友明",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx",
+      "context": "素洁饮水机初期用户体验并非最佳，交期在即，为了将产品完善好，创始人杨友明先生和团队，一起到客户处解释情况，争取时间完善产品",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 927,
+    "output_tokens": 348,
+    "total_tokens": 1275,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3000,
+    "finish_reason": "stop"
+  }
+}

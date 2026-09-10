@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "漏洞攻击防护:depends_on:大数据人工智能攻击识别引擎",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "大数据人工智能攻击识别引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 11]",
+      "context": "基于大数据人工智能攻击识别引擎，可防御 SQL 注入、XSS 攻击、恶意扫描等各种漏洞攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:大数据分析",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 11]",
+      "context": "同时通过访客行为和安全大数据分析，深层次拦截 WebShel。",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:is_a:漏洞攻击防护",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 11]",
+      "context": "可防御 SQL 注入、XSS 攻击、恶意扫描等各种漏洞攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "xss攻击:is_a:漏洞攻击防护",
+      "source": "xss攻击",
+      "relation": "is_a",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 11]",
+      "context": "可防御 SQL 注入、XSS 攻击、恶意扫描等各种漏洞攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "恶意扫描:is_a:漏洞攻击防护",
+      "source": "恶意扫描",
+      "relation": "is_a",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 11]",
+      "context": "可防御 SQL 注入、XSS 攻击、恶意扫描等各种漏洞攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "默认yundun错误页面:is_a:自定义html",
+      "source": "默认yundun错误页面",
+      "relation": "is_a",
+      "target": "自定义html",
+      "confidence": "low",
+      "source_file": "Web安全加速操作手册.pdf [part 11]",
+      "context": "当前支持默认 YUNDUN 错误页面、默认源站错误页面、自定义 HTML",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1046,
+    "output_tokens": 321,
+    "total_tokens": 1367,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2000,
+    "finish_reason": "stop"
+  }
+}

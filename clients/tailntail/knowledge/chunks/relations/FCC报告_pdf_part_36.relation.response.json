@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "reading:depends_on:freq",
+      "source": "reading",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "No. Mk. Freq.为MHz；Reading Level为dBuV；Correct Factor为dB；Measure- ment为dBuV/m；Limit为dB/m；Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "correct:depends_on:db",
+      "source": "correct",
+      "relation": "depends_on",
+      "target": "db",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Correct Factor为dB；Measure- ment为dBuV/m；Limit为dB/m；Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "level:depends_on:dbuv",
+      "source": "level",
+      "relation": "depends_on",
+      "target": "dbuv",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Reading Level为dBuV；Correct Factor为dB；Measure- ment为dBuV/m；Limit为dB/m；Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:db",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "db",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Limit为dB/m；Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "over:depends_on:db",
+      "source": "over",
+      "relation": "depends_on",
+      "target": "db",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:is_a:detector",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "第7列为QP。QP为Quasi-peak的缩写，表示准峰值检波器。",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "No. Mk. Freq.为MHz；Reading Level为dBuV；Correct Factor为dB；Measure- ment为dBuV/m；Limit为dB/m；Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "dbuv:part_of:reading",
+      "source": "dbuv",
+      "relation": "part_of",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Reading Level为dBuV；Correct Factor为dB；Measure- ment为dBuV/m；Limit为dB/m；Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:correct",
+      "source": "db",
+      "relation": "part_of",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Correct Factor为dB；Measure- ment为dBuV/m；Limit为dB/m；Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:limit",
+      "source": "db",
+      "relation": "part_of",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Limit为dB/m；Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:over",
+      "source": "db",
+      "relation": "part_of",
+      "target": "over",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Over为dB；第7列为Detector；第8列为Comment。",
+      "category": "relation"
+    },
+    {
+      "id": "distance:depends_on:3m",
+      "source": "distance",
+      "relation": "depends_on",
+      "target": "3m",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Test Mode为Distance；Mode 1为3m。",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:depends_on:test",
+      "source": "p9-k-1",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "Test Model为Test Engineer；P9-K-1为kelly chen。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:depends_on:test",
+      "source": "pass",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 36]",
+      "context": "## PASS. 上文：zontal；Test Mode为Distance；Mode 1为3m。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2355,
+    "output_tokens": 842,
+    "total_tokens": 3197,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4969,
+    "finish_reason": "stop"
+  }
+}

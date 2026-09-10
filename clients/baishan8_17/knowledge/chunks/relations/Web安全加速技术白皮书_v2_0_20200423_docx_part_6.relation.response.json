@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "漏洞防护:depends_on:waf攻击检测",
+      "source": "漏洞防护",
+      "relation": "depends_on",
+      "target": "waf攻击检测",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "当开启了漏洞防护功能，此时是先经过漏洞防护检测模块【即图中WAF攻击检测】",
+      "category": "relation"
+    },
+    {
+      "id": "waf攻击检测:enhances:阻断",
+      "source": "waf攻击检测",
+      "relation": "enhances",
+      "target": "阻断",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "此时WAF攻击检测模块识别出，可及时做出阻断处理，禁止Webshell请求回源。",
+      "category": "relation"
+    },
+    {
+      "id": "webshell:depends_on:waf攻击检测",
+      "source": "webshell",
+      "relation": "depends_on",
+      "target": "waf攻击检测",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "WAF攻击检测具备检测Webshell请求流量的能力",
+      "category": "relation"
+    },
+    {
+      "id": "webshell检测标识模块:depends_on:waf攻击检测",
+      "source": "webshell检测标识模块",
+      "relation": "depends_on",
+      "target": "waf攻击检测",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "在进入Webshell检测标识模块时，此模块的作用主要是标记有嫌疑的请求",
+      "category": "relation"
+    },
+    {
+      "id": "webshell检测标识模块:depends_on:webshell",
+      "source": "webshell检测标识模块",
+      "relation": "depends_on",
+      "target": "webshell",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "因为Webshell自身就是一种具备执行属性的脚本文件，所以我们会特别关注对于动态脚本文件的访问",
+      "category": "relation"
+    },
+    {
+      "id": "响应处理引擎:depends_on:webshell检测标识模块",
+      "source": "响应处理引擎",
+      "relation": "depends_on",
+      "target": "webshell检测标识模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "在从源上接受到响应后进入响应处理引擎中，会根据之前的Webshell检测标识来决定是否需要进行处理。",
+      "category": "relation"
+    },
+    {
+      "id": "向量化模块:depends_on:词袋文件",
+      "source": "向量化模块",
+      "relation": "depends_on",
+      "target": "词袋文件",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "在向量化模块中，将会依据Webshell的训练时生成的词袋文件，进行向量化矩阵转换",
+      "category": "relation"
+    },
+    {
+      "id": "webshelllightgbm模块:depends_on:向量化模块",
+      "source": "webshelllightgbm模块",
+      "relation": "depends_on",
+      "target": "向量化模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "转换好的向量化矩阵数据，会输入到Webshell LightGBM模块中",
+      "category": "relation"
+    },
+    {
+      "id": "webshelllightgbm模块:depends_on:webshell",
+      "source": "webshelllightgbm模块",
+      "relation": "depends_on",
+      "target": "webshell",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "值约接近于1则说明判定为Webshell的可能性越大",
+      "category": "relation"
+    },
+    {
+      "id": "纵深防御:depends_on:waf攻击检测",
+      "source": "纵深防御",
+      "relation": "depends_on",
+      "target": "waf攻击检测",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 6]",
+      "context": "Webshell的防护是一个纵深防御的机制，在请求检测阶段和响应检测阶段都有检测模块介入，WAF攻击检测具备检测Webshell请求流量的能力",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1410,
+    "output_tokens": 569,
+    "total_tokens": 1979,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3375,
+    "finish_reason": "stop"
+  }
+}

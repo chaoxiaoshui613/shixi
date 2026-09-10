@@ -1,0 +1,232 @@
+{
+  "edges": [
+    {
+      "id": "应急演练:part_of:战前巩固",
+      "source": "应急演练",
+      "relation": "part_of",
+      "target": "战前巩固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "## 02.战前巩固 • 应急演练 • 安全意识培训 • 安全加固",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识培训:part_of:战前巩固",
+      "source": "安全意识培训",
+      "relation": "part_of",
+      "target": "战前巩固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "## 02.战前巩固 • 应急演练 • 安全意识培训 • 安全加固",
+      "category": "relation"
+    },
+    {
+      "id": "安全加固:part_of:战前巩固",
+      "source": "安全加固",
+      "relation": "part_of",
+      "target": "战前巩固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "## 02.战前巩固 • 应急演练 • 安全意识培训 • 安全加固",
+      "category": "relation"
+    },
+    {
+      "id": "驻场服务:part_of:战时重保",
+      "source": "驻场服务",
+      "relation": "part_of",
+      "target": "战时重保",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "## 03.战时重保 • 驻场服务 • 7*24重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "重保服务:part_of:战时重保",
+      "source": "重保服务",
+      "relation": "part_of",
+      "target": "战时重保",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "## 03.战时重保 • 驻场服务 • 7*24重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:安全加固",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "事前通过渗透测试，发现威胁8处，并辅导完成加固",
+      "category": "relation"
+    },
+    {
+      "id": "恶意扫描:depends_on:ip",
+      "source": "恶意扫描",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "共检测到恶意扫描攻击7000余次 共封禁IP200余个",
+      "category": "relation"
+    },
+    {
+      "id": "封禁:depends_on:ip",
+      "source": "封禁",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "共封禁IP200余个",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识培训:enhances:安全意识",
+      "source": "安全意识培训",
+      "relation": "enhances",
+      "target": "安全意识",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "通过安全培训强化员工安全意识",
+      "category": "relation"
+    },
+    {
+      "id": "弱口令:is_a:中危漏洞",
+      "source": "弱口令",
+      "relation": "is_a",
+      "target": "中危漏洞",
+      "confidence": "low",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "提前检测到弱口令问题30余处、高中危漏洞10余个、暴露资产10余个",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云服务提供商:is_a:白山云",
+      "source": "边缘云服务提供商",
+      "relation": "is_a",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "贵州白山云科技股份有限公司是创新的独立边缘云服务提供商",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云服务:depends_on:边缘云平台",
+      "source": "边缘云服务",
+      "relation": "depends_on",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "为全球企业客户提供「网络+安全+计算」一体化的边缘云服务。边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:part_of:边缘云平台",
+      "source": "cdn",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan:part_of:边缘云平台",
+      "source": "sd-wan",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:part_of:边缘云平台",
+      "source": "零信任安全",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "waf:part_of:边缘云平台",
+      "source": "waf",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:边缘云平台",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "api全生命周期管理:part_of:边缘云平台",
+      "source": "api全生命周期管理",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "边缘云平台构建CDN、SD-WAN、零信任安全、Web应用防火墙、DDoS防护、API全生命周期管理等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "国家高新技术企业:is_a:白山云",
+      "source": "国家高新技术企业",
+      "relation": "is_a",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "2017年，白山云被认定为国家高新技术企业",
+      "category": "relation"
+    },
+    {
+      "id": "grafana:depends_on:白山云",
+      "source": "grafana",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "白山云为开源数据可视化套件Grafana贡献核心代码",
+      "category": "relation"
+    },
+    {
+      "id": "国家信息安全等级保护三级认证:is_a:三级",
+      "source": "国家信息安全等级保护三级认证",
+      "relation": "is_a",
+      "target": "三级",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "国家信息安全等级保护三级认证",
+      "category": "relation"
+    },
+    {
+      "id": "itss:is_a:三级",
+      "source": "itss",
+      "relation": "is_a",
+      "target": "三级",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 9]",
+      "context": "ITSS(信息技术服务标准)三级",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1902,
+    "output_tokens": 1175,
+    "total_tokens": 3077,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5172,
+    "finish_reason": "stop"
+  }
+}

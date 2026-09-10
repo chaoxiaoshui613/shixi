@@ -1,0 +1,413 @@
+{
+  "cluster": "cluster_002",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_002_pe211_0",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the key technical specifications of the PE211 controller, such as output voltage range, current capacity, number of channels, and supported control modes (e.g., open-loop, closed-loop)?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PE211' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_pe211_1",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "Which specific applications or industries is the PE211 controller designed for, and what are the typical deployment scenarios with PL121-40 and PL151 series stages?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PE211' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_pe501_2",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the key technical specifications of the PE501 controller, including drive frequency range, voltage output, and compatibility with different PR210 series models?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PE501' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_pe501_3",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the primary use cases for the PE501 controller in ultrasonic rotation stages, and which industries or applications commonly employ this combination?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PE501' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_heb-640_4",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the load capacity, positioning accuracy, repeatability, and maximum speed of the HEB-640 six-degree-of-freedom platform?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HEB-640' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_heb-640_5",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the mechanical architecture of the HEB-640 (e.g., hexapod design, actuator type), and which controllers or software are compatible with it?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HEB-640' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______6",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "Which specific controllers and hardware platforms are compatible with the upper-computer software, and what are its system requirements (e.g., OS, interface)?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '上位机软件' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______7",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the typical workflows for using the upper-computer software in waveform editing and servo parameter auto-tuning, and what are the key features for these tasks?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '上位机软件' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_e302_8",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What was the original purpose and functionality of the E302 product, and why was it discontinued or removed from the product line?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'E302' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_e302_9",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What was the specific role of the E302 in the LAMOST project, and are there any successor products or alternatives that replaced it?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'E302' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______tsi___10",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the specific goals, scope, and technical requirements of the fully domestic digital TSI project, and which entities are involved?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全国产数字化TSI项目' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______tsi___11",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the key applications and expected outcomes of the fully domestic digital TSI project, and how does it contribute to industrial digitalization?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全国产数字化TSI项目' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______12",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the role of the National Institute of Metrology in the context of these products, and which products or projects have been validated or calibrated by them?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国家计量院' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______13",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What specific metrology services or standards does the National Institute of Metrology provide that are relevant to precision motion control and sensor systems?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国家计量院' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_miniled_______14",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the key performance specifications of the MiniLED mass transfer equipment, such as transfer speed, accuracy, yield, and supported substrate sizes?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MiniLED巨量转移设备' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_miniled_______15",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "Which specific manufacturing processes in MiniLED production does this equipment support, and what are the typical production line integration scenarios?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MiniLED巨量转移设备' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________16",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the working principle, key design features, and performance characteristics (e.g., speed, force, resolution) of the linear piezoelectric motor described in this patent?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种直线压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________17",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the intended applications and potential industries for this linear piezoelectric motor, and how does it compare to existing linear motor technologies?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种直线压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____________18",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the operating mechanism of the impact-type piezoelectric rotary motor, and what are its torque, speed, and positioning resolution specifications?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种冲击式压电旋转马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____________19",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "Which applications are best suited for this impact-type rotary motor, and what advantages does it offer over conventional rotary motors?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种冲击式压电旋转马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002____________20",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the working principle of the inertial linear piezoelectric motor, and what are its key performance metrics such as step size, speed, and load capacity?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种惯性直线压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002____________21",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the typical use cases for this inertial linear motor, and how does it perform in precision positioning applications?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种惯性直线压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002________________22",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the operating principle of the resonant inertial impact piezoelectric motor, and what are its frequency, speed, and torque characteristics?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种谐振型惯性冲压式压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002________________23",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What applications benefit most from the resonant inertial impact design, and what are its advantages in terms of efficiency and precision?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种谐振型惯性冲压式压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________________24",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the driving principle using synthesized square waves for this linear piezoelectric motor, and what are its performance benefits (e.g., speed, control simplicity)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种由合成方波驱动的直线压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________________25",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the electronic drive architecture required for synthesized square wave driving, and which controllers or drivers are compatible with this motor?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种由合成方波驱动的直线压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______________________26",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the circuit design and working principle of the temperature drift self-correction circuit based on an analog multiplier, and what accuracy improvements does it achieve?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '基于模拟乘法器的传感器电路温漂的自校正电路' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______________________27",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "Which types of sensors and measurement systems can benefit from this temperature drift correction circuit, and what are the typical application environments?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '基于模拟乘法器的传感器电路温漂的自校正电路' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002____________28",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the working principle of the inertial rotary piezoelectric motor, and what are its torque, speed, and positioning resolution specifications?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种惯性旋转压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002____________29",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the primary applications for this inertial rotary motor, and how does it compare to other rotary piezoelectric motors?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种惯性旋转压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________________30",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the design and operating principle of the resonant piezoelectric pump working at power frequency, and what are its flow rate, pressure, and efficiency specifications?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种工作在工频下的谐振式压电泵' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________________31",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the typical applications for this power-frequency resonant piezoelectric pump, and what advantages does it offer over conventional pumps?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种工作在工频下的谐振式压电泵' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002___________32",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the working principle and key specifications (e.g., torque, speed, resolution) of the rotary piezoelectric actuator described in this patent?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种旋转压电驱动器' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002___________33",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the intended applications for this rotary piezoelectric actuator, and which industries could benefit from its use?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种旋转压电驱动器' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002____________34",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the operating principle of the synchronous impact piezoelectric motor, and what are its performance characteristics such as speed, torque, and precision?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种同步冲击压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002____________35",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What applications are best suited for the synchronous impact motor, and what are its advantages over other piezoelectric motor types?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种同步冲击压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________________36",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the design and working principle of the piezoelectric motor using translational gear transmission, and what are its torque, speed, and efficiency specifications?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种利用平动齿轮传动的压电电机' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________________37",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the mechanical architecture of the translational gear transmission, and how does it integrate with the piezoelectric actuator?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种利用平动齿轮传动的压电电机' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______________________38",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the key design features and performance specifications (e.g., deflection range, response speed, precision) of the piezoelectric differential fast steering mirror and its preload mechanism?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电差动快摆镜及其预紧装置和预紧装配方法' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______________________39",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the primary applications for this fast steering mirror, such as in laser communication, imaging systems, or beam stabilization, and what are the typical deployment scenarios?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电差动快摆镜及其预紧装置和预紧装配方法' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________________40",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the design and functionality of the experimental apparatus for studying grating sensor performance parameters, and what parameters can it measure (e.g., resolution, accuracy, temperature effects)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '光栅传感器性能参数实验研究的装置' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________________41",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the typical use cases for this experimental apparatus in research and development of grating sensors, and which industries or labs would use it?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '光栅传感器性能参数实验研究的装置' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002___________________42",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the methodology for automatic temperature drift correction in eddy current sensors, and what accuracy improvements does it achieve over uncorrected sensors?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电涡流传感器的温度漂移自动校正方法' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002___________________43",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "In which applications is temperature drift correction critical for eddy current sensors, and how does this method integrate into existing sensor systems?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电涡流传感器的温度漂移自动校正方法' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____________________44",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the design and measurement principle of the apparatus for measuring temperature drift coefficients of eddy current displacement sensors, and what is its measurement range and accuracy?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电涡流位移传感器温度漂移系数的测量装置' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____________________45",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the typical use cases for this measurement apparatus in sensor calibration and quality control, and which industries would use it?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电涡流位移传感器温度漂移系数的测量装置' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______________________46",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the working principle and measurement range of the conductive film thickness measurement system based on eddy current sensors, and what accuracy and resolution does it offer?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '基于电涡流传感器的导电膜厚度测量系统及方法' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______________________47",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the primary applications for this conductive film thickness measurement system, such as in semiconductor, solar, or display manufacturing, and what are the typical deployment scenarios?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '基于电涡流传感器的导电膜厚度测量系统及方法' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______48",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What is the general working principle and typical performance characteristics (e.g., speed, force, resolution) of the piezoelectric motor described in this patent?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电马达' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______49",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "What are the broad application areas for this piezoelectric motor, and how does it compare to electromagnetic motors in terms of precision and size?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '压电马达' in cluster 'cluster_002'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1232,
+    "output_tokens": 2863,
+    "total_tokens": 4095,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 18703
+  }
+}

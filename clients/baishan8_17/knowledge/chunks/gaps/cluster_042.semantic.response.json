@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_042",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_042________0",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "渗透测试模型具体包含哪五个方面？每个方面分别覆盖哪些测试内容？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渗透测试模型' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042________1",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "信息收集技术通常包括哪些具体的技术手段（如DNS枚举、子域名发现、指纹识别等）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '信息收集技术' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042________2",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "站点信息收集具体需要收集哪些WEB服务信息、数据库信息和站点结构信息？通常使用哪些工具或方法？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '站点信息收集' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042________3",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "端口扫描技术常用的工具有哪些（如Nmap、Masscan）？如何根据扫描结果判断服务类型和版本？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '端口扫描技术' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042________4",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "溢出攻击技术主要针对哪些类型的漏洞（如栈溢出、堆溢出）？常见的攻击场景和防护措施是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '溢出攻击技术' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______5",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "跨站脚本攻击主要分为哪几种类型（如反射型、存储型、DOM型）？每种类型的危害和检测方法是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨站脚本' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______6",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "注入漏洞除了SQL注入外，还包括哪些类型（如命令注入、LDAP注入）？如何有效检测和修复注入漏洞？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '注入漏洞' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______7",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "参数错误漏洞具体指哪些场景（如未过滤的输入、类型混淆）？与注入漏洞有何区别？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '参数错误' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______8",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "信息泄露通常包括哪些敏感信息（如源代码、配置、用户数据）？常见的泄露途径和检测方法有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '信息泄露' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042________9",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "信息收集工具主要有哪些类别（如网络扫描、目录枚举、指纹识别）？各推荐哪些常用工具？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '信息收集工具' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042___________10",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "溢出及口令破解工具通常包括哪些具体工具（如Metasploit、Hydra）？使用这些工具时有哪些法律和道德限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '溢出及口令破解工具' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042__________11",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "渗透测试的必要性主要体现在哪些方面（如合规要求、风险发现、安全投资回报）？有哪些行业案例或统计数据支持？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渗透测试的必要性' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042_________12",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "渗透测试服务通常需要遵循哪些政策文件或标准（如OWASP、PTES、ISO 27001）？这些标准对测试流程有何具体要求？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '政策文件或标准' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042___________13",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "单次服务和年度服务在服务范围、频率、报告和成本上有何区别？企业如何选择适合自己的服务模式？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '单次服务和年度服务' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042_______14",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "渗透测试的时间控制通常包括哪些方面（如测试窗口、持续时间、紧急响应）？如何平衡测试深度和时间限制？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '时间的控制' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042_________15",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "选择渗透测试目标对象时需要考虑哪些因素（如业务重要性、风险等级、测试范围）？如何确定优先级？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '目标对象的选择' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______16",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "黑盒测试的优缺点是什么？在哪些场景下最适合采用黑盒测试？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '黑盒测试' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______17",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "灰盒测试与黑盒、白盒测试的具体区别是什么？灰盒测试通常提供哪些部分系统信息？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '灰盒测试' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______18",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "渗透测试在风险评估中扮演什么角色？渗透测试结果如何转化为风险等级和整改建议？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险评估' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042________19",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "安全研究人员需要具备哪些技能和资质（如OSCP、CISSP）？如何确保他们的测试行为合法合规？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全研究人员' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______20",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "威胁路径通常指哪些被忽视的途径（如供应链、第三方组件）？如何识别和评估这些威胁路径？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '威胁路径' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042______21",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "安全短板通常出现在哪些方面（如人员意识、配置管理、补丁更新）？如何通过渗透测试发现这些短板？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全短板' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042_______22",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "安全隐患点与安全短板有何区别？常见的隐患点有哪些（如开放端口、弱口令、未加密传输）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全隐患点' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042_____________23",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "白山云渗透测试最佳实践包含哪些具体步骤和流程？与行业标准（如PTES）有何不同？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云渗透测试最佳实践' in cluster 'cluster_042'"
+    },
+    {
+      "id": "semantic_cluster_042_____________24",
+      "gap_id": "semantic_cluster_042_cluster_042",
+      "question": "白山云安全服务工作规范涵盖哪些服务环节（如测试准备、执行、报告、复测）？对服务质量和合规性有何要求？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云安全服务工作规范' in cluster 'cluster_042'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1011,
+    "output_tokens": 1300,
+    "total_tokens": 2311,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10016
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "cluster": "cluster_008",
+  "entity_count": 20,
+  "questions": [
+    {
+      "id": "semantic_cluster_008_______0",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白山边缘云具体提供哪些融合安全能力（如DDoS防护、WAF、Bot管理等），以及这些能力如何与边缘计算资源协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山边缘云' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_access_1",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "Access在统一门户访问和混合办公场景中的具体部署架构是什么？它支持哪些身份认证方式（如SAML、OAuth、多因素认证）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Access' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_yundun_____2",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "YUNDUN边缘节点在全球的分布情况如何？它支持哪些协议（如HTTP/2、QUIC、gRPC）以及如何实现应用接入和流量转发？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'YUNDUN边缘节点' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008________3",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白山云零信任产品包含哪些核心组件（如身份管理、设备管理、动态访问控制）？它如何与现有企业IT架构集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山云零信任' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_access2_0_4",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "Access2.0相比早期版本有哪些关键功能升级？它是否支持更细粒度的访问控制策略或更广泛的协议支持？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Access2.0' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____sim__5",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "零信任SIM卡如何实现物联网设备的安全接入？它支持哪些网络制式（如4G、5G、NB-IoT）以及如何与白山云零信任平台联动？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零信任SIM卡' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_baishancanvas___6",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "BaishanCanvas平台的核心架构是什么？它如何统一编排网络、安全和算力资源，并提供API或SDK供开发者使用？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'BaishanCanvas平台' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008________7",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "轻量级客户端支持哪些操作系统（如Windows、macOS、Linux、iOS、Android）？它如何实现快速接入网络并支持哪些VPN或SD-WAN协议？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '轻量级客户端' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_salesforce_8",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白山云的产品或服务如何与Salesforce集成？例如，是否提供针对Salesforce的访问加速或安全防护解决方案？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Salesforce' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____9",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白山云零信任产品是否与企微（企业微信）有集成？如果有，具体集成方式是什么（如单点登录、消息通知）？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '企微' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____10",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白山云零信任产品是否与钉钉有集成？如果有，具体集成方式是什么（如单点登录、消息通知）？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '钉钉' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____11",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白山云零信任产品是否与飞书有集成？如果有，具体集成方式是什么（如单点登录、消息通知）？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '飞书' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_hiwan_______12",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "HiWAN软件定义网络支持哪些SD-WAN功能（如动态路径选择、WAN优化、零接触部署）？它如何与白山云的其他产品（如零信任）协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HiWAN软件定义网络' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_jumei_com_13",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "JUMEI.COM作为大型互联网客户，使用了白山云的哪些具体产品或服务？其典型应用场景和效果如何？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'JUMEI.COM' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_grafana_14",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白山云的产品是否与Grafana集成用于监控数据可视化？如果是，支持哪些数据源和仪表盘模板？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Grafana' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____15",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "白山云与德勤的合作关系是什么？德勤是否作为白山云的服务提供商或合作伙伴，具体合作内容是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '德勤' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_____16",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "央视网使用了白山云的哪些产品或服务？其应用场景（如内容分发、安全防护）和性能要求是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '央视网' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_____________17",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "法制网传媒北京有限公司使用了白山云的哪些产品或服务？其应用场景和需求是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '法制网传媒北京有限公司' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008____18",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "荔枝作为音视频领域的品牌，使用了白山云的哪些产品或服务？其音视频传输和分发需求如何被满足？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '荔枝' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008______19",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "看联招聘作为资讯领域的品牌，使用了白山云的哪些产品或服务？其内容分发和网络安全需求如何被满足？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '看联招聘' in cluster 'cluster_008'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 840,
+    "output_tokens": 1137,
+    "total_tokens": 1977,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8422
+  }
+}

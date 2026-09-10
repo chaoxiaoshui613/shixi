@@ -1,0 +1,132 @@
+{
+  "edges": [
+    {
+      "id": "url:part_of:匹配字段",
+      "source": "url",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "匹配字段 字段描述 匹配逻辑 URL 访问请求的URL地址 包含 不包含 等于 不等于",
+      "category": "relation"
+    },
+    {
+      "id": "ip:part_of:匹配字段",
+      "source": "ip",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "匹配字段 字段描述 匹配逻辑 URL 访问请求的URL地址 包含 不包含 等于 不等于 IP 访问请求的来源IP，支持填写IP或IP段 等于 不等于",
+      "category": "relation"
+    },
+    {
+      "id": "referer:part_of:匹配字段",
+      "source": "referer",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "匹配字段 字段描述 匹配逻辑 URL 访问请求的URL地址 包含 不包含 等于 不等于 IP 访问请求的来源IP，支持填写IP或IP段 等于 不等于 Referer 访问请求的来源网址，即该访问请求是从哪个页面跳转产生的 包含 不包含 不存在 长度大于 长度等于 长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "来路域名:part_of:匹配字段",
+      "source": "来路域名",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "来路域名 访客通过该域名搜索或浏览目标域名 等于 不等于",
+      "category": "relation"
+    },
+    {
+      "id": "访客区域:part_of:匹配字段",
+      "source": "访客区域",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "访客区域 访客所在区域 属于 不属于",
+      "category": "relation"
+    },
+    {
+      "id": "ua:part_of:匹配字段",
+      "source": "ua",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "User-Agent 发起访问请求的客户端的浏览器标识、渲染引擎标识和版本信息等浏览器相关信息 包含 不包含 等于 不等于 不存在 长度大于 长度等于 长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "url请求参数:part_of:匹配字段",
+      "source": "url请求参数",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "URL请求参数 URL地址中的参数部分，包括Host、Content-Type、Cookie、Content-Length等 包含 不包含 等于 不等于 不存在 长度大于 长度等于 长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "post请求参数:part_of:匹配字段",
+      "source": "post请求参数",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "POST请求参数 请求的content-type为x-www-form-urlencoded时，请求Body里的参数键值对 包含 不包含 等于 不等于 不存在 长度大于 长度等于 长度小于",
+      "category": "relation"
+    },
+    {
+      "id": "url查询字符串:part_of:匹配字段",
+      "source": "url查询字符串",
+      "relation": "part_of",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "URL查询字符串：请求URL“？",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:part_of:匹配条件",
+      "source": "匹配字段",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "匹配条件的可配字段和逻辑包括：表格：匹配字段 字段描述 匹配逻辑",
+      "category": "relation"
+    },
+    {
+      "id": "匹配逻辑:part_of:匹配条件",
+      "source": "匹配逻辑",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "匹配条件的可配字段和逻辑包括：表格：匹配字段 字段描述 匹配逻辑",
+      "category": "relation"
+    },
+    {
+      "id": "匹配条件:part_of:访问规则",
+      "source": "匹配条件",
+      "relation": "part_of",
+      "target": "访问规则",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 15]",
+      "context": "匹配条件的可配字段和逻辑包括：表格：匹配字段 字段描述 匹配逻辑",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1135,
+    "output_tokens": 754,
+    "total_tokens": 1889,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3969,
+    "finish_reason": "stop"
+  }
+}

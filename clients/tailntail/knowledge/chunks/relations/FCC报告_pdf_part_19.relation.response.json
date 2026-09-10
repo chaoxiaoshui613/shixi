@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 19]",
+      "context": "EUT Configuration on Test 以及 Operating Condition of EUT 中描述了EUT在测试中的配置和操作条件",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:eut",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 19]",
+      "context": "Power Line Conducted Emission Measurement 中测量EUT的发射特性",
+      "category": "relation"
+    },
+    {
+      "id": "line:part_of:emission",
+      "source": "line",
+      "relation": "part_of",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 19]",
+      "context": "Power Line Conducted Emission Measurement 表明在电源线上进行发射测量",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:depends_on:emission",
+      "source": "measure-ment",
+      "relation": "depends_on",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 19]",
+      "context": "Power Line Conducted Emission Measurement 中涉及发射的测量",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 955,
+    "output_tokens": 199,
+    "total_tokens": 1154,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4046,
+    "finish_reason": "stop"
+  }
+}

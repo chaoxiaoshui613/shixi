@@ -1,0 +1,301 @@
+{
+  "cluster": "cluster_004",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_004________________0",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该倾倒警报装置具体采用何种传感器（如加速度计、倾斜开关）来检测倾倒，其检测精度和响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种宠物投食器用倾倒警报装置' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004________________1",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该警报装置在宠物投食器被意外碰倒时，除了发出警报，是否会自动停止出粮或触发其他安全机制？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种宠物投食器用倾倒警报装置' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_________2",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该宠物烘干箱的烘干温度范围、风速调节档位以及最大适用宠物体型或重量是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种宠物烘干箱' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_________3",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该烘干箱的加热元件类型（如PTC、电阻丝）和气流循环设计（如顶部送风、底部回风）是怎样的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种宠物烘干箱' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_________4",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该烘干箱是否具备定时烘干、温度保护或噪音控制功能，适用于哪些宠物种类（如猫、小型犬）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种宠物烘干箱' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_zl202023158326_7_5",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该专利号对应的专利名称、申请日、授权日以及当前法律状态（有效/失效）是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ZL202023158326.7' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_cn214155828u_6",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该公告号对应的专利名称、专利权人以及该专利与ZL202023158326.7的关系（是否为同一专利）是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CN214155828U' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____7",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "杨友明作为公司创始人和技术型连续创业者，其过往创业经历和主要技术专长领域（如机械设计、电子工程）是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '杨友明' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____8",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "杨友明在宠物用品领域拥有哪些其他专利或核心技术，这些技术如何支撑公司的产品线？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '杨友明' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____9",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "侯超在公司的职位和职责是什么？他是否还参与了其他专利的研发？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '侯超' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____10",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "赵大江在公司的职位和职责是什么？他是否还参与了其他专利的研发？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '赵大江' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____________11",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该脚踏式智能饮水机如何实现脚踏触发出水？其感应灵敏度、出水量控制以及是否具备水质过滤功能？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种宠物脚踏智能饮水机' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____________12",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该饮水机主要面向哪些宠物（如猫、狗）？其适用场景（家庭、宠物店）和安装方式（台式、壁挂）是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种宠物脚踏智能饮水机' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004__________13",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该感应式饮水机采用何种感应技术（如红外、电容）？其感应距离和响应速度是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '感应式宠物饮水机' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_________________14",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该装置如何实现打翻后不溢水？其密封结构或防溢设计的具体原理是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种打翻后不溢水的宠物喂水装置' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_________________15",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该装置适用于哪些宠物和场景？其容量和材质是否适合户外或旅行使用？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种打翻后不溢水的宠物喂水装置' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____________16",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该夹头装置的最大夹持力、适用夹取物体的尺寸范围以及操作方式（手动/电动）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种拾取器的夹头装置' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____________17",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该夹头装置主要应用于哪些场景（如宠物粪便清理、垃圾拾取）？其与现有拾取器产品的兼容性如何？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种拾取器的夹头装置' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_zl202220141174_x_18",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该专利号对应的专利名称、申请日、授权日以及当前法律状态是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ZL202220141174.X' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_cn217026857u_19",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该公告号对应的专利名称、专利权人以及该专利与ZL202220141174.X的关系是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CN217026857U' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004___________20",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该新型宠物喂食器相比传统喂食器有哪些创新功能（如定时定量、远程控制、防卡粮）？其供电方式和容量是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种新型宠物喂食器' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______21",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该逗猫棒的设计特点是什么（如自动摆动、激光指示）？其材质和耐用性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种逗猫棒' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______22",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该宠物饮水机的水泵类型、过滤系统（如活性炭、棉）以及水箱容量是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______23",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该饮水机适用于哪些宠物（猫、狗）？其噪音水平是否适合夜间使用？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物饮水机' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____24",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该喂食器的最大储粮容量、出粮量调节范围以及是否支持远程控制或定时喂食？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '喂食器' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____25",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该喂食器适用于哪些宠物类型和体型？其供电方式（电池/插电）和清洁便利性如何？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '喂食器' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____26",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "公司在亚马逊平台销售哪些具体产品？这些产品的定价策略和销售表现如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '亚马逊' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____27",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该合作品类的饮水机有哪些技术规格（如容量、过滤方式）？与公司自有产品有何差异？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '饮水机' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____28",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该除味器采用何种除味技术（如活性炭、臭氧、离子）？其有效覆盖面积和耗材更换周期是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '除味器' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____29",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该储粮桶的容量规格、密封性能（如防潮、防虫）以及材质是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '储粮桶' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_____30",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该储粮桶适用于哪些宠物粮食类型（干粮、湿粮）？其是否配备定量取粮功能？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '储粮桶' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____31",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "公司在乐天平台销售哪些产品？日本市场的客户偏好和合规要求（如PSE认证）是什么？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '乐天' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____32",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "公司在天猫平台销售哪些产品？其店铺运营策略和主要竞争对手有哪些？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '天猫' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004____33",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "公司在京东平台销售哪些产品？其物流配送和售后服务如何？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '京东' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004__________34",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该水粮碗的容量、材质（如不锈钢、陶瓷）以及防滑设计是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物喂养用水粮碗' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004__________35",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "该水粮碗适用于哪些宠物（猫、狗）？其是否易于清洁和防打翻？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宠物喂养用水粮碗' in cluster 'cluster_004'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1412,
+    "output_tokens": 1887,
+    "total_tokens": 3299,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 16046
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "emission:part_of:electromagneticcompatibility",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 6]",
+      "context": "EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:part_of:electromagneticcompatibility",
+      "source": "immunity",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 6]",
+      "context": "EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:standard",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 6]",
+      "context": "EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:standard",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 6]",
+      "context": "EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity",
+      "category": "relation"
+    },
+    {
+      "id": "ce:depends_on:electromagneticcompatibility",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "electromagneticcompatibility",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 6]",
+      "context": "EMC Test Report EN 55014-1:2017 ... EN 55014-2:2015 ... 为Testing Location/ Procedure",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1206,
+    "output_tokens": 304,
+    "total_tokens": 1510,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2702,
+    "finish_reason": "stop"
+  }
+}

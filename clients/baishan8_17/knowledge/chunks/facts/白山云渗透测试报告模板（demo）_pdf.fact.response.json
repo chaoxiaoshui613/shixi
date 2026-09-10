@@ -1,0 +1,78 @@
+{
+  "edges": [
+    {
+      "id": "13446673",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "渗透测试报告模板",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "该文档是白山云科技提供的渗透测试报告模板（demo）",
+      "category": "capability",
+      "raw_target": "渗透测试报告模板"
+    },
+    {
+      "id": "2cd9f2fd",
+      "source": "渗透测试报告模板",
+      "relation": "has_attribute",
+      "target": "用于记录渗透测试过程与结果",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "用于记录对XX公司XX系统的渗透测试过程与结果",
+      "category": "attribute",
+      "raw_target": "用于记录渗透测试过程与结果"
+    },
+    {
+      "id": "565d45fa",
+      "source": "渗透测试报告模板",
+      "relation": "part_of",
+      "target": "测试声明",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包含测试声明、概述、步骤、漏洞详情及安全建议等章节",
+      "category": "architecture",
+      "raw_target": "测试声明"
+    },
+    {
+      "id": "0f6d50fe",
+      "source": "渗透测试报告模板",
+      "relation": "part_of",
+      "target": "概述",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包含测试声明、概述、步骤、漏洞详情及安全建议等章节",
+      "category": "architecture",
+      "raw_target": "概述"
+    },
+    {
+      "id": "8a3832d7",
+      "source": "渗透测试报告模板",
+      "relation": "part_of",
+      "target": "漏洞详情",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包含测试声明、概述、步骤、漏洞详情及安全建议等章节",
+      "category": "architecture",
+      "raw_target": "漏洞详情"
+    },
+    {
+      "id": "25c68044",
+      "source": "渗透测试报告模板",
+      "relation": "part_of",
+      "target": "安全建议",
+      "confidence": "high",
+      "source_file": "白山云渗透测试报告模板（demo）.pdf",
+      "context": "包含测试声明、概述、步骤、漏洞详情及安全建议等章节",
+      "category": "architecture",
+      "raw_target": "安全建议"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1378,
+    "output_tokens": 343,
+    "total_tokens": 1721,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2796,
+    "finish_reason": "stop"
+  }
+}

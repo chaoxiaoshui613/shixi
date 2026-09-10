@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "conductedemission:is_a:emission",
+      "source": "conductedemission",
+      "relation": "is_a",
+      "target": "emission",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 27]",
+      "context": "Test为ConductedEmission；Parameters为Level accuracy(9kHz to 150kHz)(150kHz to 30MHz)",
+      "category": "relation"
+    },
+    {
+      "id": "expandeduncertaintyulab:is_a:expandeduncertainty",
+      "source": "expandeduncertaintyulab",
+      "relation": "is_a",
+      "target": "expandeduncertainty",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 27]",
+      "context": "Expandeduncertainty (Ulab)为± 2.63 dB± 2.35 dB；Expandeduncertainty(Ucispr)为± 3.8 dB± 3.4 dB",
+      "category": "relation"
+    },
+    {
+      "id": "ucispr:is_a:expandeduncertainty",
+      "source": "ucispr",
+      "relation": "is_a",
+      "target": "expandeduncertainty",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 27]",
+      "context": "Expandeduncertainty(Ucispr)为± 3.8 dB± 3.4 dB",
+      "category": "relation"
+    },
+    {
+      "id": "conductedemission:depends_on:expandeduncertaintyulab",
+      "source": "conductedemission",
+      "relation": "depends_on",
+      "target": "expandeduncertaintyulab",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 27]",
+      "context": "Test为ConductedEmission；Parameters为Level accuracy(9kHz to 150kHz)(150kHz to 30MHz)；Expandeduncertainty (Ulab)为± 2.63 dB± 2.35 dB",
+      "category": "relation"
+    },
+    {
+      "id": "conductedemission:depends_on:ucispr",
+      "source": "conductedemission",
+      "relation": "depends_on",
+      "target": "ucispr",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 27]",
+      "context": "Test为ConductedEmission；Parameters为Level accuracy(9kHz to 150kHz)(150kHz to 30MHz)；Expandeduncertainty(Ucispr)为± 3.8 dB± 3.4 dB",
+      "category": "relation"
+    },
+    {
+      "id": "vdg-1105g:part_of:3ctest",
+      "source": "vdg-1105g",
+      "relation": "part_of",
+      "target": "3ctest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 27]",
+      "context": "1 Voltage dips and upgenerator 3CTEST VDG-1105G EC0171014 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "conductedemission:depends_on:mhz",
+      "source": "conductedemission",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 27]",
+      "context": "Parameters为Level accuracy(9kHz to 150kHz)(150kHz to 30MHz)",
+      "category": "relation"
+    },
+    {
+      "id": "conductedemission:depends_on:db",
+      "source": "conductedemission",
+      "relation": "depends_on",
+      "target": "db",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 27]",
+      "context": "Expandeduncertainty (Ulab)为± 2.63 dB± 2.35 dB",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1933,
+    "output_tokens": 631,
+    "total_tokens": 2564,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3921,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "518449bd",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "certifies",
+      "target": "ccrc信息安全风险评估服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的信息安全风险评估服务资质三级认证证书",
+      "category": "compliance",
+      "raw_target": "CCRC信息安全风险评估服务资质"
+    },
+    {
+      "id": "c59ab2a5",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "证书编号ccrc-2025-1sv-ra2879",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "证书编号为CCRC-2025-1SV-RA2879",
+      "category": "attribute",
+      "raw_target": "证书编号CCRC-2025-1SV-RA2879"
+    },
+    {
+      "id": "7ae1070a",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_event",
+      "target": "获得信息安全风险评估服务资质三级认证",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的信息安全风险评估服务资质三级认证证书，发证日期为2025年12月5日",
+      "category": "event",
+      "raw_target": "获得信息安全风险评估服务资质三级认证"
+    },
+    {
+      "id": "7c1ddde8",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "有效期至2028年12月4日",
+      "confidence": "high",
+      "source_file": "CCRC信息安全风险评估服务资质-三级.pdf",
+      "context": "有效期至2028年12月4日",
+      "category": "attribute",
+      "raw_target": "有效期至2028年12月4日"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1460,
+    "output_tokens": 322,
+    "total_tokens": 1782,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2687,
+    "finish_reason": "stop"
+  }
+}

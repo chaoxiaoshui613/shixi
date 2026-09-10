@@ -1,0 +1,67 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.gap_detection.orchestrator --client-dir E:\work\doc2geo\clients\tailntail --resume --execute --model deepseek-v4-flash
+
+============================================================
+Knowledge Gap Detection — tailntail
+============================================================
+
+[0] Loaded graph: 759 entities, 2910 edges
+
+[1/4] Detecting structural gaps...
+  1358 structural gap(s) found
+    low_connectivity              :  443
+    missing_variant               :  597
+    no_semantic_relations         :  318
+    severity=low    :  597
+    severity=medium :  761
+
+[2/4] Generating client questions...
+  1358 question(s) from structural gaps
+
+[3/4] Semantic gap analysis via LLM...
+  33 entity cluster(s)
+  [1/33] cluster 1/33 (product, 25 entities) ... 20 questions (3079 tok, 8375ms)
+  [2/33] cluster 2/33 (product, 25 entities) ... 25 questions (2819 tok, 12812ms)
+  [3/33] cluster 3/33 (product, 25 entities) ... 25 questions (2771 tok, 11625ms)
+  [4/33] cluster 4/33 (product, 25 entities) ... 25 questions (2411 tok, 10328ms)
+  [5/33] cluster 5/33 (product, 25 entities) ... 36 questions (3299 tok, 16046ms)
+  [6/33] cluster 6/33 (product, 25 entities) ... 25 questions (2279 tok, 9125ms)
+  [7/33] cluster 7/33 (product, 25 entities) ... 25 questions (2521 tok, 13703ms)
+  [8/33] cluster 8/33 (product, 3 entities) ... 10 questions (964 tok, 6375ms)
+  [9/33] cluster 9/33 (concept, 25 entities) ... 26 questions (3646 tok, 13483ms)
+  [10/33] cluster 10/33 (concept, 25 entities) ... 25 questions (3413 tok, 18093ms)
+  [11/33] cluster 11/33 (concept, 25 entities) ... 26 questions (2378 tok, 10828ms)
+  [12/33] cluster 12/33 (concept, 25 entities) ... 96 questions (6083 tok, 33266ms)
+  [13/33] cluster 13/33 (concept, 25 entities) ... 25 questions (2443 tok, 11265ms)
+  [14/33] cluster 14/33 (concept, 25 entities) ... 25 questions (2734 tok, 10531ms)
+  [15/33] cluster 15/33 (concept, 25 entities) ... 25 questions (2572 tok, 11078ms)
+  [16/33] cluster 16/33 (concept, 25 entities) ... 25 questions (2475 tok, 8702ms)
+  [17/33] cluster 17/33 (concept, 25 entities) ... 25 questions (2227 tok, 10342ms)
+  [18/33] cluster 18/33 (concept, 25 entities) ... 25 questions (2454 tok, 9906ms)
+  [19/33] cluster 19/33 (concept, 25 entities) ... 25 questions (2258 tok, 9608ms)
+  [20/33] cluster 20/33 (concept, 25 entities) ... 25 questions (2657 tok, 13577ms)
+  [21/33] cluster 21/33 (concept, 25 entities) ... 25 questions (2556 tok, 9500ms)
+  [22/33] cluster 22/33 (concept, 25 entities) ... 25 questions (2923 tok, 8952ms)
+  [23/33] cluster 23/33 (concept, 25 entities) ... 25 questions (3321 tok, 12688ms)
+  [24/33] cluster 24/33 (concept, 25 entities) ... 25 questions (2906 tok, 10625ms)
+  [25/33] cluster 25/33 (concept, 25 entities) ... 25 questions (2907 tok, 12562ms)
+  [26/33] cluster 26/33 (concept, 15 entities) ... 15 questions (1474 tok, 6514ms)
+  [27/33] cluster 27/33 (acronym, 23 entities) ... 23 questions (2398 tok, 10843ms)
+  [28/33] cluster 28/33 (jargon, 25 entities) ... 26 questions (3092 tok, 12406ms)
+  [29/33] cluster 29/33 (jargon, 6 entities) ... 20 questions (1965 tok, 12187ms)
+  [30/33] cluster 30/33 (contact, 25 entities) ... 25 questions (2657 tok, 8202ms)
+  [31/33] cluster 31/33 (contact, 25 entities) ... 25 questions (3125 tok, 8389ms)
+  [32/33] cluster 32/33 (contact, 25 entities) ... 25 questions (2882 tok, 9514ms)
+  [33/33] cluster 33/33 (contact, 12 entities) ... 12 questions (1259 tok, 5250ms)
+
+  Total semantic questions: 860
+  Token cost — Input: 39,751, Output: 49,197
+
+[4/4] Building gap report...
+  Saved: E:\work\doc2geo\clients\tailntail\knowledge\knowledge_gaps.json
+
+--- Summary ---
+  Structural gaps: 1358
+  Client questions: 2218
+  High priority: 0
+  Time: 378s
+Done. -> knowledge_gaps.json

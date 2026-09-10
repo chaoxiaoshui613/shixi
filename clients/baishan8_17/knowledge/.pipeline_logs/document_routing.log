@@ -1,0 +1,31 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.document_routing.orchestrator --client-dir E:\work\doc2geo\clients\baishan8_17 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Document routing - baishan8_17
+============================================================
+  23 document(s) detected
+  [1/23] 08-云盾Web安全加速.pptx ... full (llm)
+  [2/23] 4层业务接入操作手册.docx ... full (llm)
+  [3/23] CCRC信息安全安全运维服务资质-三级.pdf ... brief (llm)
+  [4/23] CCRC信息安全应急处理服务资质-三级.pdf ... brief (llm)
+  [5/23] CCRC信息安全风险评估服务资质-三级.pdf ... brief (llm)
+  [6/23] demo用例漏扫报告模板.pdf ... brief (llm)
+  [7/23] SDK接入流程v2.3.pdf ... full (llm)
+  [8/23] Web安全加速技术白皮书 v2.0 20200423.docx ... full (llm)
+  [9/23] Web安全加速操作手册.pdf ... full (llm)
+  [10/23] Web安全加速解决方案.pdf ... full (llm)
+  [11/23] XXX公司互联网暴露面检测报告模版.docx ... brief (llm)
+  [12/23] 云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx ... full (llm)
+  [13/23] 安全加速SDK产品介绍v20210326.pptx ... full (llm)
+  [14/23] 安全加速SDK技术方案 v2.1 20210128.pdf ... full (llm)
+  [15/23] 安全服务一页纸.pdf ... full (llm)
+  [16/23] 白山YUNDUN安全服务整体介绍.pdf ... full (llm)
+  [17/23] 白山云渗透测试报告模板（demo）.pdf ... brief (llm)
+  [18/23] 白山云渗透测试服务技术白皮书.pdf ... full (llm)
+  [19/23] 白山云渗透测试服务方案.pptx ... full (llm)
+  [20/23] 白山云零信任Access2.0.pdf ... full (llm)
+  [21/23] 白山云零信任Access2.0竞品比对.pdf ... brief (llm)
+  [22/23] 白山云零信任客户案例概览-20221205.pdf ... full (llm)
+  [23/23] 白山互联网暴露面检测服务.pdf ... full (llm)
+  Routed sections: 760
+  Summary: full=16, brief=7, fallback_full=0

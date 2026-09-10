@@ -1,0 +1,22 @@
+{
+  "edges": [
+    {
+      "id": "宠物智能用品品牌:is_a:宠物智能用品",
+      "source": "宠物智能用品品牌",
+      "relation": "is_a",
+      "target": "宠物智能用品",
+      "confidence": "high",
+      "source_file": "品牌愿景.docx",
+      "context": "愿景：成为国内领先、用户喜爱的宠物智能用品品牌。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 412,
+    "output_tokens": 53,
+    "total_tokens": 465,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1671,
+    "finish_reason": "stop"
+  }
+}

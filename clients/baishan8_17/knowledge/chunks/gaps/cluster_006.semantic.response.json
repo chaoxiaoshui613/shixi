@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_006",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_006___________0",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "反网络钓鱼安全服务是否提供实时监测和自动告警功能，以及支持哪些部署方式（如云端、本地）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反网络钓鱼安全服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________1",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "钓鱼网站发现服务采用哪些技术手段（如爬虫、AI识别）来发现钓鱼网站，以及发现后的响应时间（SLA）是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '钓鱼网站发现服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________2",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "钓鱼网站关停服务通常需要多长时间完成关停，以及是否覆盖国内外注册的域名和托管在不同地区的网站？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '钓鱼网站关停服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___app_____3",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "仿冒APP发现服务如何识别仿冒APP（如通过签名比对、行为分析），以及是否支持对iOS和Android平台的全覆盖？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '仿冒APP发现服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___app_____4",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "仿冒APP下架服务是否涵盖主流应用商店（如苹果App Store、Google Play、国内安卓市场），以及下架流程的平均周期是多久？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '仿冒APP下架服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________5",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "钓鱼公众号监测服务是否支持对微信公众号、小程序、视频号等所有微信生态账号的监测，以及监测频率和告警机制是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '钓鱼公众号监测服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________6",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "钓鱼公众号冻结服务是否包括向微信平台提交投诉和证据的流程，以及冻结成功率大概是多少？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '钓鱼公众号冻结服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006____________7",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "网络钓鱼攻击侦测服务具体检查哪些方面（如邮件网关、DNS、Web应用），以及是否提供渗透测试和漏洞扫描？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络钓鱼攻击侦测服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006___________8",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "安全巡检&加固服务是否遵循等保2.0或其他行业标准，以及加固措施是否包括配置基线、补丁管理和日志审计？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全巡检&加固服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________9",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "应急演练服务是否提供定制化演练场景（如钓鱼邮件、DDoS攻击），以及演练后是否提供详细的评估报告和改进建议？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '应急演练服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006________10",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "钓鱼网站监测服务是否支持对多个域名和子域名的持续监控，以及监测数据是否提供API接口供客户集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '钓鱼网站监测' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______11",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "钓鱼关停服务是否覆盖国内外注册商和托管商，以及关停操作是否涉及法律流程和证据保全？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '钓鱼关停' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006______12",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "驻场服务的人员资质要求是什么（如CISP、CISSP），以及服务时间是否支持7x24小时和紧急响应？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '驻场服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_______13",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "边缘云服务提供哪些安全功能（如DDoS防护、WAF），以及边缘节点的分布和网络延迟指标是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘云服务' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_______14",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "零信任产品是否支持与现有IAM、SIEM等系统集成，以及是否提供多因素认证和动态访问控制？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零信任产品' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_sd-wan___15",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "SD-WAN方案支持哪些传输链路（如MPLS、4G/5G、宽带），以及是否内置安全功能（如IPsec加密、应用识别）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SD-WAN方案' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________16",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "网络安全扫描工具支持哪些扫描类型（如端口扫描、漏洞扫描），以及扫描结果的报告格式和漏洞库更新频率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络安全扫描工具' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006__________17",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "安全测试专业软件是否支持自动化测试和回归测试，以及是否兼容主流操作系统和云环境？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全测试专业软件' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_linux_18",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "在安全服务中，Linux系统通常需要哪些安全加固措施（如内核参数调整、SELinux配置）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Linux' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_aix_19",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "AIX系统在安全服务中常见的漏洞和加固要点有哪些，以及是否支持与现有安全工具集成？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AIX' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_solaris_20",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "Solaris系统在安全服务中如何配置安全基线，以及是否支持最新的安全补丁和审计功能？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Solaris' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_freebsd_21",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "FreeBSD系统在安全服务中常用的安全特性（如Jails、MAC）有哪些，以及如何用于隔离和防护？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FreeBSD' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_oracle_22",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "Oracle数据库在安全服务中如何配置审计和加密，以及常见的安全漏洞和修复策略是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Oracle' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_mysql_23",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "MySQL数据库在安全服务中如何设置访问控制和数据加密，以及是否支持透明数据加密（TDE）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MySQL' in cluster 'cluster_006'"
+    },
+    {
+      "id": "semantic_cluster_006_mssql_24",
+      "gap_id": "semantic_cluster_006_cluster_006",
+      "question": "MSSQL数据库在安全服务中如何启用审计和透明数据加密，以及常见的安全配置最佳实践是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MSSQL' in cluster 'cluster_006'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1091,
+    "output_tokens": 1353,
+    "total_tokens": 2444,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10969
+  }
+}

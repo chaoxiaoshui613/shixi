@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "宠物喂水器:part_of:合作品类",
+      "source": "宠物喂水器",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "合作品类为饮水机；饮水机是宠物喂水器的别名",
+      "category": "relation"
+    },
+    {
+      "id": "储粮桶:part_of:合作品类",
+      "source": "储粮桶",
+      "relation": "part_of",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "合作品类为储粮桶",
+      "category": "relation"
+    },
+    {
+      "id": "亚马逊:part_of:客户类型",
+      "source": "亚马逊",
+      "relation": "part_of",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "客户类型为亚马逊（TJYY)",
+      "category": "relation"
+    },
+    {
+      "id": "乐天:part_of:客户类型",
+      "source": "乐天",
+      "relation": "part_of",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "客户类型为乐天",
+      "category": "relation"
+    },
+    {
+      "id": "天猫:part_of:销往国家",
+      "source": "天猫",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "销往国家为天猫/京东",
+      "category": "relation"
+    },
+    {
+      "id": "京东:part_of:销往国家",
+      "source": "京东",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "销往国家为天猫/京东",
+      "category": "relation"
+    },
+    {
+      "id": "美国:part_of:销往国家",
+      "source": "美国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "销往国家为美国/欧洲/日本",
+      "category": "relation"
+    },
+    {
+      "id": "韩国:part_of:销往国家",
+      "source": "韩国",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "销往国家为韩国",
+      "category": "relation"
+    },
+    {
+      "id": "澳大利亚:part_of:销往国家",
+      "source": "澳大利亚",
+      "relation": "part_of",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx [part 2]",
+      "context": "销往国家为澳大利亚",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1191,
+    "output_tokens": 362,
+    "total_tokens": 1553,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2657,
+    "finish_reason": "stop"
+  }
+}

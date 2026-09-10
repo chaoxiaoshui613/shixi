@@ -1,0 +1,292 @@
+{
+  "edges": [
+    {
+      "id": "a01bbd1d",
+      "source": "亚马逊",
+      "relation": "used_in",
+      "target": "客户销货方式",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型：主要写客户销货的方式（亚马逊、线下连锁宠物店等等）",
+      "category": "use_case"
+    },
+    {
+      "id": "8cddbd1d",
+      "source": "线下连锁宠物店",
+      "relation": "used_in",
+      "target": "客户销货方式",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型：主要写客户销货的方式（亚马逊、线下连锁宠物店等等）",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "use_case"
+    },
+    {
+      "id": "72eff2e0",
+      "source": "喂食器",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "use_case"
+    },
+    {
+      "id": "7e0846c8",
+      "source": "除味器",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "use_case"
+    },
+    {
+      "id": "f204c27b",
+      "source": "储粮桶",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "合作品类：按实际情况填写即可（饮水机/喂食器/除味器/储粮桶）",
+      "category": "use_case"
+    },
+    {
+      "id": "8da328a1",
+      "source": "美国",
+      "relation": "used_in",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "use_case"
+    },
+    {
+      "id": "c5e01244",
+      "source": "德国",
+      "relation": "used_in",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "use_case"
+    },
+    {
+      "id": "50a5a670",
+      "source": "英国",
+      "relation": "used_in",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "use_case"
+    },
+    {
+      "id": "11dd6d3d",
+      "source": "韩国",
+      "relation": "used_in",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家：按客户实际情况填写（美国、德国、英国、韩国、加拿大等等）",
+      "category": "use_case"
+    },
+    {
+      "id": "bdfdbec1",
+      "source": "亚马逊",
+      "relation": "used_in",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（TJYY)；销往国家为澳大利亚；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（TJYY)；销往国家为澳大利亚；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "bdfdbec1",
+      "source": "亚马逊",
+      "relation": "used_in",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（JLT)；销往国家为美国/欧洲/日本；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（JLT)；销往国家为美国/欧洲/日本；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "f204c27b",
+      "source": "储粮桶",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为国内（MA)；销往国家为天猫/京东；合作品类为储粮桶",
+      "category": "use_case"
+    },
+    {
+      "id": "77b6d6e3",
+      "source": "天猫",
+      "relation": "used_in",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为国内（MA)；销往国家为天猫/京东；合作品类为储粮桶",
+      "category": "use_case"
+    },
+    {
+      "id": "198974b3",
+      "source": "京东",
+      "relation": "used_in",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为国内（MA)；销往国家为天猫/京东；合作品类为储粮桶",
+      "category": "use_case"
+    },
+    {
+      "id": "198974b3",
+      "source": "京东",
+      "relation": "used_in",
+      "target": "销往国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为国内；销往国家为京东；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为国内；销往国家为京东；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "e9bdec1a",
+      "source": "乐天",
+      "relation": "used_in",
+      "target": "客户类型",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为乐天；销往国家为日本；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为乐天；销往国家为日本；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为独立站；销往国家为美国/墨西哥；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（PDL&NY)；销往国家为美国/欧洲；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为线上/线下；销往国家为荷兰/波兰；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为线上/亚马逊；销往国家为阿根廷/美国；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "5f201482",
+      "source": "饮水机",
+      "relation": "used_in",
+      "target": "合作品类",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为线上/线下；销往国家为韩国；合作品类为饮水机",
+      "category": "use_case"
+    },
+    {
+      "id": "bad31eb5",
+      "source": "美国",
+      "relation": "used_in",
+      "target": "出货前三大国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "目前出货前三大国家美国、欧洲、日本",
+      "category": "use_case"
+    },
+    {
+      "id": "625c2634",
+      "source": "日本",
+      "relation": "used_in",
+      "target": "出货前三大国家",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "目前出货前三大国家美国、欧洲、日本",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2603,
+    "output_tokens": 1676,
+    "total_tokens": 4279,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8000,
+    "finish_reason": "stop"
+  }
+}

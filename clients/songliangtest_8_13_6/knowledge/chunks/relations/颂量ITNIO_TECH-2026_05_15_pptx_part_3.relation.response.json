@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "智能摄像头:part_of:技威时代",
+      "source": "智能摄像头",
+      "relation": "part_of",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "产品主要为智能摄像头、可视门铃、智能泛光灯等",
+      "category": "relation"
+    },
+    {
+      "id": "可视门铃:part_of:技威时代",
+      "source": "可视门铃",
+      "relation": "part_of",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "产品主要为智能摄像头、可视门铃、智能泛光灯等",
+      "category": "relation"
+    },
+    {
+      "id": "智能泛光灯:part_of:技威时代",
+      "source": "智能泛光灯",
+      "relation": "part_of",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "产品主要为智能摄像头、可视门铃、智能泛光灯等",
+      "category": "relation"
+    },
+    {
+      "id": "bigseller:is_a:本土电商erp",
+      "source": "bigseller",
+      "relation": "is_a",
+      "target": "本土电商erp",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "店小秘旗下专为东南亚卖家打造的本土电商ERP",
+      "category": "relation"
+    },
+    {
+      "id": "bigseller:is_a:跨境电商",
+      "source": "bigseller",
+      "relation": "is_a",
+      "target": "跨境电商",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "行业：跨境电商",
+      "category": "relation"
+    },
+    {
+      "id": "采集搬家:part_of:bigseller",
+      "source": "采集搬家",
+      "relation": "part_of",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "relation"
+    },
+    {
+      "id": "商品采集刊登:part_of:bigseller",
+      "source": "商品采集刊登",
+      "relation": "part_of",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "relation"
+    },
+    {
+      "id": "订单处理:part_of:bigseller",
+      "source": "订单处理",
+      "relation": "part_of",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "relation"
+    },
+    {
+      "id": "进销存:part_of:bigseller",
+      "source": "进销存",
+      "relation": "part_of",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "主要为卖家提供采集搬家、产品刊登、订单处理、进销存管理等多服务",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:sender-id",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "sender-id",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "通过品牌专属Sender-ID发送信息，培养用户心智，提升品牌影响力",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:短信验证码",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "短信验证码",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "使用颂量短信验证码，东南亚各国回填率提升至80%以上",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:营销短信",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "营销短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "应用颂量营销短信进行新品推广，新品触达范围更广",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:通知短信",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "通知短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "短信验证码、营销短信、通知短信",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:enhances:技威时代",
+      "source": "短信验证码",
+      "relation": "enhances",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "使用颂量短信验证码，东南亚各国回填率提升至80%以上",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:enhances:技威时代",
+      "source": "营销短信",
+      "relation": "enhances",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "应用颂量营销短信进行新品推广，新品触达范围更广",
+      "category": "relation"
+    },
+    {
+      "id": "sender-id:enhances:技威时代",
+      "source": "sender-id",
+      "relation": "enhances",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "通过品牌专属Sender-ID发送信息，培养用户心智，提升品牌影响力",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:enhances:bigseller",
+      "source": "短信验证码",
+      "relation": "enhances",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 3]",
+      "context": "颂量短信验证码，留存更多真实用户数据和信息，用户数据真实性提高60%",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1069,
+    "output_tokens": 868,
+    "total_tokens": 1937,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5688,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "5811afd8",
+      "source": "一种感应式宠物饮水机",
+      "relation": "part_of",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种感应式宠物饮水机”",
+      "category": "architecture"
+    },
+    {
+      "id": "57636a91",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "compliance"
+    },
+    {
+      "id": "01446f3a",
+      "source": "一种感应式宠物饮水机",
+      "relation": "has_capability",
+      "target": "感应式宠物饮水",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "一种通过感应方式为宠物提供饮水的设备",
+      "category": "capability"
+    },
+    {
+      "id": "843f9c21",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "专利号:zl_2020_2_2609197.2",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "专利号ZL 2020 2 2609197.2",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1115,
+    "output_tokens": 288,
+    "total_tokens": 1403,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2765,
+    "finish_reason": "stop"
+  }
+}

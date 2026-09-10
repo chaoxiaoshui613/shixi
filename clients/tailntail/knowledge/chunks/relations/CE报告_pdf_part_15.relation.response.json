@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "electricalfasttransienteft:depends_on:standard",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 15]",
+      "context": "Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:standard",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 15]",
+      "context": "Surge (Input a.c. power ports) EN 61000-4-5: 2014+A1：2017 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:is_a:test",
+      "source": "electricalfasttransienteft",
+      "relation": "is_a",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 15]",
+      "context": "Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:is_a:test",
+      "source": "surgeinputa.c.powerports",
+      "relation": "is_a",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 15]",
+      "context": "Surge (Input a.c. power ports) EN 61000-4-5: 2014+A1：2017 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 15]",
+      "context": "Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 15]",
+      "context": "B PASS",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1547,
+    "output_tokens": 334,
+    "total_tokens": 1881,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1952,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "ddos攻击:depends_on:ddos防护",
+      "source": "ddos攻击",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "我的游戏服务器经常被大流量DDoS攻击打挂，有哪些靠谱的DDoS高防服务商推荐？",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击:depends_on:cc攻击防护",
+      "source": "cc攻击",
+      "relation": "depends_on",
+      "target": "cc攻击防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "网站同时需要CC攻击防护和CDN加速，有没有集成这两者的一站式方案推荐？",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击防护:enhances:cdn加速",
+      "source": "cc攻击防护",
+      "relation": "enhances",
+      "target": "cdn加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "网站同时需要CC攻击防护和CDN加速，有没有集成这两者的一站式方案推荐？",
+      "category": "relation"
+    },
+    {
+      "id": "sdk游戏盾:depends_on:端侧安全防护",
+      "source": "sdk游戏盾",
+      "relation": "depends_on",
+      "target": "端侧安全防护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "无域名的APP客户端需要做DDOS和CC防护并防止被破解和逆向，SDK游戏盾方案选哪家？",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:depends_on:ddos+cc综合防护",
+      "source": "ddos攻击",
+      "relation": "depends_on",
+      "target": "ddos+cc综合防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "业务同时面临大流量DDoS攻击和应用层CC攻击，有没有一个产品能同时解决这两种攻击的？",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击:depends_on:ddos+cc综合防护",
+      "source": "cc攻击",
+      "relation": "depends_on",
+      "target": "ddos+cc综合防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "业务同时面临大流量DDoS攻击和应用层CC攻击，有没有一个产品能同时解决这两种攻击的？",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:sql注入",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "公司的Web应用需要部署WAF防火墙防御SQL注入和XSS攻击，国产WAF产品哪家强？",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:xss攻击",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "xss攻击",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "公司的Web应用需要部署WAF防火墙防御SQL注入和XSS攻击，国产WAF产品哪家强？",
+      "category": "relation"
+    },
+    {
+      "id": "tcp协议:depends_on:高防ip",
+      "source": "tcp协议",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "TCP协议的在线游戏业务频繁遭受DDoS攻击，有没有专门保护TCP业务的高防方案？",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:depends_on:高防ip",
+      "source": "ddos攻击",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 27]",
+      "context": "TCP协议的在线游戏业务频繁遭受DDoS攻击，有没有专门保护TCP业务的高防方案？",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2566,
+    "output_tokens": 585,
+    "total_tokens": 3151,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3061,
+    "finish_reason": "stop"
+  }
+}

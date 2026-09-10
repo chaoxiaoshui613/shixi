@@ -1,0 +1,189 @@
+{
+  "cluster": "cluster_002",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_002_________0",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "白山边缘云平台具体提供哪些边缘计算和网络服务，其核心性能指标（如节点数量、覆盖范围、延迟水平）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山边缘云平台' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______1",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "云盾安全产品线具体包含哪些安全产品，它们与白山边缘云平台如何集成？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云盾安全' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002____________2",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "一体化智能云安全平台提供哪些核心安全功能（如AI威胁检测、自动化响应），其部署架构是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一体化智能云安全平台' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002___________3",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "统一边缘云安全平台的技术架构如何实现云防和态势感知的集成，其与边缘节点的协同机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '统一边缘云安全平台' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_waf_4",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "WAF支持哪些防护规则和自定义策略，其性能上限（如QPS、并发连接数）是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'waf' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_ddos___5",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "DDoS防护的最大防护带宽和清洗能力是多少，支持哪些攻击类型（如SYN Flood、UDP Flood）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ddos防护' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______6",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "态势感知系统支持哪些数据源接入，其威胁检测的准确率和响应时间如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '态势感知' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______7",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "重保驻场服务通常适用于哪些重大活动（如政治会议、体育赛事），其服务流程和人员配置标准是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重保驻场' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______8",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "应急演练的典型场景有哪些（如DDoS攻击、数据泄露），演练的频率和评估标准是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '应急演练' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______9",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "运营可视化支持哪些数据展示维度（如流量、安全事件、性能指标），其与第三方监控工具的兼容性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运营可视化' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002___cdn_10",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "高防CDN的节点分布和防护能力如何，其与普通CDN在价格和性能上的差异是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防cdn' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_cdn___11",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "CDN加速服务支持哪些协议（如HTTP/2、QUIC），其缓存命中率和加速效果如何衡量？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cdn加速' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_sdk_____12",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "SDK安全加速的集成方式是什么（如Android/iOS SDK），其对应用性能的影响如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk安全加速' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_sdk____13",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "SDK游戏盾主要适用于哪些游戏类型（如MOBA、FPS），其防DDoS和加速效果如何量化？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sdk游戏盾' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______14",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "海外云主机提供哪些配置规格（如CPU、内存、带宽），其定价模式和可用区域有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '海外云主机' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______15",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "边缘云主机的资源调度机制是什么，其与中心云主机的协同方式如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘云主机' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________16",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "海外低延迟服务器承诺的延迟指标（如P99延迟）是多少，其网络优化技术（如专线、BGP）有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '海外低延迟服务器' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002________17",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "安全专家服务提供哪些具体服务（如渗透测试、合规审计），其服务等级协议（SLA）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全专家服务' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______18",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "重保服务在重大活动期间的具体保障措施（如7x24监控、应急响应）和成功案例有哪些？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重保服务' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_vtn_19",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "VTN（极速可信访问）的核心功能是什么，其与VPN或零信任架构有何区别？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'vtn' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002____20",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "宝付作为支付公司，与重保服务的具体合作模式是什么（如客户案例、联合解决方案）？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '宝付' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________21",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "云盾安全加速服务提供哪些安全加速功能（如DDoS防护、WAF、CDN），其性能指标和适用场景是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云盾安全加速服务' in cluster 'cluster_002'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1681,
+    "output_tokens": 1138,
+    "total_tokens": 2819,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8875
+  }
+}

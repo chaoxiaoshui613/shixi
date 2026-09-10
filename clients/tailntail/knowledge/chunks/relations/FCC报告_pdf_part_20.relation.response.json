@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:lineimpedancestabilitynetwork",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "lineimpedancestabilitynetwork",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "The EUT system is connected to the power mains through a line impedance stabilization network (L.I.S.N.).",
+      "category": "relation"
+    },
+    {
+      "id": "lineimpedancestabilitynetwork:part_of:test",
+      "source": "lineimpedancestabilitynetwork",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "The EUT system is connected to the power mains through a line impedance stabilization network (L.I.S.N.). This provides 50ohm coupling impedance for the EUT system.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:lineimpedancestabilitynetwork",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "lineimpedancestabilitynetwork",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "Both sides of AC line are checked to find out the maximum conducted emission.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:fcc",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "fcc",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "the relative positions of equipment and all of the interface cables shall be changed according to FCC/ANSI C63.4-2014 on Conducted Emission Measurement.",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "The test result please refer to the next page.",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "## PASS. The test result please refer to the next page.",
+      "category": "relation"
+    },
+    {
+      "id": "freq:part_of:test",
+      "source": "freq",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "The frequency range from 150kHz to 30MHz is investigated",
+      "category": "relation"
+    },
+    {
+      "id": "bandwidth:part_of:test",
+      "source": "bandwidth",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "The bandwidth of the test receiver is set at 9kHz.",
+      "category": "relation"
+    },
+    {
+      "id": "line:part_of:test",
+      "source": "line",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 20]",
+      "context": "Both sides of AC line are checked to find out the maximum conducted emission.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1347,
+    "output_tokens": 518,
+    "total_tokens": 1865,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3625,
+    "finish_reason": "stop"
+  }
+}

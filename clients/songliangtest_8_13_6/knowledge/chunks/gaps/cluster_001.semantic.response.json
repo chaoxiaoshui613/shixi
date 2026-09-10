@@ -1,0 +1,221 @@
+{
+  "cluster": "cluster_001",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_001_cpaas___0",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the specific performance metrics (e.g., latency, throughput, uptime SLA) for the CPaaS platform's SMS and voice services?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cpaas平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_cpaas___1",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Which industries or use cases (e.g., e-commerce, fintech, logistics) are the primary targets for the CPaaS platform, and what specific communication needs do they address?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cpaas平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_cpaas___2",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the underlying architecture of the CPaaS platform (e.g., microservices, containerization) and how does it ensure scalability and high availability?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cpaas平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_api_3",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What authentication methods (e.g., API keys, OAuth) and rate limits are supported by the CPaaS platform's API, and what are the typical response times?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'api' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______4",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What routing algorithms does the intelligent routing feature use (e.g., cost-based, latency-based) and how does it adapt to changing network conditions?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能路由' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______5",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What specific fraud detection techniques (e.g., machine learning, rule-based) are employed, and what is the false positive rate?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反欺诈保护' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________6",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Which encryption standards (e.g., AES-256) and key management practices are used for distributed encrypted storage, and how is data redundancy handled?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分布式加密存储' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________7",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What types of reports (e.g., delivery rates, cost analysis) are available, and can they be customized or exported in real-time?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可视化统计报表' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____8",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "How does the CPaaS platform integrate with cloud communication providers, and what are the dependencies on third-party services?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云通讯' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______9",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What specific communication challenges do overseas enterprises face (e.g., regulatory compliance, localization) and how does the CPaaS platform address them?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出海企业' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______10",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Which telecom operators are directly connected, and what is the coverage across different regions and countries?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运营商直连' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001________11",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the average reconnection time after network failure, and does it support automatic failover to backup connections?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '断网自动重连' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____12",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What mechanisms (e.g., IP blacklisting, anomaly detection) are used to prevent fraudulent usage, and how are false positives minimized?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防盗刷' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______13",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What types of risks are monitored (e.g., abnormal traffic, fraud patterns) and how are alerts delivered (e.g., email, webhook)?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险预警' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001________14",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the default rate limits for API requests, and can they be customized per client or use case?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '请求频率控制' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______15",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the terms of the free trial (e.g., duration, message volume limits) and what features are excluded?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '免费试用' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_sender-id_16",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the requirements and best practices for setting up Sender-ID for different countries (e.g., registration, approval)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Sender-ID' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____erp_17",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Which specific regions or markets does the local e-commerce ERP target, and what local regulations or tax rules does it support?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '本土电商erp' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001________18",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Which e-commerce platforms (e.g., Amazon, Shopee) are supported for product collection and listing, and does it support bulk operations?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '商品采集刊登' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______19",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What order management features are included (e.g., automated routing, status tracking) and how does it integrate with shipping carriers?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '订单处理' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____20",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Does the inventory management feature support multi-warehouse tracking and real-time stock updates across sales channels?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '进销存' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001________21",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What payment methods (e.g., credit cards, e-wallets) are supported, and what are the transaction fees and settlement times?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电子支付平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______22",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What currencies and countries are supported for cross-border transfers, and what are the exchange rates and transfer limits?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨境转账' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001________23",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Which mobile operators are supported for airtime and data top-ups, and what is the average processing time?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '话费流量充值' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001__________24",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "Which utility providers are integrated for bill payments, and are there any service fees or processing delays?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '水电有线电视缴费' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________25",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What digital marketing services are offered (e.g., SMS campaigns, push notifications) and how do they integrate with the payment platform?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字化营销服务' in cluster 'cluster_001'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1552,
+    "output_tokens": 1347,
+    "total_tokens": 2899,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11562
+  }
+}

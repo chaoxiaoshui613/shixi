@@ -1,0 +1,412 @@
+{
+  "edges": [
+    {
+      "id": "统计报表:part_of:云盾控制台",
+      "source": "统计报表",
+      "relation": "part_of",
+      "target": "云盾控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—统计报表】",
+      "category": "relation"
+    },
+    {
+      "id": "流量带宽:part_of:统计报表",
+      "source": "流量带宽",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 流量带宽 命中缓存流量、回源总流量、CDN流量、带宽峰值",
+      "category": "relation"
+    },
+    {
+      "id": "访问分析:part_of:统计报表",
+      "source": "访问分析",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 访问分析 总请求数、加速请求数、独立IP个数、页面浏览量",
+      "category": "relation"
+    },
+    {
+      "id": "请求分布:part_of:统计报表",
+      "source": "请求分布",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 请求分布 浏览器分布、ISP分布、操作系统分布",
+      "category": "relation"
+    },
+    {
+      "id": "状态码分析:part_of:统计报表",
+      "source": "状态码分析",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 状态码分析 状态码总数、错误码总数、错误率",
+      "category": "relation"
+    },
+    {
+      "id": "热点分析:part_of:统计报表",
+      "source": "热点分析",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 热点分析 热门 URLTOP20、热门 referer TOP20",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞入侵分析:part_of:统计报表",
+      "source": "漏洞入侵分析",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 漏洞入侵分析 攻击总次数、攻击类型总数、攻击IP总数",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击分析:part_of:统计报表",
+      "source": "cc攻击分析",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 CC 攻击分析 攻击总次数、攻击峰值、肉鸡总数",
+      "category": "relation"
+    },
+    {
+      "id": "bot面板:part_of:统计报表",
+      "source": "bot面板",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 Bot 面板 请求次数及占比",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:part_of:统计报表",
+      "source": "精细化访问控制",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "表格：项目 监控指标 可选时间 精准访问控制 命中策略总次数、命中观察次数",
+      "category": "relation"
+    },
+    {
+      "id": "可视化推演:part_of:统计报表",
+      "source": "可视化推演",
+      "relation": "part_of",
+      "target": "统计报表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "可视化推演 实时展示 WAF 攻击数据",
+      "category": "relation"
+    },
+    {
+      "id": "命中缓存流量:part_of:流量带宽",
+      "source": "命中缓存流量",
+      "relation": "part_of",
+      "target": "流量带宽",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "流量带宽 命中缓存流量、回源总流量、CDN流量、带宽峰值",
+      "category": "relation"
+    },
+    {
+      "id": "回源总流量:part_of:流量带宽",
+      "source": "回源总流量",
+      "relation": "part_of",
+      "target": "流量带宽",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "流量带宽 命中缓存流量、回源总流量、CDN流量、带宽峰值",
+      "category": "relation"
+    },
+    {
+      "id": "cdn流量:part_of:流量带宽",
+      "source": "cdn流量",
+      "relation": "part_of",
+      "target": "流量带宽",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "流量带宽 命中缓存流量、回源总流量、CDN流量、带宽峰值",
+      "category": "relation"
+    },
+    {
+      "id": "带宽峰值:part_of:流量带宽",
+      "source": "带宽峰值",
+      "relation": "part_of",
+      "target": "流量带宽",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "流量带宽 命中缓存流量、回源总流量、CDN流量、带宽峰值",
+      "category": "relation"
+    },
+    {
+      "id": "总请求数:part_of:访问分析",
+      "source": "总请求数",
+      "relation": "part_of",
+      "target": "访问分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "访问分析 总请求数、加速请求数、独立IP个数、页面浏览量",
+      "category": "relation"
+    },
+    {
+      "id": "加速请求数:part_of:访问分析",
+      "source": "加速请求数",
+      "relation": "part_of",
+      "target": "访问分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "访问分析 总请求数、加速请求数、独立IP个数、页面浏览量",
+      "category": "relation"
+    },
+    {
+      "id": "独立ip个数:part_of:访问分析",
+      "source": "独立ip个数",
+      "relation": "part_of",
+      "target": "访问分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "访问分析 总请求数、加速请求数、独立IP个数、页面浏览量",
+      "category": "relation"
+    },
+    {
+      "id": "页面浏览量:part_of:访问分析",
+      "source": "页面浏览量",
+      "relation": "part_of",
+      "target": "访问分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "访问分析 总请求数、加速请求数、独立IP个数、页面浏览量",
+      "category": "relation"
+    },
+    {
+      "id": "浏览器分布:part_of:请求分布",
+      "source": "浏览器分布",
+      "relation": "part_of",
+      "target": "请求分布",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "请求分布 浏览器分布、ISP分布、操作系统分布",
+      "category": "relation"
+    },
+    {
+      "id": "isp分布:part_of:请求分布",
+      "source": "isp分布",
+      "relation": "part_of",
+      "target": "请求分布",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "请求分布 浏览器分布、ISP分布、操作系统分布",
+      "category": "relation"
+    },
+    {
+      "id": "操作系统分布:part_of:请求分布",
+      "source": "操作系统分布",
+      "relation": "part_of",
+      "target": "请求分布",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "请求分布 浏览器分布、ISP分布、操作系统分布",
+      "category": "relation"
+    },
+    {
+      "id": "状态码总数:part_of:状态码分析",
+      "source": "状态码总数",
+      "relation": "part_of",
+      "target": "状态码分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "状态码分析 状态码总数、错误码总数、错误率",
+      "category": "relation"
+    },
+    {
+      "id": "错误码总数:part_of:状态码分析",
+      "source": "错误码总数",
+      "relation": "part_of",
+      "target": "状态码分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "状态码分析 状态码总数、错误码总数、错误率",
+      "category": "relation"
+    },
+    {
+      "id": "错误率:part_of:状态码分析",
+      "source": "错误率",
+      "relation": "part_of",
+      "target": "状态码分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "状态码分析 状态码总数、错误码总数、错误率",
+      "category": "relation"
+    },
+    {
+      "id": "url:part_of:热点分析",
+      "source": "url",
+      "relation": "part_of",
+      "target": "热点分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "热点分析 热门 URLTOP20、热门 referer TOP20",
+      "category": "relation"
+    },
+    {
+      "id": "referer:part_of:热点分析",
+      "source": "referer",
+      "relation": "part_of",
+      "target": "热点分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "热点分析 热门 URLTOP20、热门 referer TOP20",
+      "category": "relation"
+    },
+    {
+      "id": "攻击总次数:part_of:漏洞入侵分析",
+      "source": "攻击总次数",
+      "relation": "part_of",
+      "target": "漏洞入侵分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "漏洞入侵分析 攻击总次数、攻击类型总数、攻击IP总数",
+      "category": "relation"
+    },
+    {
+      "id": "攻击类型总数:part_of:漏洞入侵分析",
+      "source": "攻击类型总数",
+      "relation": "part_of",
+      "target": "漏洞入侵分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "漏洞入侵分析 攻击总次数、攻击类型总数、攻击IP总数",
+      "category": "relation"
+    },
+    {
+      "id": "攻击ip总数:part_of:漏洞入侵分析",
+      "source": "攻击ip总数",
+      "relation": "part_of",
+      "target": "漏洞入侵分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "漏洞入侵分析 攻击总次数、攻击类型总数、攻击IP总数",
+      "category": "relation"
+    },
+    {
+      "id": "waf攻击趋势:part_of:漏洞入侵分析",
+      "source": "waf攻击趋势",
+      "relation": "part_of",
+      "target": "漏洞入侵分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "漏洞入侵分析 攻击总次数、攻击类型总数、攻击IP总数、TOP5攻击IP、TOP10攻击类型、攻击IP地理分布、WAF攻击趋势",
+      "category": "relation"
+    },
+    {
+      "id": "攻击总次数:part_of:cc攻击分析",
+      "source": "攻击总次数",
+      "relation": "part_of",
+      "target": "cc攻击分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "CC 攻击分析 攻击总次数、攻击峰值、肉鸡总数",
+      "category": "relation"
+    },
+    {
+      "id": "攻击峰值:part_of:cc攻击分析",
+      "source": "攻击峰值",
+      "relation": "part_of",
+      "target": "cc攻击分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "CC 攻击分析 攻击总次数、攻击峰值、肉鸡总数",
+      "category": "relation"
+    },
+    {
+      "id": "肉鸡总数:part_of:cc攻击分析",
+      "source": "肉鸡总数",
+      "relation": "part_of",
+      "target": "cc攻击分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "CC 攻击分析 攻击总次数、攻击峰值、肉鸡总数",
+      "category": "relation"
+    },
+    {
+      "id": "bot:part_of:bot面板",
+      "source": "bot",
+      "relation": "part_of",
+      "target": "bot面板",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "Bot 面板 请求次数及占比（真人、已知合法Bot、已知恶意 Bot、未知 Bot）",
+      "category": "relation"
+    },
+    {
+      "id": "阻断:part_of:精细化访问控制",
+      "source": "阻断",
+      "relation": "part_of",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "精准访问控制 命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数",
+      "category": "relation"
+    },
+    {
+      "id": "封禁:part_of:精细化访问控制",
+      "source": "封禁",
+      "relation": "part_of",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "精准访问控制 命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数",
+      "category": "relation"
+    },
+    {
+      "id": "放行:part_of:精细化访问控制",
+      "source": "放行",
+      "relation": "part_of",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "精准访问控制 命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数",
+      "category": "relation"
+    },
+    {
+      "id": "蜜网牵引:part_of:精细化访问控制",
+      "source": "蜜网牵引",
+      "relation": "part_of",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "精准访问控制 命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数",
+      "category": "relation"
+    },
+    {
+      "id": "可视化推演:depends_on:waf",
+      "source": "可视化推演",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 26]",
+      "context": "可视化推演 实时展示 WAF 攻击数据",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2069,
+    "output_tokens": 2475,
+    "total_tokens": 4544,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11000,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "新空安无人机管理平台:depends_on:大疆机场",
+      "source": "新空安无人机管理平台",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 14]",
+      "context": "新空安无人机管理平台携手大疆机场守护巢湖沿岸，自动化巡检",
+      "category": "relation"
+    },
+    {
+      "id": "新空安无人机管理平台:enhances:守护巢湖",
+      "source": "新空安无人机管理平台",
+      "relation": "enhances",
+      "target": "守护巢湖",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 14]",
+      "context": "新空安无人机管理平台携手大疆机场守护巢湖沿岸，自动化巡检，解决地面巡检力量不足，提高水域管理数字化科技化水平",
+      "category": "relation"
+    },
+    {
+      "id": "无人机:enhances:数字乡村建设",
+      "source": "无人机",
+      "relation": "enhances",
+      "target": "数字乡村建设",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 14]",
+      "context": "小岗村积极探索无人机技术，推动传统乡村向数字乡村的转型，通过“无人机+”为乡镇综合治理提供了强有力的技术支持，展现了数字乡村建设的巨大潜力",
+      "category": "relation"
+    },
+    {
+      "id": "数字乡村:synonym_of:数字乡村建设",
+      "source": "数字乡村",
+      "relation": "synonym_of",
+      "target": "数字乡村建设",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 14]",
+      "context": "推动传统乡村向数字乡村的转型，展现了数字乡村建设的巨大潜力",
+      "category": "relation"
+    },
+    {
+      "id": "saas:part_of:低空业务",
+      "source": "saas",
+      "relation": "part_of",
+      "target": "低空业务",
+      "confidence": "low",
+      "source_file": "新空安画册.pdf [part 14]",
+      "context": "1600+SaaS平台用户，覆盖全国的渠道合作伙伴成熟完善的服务体系帮助客户拓展低空业务",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 985,
+    "output_tokens": 297,
+    "total_tokens": 1282,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2032,
+    "finish_reason": "stop"
+  }
+}

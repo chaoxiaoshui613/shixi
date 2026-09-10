@@ -1,0 +1,100 @@
+{
+  "edges": [
+    {
+      "id": "smartpetfeeder--6fbaab99",
+      "source": "smartpetfeeder",
+      "relation": "certifies",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU.",
+      "category": "compliance",
+      "raw_target": "RoHS"
+    },
+    {
+      "id": "PT03V--240c7ace",
+      "source": "pt03v",
+      "relation": "certifies",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU.",
+      "category": "compliance",
+      "raw_target": "RoHS"
+    },
+    {
+      "id": "PETOOL--41d200c1",
+      "source": "petool",
+      "relation": "has_attribute",
+      "target": "trademark_for_smart_pet_feeder_models",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU.",
+      "category": "attribute",
+      "raw_target": "trademark for smart pet feeder models"
+    },
+    {
+      "id": "30c1800e",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "manufacturer_of_smart_pet_feeder_models",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU.",
+      "category": "attribute",
+      "raw_target": "manufacturer of smart pet feeder models"
+    },
+    {
+      "id": "smartpetfeeder--ed62e46c",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU.",
+      "category": "compliance",
+      "raw_target": "RoHS"
+    },
+    {
+      "id": "smartpetfeeder--bc67a8e9",
+      "source": "smartpetfeeder",
+      "relation": "complies_with",
+      "target": "iecstandards",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU, tested according to specified IEC standards.",
+      "category": "compliance",
+      "raw_target": "IECstandards"
+    },
+    {
+      "id": "CertificateofComplia--924b516d",
+      "source": "certificateofcompliance",
+      "relation": "has_attribute",
+      "target": "no._hut2012625-1r",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU.",
+      "category": "attribute",
+      "raw_target": "No. HUT2012625-1R"
+    },
+    {
+      "id": "CertificateofComplia--7a22e244",
+      "source": "certificateofcompliance",
+      "relation": "has_event",
+      "target": "certificate_issued",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance (No. HUT2012625-1R) issued on May 22, 2021, for smart pet feeder models P9-1, 9-2, 9-3, P03, P9--1, PT03V under trademark petool, manufactured by Dongguan Eursin Pet Electionic Technology Co., Ltd., confirming compliance with the RoHS Directive 2011/65/EU and its amendment 2015/863/EU.",
+      "category": "event",
+      "raw_target": "Certificate issued"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1372,
+    "output_tokens": 1191,
+    "total_tokens": 2563,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6842,
+    "finish_reason": "stop"
+  }
+}

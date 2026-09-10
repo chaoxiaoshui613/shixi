@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "l-n:part_of:test",
+      "source": "l-n",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "l-pe:part_of:test",
+      "source": "l-pe",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "n-pe:part_of:test",
+      "source": "n-pe",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为N-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "l-n-pe:part_of:test",
+      "source": "l-n-pe",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "第3列为PASS；第4列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "l-n:depends_on:l",
+      "source": "l-n",
+      "relation": "depends_on",
+      "target": "l",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "l-n:depends_on:n",
+      "source": "l-n",
+      "relation": "depends_on",
+      "target": "n",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "l-pe:depends_on:l",
+      "source": "l-pe",
+      "relation": "depends_on",
+      "target": "l",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "l-pe:depends_on:pe",
+      "source": "l-pe",
+      "relation": "depends_on",
+      "target": "pe",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "n-pe:depends_on:n",
+      "source": "n-pe",
+      "relation": "depends_on",
+      "target": "n",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为N-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "n-pe:depends_on:pe",
+      "source": "n-pe",
+      "relation": "depends_on",
+      "target": "pe",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为N-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "l-n-pe:depends_on:l",
+      "source": "l-n-pe",
+      "relation": "depends_on",
+      "target": "l",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "l-n-pe:depends_on:n",
+      "source": "l-n-pe",
+      "relation": "depends_on",
+      "target": "n",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "l-n-pe:depends_on:pe",
+      "source": "l-n-pe",
+      "relation": "depends_on",
+      "target": "pe",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N-PE。",
+      "category": "relation"
+    },
+    {
+      "id": "note:depends_on:test",
+      "source": "note",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为Note: HUT HUT HUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTIUTHUTHUTHUT。",
+      "category": "relation"
+    },
+    {
+      "id": "hut:depends_on:test",
+      "source": "hut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 74]",
+      "context": "Electrical Fast Transient/Burst Test Results为Note: HUT HUT HUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTHUTIUTHUTHUTHUT。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1069,
+    "output_tokens": 980,
+    "total_tokens": 2049,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4875,
+    "finish_reason": "stop"
+  }
+}

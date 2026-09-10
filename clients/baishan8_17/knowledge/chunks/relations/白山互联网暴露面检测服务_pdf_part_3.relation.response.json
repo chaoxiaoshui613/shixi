@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "影子资产:part_of:边界资产",
+      "source": "影子资产",
+      "relation": "part_of",
+      "target": "边界资产",
+      "confidence": "low",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "影子资产和边界资产大量增加",
+      "category": "relation"
+    },
+    {
+      "id": "影子资产:depends_on:iaas",
+      "source": "影子资产",
+      "relation": "depends_on",
+      "target": "iaas",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "IaaS和PaaS的大量使用：例如云存储、容器",
+      "category": "relation"
+    },
+    {
+      "id": "影子资产:depends_on:paas",
+      "source": "影子资产",
+      "relation": "depends_on",
+      "target": "paas",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "IaaS和PaaS的大量使用：例如云存储、容器",
+      "category": "relation"
+    },
+    {
+      "id": "信息泄露:part_of:影子资产",
+      "source": "信息泄露",
+      "relation": "part_of",
+      "target": "影子资产",
+      "confidence": "low",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "内部管理不严谨：代码泄露、文档泄露、员工信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "文档:depends_on:信息泄露",
+      "source": "文档",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "文档和员工信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "ip:part_of:源站",
+      "source": "ip",
+      "relation": "part_of",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "源站服务器IP泄露",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:depends_on:ip",
+      "source": "ddos攻击",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "源站服务器IP泄露可直接绕过防护可进行DDOS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "代码审计:depends_on:信息泄露",
+      "source": "代码审计",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "源代码泄露通过泄露的源代码，可进行代码审计",
+      "category": "relation"
+    },
+    {
+      "id": "0day:depends_on:代码审计",
+      "source": "0day",
+      "relation": "depends_on",
+      "target": "代码审计",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "通过泄露的源代码，可进行代码审计，为攻击提供最新的利用方式（0Day）",
+      "category": "relation"
+    },
+    {
+      "id": "风险评估:depends_on:影子资产",
+      "source": "风险评估",
+      "relation": "depends_on",
+      "target": "影子资产",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "对已知资产执行风险评估很容易但很难跟踪未知的数字资产",
+      "category": "relation"
+    },
+    {
+      "id": "个人信息保护法:depends_on:信息泄露",
+      "source": "个人信息保护法",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "medium",
+      "source_file": "白山互联网暴露面检测服务.pdf [part 3]",
+      "context": "对数据泄露进行：监测、预警、研判、应急、防止危害扩大等要求",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1148,
+    "output_tokens": 495,
+    "total_tokens": 1643,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2577,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 52]",
+      "context": "4.9.4. EUT Configuration on Test The configuration of EUT are listed in Section 4.9.1.",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:duration",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "duration",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 52]",
+      "context": "表格：Test Level(%Uτ) Voltage dip andshort interruptions(%Uτ) Duration(in period) 0 100 0.5 0.6 40 60 10 12 70 30 25 60",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:duration",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "duration",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 52]",
+      "context": "表格：Test Level(%Uτ) Voltage dip andshort interruptions(%Uτ) Duration(in period) 0 100 0.5 0.6 40 60 10 12 70 30 25 60",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1494,
+    "output_tokens": 226,
+    "total_tokens": 1720,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2266,
+    "finish_reason": "stop"
+  }
+}

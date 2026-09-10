@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "逗猫棒:is_a:实用新型专利",
+      "source": "逗猫棒",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种逗猫棒”",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:逗猫棒",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "逗猫棒",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 606,
+    "output_tokens": 101,
+    "total_tokens": 707,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1625,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "统一时空信息:part_of:低空业务",
+      "source": "统一时空信息",
+      "relation": "part_of",
+      "target": "低空业务",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "平台空间数据支撑底座，为低空业务提供可视化与空间分析能力。",
+      "category": "relation"
+    },
+    {
+      "id": "gis引擎:part_of:统一时空信息",
+      "source": "gis引擎",
+      "relation": "part_of",
+      "target": "统一时空信息",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "内置二三维GIS引擎与制图建模组件，提供实景建模、图传增强服务，保障空间数据稳定支撑。",
+      "category": "relation"
+    },
+    {
+      "id": "智能中枢:enhances:低空业务",
+      "source": "智能中枢",
+      "relation": "enhances",
+      "target": "低空业务",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "搭载平台60+低空智能场景方案，融合100+小类AI算法与20+定制化场景算法，实现从识别、研判到处置的全流程智能闭环。",
+      "category": "relation"
+    },
+    {
+      "id": "ai算法:part_of:智能中枢",
+      "source": "ai算法",
+      "relation": "part_of",
+      "target": "智能中枢",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "融合100+小类AI算法与20+定制化场景算法，实现从识别、研判到处置的全流程智能闭环。",
+      "category": "relation"
+    },
+    {
+      "id": "共享架构:enhances:低空业务",
+      "source": "共享架构",
+      "relation": "enhances",
+      "target": "低空业务",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "依托平台原生共享能力，实现机场、设备、数据资源跨部门、跨层级共享复用，支持统建、共建、融合共享多种建设模式。",
+      "category": "relation"
+    },
+    {
+      "id": "全链路安全保障:depends_on:三级等保认证",
+      "source": "全链路安全保障",
+      "relation": "depends_on",
+      "target": "三级等保认证",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "继承平台三级等保认证、全链路数据加密、分级权限管控能力，适配政务网、视频专网等多网络环境，保障飞行、数据、系统全环节安全合规。",
+      "category": "relation"
+    },
+    {
+      "id": "全链路安全保障:depends_on:分级权限",
+      "source": "全链路安全保障",
+      "relation": "depends_on",
+      "target": "分级权限",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "继承平台三级等保认证、全链路数据加密、分级权限管控能力，适配政务网、视频专网等多网络环境，保障飞行、数据、系统全环节安全合规。",
+      "category": "relation"
+    },
+    {
+      "id": "全链路安全保障:depends_on:数据隔离",
+      "source": "全链路安全保障",
+      "relation": "depends_on",
+      "target": "数据隔离",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "构建分级权限与数据隔离机制，实现数据“谁用归谁、安全可控”，打破信息壁垒，推动跨部门协作效率提升。",
+      "category": "relation"
+    },
+    {
+      "id": "无人机:part_of:低空业务",
+      "source": "无人机",
+      "relation": "part_of",
+      "target": "低空业务",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "支持多型号无人机与机巢无缝接入；可复用派出所、电网充电站等现有具备网络条件的点位。",
+      "category": "relation"
+    },
+    {
+      "id": "机巢:part_of:低空业务",
+      "source": "机巢",
+      "relation": "part_of",
+      "target": "低空业务",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "支持多型号无人机与机巢无缝接入；可复用派出所、电网充电站等现有具备网络条件的点位。",
+      "category": "relation"
+    },
+    {
+      "id": "低空业务服务器群:part_of:低空业务",
+      "source": "低空业务服务器群",
+      "relation": "part_of",
+      "target": "低空业务",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "构建“低空业务服务器群+多部门子系统”的一体化架构。",
+      "category": "relation"
+    },
+    {
+      "id": "多部门子系统:part_of:低空业务",
+      "source": "多部门子系统",
+      "relation": "part_of",
+      "target": "低空业务",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "构建“低空业务服务器群+多部门子系统”的一体化架构。",
+      "category": "relation"
+    },
+    {
+      "id": "政务低空治理模式:is_a:low-altitudegovernance",
+      "source": "政务低空治理模式",
+      "relation": "is_a",
+      "target": "low-altitudegovernance",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "构建标准化制度体系，形成可复制、可推广的政务低空治理模式，为全国低空政务应用提供标杆范本。",
+      "category": "relation"
+    },
+    {
+      "id": "低空经济:depends_on:无人机",
+      "source": "低空经济",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "依托平台数据沉淀，带动无人机、AI算法、实景三维数据等上下游产业协同发展，培育低空经济新生态。",
+      "category": "relation"
+    },
+    {
+      "id": "低空经济:depends_on:ai算法",
+      "source": "低空经济",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "依托平台数据沉淀，带动无人机、AI算法、实景三维数据等上下游产业协同发展，培育低空经济新生态。",
+      "category": "relation"
+    },
+    {
+      "id": "政务网:part_of:全链路安全保障",
+      "source": "政务网",
+      "relation": "part_of",
+      "target": "全链路安全保障",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "适配政务网、视频专网等多网络环境，保障飞行、数据、系统全环节安全合规。",
+      "category": "relation"
+    },
+    {
+      "id": "视频专网:part_of:全链路安全保障",
+      "source": "视频专网",
+      "relation": "part_of",
+      "target": "全链路安全保障",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 9]",
+      "context": "适配政务网、视频专网等多网络环境，保障飞行、数据、系统全环节安全合规。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1364,
+    "output_tokens": 1039,
+    "total_tokens": 2403,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5561,
+    "finish_reason": "stop"
+  }
+}

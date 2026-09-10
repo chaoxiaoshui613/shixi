@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "上海云盾信息技术有限公司:part_of:白山云",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "贵州白山云科技股份有限公司全资收购上海云盾，双方强强联合，达成产品、销售、公司治理的战略合作。",
+      "category": "relation"
+    },
+    {
+      "id": "yundunv6.0:depends_on:白山云",
+      "source": "yundunv6.0",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "融合白山云全球节点资源，发布新一代纵深安全加速产品矩阵-上线YUNDUN V6.0云平台",
+      "category": "relation"
+    },
+    {
+      "id": "抗ddos服务:depends_on:白山云",
+      "source": "抗ddos服务",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "融合白山云全网30Tb带宽能力，全线产品不计量全力抗DDoS服务",
+      "category": "relation"
+    },
+    {
+      "id": "太极抗d:is_a:抗ddos",
+      "source": "太极抗d",
+      "relation": "is_a",
+      "target": "抗ddos",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "发布新一代云抗D产品-太极抗D",
+      "category": "relation"
+    },
+    {
+      "id": "红网卫士:is_a:云waf",
+      "source": "红网卫士",
+      "relation": "is_a",
+      "target": "云waf",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "发布新一代云WAF产品-红网卫士",
+      "category": "relation"
+    },
+    {
+      "id": "yundunv4.0:depends_on:yundunv3.0",
+      "source": "yundunv4.0",
+      "relation": "depends_on",
+      "target": "yundunv3.0",
+      "confidence": "low",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "2016年 上线YUNDUN V4.0",
+      "category": "relation"
+    },
+    {
+      "id": "yundunv5.0:depends_on:yundunv4.0",
+      "source": "yundunv5.0",
+      "relation": "depends_on",
+      "target": "yundunv4.0",
+      "confidence": "low",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "2017年 上线YUNDUN V5.0",
+      "category": "relation"
+    },
+    {
+      "id": "yundunv6.0:depends_on:yundunv5.0",
+      "source": "yundunv6.0",
+      "relation": "depends_on",
+      "target": "yundunv5.0",
+      "confidence": "low",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "上线YUNDUN V6.0云平台",
+      "category": "relation"
+    },
+    {
+      "id": "yundunv2.0:depends_on:yundunv1.0",
+      "source": "yundunv2.0",
+      "relation": "depends_on",
+      "target": "yundunv1.0",
+      "confidence": "low",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "2013年 上线YUNDUN V2.0",
+      "category": "relation"
+    },
+    {
+      "id": "yundunv3.0:depends_on:yundunv2.0",
+      "source": "yundunv3.0",
+      "relation": "depends_on",
+      "target": "yundunv2.0",
+      "confidence": "low",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "2015年 上线YUNDUN V3.0",
+      "category": "relation"
+    },
+    {
+      "id": "云盾防火墙软件:is_a:云waf",
+      "source": "云盾防火墙软件",
+      "relation": "is_a",
+      "target": "云waf",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "云盾创始团队发布免费云盾防火墙软件（主机安全卫士）",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:is_a:web/api一站式安全加速服务",
+      "source": "web安全加速",
+      "relation": "is_a",
+      "target": "web/api一站式安全加速服务",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "Web/API一站式安全加速服务，IPv4/IPv6双栈自适应，赋能企业数字化转型建设，护航数字业务。",
+      "category": "relation"
+    },
+    {
+      "id": "web/api一站式安全加速服务:depends_on:ipv4",
+      "source": "web/api一站式安全加速服务",
+      "relation": "depends_on",
+      "target": "ipv4",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "Web/API一站式安全加速服务，IPv4/IPv6双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "web/api一站式安全加速服务:depends_on:ipv6",
+      "source": "web/api一站式安全加速服务",
+      "relation": "depends_on",
+      "target": "ipv6",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 2]",
+      "context": "Web/API一站式安全加速服务，IPv4/IPv6双栈自适应",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2006,
+    "output_tokens": 768,
+    "total_tokens": 2774,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3967,
+    "finish_reason": "stop"
+  }
+}

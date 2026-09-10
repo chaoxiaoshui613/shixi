@@ -1,0 +1,1482 @@
+{
+  "edges": [
+    {
+      "id": "sql注入:is_a:注入类",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为SQL注入；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "xml注入:is_a:注入类",
+      "source": "xml注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为xml注入；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "命令注入:is_a:注入类",
+      "source": "命令注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为命令注入；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "xpath注入:is_a:注入类",
+      "source": "xpath注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为Xpath注入；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "链接注入:is_a:注入类",
+      "source": "链接注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为链接注入；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行:is_a:注入类",
+      "source": "远程代码执行",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为远程代码执行；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "存储型xss:is_a:跨站类",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为跨站类；SQL注入为存储型XSS；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:is_a:跨站类",
+      "source": "反射型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为反射型XSS；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "dom型xss:is_a:跨站类",
+      "source": "dom型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为DOM型XSS；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "csrf跨站:is_a:跨站类",
+      "source": "csrf跨站",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为CSRF跨站；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "ssrf服务器端请求伪造:is_a:注入类",
+      "source": "ssrf服务器端请求伪造",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为SSRF服务器端请求伪造；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息泄露:is_a:注入类",
+      "source": "敏感信息泄露",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为敏感信息泄露；SQL注入为敏感信息泄露；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息未模糊化:is_a:注入类",
+      "source": "敏感信息未模糊化",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为敏感信息未模糊化；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "后台管理界面外网暴露:is_a:注入类",
+      "source": "后台管理界面外网暴露",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为后台管理界面外网暴露；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "js文件敏感信息泄露:is_a:注入类",
+      "source": "js文件敏感信息泄露",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为js文件敏感信息泄露；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "密码不应返回前端:is_a:注入类",
+      "source": "密码不应返回前端",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为密码不应返回前端；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "内部ip地址泄露:is_a:注入类",
+      "source": "内部ip地址泄露",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为内部IP地址泄露；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "web.xml配置文件泄露:is_a:注入类",
+      "source": "web.xml配置文件泄露",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为WEB.XML配置文件泄露；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "中间件信息泄露:is_a:注入类",
+      "source": "中间件信息泄露",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为中间件信息泄露；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "tomcat示例文件未删除:is_a:注入类",
+      "source": "tomcat示例文件未删除",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为TOMCAT示例文件未删除；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "安装文件未删除:is_a:注入类",
+      "source": "安装文件未删除",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为安装文件未删除；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "备份文件泄露:is_a:注入类",
+      "source": "备份文件泄露",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为备份文件泄露；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": ".svn信息泄露:is_a:注入类",
+      "source": ".svn信息泄露",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为.svn信息泄露；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "文件遍历:is_a:注入类",
+      "source": "文件遍历",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为文件遍历；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "目录遍历:is_a:注入类",
+      "source": "目录遍历",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为目录遍历；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "任意文件上传:is_a:注入类",
+      "source": "任意文件上传",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为任意文件上传/下载漏洞；SQL注入为任意文件上传；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "任意文件删除:is_a:注入类",
+      "source": "任意文件删除",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为任意文件删除；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的数据传输:is_a:注入类",
+      "source": "不安全的数据传输",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为不安全的数据传输；SQL注入为启用不安全的HTTP方法；高为中。",
+      "category": "relation"
+    },
+    {
+      "id": "启用不安全的http方法:is_a:注入类",
+      "source": "启用不安全的http方法",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为不安全的数据传输；SQL注入为启用不安全的HTTP方法；高为中。",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息明文传输:is_a:注入类",
+      "source": "敏感信息明文传输",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为敏感信息明文传输；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "敏感数据get传输:is_a:注入类",
+      "source": "敏感数据get传输",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为敏感数据GET传输；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "会话令牌不应写入url:is_a:注入类",
+      "source": "会话令牌不应写入url",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为会话令牌不应写入URL；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息不应写入url:is_a:注入类",
+      "source": "登录信息不应写入url",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为登录信息不应写入URL；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "脆弱的加密方式:is_a:注入类",
+      "source": "脆弱的加密方式",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为脆弱的加密方式；SQL注入为中。",
+      "category": "relation"
+    },
+    {
+      "id": "存储型xss:is_a:跨站脚本",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站脚本",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "存储型XSS是一种将恶意脚本持久化存储在服务器端，当用户访问时执行的跨站脚本攻击",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:is_a:跨站脚本",
+      "source": "反射型xss",
+      "relation": "is_a",
+      "target": "跨站脚本",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "反射型XSS是一种将恶意脚本通过URL参数反射回用户浏览器的跨站脚本攻击",
+      "category": "relation"
+    },
+    {
+      "id": "dom型xss:is_a:跨站脚本",
+      "source": "dom型xss",
+      "relation": "is_a",
+      "target": "跨站脚本",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "DOM型XSS是一种通过修改页面DOM结构触发恶意脚本执行的跨站脚本攻击",
+      "category": "relation"
+    },
+    {
+      "id": "跨站类:is_a:注入类",
+      "source": "跨站类",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为跨站类；SQL注入为存储型XSS；高为高。",
+      "category": "relation"
+    },
+    {
+      "id": "跨站脚本:is_a:跨站类",
+      "source": "跨站脚本",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "跨站类为跨站脚本攻击类漏洞的统称",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:is_a:注入类",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "注入类为SQL注入；SQL注入为高。",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行漏洞:is_a:远程代码执行",
+      "source": "远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "远程代码执行漏洞允许攻击者在目标系统上执行任意代码",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-032任意代码执行:is_a:远程代码执行",
+      "source": "struts2s2-032任意代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "Struts2S2-032任意代码执行是Struts2框架的S2-032漏洞，可导致任意代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-019远程代码执行:is_a:远程代码执行",
+      "source": "struts2s2-019远程代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "Struts2S2-019远程代码执行是Struts2框架的S2-019漏洞，可导致远程代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:is_a:远程代码执行",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "Oracle WebLogic Server存在的远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "tomcat示例文件未删除:depends_on:tomcat",
+      "source": "tomcat示例文件未删除",
+      "relation": "depends_on",
+      "target": "tomcat",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "TOMCAT示例文件未删除指Tomcat服务器自带的示例文件未删除，可能泄露信息",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:depends_on:weblogic",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "depends_on",
+      "target": "weblogic",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "Oracle WebLogic Server存在的远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "内部ip地址泄露:depends_on:ip",
+      "source": "内部ip地址泄露",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "内部IP地址泄露指内部网络IP地址被泄露，可能暴露网络结构",
+      "category": "relation"
+    },
+    {
+      "id": "会话令牌不应写入url:depends_on:url",
+      "source": "会话令牌不应写入url",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "会话令牌不应写入URL的漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息不应写入url:depends_on:url",
+      "source": "登录信息不应写入url",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "登录信息不应写入URL的漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:depends_on:url",
+      "source": "反射型xss",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "反射型XSS是一种将恶意脚本通过URL参数反射回用户浏览器的跨站脚本攻击",
+      "category": "relation"
+    },
+    {
+      "id": "启用不安全的http方法:depends_on:http2",
+      "source": "启用不安全的http方法",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "启用不安全的HTTP方法漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息明文传输:depends_on:http2",
+      "source": "敏感信息明文传输",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "敏感信息以明文形式传输，通常通过HTTP协议",
+      "category": "relation"
+    },
+    {
+      "id": "敏感数据get传输:depends_on:http2",
+      "source": "敏感数据get传输",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "敏感数据通过GET方法传输，GET是HTTP方法之一",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的数据传输:depends_on:http2",
+      "source": "不安全的数据传输",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "数据传输过程中未采取安全措施，通常指HTTP明文传输",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:sql注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括SQL注入等漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:跨站脚本",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "跨站脚本",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括跨站脚本等漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:远程代码执行",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "远程代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括远程代码执行等漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括信息泄露等漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:注入类",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "注入类",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括注入类漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:跨站类",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "跨站类",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括跨站类漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:敏感信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "敏感信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括敏感信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:目录遍历",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "目录遍历",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括目录遍历",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:任意文件上传",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "任意文件上传",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括任意文件上传",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:任意文件删除",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "任意文件删除",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括任意文件删除",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:csrf跨站",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "csrf跨站",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括CSRF跨站",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:ssrf服务器端请求伪造",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "ssrf服务器端请求伪造",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括SSRF服务器端请求伪造",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:命令注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "命令注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括命令注入",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:xpath注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "xpath注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括XPath注入",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:xml注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "xml注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括xml注入",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:链接注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "链接注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括链接注入",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:存储型xss",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "存储型xss",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括存储型XSS",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:反射型xss",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "反射型xss",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括反射型XSS",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:dom型xss",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "dom型xss",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括DOM型XSS",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:敏感信息未模糊化",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "敏感信息未模糊化",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括敏感信息未模糊化",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:后台管理界面外网暴露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "后台管理界面外网暴露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括后台管理界面外网暴露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:js文件敏感信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "js文件敏感信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括js文件敏感信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:密码不应返回前端",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "密码不应返回前端",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括密码不应返回前端",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:内部ip地址泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "内部ip地址泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括内部IP地址泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:web.xml配置文件泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "web.xml配置文件泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括WEB.XML配置文件泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:中间件信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "中间件信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括中间件信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:tomcat示例文件未删除",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "tomcat示例文件未删除",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括TOMCAT示例文件未删除",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:安装文件未删除",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "安装文件未删除",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括安装文件未删除",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:备份文件泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "备份文件泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括备份文件泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:.svn信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": ".svn信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括.svn信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:文件遍历",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "文件遍历",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括文件遍历",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:不安全的数据传输",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "不安全的数据传输",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括不安全的数据传输",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:启用不安全的http方法",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "启用不安全的http方法",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括启用不安全的HTTP方法",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:敏感信息明文传输",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "敏感信息明文传输",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括敏感信息明文传输",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:敏感数据get传输",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "敏感数据get传输",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括敏感数据GET传输",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:会话令牌不应写入url",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "会话令牌不应写入url",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括会话令牌不应写入URL",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:登录信息不应写入url",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "登录信息不应写入url",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括登录信息不应写入URL",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:脆弱的加密方式",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "脆弱的加密方式",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括脆弱的加密方式",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:struts2s2-032任意代码执行",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "struts2s2-032任意代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Struts2S2-032任意代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:struts2s2-019远程代码执行",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "struts2s2-019远程代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Struts2S2-019远程代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:oracleweblogicserver远程代码执行漏洞",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "oracleweblogicserver远程代码执行漏洞",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Oracle WebLogic Server远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:oracle",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "oracle",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Oracle WebLogic Server远程代码执行漏洞，Oracle是数据库管理系统",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:tomcat",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "tomcat",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括TOMCAT示例文件未删除，Tomcat是Java Web服务器",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:weblogic",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "weblogic",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Oracle WebLogic Server远程代码执行漏洞，Weblogic是Oracle的Java应用服务器",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:url",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括会话令牌不应写入URL等与URL相关的漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:ip",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括内部IP地址泄露，IP是互联网协议地址",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:http2",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括启用不安全的HTTP方法等与HTTP相关的漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:http2",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "HTTP2是HTTP协议的第二个主要版本，渗透测试可能涉及HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:跨站脚本",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "跨站脚本",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括跨站脚本攻击",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:远程代码执行漏洞",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "远程代码执行漏洞",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:注入类",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "注入类",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括注入类漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:跨站类",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "跨站类",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括跨站类漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:敏感信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "敏感信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括敏感信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:目录遍历",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "目录遍历",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括目录遍历",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:任意文件上传",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "任意文件上传",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括任意文件上传",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:任意文件删除",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "任意文件删除",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括任意文件删除",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:csrf跨站",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "csrf跨站",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括CSRF跨站",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:ssrf服务器端请求伪造",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "ssrf服务器端请求伪造",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括SSRF服务器端请求伪造",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:命令注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "命令注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括命令注入",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:xpath注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "xpath注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括XPath注入",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:xml注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "xml注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括xml注入",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:链接注入",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "链接注入",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括链接注入",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:存储型xss",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "存储型xss",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括存储型XSS",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:反射型xss",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "反射型xss",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括反射型XSS",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:dom型xss",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "dom型xss",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括DOM型XSS",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:敏感信息未模糊化",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "敏感信息未模糊化",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括敏感信息未模糊化",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:后台管理界面外网暴露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "后台管理界面外网暴露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括后台管理界面外网暴露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:js文件敏感信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "js文件敏感信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括js文件敏感信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:密码不应返回前端",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "密码不应返回前端",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括密码不应返回前端",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:内部ip地址泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "内部ip地址泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括内部IP地址泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:web.xml配置文件泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "web.xml配置文件泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括WEB.XML配置文件泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:中间件信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "中间件信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括中间件信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:tomcat示例文件未删除",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "tomcat示例文件未删除",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括TOMCAT示例文件未删除",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:安装文件未删除",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "安装文件未删除",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括安装文件未删除",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:备份文件泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "备份文件泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括备份文件泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:.svn信息泄露",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": ".svn信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括.svn信息泄露",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:文件遍历",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "文件遍历",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括文件遍历",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:不安全的数据传输",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "不安全的数据传输",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括不安全的数据传输",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:启用不安全的http方法",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "启用不安全的http方法",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括启用不安全的HTTP方法",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:敏感信息明文传输",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "敏感信息明文传输",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括敏感信息明文传输",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:敏感数据get传输",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "敏感数据get传输",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括敏感数据GET传输",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:会话令牌不应写入url",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "会话令牌不应写入url",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括会话令牌不应写入URL",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:登录信息不应写入url",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "登录信息不应写入url",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括登录信息不应写入URL",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:脆弱的加密方式",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "脆弱的加密方式",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括脆弱的加密方式",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:struts2s2-032任意代码执行",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "struts2s2-032任意代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Struts2S2-032任意代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:struts2s2-019远程代码执行",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "struts2s2-019远程代码执行",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Struts2S2-019远程代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:oracleweblogicserver远程代码执行漏洞",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "oracleweblogicserver远程代码执行漏洞",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Oracle WebLogic Server远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:oracle",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "oracle",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Oracle WebLogic Server远程代码执行漏洞，Oracle是数据库管理系统",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:tomcat",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "tomcat",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括TOMCAT示例文件未删除，Tomcat是Java Web服务器",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:weblogic",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "weblogic",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括Oracle WebLogic Server远程代码执行漏洞，Weblogic是Oracle的Java应用服务器",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:url",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括会话令牌不应写入URL等与URL相关的漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:ip",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 4]",
+      "context": "渗透测试检查项包括内部IP地址泄露，IP是互联网协议地址",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2168,
+    "output_tokens": 8192,
+    "total_tokens": 10360,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32140,
+    "finish_reason": "length"
+  }
+}

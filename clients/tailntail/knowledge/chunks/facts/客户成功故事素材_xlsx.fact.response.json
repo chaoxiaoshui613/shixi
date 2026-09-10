@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "00ac3252",
+      "source": "包销",
+      "relation": "provides",
+      "target": "价格可控,0市场恶意竞争行为",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "支持包销，一个品最多提供给三家进行分销；价格可控，0市场恶意竞争行为",
+      "category": "capability"
+    },
+    {
+      "id": "c557b687",
+      "source": "包销",
+      "relation": "supports",
+      "target": "一个品最多提供给三家进行分销",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "支持包销，一个品最多提供给三家进行分销",
+      "category": "capability"
+    },
+    {
+      "id": "3b77151e",
+      "source": "水泵",
+      "relation": "has_capability",
+      "target": "良率95%,寿命100000h以上",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "水泵良率95%，寿命100000h以上",
+      "category": "capability"
+    },
+    {
+      "id": "aa5c6041",
+      "source": "水泵",
+      "relation": "used_in",
+      "target": "与泵厂联合开发",
+      "confidence": "medium",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "结合痛点和经验，与泵厂联合开发水泵",
+      "category": "use_case"
+    },
+    {
+      "id": "a6709f34",
+      "source": "滤芯",
+      "relation": "prevents",
+      "target": "滤芯寿命和可靠性不可控",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "循环式饮水机，固定耗材滤芯，滤芯寿命和可靠性不可控；取消滤芯耗材，使用物理结构达到过滤作用",
+      "category": "capability"
+    },
+    {
+      "id": "49ec3d3a",
+      "source": "净污分离",
+      "relation": "provides",
+      "target": "净水和污水完全分离",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "重新设计水路结构，实现净污物理隔离，同时优化外观；净水和污水完全分离",
+      "category": "capability"
+    },
+    {
+      "id": "8eee69fc",
+      "source": "水路结构",
+      "relation": "provides",
+      "target": "净污物理隔离",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "重新设计水路结构，实现净污物理隔离，同时优化外观",
+      "category": "capability"
+    },
+    {
+      "id": "5e7a7fc6",
+      "source": "一键泄压开盖设计",
+      "relation": "provides",
+      "target": "一键开盖",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "一键泄压开盖设计，按按钮自动破真空；一键开盖",
+      "category": "capability"
+    },
+    {
+      "id": "7cb27d80",
+      "source": "一键泄压开盖设计",
+      "relation": "prevents",
+      "target": "真空负压导致开盖困难",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "真空负压导致开盖困难，需用力撬开；一键泄压开盖设计，按按钮自动破真空",
+      "category": "capability"
+    },
+    {
+      "id": "c77b261c",
+      "source": "抽真空",
+      "relation": "provides",
+      "target": "合盖自动抽真空",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "合盖即自动触发抽真空，零额外操作；合盖自动抽真空",
+      "category": "capability"
+    },
+    {
+      "id": "3144ed81",
+      "source": "抽真空",
+      "relation": "prevents",
+      "target": "操作不便捷",
+      "confidence": "medium",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "操作不便捷，从放到开始抽真空，需要3个动作；合盖即自动触发抽真空，零额外操作",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1845,
+    "output_tokens": 697,
+    "total_tokens": 2542,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4233,
+    "finish_reason": "stop"
+  }
+}

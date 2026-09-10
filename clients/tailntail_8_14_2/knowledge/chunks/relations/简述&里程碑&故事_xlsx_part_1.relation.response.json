@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "杨友明:depends_on:称重喂食碗",
+      "source": "杨友明",
+      "relation": "depends_on",
+      "target": "称重喂食碗",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "2018.9.19 起点标记（公司成立/首款产品启动）— 首款产品：称重喂食碗",
+      "category": "relation"
+    },
+    {
+      "id": "杨友明:depends_on:1.0代饮水机",
+      "source": "杨友明",
+      "relation": "depends_on",
+      "target": "1.0代饮水机",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "2019.8.8 1.0代饮水机",
+      "category": "relation"
+    },
+    {
+      "id": "杨友明:depends_on:储粮桶",
+      "source": "杨友明",
+      "relation": "depends_on",
+      "target": "储粮桶",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "2022.8.10 全球爆款储粮桶研发成功",
+      "category": "relation"
+    },
+    {
+      "id": "杨友明:depends_on:高新技术企业",
+      "source": "杨友明",
+      "relation": "depends_on",
+      "target": "高新技术企业",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "2023.1 取得高新技术企业认定至今",
+      "category": "relation"
+    },
+    {
+      "id": "素洁饮水机:depends_on:杨友明",
+      "source": "素洁饮水机",
+      "relation": "depends_on",
+      "target": "杨友明",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "素洁饮水机初期用户体验并非最佳，交期在即，为了将产品完善好，创始人杨友明先生和团队，一起到客户处解释情况，争取时间完善产品",
+      "category": "relation"
+    },
+    {
+      "id": "素洁饮水机:enhances:用户体验",
+      "source": "素洁饮水机",
+      "relation": "enhances",
+      "target": "用户体验",
+      "confidence": "high",
+      "source_file": "简述&里程碑&故事.xlsx [part 1]",
+      "context": "素洁饮水机初期用户体验并非最佳，交期在即，为了将产品完善好，创始人杨友明先生和团队，一起到客户处解释情况，争取时间完善产品，最终产品成功上线后，也给我们的客户带来了一个不错的市场反响",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 905,
+    "output_tokens": 379,
+    "total_tokens": 1284,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2969,
+    "finish_reason": "stop"
+  }
+}

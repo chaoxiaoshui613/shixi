@@ -1,0 +1,352 @@
+{
+  "edges": [
+    {
+      "id": "智能调度模块:part_of:融合边缘平台",
+      "source": "智能调度模块",
+      "relation": "part_of",
+      "target": "融合边缘平台",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "融合边缘平台的核心为智能调度模块",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:调度算法",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "调度算法",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "结合自研的调度算法为终端合理分配服务节点",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:设备信誉值",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "设备信誉值",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "根据终端信誉值、攻击情况、链路情况，结合自研的调度算法为终端合理分配服务节点",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:bgp加速节点",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "bgp加速节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "通过1000+多云BGP加速节点资源可在彻底解决 DDOS防护问题的同时提升APP全网访问体验",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:enhances:访问加速",
+      "source": "智能调度模块",
+      "relation": "enhances",
+      "target": "访问加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "通过终端环境信息检测和设备信誉评估，从分布式节点中每一个终端调度分配最优节点，智能选择最优解析线路，实现就近节点接入，结合UDP多路传输、跨国跨境加速等技术，提高全网用户访问速度",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:competes_with:dns解析",
+      "source": "智能调度模块",
+      "relation": "competes_with",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "智能调度系统替代了传统以DNS解析方式进行服务节点分配的方式，通过调度算法进行节点分配，秒级生效",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:udp多路传输",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "udp多路传输",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "结合UDP多路传输、跨国跨境加速等技术，提高全网用户访问速度",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:跨国跨境加速",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "跨国跨境加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "结合UDP多路传输、跨国跨境加速等技术，提高全网用户访问速度",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:enhances:抗ddos",
+      "source": "智能调度模块",
+      "relation": "enhances",
+      "target": "抗ddos",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "抗DDOS攻击：服务节点针对终端完全隐身，黑客无法获知攻击目标，无法直接针对服务节点发起攻击",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:虚假节点",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "虚假节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "针对高危风险终端分配虚假节点",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:防护节点",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "信誉值一般的设备分配普通防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:高防",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "针对信誉值低的设备分配高防资源",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:节点池",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "节点池",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "节点资源弹性可扩展：节点池可根据业务场景灵活配置和弹性伸缩，秒级生效",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:enhances:攻击溯源",
+      "source": "智能调度模块",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "攻击溯源：可自动关联攻击事件和风险终端，自动隔离风险终端，隔离攻击风险，提升溯源准确性",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:enhances:风险隔离",
+      "source": "智能调度模块",
+      "relation": "enhances",
+      "target": "风险隔离",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "当监控到节点有异常时可及时剥离异常节点，实现故障自动隔离和业务风险隔离",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:攻击事件",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "攻击事件",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "可自动关联攻击事件和风险终端",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:攻击目标",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "攻击目标",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "黑客无法获知攻击目标，无法直接针对服务节点发起攻击",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:多云",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "通过1000+多云BGP加速节点资源",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:bgp",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "通过1000+多云BGP加速节点资源",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:节点",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "从分布式节点中每一个终端调度分配最优节点",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:ip",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "智能调度算法会根据设备信誉值分配服务IP",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:高防ip",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "如针对DNS的攻击、高防IP中更换节点后因DNS 缓存问题和生效延迟问题无法及时生效",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:dns缓存",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "dns缓存",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "如针对DNS的攻击、高防IP中更换节点后因DNS 缓存问题和生效延迟问题无法及时生效",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:dns",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "如针对DNS的攻击、高防IP中更换节点后因DNS 缓存问题和生效延迟问题无法及时生效",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:设备信誉",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "设备信誉",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "通过终端环境信息检测和设备信誉评估",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:ddos攻击",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "全力防御超大规模DDOS攻击的同时不影响任何一个真实用户的访问体验",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:ddos防护",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "通过1000+多云BGP加速节点资源可在彻底解决 DDOS防护问题的同时提升APP全网访问体验",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:拒绝服务攻击",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "全力防御超大规模DDOS攻击的同时不影响任何一个真实用户的访问体验",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:调度系统",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "调度系统",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "智能调度系统替代了传统以DNS解析方式进行服务节点分配的方式",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:端口",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "针对业务端口多的情景，提供批量操作，降低配置难度",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:分组",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "可对业务实现分组精确管理和智能调度配置",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:缓存",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "如针对DNS的攻击、高防IP中更换节点后因DNS 缓存问题和生效延迟问题无法及时生效",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:普通",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "普通",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "信誉值一般的设备分配普通防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度模块:depends_on:http2",
+      "source": "智能调度模块",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 4]",
+      "context": "支持七层及四层配置",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1720,
+    "output_tokens": 1714,
+    "total_tokens": 3434,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7828,
+    "finish_reason": "stop"
+  }
+}

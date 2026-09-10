@@ -1,0 +1,1682 @@
+{
+  "edges": [
+    {
+      "id": "web安全加速:part_of:智能边缘安全平台",
+      "source": "web安全加速",
+      "relation": "part_of",
+      "target": "智能边缘安全平台",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台 洁净流量 源服务器 Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:part_of:web安全加速",
+      "source": "业务级web应用防火墙",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Web安全加速 业务级Web应用防火墙 入侵防御：AI+语义+智能规则多引擎驱动",
+      "category": "relation"
+    },
+    {
+      "id": "全站动态加速:part_of:web安全加速",
+      "source": "全站动态加速",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Web安全加速 全站动态加速 400+服务节点，AI智能选路 全球负载均衡",
+      "category": "relation"
+    },
+    {
+      "id": "无计量ddos防御:part_of:web安全加速",
+      "source": "无计量ddos防御",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Web安全加速 无计量DDoS防御 30T储备带宽，自建清洗中心",
+      "category": "relation"
+    },
+    {
+      "id": "ai+语义+智能规则多引擎:depends_on:ai实时决策引擎",
+      "source": "ai+语义+智能规则多引擎",
+      "relation": "depends_on",
+      "target": "ai实时决策引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报 ……",
+      "category": "relation"
+    },
+    {
+      "id": "ai+语义+智能规则多引擎:depends_on:语义语法分析引擎",
+      "source": "ai+语义+智能规则多引擎",
+      "relation": "depends_on",
+      "target": "语义语法分析引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报 ……",
+      "category": "relation"
+    },
+    {
+      "id": "ai+语义+智能规则多引擎:depends_on:智能解码引擎",
+      "source": "ai+语义+智能规则多引擎",
+      "relation": "depends_on",
+      "target": "智能解码引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报 ……",
+      "category": "relation"
+    },
+    {
+      "id": "ai+语义+智能规则多引擎:depends_on:规则检测引擎",
+      "source": "ai+语义+智能规则多引擎",
+      "relation": "depends_on",
+      "target": "规则检测引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报 ……",
+      "category": "relation"
+    },
+    {
+      "id": "ai+语义+智能规则多引擎:depends_on:威胁情报",
+      "source": "ai+语义+智能规则多引擎",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报 ……",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:大数据人工智能攻击识别引擎",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "大数据人工智能攻击识别引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:sql注入",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:xss攻击",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "xss攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:恶意扫描",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "恶意扫描",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:cve",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "cve",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "防御CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:owasp",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "防御CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:cnvd",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "cnvd",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "防御CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:0day漏洞",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "防御CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "0day漏洞:depends_on:云waf",
+      "source": "0day漏洞",
+      "relation": "depends_on",
+      "target": "云waf",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "由云WAF更新规则即可，客户无需更改业务系统代码",
+      "category": "relation"
+    },
+    {
+      "id": "威胁情报库:depends_on:僵尸网络",
+      "source": "威胁情报库",
+      "relation": "depends_on",
+      "target": "僵尸网络",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "整合白山僵尸网络、扫描器特征、爬虫等全网威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "威胁情报库:depends_on:爬虫程序",
+      "source": "威胁情报库",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "整合白山僵尸网络、扫描器特征、爬虫等全网威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "bot风险管理:depends_on:智能人机识别",
+      "source": "bot风险管理",
+      "relation": "depends_on",
+      "target": "智能人机识别",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "bot风险管理:depends_on:精细化访问控制",
+      "source": "bot风险管理",
+      "relation": "depends_on",
+      "target": "精细化访问控制",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "全站动态加速:depends_on:ai智能选路",
+      "source": "全站动态加速",
+      "relation": "depends_on",
+      "target": "ai智能选路",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "400+服务节点，AI智能选路 全球负载均衡，资源动态扩容 共享缓存，分层预热",
+      "category": "relation"
+    },
+    {
+      "id": "全站动态加速:depends_on:全球负载均衡",
+      "source": "全站动态加速",
+      "relation": "depends_on",
+      "target": "全球负载均衡",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "400+服务节点，AI智能选路 全球负载均衡，资源动态扩容 共享缓存，分层预热",
+      "category": "relation"
+    },
+    {
+      "id": "全站动态加速:depends_on:共享缓存",
+      "source": "全站动态加速",
+      "relation": "depends_on",
+      "target": "共享缓存",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "400+服务节点，AI智能选路 全球负载均衡，资源动态扩容 共享缓存，分层预热",
+      "category": "relation"
+    },
+    {
+      "id": "全站动态加速:depends_on:分层预热",
+      "source": "全站动态加速",
+      "relation": "depends_on",
+      "target": "分层预热",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "400+服务节点，AI智能选路 全球负载均衡，资源动态扩容 共享缓存，分层预热",
+      "category": "relation"
+    },
+    {
+      "id": "无计量ddos防御:depends_on:自建清洗中心",
+      "source": "无计量ddos防御",
+      "relation": "depends_on",
+      "target": "自建清洗中心",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "30T储备带宽，自建清洗中心 全力防御成本可控",
+      "category": "relation"
+    },
+    {
+      "id": "ddos/cc:is_a:ddos攻击",
+      "source": "ddos/cc",
+      "relation": "is_a",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "DDoS/CC 爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "ddos/cc:is_a:cc",
+      "source": "ddos/cc",
+      "relation": "is_a",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "DDoS/CC 爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "爬虫bot:is_a:bot",
+      "source": "爬虫bot",
+      "relation": "is_a",
+      "target": "bot",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "替身安全:depends_on:bgp代播",
+      "source": "替身安全",
+      "relation": "depends_on",
+      "target": "bgp代播",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "替身安全 全网健壮云资源 构筑安全新边界 DDoS/CC 爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:is_a:web/api一站式安全加速服务",
+      "source": "web安全加速",
+      "relation": "is_a",
+      "target": "web/api一站式安全加速服务",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Web/API一站式安全加速服务，IPv4/IPv6双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:is_a:waf",
+      "source": "业务级web应用防火墙",
+      "relation": "is_a",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "业务级Web应用防火墙 入侵防御：AI+语义+智能规则多引擎驱动",
+      "category": "relation"
+    },
+    {
+      "id": "内容防篡改:is_a:防篡改",
+      "source": "内容防篡改",
+      "relation": "is_a",
+      "target": "防篡改",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "内容安全：网站快照，内容防篡改，多次大型网络安保无一被黑",
+      "category": "relation"
+    },
+    {
+      "id": "智能人机识别:depends_on:ai+语义+智能规则多引擎",
+      "source": "智能人机识别",
+      "relation": "depends_on",
+      "target": "ai+语义+智能规则多引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "业务安全：Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "防cc:depends_on:cc",
+      "source": "防cc",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "精准访问控制 防CC 防爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:ai+语义+智能规则多引擎",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "ai+语义+智能规则多引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "基于AI+语义+规则多引擎驱动，保护Web应用免遭漏洞、入侵、篡改、后门、爬虫、业务安全等威胁",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:威胁情报",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报 ……",
+      "category": "relation"
+    },
+    {
+      "id": "waf:depends_on:态势感知",
+      "source": "waf",
+      "relation": "depends_on",
+      "target": "态势感知",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "安全大脑、管控平台、态势感知 智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "智能边缘安全平台:depends_on:态势感知",
+      "source": "智能边缘安全平台",
+      "relation": "depends_on",
+      "target": "态势感知",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "安全大脑、管控平台、态势感知 智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "智能边缘安全平台:depends_on:ai实时决策引擎",
+      "source": "智能边缘安全平台",
+      "relation": "depends_on",
+      "target": "ai实时决策引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台 AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "智能边缘安全平台:depends_on:语义语法分析引擎",
+      "source": "智能边缘安全平台",
+      "relation": "depends_on",
+      "target": "语义语法分析引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台 AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "智能边缘安全平台:depends_on:智能解码引擎",
+      "source": "智能边缘安全平台",
+      "relation": "depends_on",
+      "target": "智能解码引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台 AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "智能边缘安全平台:depends_on:规则检测引擎",
+      "source": "智能边缘安全平台",
+      "relation": "depends_on",
+      "target": "规则检测引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台 AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "智能边缘安全平台:depends_on:威胁情报",
+      "source": "智能边缘安全平台",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台 AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:智能边缘安全平台",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "智能边缘安全平台",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台 洁净流量 源服务器 Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:cdn",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "正常访客（CDN） 黑客渗透 Web/API 智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:ipv4",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "ipv4",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "IPv4/IPv6双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:ipv6",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "ipv6",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "IPv4/IPv6双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速:depends_on:节点",
+      "source": "web安全加速",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "400+服务节点，AI智能选路 全球负载均衡",
+      "category": "relation"
+    },
+    {
+      "id": "无计量ddos防御:depends_on:ddos攻击",
+      "source": "无计量ddos防御",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "无计量DDoS防御 30T储备带宽，自建清洗中心 全力防御成本可控",
+      "category": "relation"
+    },
+    {
+      "id": "无计量ddos防御:depends_on:ddos/cc",
+      "source": "无计量ddos防御",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "DDoS/CC 爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ai+语义+智能规则多引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ai+语义+智能规则多引擎",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "入侵防御：AI+语义+智能规则多引擎驱动，支持定向威胁诱捕",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:定向威胁诱捕",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "定向威胁诱捕",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "入侵防御：AI+语义+智能规则多引擎驱动，支持定向威胁诱捕",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:网站快照",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "内容安全：网站快照，内容防篡改，多次大型网络安保无一被黑",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:内容防篡改",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "内容防篡改",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "内容安全：网站快照，内容防篡改，多次大型网络安保无一被黑",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:bot风险管理",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "bot风险管理",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "业务安全：Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:智能人机识别",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能人机识别",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "业务安全：Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:精细化访问控制",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "精细化访问控制",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "业务安全：Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:漏洞攻击防护",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "漏洞攻击防护",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "保护Web应用免遭漏洞、入侵、篡改、后门、爬虫、业务安全等威胁",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:sql注入",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:xss攻击",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "xss攻击",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:恶意扫描",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "恶意扫描",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cve",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cve",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "防御CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:owasp",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "防御CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cnvd",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cnvd",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "防御CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:0day漏洞",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "防御CVE、OWASP、CNVD、0day等各种漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:威胁情报库",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "整合白山僵尸网络、扫描器特征、爬虫等全网威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:僵尸网络",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "僵尸网络",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "整合白山僵尸网络、扫描器特征、爬虫等全网威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:爬虫程序",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "整合白山僵尸网络、扫描器特征、爬虫等全网威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:云waf",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "云waf",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "由云WAF更新规则即可，客户无需更改业务系统代码",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:0day漏洞",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "0day漏洞快速防护，专业安全团队 7x24 小时持续检测漏洞更新防御补丁",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:大数据人工智能攻击识别引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "大数据人工智能攻击识别引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:大数据",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "基于大数据人工智能攻击识别引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ai实时决策引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ai实时决策引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:语义语法分析引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "语义语法分析引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:智能解码引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能解码引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:规则检测引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "规则检测引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:威胁情报",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:态势感知",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "态势感知",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "安全大脑、管控平台、态势感知 智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:智能边缘安全平台",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能边缘安全平台",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台 AI实时决策引擎 语义语法分析引擎 智能解码引擎 规则检测引擎 威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:web应用",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "web应用",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "保护Web应用免遭漏洞、入侵、篡改、后门、爬虫、业务安全等威胁",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:web/api",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "web/api",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Web/API一站式安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:web安全加速",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Web安全加速 业务级Web应用防火墙",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:云盾web安全加速",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "云盾web安全加速",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "云盾Web安全加速 业务级Web应用防火墙",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:web/api一站式安全加速服务",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "web/api一站式安全加速服务",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "Web/API一站式安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:应用与基础设施保护-web安全加速",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "应用与基础设施保护-web安全加速",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "应用与基础设施保护-Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:waf",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "业务级Web应用防火墙",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:waf",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "业务级Web应用防火墙",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:内容安全",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "内容安全",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "内容安全：网站快照，内容防篡改",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:业务安全",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "业务安全",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "业务安全：Bot风险管理、智能人机识别、精细化访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:防cc",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "防cc",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "精准访问控制 防CC 防爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:精细化访问控制",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "精细化访问控制",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "精准访问控制 防CC 防爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:黑客渗透",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "黑客渗透",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "黑客渗透 Web/API 智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:爬虫bot",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "爬虫bot",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ddos/cc",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "DDoS/CC 爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ddos攻击",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "DDoS/CC 爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cc",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "DDoS/CC 爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:bot",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "爬虫Bot 正常访客（CDN） 黑客渗透",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:正常流量",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "正常流量",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "异常流量 正常流量 BGP代播",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:bgp代播",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "bgp代播",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "异常流量 正常流量 BGP代播",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:bgp",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "BGP代播",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:替身安全",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "替身安全",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "替身安全 全网健壮云资源 构筑安全新边界",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cdn加速",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cdn加速",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "正常访客（CDN）",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cdn",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "正常访客（CDN）",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:缓存",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "共享缓存，分层预热",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:智能选路",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能选路",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI智能选路",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ai智能选路",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ai智能选路",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI智能选路",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:全球负载均衡",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "全球负载均衡",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "全球负载均衡",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:共享缓存",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "共享缓存",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "共享缓存，分层预热",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:分层预热",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "分层预热",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "共享缓存，分层预热",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:节点",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "400+服务节点",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ipv4",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ipv4",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "IPv4/IPv6双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ipv6",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ipv6",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "IPv4/IPv6双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ip",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "IPv4/IPv6双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:http2",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:跨站脚本",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "跨站脚本",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "XSS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:爬虫程序",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "爬虫Bot",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:防篡改",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "防篡改",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "内容防篡改",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:网站快照",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "网站快照",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "网站快照",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:定向威胁诱捕",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "定向威胁诱捕",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "定向威胁诱捕",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:0day",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "0day",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "0day漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:0day漏洞",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "0day漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:威胁情报库",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:僵尸网络",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "僵尸网络",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "僵尸网络",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:爬虫程序",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:云waf",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "云waf",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "云WAF",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:waf",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "WAF",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:态势感知",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "态势感知",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "态势感知",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:智能边缘安全平台",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能边缘安全平台",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ai实时决策引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ai实时决策引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:语义语法分析引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "语义语法分析引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "语义语法分析引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:智能解码引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能解码引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能解码引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:规则检测引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "规则检测引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "规则检测引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:威胁情报",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:大数据",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "大数据",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:大数据人工智能攻击识别引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "大数据人工智能攻击识别引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "大数据人工智能攻击识别引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:sql注入",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "SQL注入",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:xss攻击",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "xss攻击",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "XSS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:恶意扫描",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "恶意扫描",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "恶意扫描",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cve",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cve",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "CVE",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:owasp",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "OWASP",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cnvd",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cnvd",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "CNVD",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:0day漏洞",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "0day漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:0day",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "0day",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "0day",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:威胁情报库",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "威胁情报库",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "威胁情报库",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:僵尸网络",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "僵尸网络",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "僵尸网络",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:爬虫程序",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:云waf",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "云waf",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "云WAF",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:waf",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "WAF",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:态势感知",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "态势感知",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "态势感知",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:智能边缘安全平台",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能边缘安全平台",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:ai实时决策引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "ai实时决策引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "AI实时决策引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:语义语法分析引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "语义语法分析引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "语义语法分析引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:智能解码引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "智能解码引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "智能解码引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:规则检测引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "规则检测引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "规则检测引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:威胁情报",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "威胁情报",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "威胁情报",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:大数据",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "大数据",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:大数据人工智能攻击识别引擎",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "大数据人工智能攻击识别引擎",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "大数据人工智能攻击识别引擎",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:sql注入",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "SQL注入",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:xss攻击",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "xss攻击",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "XSS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:恶意扫描",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "恶意扫描",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "恶意扫描",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cve",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cve",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "CVE",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:owasp",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "OWASP",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:cnvd",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "cnvd",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "CNVD",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:0day漏洞",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "0day漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "业务级web应用防火墙:depends_on:0day",
+      "source": "业务级web应用防火墙",
+      "relation": "depends_on",
+      "target": "0day",
+      "confidence": "medium",
+      "source_file": "08-云盾Web安全加速.pptx [part 3]",
+      "context": "0day",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2585,
+    "output_tokens": 8192,
+    "total_tokens": 10777,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 34454,
+    "finish_reason": "length"
+  }
+}

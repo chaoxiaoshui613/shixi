@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "electrostaticdischargeesd:is_a:immunity",
+      "source": "electrostaticdischargeesd",
+      "relation": "is_a",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "IMMUNITY (EN 55014-2: 2015) Description of Test Item Basic Standard PerformanceCriteria Results Electrostatic discharge (ESD) EN 61000-4-2: 2009 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:is_a:immunity",
+      "source": "electricalfasttransienteft",
+      "relation": "is_a",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "IMMUNITY (EN 55014-2: 2015) Description of Test Item Basic Standard PerformanceCriteria Results Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:is_a:immunity",
+      "source": "surgeinputa.c.powerports",
+      "relation": "is_a",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "IMMUNITY (EN 55014-2: 2015) Description of Test Item Basic Standard PerformanceCriteria Results Surge (Input a.c.",
+      "category": "relation"
+    },
+    {
+      "id": "electrostaticdischargeesd:depends_on:standard",
+      "source": "electrostaticdischargeesd",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Electrostatic discharge (ESD) EN 61000-4-2: 2009 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:standard",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:standard",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Surge (Input a.c.",
+      "category": "relation"
+    },
+    {
+      "id": "electrostaticdischargeesd:depends_on:performancecriteria",
+      "source": "electrostaticdischargeesd",
+      "relation": "depends_on",
+      "target": "performancecriteria",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Electrostatic discharge (ESD) EN 61000-4-2: 2009 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:performancecriteria",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "performancecriteria",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:performancecriteria",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "performancecriteria",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Surge (Input a.c.",
+      "category": "relation"
+    },
+    {
+      "id": "electrostaticdischargeesd:depends_on:testresult",
+      "source": "electrostaticdischargeesd",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Electrostatic discharge (ESD) EN 61000-4-2: 2009 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "electricalfasttransienteft:depends_on:testresult",
+      "source": "electricalfasttransienteft",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Electrical fast transient (EFT) EN 61000-4-4: 2012 B PASS",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:testresult",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Surge (Input a.c.",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Results PASS",
+      "category": "relation"
+    },
+    {
+      "id": "na:is_a:testresult",
+      "source": "na",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "Results N/A",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:standard",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "EMISSION (EN 55014-1: 2017) Description of Test Item Standard Limits Results",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:standard",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "IMMUNITY (EN 55014-2: 2015) Description of Test Item Basic Standard PerformanceCriteria Results",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:limit",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "EMISSION (EN 55014-1: 2017) Description of Test Item Standard Limits Results",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:performancecriteria",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "performancecriteria",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "IMMUNITY (EN 55014-2: 2015) Description of Test Item Basic Standard PerformanceCriteria Results",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:testresult",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "EMISSION (EN 55014-1: 2017) Description of Test Item Standard Limits Results",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:depends_on:testresult",
+      "source": "immunity",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 14]",
+      "context": "IMMUNITY (EN 55014-2: 2015) Description of Test Item Basic Standard PerformanceCriteria Results",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1659,
+    "output_tokens": 1123,
+    "total_tokens": 2782,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5687,
+    "finish_reason": "stop"
+  }
+}

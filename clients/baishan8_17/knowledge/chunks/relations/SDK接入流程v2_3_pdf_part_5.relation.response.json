@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "iossdk:depends_on:libz",
+      "source": "iossdk",
+      "relation": "depends_on",
+      "target": "libz",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "上文：依赖于 libz，需要将这个库也添加进来。",
+      "category": "relation"
+    },
+    {
+      "id": "init接口:depends_on:accesskey",
+      "source": "init接口",
+      "relation": "depends_on",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "初始化 SDK （将获取到的 accesskey 跟 uuid 传入接口）",
+      "category": "relation"
+    },
+    {
+      "id": "init接口:depends_on:uuid",
+      "source": "init接口",
+      "relation": "depends_on",
+      "target": "uuid",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "初始化 SDK （将获取到的 accesskey 跟 uuid 传入接口）",
+      "category": "relation"
+    },
+    {
+      "id": "安全代理:depends_on:安全代理ip",
+      "source": "安全代理",
+      "relation": "depends_on",
+      "target": "安全代理ip",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "获取安全代理的 IP 和端口",
+      "category": "relation"
+    },
+    {
+      "id": "安全代理:depends_on:安全代理端口",
+      "source": "安全代理",
+      "relation": "depends_on",
+      "target": "安全代理端口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "获取安全代理的 IP 和端口",
+      "category": "relation"
+    },
+    {
+      "id": "七层转发:depends_on:安全代理",
+      "source": "七层转发",
+      "relation": "depends_on",
+      "target": "安全代理",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "这里以对接配置为七层转发为例，如为四层转发则第一个参",
+      "category": "relation"
+    },
+    {
+      "id": "四层转发:depends_on:安全代理",
+      "source": "四层转发",
+      "relation": "depends_on",
+      "target": "安全代理",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "这里以对接配置为七层转发为例，如为四层转发则第一个参",
+      "category": "relation"
+    },
+    {
+      "id": "安全代理ip:part_of:安全代理",
+      "source": "安全代理ip",
+      "relation": "part_of",
+      "target": "安全代理",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "获取安全代理的 IP 和端口",
+      "category": "relation"
+    },
+    {
+      "id": "安全代理端口:part_of:安全代理",
+      "source": "安全代理端口",
+      "relation": "part_of",
+      "target": "安全代理",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "获取安全代理的 IP 和端口",
+      "category": "relation"
+    },
+    {
+      "id": "业务数据:depends_on:安全代理ip",
+      "source": "业务数据",
+      "relation": "depends_on",
+      "target": "安全代理ip",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "通②中的IP 和端口建立连接，发送接收业务数据",
+      "category": "relation"
+    },
+    {
+      "id": "业务数据:depends_on:安全代理端口",
+      "source": "业务数据",
+      "relation": "depends_on",
+      "target": "安全代理端口",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 5]",
+      "context": "通②中的IP 和端口建立连接，发送接收业务数据",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1322,
+    "output_tokens": 514,
+    "total_tokens": 1836,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2702,
+    "finish_reason": "stop"
+  }
+}

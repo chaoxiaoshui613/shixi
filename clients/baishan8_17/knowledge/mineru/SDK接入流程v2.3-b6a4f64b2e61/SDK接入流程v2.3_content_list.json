@@ -1,0 +1,1169 @@
+[
+  {
+    "type": "text",
+    "text": "SDK 接入流程",
+    "text_level": 2,
+    "bbox": [
+      408,
+      90,
+      591,
+      117
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "目录",
+    "text_level": 2,
+    "bbox": [
+      184,
+      142,
+      242,
+      166
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "DK 接入流程 ... ......1  \n一．集成前准备.. .....1  \n1.转发规则配置.  \n2.获取 AccessKey 跟 UUID .. ..4  \n二．集成接入. ......5  \n1.集成接入流程..... ....5  \n2.集成注意事项... ...5  \n三.各平台接入示例... .....6  \n1.Android.... ........6  \n2.IOS ..... ........7  \n3.Windows SDK ........ .......9  \n四．集成验收.... ....10",
+    "bbox": [
+      196,
+      179,
+      853,
+      556
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "一．集成前准备",
+    "text_level": 2,
+    "bbox": [
+      146,
+      588,
+      342,
+      612
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "开始集成前建议先对自身业务做下梳理，确认下哪些业务需要接入 SDK，明确对应的业务端口、域名以及业务服务器 IP。",
+    "bbox": [
+      146,
+      638,
+      852,
+      695
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "注意：业务服务器 IP 必须未在公网上解析暴露过，无法通过解析获取，最好是能跟其他的业务隔离开",
+    "bbox": [
+      144,
+      712,
+      848,
+      769
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1.转发规则配置",
+    "text_level": 2,
+    "bbox": [
+      146,
+      784,
+      324,
+      807
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "从【互联网业务安全访问】进入，【安全加速 SDK】选择相应的SDK套餐，点击【管理】进入配置界面，进行转发规则的配置与维护",
+    "bbox": [
+      144,
+      822,
+      852,
+      879
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/dd630759471b46a211dfa9e5847b977a33d95ab797207c64a3a0a06f9da1ce16.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      181,
+      90,
+      885,
+      244
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "image",
+    "img_path": "images/35c861d1db348adaa2aeb637316715f90c7517c6174bef7de8c98650d115fd2a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      183,
+      252,
+      884,
+      567
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "配置说明：",
+    "text_level": 2,
+    "bbox": [
+      181,
+      577,
+      267,
+      595
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "【域名】：用于标识转发规则，无实际意义，对应域名配置可随机构造，无需备案，无需解析；可用于区分相同转发端口，不同源IP 的场景",
+    "bbox": [
+      144,
+      614,
+      852,
+      671
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "【端口】：SDK 转发端口，不同的业务采用不同的转发端口，可结合域名标识一起区分不同的业务场景。",
+    "bbox": [
+      144,
+      688,
+      852,
+      745
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端 IP回源IP 固定为一个。",
+    "bbox": [
+      144,
+      763,
+      852,
+      819
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "【备注】：用于备注转发规则明细等。",
+    "bbox": [
+      189,
+      837,
+      477,
+      856
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "【源类型】：IP，回源为IP；域名，回源为域名。如果IP不变的情况下建议采用 IP的形式。",
+    "bbox": [
+      144,
+      96,
+      848,
+      151
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "【源配置】：配置回源 IP以及对应的回原端口，该端口为真实业务端口。",
+    "bbox": [
+      189,
+      168,
+      746,
+      187
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "控制台转发规则配置方式分为两种：",
+    "bbox": [
+      181,
+      206,
+      460,
+      224
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "1） 端口转发",
+    "text_level": 2,
+    "bbox": [
+      146,
+      243,
+      255,
+      260
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "image",
+    "img_path": "images/fe3d6c0205e8ae21d26f0996729f694a6feda02db6192db369ac7be6d32146e1.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      178,
+      269,
+      873,
+      567
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "2） 域名+端口转发",
+    "text_level": 2,
+    "bbox": [
+      146,
+      577,
+      299,
+      595
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "image",
+    "img_path": "images/f95fe48d754e199e0df5a23be7c2a83f0a49e922c5170f703ba39c6feb6d5194.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      178,
+      91,
+      877,
+      410
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "注意：1、转发端口跟源端口不用一一对应关系，即可以配置为转发端口 80，源端口 80，也可配置转发端口88，源端口 80。",
+    "bbox": [
+      144,
+      448,
+      852,
+      504
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "2、域名仅做标识用，可以是真实业务域名，也可以是虚拟的域名，无需备案，无需解析。",
+    "bbox": [
+      144,
+      521,
+      852,
+      577
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "2.获取 AccessKey 跟 UUID",
+    "text_level": 2,
+    "bbox": [
+      146,
+      613,
+      430,
+      634
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "Accesskey 获取：控制台对应套餐可直接复制",
+    "bbox": [
+      179,
+      652,
+      544,
+      669
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "image",
+    "img_path": "images/c7a87e31de03c934f4e09dc162e323b7bc40147bf56f9bef2d0468e880359f25.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "UUID 获取：联系技术人员。"
+    ],
+    "bbox": [
+      147,
+      683,
+      848,
+      839
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "二．集成接入",
+    "text_level": 2,
+    "bbox": [
+      146,
+      92,
+      315,
+      115
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "1.集成接入流程",
+    "text_level": 2,
+    "bbox": [
+      146,
+      140,
+      326,
+      161
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "调用2 个必须的接口即可。如下，Dest\\_port 为业务端口，Domain为业务关联域名。",
+    "bbox": [
+      181,
+      179,
+      825,
+      196
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "1）调用 init 接口初始化，传入参数 accesskey、UUID（两个参数必填，必须调用）。客户端启动后尽快初始化，且初始化一次就好。",
+    "bbox": [
+      146,
+      216,
+      816,
+      269
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "2）调用 getServerIPAndPort 接口获取本地代理 IP 以及端口（必须调用）。",
+    "bbox": [
+      146,
+      291,
+      741,
+      306
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "仅配置端口转发：getServerIPAndPort（\"\",\"Dest\\_Port\"）;",
+    "bbox": [
+      181,
+      330,
+      653,
+      347
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "配置域名+端口转发：getServerIPAndPort（\"Domain\",\"Dest\\_Port\"）;",
+    "bbox": [
+      181,
+      370,
+      749,
+      386
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "3）调用接口getClientIP获取客户端真实IP（根据业务选择是否调用，非必须）。",
+    "bbox": [
+      146,
+      410,
+      786,
+      426
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "通过 HTTP 协议中请求头 X-Forwarded-For 或者 TCP 中封装到业务数据回源。传递IP 的 http 的请求头可根据自身业务自定义，SDK 也支持自动获取客户端 IP，具体可见《SDK 自动获取真实 IP.pdf》",
+    "bbox": [
+      181,
+      447,
+      850,
+      538
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "4）和本地代理建立链接，发送请求。",
+    "bbox": [
+      146,
+      558,
+      433,
+      575
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "2.集成注意事项",
+    "text_level": 2,
+    "bbox": [
+      146,
+      593,
+      326,
+      614
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "1） 安卓、IOS、PC 端，不论 http、tcp、websocket 每次发起请求<sub>、</sub> 断线重连以及都要重新调用 getServerIPAndPort，不可以缓存之前的返回结果。因为系统可能会关闭本地代理端口，没有重新调用接口直接建联将建联失败，导致业务异常。",
+    "bbox": [
+      144,
+      632,
+      850,
+      762
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "2）向本地代理发起 HTTP 请求时，需要设置请求头中的 host 为真实的业务域名，（业务源服务器如果没有做域名映射绑定，一般可以不用设置）。",
+    "bbox": [
+      144,
+      781,
+      845,
+      835
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "3）SDK 不支持证书校验，https 的请求需要取消证书校验。客户端在校验证书的时候会校验证书关联的域名，接入 SDK 后请求变成了 https://127.0.0.1:1234/这种形式，证书校验会出错，取消证书校验不影响 SSL 加密。",
+    "bbox": [
+      144,
+      96,
+      852,
+      187
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "4）SDK 端提供 armeabi<sub>，</sub> armeabi-v7a<sub>，</sub> x86.这三个可以兼容所有安卓设备，有其他第三方 SDK 需要保持库文件一致，否则可能会导致程序崩溃。",
+    "bbox": [
+      144,
+      206,
+      852,
+      262
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "5）支持封禁模拟器，默认为允许，有需求联系技术配置或者登陆控制台配置精准访问控制（精准访问控制仅支持 20190808 以上的 SDK 版本）。",
+    "bbox": [
+      146,
+      280,
+      852,
+      335
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "6）ios 我们提供了.a 和framework，集成其中之一即可。",
+    "bbox": [
+      146,
+      355,
+      594,
+      372
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "7）心跳机制：心跳机制要通过业务层面做判断，接入 sdk 后，业务数据走的是 TCP 转发，单纯看网络连通性并不准确，实际可能跟 sdk、sdk 节点网络正常，但是源响应异常的情况下是无法通过网络连通来判断。",
+    "bbox": [
+      146,
+      392,
+      852,
+      485
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "8）客户端的网络处理需更健壮，在网络层异常时（异常断开断开或者超时），不能直接掉线或者异常闪退，应尽快重连重试，尽量不去提醒用户，避免用户网络不稳定时频繁提示将影响用户体验。",
+    "bbox": [
+      144,
+      504,
+      852,
+      595
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "9）SDK节点较多且会不定期变动，建议关闭源安全策略。",
+    "bbox": [
+      146,
+      615,
+      598,
+      632
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "10）如果 Android 项目做了 java 代码混淆，请确保不要混淆 SDK 的 jar 包，否则应用启动时会异常。项目混淆配置（若设置了代码混淆）里加上：",
+    "bbox": [
+      146,
+      652,
+      843,
+      707
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "-keep class com.cf.msc.sdk.\\*\\*{\\*;}",
+    "bbox": [
+      147,
+      726,
+      445,
+      744
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "三.各平台接入示例",
+    "text_level": 2,
+    "bbox": [
+      146,
+      760,
+      376,
+      782
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "以下示例介绍接入 SDK 必须的两个接口，完整调用可以看完整代码示例",
+    "bbox": [
+      179,
+      809,
+      737,
+      826
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "1.Android",
+    "text_level": 2,
+    "bbox": [
+      146,
+      846,
+      258,
+      864
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "运行环境:Android 4.1 及以上系统版本",
+    "bbox": [
+      179,
+      884,
+      490,
+      900
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "table",
+    "img_path": "images/f9a868cdaf5e4b0833e2853d2e0163a994328926947cdc04f104568f18ebda76.jpg",
+    "table_caption": [
+      "将 Android SDK 引入到工程中"
+    ],
+    "table_footnote": [],
+    "table_body": "<table><tr><td>名称 上</td><td>修改日期</td><td>类型</td><td>大小</td></tr><tr><td>armeabi</td><td>2019\\7\\14 17:00</td><td>文件夹</td><td></td></tr><tr><td>armeabi-v7a</td><td>2019\\7\\14 17:00</td><td>文件夹</td><td></td></tr><tr><td>x86</td><td>2019\\7\\14 17:00</td><td>文件夹</td><td></td></tr><tr><td>appvest.jar</td><td>2019\\5\\31 17:27</td><td>JAR 文件</td><td>12 KB</td></tr></table>",
+    "bbox": [
+      156,
+      131,
+      842,
+      231
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Android 接入流程接口示例",
+    "bbox": [
+      181,
+      262,
+      406,
+      279
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "① 初始化 SDK（将获取到的 accesskey 跟 uuid 传入接口）：",
+    "bbox": [
+      146,
+      299,
+      628,
+      317
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "int res = AppVest.init(\"\\$accesskey\", \" \\$uuid\");",
+    "bbox": [
+      181,
+      336,
+      584,
+      354
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "/\\*初始化失败\\*/",
+    "bbox": [
+      539,
+      373,
+      667,
+      391
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "Log.w(\"MainActivity\", \"appvest init failed\");",
+    "bbox": [
+      181,
+      410,
+      573,
+      429
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "return;",
+    "bbox": [
+      183,
+      450,
+      247,
+      464
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "② 获取安全代理的 IP 和端口（这里以对接配置为七层转发为例，如为四层转发则第一个参",
+    "bbox": [
+      146,
+      521,
+      850,
+      539
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "数传空字符串即可）",
+    "bbox": [
+      146,
+      560,
+      300,
+      576
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "SecurityConnection conn =",
+    "bbox": [
+      183,
+      596,
+      416,
+      613
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "AppVest.getServerIPAndPort(\"www.your-domian.com\", 80);",
+    "bbox": [
+      146,
+      633,
+      668,
+      651
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "if (conn.getServerPort() == -1) { /\\* 获取安全代理 IP 和端口失败 \\*/",
+    "bbox": [
+      181,
+      670,
+      731,
+      688
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "return;",
+    "bbox": [
+      183,
+      709,
+      247,
+      724
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "③ 通②中的IP 和端口建立连接，发送接收业务数据",
+    "bbox": [
+      146,
+      782,
+      557,
+      799
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "connect(conn.getServerIP(), conn.getServerPort());",
+    "bbox": [
+      183,
+      820,
+      608,
+      837
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "2.IOS",
+    "bbox": [
+      147,
+      856,
+      208,
+      872
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "运行环境：iOS 8.0 及以上系统版本。",
+    "bbox": [
+      181,
+      892,
+      470,
+      910
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "数传空字符串即可）",
+    "bbox": [
+      146,
+      652,
+      302,
+      669
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "1）将 IOS SDK 加到应用工程。IOS SDK 提供 framework 和.a 两个版本，选择其其中一个即可",
+    "bbox": [
+      146,
+      95,
+      845,
+      149
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "image",
+    "img_path": "images/9e112a8bceac8635e12fc1608fed3346133b3cf52d15715c6b4d592dbb5e3903.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      149,
+      160,
+      766,
+      262
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "使用 XCode 打开应用工程，将 appvest\\_framework 或者 libappvest.a 添加到工程中。由",
+    "bbox": [
+      146,
+      281,
+      852,
+      299
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "于我们的SDK依赖于 libz，需要将这个库也添加进来。",
+    "bbox": [
+      146,
+      318,
+      573,
+      335
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "2）IOS SDK 接入流程接口示例",
+    "bbox": [
+      146,
+      355,
+      398,
+      372
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "① 初始化 SDK （将获取到的 accesskey 跟 uuid 传入接口）",
+    "bbox": [
+      146,
+      392,
+      620,
+      410
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "AppVest \\*appvest = [[AppVest alloc] init];   \nint rc = [appvest init: @\"\\$accesskey\" uuid: @\" \\$uuid\"];   \nif (rc != 0) {   \nreturn; /\\* 初始化失败 \\*/   \n}",
+    "bbox": [
+      178,
+      428,
+      697,
+      596
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "② 获取安全代理的 IP 和端口（这里以对接配置为七层转发为例，如为四层转发则第一个参",
+    "bbox": [
+      146,
+      614,
+      852,
+      632
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "if (rc != 0) {  \nreturn; /\\* 获取安全代理 IP 和端口失败 \\*/  \n}",
+    "bbox": [
+      176,
+      799,
+      694,
+      895
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "```javascript\nsockaddr_in serAddr;\nserAddr.sin_family = AF_INET;\nserAddr.sin_port = htons(conn.port); /* conn.port 为安全代理端口 */\nserAddr.sin_addr.S_un.S_addr = inet_addr(conn.ip); /* conn.ip 为安全代理 IP\n```",
+    "bbox": [
+      179,
+      724,
+      816,
+      858
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "③ 通②中的IP 和端口建立连接，发送接收业务数据",
+    "bbox": [
+      146,
+      95,
+      557,
+      112
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "```javascript\nconnect(conn.ip, conn.port);\n```",
+    "bbox": [
+      147,
+      133,
+      389,
+      151
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "3.Windows SDK",
+    "text_level": 2,
+    "bbox": [
+      147,
+      168,
+      317,
+      187
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "运行环境：XP 以及XP 以上的操作系统。",
+    "bbox": [
+      181,
+      206,
+      499,
+      223
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "① 初始化（将获取到的 accesskey 跟 uuid 传入接口）",
+    "bbox": [
+      146,
+      243,
+      571,
+      261
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "int rc = init(\"\\$accesskey\", \"\\$uuid\");",
+    "bbox": [
+      181,
+      280,
+      478,
+      299
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "```javascript\nif (rc != 0) {\n```",
+    "bbox": [
+      183,
+      317,
+      284,
+      335
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "printf(\"初始化失败！\\n\");",
+    "bbox": [
+      181,
+      355,
+      389,
+      372
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "return -1;",
+    "bbox": [
+      183,
+      393,
+      268,
+      409
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "② 获取安全代理的 IP 和端口（这里以对接配置为七层转发为例，如为四层转发则第一个参",
+    "bbox": [
+      146,
+      429,
+      852,
+      447
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "数传空字符串即可）",
+    "bbox": [
+      146,
+      467,
+      300,
+      483
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "```c\nsecurity_connection_t conn;\nint rc = getServerIPAndPort(&conn, \"www.your-domain.com\", 80);\nif (rc != 0) {\nreturn -1;\n}\n```",
+    "bbox": [
+      144,
+      502,
+      747,
+      674
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "③ 通②中的IP 和端口建立连接，发送接收业务数据。",
+    "bbox": [
+      146,
+      688,
+      563,
+      707
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "page_number",
+    "text": "\\*/",
+    "bbox": [
+      147,
+      876,
+      169,
+      890
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "code",
+    "sub_type": "code",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "```c\nif (connect(sockfd, (sockaddr *)&serAddr, sizeof(serAddr)) == SOCKET_ERROR)\n{\nprintf(\"connect error !\");\nclosesocket(sockfd);\nWSACleanup();\nreturn -1;\n}\nchar *buffer = \"GET / HTTP/1.1\\r\\n\"\n\"Connection: close\\r\\n\"\n\"Host: www.your-domian.com\\r\\n\\r\\n\";\nrc = send(sockfd, buffer, strlen(buffer), 0);\nif (rc == -1) {\nprintf(\"send data failed\\n\");\nWSACleanup();\nreturn -1;\n}\n```",
+    "bbox": [
+      151,
+      92,
+      831,
+      675
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "四．集成验收",
+    "text_level": 2,
+    "bbox": [
+      146,
+      686,
+      315,
+      708
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "1、客户端抓包分析，源 IP 是否暴露。（需要一个可共享热点网络的电脑，安装抓包软件，如 wireshark）。将 PC 的热点共享出来（wifi 热点软件或者系统自带热点功能），手机连热点网络，打开抓包软件，再开启软件，将所有业务测试几遍，看是否能过抓到业务源 IP。复核有无其他域名解析到源 IP 的情况，如有建议业务隔离。",
+    "bbox": [
+      144,
+      736,
+      850,
+      866
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "2、获取真实 IP，业务上确认下是否正常获取到用户真实 IP，获取失败可能得到的是高防节点 IP，可提供 IP 同技术确认。",
+    "bbox": [
+      146,
+      96,
+      850,
+      151
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "3、业务上线前测试，建议上线前多做测试，可灰度测试2\\~3 天，再进行全局更新。",
+    "bbox": [
+      146,
+      170,
+      794,
+      186
+    ],
+    "page_idx": 10
+  }
+]

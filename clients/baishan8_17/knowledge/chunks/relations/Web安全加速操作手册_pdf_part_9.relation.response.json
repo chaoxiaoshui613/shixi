@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "页面压缩:depends_on:gzip压缩",
+      "source": "页面压缩",
+      "relation": "depends_on",
+      "target": "gzip压缩",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "页面压缩 Gzip压缩网页资源，节约传输内容，提高访问速度，有效改善动态页面的加速支持",
+      "category": "relation"
+    },
+    {
+      "id": "webp自适应:depends_on:缓存",
+      "source": "webp自适应",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "此功能需要相应的资源启用了缓存",
+      "category": "relation"
+    },
+    {
+      "id": "全链路优化:depends_on:智能调度模块",
+      "source": "全链路优化",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "全链路优化通过大数据网络感知智能调度、TCP优化、路由优化、保障访客--CDN网络--源站最佳链路",
+      "category": "relation"
+    },
+    {
+      "id": "全链路优化:depends_on:tcp",
+      "source": "全链路优化",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "全链路优化通过大数据网络感知智能调度、TCP优化、路由优化、保障访客--CDN网络--源站最佳链路",
+      "category": "relation"
+    },
+    {
+      "id": "全链路优化:depends_on:大数据",
+      "source": "全链路优化",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "全链路优化通过大数据网络感知智能调度、TCP优化、路由优化、保障访客--CDN网络--源站最佳链路",
+      "category": "relation"
+    },
+    {
+      "id": "移动端跳转:depends_on:url",
+      "source": "移动端跳转",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "将来自移动端的请求自动重新定向到指定的 URL，输入带协议头的 URL并开启开关，则可实现移动端跳转功能。",
+      "category": "relation"
+    },
+    {
+      "id": "永远在线:depends_on:网站快照",
+      "source": "永远在线",
+      "relation": "depends_on",
+      "target": "网站快照",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "该功能需配合网站快照使用，该功能开启后，当检测到源站宕机，则立即将网站快照里爬取的网站静态内容对外提供展示，保证网站永远在线。",
+      "category": "relation"
+    },
+    {
+      "id": "浏览器缓存优化:depends_on:entitytags",
+      "source": "浏览器缓存优化",
+      "relation": "depends_on",
+      "target": "entitytags",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "浏览器缓存优化 通过移除请求头中 Entity Tags优化前端性能",
+      "category": "relation"
+    },
+    {
+      "id": "浏览器缓存优化:depends_on:请求头",
+      "source": "浏览器缓存优化",
+      "relation": "depends_on",
+      "target": "请求头",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "浏览器缓存优化 通过移除请求头中 Entity Tags优化前端性能",
+      "category": "relation"
+    },
+    {
+      "id": "高级缓存:depends_on:控制台",
+      "source": "高级缓存",
+      "relation": "depends_on",
+      "target": "控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "【Web安全加速-业务列表】点击【控制台】按钮，进入【高级配置】；",
+      "category": "relation"
+    },
+    {
+      "id": "高级缓存:depends_on:业务列表",
+      "source": "高级缓存",
+      "relation": "depends_on",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 9]",
+      "context": "【Web安全加速-业务列表】点击【控制台】按钮，进入【高级配置】；",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1702,
+    "output_tokens": 633,
+    "total_tokens": 2335,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3172,
+    "finish_reason": "stop"
+  }
+}

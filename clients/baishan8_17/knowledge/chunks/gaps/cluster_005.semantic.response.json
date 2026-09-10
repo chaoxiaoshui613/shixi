@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_005",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_005_______0",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "网宿游戏盾具体提供哪些防护能力（如DDoS防护、CC防护、Web攻击防护等），以及其防护峰值和响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网宿游戏盾' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________1",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "攻防演练服务通常适用于哪些行业或场景（如金融、政务、大型企业），以及演练的周期和频率是怎样的？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻防演练服务' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_______-___________2",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "互联网暴露面检测服务能够检测哪些类型的资产（如云资产、物联网设备、API接口），以及检测的覆盖范围和准确率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全专家服务-互联网暴露面检测服务' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_______-_________3",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "安全意识培训服务提供哪些培训形式（如线上课程、钓鱼模拟、线下工作坊），以及培训内容是否可定制以匹配不同行业的安全需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全专家服务-安全意识培训服务' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_______-_______4",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "应急响应服务的响应时间（SLA）是多少，服务范围包括哪些（如事件分析、取证、恢复），以及是否提供7x24小时支持？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全专家服务-应急响应服务' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_________5",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "奇安信资产测绘服务支持哪些资产类型（如IP、域名、云资源），以及测绘的更新频率和准确性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '奇安信资产测绘' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____________6",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "绿盟互联网暴露面管理服务如何发现和评估暴露面，是否提供自动化修复建议，以及与其他安全产品的集成能力如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '绿盟互联网暴露面管理' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_shodan_7",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "Shodan的搜索能力覆盖哪些设备类型和协议，其数据更新频率如何，以及是否提供API供企业集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'shodan' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_knowbe4_8",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "KnowBe4提供哪些安全意识培训模块（如钓鱼模拟、合规培训），其内容库是否支持多语言，以及如何衡量培训效果？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'knowbe4' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_cofense_9",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "Cofense的钓鱼模拟和威胁情报服务如何帮助企业降低钓鱼风险，其平台是否支持自动化响应和与SIEM集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cofense' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____dcdn_10",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "阿里云DCDN提供哪些安全防护功能（如DDoS防护、Web应用防火墙），其边缘节点的全球覆盖范围如何，以及性能优化能力（如缓存、加速）有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '阿里云DCDN' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____11",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "网宿的边缘加速服务支持哪些协议和场景（如视频流、动态加速），其全球节点分布和带宽容量如何，以及是否提供安全防护集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网宿' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_______-_______12",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "渗透测试服务遵循哪些标准（如PTES、OWASP），测试范围包括哪些（如网络、应用、移动端），以及测试报告的详细程度和修复建议如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全专家服务-渗透测试服务' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_ai_____13",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "AI安全大脑具体提供哪些安全分析能力（如威胁检测、行为分析、预测），其模型训练数据来源和准确率如何，以及是否支持实时响应？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI安全大脑' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_________14",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "专用安全客户端支持哪些操作系统和平台，其核心功能（如端点检测、响应、隔离）有哪些，以及如何与云端安全服务协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专用安全客户端' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____sdk_15",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "多版本SDK支持哪些开发平台（如iOS、Android、Web），各版本的功能差异和兼容性如何，以及如何获取和集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多版本SDK' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_antiddos-sdk_16",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "AntiDDoS-SDK具体实现哪些终端检测功能（如设备指纹、环境风险），其性能开销如何，以及如何与云端DDoS防护联动？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AntiDDoS-SDK' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005_appwall_17",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "AppWall提供哪些Web应用防护功能（如WAF、Bot管理），其部署模式（云、本地）和性能影响如何，以及是否支持自定义规则？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AppWall' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________18",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "云盾威胁情报的数据来源有哪些，更新频率如何，以及如何与其他安全产品（如SIEM、防火墙）集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云盾威胁情报' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005___cc_____19",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "智能CC防护引擎如何识别和缓解CC攻击，其误报率如何，以及是否支持自定义防护策略和实时调整？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能CC防护引擎' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________20",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "安全服务产品通常包含哪些服务类型（如评估、监测、响应），其交付模式（项目制、订阅制）和计费方式有哪些？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全服务产品' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005___yundun_____21",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "白山YUNDUN安全服务整体体系包含哪些核心安全能力（如DDoS防护、WAF、威胁情报），其服务等级协议（SLA）和合规认证有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '白山YUNDUN安全服务' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005________22",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "漏洞扫描服务支持哪些扫描对象（如主机、数据库、Web应用），其漏洞库覆盖范围（如CVE、OWASP）和更新频率如何，以及是否提供修复建议？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞扫描服务' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005____________23",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "反钓鱼监测和关停服务如何发现钓鱼网站和仿冒APP，其监测范围（如全球、特定地区）和响应时间如何，以及是否提供法律支持？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反钓鱼监测和关停服务' in cluster 'cluster_005'"
+    },
+    {
+      "id": "semantic_cluster_005___________24",
+      "gap_id": "semantic_cluster_005_cluster_005",
+      "question": "安全巡检与加固服务包括哪些检查项（如配置、漏洞、合规），其巡检频率和报告形式如何，以及加固措施是否可定制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全巡检与加固服务' in cluster 'cluster_005'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1478,
+    "output_tokens": 1526,
+    "total_tokens": 3004,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11984
+  }
+}

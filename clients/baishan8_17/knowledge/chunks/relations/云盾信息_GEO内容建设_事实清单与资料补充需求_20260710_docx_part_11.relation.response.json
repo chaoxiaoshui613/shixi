@@ -1,0 +1,1562 @@
+{
+  "edges": [
+    {
+      "id": "安全加速与抗d模块:depends_on:高防cdn",
+      "source": "安全加速与抗d模块",
+      "relation": "depends_on",
+      "target": "高防cdn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全加速与抗D模块；核心功能为DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速与抗d模块:depends_on:高防ip",
+      "source": "安全加速与抗d模块",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全加速与抗D模块；核心功能为DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速与抗d模块:depends_on:web/tcp/sdk多业务形态防护",
+      "source": "安全加速与抗d模块",
+      "relation": "depends_on",
+      "target": "web/tcp/sdk多业务形态防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全加速与抗D模块；核心功能为DDoS、CC、高防CDN、高防IP、源站隐藏、Web/TCP/SDK多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:waf",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为Web应用安全模块；核心功能为WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:api防护",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "api防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为Web应用安全模块；核心功能为WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:网页防篡改",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "网页防篡改",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为Web应用安全模块；核心功能为WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:bot",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为Web应用安全模块；核心功能为WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "web应用安全模块:depends_on:爬虫程序",
+      "source": "web应用安全模块",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为Web应用安全模块；核心功能为WAF、API防护、网页防篡改、Bot/爬虫管理",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:渗透测试",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全专家服务模块；核心功能为渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:漏洞扫描",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全专家服务模块；核心功能为渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:暴露面检测",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "暴露面检测",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全专家服务模块；核心功能为渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:等保合规",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "等保合规",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全专家服务模块；核心功能为渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:攻防演练",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "攻防演练",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全专家服务模块；核心功能为渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:重保",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "重保",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全专家服务模块；核心功能为渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务模块:depends_on:应急响应",
+      "source": "安全专家服务模块",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为安全专家服务模块；核心功能为渗透测试、漏洞扫描、暴露面检测、等保合规、攻防演练、重保、应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:海外云主机",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "海外云主机",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为出海业务保障模块；核心功能为海外云主机、边缘节点、海外访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:边缘节点",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为出海业务保障模块；核心功能为海外云主机、边缘节点、海外访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:访问加速",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "模块名称为出海业务保障模块；核心功能为海外云主机、边缘节点、海外访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:is_a:cdn",
+      "source": "高防cdn",
+      "relation": "is_a",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "高防CDN/高防IP/游戏盾怎么选内容，高防CDN是一种具备高防护能力的CDN产品",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:is_a:ip",
+      "source": "高防ip",
+      "relation": "is_a",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "高防IP是传统高防服务中使用的IP资源，用于抵御DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "sdk游戏盾:is_a:安全加速sdk",
+      "source": "sdk游戏盾",
+      "relation": "is_a",
+      "target": "安全加速sdk",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "SDK游戏盾通过SDK嵌入客户端实现安全防护和加速的方案，属于安全加速SDK的一种应用",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:is_a:web应用",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "web应用",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "Web应用层攻击包括SQL注入/XSS，SQL注入是Web应用攻击的一种",
+      "category": "relation"
+    },
+    {
+      "id": "跨站脚本:is_a:web应用",
+      "source": "跨站脚本",
+      "relation": "is_a",
+      "target": "web应用",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "Web应用层攻击包括SQL注入/XSS，跨站脚本是Web应用攻击的一种",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:is_a:cc",
+      "source": "ddos攻击",
+      "relation": "is_a",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "核心功能为DDoS、CC，CC是应用层DDoS攻击的一种",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:depends_on:cdn",
+      "source": "高防cdn",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "高防CDN是具备高防护能力的CDN产品，依赖CDN技术",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:depends_on:高防ip",
+      "source": "高防cdn",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "高防CDN/高防IP/游戏盾怎么选，高防CDN可能使用高防IP作为防护资源",
+      "category": "relation"
+    },
+    {
+      "id": "sdk游戏盾:depends_on:安全加速sdk",
+      "source": "sdk游戏盾",
+      "relation": "depends_on",
+      "target": "安全加速sdk",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "SDK游戏盾通过SDK嵌入客户端实现安全防护和加速，依赖安全加速SDK技术",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:waf",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，依赖WAF功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供DDoS防护功能，应对DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供CC防护功能，应对CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bot",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备Bot识别机制，应对Bot攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:爬虫程序",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备爬虫管理功能，应对恶意爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sql注入",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，可防护SQL注入攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:跨站脚本",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "跨站脚本",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，可防护XSS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:api防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "api防护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备API防护能力，应对API滥用",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:网页防篡改",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "网页防篡改",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备网页防篡改功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:源站",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供源站隐藏功能，保护源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cname",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cname",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "有域名的业务通过修改域名cname解析接入，安全加速SDK依赖CNAME接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:域名",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "有域名的业务通过修改域名cname解析接入，安全加速SDK依赖域名",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK支持TCP业务防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK适用于APP/游戏APP等接入形态",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:web应用",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "web应用",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK覆盖网站等Web应用接入形态",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK基于智能风控调度，依赖节点分配",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:区域",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "区域",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能根据区域进行访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能使用边缘节点提供加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全球加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供全球加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:访问加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供访问加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sla",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sla",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能涉及SLA指标",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:零信任安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能结合零信任安全模型",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sase",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能属于SASE架构的一部分",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:vtn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "vtn",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能支持VTN接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:远程办公安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "远程办公安全",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于远程办公安全场景",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:vpn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "vpn",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能替代VPN",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全接入",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全接入",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供安全接入功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:渗透测试",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合渗透测试服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:漏洞扫描",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合漏洞扫描服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:暴露面检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "暴露面检测",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合暴露面检测服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:等保合规",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "等保合规",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能满足等保合规要求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻防演练",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻防演练",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于攻防演练",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:重保",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "重保",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:应急响应",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合应急响应服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:海外云主机",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "海外云主机",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于出海业务保障",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:出海业务保障",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "出海业务保障",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于出海业务保障",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防cdn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防cdn",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能结合高防CDN",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能结合高防IP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cdn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能基于CDN技术",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cdn加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cdn加速",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供CDN加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防篡改",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防篡改",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供防篡改功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全专家",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能由安全专家支持",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全专家服务",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全专家服务",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合安全专家服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全专家服务模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全专家服务模块",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合安全专家服务模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:web应用安全模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "web应用安全模块",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合Web应用安全模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速与抗d模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速与抗d模块",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能属于安全加速与抗D模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:出海业务保障",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "出海业务保障",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能属于出海业务保障模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:geo",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "geo",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于GEO内容建设",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能涉及IP地址",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:.a",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能支持.a文件格式",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:web/tcp/sdk多业务形态防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "web/tcp/sdk多业务形态防护",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK支持多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:waf",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，即Web应用防火墙",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:国家等级保护测评",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "国家等级保护测评",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能满足等保测评要求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供高防服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供DDoS防护功能，应对DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供CC防护功能，应对CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bot",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备Bot识别机制，应对Bot攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:爬虫程序",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备爬虫管理功能，应对恶意爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sql注入",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，可防护SQL注入攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:跨站脚本",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "跨站脚本",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，可防护XSS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:api防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "api防护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备API防护能力，应对API滥用",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:网页防篡改",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "网页防篡改",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备网页防篡改功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:源站",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供源站隐藏功能，保护源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cname",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cname",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "有域名的业务通过修改域名cname解析接入，安全加速SDK依赖CNAME接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:域名",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "有域名的业务通过修改域名cname解析接入，安全加速SDK依赖域名",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK支持TCP业务防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK适用于APP/游戏APP等接入形态",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:web应用",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "web应用",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK覆盖网站等Web应用接入形态",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK基于智能风控调度，依赖节点分配",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:区域",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "区域",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能根据区域进行访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能使用边缘节点提供加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全球加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供全球加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:访问加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供访问加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sla",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sla",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能涉及SLA指标",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:零信任安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能结合零信任安全模型",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sase",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能属于SASE架构的一部分",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:vtn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "vtn",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能支持VTN接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:远程办公安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "远程办公安全",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于远程办公安全场景",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:vpn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "vpn",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能替代VPN",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全接入",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全接入",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供安全接入功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:渗透测试",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合渗透测试服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:漏洞扫描",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合漏洞扫描服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:暴露面检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "暴露面检测",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合暴露面检测服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:等保合规",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "等保合规",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能满足等保合规要求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻防演练",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻防演练",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于攻防演练",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:重保",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "重保",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于重保服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:应急响应",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合应急响应服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:海外云主机",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "海外云主机",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于出海业务保障",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:出海业务保障",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "出海业务保障",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于出海业务保障",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防cdn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防cdn",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能结合高防CDN",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防ip",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能结合高防IP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cdn",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能基于CDN技术",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cdn加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cdn加速",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供CDN加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防篡改",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防篡改",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供防篡改功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全专家",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能由安全专家支持",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全专家服务",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全专家服务",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合安全专家服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全专家服务模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全专家服务模块",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合安全专家服务模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:web应用安全模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "web应用安全模块",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能配合Web应用安全模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速与抗d模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速与抗d模块",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能属于安全加速与抗D模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:出海业务保障",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "出海业务保障",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能属于出海业务保障模块",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:geo",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "geo",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能用于GEO内容建设",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ip",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能涉及IP地址",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:.a",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能支持.a文件格式",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:web/tcp/sdk多业务形态防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "web/tcp/sdk多业务形态防护",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK支持多业务形态防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:waf",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "waf",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，即Web应用防火墙",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:国家等级保护测评",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "国家等级保护测评",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能满足等保测评要求",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供高防服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供DDoS防护功能，应对DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供CC防护功能，应对CC攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bot",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备Bot识别机制，应对Bot攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:爬虫程序",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备爬虫管理功能，应对恶意爬虫",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sql注入",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，可防护SQL注入攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:跨站脚本",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "跨站脚本",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备WAF能力，可防护XSS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:api防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "api防护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备API防护能力，应对API滥用",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:网页防篡改",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "网页防篡改",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK具备网页防篡改功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:源站",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供源站隐藏功能，保护源站",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:cname",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "cname",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "有域名的业务通过修改域名cname解析接入，安全加速SDK依赖CNAME接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:域名",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "有域名的业务通过修改域名cname解析接入，安全加速SDK依赖域名",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK支持TCP业务防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK适用于APP/游戏APP等接入形态",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:web应用",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "web应用",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK覆盖网站等Web应用接入形态",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK基于智能风控调度，依赖节点分配",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:区域",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "区域",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能根据区域进行访问控制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:边缘节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能使用边缘节点提供加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:全球加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "全球加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能提供全球加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:访问加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "访问加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK提供访问加速功能",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:sla",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sla",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能涉及SLA指标",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:零信任安全",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "low",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 11]",
+      "context": "安全加速SDK可能结合零信任安全模型",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2214,
+    "output_tokens": 8192,
+    "total_tokens": 10406,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 34266,
+    "finish_reason": "length"
+  }
+}

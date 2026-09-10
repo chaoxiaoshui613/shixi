@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "struts2s2-032任意代码执行:is_a:远程代码执行",
+      "source": "struts2s2-032任意代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 21]",
+      "context": "Struts2 S2-032任意代码执行 Struts2 S2-019 远程代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-019远程代码执行:is_a:远程代码执行",
+      "source": "struts2s2-019远程代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 21]",
+      "context": "Struts2 S2-032任意代码执行 Struts2 S2-019 远程代码执行",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息直接写入cookie:part_of:会话管理",
+      "source": "登录信息直接写入cookie",
+      "relation": "part_of",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 21]",
+      "context": "登录信息直接写入cookie 会话固定 中 中 中 效验，保证传输过程不被篡改） 会话管理",
+      "category": "relation"
+    },
+    {
+      "id": "会话固定:part_of:会话管理",
+      "source": "会话固定",
+      "relation": "part_of",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 21]",
+      "context": "登录信息直接写入cookie 会话固定 中 中 中 效验，保证传输过程不被篡改） 会话管理",
+      "category": "relation"
+    },
+    {
+      "id": "账号可同时登陆:part_of:会话管理",
+      "source": "账号可同时登陆",
+      "relation": "part_of",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 21]",
+      "context": "会话管理 账号可同时登陆 中",
+      "category": "relation"
+    },
+    {
+      "id": "未启用会话超时功能:part_of:会话管理",
+      "source": "未启用会话超时功能",
+      "relation": "part_of",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 21]",
+      "context": "未启用会话超时功能 中",
+      "category": "relation"
+    },
+    {
+      "id": "cookie属性安全:part_of:会话管理",
+      "source": "cookie属性安全",
+      "relation": "part_of",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 21]",
+      "context": "cookie属性安全 中",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1013,
+    "output_tokens": 440,
+    "total_tokens": 1453,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3469,
+    "finish_reason": "stop"
+  }
+}

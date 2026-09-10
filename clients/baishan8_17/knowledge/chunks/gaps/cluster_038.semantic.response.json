@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_038",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_038______0",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "等保二级的具体安全要求包括哪些控制项，以及适用于哪些类型的系统？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '等保二级' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______1",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "等保三级相比等保二级增加了哪些安全控制要求，以及适用于哪些关键信息基础设施？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '等保三级' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______2",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "模拟钓鱼演练通常采用哪些具体手法（如邮件、短信），以及如何评估演练结果以改进培训？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '模拟钓鱼' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______3",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "安全评估通常包括哪些具体评估项（如漏洞扫描、渗透测试、配置核查），以及评估的频率和输出物是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全评估' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______4",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "检测防御具体涵盖哪些技术手段（如IDS/IPS、WAF、EDR），以及如何与安全运营中心（SOC）集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '检测防御' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______5",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "风险预警的触发条件是什么，预警的级别如何划分，以及预警后通常采取哪些响应措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险预警' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038________6",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "威胁事件溯源通常采用哪些技术方法（如日志关联、流量分析、威胁情报），以及溯源的时间范围和数据保留策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '威胁事件溯源' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038________7",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "安全事件管理遵循哪些标准流程（如NIST SP 800-61），事件响应团队如何组织，以及事件分级和升级机制是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全事件管理' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______8",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "安全服务具体包含哪些子服务（如风险评估、渗透测试、应急响应），以及这些服务如何组合成整体解决方案？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全服务' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038___________9",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "安全服务全生命周期包含哪些阶段（如规划、设计、实施、运维、优化），每个阶段的关键活动和交付物是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全服务全生命周期' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038_________10",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "安全治理全周期涵盖哪些治理活动（如策略制定、风险管理、合规审计），以及如何与安全服务全生命周期衔接？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全治理全周期' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038________11",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "网络安全架构通常采用哪些参考模型（如零信任、纵深防御），以及如何设计网络分段和访问控制策略？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络安全架构' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038________12",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "攻防实战演练（如红蓝对抗）的典型场景有哪些，演练的评估指标（如发现漏洞数、响应时间）是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻防实战演练' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038________13",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "互联网暴露面具体包括哪些资产（如公网IP、域名、云服务），以及如何量化暴露面的风险？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '互联网暴露面' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038_______________14",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "常态化互联网暴露面检测机制采用哪些工具和技术（如主动扫描、被动监控），检测结果如何与整改流程联动？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '常态化互联网暴露面检测机制' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______15",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "月检策略具体检查哪些内容（如漏洞、配置、暴露面变化），以及检查结果如何报告和跟踪整改？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '月检策略' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______16",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "资产收敛通常采用哪些措施（如关闭不必要的端口、移除未使用服务、整合资产），以及如何平衡业务可用性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '资产收敛' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______17",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "整改加固包括哪些具体操作（如补丁管理、配置加固、安全基线调整），以及如何验证整改效果？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '整改加固' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______18",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "等保测评的流程是什么，测评机构如何选择，以及测评结果如何用于整改和合规？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '等保测评' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______19",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "基线检查覆盖哪些具体对象（如操作系统、中间件、数据库、网络设备），以及基线标准依据哪些规范（如CIS）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '基线检查' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______20",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "日志审计需要收集哪些日志源（如系统、应用、安全设备），以及如何利用SIEM进行关联分析和告警？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '日志审计' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038_______21",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "暴露面梳理的方法论是什么，如何识别未知资产和影子IT，以及梳理结果如何用于风险优先级排序？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '暴露面梳理' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038______22",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "漏洞发现采用哪些技术（如漏洞扫描、渗透测试、代码审计），以及漏洞评估的严重性分级标准是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞发现' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038_______23",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "反钓鱼网站通常如何识别和处置（如域名监测、内容分析、举报机制），以及如何与浏览器安全列表联动？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反钓鱼网站' in cluster 'cluster_038'"
+    },
+    {
+      "id": "semantic_cluster_038___app_24",
+      "gap_id": "semantic_cluster_038_cluster_038",
+      "question": "仿冒APP的检测方法有哪些（如应用商店监控、签名比对、行为分析），以及如何下架和阻断传播？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '仿冒app' in cluster 'cluster_038'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1310,
+    "output_tokens": 1311,
+    "total_tokens": 2621,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10750
+  }
+}

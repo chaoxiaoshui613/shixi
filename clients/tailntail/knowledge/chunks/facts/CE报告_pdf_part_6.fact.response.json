@@ -1,0 +1,822 @@
+{
+  "edges": [
+    {
+      "id": "ConductedEmission--acd94a87",
+      "source": "conductedemission",
+      "relation": "has_capability",
+      "target": "level_accuracy_9khz-150khz_±2.63db",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Test为ConductedEmission；Parameters为Level accuracy(9kHz to 150kHz)(150kHz to 30MHz)；Expandeduncertainty (Ulab)为± 2.63 dB± 2.35 dB",
+      "category": "capability"
+    },
+    {
+      "id": "ConductedEmission--74024744",
+      "source": "conductedemission",
+      "relation": "has_capability",
+      "target": "level_accuracy_150khz-30mhz_±2.35db",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Test为ConductedEmission；Parameters为Level accuracy(9kHz to 150kHz)(150kHz to 30MHz)；Expandeduncertainty (Ulab)为± 2.63 dB± 2.35 dB",
+      "category": "capability"
+    },
+    {
+      "id": "ConductedEmission--67ea5920",
+      "source": "conductedemission",
+      "relation": "complies_with",
+      "target": "cispr_uncertainty_±3.8db/±3.4db",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Test为ConductedEmission；Parameters为Level accuracy(9kHz to 150kHz)(150kHz to 30MHz)；Expandeduncertainty(Ucispr)为± 3.8 dB± 3.4 dB",
+      "category": "compliance"
+    },
+    {
+      "id": "ConductedEmission--33eaf201",
+      "source": "conductedemission",
+      "relation": "uses",
+      "target": "ez-emc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 1 EMI Test Software EZ EZ-EMC 1 N/A N/A",
+      "category": "architecture"
+    },
+    {
+      "id": "ConductedEmission--61bd1bd7",
+      "source": "conductedemission",
+      "relation": "uses",
+      "target": "espi",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "architecture"
+    },
+    {
+      "id": "ConductedEmission--ed48ba04",
+      "source": "conductedemission",
+      "relation": "uses",
+      "target": "env216",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "architecture"
+    },
+    {
+      "id": "ConductedEmission--946acf29",
+      "source": "conductedemission",
+      "relation": "uses",
+      "target": "mts-imp-136",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "architecture"
+    },
+    {
+      "id": "ConductedEmission--3d3b65ea",
+      "source": "conductedemission",
+      "relation": "uses",
+      "target": "isn_t800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "architecture"
+    },
+    {
+      "id": "ESPI--51a1913f",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "espi:101840",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--6b4e9956",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "env216:101288",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--0b6be34a",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "136:261115-001-0032",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--b547114b",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "45130:2020-10-20",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--56e1da5d",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "22:2021-06-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--d877685e",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "22:2021-06-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--4cb6efb4",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "22:2021-06-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--a3b5b3df",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "22:2021-10-19",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--faef95aa",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "a126a1195:2020-06-22",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--02922997",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "a126a1195:2020-06-22",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--7dea5d4f",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "a126a1195:2020-06-22",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--8cf9bb26",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "a126a1195:2020-10-20",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--7cc82108",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "cb021:2020-06-12",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--c300d45a",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "cb021:2020-06-12",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--8f62f462",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "cb021:2020-06-12",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--70f60b99",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "cb021:2020-10-20",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--afa34755",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "26:2021-07-25",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--3c43f799",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "26:2021-07-25",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--fb3d6c13",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "26:2021-07-25",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--c47a8ef4",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "26:2021-10-19",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--70a23e03",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "22:2021-11-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--d0881085",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "22:2021-11-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--6fced464",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "22:2021-11-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--a3b5b3df",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "22:2021-10-19",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--0d11d522",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "1:32.2940",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--ade5ecb6",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "1:32.2940",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--96c11dc0",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "1:32.2940",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--ffe96d35",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "1:32.2940",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--8946ff34",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "3:63.4047",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--d90087a3",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "3:63.4047",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--50b4155e",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "3:63.4047",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--9b95c495",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "3:63.4047",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--8394be48",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "4:139.9978",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--e6d62e00",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "4:139.9978",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--bdc0e80d",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "4:139.9978",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--e9310ccb",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "4:139.9978",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--9d3120d5",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "5:150.0104",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--e26eacfe",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "5:150.0104",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--4a47d66a",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "5:150.0104",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--6d87e27b",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "5:150.0104",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--4988ce2c",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "6:203.7611",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--b67b17ad",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "6:203.7611",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--93e97c9c",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "6:203.7611",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--c060a014",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "6:203.7611",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--3172609f",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "9:19.6396",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--1a76b002",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "9:19.6396",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--83554b1e",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "9:19.6396",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--9759d771",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "9:19.6396",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--b29ea5d4",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "10:20.3280",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--514b6c94",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "10:20.3280",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--5af5cd06",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "10:20.3280",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--8f05afd5",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "10:20.3280",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--ce930e5e",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "11:23.5681",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--7877e212",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "11:23.5681",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--ef1a9864",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "11:23.5681",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--6cce3d4b",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "11:23.5681",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--914c37a7",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "12:24.2431",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--12f9e7a9",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "12:24.2431",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--ff432337",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "12:24.2431",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--7ca95de0",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "12:24.2431",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--78103473",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "9:20.4181",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--2e592e9d",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "9:20.4181",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--9f9462d2",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "9:20.4181",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--b9b0c101",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "9:20.4181",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--8d39ed93",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "10:21.1831",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--85a70416",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "10:21.1831",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--285935a1",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "10:21.1831",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--5bda89ce",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "10:21.1831",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--1ad00e16",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "11:24.5716",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--9936c679",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "11:24.5716",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 3 Artificial Mains R&S ENV216 101288 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--4f2b36f5",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "11:24.5716",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 4 10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 2020-06-22 2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "ISN_T800--dd1e0f13",
+      "source": "isn_t800",
+      "relation": "has_contact",
+      "target": "11:24.5716",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 5 Impedance StabilizationNetwork TESEQ ISN T800 45130 2020-10-20 2021-10-19",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--792bf6de",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "12:25.1926",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 2 EMI Test Receiver R&S ESPI 101840 2020-06-22 2021-06-21",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 4424,
+    "output_tokens": 8192,
+    "total_tokens": 12616,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33811,
+    "finish_reason": "length"
+  }
+}

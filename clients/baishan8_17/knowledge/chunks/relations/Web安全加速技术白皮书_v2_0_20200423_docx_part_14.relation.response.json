@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "精准访问控制模块:depends_on:http报文",
+      "source": "精准访问控制模块",
+      "relation": "depends_on",
+      "target": "http报文",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "用户可以通过对HTTP报文中的字段进行自定义匹配，设置访问条件，以此筛选访问请求",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制模块:depends_on:精准访问控制规则",
+      "source": "精准访问控制模块",
+      "relation": "depends_on",
+      "target": "精准访问控制规则",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "精准访问控制模块的核心是精准访问控制规则设计。",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制规则:part_of:匹配条件",
+      "source": "精准访问控制规则",
+      "relation": "part_of",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "精准访问控制规则的构成分为匹配条件和处置方式。",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制规则:part_of:处置方式",
+      "source": "精准访问控制规则",
+      "relation": "part_of",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "精准访问控制规则的构成分为匹配条件和处置方式。",
+      "category": "relation"
+    },
+    {
+      "id": "访问规则:depends_on:匹配条件",
+      "source": "访问规则",
+      "relation": "depends_on",
+      "target": "匹配条件",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "用户可通过设置匹配类型、匹配逻辑/目标建立匹配条件，并通过设置处置方式建立一条完整的访问规则。",
+      "category": "relation"
+    },
+    {
+      "id": "访问规则:depends_on:处置方式",
+      "source": "访问规则",
+      "relation": "depends_on",
+      "target": "处置方式",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "用户可通过设置匹配类型、匹配逻辑/目标建立匹配条件，并通过设置处置方式建立一条完整的访问规则。",
+      "category": "relation"
+    },
+    {
+      "id": "匹配条件:depends_on:匹配逻辑",
+      "source": "匹配条件",
+      "relation": "depends_on",
+      "target": "匹配逻辑",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "用户可通过设置匹配类型、匹配逻辑/目标建立匹配条件",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制模块:enhances:防盗链",
+      "source": "精准访问控制模块",
+      "relation": "enhances",
+      "target": "防盗链",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "该模块的应用场景与业务强相关，是业务安全模块的驱动引擎。目前主要支持的业务场景包括防盗链、区域屏蔽、源站保护、防CC攻击、访客鉴权和Bot行为管理。",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制模块:enhances:区域屏蔽",
+      "source": "精准访问控制模块",
+      "relation": "enhances",
+      "target": "区域屏蔽",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "该模块的应用场景与业务强相关，是业务安全模块的驱动引擎。目前主要支持的业务场景包括防盗链、区域屏蔽、源站保护、防CC攻击、访客鉴权和Bot行为管理。",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制模块:enhances:源站保护",
+      "source": "精准访问控制模块",
+      "relation": "enhances",
+      "target": "源站保护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "该模块的应用场景与业务强相关，是业务安全模块的驱动引擎。目前主要支持的业务场景包括防盗链、区域屏蔽、源站保护、防CC攻击、访客鉴权和Bot行为管理。",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制模块:enhances:防cc攻击",
+      "source": "精准访问控制模块",
+      "relation": "enhances",
+      "target": "防cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "该模块的应用场景与业务强相关，是业务安全模块的驱动引擎。目前主要支持的业务场景包括防盗链、区域屏蔽、源站保护、防CC攻击、访客鉴权和Bot行为管理。",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制模块:enhances:访客鉴权",
+      "source": "精准访问控制模块",
+      "relation": "enhances",
+      "target": "访客鉴权",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "该模块的应用场景与业务强相关，是业务安全模块的驱动引擎。目前主要支持的业务场景包括防盗链、区域屏蔽、源站保护、防CC攻击、访客鉴权和Bot行为管理。",
+      "category": "relation"
+    },
+    {
+      "id": "精准访问控制模块:enhances:bot行为管理",
+      "source": "精准访问控制模块",
+      "relation": "enhances",
+      "target": "bot行为管理",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "该模块的应用场景与业务强相关，是业务安全模块的驱动引擎。目前主要支持的业务场景包括防盗链、区域屏蔽、源站保护、防CC攻击、访客鉴权和Bot行为管理。",
+      "category": "relation"
+    },
+    {
+      "id": "bot行为管理:depends_on:yundun的威胁情报库",
+      "source": "bot行为管理",
+      "relation": "depends_on",
+      "target": "yundun的威胁情报库",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "Bot行为管理和CC攻击还可另外配置YUNDUN的威胁情报库，通过二者的结合，可精准甄别CC攻击、友好与恶意机器人程序、Bot类型等。",
+      "category": "relation"
+    },
+    {
+      "id": "防cc攻击:depends_on:yundun的威胁情报库",
+      "source": "防cc攻击",
+      "relation": "depends_on",
+      "target": "yundun的威胁情报库",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "Bot行为管理和CC攻击还可另外配置YUNDUN的威胁情报库，通过二者的结合，可精准甄别CC攻击、友好与恶意机器人程序、Bot类型等。",
+      "category": "relation"
+    },
+    {
+      "id": "yundun的威胁情报库:enhances:bot行为管理",
+      "source": "yundun的威胁情报库",
+      "relation": "enhances",
+      "target": "bot行为管理",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "Bot行为管理和CC攻击还可另外配置YUNDUN的威胁情报库，通过二者的结合，可精准甄别CC攻击、友好与恶意机器人程序、Bot类型等。",
+      "category": "relation"
+    },
+    {
+      "id": "yundun的威胁情报库:enhances:防cc攻击",
+      "source": "yundun的威胁情报库",
+      "relation": "enhances",
+      "target": "防cc攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 14]",
+      "context": "Bot行为管理和CC攻击还可另外配置YUNDUN的威胁情报库，通过二者的结合，可精准甄别CC攻击、友好与恶意机器人程序、Bot类型等。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1342,
+    "output_tokens": 1139,
+    "total_tokens": 2481,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5484,
+    "finish_reason": "stop"
+  }
+}

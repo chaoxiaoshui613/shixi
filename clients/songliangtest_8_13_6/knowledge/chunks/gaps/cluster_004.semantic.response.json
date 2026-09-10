@@ -1,0 +1,109 @@
+{
+  "cluster": "cluster_004",
+  "entity_count": 6,
+  "questions": [
+    {
+      "id": "semantic_cluster_004______pse___0",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "印度尼西亚PSE证书具体覆盖哪些产品类别或服务类型，其认证有效期和续证要求是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '印度尼西亚pse证书' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______pse___1",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "持有印度尼西亚PSE证书对企业在印尼市场开展业务有哪些具体合规优势或市场准入要求？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '印度尼西亚pse证书' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_iso27001___________2",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "ISO27001认证覆盖哪些具体的信息安全管理控制域，认证过程中需要满足哪些关键审计要求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iso27001信息安全管理体系认证' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_iso27001___________3",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "ISO27001认证的实施通常需要哪些核心文档和流程，例如风险评估、安全策略和应急响应计划？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iso27001信息安全管理体系认证' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_iso9001_________4",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "ISO9001认证的核心质量管理原则是什么，认证审核中重点评估哪些业务流程和绩效指标？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iso9001质量管理体系认证' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_iso9001_________5",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "ISO9001认证与ISO27001认证在实施和审核中有哪些协同点或重叠要求，企业如何整合两套体系？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'iso9001质量管理体系认证' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______________6",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "成为中国通信企业协会会员单位需要满足哪些资质条件，会员资格对企业在通信行业的招投标或合作有哪些具体帮助？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中国通信企业协会会员单位' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004______________7",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "中国通信企业协会会员单位通常参与哪些行业活动或标准制定，会员身份如何提升企业的行业影响力？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中国通信企业协会会员单位' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______________8",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "云安全联盟大中华区会员单位享有哪些具体权益，例如获取安全研究资源、参与培训或认证项目？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云安全联盟大中华区会员单位' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_______________9",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "云安全联盟大中华区会员资格与CSA STAR认证或CCSK培训等具体项目有何关联，企业如何利用会员身份获取这些资源？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云安全联盟大中华区会员单位' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_________________10",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "作为深圳市跨境电子商务协会理事单位，企业在跨境电商政策解读、资源对接或行业倡议方面有哪些具体参与机会？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '深圳市跨境电子商务协会理事单位' in cluster 'cluster_004'"
+    },
+    {
+      "id": "semantic_cluster_004_________________11",
+      "gap_id": "semantic_cluster_004_cluster_004",
+      "question": "深圳市跨境电子商务协会理事单位与政府监管部门或跨境电商平台（如亚马逊、速卖通）有哪些合作渠道或优先对接机制？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '深圳市跨境电子商务协会理事单位' in cluster 'cluster_004'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 428,
+    "output_tokens": 656,
+    "total_tokens": 1084,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7735
+  }
+}

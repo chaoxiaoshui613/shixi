@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "ce:depends_on:en55014-2:2015",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "en55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf [part 2]",
+      "context": "After preparation of the necessary technical documentation as well as the EC conformity declaration the required CE marking can be affixed on the product. Test standards: EN 55014-1:2017 EN55014-2:2015 EN IEC 61000-3-2:2019 EN 61000-3-3:2013+A1:2019",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012522-1ec:part_of:ce",
+      "source": "hut2012522-1ec",
+      "relation": "part_of",
+      "target": "ce",
+      "confidence": "medium",
+      "source_file": "CE 证书.pdf [part 2]",
+      "context": "Test standards: EN 55014-1:2017 EN55014-2:2015 EN IEC 61000-3-2:2019 EN 61000-3-3:2013+A1:2019 HUT2012522-1EC HUT May 22, 2021",
+      "category": "relation"
+    },
+    {
+      "id": "en55014-2:2015:is_a:en55014-2",
+      "source": "en55014-2:2015",
+      "relation": "is_a",
+      "target": "en55014-2",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf [part 2]",
+      "context": "Test standards: EN 55014-1:2017 EN55014-2:2015 EN IEC 61000-3-2:2019 EN 61000-3-3:2013+A1:2019",
+      "category": "relation"
+    },
+    {
+      "id": "hut:part_of:hut2012522-1ec",
+      "source": "hut",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "high",
+      "source_file": "CE 证书.pdf [part 2]",
+      "context": "Report(s) Number为HUT2012522-1EC；Issued By为HUT",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1662,
+    "output_tokens": 367,
+    "total_tokens": 2029,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2250,
+    "finish_reason": "stop"
+  }
+}

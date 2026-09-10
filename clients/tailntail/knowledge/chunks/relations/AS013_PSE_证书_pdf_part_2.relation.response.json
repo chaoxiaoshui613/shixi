@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "statementofconformityassessment:depends_on:denan",
+      "source": "statementofconformityassessment",
+      "relation": "depends_on",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 2]",
+      "context": "DENAN STATEMENT OF CONFORMITY ASSESSMENT電気用品安全法適合性同等検查合格書",
+      "category": "relation"
+    },
+    {
+      "id": "guangdong:part_of:china",
+      "source": "guangdong",
+      "relation": "part_of",
+      "target": "china",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 2]",
+      "context": "Baoan District, Shenzhen City, Guangdong, China.",
+      "category": "relation"
+    },
+    {
+      "id": "dc:depends_on:unit",
+      "source": "dc",
+      "relation": "depends_on",
+      "target": "unit",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 2]",
+      "context": "DC Power Supply Unit / 直流電源装置",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1536,
+    "output_tokens": 150,
+    "total_tokens": 1686,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1391,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "自动机算法核心驱动引擎:depends_on:有限状态机",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "depends_on",
+      "target": "有限状态机",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "自动机算法核心驱动引擎，通过构造出的一个有限状态机，对请求报文内容，从前向后，游标式扫描",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:depends_on:事项表",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "depends_on",
+      "target": "事项表",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "扫描过程中发现感兴趣项，则立即触发该感兴趣项上绑定注册好的事项表，进而驱动相应事项的具体检测逻辑与评估逻辑",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:is_a:自动机算法",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "is_a",
+      "target": "自动机算法",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "我们最终实现的一种类似epoll机制思想的核心驱动引擎----自动机算法核心驱动引擎",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:enhances:io多路复用",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "enhances",
+      "target": "io多路复用",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "在实现类似IO多路复用思想机制上，能够实现出类似epoll机制的驱动机制是最理想的",
+      "category": "relation"
+    },
+    {
+      "id": "epoll:is_a:io多路复用",
+      "source": "epoll",
+      "relation": "is_a",
+      "target": "io多路复用",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "EPOLL — [concept] IO多路复用机制之一，可高效触发感兴趣事件",
+      "category": "relation"
+    },
+    {
+      "id": "select:is_a:io多路复用",
+      "source": "select",
+      "relation": "is_a",
+      "target": "io多路复用",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "SELECT — [concept] IO多路复用机制之一，需要遍历所有感兴趣项",
+      "category": "relation"
+    },
+    {
+      "id": "poll:is_a:io多路复用",
+      "source": "poll",
+      "relation": "is_a",
+      "target": "io多路复用",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "POLL — [concept] IO多路复用机制之一",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法核心驱动引擎:enhances:epoll",
+      "source": "自动机算法核心驱动引擎",
+      "relation": "enhances",
+      "target": "epoll",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "我们最终实现的一种类似epoll机制思想的核心驱动引擎----自动机算法核心驱动引擎",
+      "category": "relation"
+    },
+    {
+      "id": "多模式匹配:depends_on:自动机算法核心驱动引擎",
+      "source": "多模式匹配",
+      "relation": "depends_on",
+      "target": "自动机算法核心驱动引擎",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "在扫描的过程中，可以同时发现所有感兴趣的项，即多模式匹配过程",
+      "category": "relation"
+    },
+    {
+      "id": "风险决策模块:depends_on:风险评估",
+      "source": "风险决策模块",
+      "relation": "depends_on",
+      "target": "风险评估",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "风险决策模块，在三大引擎实时的检测中实时地与之交互，完成打分机制、风险评估等工作",
+      "category": "relation"
+    },
+    {
+      "id": "风险处理模块:depends_on:阻断",
+      "source": "风险处理模块",
+      "relation": "depends_on",
+      "target": "阻断",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "风险处理模块，主要是根据业务系统配置的处置动作做相应的处理，如阻断请求并返回阻断响应页面或者观察模式下的日志采集等",
+      "category": "relation"
+    },
+    {
+      "id": "风险处理模块:depends_on:观察模式",
+      "source": "风险处理模块",
+      "relation": "depends_on",
+      "target": "观察模式",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "风险处理模块，主要是根据业务系统配置的处置动作做相应的处理，如阻断请求并返回阻断响应页面或者观察模式下的日志采集等",
+      "category": "relation"
+    },
+    {
+      "id": "智能解码引擎:depends_on:自动机算法核心驱动引擎",
+      "source": "智能解码引擎",
+      "relation": "depends_on",
+      "target": "自动机算法核心驱动引擎",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "智能解码引擎 — [concept] 一种基于自动机算法核心驱动引擎的解码机制",
+      "category": "relation"
+    },
+    {
+      "id": "智能解码引擎:depends_on:自动机算法",
+      "source": "智能解码引擎",
+      "relation": "depends_on",
+      "target": "自动机算法",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "智能解码引擎 — [concept] 一种基于自动机算法核心驱动引擎的解码机制，用于发现感兴趣项并驱动解码器工作，解决嵌套编码问题。",
+      "category": "relation"
+    },
+    {
+      "id": "自动机算法:depends_on:有限状态机",
+      "source": "自动机算法",
+      "relation": "depends_on",
+      "target": "有限状态机",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "自动机算法核心驱动引擎，通过构造出的一个有限状态机，对请求报文内容，从前向后，游标式扫描",
+      "category": "relation"
+    },
+    {
+      "id": "事项表:part_of:自动机算法核心驱动引擎",
+      "source": "事项表",
+      "relation": "part_of",
+      "target": "自动机算法核心驱动引擎",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "感兴趣项上绑定注册好的事项表，也是我们在构造有限状态机时，构建的一个具备映射关系的事项表",
+      "category": "relation"
+    },
+    {
+      "id": "多路复用:is_a:http2",
+      "source": "多路复用",
+      "relation": "is_a",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 4]",
+      "context": "多路复用 — [concept] HTTP2的特性，允许多个请求共享一个连接",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1350,
+    "output_tokens": 1019,
+    "total_tokens": 2369,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5422,
+    "finish_reason": "stop"
+  }
+}

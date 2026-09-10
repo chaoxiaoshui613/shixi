@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 47]",
+      "context": "4.7.5.3.Let the EUT work in test Mode 1 and measure it.",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:hut",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "hut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 47]",
+      "context": "4.7.5.2.Turn on the power of all equipments. HUT",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1120,
+    "output_tokens": 128,
+    "total_tokens": 1248,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1936,
+    "finish_reason": "stop"
+  }
+}

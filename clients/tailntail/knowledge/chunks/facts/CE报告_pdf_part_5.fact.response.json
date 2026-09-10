@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "CE--a9f0872b",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "cispr_16-4",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf",
+      "context": "The measurement uncertainty was calculated for all measurements listed in this test report acc. To CISPR 16 – 4",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--fd7c4c81",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "din_en_iso/iec_17025",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf",
+      "context": "documented in the HUT quality system acc. To DIN EN ISO/IEC 17025",
+      "category": "compliance"
+    },
+    {
+      "id": "P9-K-1--85ead32c",
+      "source": "p9-k-1",
+      "relation": "provides",
+      "target": "self-recoverable_function",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf",
+      "context": "Loss of function is allowed, provided the function is self-recoverable, or can be restored by the operation of the controls by the user",
+      "category": "capability"
+    },
+    {
+      "id": "P9-K-1--96fb4fdf",
+      "source": "p9-k-1",
+      "relation": "uses",
+      "target": "dc_5v,_1a",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Power Supply : DC 5V, 1A",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--a7e54a68",
+      "source": "p9-k-1",
+      "relation": "has_capability",
+      "target": "clock_frequency_≤15mhz",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "EUT Clock Frequency : ≤15MHz",
+      "category": "capability"
+    },
+    {
+      "id": "P9-K-1--ad8c41c4",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "stc-02",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--c6f0dee4",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "stc-03",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--c7122ba4",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "wfc-01",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--cdbf2dd7",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "wfc-02",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--3d02ee3c",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "wfc-03",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--1b3e33d9",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "nfc-01",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Additional Model : STC-02, STC-03, WFC-01, WFC-02, WFC-03, NFC-01",
+      "category": "architecture"
+    },
+    {
+      "id": "Manufacturer--64cc6574",
+      "source": "manufacturer",
+      "relation": "has_capability",
+      "target": "sole_responsibility_of_continued_compliance",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "The manufacturer has the sole responsibility of continued compliance of the device.",
+      "category": "capability"
+    },
+    {
+      "id": "HUT--7084ba38",
+      "source": "hut",
+      "relation": "complies_with",
+      "target": "din_en_iso/iec_17025",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf",
+      "context": "documented in the HUT quality system acc. To DIN EN ISO/IEC 17025",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2046,
+    "output_tokens": 901,
+    "total_tokens": 2947,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4843,
+    "finish_reason": "stop"
+  }
+}

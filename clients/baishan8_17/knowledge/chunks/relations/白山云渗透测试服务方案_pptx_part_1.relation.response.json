@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "渗透测试:part_of:安全服务",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 1]",
+      "context": "YUNDUN安全事业部专注于云安全服务、渗透测试等安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "云安全服务:part_of:安全服务",
+      "source": "云安全服务",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 1]",
+      "context": "YUNDUN安全事业部专注于云安全服务、渗透测试等安全服务。",
+      "category": "relation"
+    },
+    {
+      "id": "anti-ddos:part_of:云安全服务",
+      "source": "anti-ddos",
+      "relation": "part_of",
+      "target": "云安全服务",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 1]",
+      "context": "专注于Anti-DDoS、应用安全、大数据安全和智慧城市安全等领域",
+      "category": "relation"
+    },
+    {
+      "id": "大数据安全:part_of:云安全服务",
+      "source": "大数据安全",
+      "relation": "part_of",
+      "target": "云安全服务",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 1]",
+      "context": "专注于Anti-DDoS、应用安全、大数据安全和智慧城市安全等领域",
+      "category": "relation"
+    },
+    {
+      "id": "智慧城市安全:part_of:云安全服务",
+      "source": "智慧城市安全",
+      "relation": "part_of",
+      "target": "云安全服务",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 1]",
+      "context": "专注于Anti-DDoS、应用安全、大数据安全和智慧城市安全等领域",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:网络攻击",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "网络攻击",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 1]",
+      "context": "渗透测试是一种通过模拟攻击者手段评估系统安全性的测试方法",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:competes_with:anti-ddos",
+      "source": "ddos攻击",
+      "relation": "competes_with",
+      "target": "anti-ddos",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 1]",
+      "context": "Anti-DDoS是分布式拒绝服务攻击防护技术，用于防御DDoS攻击",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1401,
+    "output_tokens": 344,
+    "total_tokens": 1745,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2407,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "证书管理:part_of:云盾控制台",
+      "source": "证书管理",
+      "relation": "part_of",
+      "target": "云盾控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 25]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—证书管理】",
+      "category": "relation"
+    },
+    {
+      "id": "证书管理:part_of:web安全加速",
+      "source": "证书管理",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 25]",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—证书管理】",
+      "category": "relation"
+    },
+    {
+      "id": "域名:depends_on:web安全加速",
+      "source": "域名",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 25]",
+      "context": "申请证书前请保证域名已接入 WEB 安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "泛域名:depends_on:yundundns安全加速",
+      "source": "泛域名",
+      "relation": "depends_on",
+      "target": "yundundns安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 25]",
+      "context": "如您需要为泛域名申购证书，请确保泛域名的主域名已接入 DNS安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "泛域名:depends_on:主域名",
+      "source": "泛域名",
+      "relation": "depends_on",
+      "target": "主域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 25]",
+      "context": "如您需要为泛域名申购证书，请确保泛域名的主域名已接入 DNS安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "证书管理:depends_on:业务列表",
+      "source": "证书管理",
+      "relation": "depends_on",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 25]",
+      "context": "证书关联业务时，仅针对证书绑定的且已经添加到 Web安全加速-业务列表中的域名",
+      "category": "relation"
+    },
+    {
+      "id": "子域名:part_of:业务列表",
+      "source": "子域名",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 25]",
+      "context": "如您的证书需要被多个 Web 安全加速-业务列表中子域名使用",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1454,
+    "output_tokens": 448,
+    "total_tokens": 1902,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2389,
+    "finish_reason": "stop"
+  }
+}

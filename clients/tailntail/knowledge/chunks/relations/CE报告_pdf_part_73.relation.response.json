@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为22.9℃。Electrical Fast Transient/Burst Test Results为M/N；第2列为P9-K-1；第3列为Humidity；第4列为53.8%。",
+      "category": "relation"
+    },
+    {
+      "id": "l:part_of:line",
+      "source": "l",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为Line；第2列为Test Voltage；第3列为Result (+)；第4列为Result (-)。Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "n:part_of:line",
+      "source": "n",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为Line；第2列为Test Voltage；第3列为Result (+)；第4列为Result (-)。Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "pe:part_of:line",
+      "source": "pe",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为Line；第2列为Test Voltage；第3列为Result (+)；第4列为Result (-)。Electrical Fast Transient/Burst Test Results为PE。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "dc:depends_on:test",
+      "source": "dc",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为Test；第2列为Engineerkelly chen；第3列为Test Voltage；第4列为DC。",
+      "category": "relation"
+    },
+    {
+      "id": "temperature:depends_on:test",
+      "source": "temperature",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为22.9℃。",
+      "category": "relation"
+    },
+    {
+      "id": "humidity:depends_on:test",
+      "source": "humidity",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为M/N；第2列为P9-K-1；第3列为Humidity；第4列为53.8%。",
+      "category": "relation"
+    },
+    {
+      "id": "criterion:depends_on:test",
+      "source": "criterion",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 73]",
+      "context": "Electrical Fast Transient/Burst Test Results为Test Mode；第2列为Mode 1；第3列为Criterion；第4列为B。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1635,
+    "output_tokens": 695,
+    "total_tokens": 2330,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3828,
+    "finish_reason": "stop"
+  }
+}

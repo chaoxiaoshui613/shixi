@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "ffa8fde3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "电源盒专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的电源盒外观设计专利证书",
+      "category": "compliance"
+    },
+    {
+      "id": "844509bb",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "part_of",
+      "target": "电源盒",
+      "confidence": "high",
+      "source_file": "电源盒专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的电源盒外观设计专利证书",
+      "category": "architecture"
+    },
+    {
+      "id": "5e0bbd34",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_capability",
+      "target": "拥有电源盒外观设计专利",
+      "confidence": "high",
+      "source_file": "电源盒专利.pdf",
+      "context": "该文件为东莞市优普宠爱电子科技有限公司拥有的电源盒外观设计专利证书",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 940,
+    "output_tokens": 221,
+    "total_tokens": 1161,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2141,
+    "finish_reason": "stop"
+  }
+}

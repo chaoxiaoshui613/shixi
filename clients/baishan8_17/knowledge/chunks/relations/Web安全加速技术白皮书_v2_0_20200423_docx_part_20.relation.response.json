@@ -1,0 +1,232 @@
+{
+  "edges": [
+    {
+      "id": "ads:part_of:引流模块",
+      "source": "ads",
+      "relation": "part_of",
+      "target": "引流模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "ads:part_of:黑洞模块",
+      "source": "ads",
+      "relation": "part_of",
+      "target": "黑洞模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "ads:part_of:检测防御模块",
+      "source": "ads",
+      "relation": "part_of",
+      "target": "检测防御模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "ads:part_of:大数据分析模块",
+      "source": "ads",
+      "relation": "part_of",
+      "target": "大数据分析模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "ADS包含引流模块、黑洞模块、检测防御模块、大数据分析模块。",
+      "category": "relation"
+    },
+    {
+      "id": "引流模块:depends_on:bgp",
+      "source": "引流模块",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "支持BGP、OSPF等多种路由协议方式的流量牵引，ADS与上层交换机（路由器）建立BGP或OSPF邻居",
+      "category": "relation"
+    },
+    {
+      "id": "引流模块:depends_on:ospf",
+      "source": "引流模块",
+      "relation": "depends_on",
+      "target": "ospf",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "支持BGP、OSPF等多种路由协议方式的流量牵引，ADS与上层交换机（路由器）建立BGP或OSPF邻居",
+      "category": "relation"
+    },
+    {
+      "id": "黑洞模块:depends_on:bgp",
+      "source": "黑洞模块",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "黑洞模块将达到一定流量阈值的IP，通过BGP、OSPF路由通告或接口调用的方式，通知上层交换机将此IP黑洞掉。",
+      "category": "relation"
+    },
+    {
+      "id": "黑洞模块:depends_on:ospf",
+      "source": "黑洞模块",
+      "relation": "depends_on",
+      "target": "ospf",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "黑洞模块将达到一定流量阈值的IP，通过BGP、OSPF路由通告或接口调用的方式，通知上层交换机将此IP黑洞掉。",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:geoip过滤",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "geoip过滤",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤、虚假源IP认证、会话分析等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:黑白名单过滤",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "黑白名单过滤",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤、虚假源IP认证、会话分析等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:ip信誉库过滤",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "ip信誉库过滤",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤、虚假源IP认证、会话分析等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:虚假源ip认证",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "虚假源ip认证",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤、虚假源IP认证、会话分析等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "检测防御模块:depends_on:会话分析",
+      "source": "检测防御模块",
+      "relation": "depends_on",
+      "target": "会话分析",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "通过GEOIP过滤、黑白名单过滤、报文合法性检查、IP信誉库过滤、虚假源IP认证、会话分析等多种方法技术对流量进行层层检查过滤",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析模块:depends_on:ip画像",
+      "source": "大数据分析模块",
+      "relation": "depends_on",
+      "target": "ip画像",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "大数据分析模块通过多种维度信息进行关联分析，形成IP画像，标记IP的威胁等级，输出IP信誉库。",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析模块:depends_on:威胁等级",
+      "source": "大数据分析模块",
+      "relation": "depends_on",
+      "target": "威胁等级",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "大数据分析模块通过多种维度信息进行关联分析，形成IP画像，标记IP的威胁等级，输出IP信誉库。",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析模块:depends_on:ip信誉库",
+      "source": "大数据分析模块",
+      "relation": "depends_on",
+      "target": "ip信誉库",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "大数据分析模块通过多种维度信息进行关联分析，形成IP画像，标记IP的威胁等级，输出IP信誉库。",
+      "category": "relation"
+    },
+    {
+      "id": "ip画像:depends_on:威胁等级",
+      "source": "ip画像",
+      "relation": "depends_on",
+      "target": "威胁等级",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "形成IP画像，标记IP的威胁等级，输出IP信誉库。",
+      "category": "relation"
+    },
+    {
+      "id": "ip信誉库:depends_on:ip画像",
+      "source": "ip信誉库",
+      "relation": "depends_on",
+      "target": "ip画像",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "形成IP画像，标记IP的威胁等级，输出IP信誉库。",
+      "category": "relation"
+    },
+    {
+      "id": "ip信誉库:depends_on:威胁等级",
+      "source": "ip信誉库",
+      "relation": "depends_on",
+      "target": "威胁等级",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "形成IP画像，标记IP的威胁等级，输出IP信誉库。",
+      "category": "relation"
+    },
+    {
+      "id": "ads:depends_on:ip信誉库",
+      "source": "ads",
+      "relation": "depends_on",
+      "target": "ip信誉库",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "ADS通过匹配IP信誉库，可以精准过滤掉高危IP的攻击流量。",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击:depends_on:僵尸网络",
+      "source": "cc攻击",
+      "relation": "depends_on",
+      "target": "僵尸网络",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "特别是规模庞大的僵尸网络发起的CC攻击，单个IP的并发连接数和新建连接数都很小",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析模块:enhances:检测防御模块",
+      "source": "大数据分析模块",
+      "relation": "enhances",
+      "target": "检测防御模块",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 20]",
+      "context": "增加防御成功率，降低误封率。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1613,
+    "output_tokens": 1268,
+    "total_tokens": 2881,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6156,
+    "finish_reason": "stop"
+  }
+}

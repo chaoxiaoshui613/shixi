@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "大疆机场接处警自动侦察:depends_on:无人机机场接处警全自动侦察系统",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "depends_on",
+      "target": "无人机机场接处警全自动侦察系统",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16]",
+      "context": "全国首家无人机机场接处警全自动侦察系统：消防警情一键接收、自动派发，系统根据报警坐标自动生成侦察航线、一键起飞",
+      "category": "relation"
+    },
+    {
+      "id": "大疆机场接处警自动侦察:depends_on:接处警平台",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "depends_on",
+      "target": "接处警平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16]",
+      "context": "合作单位：消防119接处警体系；消防警情一键接收、自动派发",
+      "category": "relation"
+    },
+    {
+      "id": "大疆机场接处警自动侦察:depends_on:智能识别",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "depends_on",
+      "target": "智能识别",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16]",
+      "context": "低空目标智能识别、轨迹追踪与违法违规行为自动取证",
+      "category": "relation"
+    },
+    {
+      "id": "航道航标自动化巡检:depends_on:ai算法",
+      "source": "航道航标自动化巡检",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16]",
+      "context": "低空AI算法自动识别航标位置、状态及漂移等异常，自动告警并生成巡检台账",
+      "category": "relation"
+    },
+    {
+      "id": "航道航标自动化巡检:depends_on:航标",
+      "source": "航道航标自动化巡检",
+      "relation": "depends_on",
+      "target": "航标",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16]",
+      "context": "航道航标依靠人工船巡，频次低、成本高，航标漂移、损坏等异常发现滞后；无人机按固定/自定义航线全自主巡航，低空AI算法自动识别航标位置、状态及漂移等异常",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1902,
+    "output_tokens": 345,
+    "total_tokens": 2247,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2796,
+    "finish_reason": "stop"
+  }
+}

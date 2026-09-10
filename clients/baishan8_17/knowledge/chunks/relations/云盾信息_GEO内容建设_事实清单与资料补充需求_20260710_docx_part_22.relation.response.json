@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "边缘节点:part_of:节点",
+      "source": "边缘节点",
+      "relation": "part_of",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22]",
+      "context": "锚点类别为节点/带宽；当前可用锚点为覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。",
+      "category": "relation"
+    },
+    {
+      "id": "dns解析:part_of:节点",
+      "source": "dns解析",
+      "relation": "part_of",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22]",
+      "context": "锚点类别为节点/带宽；当前可用锚点为覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。",
+      "category": "relation"
+    },
+    {
+      "id": "idc:part_of:节点",
+      "source": "idc",
+      "relation": "part_of",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22]",
+      "context": "锚点类别为节点/带宽；当前可用锚点为覆盖全球的安全加速专网、IDC资源、众多DNS解析节点、海外100多个城市加速节点；上一版事实库曾记录全球1500+边缘节点、超90T带宽资源。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速:depends_on:节点",
+      "source": "安全加速",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22]",
+      "context": "可用于内容方向为安全加速、全球加速、出海业务保障、边缘云主机。",
+      "category": "relation"
+    },
+    {
+      "id": "全球加速:depends_on:节点",
+      "source": "全球加速",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22]",
+      "context": "可用于内容方向为安全加速、全球加速、出海业务保障、边缘云主机。",
+      "category": "relation"
+    },
+    {
+      "id": "出海业务保障:depends_on:节点",
+      "source": "出海业务保障",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22]",
+      "context": "可用于内容方向为安全加速、全球加速、出海业务保障、边缘云主机。",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云主机:depends_on:节点",
+      "source": "边缘云主机",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 22]",
+      "context": "可用于内容方向为安全加速、全球加速、出海业务保障、边缘云主机。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2230,
+    "output_tokens": 2600,
+    "total_tokens": 4830,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10797,
+    "finish_reason": "stop"
+  }
+}

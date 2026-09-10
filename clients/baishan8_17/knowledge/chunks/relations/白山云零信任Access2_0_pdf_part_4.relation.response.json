@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "零信任安全:is_a:网络安全",
+      "source": "零信任安全",
+      "relation": "is_a",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "工信部发布《关于促进网络安全产业发展的指导意见（征求意见稿》中将“零信任安全”列入需要“着力突破的安全关键技术”。",
+      "category": "relation"
+    },
+    {
+      "id": "零信任网络:depends_on:零信任安全",
+      "source": "零信任网络",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "2023年，60%的企业将淘汰大部分VPN，转而使用零信任网络；零信任理念默认一切不可信任，网络边界不再是安全边界",
+      "category": "relation"
+    },
+    {
+      "id": "vpn:competes_with:零信任网络",
+      "source": "vpn",
+      "relation": "competes_with",
+      "target": "零信任网络",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "2023年，60%的企业将淘汰大部分VPN，转而使用零信任网络；到2022年，企业采购遵循零信任规则的软件定义安全访问解决方案的预算将成倍增长，替代传统VPN。",
+      "category": "relation"
+    },
+    {
+      "id": "零信任sase成熟度能力评估:is_a:sase成熟度",
+      "source": "零信任sase成熟度能力评估",
+      "relation": "is_a",
+      "target": "sase成熟度",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "零信任SASE成熟度能力评估：先进级",
+      "category": "relation"
+    },
+    {
+      "id": "白山云零信任:part_of:白山云access",
+      "source": "白山云零信任",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "白山云Access产品及解决方案 白山云零信任关键组件",
+      "category": "relation"
+    },
+    {
+      "id": "边缘节点统一管控:part_of:白山云零信任",
+      "source": "边缘节点统一管控",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "白山云零信任关键组件 • 边缘节点统一管控",
+      "category": "relation"
+    },
+    {
+      "id": "边缘链路智能选路:part_of:白山云零信任",
+      "source": "边缘链路智能选路",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "白山云零信任关键组件 • 边缘链路智能选路",
+      "category": "relation"
+    },
+    {
+      "id": "协议优化:part_of:白山云零信任",
+      "source": "协议优化",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "白山云零信任关键组件 • 协议优化",
+      "category": "relation"
+    },
+    {
+      "id": "智能监控:part_of:白山云零信任",
+      "source": "智能监控",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "白山云零信任关键组件 • 智能监控、智能灾备",
+      "category": "relation"
+    },
+    {
+      "id": "智能灾备:part_of:白山云零信任",
+      "source": "智能灾备",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "白山云零信任关键组件 • 智能监控、智能灾备",
+      "category": "relation"
+    },
+    {
+      "id": "权威威胁情报:is_a:威胁情报",
+      "source": "权威威胁情报",
+      "relation": "is_a",
+      "target": "威胁情报",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "权威威胁情报 • 恶意远控地址 • 挖矿地址 • 钓鱼仿冒地址 • 可疑恶意站点",
+      "category": "relation"
+    },
+    {
+      "id": "统一应用门户:part_of:白山云零信任",
+      "source": "统一应用门户",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "统一应用门户 • 统一访问入口域名 • 统一应用访问Portal",
+      "category": "relation"
+    },
+    {
+      "id": "单点登录:part_of:统一应用门户",
+      "source": "单点登录",
+      "relation": "part_of",
+      "target": "统一应用门户",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "统一应用门户 • 单点登录、联合身份认证",
+      "category": "relation"
+    },
+    {
+      "id": "联合身份认证:part_of:统一应用门户",
+      "source": "联合身份认证",
+      "relation": "part_of",
+      "target": "统一应用门户",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "统一应用门户 • 单点登录、联合身份认证",
+      "category": "relation"
+    },
+    {
+      "id": "身份认证体系:part_of:白山云零信任",
+      "source": "身份认证体系",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "身份认证体系 智能调度引擎 访问控制引擎 访问策略引擎",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度引擎:part_of:身份认证体系",
+      "source": "智能调度引擎",
+      "relation": "part_of",
+      "target": "身份认证体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "身份认证体系 智能调度引擎 访问控制引擎 访问策略引擎",
+      "category": "relation"
+    },
+    {
+      "id": "访问控制引擎:part_of:身份认证体系",
+      "source": "访问控制引擎",
+      "relation": "part_of",
+      "target": "身份认证体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "身份认证体系 智能调度引擎 访问控制引擎 访问策略引擎",
+      "category": "relation"
+    },
+    {
+      "id": "访问策略引擎:part_of:身份认证体系",
+      "source": "访问策略引擎",
+      "relation": "part_of",
+      "target": "身份认证体系",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "身份认证体系 智能调度引擎 访问控制引擎 访问策略引擎",
+      "category": "relation"
+    },
+    {
+      "id": "访问策略引擎:synonym_of:策略引擎",
+      "source": "访问策略引擎",
+      "relation": "synonym_of",
+      "target": "策略引擎",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 4]",
+      "context": "访问策略引擎 用户访问策略校验 访问链路管控 访问资源管控 审计管控",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1963,
+    "output_tokens": 998,
+    "total_tokens": 2961,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4875,
+    "finish_reason": "stop"
+  }
+}

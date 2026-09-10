@@ -1,0 +1,312 @@
+{
+  "edges": [
+    {
+      "id": "白山云access:enhances:混合办公",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "混合办公",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "Access助力便捷混合办公",
+      "category": "relation"
+    },
+    {
+      "id": "统一门户:part_of:白山云access",
+      "source": "统一门户",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "基于Access的统一门户访问",
+      "category": "relation"
+    },
+    {
+      "id": "自托管应用:part_of:统一门户",
+      "source": "自托管应用",
+      "relation": "part_of",
+      "target": "统一门户",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "自托管应用、协议应用、SaaS应用，统一界面",
+      "category": "relation"
+    },
+    {
+      "id": "协议应用:part_of:统一门户",
+      "source": "协议应用",
+      "relation": "part_of",
+      "target": "统一门户",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "自托管应用、协议应用、SaaS应用，统一界面",
+      "category": "relation"
+    },
+    {
+      "id": "saas应用模板:part_of:统一门户",
+      "source": "saas应用模板",
+      "relation": "part_of",
+      "target": "统一门户",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "自托管应用、协议应用、SaaS应用，统一界面",
+      "category": "relation"
+    },
+    {
+      "id": "连接器:part_of:白山云access",
+      "source": "连接器",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "多数据连接器，统一管理多数据中心",
+      "category": "relation"
+    },
+    {
+      "id": "多云:part_of:连接器",
+      "source": "多云",
+      "relation": "part_of",
+      "target": "连接器",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一管理多数据中心（多云、混合云、多私有数据中心）",
+      "category": "relation"
+    },
+    {
+      "id": "混合云:part_of:连接器",
+      "source": "混合云",
+      "relation": "part_of",
+      "target": "连接器",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一管理多数据中心（多云、混合云、多私有数据中心）",
+      "category": "relation"
+    },
+    {
+      "id": "私有数据中心:part_of:连接器",
+      "source": "私有数据中心",
+      "relation": "part_of",
+      "target": "连接器",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一管理多数据中心（多云、混合云、多私有数据中心）",
+      "category": "relation"
+    },
+    {
+      "id": "waf:part_of:白山云access",
+      "source": "waf",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一平台加固安全：WAF、抗DDoS、SDK服务",
+      "category": "relation"
+    },
+    {
+      "id": "抗ddos:part_of:白山云access",
+      "source": "抗ddos",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一平台加固安全：WAF、抗DDoS、SDK服务",
+      "category": "relation"
+    },
+    {
+      "id": "sdk服务:part_of:白山云access",
+      "source": "sdk服务",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一平台加固安全：WAF、抗DDoS、SDK服务",
+      "category": "relation"
+    },
+    {
+      "id": "操作日志:part_of:白山云access",
+      "source": "操作日志",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一审计管理：操作日志、访问日志、登录日志",
+      "category": "relation"
+    },
+    {
+      "id": "访问日志:part_of:白山云access",
+      "source": "访问日志",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一审计管理：操作日志、访问日志、登录日志",
+      "category": "relation"
+    },
+    {
+      "id": "登录日志:part_of:白山云access",
+      "source": "登录日志",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "统一审计管理：操作日志、访问日志、登录日志",
+      "category": "relation"
+    },
+    {
+      "id": "siem:depends_on:白山云access",
+      "source": "siem",
+      "relation": "depends_on",
+      "target": "白山云access",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "联动SIEM处理",
+      "category": "relation"
+    },
+    {
+      "id": "免客户端模式:part_of:白山云access",
+      "source": "免客户端模式",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "自建应用：免客户端模式接入",
+      "category": "relation"
+    },
+    {
+      "id": "客户端模式:part_of:白山云access",
+      "source": "客户端模式",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "自建应用：客户端模式接入",
+      "category": "relation"
+    },
+    {
+      "id": "dns解析:depends_on:域名",
+      "source": "dns解析",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "各业务系统域名DNS解析A记录/CNAME记录指向到YUNDUN边缘节点的IP/域名",
+      "category": "relation"
+    },
+    {
+      "id": "a记录:part_of:dns解析",
+      "source": "a记录",
+      "relation": "part_of",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "各业务系统域名DNS解析A记录/CNAME记录指向到YUNDUN边缘节点的IP/域名",
+      "category": "relation"
+    },
+    {
+      "id": "cname记录:part_of:dns解析",
+      "source": "cname记录",
+      "relation": "part_of",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "各业务系统域名DNS解析A记录/CNAME记录指向到YUNDUN边缘节点的IP/域名",
+      "category": "relation"
+    },
+    {
+      "id": "yundun边缘节点:depends_on:dns解析",
+      "source": "yundun边缘节点",
+      "relation": "depends_on",
+      "target": "dns解析",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "各业务系统域名DNS解析A记录/CNAME记录指向到YUNDUN边缘节点的IP/域名",
+      "category": "relation"
+    },
+    {
+      "id": "轻量级客户端:part_of:客户端模式",
+      "source": "轻量级客户端",
+      "relation": "part_of",
+      "target": "客户端模式",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "借助轻量级客户端，将终端访问流量就近转发至白山边缘节点",
+      "category": "relation"
+    },
+    {
+      "id": "边缘节点:part_of:白山云access",
+      "source": "边缘节点",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "全球边缘节点，接管客户的业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "ssh:part_of:协议应用",
+      "source": "ssh",
+      "relation": "part_of",
+      "target": "协议应用",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "支持的协议类型包括：SSH、VNC、RDP",
+      "category": "relation"
+    },
+    {
+      "id": "vnc:part_of:协议应用",
+      "source": "vnc",
+      "relation": "part_of",
+      "target": "协议应用",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "支持的协议类型包括：SSH、VNC、RDP",
+      "category": "relation"
+    },
+    {
+      "id": "rdp:part_of:协议应用",
+      "source": "rdp",
+      "relation": "part_of",
+      "target": "协议应用",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "支持的协议类型包括：SSH、VNC、RDP",
+      "category": "relation"
+    },
+    {
+      "id": "oidc:part_of:saas应用模板",
+      "source": "oidc",
+      "relation": "part_of",
+      "target": "saas应用模板",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "支持OIDC、SAML、CAS等协议类型的SaaS应用",
+      "category": "relation"
+    },
+    {
+      "id": "saml:part_of:saas应用模板",
+      "source": "saml",
+      "relation": "part_of",
+      "target": "saas应用模板",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "支持OIDC、SAML、CAS等协议类型的SaaS应用",
+      "category": "relation"
+    },
+    {
+      "id": "cas:part_of:saas应用模板",
+      "source": "cas",
+      "relation": "part_of",
+      "target": "saas应用模板",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 11]",
+      "context": "支持OIDC、SAML、CAS等协议类型的SaaS应用",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1826,
+    "output_tokens": 1390,
+    "total_tokens": 3216,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6327,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "guangdong:part_of:address",
+      "source": "guangdong",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 7]",
+      "context": "第2列为Room 301 building 3,No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province。",
+      "category": "relation"
+    },
+    {
+      "id": "emission:part_of:electromagneticcompatibility",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 7]",
+      "context": "EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:part_of:electromagneticcompatibility",
+      "source": "immunity",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 7]",
+      "context": "EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity",
+      "category": "relation"
+    },
+    {
+      "id": "standard:depends_on:test",
+      "source": "standard",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 7]",
+      "context": "EMC Test Report EN 55014-1:2017 ... 为Standard.；第2列为EN IEC 61000-3-2:2019,EN 61000-3-3:2013+A1:2019。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1457,
+    "output_tokens": 272,
+    "total_tokens": 1729,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2516,
+    "finish_reason": "stop"
+  }
+}

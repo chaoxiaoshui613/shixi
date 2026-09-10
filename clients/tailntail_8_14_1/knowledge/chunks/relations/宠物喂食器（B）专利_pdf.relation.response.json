@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "一种新型宠物喂食器:is_a:宠物喂食器",
+      "source": "一种新型宠物喂食器",
+      "relation": "is_a",
+      "target": "宠物喂食器",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "该文件为一份外观设计专利证书，授予名称为“宠物喂食器（B）”的外观设计专利权",
+      "category": "relation"
+    },
+    {
+      "id": "一种新型宠物喂食器:is_a:外观设计专利",
+      "source": "一种新型宠物喂食器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "该文件为一份外观设计专利证书，授予名称为“宠物喂食器（B）”的外观设计专利权",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "medium",
+      "source_file": "宠物喂食器（B）专利.pdf",
+      "context": "东莞市优普宠爱电子科技有限公司，公司名称包含东莞，总部所在地为东莞",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 641,
+    "output_tokens": 179,
+    "total_tokens": 820,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2062,
+    "finish_reason": "stop"
+  }
+}

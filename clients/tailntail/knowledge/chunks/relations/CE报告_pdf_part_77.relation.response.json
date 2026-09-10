@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:part_of:eut",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为23.9℃ m。Injected Currents Susceptibility Test Results为M/N；第2列为P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:standard",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "上文：Surge Immunity Test Result HU为INote；第2列为HUT HUT HUT HU。表格5：列包括：Injected Currents Susceptibility Test Results。Injected Currents Susceptibility Test Results为Standard；第2列为IEC 61000-4-6 EN 61000-4-6。",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:criterion",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "criterion",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为FrequencyRange (MHz)；第2列为InjectedPosition；第3列为Strength(Unmodulated)；第4列为Criterion；第5列为Result。Injected Currents Susceptibility Test Results为0.15~230；第2列为AC Mains；第3列为3V；第4列为A；第5列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为0.15~230；第2列为AC Mains；第3列为3V；第4列为A；第5列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "frequencyrange:part_of:test",
+      "source": "frequencyrange",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为FrequencyRange (MHz)；第2列为InjectedPosition；第3列为Strength(Unmodulated)；第4列为Criterion；第5列为Result。Injected Currents Susceptibility Test Results为0.15~230；第2列为AC Mains；第3列为3V；第4列为A；第5列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "injectedposition:part_of:test",
+      "source": "injectedposition",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为FrequencyRange (MHz)；第2列为InjectedPosition；第3列为Strength(Unmodulated)；第4列为Criterion；第5列为Result。Injected Currents Susceptibility Test Results为0.15~230；第2列为AC Mains；第3列为3V；第4列为A；第5列为PASS。",
+      "category": "relation"
+    },
+    {
+      "id": "temperature:part_of:test",
+      "source": "temperature",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为23.9℃ m。",
+      "category": "relation"
+    },
+    {
+      "id": "humidity:part_of:test",
+      "source": "humidity",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为M/N；第2列为P9-K-1；第3列为Humidity；第4列为52.3%。",
+      "category": "relation"
+    },
+    {
+      "id": "dc:part_of:test",
+      "source": "dc",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为Test Engineer；第2列为kelly chen；第3列为Test Voltage；第4列为DC。",
+      "category": "relation"
+    },
+    {
+      "id": "criterion:part_of:test",
+      "source": "criterion",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为Test Mode；第2列为Mode 1；第3列为Criterion；第4列为A。",
+      "category": "relation"
+    },
+    {
+      "id": "applicant:part_of:test",
+      "source": "applicant",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为Applicant；第2列为Dongguan Eursin Pet Electionic Technology Co.,Ltd.。",
+      "category": "relation"
+    },
+    {
+      "id": "standard:part_of:test",
+      "source": "standard",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为Standard；第2列为IEC 61000-4-6 EN 61000-4-6。",
+      "category": "relation"
+    },
+    {
+      "id": "eut:part_of:test",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为23.9℃ m。",
+      "category": "relation"
+    },
+    {
+      "id": "kellyhut:part_of:test",
+      "source": "kellyhut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为Test Engineer；第2列为kelly chen；第3列为Test Voltage；第4列为DC。",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:frequencyrange",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "frequencyrange",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 77]",
+      "context": "Injected Currents Susceptibility Test Results为FrequencyRange (MHz)；第2列为InjectedPosition；第3列为Strength(Unmodulated)；第4列为Criterion；第5列为Result。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1768,
+    "output_tokens": 1202,
+    "total_tokens": 2970,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6406,
+    "finish_reason": "stop"
+  }
+}

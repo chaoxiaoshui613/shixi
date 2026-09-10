@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "levels:depends_on:level",
+      "source": "levels",
+      "relation": "depends_on",
+      "target": "level",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 49]",
+      "context": "表格1：列包括：Level、Field Strength (V)。Level为1；Field Strength (V)为1。Level为2；Field Strength (V)为3。Level为3；Field Strength (V)为10。Level为X；Field Strength (V)为Special。",
+      "category": "relation"
+    },
+    {
+      "id": "levels:depends_on:test",
+      "source": "levels",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 49]",
+      "context": "4.8.5.3.Let the EUT work in test Mode 1 and measure it.",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 49]",
+      "context": "4.8.5.3.Let the EUT work in test Mode 1 and measure it.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1120,
+    "output_tokens": 231,
+    "total_tokens": 1351,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1781,
+    "finish_reason": "stop"
+  }
+}

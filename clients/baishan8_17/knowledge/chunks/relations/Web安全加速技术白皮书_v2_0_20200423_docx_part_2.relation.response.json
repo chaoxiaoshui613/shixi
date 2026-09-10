@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "规则检测引擎:part_of:漏洞防护",
+      "source": "规则检测引擎",
+      "relation": "part_of",
+      "target": "漏洞防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "漏洞防护核心体系主要由“1+3”防护体系构成，“1”指的是自动机算法驱动机制，“3”则指的是由规则检测引擎、语义检测引擎、机器学习模型检测引擎这三大引擎组成。",
+      "category": "relation"
+    },
+    {
+      "id": "机器学习模型检测引擎:part_of:漏洞防护",
+      "source": "机器学习模型检测引擎",
+      "relation": "part_of",
+      "target": "漏洞防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "漏洞防护核心体系主要由“1+3”防护体系构成，“1”指的是自动机算法驱动机制，“3”则指的是由规则检测引擎、语义检测引擎、机器学习模型检测引擎这三大引擎组成。",
+      "category": "relation"
+    },
+    {
+      "id": "规则检测引擎:depends_on:0day漏洞",
+      "source": "规则检测引擎",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "规则检测引擎，主要用于紧急漏洞、新型漏洞、0day漏洞等快速响应、有效实施防护，达到快速响应、快速防护、及时阻断新型漏洞对应用及业务造成攻击的风险。",
+      "category": "relation"
+    },
+    {
+      "id": "规则检测引擎:enhances:阻断",
+      "source": "规则检测引擎",
+      "relation": "enhances",
+      "target": "阻断",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "规则检测引擎，主要用于紧急漏洞、新型漏洞、0day漏洞等快速响应、有效实施防护，达到快速响应、快速防护、及时阻断新型漏洞对应用及业务造成攻击的风险。",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:is_a:黑客攻击",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "黑客攻击",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "SQL注入和XSS注入是最容易出现且容易被利用的攻击，对于黑客攻击者来说，也总是喜爱尝试寻找SQL或XSS的注入点。",
+      "category": "relation"
+    },
+    {
+      "id": "xss注入:is_a:黑客攻击",
+      "source": "xss注入",
+      "relation": "is_a",
+      "target": "黑客攻击",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "SQL注入和XSS注入是最容易出现且容易被利用的攻击，对于黑客攻击者来说，也总是喜爱尝试寻找SQL或XSS的注入点。",
+      "category": "relation"
+    },
+    {
+      "id": "fuzzing技术:competes_with:漏洞防护",
+      "source": "fuzzing技术",
+      "relation": "competes_with",
+      "target": "漏洞防护",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "攻击者通常会利用一种技术思想---Fuzzing技术（模糊测试），作为绕过防护尝试的方针。",
+      "category": "relation"
+    },
+    {
+      "id": "规则检测引擎:competes_with:机器学习模型检测引擎",
+      "source": "规则检测引擎",
+      "relation": "competes_with",
+      "target": "机器学习模型检测引擎",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 2]",
+      "context": "规则检测引擎与其他的引擎相比，在快速响应、快速防护、灵活调整、可控性强上仍具备其天然优势。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1278,
+    "output_tokens": 737,
+    "total_tokens": 2015,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3750,
+    "finish_reason": "stop"
+  }
+}

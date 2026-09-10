@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "安全专家服务-应急响应服务:depends_on:安全事件处理",
+      "source": "安全专家服务-应急响应服务",
+      "relation": "depends_on",
+      "target": "安全事件处理",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "安全事件处理完毕后，根据汇总的信息进行总结复盘，输出《应急响应服务报告》",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-应急响应服务:enhances:安全加固",
+      "source": "安全专家服务-应急响应服务",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "输出《应急响应服务报告》，提出安全加固提升建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识培训:enhances:安全意识",
+      "source": "安全意识培训",
+      "relation": "enhances",
+      "target": "安全意识",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "通过一站式安全意识培训和钓鱼演练，提升员工自我安全意识认知能力",
+      "category": "relation"
+    },
+    {
+      "id": "钓鱼演练:enhances:安全意识",
+      "source": "钓鱼演练",
+      "relation": "enhances",
+      "target": "安全意识",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "通过一站式安全意识培训和钓鱼演练，提升员工自我安全意识认知能力",
+      "category": "relation"
+    },
+    {
+      "id": "模拟钓鱼:is_a:钓鱼演练",
+      "source": "模拟钓鱼",
+      "relation": "is_a",
+      "target": "钓鱼演练",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "模拟钓鱼海报、手册安全宣传日、周、月活动流程",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:暴露面检测",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "暴露面检测",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "共发现1000多个暴露站点资产，其中30多个高危敏感资产",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面检测:depends_on:互联网暴露面",
+      "source": "暴露面检测",
+      "relation": "depends_on",
+      "target": "互联网暴露面",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "构建了常态化的互联网暴露面检测机制，每月一次检测",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:depends_on:暴露面检测",
+      "source": "暴露面收敛",
+      "relation": "depends_on",
+      "target": "暴露面检测",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "客户根据报告中暴露面收敛建议，进行分级收敛整改",
+      "category": "relation"
+    },
+    {
+      "id": "暴露站点:part_of:互联网暴露面",
+      "source": "暴露站点",
+      "relation": "part_of",
+      "target": "互联网暴露面",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "共发现1000多个暴露站点资产",
+      "category": "relation"
+    },
+    {
+      "id": "高危敏感资产:part_of:暴露站点",
+      "source": "高危敏感资产",
+      "relation": "part_of",
+      "target": "暴露站点",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "共发现1000多个暴露站点资产，其中30多个高危敏感资产",
+      "category": "relation"
+    },
+    {
+      "id": "影子资产:part_of:互联网暴露面",
+      "source": "影子资产",
+      "relation": "part_of",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "近1000个历史遗留的边界资产和没有管理到的影子资产",
+      "category": "relation"
+    },
+    {
+      "id": "边界资产:part_of:互联网暴露面",
+      "source": "边界资产",
+      "relation": "part_of",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "近1000个历史遗留的边界资产和没有管理到的影子资产",
+      "category": "relation"
+    },
+    {
+      "id": "暴露邮箱:part_of:互联网暴露面",
+      "source": "暴露邮箱",
+      "relation": "part_of",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "共发现200多个员工邮箱暴露",
+      "category": "relation"
+    },
+    {
+      "id": "暴露代码:part_of:互联网暴露面",
+      "source": "暴露代码",
+      "relation": "part_of",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "共发现暴露涉及代码文档500多份",
+      "category": "relation"
+    },
+    {
+      "id": "文档:part_of:暴露代码",
+      "source": "文档",
+      "relation": "part_of",
+      "target": "暴露代码",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "共发现暴露涉及代码文档500多份",
+      "category": "relation"
+    },
+    {
+      "id": "高危漏洞:part_of:暴露站点",
+      "source": "高危漏洞",
+      "relation": "part_of",
+      "target": "暴露站点",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "高危漏洞：2个；中危漏洞9个；低危漏洞：37个",
+      "category": "relation"
+    },
+    {
+      "id": "中危漏洞:part_of:暴露站点",
+      "source": "中危漏洞",
+      "relation": "part_of",
+      "target": "暴露站点",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "高危漏洞：2个；中危漏洞9个；低危漏洞：37个",
+      "category": "relation"
+    },
+    {
+      "id": "低危漏洞:part_of:暴露站点",
+      "source": "低危漏洞",
+      "relation": "part_of",
+      "target": "暴露站点",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "高危漏洞：2个；中危漏洞9个；低危漏洞：37个",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:enhances:客户收益",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "enhances",
+      "target": "客户收益",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 6]",
+      "context": "输出《互联网暴露面检测服务报告》，客户根据报告中暴露面收敛建议，进行分级收敛整改",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1461,
+    "output_tokens": 917,
+    "total_tokens": 2378,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4530,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:depends_on:detector",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Detector Function Quasi-peak",
+      "category": "relation"
+    },
+    {
+      "id": "vertical:part_of:pol",
+      "source": "vertical",
+      "relation": "part_of",
+      "target": "pol",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Pol Vertical",
+      "category": "relation"
+    },
+    {
+      "id": "horizontal:part_of:pol",
+      "source": "horizontal",
+      "relation": "part_of",
+      "target": "pol",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Pol Horizontal",
+      "category": "relation"
+    },
+    {
+      "id": "3m:part_of:distance",
+      "source": "3m",
+      "relation": "part_of",
+      "target": "distance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Distance 3m",
+      "category": "relation"
+    },
+    {
+      "id": "rh:part_of:environmentalconditions",
+      "source": "rh",
+      "relation": "part_of",
+      "target": "environmentalconditions",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Environmental Conditions 21.5℃, 67.5% RH",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:part_of:test",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Test Model P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "freq:part_of:test",
+      "source": "freq",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "表格：No. Mk. Freq. Reading Level Correct Factor Measure- ment Limit Over MHz dBuV dB dBuV/m dB/m dB Detector Comment",
+      "category": "relation"
+    },
+    {
+      "id": "reading:part_of:test",
+      "source": "reading",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "表格：No. Mk. Freq. Reading Level Correct Factor Measure- ment Limit Over MHz dBuV dB dBuV/m dB/m dB Detector Comment",
+      "category": "relation"
+    },
+    {
+      "id": "correct:part_of:test",
+      "source": "correct",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "表格：No. Mk. Freq. Reading Level Correct Factor Measure- ment Limit Over MHz dBuV dB dBuV/m dB/m dB Detector Comment",
+      "category": "relation"
+    },
+    {
+      "id": "limit:part_of:test",
+      "source": "limit",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "表格：No. Mk. Freq. Reading Level Correct Factor Measure- ment Limit Over MHz dBuV dB dBuV/m dB/m dB Detector Comment",
+      "category": "relation"
+    },
+    {
+      "id": "over:part_of:test",
+      "source": "over",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "表格：No. Mk. Freq. Reading Level Correct Factor Measure- ment Limit Over MHz dBuV dB dBuV/m dB/m dB Detector Comment",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Freq. ... MHz",
+      "category": "relation"
+    },
+    {
+      "id": "dbuv:part_of:reading",
+      "source": "dbuv",
+      "relation": "part_of",
+      "target": "reading",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Reading ... dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:correct",
+      "source": "db",
+      "relation": "part_of",
+      "target": "correct",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Correct Factor ... dB",
+      "category": "relation"
+    },
+    {
+      "id": "dbuv:part_of:limit",
+      "source": "dbuv",
+      "relation": "part_of",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Limit ... dBuV",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:over",
+      "source": "db",
+      "relation": "part_of",
+      "target": "over",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Over ... dB",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:part_of:detector",
+      "source": "quasi-peak",
+      "relation": "part_of",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "Detector Function Quasi-peak",
+      "category": "relation"
+    },
+    {
+      "id": "pass:depends_on:test",
+      "source": "pass",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 32]",
+      "context": "PASS.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2255,
+    "output_tokens": 801,
+    "total_tokens": 3056,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4108,
+    "finish_reason": "stop"
+  }
+}

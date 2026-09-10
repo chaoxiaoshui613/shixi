@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "pm6000:part_of:voltech",
+      "source": "pm6000",
+      "relation": "part_of",
+      "target": "voltech",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 25]",
+      "context": "Power Analyzer TestSystem Voltech PM6000 20000670053 2020-06-22 2021-06-21",
+      "category": "relation"
+    },
+    {
+      "id": "electrostaticdischargeesd:depends_on:schloder",
+      "source": "electrostaticdischargeesd",
+      "relation": "depends_on",
+      "target": "schloder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 25]",
+      "context": "ESD Simulator SCHLODER SESD 230 604035 2020-07-21 2021-07-20",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:simulator",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "simulator",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 25]",
+      "context": "Surge Item Test Equipment Manufacturer Model No. Serial No. Last Cal. Due Date 1 Immunity SimulativeGenerator EM test UCS500 M4 0101-34 2020-06-22 2021-06-21",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1589,
+    "output_tokens": 213,
+    "total_tokens": 1802,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2156,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,53 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.gap_detection.orchestrator --client-dir E:\work\doc2geo\clients\xinkongan --execute --model deepseek-v4-flash
+
+============================================================
+Knowledge Gap Detection — xinkongan
+============================================================
+
+[0] Loaded graph: 542 entities, 1728 edges
+
+[1/4] Detecting structural gaps...
+  602 structural gap(s) found
+    low_connectivity              :  214
+    missing_variant               :  357
+    no_semantic_relations         :   31
+    severity=low    :  357
+    severity=medium :  245
+
+[2/4] Generating client questions...
+  602 question(s) from structural gaps
+
+[3/4] Semantic gap analysis via LLM...
+  19 entity cluster(s)
+  [1/19] cluster 1/19 (product, 25 entities) ... 172 questions (9829 tok, 47405ms)
+  [2/19] cluster 2/19 (product, 25 entities) ... 25 questions (2570 tok, 12578ms)
+  [3/19] cluster 3/19 (product, 25 entities) ... 27 questions (2736 tok, 11000ms)
+  [4/19] cluster 4/19 (product, 25 entities) ... 25 questions (2637 tok, 11952ms)
+  [5/19] cluster 5/19 (product, 15 entities) ... 15 questions (1670 tok, 7717ms)
+  [6/19] cluster 6/19 (concept, 25 entities) ... 25 questions (2826 tok, 12844ms)
+  [7/19] cluster 7/19 (concept, 25 entities) ... 25 questions (2704 tok, 12046ms)
+  [8/19] cluster 8/19 (concept, 25 entities) ... 25 questions (2852 tok, 14233ms)
+  [9/19] cluster 9/19 (concept, 25 entities) ... 25 questions (2861 tok, 9765ms)
+  [10/19] cluster 10/19 (concept, 25 entities) ... 25 questions (2314 tok, 9359ms)
+  [11/19] cluster 11/19 (concept, 25 entities) ... 25 questions (2483 tok, 12296ms)
+  [12/19] cluster 12/19 (concept, 25 entities) ... 25 questions (2757 tok, 12608ms)
+  [13/19] cluster 13/19 (concept, 25 entities) ... 25 questions (2498 tok, 11905ms)
+  [14/19] cluster 14/19 (concept, 25 entities) ... 25 questions (2622 tok, 11671ms)
+  [15/19] cluster 15/19 (concept, 25 entities) ... 25 questions (2260 tok, 8782ms)
+  [16/19] cluster 16/19 (concept, 25 entities) ... 25 questions (2583 tok, 12717ms)
+  [17/19] cluster 17/19 (concept, 8 entities) ... 12 questions (1235 tok, 7719ms)
+  [18/19] cluster 18/19 (acronym, 4 entities) ... 16 questions (1115 tok, 7750ms)
+  [19/19] cluster 19/19 (contact, 2 entities) ... 10 questions (1047 tok, 6250ms)
+
+  Total semantic questions: 577
+  Token cost — Input: 21,491, Output: 30,108
+
+[4/4] Building gap report...
+  Saved: E:\work\doc2geo\clients\xinkongan\knowledge\knowledge_gaps.json
+
+--- Summary ---
+  Structural gaps: 602
+  Client questions: 1179
+  High priority: 0
+  Time: 241s
+Done. -> knowledge_gaps.json

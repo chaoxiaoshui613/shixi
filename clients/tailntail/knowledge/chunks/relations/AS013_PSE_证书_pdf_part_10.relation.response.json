@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "denan:depends_on:statementofconformityassessment",
+      "source": "denan",
+      "relation": "depends_on",
+      "target": "statementofconformityassessment",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 10]",
+      "context": "DENAN STATEMENT OF CONFORMITY ASSESSMENT電気用品安全法適合性同等検查合格書",
+      "category": "relation"
+    },
+    {
+      "id": "器体スイッチ:part_of:denan",
+      "source": "器体スイッチ",
+      "relation": "part_of",
+      "target": "denan",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 10]",
+      "context": "Factor 要素为器体スイッチ(Body switch)；Classification 区分为ないもの(Without body switch)。",
+      "category": "relation"
+    },
+    {
+      "id": "器体スイッチの操作の方式:depends_on:器体スイッチ",
+      "source": "器体スイッチの操作の方式",
+      "relation": "depends_on",
+      "target": "器体スイッチ",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 10]",
+      "context": "Factor 要素为器体スイッチの操作の方式(Switching operation of bodyswitch)；Classification 区分为非該当(N/A)。",
+      "category": "relation"
+    },
+    {
+      "id": "器体スイッチの接点の材料:depends_on:器体スイッチ",
+      "source": "器体スイッチの接点の材料",
+      "relation": "depends_on",
+      "target": "器体スイッチ",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 10]",
+      "context": "Factor 要素为器体スイッチの接点の材料(Body switch contact materials)；Classification 区分为非該当(N/A)。",
+      "category": "relation"
+    },
+    {
+      "id": "外郭の材料:part_of:denan",
+      "source": "外郭の材料",
+      "relation": "part_of",
+      "target": "denan",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 10]",
+      "context": "Factor 要素为外郭の材料(Outer case materials)；Classification 区分为合成樹脂のもの(Plastic)。",
+      "category": "relation"
+    },
+    {
+      "id": "用途:part_of:denan",
+      "source": "用途",
+      "relation": "part_of",
+      "target": "denan",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 10]",
+      "context": "Factor 要素为用途(Application)；Classification 区分为電池充電用のもの(For battery chargers)その他のもの(Others)。",
+      "category": "relation"
+    },
+    {
+      "id": "電源電線と器体との接続の方式:depends_on:器体スイッチ",
+      "source": "電源電線と器体との接続の方式",
+      "relation": "depends_on",
+      "target": "器体スイッチ",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 10]",
+      "context": "Factor 要素为電源電線と器体との接続の方式 (Method of attaching powersupply cord)；Classification 区分为接続器利用のもの(Coupling device)。",
+      "category": "relation"
+    },
+    {
+      "id": "二重絶縁:part_of:denan",
+      "source": "二重絶縁",
+      "relation": "part_of",
+      "target": "denan",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 10]",
+      "context": "Factor 要素为二重絶縁 (Double insulation)；Classification 区分为施してあるもの(With double insulation)。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 979,
+    "output_tokens": 540,
+    "total_tokens": 1519,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3875,
+    "finish_reason": "stop"
+  }
+}

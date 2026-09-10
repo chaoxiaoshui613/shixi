@@ -1,0 +1,166 @@
+{
+  "edges": [
+    {
+      "id": "c1b6acdb",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "流量带宽监控指标:命中缓存流量、回源总流量、cdn流量、带宽峰值",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为流量带宽；监控指标为命中缓存流量、回源总流量、CDN流量、带宽峰值",
+      "category": "attribute",
+      "raw_target": "流量带宽监控指标：命中缓存流量、回源总流量、CDN流量、带宽峰值"
+    },
+    {
+      "id": "dde0f1b3",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "访问分析监控指标:总请求数、加速请求数、独立ip个数、页面浏览量",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为访问分析；监控指标为总请求数、加速请求数、独立IP个数、页面浏览量",
+      "category": "attribute",
+      "raw_target": "访问分析监控指标：总请求数、加速请求数、独立IP个数、页面浏览量"
+    },
+    {
+      "id": "e0462982",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "请求分布监控指标:浏览器分布、isp分布、操作系统分布、请求次数全国分布top5、请求次数全球分布top5",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为请求分布；监控指标为浏览器分布、ISP分布、操作系统分布、请求次数全国分布TOP5、请求次数全球分布 TOP5",
+      "category": "attribute",
+      "raw_target": "请求分布监控指标：浏览器分布、ISP分布、操作系统分布、请求次数全国分布TOP5、请求次数全球分布TOP5"
+    },
+    {
+      "id": "38f8591c",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "状态码分析监控指标:状态码总数、错误码总数、错误率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为状态码分析；监控指标为状态码总数、错误码总数、错误率",
+      "category": "attribute",
+      "raw_target": "状态码分析监控指标：状态码总数、错误码总数、错误率"
+    },
+    {
+      "id": "ab64db96",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "热点分析监控指标:热门urltop20、热门referer_top20",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为热点分析；监控指标为热门 URLTOP20、热门 referer TOP20",
+      "category": "attribute",
+      "raw_target": "热点分析监控指标：热门URLTOP20、热门referer TOP20"
+    },
+    {
+      "id": "2a0afb42",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "漏洞入侵分析监控指标:攻击总次数、攻击类型总数、攻击ip总数、top5攻击ip、top10攻击类型、攻击ip地理分布、waf攻击趋势、入侵事件、定向攻击事件、扫描事件",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为漏洞入侵分析；监控指标为攻击总次数、攻击类型总数、攻击IP总数、TOP5攻击IP、TOP10攻击类型、攻击IP地理分布、WAF攻击趋势、入侵事件、定向攻击事件、扫描事件",
+      "category": "attribute",
+      "raw_target": "漏洞入侵分析监控指标：攻击总次数、攻击类型总数、攻击IP总数、TOP5攻击IP、TOP10攻击类型、攻击IP地理分布、WAF攻击趋势、入侵事件、定向攻击事件、扫描事件"
+    },
+    {
+      "id": "9c283d5c",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "cc攻击分析监控指标:攻击总次数、攻击峰值、肉鸡总数、top10今日被攻击界面、top10今日被攻击ip、cc攻击趋势、cc攻击统计地图",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为CC 攻击分析；监控指标为攻击总次数、攻击峰值、肉鸡总数、TOP10今日被攻击界面、TOP10今日被攻击IP、CC 攻击趋势、CC 攻击统计地图",
+      "category": "attribute",
+      "raw_target": "CC攻击分析监控指标：攻击总次数、攻击峰值、肉鸡总数、TOP10今日被攻击界面、TOP10今日被攻击IP、CC攻击趋势、CC攻击统计地图"
+    },
+    {
+      "id": "ba1eef4f",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "bot面板监控指标:请求次数及占比、bot请求次数趋势、bot访问流量趋势、动静态资源请求次数趋势、已知bot活动分析、未知bot活动分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为Bot 面板；监控指标为请求次数及占比（真人、已知合法Bot、已知恶意 Bot、未知 Bot）、Bot 请求次数趋势、Bot 访问流量趋势、动静态资源请求次数趋势、已知Bot活动分析、未知 Bot 活动分析",
+      "category": "attribute",
+      "raw_target": "Bot面板监控指标：请求次数及占比、Bot请求次数趋势、Bot访问流量趋势、动静态资源请求次数趋势、已知Bot活动分析、未知Bot活动分析"
+    },
+    {
+      "id": "a0a626d8",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "精准访问控制监控指标:命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数、规则详情列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为精准访问控制；监控指标为命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数、规则详情列表",
+      "category": "attribute",
+      "raw_target": "精准访问控制监控指标：命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数、规则详情列表"
+    },
+    {
+      "id": "4dc3bb07",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "可视化推演监控指标:实时展示waf攻击数据",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "项目为可视化推演；监控指标为实时展示 WAF 攻击数据",
+      "category": "attribute",
+      "raw_target": "可视化推演监控指标：实时展示WAF攻击数据"
+    },
+    {
+      "id": "f6332eb2",
+      "source": "统计报表",
+      "relation": "has_attribute",
+      "target": "可选时间:今天、昨天、7天、自定义30天内",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "可选时间为今天、昨天、7天、自定义30天内",
+      "category": "attribute",
+      "raw_target": "可选时间：今天、昨天、7天、自定义30天内"
+    },
+    {
+      "id": "06a391d9",
+      "source": "操作记录",
+      "relation": "has_attribute",
+      "target": "可查看web安全加速操作记录,支持起止日期、日志关键词查询,可导出记录",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "操作记录可以查看 Web 安全加速操作记录，可以通过起止日期、日志关键词查询记录，可以导出查询的记录。",
+      "category": "attribute",
+      "raw_target": "可查看Web安全加速操作记录，支持起止日期、日志关键词查询，可导出记录"
+    },
+    {
+      "id": "ddb55b4e",
+      "source": "统计报表",
+      "relation": "part_of",
+      "target": "云盾控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "登录云盾控制台，选择【云安全加速—Web 安全加速—统计报表】",
+      "category": "architecture",
+      "raw_target": "云盾控制台"
+    },
+    {
+      "id": "c0908643",
+      "source": "操作记录",
+      "relation": "part_of",
+      "target": "云盾控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf",
+      "context": "操作记录可以查看 Web 安全加速操作记录",
+      "category": "architecture",
+      "raw_target": "云盾控制台"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 3281,
+    "output_tokens": 1373,
+    "total_tokens": 4654,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7281,
+    "finish_reason": "stop"
+  }
+}

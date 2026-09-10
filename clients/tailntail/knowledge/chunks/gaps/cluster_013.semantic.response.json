@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_013",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_013_modelno_0",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the format or naming convention for the model number (e.g., alphanumeric, length, manufacturer-specific)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ModelNo' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_serialno_1",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the format or length of the serial number, and is it globally unique or only within a manufacturer?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SerialNo' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_lastcal_2",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the date format for the last calibration date, and does it include time or timezone information?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LastCal' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_duedate_3",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the date format for the due date, and is it based on a fixed interval from the last calibration or on usage hours?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DueDate' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_harmoniccurrent_4",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific test limits and frequency ranges for harmonic current testing, and which standards (e.g., IEC 61000-3-2) apply?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HarmonicCurrent' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_conductedsusceptibility_5",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the test levels, frequency ranges, and modulation types for conducted susceptibility testing, and which standards (e.g., IEC 61000-4-6) apply?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ConductedSusceptibility' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_voltageshortinterruptions_6",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific test durations, voltage reduction levels, and performance criteria for voltage short interruptions, and which standards (e.g., IEC 61000-4-29) apply?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VoltageShortInterruptions' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_powerlineconductedemissionlimi_7",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific limit values (in dBuV) for power line conducted emissions across the frequency range, and which standards (e.g., CISPR 11, CISPR 32) define them?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PowerLineConductedEmissionLimits' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_freq_8",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the unit of frequency (e.g., Hz, kHz, MHz) and the typical range used in conducted emission measurements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Freq' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_limit_9",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific limit values (in dBuV) for conducted emissions at different frequency ranges, and how do they vary by equipment class or standard?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Limit' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_quasi-peakvalue_10",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the typical measurement bandwidth and dwell time for quasi-peak detection, and how does it differ from peak detection?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Quasi-peakValue' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_averagelevel_11",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the typical measurement bandwidth and integration time for average detection, and how does it differ from quasi-peak detection?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AverageLevel' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_conductedemissionmeasurement_12",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the standard measurement setups (e.g., LISN, AMN) and frequency ranges for conducted emission measurements, and which standards (e.g., CISPR 16) apply?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ConductedEmissionMeasurement' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_disturbancepowermeasurement_13",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the measurement procedure for disturbance power, including the use of absorbing clamps, and which standards (e.g., CISPR 14) apply?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DisturbancePowerMeasurement' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_disturbancepowerlimits_14",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific limit values (in dBpW) for disturbance power across the frequency range, and how do they vary by equipment category?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DisturbancePowerLimits' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_averagevalue_15",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the difference between average value and quasi-peak value in terms of detector response and application in EMC testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AverageValue' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_householdandsimilarappliances_16",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific EMC test requirements (e.g., emission and immunity limits) for household and similar appliances, and which standards (e.g., IEC 61000-3-2, CISPR 14) apply?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Householdandsimilarappliances' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_tools_17",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific EMC test requirements for tools (e.g., power tools), and how do they differ from household appliances in terms of limits and test conditions?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Tools' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_frequencyrange_18",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the typical frequency range for conducted emission measurements (e.g., 150 kHz to 30 MHz) and for disturbance power measurements (e.g., 30 MHz to 300 MHz)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Frequencyrange' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_ratedmotorpowernotexceeding700_19",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific EMC test limits and conditions for equipment with rated motor power not exceeding 700W, and which standards define them?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Ratedmotorpowernotexceeding700W' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_ratedmotorpowerabove700wandnot_20",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific EMC test limits and conditions for equipment with rated motor power above 700W and not exceeding 1000W, and how do they differ from lower power categories?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Ratedmotorpowerabove700Wandnotexceeding1000W' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_ratedmotorpowerabove1000w_21",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the specific EMC test limits and conditions for equipment with rated motor power above 1000W, and are there additional requirements for higher power equipment?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Ratedmotorpowerabove1000W' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_quasi-peak_22",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the technical specifications of a quasi-peak detector (e.g., charge/discharge time constants, bandwidth) and how do they affect measurement results?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Quasi-peak' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_average_23",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What are the technical specifications of an average detector (e.g., integration time, bandwidth) and how do they affect measurement results compared to quasi-peak?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Average' in cluster 'cluster_013'"
+    },
+    {
+      "id": "semantic_cluster_013_dbpw_24",
+      "gap_id": "semantic_cluster_013_cluster_013",
+      "question": "What is the reference power level for dBpW (e.g., 1 picowatt), and how is it used in disturbance power measurements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'dBpW' in cluster 'cluster_013'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1291,
+    "output_tokens": 1443,
+    "total_tokens": 2734,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10531
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_017",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_017_______0",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "云安全节点具体提供哪些安全服务（如DDoS防护、WAF、CC防护等），以及它们的部署方式和性能指标（如防护带宽、并发连接数）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云安全节点' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017________1",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "源响应状态码具体包括哪些状态码（如200、404、502等），以及它们如何用于判断源站健康状态和触发防护策略？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源响应状态码' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017____________2",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "乐高松耦合分布式架构的具体组件有哪些，它们如何协同工作以实现高可用性和弹性扩展，以及该架构相比传统架构的优势是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '乐高松耦合分布式架构' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_iso_____3",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "ISO三至七层具体指OSI模型的哪些层（网络层、传输层、会话层、表示层、应用层），以及ADS如何在这些层上提供防护？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO三至七层' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_________4",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "全链路流量防御具体覆盖哪些环节（如入口、传输、源站），以及它如何与TCP防护等模块协同实现端到端防护？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路流量防御' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_ddos___5",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "DDoS攻击的主要类型（如流量型、连接型、应用型）有哪些，以及ADS如何针对不同类型进行检测和防御？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DDoS攻击' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_tcp___6",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "TCP防护具体包括哪些技术（如SYN Cookie、源认证、速率限制），以及它们如何应对TCP反射攻击和连接中断问题？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP防护' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_tcp_____7",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "TCP链接中断的常见原因有哪些（如网络拥塞、攻击导致），以及ADS如何检测和缓解这些中断以保障业务连续性？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP链接中断' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_tcp_____8",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "TCP反射攻击的典型场景（如利用SYN-ACK反射放大）有哪些，以及如何通过TCP防护模块进行有效防御？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP反射攻击' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_ackflood___9",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "ACKFlood攻击的典型特征和危害是什么，以及ADS如何通过TCP防护模块检测和缓解此类攻击？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ACKFlood攻击' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_syn-ack___10",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "SYN-ACK报文在TCP三次握手中的作用是什么，以及攻击者如何利用它进行反射攻击，防护系统如何识别和过滤恶意SYN-ACK报文？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Syn-Ack报文' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017______________11",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "客户源站自学习神经元算法的工作原理是什么，它如何学习源站正常流量特征，以及在不同业务场景下的适应性和准确性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户源站自学习神经元算法' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017______12",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "引流模块如何实现流量牵引（如通过BGP路由或DNS重定向），以及它在ADS整体架构中的位置和与其他模块的交互流程是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '引流模块' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017______13",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "黑洞模块的触发条件是什么（如流量超过阈值），以及黑洞策略如何配置（如黑洞时长、自动解封机制）以平衡防护和业务可用性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '黑洞模块' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017________14",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "检测防御模块的检测引擎如何工作，它如何综合使用GEOIP过滤、黑白名单、IP信誉库等多种技术进行攻击检测，以及误报和漏报率如何控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '检测防御模块' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_geoip___15",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "GEOIP过滤的粒度（如国家、地区）和更新频率如何，以及它如何与黑白名单等其他过滤机制协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GEOIP过滤' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017________16",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "黑白名单的维护方式（如手动添加、自动学习）和匹配规则（如IP、IP段）是什么，以及黑白名单的优先级如何设定？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '黑白名单过滤' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_ip____17",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "IP信誉库的数据来源（如威胁情报、历史攻击记录）和更新机制是什么，以及信誉评分如何影响防护决策？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IP信誉库' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017____ip___18",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "虚假源IP认证的具体技术（如反向探测、TTL分析）有哪些，以及它如何有效识别和过滤伪造源IP的攻击流量？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '虚假源IP认证' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017______19",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "会话分析主要分析哪些会话特征（如连接频率、数据包大小），以及它如何帮助识别应用层攻击（如CC攻击）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '会话分析' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_ip___20",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "IP画像的构建维度（如地理位置、历史行为、威胁情报）有哪些，以及它如何动态更新以反映IP的实时威胁状态？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IP画像' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017______21",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "威胁等级的分级标准（如高、中、低）和判定依据是什么，以及不同威胁等级如何影响防护策略（如封禁、限速）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '威胁等级' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_cc___22",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "CC攻击的典型特征（如高频请求、慢速连接）有哪些，以及ADS如何通过会话分析和IP信誉库等技术进行有效防御？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CC攻击' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_synflood___23",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "SYN Flood攻击的原理和危害是什么，以及重传认证机制如何利用TCP重传特性来过滤攻击报文？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'synflood攻击' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017______24",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "重传认证的具体实现步骤（如发送挑战包、验证重传）是什么，以及它在高并发场景下的性能开销和防护效果如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重传认证' in cluster 'cluster_017'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1454,
+    "output_tokens": 1462,
+    "total_tokens": 2916,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12094
+  }
+}

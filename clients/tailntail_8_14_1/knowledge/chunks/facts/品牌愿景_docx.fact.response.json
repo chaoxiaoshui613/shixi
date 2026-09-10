@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "5c330249",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "使命:以科技赋能养宠生活,让养宠更省心",
+      "confidence": "high",
+      "source_file": "品牌愿景.docx",
+      "context": "使命：以科技赋能养宠生活，让养宠更省心。",
+      "category": "attribute",
+      "raw_target": "使命：以科技赋能养宠生活，让养宠更省心"
+    },
+    {
+      "id": "89a3ba4d",
+      "source": "宠物智能用品品牌",
+      "relation": "has_attribute",
+      "target": "愿景:成为国内领先、用户喜爱的宠物智能用品品牌",
+      "confidence": "high",
+      "source_file": "品牌愿景.docx",
+      "context": "愿景：成为国内领先、用户喜爱的宠物智能用品品牌。",
+      "category": "attribute",
+      "raw_target": "愿景：成为国内领先、用户喜爱的宠物智能用品品牌"
+    },
+    {
+      "id": "2b540e98",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "价值观:爱宠为本,创新务实",
+      "confidence": "high",
+      "source_file": "品牌愿景.docx",
+      "context": "价值观：爱宠为本，创新务实",
+      "category": "attribute",
+      "raw_target": "价值观：爱宠为本，创新务实"
+    },
+    {
+      "id": "fff0222d",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "slogan:让养宠更省心",
+      "confidence": "high",
+      "source_file": "品牌愿景.docx",
+      "context": "Slogan 让养宠 更省心",
+      "category": "attribute",
+      "raw_target": "Slogan：让养宠更省心"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1166,
+    "output_tokens": 261,
+    "total_tokens": 1427,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2219,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_018",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_018_syncookie___0",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the specific criteria or conditions under which syncookie authentication switches between right seq and error seq modes, and what are the performance implications of each mode?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'syncookie认证' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_rightseq_1",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the exact mechanism of right seq in syncookie authentication, and how does it validate the sequence number to distinguish legitimate clients from attackers?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'rightseq' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_errorseq_2",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the exact mechanism of error seq in syncookie authentication, and how does it handle invalid sequence numbers to mitigate SYN flood attacks?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'errorseq' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_ip______3",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "How is the IP reputation database maintained and updated, and what is the typical accuracy or false positive rate of the filtering mechanism?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IP信誉库过滤' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018__ip_____4",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the default threshold values for source IP rate limiting, and how are these thresholds configured or adjusted based on attack patterns?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源IP阈值过滤' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018___cdn_5",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the total bandwidth capacity and number of edge nodes of the group CDN, and how does it ensure global coverage and redundancy?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '集团CDN' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_cdn_____6",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What types of dynamic content (e.g., API responses, personalized pages) benefit most from CDN dynamic acceleration, and what are the typical performance improvements?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CDN动态加速' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018________7",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "How do TCP anti-congestion, dynamic route selection, and content compression work together in the link optimization technology, and what are the trade-offs between them?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '链路优化技术' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018________8",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What specific techniques are included in content optimization technology (e.g., minification, image optimization), and how do they differ from link optimization?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内容优化技术' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_tcp____9",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "Which TCP congestion control algorithms (e.g., BBR, Cubic) are used in TCP anti-congestion, and how do they adapt to different network conditions?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TCP防拥塞' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018________10",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What metrics (e.g., latency, packet loss) are used in dynamic route selection, and how frequently are routes recalculated?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '动态路由选路' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018________11",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What compression algorithms (e.g., Gzip, Brotli) are supported, and what are the typical compression ratios for different content types?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内容压缩技术' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018____cache___12",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What granularity levels (e.g., URL, query parameters, headers) can be configured for cache, and how does it handle dynamic content?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精细化Cache能力' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018______13",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "How does the second-flush technology achieve global content updates within seconds, and what is the maximum propagation delay?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '秒刷技术' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018___dns_14",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "How does recursive DNS handle caching and TTL to reduce latency, and what is the typical resolution time?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '递归DNS' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018___dns_15",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the maximum number of CNAME records that can be returned, and how does authoritative DNS ensure high availability?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '权威DNS' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018_cname_16",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the limitations of CNAME records (e.g., cannot be used at zone apex), and how are they used in CDN configurations?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CNAME' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018______17",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What is the typical number of edge nodes and their geographic distribution, and how do they ensure consistent user experience globally?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘节点' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018__________18",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What types of attack data (e.g., traffic patterns, threat intelligence) are used in intelligent risk control scheduling, and how does it adapt to evolving threats?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能风控调度策略' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018______19",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the typical performance improvements (e.g., TTFB, load time) for page acceleration, and which types of websites benefit most?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '页面加速' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018______20",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the configurable parameters for cache policies (e.g., TTL, cache-control headers), and how do they interact with origin server settings?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '缓存策略' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018______21",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What are the different cache types (e.g., suffix, exact match, regex), and how do they affect cache hit ratio?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '缓存类型' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018___url_22",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "How does ignoring URL parameters affect cache hit ratio, and what are the risks of ignoring parameters that affect content?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '忽略URL' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018______23",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What specific optimizations (e.g., HTML minification, image lazy loading) are performed, and what is the average reduction in page size?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '页面优化' in cluster 'cluster_018'"
+    },
+    {
+      "id": "semantic_cluster_018______24",
+      "gap_id": "semantic_cluster_018_cluster_018",
+      "question": "What types of certificates (e.g., DV, OV, EV) are supported, and how is certificate lifecycle management (renewal, revocation) handled?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '证书管理' in cluster 'cluster_018'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1574,
+    "output_tokens": 1338,
+    "total_tokens": 2912,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9531
+  }
+}

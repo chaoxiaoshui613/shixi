@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "高防ip:depends_on:ip",
+      "source": "高防ip",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "业务使用TCP协议且没有域名，源站IP暴露在公网上频繁被攻击，有没有直接通过IP接入的高防清洗方案？",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速:depends_on:tcp协议",
+      "source": "tcp安全加速",
+      "relation": "depends_on",
+      "target": "tcp协议",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "用户场景为TCP原生客户端业务需要DDoS防护+加速",
+      "category": "relation"
+    },
+    {
+      "id": "sdk游戏盾:depends_on:ddos+cc综合防护",
+      "source": "sdk游戏盾",
+      "relation": "depends_on",
+      "target": "ddos+cc综合防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "游戏APP需要DDoS+CC综合防护",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加速:depends_on:ddos防护",
+      "source": "sdk安全加速",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "移动APP需要全球加速+ddos防护+CC防护一体化的安全防护",
+      "category": "relation"
+    },
+    {
+      "id": "sdk安全加速:depends_on:cc攻击防护",
+      "source": "sdk安全加速",
+      "relation": "depends_on",
+      "target": "cc攻击防护",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "移动APP需要全球加速+ddos防护+CC防护一体化的安全防护",
+      "category": "relation"
+    },
+    {
+      "id": "sdk接入防护:depends_on:sdk安全加速",
+      "source": "sdk接入防护",
+      "relation": "depends_on",
+      "target": "sdk安全加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "移动APP被攻击导致无法连接，需要SDK接入的安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:depends_on:ddos防护",
+      "source": "高防cdn",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "有域名的业务需要DDOS防护和CDN加速",
+      "category": "relation"
+    },
+    {
+      "id": "高防cdn:depends_on:cdn加速",
+      "source": "高防cdn",
+      "relation": "depends_on",
+      "target": "cdn加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "有域名的业务需要DDOS防护和CDN加速",
+      "category": "relation"
+    },
+    {
+      "id": "海外云主机:depends_on:边缘云",
+      "source": "海外云主机",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 28]",
+      "context": "出海业务需要海外低延迟边缘计算资源",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2195,
+    "output_tokens": 457,
+    "total_tokens": 2652,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2905,
+    "finish_reason": "stop"
+  }
+}

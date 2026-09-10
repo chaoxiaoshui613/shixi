@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "饮水机旋涡式:is_a:外观设计专利",
+      "source": "饮水机旋涡式",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "该文件为一份外观设计专利证书，授予饮水机（漩涡式）外观设计专利权",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:专利号",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利号ZL 2022 3 0044140.4，专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:申请日",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "申请日",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "申请日为2022年01月21日，专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:授权公告日",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "授权公告日为2022年04月26日，专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:专利权人",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "杨友明:depends_on:饮水机旋涡式",
+      "source": "杨友明",
+      "relation": "depends_on",
+      "target": "饮水机旋涡式",
+      "confidence": "high",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "设计人为杨友明，该专利为饮水机（漩涡式）外观设计专利",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "medium",
+      "source_file": "饮水机（旋涡式）专利.pdf",
+      "context": "东莞市优普宠爱电子科技有限公司，公司名称包含东莞，总部所在地为东莞",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 649,
+    "output_tokens": 385,
+    "total_tokens": 1034,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2844,
+    "finish_reason": "stop"
+  }
+}

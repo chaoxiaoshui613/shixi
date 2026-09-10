@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "宠物饮水机:is_a:饮水机",
+      "source": "宠物饮水机",
+      "relation": "is_a",
+      "target": "饮水机",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "宠物饮水机是饮水机的一种，属于宠物饮水设备。",
+      "category": "relation"
+    },
+    {
+      "id": "水泵:part_of:宠物饮水机",
+      "source": "水泵",
+      "relation": "part_of",
+      "target": "宠物饮水机",
+      "confidence": "high",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为用于宠物饮水机的水泵，表明水泵是宠物饮水机的组成部分。",
+      "category": "relation"
+    },
+    {
+      "id": "宠物饮水机:depends_on:水泵",
+      "source": "宠物饮水机",
+      "relation": "depends_on",
+      "target": "水泵",
+      "confidence": "medium",
+      "source_file": "部分专利与产品对应表（可对外展示）.xlsx [part 5]",
+      "context": "专利名称为用于宠物饮水机的水泵，表明宠物饮水机依赖水泵实现饮水功能。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 765,
+    "output_tokens": 320,
+    "total_tokens": 1085,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3125,
+    "finish_reason": "stop"
+  }
+}

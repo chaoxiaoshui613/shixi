@@ -1,0 +1,262 @@
+{
+  "edges": [
+    {
+      "id": "颂量itniotech:is_a:深圳市颂量科技有限公司",
+      "source": "颂量itniotech",
+      "relation": "is_a",
+      "target": "深圳市颂量科技有限公司",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "颂量ITNIO TECH 深圳市颂量科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "国际短信:part_of:颂量itniotech",
+      "source": "国际短信",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "relation"
+    },
+    {
+      "id": "国际语音:part_of:颂量itniotech",
+      "source": "国际语音",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "relation"
+    },
+    {
+      "id": "did全球虚拟号码:part_of:颂量itniotech",
+      "source": "did全球虚拟号码",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "relation"
+    },
+    {
+      "id": "云呼叫中心:part_of:颂量itniotech",
+      "source": "云呼叫中心",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "我们融合了国际短信、国际语音、DID全球虚拟号码、云呼叫中心等多个主流通讯渠道",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:云通讯",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "云通讯",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "20年云通讯行业沉淀",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:api",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "对接方式 API",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:part_of:国际短信",
+      "source": "短信验证码",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "2.1 国际短信 产品 服务特色 短信验证码 优化路由设置，让身份验证更高效",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:part_of:国际短信",
+      "source": "通知短信",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "2.1 国际短信 产品 服务特色 通知短信 在恰当的时机给客户和目标人群发送短信通知提醒",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:part_of:国际短信",
+      "source": "营销短信",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "2.1 国际短信 产品 服务特色 营销短信 多种通道精准触达目标客户群体",
+      "category": "relation"
+    },
+    {
+      "id": "双向短信:part_of:国际短信",
+      "source": "双向短信",
+      "relation": "part_of",
+      "target": "国际短信",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "2.1 国际短信 产品 服务特色 双向短信 双向消息传递，以安全、私密、双向的方式建立客户联系",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码:depends_on:api",
+      "source": "短信验证码",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "短信验证码 对接方式 API",
+      "category": "relation"
+    },
+    {
+      "id": "通知短信:depends_on:api",
+      "source": "通知短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "通知短信 对接方式 API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "营销短信:depends_on:api",
+      "source": "营销短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "营销短信 对接方式 API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "双向短信:depends_on:api",
+      "source": "双向短信",
+      "relation": "depends_on",
+      "target": "api",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "双向短信 对接方式 API/开箱即用",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:出海企业",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "出海企业",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "专注于为全球出海企业提供一站式多渠道智能验证、营销及通知解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:跨境电商",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "跨境电商",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:金融科技",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "金融科技",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:社交泛娱乐",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "社交泛娱乐",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "已为跨境电商、金融科技、社交娱乐、国际物流等行业的5,000余家企业提供服务",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:bigseller",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "bigseller",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:技威时代",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "技威时代",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "relation"
+    },
+    {
+      "id": "颂量itniotech:depends_on:澎贝数科",
+      "source": "颂量itniotech",
+      "relation": "depends_on",
+      "target": "澎贝数科",
+      "confidence": "high",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "与店小秘BigSeller、技威时代、澎贝数科PalmPay等行业知名企业都达成了合作",
+      "category": "relation"
+    },
+    {
+      "id": "语音验证码:part_of:颂量itniotech",
+      "source": "语音验证码",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "语音产品 短信验证码 营销短信 通知短信 双向短信 DID全球虚拟号码 云呼叫中心 语音验证码 语音群呼 AI语音",
+      "category": "relation"
+    },
+    {
+      "id": "语音群呼:part_of:颂量itniotech",
+      "source": "语音群呼",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "语音产品 短信验证码 营销短信 通知短信 双向短信 DID全球虚拟号码 云呼叫中心 语音验证码 语音群呼 AI语音",
+      "category": "relation"
+    },
+    {
+      "id": "ai语音:part_of:颂量itniotech",
+      "source": "ai语音",
+      "relation": "part_of",
+      "target": "颂量itniotech",
+      "confidence": "medium",
+      "source_file": "颂量ITNIO TECH-2026.05.15.pptx [part 1]",
+      "context": "语音产品 短信验证码 营销短信 通知短信 双向短信 DID全球虚拟号码 云呼叫中心 语音验证码 语音群呼 AI语音",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1382,
+    "output_tokens": 1393,
+    "total_tokens": 2775,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8172,
+    "finish_reason": "stop"
+  }
+}

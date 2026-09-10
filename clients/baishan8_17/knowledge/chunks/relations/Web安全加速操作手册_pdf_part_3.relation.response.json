@@ -1,0 +1,322 @@
+{
+  "edges": [
+    {
+      "id": "yundunweb安全防护解决方案:depends_on:替身的攻防思想",
+      "source": "yundunweb安全防护解决方案",
+      "relation": "depends_on",
+      "target": "替身的攻防思想",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "以替身的攻防思想，基于大数据、AI技术和健壮的全球网络资源，一站式解决在线业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "relation"
+    },
+    {
+      "id": "yundunweb安全防护解决方案:depends_on:大数据",
+      "source": "yundunweb安全防护解决方案",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "以替身的攻防思想，基于大数据、AI技术和健壮的全球网络资源",
+      "category": "relation"
+    },
+    {
+      "id": "yundunweb安全防护解决方案:depends_on:ai技术",
+      "source": "yundunweb安全防护解决方案",
+      "relation": "depends_on",
+      "target": "ai技术",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "以替身的攻防思想，基于大数据、AI技术和健壮的全球网络资源",
+      "category": "relation"
+    },
+    {
+      "id": "yundunweb安全防护解决方案:depends_on:黑客渗透",
+      "source": "yundunweb安全防护解决方案",
+      "relation": "depends_on",
+      "target": "黑客渗透",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "一站式解决在线业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "relation"
+    },
+    {
+      "id": "yundunweb安全防护解决方案:depends_on:爬虫bot",
+      "source": "yundunweb安全防护解决方案",
+      "relation": "depends_on",
+      "target": "爬虫bot",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "一站式解决在线业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "relation"
+    },
+    {
+      "id": "yundunweb安全防护解决方案:depends_on:ddos攻击",
+      "source": "yundunweb安全防护解决方案",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "一站式解决在线业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "relation"
+    },
+    {
+      "id": "yundunweb安全防护解决方案:depends_on:ipv4",
+      "source": "yundunweb安全防护解决方案",
+      "relation": "depends_on",
+      "target": "ipv4",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "目前方案支持IPv4/IPv6 双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "yundunweb安全防护解决方案:depends_on:ipv6",
+      "source": "yundunweb安全防护解决方案",
+      "relation": "depends_on",
+      "target": "ipv6",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "目前方案支持IPv4/IPv6 双栈自适应",
+      "category": "relation"
+    },
+    {
+      "id": "性能优化:part_of:yundunweb安全防护解决方案",
+      "source": "性能优化",
+      "relation": "part_of",
+      "target": "yundunweb安全防护解决方案",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "性能优化：前端优化、链路优化；",
+      "category": "relation"
+    },
+    {
+      "id": "协议优化:part_of:性能优化",
+      "source": "协议优化",
+      "relation": "part_of",
+      "target": "性能优化",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "移动优化：协议优化，内容优化，高效链路；",
+      "category": "relation"
+    },
+    {
+      "id": "内容优化:part_of:性能优化",
+      "source": "内容优化",
+      "relation": "part_of",
+      "target": "性能优化",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "移动优化：协议优化，内容优化，高效链路；",
+      "category": "relation"
+    },
+    {
+      "id": "统计报表:part_of:yundunweb安全防护解决方案",
+      "source": "统计报表",
+      "relation": "part_of",
+      "target": "yundunweb安全防护解决方案",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "统计报告：精细化的服务统计报表，提供原始日志下载；",
+      "category": "relation"
+    },
+    {
+      "id": "带宽峰值:part_of:yundunweb安全防护解决方案",
+      "source": "带宽峰值",
+      "relation": "part_of",
+      "target": "yundunweb安全防护解决方案",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "免费 5Mbps/月的带宽峰值，不限流量，节点根据网站信誉度分配；",
+      "category": "relation"
+    },
+    {
+      "id": "节点:depends_on:网站快照",
+      "source": "节点",
+      "relation": "depends_on",
+      "target": "网站快照",
+      "confidence": "low",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "节点根据网站信誉度分配；",
+      "category": "relation"
+    },
+    {
+      "id": "ai+语义+智能规则多引擎:depends_on:定向威胁诱捕",
+      "source": "ai+语义+智能规则多引擎",
+      "relation": "depends_on",
+      "target": "定向威胁诱捕",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "AI+语义+智能规则多引擎驱动，支持定向威胁诱捕；",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:part_of:yundunweb安全防护解决方案",
+      "source": "网站快照",
+      "relation": "part_of",
+      "target": "yundunweb安全防护解决方案",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "网站快照，内容防篡改，多次大型网络安保无一被黑；",
+      "category": "relation"
+    },
+    {
+      "id": "内容防篡改:part_of:yundunweb安全防护解决方案",
+      "source": "内容防篡改",
+      "relation": "part_of",
+      "target": "yundunweb安全防护解决方案",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "网站快照，内容防篡改，多次大型网络安保无一被黑；",
+      "category": "relation"
+    },
+    {
+      "id": "bot风险管理:part_of:yundunweb安全防护解决方案",
+      "source": "bot风险管理",
+      "relation": "part_of",
+      "target": "yundunweb安全防护解决方案",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "Bot风险管理、智能人机识别、精细化访问控制；",
+      "category": "relation"
+    },
+    {
+      "id": "智能人机识别:part_of:yundunweb安全防护解决方案",
+      "source": "智能人机识别",
+      "relation": "part_of",
+      "target": "yundunweb安全防护解决方案",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "Bot风险管理、智能人机识别、精细化访问控制；",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:part_of:yundunweb安全防护解决方案",
+      "source": "精细化访问控制",
+      "relation": "part_of",
+      "target": "yundunweb安全防护解决方案",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "Bot风险管理、智能人机识别、精细化访问控制；",
+      "category": "relation"
+    },
+    {
+      "id": "添加网站:part_of:web安全加速",
+      "source": "添加网站",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "将网站快速接入 Web 安全加速，具体步骤如下：4.1.1. 添加网站",
+      "category": "relation"
+    },
+    {
+      "id": "云盾控制台:part_of:上海云盾",
+      "source": "云盾控制台",
+      "relation": "part_of",
+      "target": "上海云盾",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "登录上海云盾控制台，选择【云安全加速--Web 安全加速—业务列表】，点击【添加网站】按钮",
+      "category": "relation"
+    },
+    {
+      "id": "业务列表:part_of:云盾控制台",
+      "source": "业务列表",
+      "relation": "part_of",
+      "target": "云盾控制台",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "选择【云安全加速--Web 安全加速—业务列表】",
+      "category": "relation"
+    },
+    {
+      "id": "添加网站:depends_on:域名",
+      "source": "添加网站",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "点击【添加网站】按钮，在弹出的窗口中输入域名，点击添加按钮；",
+      "category": "relation"
+    },
+    {
+      "id": "加速域名:is_a:域名",
+      "source": "加速域名",
+      "relation": "is_a",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "加速域名说明：支持泛域名添加，添加后将实现对其所有次级域名加速的效果；",
+      "category": "relation"
+    },
+    {
+      "id": "泛域名:is_a:加速域名",
+      "source": "泛域名",
+      "relation": "is_a",
+      "target": "加速域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "支持泛域名添加，添加后将实现对其所有次级域名加速的效果；",
+      "category": "relation"
+    },
+    {
+      "id": "泛域名:depends_on:子域名",
+      "source": "泛域名",
+      "relation": "depends_on",
+      "target": "子域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "支持泛域名添加，添加后将实现对其所有次级域名加速的效果；",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速体验版套餐:is_a:web安全加速",
+      "source": "web安全加速体验版套餐",
+      "relation": "is_a",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "Web 安全加速体验版套餐支持添加域名无限制，但功能配置模块有限；",
+      "category": "relation"
+    },
+    {
+      "id": "主域名:part_of:web安全加速",
+      "source": "主域名",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "Web安全加速付费版套餐默认仅能添加 10个域名（1 个主域名、9 个子域名）",
+      "category": "relation"
+    },
+    {
+      "id": "子域名:part_of:web安全加速",
+      "source": "子域名",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "Web安全加速付费版套餐默认仅能添加 10个域名（1 个主域名、9 个子域名）",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速体验版套餐:competes_with:web安全加速",
+      "source": "web安全加速体验版套餐",
+      "relation": "competes_with",
+      "target": "web安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 3]",
+      "context": "Web 安全加速体验版套餐支持添加域名无限制，但功能配置模块有限；Web安全加速付费版套餐默认仅能添加 10个域名（1 个主域名、9 个子域名），但支持更多功能配置；",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2023,
+    "output_tokens": 1764,
+    "total_tokens": 3787,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8015,
+    "finish_reason": "stop"
+  }
+}

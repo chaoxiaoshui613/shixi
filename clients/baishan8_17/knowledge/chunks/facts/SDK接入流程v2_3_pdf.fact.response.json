@@ -1,0 +1,287 @@
+{
+  "edges": [
+    {
+      "id": "3f081ddf",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "业务服务器ip未在公网解析暴露",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "注意：业务服务器 IP 必须未在公网上解析暴露过，无法通过解析获取，最好是能跟其他的业务隔离开",
+      "category": "requirement",
+      "raw_target": "业务服务器IP未在公网解析暴露"
+    },
+    {
+      "id": "a4ad079c",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "轮询",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端 IP回源IP 固定为一个。",
+      "category": "capability",
+      "raw_target": "轮询"
+    },
+    {
+      "id": "2aa452c1",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "ip哈希",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "【负载均衡模式】：轮询、多个源的情况下，回源负载均衡；IP哈希，同一个客户端 IP回源IP 固定为一个。",
+      "category": "capability",
+      "raw_target": "IP哈希"
+    },
+    {
+      "id": "b107ccf0",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "域名+端口转发",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "控制台转发规则配置方式分为两种：2） 域名+端口转发",
+      "category": "capability",
+      "raw_target": "域名+端口转发"
+    },
+    {
+      "id": "6b75bd01",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "调用init接口初始化",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用 init 接口初始化，传入参数 accesskey、UUID（两个参数必填，必须调用）。客户端启动后尽快初始化，且初始化一次就好。",
+      "category": "requirement",
+      "raw_target": "调用init接口初始化"
+    },
+    {
+      "id": "aa06a1f6",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "调用getserveripandport接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "调用 getServerIPAndPort 接口获取本地代理 IP 以及端口（必须调用）。",
+      "category": "requirement",
+      "raw_target": "调用getServerIPAndPort接口"
+    },
+    {
+      "id": "1f7741a6",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "x-forwarded-for",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "通过 HTTP 协议中请求头 X-Forwarded-For 或者 TCP 中封装到业务数据回源。",
+      "category": "capability",
+      "raw_target": "X-Forwarded-For"
+    },
+    {
+      "id": "01b7e26a",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "每次请求重新调用getserveripandport",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "安卓、IOS、PC 端，不论 http、tcp、websocket 每次发起请求 、 断线重连以及都要重新调用 getServerIPAndPort，不可以缓存之前的返回结果。",
+      "category": "requirement",
+      "raw_target": "每次请求重新调用getServerIPAndPort"
+    },
+    {
+      "id": "274a7548",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "设置请求头host为真实业务域名",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "向本地代理发起 HTTP 请求时，需要设置请求头中的 host 为真实的业务域名",
+      "category": "requirement",
+      "raw_target": "设置请求头host为真实业务域名"
+    },
+    {
+      "id": "8604b28e",
+      "source": "安全加速sdk",
+      "relation": "prevents",
+      "target": "证书校验",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "SDK 不支持证书校验，https 的请求需要取消证书校验。",
+      "category": "capability",
+      "raw_target": "证书校验"
+    },
+    {
+      "id": "fe9dd7e1",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "armeabi",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "SDK 端提供 armeabi ， armeabi-v7a ， x86.这三个可以兼容所有安卓设备",
+      "category": "capability",
+      "raw_target": "armeabi"
+    },
+    {
+      "id": "df8218eb",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "armeabi-v7a",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "SDK 端提供 armeabi ， armeabi-v7a ， x86.这三个可以兼容所有安卓设备",
+      "category": "capability",
+      "raw_target": "armeabi-v7a"
+    },
+    {
+      "id": "f854618d",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "x86",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "SDK 端提供 armeabi ， armeabi-v7a ， x86.这三个可以兼容所有安卓设备",
+      "category": "capability",
+      "raw_target": "X86"
+    },
+    {
+      "id": "02e2a4fb",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "封禁模拟器",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "支持封禁模拟器，默认为允许，有需求联系技术配置或者登陆控制台配置精准访问控制",
+      "category": "capability",
+      "raw_target": "封禁模拟器"
+    },
+    {
+      "id": "IOSSDK--93c412f1",
+      "source": "iossdk",
+      "relation": "provides",
+      "target": "framework",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "ios 我们提供了.a 和framework，集成其中之一即可。",
+      "category": "capability",
+      "raw_target": "framework"
+    },
+    {
+      "id": "IOSSDK--c2db2073",
+      "source": "iossdk",
+      "relation": "provides",
+      "target": ".a",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "ios 我们提供了.a 和framework，集成其中之一即可。",
+      "category": "capability",
+      "raw_target": ".a"
+    },
+    {
+      "id": "14ae2d34",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "心跳机制通过业务层面判断",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "心跳机制：心跳机制要通过业务层面做判断，接入 sdk 后，业务数据走的是 TCP 转发，单纯看网络连通性并不准确",
+      "category": "requirement",
+      "raw_target": "心跳机制通过业务层面判断"
+    },
+    {
+      "id": "30228490",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "客户端网络处理健壮",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "客户端的网络处理需更健壮，在网络层异常时（异常断开断开或者超时），不能直接掉线或者异常闪退，应尽快重连重试",
+      "category": "requirement",
+      "raw_target": "客户端网络处理健壮"
+    },
+    {
+      "id": "7900e4de",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "关闭源安全策略",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "SDK节点较多且会不定期变动，建议关闭源安全策略。",
+      "category": "requirement",
+      "raw_target": "关闭源安全策略"
+    },
+    {
+      "id": "SDK_jar_--785dbffe",
+      "source": "sdk的jar包",
+      "relation": "requires",
+      "target": "不进行java代码混淆",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "如果 Android 项目做了 java 代码混淆，请确保不要混淆 SDK 的 jar 包，否则应用启动时会异常。",
+      "category": "requirement",
+      "raw_target": "不进行java代码混淆"
+    },
+    {
+      "id": "465fa1f7",
+      "source": "安全加速sdk",
+      "relation": "supports",
+      "target": "android_4.1及以上",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "运行环境:Android 4.1 及以上系统版本",
+      "category": "capability",
+      "raw_target": "Android 4.1及以上"
+    },
+    {
+      "id": "IOSSDK--216a291c",
+      "source": "iossdk",
+      "relation": "supports",
+      "target": "ios_8.0及以上",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "运行环境：iOS 8.0 及以上系统版本。",
+      "category": "capability",
+      "raw_target": "iOS 8.0及以上"
+    },
+    {
+      "id": "WindowsSDK--a2bd7927",
+      "source": "windowssdk",
+      "relation": "supports",
+      "target": "xp及以上操作系统",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "运行环境：XP 以及XP 以上的操作系统。",
+      "category": "capability",
+      "raw_target": "XP及以上操作系统"
+    },
+    {
+      "id": "217ac538",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "集成验收测试",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "四．集成验收 1、客户端抓包分析，源 IP 是否暴露。",
+      "category": "requirement",
+      "raw_target": "集成验收测试"
+    },
+    {
+      "id": "305002bd",
+      "source": "安全加速sdk",
+      "relation": "requires",
+      "target": "灰度测试2~3天",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf",
+      "context": "业务上线前测试，建议上线前多做测试，可灰度测试2~3 天，再进行全局更新。",
+      "category": "requirement",
+      "raw_target": "灰度测试2~3天"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 5009,
+    "output_tokens": 1926,
+    "total_tokens": 6935,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9327,
+    "finish_reason": "stop"
+  }
+}

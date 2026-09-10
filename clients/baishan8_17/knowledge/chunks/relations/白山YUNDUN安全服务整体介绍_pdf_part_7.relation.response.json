@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "cc攻击:is_a:cc",
+      "source": "cc攻击",
+      "relation": "is_a",
+      "target": "cc",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 7]",
+      "context": "攻击类型为CC攻击；攻击描述为连接请求服务器资源耗尽",
+      "category": "relation"
+    },
+    {
+      "id": "ddos攻击:is_a:拒绝服务攻击",
+      "source": "ddos攻击",
+      "relation": "is_a",
+      "target": "拒绝服务攻击",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 7]",
+      "context": "DDOS攻击 通过流量进行分布式攻击",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击:is_a:拒绝服务攻击",
+      "source": "cc攻击",
+      "relation": "is_a",
+      "target": "拒绝服务攻击",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 7]",
+      "context": "CC攻击 连接请求服务器资源耗尽",
+      "category": "relation"
+    },
+    {
+      "id": "网站入侵:depends_on:0day漏洞",
+      "source": "网站入侵",
+      "relation": "depends_on",
+      "target": "0day漏洞",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 7]",
+      "context": "挖掘到1个0DAY漏洞，可通过代码执行获取服务器权限",
+      "category": "relation"
+    },
+    {
+      "id": "应急演练服务:enhances:网络安全",
+      "source": "应急演练服务",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 7]",
+      "context": "组织应急演练服务。模拟网络攻防场景，帮助安全人员了解常见的攻防流程，提高操作人员应急处理能力",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1353,
+    "output_tokens": 241,
+    "total_tokens": 1594,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1781,
+    "finish_reason": "stop"
+  }
+}

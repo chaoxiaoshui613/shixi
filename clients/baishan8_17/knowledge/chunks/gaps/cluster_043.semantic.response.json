@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_043",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_043__________0",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "渗透测试实施规范具体包含哪些阶段和步骤？例如，是否包括前期沟通、信息收集、漏洞扫描、漏洞验证、报告编写和复测等环节？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渗透测试实施规范' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_______1",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "保密性原则在渗透测试中的具体实施要求是什么？例如，是否要求签署保密协议、限制测试数据的使用范围、以及测试后销毁敏感信息？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '保密性原则' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_______2",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "标准性原则具体遵循哪些行业标准或框架？例如，是否参考PTES、OWASP Testing Guide或ISO 27001等标准？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '标准性原则' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_______3",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "规范性原则在渗透测试操作中的具体体现是什么？例如，是否要求使用标准化的测试流程、工具和文档模板？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '规范性原则' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_______4",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "可控性原则如何确保测试过程的可控性？例如，是否要求制定详细的测试计划、设置测试边界、以及实时监控测试活动？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可控性原则' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_______5",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "整体性原则在渗透测试中如何应用？例如，是否要求从整体安全角度评估漏洞的关联影响，而不仅仅关注单个漏洞？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '整体性原则' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________6",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "最小影响原则的具体实施措施有哪些？例如，是否要求使用非破坏性测试技术、在业务低峰期进行测试、以及准备应急回滚方案？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '最小影响原则' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043______7",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "渗透测试中针对不同操作系统（如Windows、Linux、Unix）的测试重点和方法有何不同？例如，是否包含特定系统的漏洞利用和权限提升技术？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '操作系统' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043______8",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "渗透测试中针对网络设备（如路由器、交换机、防火墙）的测试内容有哪些？例如，是否包括配置审计、固件漏洞检测和访问控制测试？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络设备' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_shell_9",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "在渗透测试中，获取shell后通常执行哪些操作？例如，是否包括权限提升、横向移动、数据收集和持久化控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'shell' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043______10",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "项目经理在渗透测试项目中的具体职责是什么？例如，是否负责制定项目计划、协调资源、管理进度和与客户沟通？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '项目经理' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_________11",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "渗透测试工程师需要具备哪些核心技能和资质？例如，是否要求熟悉常见漏洞利用技术、掌握多种测试工具、以及持有相关认证（如OSCP、CEH）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渗透测试工程师' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________12",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "漏洞复核专家在渗透测试中的具体工作流程是什么？例如，是否负责验证漏洞的真实性、评估修复措施的有效性，并出具复核报告？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞复核专家' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________13",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "渗透测试用例通常包含哪些要素？例如，是否包括测试目标、前置条件、测试步骤、预期结果和实际结果？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '渗透测试用例' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________14",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "远程溢出攻击的常见利用方式和防护措施有哪些？例如，是否包括栈溢出、堆溢出和格式化字符串漏洞的利用？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '远程溢出攻击' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________15",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "渗透测试中如何评估拒绝服务攻击的影响？例如，是否包括测试系统在资源耗尽情况下的恢复能力，以及是否使用DDoS模拟工具？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '拒绝服务攻击' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________16",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "主机安全检测通常覆盖哪些方面？例如，是否包括操作系统漏洞、服务配置、补丁管理和恶意软件检测？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '主机安全检测' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________17",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "主机漏洞扫描工具（如Nessus、OpenVAS）的典型配置和扫描策略是什么？例如，是否包括认证扫描和未认证扫描的区别？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '主机漏洞扫描' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_________18",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "远程缓冲区溢出漏洞的利用条件和技术细节是什么？例如，是否涉及内存布局、ASLR/DEP绕过和shellcode注入？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '远程缓冲区溢出' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_____19",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "弱口令检测的常见方法和工具是什么？例如，是否使用字典攻击、暴力破解或密码喷洒技术？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '弱口令' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________20",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "网络安全检测的测试范围包括哪些？例如，是否包括网络架构安全、访问控制列表、VPN配置和无线网络安全？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络安全检测' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043__________21",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "网络设备漏洞扫描的常见工具和注意事项有哪些？例如，是否使用专门的扫描器（如Nmap、Nexpose）以及如何避免影响设备稳定性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络设备漏洞扫描' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043________22",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "数据安全检测的测试重点是什么？例如，是否包括数据加密、访问控制、数据脱敏和备份恢复机制？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据安全检测' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043_________23",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "数据库漏洞扫描的常见工具和测试项有哪些？例如，是否包括SQL注入、权限配置、补丁管理和审计日志检查？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据库漏洞扫描' in cluster 'cluster_043'"
+    },
+    {
+      "id": "semantic_cluster_043__________24",
+      "gap_id": "semantic_cluster_043_cluster_043",
+      "question": "如何检测敏感数据明文传输问题？例如，是否使用流量分析工具（如Wireshark）检查HTTP、FTP等协议中的敏感信息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感数据明文传输' in cluster 'cluster_043'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1279,
+    "output_tokens": 1420,
+    "total_tokens": 2699,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10407
+  }
+}

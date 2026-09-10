@@ -1,0 +1,254 @@
+{
+  "edges": [
+    {
+      "id": "666992b2",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "渗透测试服务",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "白山云渗透测试服务技术白皮书",
+      "category": "capability",
+      "raw_target": "渗透测试服务"
+    },
+    {
+      "id": "b6598dab",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "安全渗透测试报告",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "通过对服务结果综合分析，统一输出《安全渗透测试报告》。",
+      "category": "capability",
+      "raw_target": "安全渗透测试报告"
+    },
+    {
+      "id": "e2b4f606",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "自研owasp标准web扫描器",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "白山云 Web 扫描器 白山云自研OWASP 标准web 扫描器",
+      "category": "attribute",
+      "raw_target": "自研OWASP标准web扫描器"
+    },
+    {
+      "id": "89d3c1ef",
+      "source": "白山云web扫描器",
+      "relation": "complies_with",
+      "target": "owasp",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "白山云 Web 扫描器 白山云自研OWASP 标准web 扫描器",
+      "category": "compliance",
+      "raw_target": "OWASP"
+    },
+    {
+      "id": "4a0837d2",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "nessus",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为Nessus；官方地址为http://www.tenable.com/。",
+      "category": "use_case",
+      "raw_target": "Nessus"
+    },
+    {
+      "id": "230376de",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "nmap",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为Nmap；官方地址为http://nmap.org/。",
+      "category": "use_case",
+      "raw_target": "Nmap"
+    },
+    {
+      "id": "4b9273df",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "httprecon",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为httprecon；官方地址为http://www.computec.ch/projekte/httprecon/。",
+      "category": "use_case",
+      "raw_target": "httprecon"
+    },
+    {
+      "id": "0a5f3d33",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "nikto",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为nikto；官方地址为http://cirt.net/nikto2。",
+      "category": "use_case",
+      "raw_target": "nikto"
+    },
+    {
+      "id": "a29114db",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "awvs",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为AWVS；官方地址为https://www.acunetix.com/vulnerability-scanner/download。",
+      "category": "use_case",
+      "raw_target": "AWVS"
+    },
+    {
+      "id": "c733a04f",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "nc",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为NC；官方地址为http://joncraton.org/files/nc111nt.zip。",
+      "category": "use_case",
+      "raw_target": "NC"
+    },
+    {
+      "id": "2d91b512",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "sqlmap",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为Sqlmap；官方地址为http://sqlmap.org/。",
+      "category": "use_case",
+      "raw_target": "Sqlmap"
+    },
+    {
+      "id": "bdcec464",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "metasploit",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为Metasploit；官方地址为http://www.metasploit.com/。",
+      "category": "use_case",
+      "raw_target": "Metasploit"
+    },
+    {
+      "id": "717a22c5",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "powersploit",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为PowerSploit；官方地址为https://github.com/mattifestation/PowerSploit。",
+      "category": "use_case",
+      "raw_target": "PowerSploit"
+    },
+    {
+      "id": "66e41144",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "hydra",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为Hydra；官方地址为http://freeworld.thc.org/thc-hydra/。",
+      "category": "use_case",
+      "raw_target": "Hydra"
+    },
+    {
+      "id": "4cb0e510",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "johntheripper",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为John the Ripper；官方地址为http://www.openwall.com/john/。",
+      "category": "use_case",
+      "raw_target": "JohntheRipper"
+    },
+    {
+      "id": "e24010ad",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "mimikatz",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为mimikatz；官方地址为http://blog.gentilkiwi.com/mimikatz。",
+      "category": "use_case",
+      "raw_target": "mimikatz"
+    },
+    {
+      "id": "3da7732f",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "burpsuite",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为BurpSuite；官方地址为http://portswigger.net/burp/。",
+      "category": "use_case",
+      "raw_target": "BurpSuite"
+    },
+    {
+      "id": "29b2f5ea",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "owaspzap",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为OWASP ZAP；官方地址为https://github.com/zaproxy/zaproxy/wiki/Downloads。",
+      "category": "use_case",
+      "raw_target": "OWASPZAP"
+    },
+    {
+      "id": "71a46d4a",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "fiddler",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为Fiddler；官方地址为http://www.fiddler2.com/fiddler2/。",
+      "category": "use_case",
+      "raw_target": "Fiddler"
+    },
+    {
+      "id": "3cc105d8",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "perl",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为Perl；官方地址为http://www.perl.org/。",
+      "category": "use_case",
+      "raw_target": "Perl"
+    },
+    {
+      "id": "370dcc57",
+      "source": "渗透测试",
+      "relation": "uses",
+      "target": "白山云web扫描器",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "工具名称为白山云 Web 扫描器；官方地址为白山云自研OWASP 标准web 扫描器。",
+      "category": "use_case",
+      "raw_target": "白山云Web扫描器"
+    },
+    {
+      "id": "ce40b659",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "服务输出包括安全渗透测试报告",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf",
+      "context": "通过对服务结果综合分析，统一输出《安全渗透测试报告》。",
+      "category": "attribute",
+      "raw_target": "服务输出包括安全渗透测试报告"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 6771,
+    "output_tokens": 1567,
+    "total_tokens": 8338,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7765,
+    "finish_reason": "stop"
+  }
+}

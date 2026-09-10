@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "175298f0",
+      "source": "一种可旋转排污的宠物饮水器",
+      "relation": "part_of",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种可旋转排污的宠物饮水器”",
+      "category": "architecture"
+    },
+    {
+      "id": "94629e5a",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "专利号_zl_2022_2_0381298.5",
+      "confidence": "high",
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "compliance"
+    },
+    {
+      "id": "66dc7d8f",
+      "source": "一种可旋转排污的宠物饮水器",
+      "relation": "has_capability",
+      "target": "可旋转排污",
+      "confidence": "high",
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "context": "专利名称为“一种可旋转排污的宠物饮水器”",
+      "category": "capability"
+    },
+    {
+      "id": "1342cf84",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_contact",
+      "target": "专利号:zl_2022_2_0381298.5",
+      "confidence": "high",
+      "source_file": "一种可旋转排污的宠物饮水器.pdf",
+      "context": "专利号ZL 2022 2 0381298.5",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1108,
+    "output_tokens": 309,
+    "total_tokens": 1417,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3375,
+    "finish_reason": "stop"
+  }
+}

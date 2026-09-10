@@ -1,0 +1,332 @@
+{
+  "edges": [
+    {
+      "id": "网络钓鱼攻击侦测服务:depends_on:基线检查",
+      "source": "网络钓鱼攻击侦测服务",
+      "relation": "depends_on",
+      "target": "基线检查",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。",
+      "category": "relation"
+    },
+    {
+      "id": "网络钓鱼攻击侦测服务:depends_on:日志审计",
+      "source": "网络钓鱼攻击侦测服务",
+      "relation": "depends_on",
+      "target": "日志审计",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。",
+      "category": "relation"
+    },
+    {
+      "id": "网络钓鱼攻击侦测服务:depends_on:暴露面梳理",
+      "source": "网络钓鱼攻击侦测服务",
+      "relation": "depends_on",
+      "target": "暴露面梳理",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。",
+      "category": "relation"
+    },
+    {
+      "id": "网络钓鱼攻击侦测服务:depends_on:漏洞发现",
+      "source": "网络钓鱼攻击侦测服务",
+      "relation": "depends_on",
+      "target": "漏洞发现",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "针对客户业务服务进行安全检查，包括基线检查、日志审计、暴露面梳理、漏洞发现。",
+      "category": "relation"
+    },
+    {
+      "id": "网络钓鱼攻击侦测服务:enhances:安全加固",
+      "source": "网络钓鱼攻击侦测服务",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "通过安全巡检，帮助客户进行安全加固",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检&加固服务:depends_on:日志审计",
+      "source": "安全巡检&加固服务",
+      "relation": "depends_on",
+      "target": "日志审计",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "安全巡检&加固服务 日志审计 安全事件处理/潜在威胁识别分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检&加固服务:depends_on:攻击面梳理",
+      "source": "安全巡检&加固服务",
+      "relation": "depends_on",
+      "target": "攻击面梳理",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "攻击面梳理 安全问题整改加固",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检&加固服务:depends_on:安全扫描",
+      "source": "安全巡检&加固服务",
+      "relation": "depends_on",
+      "target": "安全扫描",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "安全扫描 Web扫描 / 主机扫描 / 端口探测",
+      "category": "relation"
+    },
+    {
+      "id": "安全巡检&加固服务:enhances:安全加固",
+      "source": "安全巡检&加固服务",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "安全问题整改加固",
+      "category": "relation"
+    },
+    {
+      "id": "攻防演练:enhances:应急响应能力",
+      "source": "攻防演练",
+      "relation": "enhances",
+      "target": "应急响应能力",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "模拟攻击行为，检验企业信息系统安全性能和应急响应能力的服务，通过针对性的测试和演练，有效提高企业的安全防御和应对能力",
+      "category": "relation"
+    },
+    {
+      "id": "攻防演练:enhances:安全防御",
+      "source": "攻防演练",
+      "relation": "enhances",
+      "target": "安全防御",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "模拟攻击行为，检验企业信息系统安全性能和应急响应能力的服务，通过针对性的测试和演练，有效提高企业的安全防御和应对能力",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:黑客攻击",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "黑客攻击",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:网站篡改",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "网站篡改",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:勒索病毒",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "勒索病毒",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "重要时期（HVV、重要会议、节假日等）提供全周期的保障服务。防止黑客攻击入侵、网站篡改、感染勒索病毒等安全事件发生",
+      "category": "relation"
+    },
+    {
+      "id": "资产评估:depends_on:漏洞扫描",
+      "source": "资产评估",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "多维度风险评估，重点开展资产梳理、漏洞扫描、基线检查、渗透测试等，减少安全隐患",
+      "category": "relation"
+    },
+    {
+      "id": "资产评估:depends_on:基线检查",
+      "source": "资产评估",
+      "relation": "depends_on",
+      "target": "基线检查",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "多维度风险评估，重点开展资产梳理、漏洞扫描、基线检查、渗透测试等，减少安全隐患",
+      "category": "relation"
+    },
+    {
+      "id": "资产评估:depends_on:渗透测试",
+      "source": "资产评估",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "多维度风险评估，重点开展资产梳理、漏洞扫描、基线检查、渗透测试等，减少安全隐患",
+      "category": "relation"
+    },
+    {
+      "id": "应急演练:depends_on:红蓝对抗",
+      "source": "应急演练",
+      "relation": "depends_on",
+      "target": "红蓝对抗",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "支持定制化的红蓝对抗，发现重保的安全不足之处，及时加固处理",
+      "category": "relation"
+    },
+    {
+      "id": "应急演练:enhances:安全加固",
+      "source": "应急演练",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "支持定制化的红蓝对抗，发现重保的安全不足之处，及时加固处理",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:cc",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "cc",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "CC/DDos防御",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:ddos攻击",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "CC/DDos防御",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:威胁态势感知",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "威胁态势感知",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "威胁态势感知，主动防御",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:备源保护",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "备源保护",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "备源保护",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:应急响应",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "资深专家实时应急响应",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:域名",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "每日域名巡检",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:防护策略",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "防护策略",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "实时调优防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "重保:depends_on:攻防演练",
+      "source": "重保",
+      "relation": "depends_on",
+      "target": "攻防演练",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "专家组织攻防演练、回溯总结，回湖事前事中各环节，形成服务报告",
+      "category": "relation"
+    },
+    {
+      "id": "安全交付团队:part_of:安全专家团队",
+      "source": "安全交付团队",
+      "relation": "part_of",
+      "target": "安全专家团队",
+      "confidence": "low",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "安全交付团队、安全监测团队、安全专家团队、应急处置团队，实时调优防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "安全监测团队:part_of:安全专家团队",
+      "source": "安全监测团队",
+      "relation": "part_of",
+      "target": "安全专家团队",
+      "confidence": "low",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "安全交付团队、安全监测团队、安全专家团队、应急处置团队，实时调优防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "应急处置团队:part_of:安全专家团队",
+      "source": "应急处置团队",
+      "relation": "part_of",
+      "target": "安全专家团队",
+      "confidence": "low",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "安全交付团队、安全监测团队、安全专家团队、应急处置团队，实时调优防护策略",
+      "category": "relation"
+    },
+    {
+      "id": "应急响应:depends_on:黑客攻击",
+      "source": "应急响应",
+      "relation": "depends_on",
+      "target": "黑客攻击",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "在系统遭到黑客攻击时，安全技术专家帮助客户进行紧急响应处理，阻止黑客非法攻击，抑制事件的影响扩散",
+      "category": "relation"
+    },
+    {
+      "id": "应急预案:depends_on:应急演练",
+      "source": "应急预案",
+      "relation": "depends_on",
+      "target": "应急演练",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 5]",
+      "context": "对应急预案进行演练，验证预案的有效性，锻炼内外部组织和人员的应急机制",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1849,
+    "output_tokens": 1637,
+    "total_tokens": 3486,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7108,
+    "finish_reason": "stop"
+  }
+}

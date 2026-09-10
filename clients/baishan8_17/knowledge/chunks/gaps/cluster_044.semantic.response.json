@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_044",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_044______0",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "如何量化评估安全意识水平，例如通过哪些具体指标或评分体系来衡量个人或组织的安全意识强弱？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全意识' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044________1",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "安全意识检测通常采用哪些具体的社会工程攻击手段（如钓鱼邮件、电话诈骗、USB诱饵），以及如何设计这些测试以避免对业务造成实际损害？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全意识检测' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_______2",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "数据库信息具体包含哪些内容，例如数据库类型、版本、表结构、敏感数据分布，以及这些信息如何被攻击者利用？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据库信息' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044______3",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "站点结构通常包括哪些关键元素（如目录层级、URL模式、动态参数），以及爬虫程序如何解析这些结构来发现隐藏或未链接的页面？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '站点结构' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044______4",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "爬虫程序有哪些常见的技术实现方式（如广度优先、深度优先、基于URL模式），以及如何应对反爬虫机制（如robots.txt、频率限制）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '爬虫程序' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044________5",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "口令猜解技术有哪些具体方法（如字典攻击、暴力破解、彩虹表），以及如何评估不同协议下口令猜解的效率和成功率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '口令猜解技术' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_smb_cifs_6",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "SMB/CIFS协议在口令猜解中通常利用哪些漏洞或配置弱点（如空会话、弱口令策略），以及如何检测和防护此类攻击？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'smb/cifs' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_telnet_7",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "TELNET协议在口令猜解中面临哪些固有安全风险（如明文传输），以及有哪些替代方案或加固措施可以降低风险？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'telnet' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_terminalservice_8",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "TerminalService（远程桌面服务）在口令猜解中常被利用的配置弱点有哪些（如默认端口、弱加密），以及如何通过策略限制暴力破解？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'terminalservice' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_httpform_9",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "HTTPForm认证在口令猜解中如何应对验证码、CSRF令牌等防护机制，以及攻击者通常采用哪些绕过技术？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'httpform' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_xssworm_10",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "XSSWorm的传播机制是什么（如利用存储型XSS自动复制），以及它如何利用社交网络或Web应用的用户交互进行扩散？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'xssworm' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_ldap___11",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "LDAP注入攻击通常针对哪些LDAP查询结构（如过滤器、DN），以及如何通过输入验证和参数化查询进行防御？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ldap注入' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_xpath___12",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "XPath注入攻击如何利用XML数据的查询逻辑，以及有哪些具体的攻击载荷示例和检测方法？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'xpath注入' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044________13",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "系统命令注入通常发生在哪些应用场景（如文件处理、网络工具），以及如何通过输入白名单和命令参数化来防止？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '系统命令注入' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044________14",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "不安全的配置具体包括哪些常见类型（如默认凭证、错误消息泄露、目录列表），以及如何通过安全基线检查来识别？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '不安全的配置' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044________15",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "反序列化漏洞在哪些编程语言和框架中常见（如Java、PHP、Python），以及攻击者如何利用它实现远程代码执行？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反序列化漏洞' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_____16",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "注入类漏洞的通用特征是什么（如未过滤用户输入、拼接查询），以及如何通过统一的安全编码实践来预防？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '注入类' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044______17",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "逻辑权限漏洞通常源于哪些业务逻辑缺陷（如水平越权、垂直越权），以及如何通过访问控制矩阵和会话管理来修复？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '逻辑权限' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044__________18",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "用户密码重置流程中常见的漏洞有哪些（如验证码可预测、令牌泄露），以及如何设计安全的密码重置机制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '用户密码重置漏洞' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_cors_________19",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "CORS配置不当具体指哪些情况（如允许任意来源、反射Origin），以及攻击者如何利用它窃取敏感数据？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cors跨域共享设置不严' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044______20",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "链接注入攻击通常利用哪些输入点（如URL参数、重定向），以及如何通过URL验证和输出编码来防御？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '链接注入' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044______21",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "重放漏洞在哪些协议或应用中常见（如HTTP请求、API调用），以及如何通过时间戳、随机数和会话绑定来防止？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '重放漏洞' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044____xss_22",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "存储型XSS的持久化机制是什么（如存储在数据库、评论字段），以及如何通过输入过滤和输出编码来彻底消除？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '存储型xss' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_____23",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "防篡改机制通常采用哪些技术（如数字签名、HMAC、时间戳），以及如何确保交易数据的完整性和不可否认性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '防篡改' in cluster 'cluster_044'"
+    },
+    {
+      "id": "semantic_cluster_044_jquery_____24",
+      "gap_id": "semantic_cluster_044_cluster_044",
+      "question": "jQuery版本漏洞具体影响哪些功能（如DOM操作、AJAX），以及如何通过版本升级或补丁来缓解这些漏洞？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'jquery版本漏洞' in cluster 'cluster_044'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1537,
+    "output_tokens": 1419,
+    "total_tokens": 2956,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11391
+  }
+}

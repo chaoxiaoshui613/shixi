@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_034",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_034______0",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "环境检测具体检测哪些安全状态指标（如root检测、模拟器检测、调试状态等）？检测频率和误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环境检测' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034______1",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "业务流量具体指哪些类型的流量（如HTTP/HTTPS、API调用、WebSocket等）？如何区分正常业务流量与攻击流量？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '业务流量' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034_______2",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "节点资源池中的节点是如何被管理和调度的？节点加入或退出资源池的机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '节点资源池' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034_______3",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "加速节点池具体提供哪些加速能力（如CDN、动态加速、协议优化）？加速效果如何衡量？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加速节点池' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034_______4",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "高防节点池的防御能力具体包括哪些（如DDoS清洗、WAF、CC防护）？最大防御带宽和QPS是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防节点池' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034______5",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "正常流量是如何被定义和识别的？是否基于行为分析或规则引擎？误判率如何控制？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '正常流量' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034_______6",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "业务服务器与防护节点之间的网络拓扑是怎样的？业务服务器是否需要安装代理或SDK？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '业务服务器' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034_ddos____7",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "DDoS无限防的具体技术实现是什么？是否真的无上限？是否有隐藏的流量清洗阈值或计费限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DDoS无限防' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034______8",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "风险隔离具体如何实施？隔离后用户流量如何被处理（如重定向、阻断、降级）？隔离策略如何配置？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '风险隔离' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034______9",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "灵活调度支持哪些调度策略（如基于地理位置、负载、成本）？调度决策的实时性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '灵活调度' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034______10",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "高防兜底的具体机制是什么？在什么情况下触发？兜底能力与高防节点池有何区别？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防兜底' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034___bgp___11",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "多云BGP节点具体支持哪些云服务商？如何实现跨云BGP路由的自动切换和故障转移？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多云BGP节点' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034________12",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "融合边缘平台提供哪些具体的边缘计算和防护能力？与云端管理平台如何协同工作？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '融合边缘平台' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034________13",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "云端管理平台提供哪些管理功能（如策略配置、监控告警、报表分析）？是否支持API集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云端管理平台' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034________14",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "环境安全检测具体检测哪些风险（如root、模拟器、调试、注入）？检测结果如何影响设备信誉评分？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环境安全检测' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034________15",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "业务安全防护具体防护哪些业务风险（如撞库、薅羊毛、恶意爬虫）？防护策略如何配置？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '业务安全防护' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034________16",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "数据加密传输采用哪些加密算法和协议（如TLS、国密）？密钥管理机制是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据加密传输' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034________17",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "设备信誉模型如何综合环境安全检测结果和其他因素（如历史行为、设备指纹）来评估风险？模型如何更新？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备信誉模型' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034___bgp________18",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "多云BGP分布式防护节点的全球分布情况如何？节点间如何同步防护策略和攻击数据？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多云BGP分布式防护节点' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034________19",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "自研调度系统如何实现秒级调度？调度决策基于哪些实时数据（如节点负载、攻击流量）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自研调度系统' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034________20",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "终端风险检测支持哪些终端类型（如iOS、Android、Windows）？检测能力如何与SDK集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '终端风险检测' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034______21",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "可信访问如何验证身份和信任度？是否支持多因素认证？访问策略如何动态调整？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可信访问' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034______22",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "高防服务与传统高防IP有何区别？是否支持自定义防护规则和弹性带宽？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防服务' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034____23",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "撞库攻击的典型场景有哪些？防护系统如何识别和阻断撞库行为？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '撞库' in cluster 'cluster_034'"
+    },
+    {
+      "id": "semantic_cluster_034______24",
+      "gap_id": "semantic_cluster_034_cluster_034",
+      "question": "暴力破解攻击的常见目标（如登录接口、API）有哪些？防护系统如何检测和响应暴力破解？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '暴力破解' in cluster 'cluster_034'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1133,
+    "output_tokens": 1281,
+    "total_tokens": 2414,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10593
+  }
+}

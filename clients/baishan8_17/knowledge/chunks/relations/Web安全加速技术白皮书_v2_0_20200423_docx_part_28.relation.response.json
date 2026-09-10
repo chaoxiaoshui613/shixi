@@ -1,0 +1,372 @@
+{
+  "edges": [
+    {
+      "id": "cname接入:depends_on:cname",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "cname",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "新增相应的cname解析记录，记录值处输入YUNDUN服务别名",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:解析记录",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "解析记录",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "新增相应的cname解析记录，记录值处输入YUNDUN服务别名",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:a记录",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "a记录",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "需要删除要解析的主机记录的A记录",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:域名",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "选择域名，点击域名解析",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:dns",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "如果您的域名使用的DNS不支持@做别名解析",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:web安全加速节点ip",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "web安全加速节点ip",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "ping您的域名，返回Web安全加速节点IP即表明已接入Web安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:web安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "返回Web安全加速节点IP即表明已接入Web安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:红网卫士",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "红网卫士",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "别名主机为对应的红网卫士服务别名",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:yundundns安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "yundundns安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "也可使用YUNDUN的免费DNS安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:dnspod",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "dnspod",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "选择支持@做别名解析的DNS服务商，例如DNSpod",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:新网dns",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "新网dns",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "新网DNS不支持@做别名解析",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:万网dns",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "万网dns",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "万网DNS：第一步，登陆我的万网账号",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:别名解析",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "别名解析",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "加别名解析记录",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:免费dns安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "免费dns安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "也可使用YUNDUN的免费DNS安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:云盾web安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "云盾web安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "已接入Web安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:应用与基础设施保护-web安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "应用与基础设施保护-web安全加速",
+      "confidence": "low",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "已接入Web安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:ip",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "返回Web安全加速节点IP",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:节点",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "返回Web安全加速节点IP",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "已接入Web安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:上海云盾信息技术有限公司",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "YUNDUN服务别名",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:http2",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "无直接证据，但HTTP2可能用于加速，此处不提取",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:.a",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "无直接证据，不提取",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:yundundns安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "yundundns安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "也可使用YUNDUN的免费DNS安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:dnspod",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "dnspod",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "选择支持@做别名解析的DNS服务商，例如DNSpod",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:新网dns",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "新网dns",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "新网DNS不支持@做别名解析",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:万网dns",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "万网dns",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "万网DNS：第一步，登陆我的万网账号",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:别名解析",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "别名解析",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "加别名解析记录",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:免费dns安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "免费dns安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "也可使用YUNDUN的免费DNS安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:云盾web安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "云盾web安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "已接入Web安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:应用与基础设施保护-web安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "应用与基础设施保护-web安全加速",
+      "confidence": "low",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "已接入Web安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:ip",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "返回Web安全加速节点IP",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:节点",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "返回Web安全加速节点IP",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:安全加速",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "已接入Web安全加速服务",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:上海云盾信息技术有限公司",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "YUNDUN服务别名",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:http2",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "无直接证据，不提取",
+      "category": "relation"
+    },
+    {
+      "id": "cname接入:depends_on:.a",
+      "source": "cname接入",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 28]",
+      "context": "无直接证据，不提取",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1166,
+    "output_tokens": 1581,
+    "total_tokens": 2747,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7812,
+    "finish_reason": "stop"
+  }
+}

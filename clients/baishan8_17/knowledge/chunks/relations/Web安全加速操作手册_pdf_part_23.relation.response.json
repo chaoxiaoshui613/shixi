@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "内容替换:depends_on:敏感词",
+      "source": "内容替换",
+      "relation": "depends_on",
+      "target": "敏感词",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 23]",
+      "context": "自定义：所选域名的内容替换配置均修改为自定义，支持追加或覆盖添加敏感词；混合模式：所选域名的内容替换配置均修改为混合模式，支持追加或覆盖添加敏感词；",
+      "category": "relation"
+    },
+    {
+      "id": "混合模式:depends_on:敏感词",
+      "source": "混合模式",
+      "relation": "depends_on",
+      "target": "敏感词",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 23]",
+      "context": "混合模式：所选域名的内容替换配置均修改为混合模式，支持追加或覆盖添加敏感词；",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:depends_on:精准访问控制规则",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "精准访问控制规则",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 23]",
+      "context": "ON：所选域名均开启精准访问控制，且支持追加、覆盖添加精准访问控制规则；",
+      "category": "relation"
+    },
+    {
+      "id": "追加:depends_on:精准访问控制策略",
+      "source": "追加",
+      "relation": "depends_on",
+      "target": "精准访问控制策略",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 23]",
+      "context": "追加：即在已有规则的基础上新增精准访问控制策略；",
+      "category": "relation"
+    },
+    {
+      "id": "批量删除:depends_on:ns接入",
+      "source": "批量删除",
+      "relation": "depends_on",
+      "target": "ns接入",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 23]",
+      "context": "其中使用 NS接入的域名需要先修改为回源、已添加至 TCP 安全加速套餐的需要先解除与TCP 安全加速套餐的绑定关系方可删除成功。",
+      "category": "relation"
+    },
+    {
+      "id": "批量删除:depends_on:tcp安全加速套餐",
+      "source": "批量删除",
+      "relation": "depends_on",
+      "target": "tcp安全加速套餐",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 23]",
+      "context": "其中使用 NS接入的域名需要先修改为回源、已添加至 TCP 安全加速套餐的需要先解除与TCP 安全加速套餐的绑定关系方可删除成功。",
+      "category": "relation"
+    },
+    {
+      "id": "区域屏蔽:depends_on:区域",
+      "source": "区域屏蔽",
+      "relation": "depends_on",
+      "target": "区域",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 23]",
+      "context": "ON：所选域名均开启区域屏蔽，且支持修改屏蔽模式、区域、访问控制时间策略；",
+      "category": "relation"
+    },
+    {
+      "id": "源站保护:depends_on:回源请求",
+      "source": "源站保护",
+      "relation": "depends_on",
+      "target": "回源请求",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 23]",
+      "context": "ON：所选域名均开启源站保护，且支持修改回源请求数；",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1566,
+    "output_tokens": 491,
+    "total_tokens": 2057,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3577,
+    "finish_reason": "stop"
+  }
+}

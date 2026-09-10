@@ -1,0 +1,222 @@
+{
+  "edges": [
+    {
+      "id": "白山云access:is_a:零信任安全",
+      "source": "白山云access",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "借助Access构建以身份为中心的零信任体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:is_a:零信任安全",
+      "source": "白山云access",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "基于零信任理念的全新安全架构体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:competes_with:vpn",
+      "source": "白山云access",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "内部应用资源隐藏，内外网中安全无感访问，替代VPN",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:competes_with:vpn",
+      "source": "白山云access",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "企业逐步摒弃传统VPN方式远程办公，使用Access进行无感远程办公",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:多因子身份验证",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "多因子身份验证",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "安全加固，多因子身份验证",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:用户行为分析",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "用户行为分析",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "用户行为分析，全环节联动，随时响应",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:enhances:业务安全",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "红蓝对抗中，全方位保障业务安全稳定，取得重大胜利",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:enhances:业务安全",
+      "source": "零信任安全",
+      "relation": "enhances",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "红蓝对抗中，全方位保障业务安全稳定，取得重大胜利",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:多因子身份验证",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "多因子身份验证",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "安全加固，多因子身份验证",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:用户行为分析",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "用户行为分析",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "用户行为分析，全环节联动，随时响应",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:enhances:网络安全",
+      "source": "零信任安全",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "消除网络安全边界，助力全国分支机构及外部合作伙伴安全便捷办公",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:enhances:网络安全",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "消除网络安全边界，助力全国分支机构及外部合作伙伴安全便捷办公",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:白山云access",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "白山云access",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "借助Access构建以身份为中心的零信任体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:enhances:安全加固",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "安全加固，多因子身份验证",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:enhances:安全加固",
+      "source": "零信任安全",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "安全加固，多因子身份验证",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:enhances:红蓝对抗",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "红蓝对抗",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "红蓝对抗中，全方位保障业务安全稳定，取得重大胜利",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:enhances:红蓝对抗",
+      "source": "零信任安全",
+      "relation": "enhances",
+      "target": "红蓝对抗",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "红蓝对抗中，全方位保障业务安全稳定，取得重大胜利",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:depends_on:互联网",
+      "source": "白山云access",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "互联网应用攻击面收敛",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:互联网",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "互联网应用攻击面收敛",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:enhances:区域",
+      "source": "白山云access",
+      "relation": "enhances",
+      "target": "区域",
+      "confidence": "low",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "全球十余个区域办公，部分员工经常在外业务，使用传统VPN方式远程办公",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:enhances:区域",
+      "source": "零信任安全",
+      "relation": "enhances",
+      "target": "区域",
+      "confidence": "low",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 1]",
+      "context": "全球十余个区域办公，部分员工经常在外业务，使用传统VPN方式远程办公",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1369,
+    "output_tokens": 939,
+    "total_tokens": 2308,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5031,
+    "finish_reason": "stop"
+  }
+}

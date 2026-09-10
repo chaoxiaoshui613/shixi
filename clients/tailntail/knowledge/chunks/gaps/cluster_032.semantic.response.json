@@ -1,0 +1,109 @@
+{
+  "cluster": "cluster_032",
+  "entity_count": 12,
+  "questions": [
+    {
+      "id": "semantic_cluster_032_arya_0",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "What is the full name and role of the approver ARYA, and what is their contact information or department?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ARYA' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_telephone_1",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "Whose telephone number is this, and what is the full number including country and area code?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Telephone' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_room301building3_no_2qingshuia_2",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "Is this address the registered office, manufacturing site, or correspondence address of the applicant company, and what is the postal code?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Room301building3,No.2qingshuiaoRoad,Wanjiangstreen,DongguanCity,GuangdongProvince' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_irence_3",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "What is the full name and job title of the reviser Irence, and what is their contact email or phone number?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Irence' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_kellychen_4",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "What is the full name and professional title of the test engineer kellychen, and what is their contact information?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'kellychen' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_dongguaneursinpetelectionictec_5",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "What is the official registered name of the applicant company, and what is its legal entity type, registration number, and business scope?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DongguanEursinPetElectionicTechnologyCo.,Ltd' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_engineerkellychen_6",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "What is the full name and employee ID of Engineer kellychen, and what is their direct phone number or email?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Engineerkellychen' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032____7",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "What is the name of the current director of the National Intellectual Property Administration, and what is their official title in English?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '局长' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______8",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "What is the complete registered address of the company, including city, province, and postal code, and is it the same as the mailing address?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '公司地址' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______9",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "Who is the specific contact person for e-commerce channels, and what are their phone number, email, and the platforms they manage (e.g., Amazon, Tmall)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电商渠道' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032______10",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "Who is the specific contact person for offline channels, and what are their phone number, email, and the regions or retail partners they handle?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '线下渠道' in cluster 'cluster_032'"
+    },
+    {
+      "id": "semantic_cluster_032_22_2021-05-22_11",
+      "gap_id": "semantic_cluster_032_cluster_032",
+      "question": "What does the timestamp '22:2021-05-22' represent in the context of this document, such as a submission date, approval date, or revision date?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '22:2021-05-22' in cluster 'cluster_032'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 599,
+    "output_tokens": 660,
+    "total_tokens": 1259,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5250
+  }
+}

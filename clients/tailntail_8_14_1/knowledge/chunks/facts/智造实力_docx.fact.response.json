@@ -1,0 +1,210 @@
+{
+  "edges": [
+    {
+      "id": "974497d1",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "扎根东莞10000m2数字化智造基地",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "扎根东莞10000㎡数字化智造基地，我们构建了涵盖现代化生产线、数字化管理及科学品控的全链路体系",
+      "category": "attribute",
+      "raw_target": "扎根东莞10000㎡数字化智造基地"
+    },
+    {
+      "id": "718c6943",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "通过iso/tuv权威双认证",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "并通过ISO/TUV权威双认证，实现月产量120,000台以上的高效产出",
+      "category": "attribute",
+      "raw_target": "通过ISO/TUV权威双认证"
+    },
+    {
+      "id": "97d1bbfd",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "月产量120,000台以上",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "并通过ISO/TUV权威双认证，实现月产量120,000台以上的高效产出",
+      "category": "attribute",
+      "raw_target": "月产量120,000台以上"
+    },
+    {
+      "id": "205efa98",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "构建全链路体系",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "我们构建了涵盖现代化生产线、数字化管理及科学品控的全链路体系",
+      "category": "attribute",
+      "raw_target": "构建全链路体系"
+    },
+    {
+      "id": "71cb4a1a",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "uses",
+      "target": "智能云仓系统",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "依托智能云仓系统，动态调节全球库存，实现全链路精准协同",
+      "category": "architecture",
+      "raw_target": "智能云仓系统"
+    },
+    {
+      "id": "70ac81d3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "自建10000m2数字化工厂",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "自建10000㎡数字化工厂，配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统",
+      "category": "attribute",
+      "raw_target": "自建10000㎡数字化工厂"
+    },
+    {
+      "id": "f3d5dfff",
+      "source": "数字化工厂",
+      "relation": "has_attribute",
+      "target": "配备8条半自动smt生产线",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "自建10000㎡数字化工厂，配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统",
+      "category": "attribute",
+      "raw_target": "配备8条半自动SMT生产线"
+    },
+    {
+      "id": "44ce9d4b",
+      "source": "数字化工厂",
+      "relation": "uses",
+      "target": "wms系统",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统",
+      "category": "architecture",
+      "raw_target": "WMS系统"
+    },
+    {
+      "id": "b313b892",
+      "source": "数字化工厂",
+      "relation": "uses",
+      "target": "ai视觉质检系统",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统",
+      "category": "architecture",
+      "raw_target": "AI视觉质检系统"
+    },
+    {
+      "id": "7d11a074",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产，月均产能达15万台",
+      "category": "capability",
+      "raw_target": "宠物饮水机/喂食器/储粮桶等全品类柔性生产"
+    },
+    {
+      "id": "97006ae2",
+      "source": "数字化工厂",
+      "relation": "has_attribute",
+      "target": "月均产能达15万台",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产，月均产能达15万台",
+      "category": "attribute",
+      "raw_target": "月均产能达15万台"
+    },
+    {
+      "id": "330f5245",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "complies_with",
+      "target": "iso9001",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "通过ISO9001/TUV双认证，建立从原料入厂到成品出库的多道质检节点",
+      "category": "compliance",
+      "raw_target": "ISO9001"
+    },
+    {
+      "id": "b42ccc3e",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "complies_with",
+      "target": "tuv",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "通过ISO9001/TUV双认证，建立从原料入厂到成品出库的多道质检节点",
+      "category": "compliance",
+      "raw_target": "TUV"
+    },
+    {
+      "id": "e6ae40cd",
+      "source": "品控体系",
+      "relation": "has_attribute",
+      "target": "建立多道质检节点",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "通过ISO9001/TUV双认证，建立从原料入厂到成品出库的多道质检节点",
+      "category": "attribute",
+      "raw_target": "建立多道质检节点"
+    },
+    {
+      "id": "399021f9",
+      "source": "品控体系",
+      "relation": "has_attribute",
+      "target": "产品不良率低于0.3‰",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "建立从原料入厂到成品出库的多道质检节点，产品不良率低于0.3‰",
+      "category": "attribute",
+      "raw_target": "产品不良率低于0.3‰"
+    },
+    {
+      "id": "ba583262",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "开放供应链协同平台",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "开放供应链协同平台，支持经销商实时查看生产排期与库存物料",
+      "category": "capability",
+      "raw_target": "开放供应链协同平台"
+    },
+    {
+      "id": "be2667f9",
+      "source": "供应链协同平台",
+      "relation": "supports",
+      "target": "经销商实时查看生产排期与库存物料",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "开放供应链协同平台，支持经销商实时查看生产排期与库存物料",
+      "category": "capability",
+      "raw_target": "经销商实时查看生产排期与库存物料"
+    },
+    {
+      "id": "2940b482",
+      "source": "供应链协同平台",
+      "relation": "uses",
+      "target": "安全库存",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "按系统配备安全库存",
+      "category": "architecture",
+      "raw_target": "安全库存"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1737,
+    "output_tokens": 1363,
+    "total_tokens": 3100,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6828,
+    "finish_reason": "stop"
+  }
+}

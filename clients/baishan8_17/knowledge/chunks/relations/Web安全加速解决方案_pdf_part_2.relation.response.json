@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "零信任安全:depends_on:零信任系统技术规范",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "零信任系统技术规范",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "中国产业互联网发展联盟-《零信任实战白皮书》 | 《零信任系统接口应用白皮书》 | 《零信任系统技术规范》 | 《零信任系统接口技术要求》",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:零信任系统接口技术要求",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "零信任系统接口技术要求",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "中国产业互联网发展联盟-《零信任实战白皮书》 | 《零信任系统接口应用白皮书》 | 《零信任系统技术规范》 | 《零信任系统接口技术要求》",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:depends_on:零信任系统服务接口规范用户认证接口",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "零信任系统服务接口规范用户认证接口",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "《零信任系统服务接口规范用户认证接口》",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云:depends_on:边缘云serverless容器平台技术能力要求",
+      "source": "边缘云",
+      "relation": "depends_on",
+      "target": "边缘云serverless容器平台技术能力要求",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "信通院-《边缘云Serverless容器平台技术能力要求》 | 《边缘函数应用场景与业务需求》 |《可信开源合规能力要求》 | 《专有云综合能力技术要求 》",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan:depends_on:sd-wan2.0技术与产业发展",
+      "source": "sd-wan",
+      "relation": "depends_on",
+      "target": "sd-wan2.0技术与产业发展",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "中国通信标准化协会 -《算网融合产业运营管理体系研究报告》｜《SD-WAN 2.0技术与产业发展》",
+      "category": "relation"
+    },
+    {
+      "id": "sase:depends_on:信通院",
+      "source": "sase",
+      "relation": "depends_on",
+      "target": "信通院",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "信通院、中国通信标准化协会-《SASE技术与应用场景白皮书》",
+      "category": "relation"
+    },
+    {
+      "id": "sase:depends_on:sd-wan2.0技术与产业发展",
+      "source": "sase",
+      "relation": "depends_on",
+      "target": "sd-wan2.0技术与产业发展",
+      "confidence": "low",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "信通院、中国通信标准化协会-《SASE技术与应用场景白皮书》",
+      "category": "relation"
+    },
+    {
+      "id": "国家信息安全等级保护三级认证:is_a:三级",
+      "source": "国家信息安全等级保护三级认证",
+      "relation": "is_a",
+      "target": "三级",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "国家信息安全等级保护三级认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso27001:is_a:iso",
+      "source": "iso27001",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "ISO 27001 信息安全管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso27017:is_a:iso",
+      "source": "iso27017",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "ISO 27017云服务信息安全控制实施指引",
+      "category": "relation"
+    },
+    {
+      "id": "iso27701:is_a:iso",
+      "source": "iso27701",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "ISO 27701 隐私信息管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso20000:is_a:iso",
+      "source": "iso20000",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "ISO 20000 IT服务管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso22301:is_a:iso",
+      "source": "iso22301",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "ISO 22301 业务连续性管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso9001:is_a:iso",
+      "source": "iso9001",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "ISO 9001 质量管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso27018:is_a:iso",
+      "source": "iso27018",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "ISO 27018个人可识别(PII)信息安全管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "iso37301:is_a:iso",
+      "source": "iso37301",
+      "relation": "is_a",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "ISO 37301 合规管理体系认证",
+      "category": "relation"
+    },
+    {
+      "id": "高新技术企业:synonym_of:国家高新技术企业",
+      "source": "高新技术企业",
+      "relation": "synonym_of",
+      "target": "国家高新技术企业",
+      "confidence": "high",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "2017年，被认定为国家高新技术企业",
+      "category": "relation"
+    },
+    {
+      "id": "一体化智能云安全平台:depends_on:边缘云",
+      "source": "一体化智能云安全平台",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "medium",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "边缘云安全战略全面升级 • 一体化智能云安全平台正式发布 云资源全球化布局",
+      "category": "relation"
+    },
+    {
+      "id": "一体化智能云安全平台:depends_on:sase",
+      "source": "一体化智能云安全平台",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "low",
+      "source_file": "Web安全加速解决方案.pdf [part 2]",
+      "context": "边缘云安全战略全面升级 • 一体化智能云安全平台正式发布",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1616,
+    "output_tokens": 989,
+    "total_tokens": 2605,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5610,
+    "finish_reason": "stop"
+  }
+}

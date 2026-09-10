@@ -1,0 +1,78 @@
+{
+  "edges": [
+    {
+      "id": "f9284eeb",
+      "source": "感应式宠物饮水机",
+      "relation": "has_attribute",
+      "target": "专利号zl_2020_2_2609197.2",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "专利名称为“一种感应式宠物饮水机”，专利号ZL 2020 2 2609197.2",
+      "category": "attribute",
+      "raw_target": "专利号ZL 2020 2 2609197.2"
+    },
+    {
+      "id": "3300059e",
+      "source": "感应式宠物饮水机",
+      "relation": "has_event",
+      "target": "专利申请",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "申请日2020年11月12日",
+      "category": "event",
+      "raw_target": "专利申请"
+    },
+    {
+      "id": "fe87f0ce",
+      "source": "感应式宠物饮水机",
+      "relation": "has_event",
+      "target": "专利授权公告",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "授权公告日2021年08月03日",
+      "category": "event",
+      "raw_target": "专利授权公告"
+    },
+    {
+      "id": "d8f45fe2",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "attribute",
+      "raw_target": "专利权人"
+    },
+    {
+      "id": "830577b7",
+      "source": "杨友明",
+      "relation": "has_attribute",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "发明人为杨友明",
+      "category": "attribute",
+      "raw_target": "发明人"
+    },
+    {
+      "id": "dbf45a18",
+      "source": "感应式宠物饮水机",
+      "relation": "complies_with",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种感应式宠物饮水机”",
+      "category": "compliance",
+      "raw_target": "实用新型专利"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1352,
+    "output_tokens": 405,
+    "total_tokens": 1757,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2937,
+    "finish_reason": "stop"
+  }
+}

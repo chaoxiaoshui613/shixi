@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "渗透测试:depends_on:政策文件或标准",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "政策文件或标准",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "白山云渗透测试服务将参考下列国内、国际与渗透测试有关的标准进行工作。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:白山云渗透测试最佳实践",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "白山云渗透测试最佳实践",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "白山云渗透测试最佳实践",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:白山云安全服务工作规范",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "白山云安全服务工作规范",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "白山云安全服务工作规范、渗透测试实施规范",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:渗透测试实施规范",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "渗透测试实施规范",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "白山云安全服务工作规范、渗透测试实施规范",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息系统审计标准isacag3",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息系统审计标准isacag3",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "信息系统审计标准（ISACA）G3 利用计算机辅助审计技术",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息系统审计标准isacag7",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息系统审计标准isacag7",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "信息系统审计标准（ISACA）G7 应有的职业谨慎",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息系统审计标准isacag9",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息系统审计标准isacag9",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "信息系统审计标准（ISACA）G9 不正当行为的审计考虑",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息系统审计标准isacag18",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息系统审计标准isacag18",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "信息系统审计标准（ISACA）G18 信息系统管理",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息系统审计标准isacag19",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息系统审计标准isacag19",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "信息系统审计标准（ISACA）G19 不正当及非法行为",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:信息系统审计标准isacag33",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "信息系统审计标准isacag33",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "信息系统审计标准（ISACA）G33 对网络使用的总体考虑",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:cesgcheckithealthcheck方法",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "cesgcheckithealthcheck方法",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "CESG (CHECK) IT Health Check 方法",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:owasp",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "owasp",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "OWASP OWASP_Testing_Guide_v4, OWASP_Development_Guide_2017, OWASP_Top_10_2017_Chinese_V1.0",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:wascthreatclassification",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "wascthreatclassification",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "Web 应用安全委员会（WASC）WASC Threat Classification",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:iso",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "ISO/IEC 27001:2013 信息技术-安全技术-信息安全管理体系",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:风险评估",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "风险评估",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 9]",
+      "context": "GB/T 20984-2007信息安全技术 信息安全风险评估规范",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1540,
+    "output_tokens": 770,
+    "total_tokens": 2310,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3828,
+    "finish_reason": "stop"
+  }
+}

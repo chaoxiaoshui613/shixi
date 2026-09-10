@@ -1,0 +1,122 @@
+{
+  "edges": [
+    {
+      "id": "pse证书:depends_on:denan",
+      "source": "pse证书",
+      "relation": "depends_on",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "PSE证书是日本电气用品安全法（DENAN）下的符合性评估证书，证明产品符合日本电气用品安全要求。",
+      "category": "relation"
+    },
+    {
+      "id": "statementofconformityassessment:synonym_of:pse证书",
+      "source": "statementofconformityassessment",
+      "relation": "synonym_of",
+      "target": "pse证书",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "DENAN STATEMENT OF CONFORMITY ASSESSMENT電気用品安全法適合性同等検查合格書，即PSE证书的正式名称。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:part_of:合格書番号",
+      "source": "pse证书",
+      "relation": "part_of",
+      "target": "合格書番号",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "合格書番号/Statement No.是PSE证书上的编号字段。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:part_of:発行年月日",
+      "source": "pse证书",
+      "relation": "part_of",
+      "target": "発行年月日",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "発行年月日/ssue Date是PSE证书上的发行日期字段。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:part_of:applicant",
+      "source": "pse证书",
+      "relation": "part_of",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "申請者/Applicant是PSE证书上的申请方字段。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:part_of:factory",
+      "source": "pse证书",
+      "relation": "part_of",
+      "target": "factory",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "製造工場/Factory是PSE证书上的工厂字段。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:part_of:型式の区分",
+      "source": "pse证书",
+      "relation": "part_of",
+      "target": "型式の区分",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "型式の区分/Type classification是PSE证书上的型式分类字段。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:part_of:standard",
+      "source": "pse证书",
+      "relation": "part_of",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "適用試験規格/Standards Used是PSE证书上的标准字段。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:depends_on:conformityassessmentbody",
+      "source": "pse证书",
+      "relation": "depends_on",
+      "target": "conformityassessmentbody",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "検查機関/Conformity Assessment Body 発行者/lssued by UL Japan，PSE证书由符合性评估机构颁发。",
+      "category": "relation"
+    },
+    {
+      "id": "pse证书:depends_on:test",
+      "source": "pse证书",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "試験報告書番号/Test Report No.表明PSE证书基于测试报告。",
+      "category": "relation"
+    },
+    {
+      "id": "pse:synonym_of:pse证书",
+      "source": "pse",
+      "relation": "synonym_of",
+      "target": "pse证书",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 1]",
+      "context": "PSEマークIPSE Mark，PSE是日本电气用品安全认证的缩写，与PSE证书相关。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1520,
+    "output_tokens": 603,
+    "total_tokens": 2123,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3842,
+    "finish_reason": "stop"
+  }
+}

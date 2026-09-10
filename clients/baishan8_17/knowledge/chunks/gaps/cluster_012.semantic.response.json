@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_012",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_012_cname__0",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What is the format and TTL of the CNAME value, and how does it map to the high-defense IP for DNS resolution?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cname值' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012___ip_1",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the key performance metrics (e.g., DDoS protection capacity, QPS, latency) and pricing model for the high-defense IP service?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防ip' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012______2",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the default and maximum limits for forwarding rules, and what happens when the limit is exceeded?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '转发规则' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012____3",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the specific locations of the overseas and domestic nodes, and how are they selected based on business type?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '节点' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_ccrc_____________4",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the specific requirements and scope of the CCRC information security operation and maintenance service qualification?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ccrc信息安全安全运维服务资质' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_ccrc-2025-isv-sm3886_5",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What is the validity period and issuing authority details for the certificate number CCRC-2025-ISV-SM3886?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ccrc-2025-isv-sm3886' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_ccrc_____________6",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the specific capabilities and response time commitments associated with the CCRC information security emergency handling service qualification?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ccrc信息安全应急处理服务资质' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012____7",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the criteria and implications of being classified as '三级' (Level 3) in the CCRC qualification system?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '三级' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_ccrc_____________8",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the specific methodologies and deliverables of the CCRC information security risk assessment service?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ccrc信息安全风险评估服务资质' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012____________9",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "In what scenarios is the information security risk assessment service typically used, and what are the expected outcomes?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '信息安全风险评估服务' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012______10",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the limitations or prerequisites for using the '立即扫描' (immediate scan) execution mode?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '立即扫描' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_accesskey_11",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "How is the AccessKey generated, and what are the security best practices for storing and rotating it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'accesskey' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_init___12",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the exact parameters and error handling mechanisms for the init interface, and what happens if the AccessKey is invalid?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'init接口' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_getserveripandport___13",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the response formats and typical latency for the getServerIPAndPort interface, and how does it handle multiple domains?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'getserveripandport接口' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_getclientip___14",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "How does the getClientIP interface handle cases where the X-Forwarded-For header is missing or spoofed?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'getclientip接口' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012____15",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the common use cases for domain-based exposure detection, and what types of domains are supported?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '域名' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012____16",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What is the range of supported ports for SDK forwarding, and are there any restrictions on port numbers?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '端口' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_____17",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the exact steps and requirements for configuring the source IP and port, and how are multiple sources handled?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源配置' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_________18",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "In what scenarios is the domain+port forwarding configuration preferred over other forwarding methods?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '域名+端口转发' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012______19",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "How is the local proxy implemented, and what are its performance overhead and security implications?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '本地代理' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_x-forwarded-for_20",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What are the security considerations when relying on the X-Forwarded-For header for client IP detection?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'x-forwarded-for' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012______21",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What certificate validation methods are supported (e.g., pinning, chain validation), and how are certificate errors handled?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '证书校验' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_armeabi_22",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What is the minimum Android version and device compatibility for the armeabi ABI?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'armeabi' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_armeabi-v7a_23",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What is the minimum Android version and device compatibility for the armeabi-v7a ABI?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'armeabi-v7a' in cluster 'cluster_012'"
+    },
+    {
+      "id": "semantic_cluster_012_x86_24",
+      "gap_id": "semantic_cluster_012_cluster_012",
+      "question": "What is the minimum Android version and device compatibility for the x86 ABI?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'x86' in cluster 'cluster_012'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1427,
+    "output_tokens": 1191,
+    "total_tokens": 2618,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8328
+  }
+}

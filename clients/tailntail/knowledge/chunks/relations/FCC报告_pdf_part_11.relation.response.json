@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "revision:part_of:revisionhistory",
+      "source": "revision",
+      "relation": "part_of",
+      "target": "revisionhistory",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 11]",
+      "context": "表格：Revision Issue Date Revisions Revised By 000 May 22, 2021 Initial Issue Irence",
+      "category": "relation"
+    },
+    {
+      "id": "eut:part_of:test",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 11]",
+      "context": "2.1. Description of Device (EUT)",
+      "category": "relation"
+    },
+    {
+      "id": "emission:part_of:test",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 11]",
+      "context": "3.1. POWER LINE CONDUCTED EMISSION MEASUREMENT.. 9 3.2. Radiated emission Measurement. 12",
+      "category": "relation"
+    },
+    {
+      "id": "line:part_of:emission",
+      "source": "line",
+      "relation": "part_of",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 11]",
+      "context": "3.1. POWER LINE CONDUCTED EMISSION MEASUREMENT.. 9",
+      "category": "relation"
+    },
+    {
+      "id": "measure-ment:part_of:test",
+      "source": "measure-ment",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 11]",
+      "context": "2.2. Statement of the Measurement Uncertainty.... 2.3. Measurement Uncertainty.",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:part_of:test",
+      "source": "testresult",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 11]",
+      "context": "3. TEST RESULTS.",
+      "category": "relation"
+    },
+    {
+      "id": "standard:part_of:test",
+      "source": "standard",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 11]",
+      "context": "1. SUMMARY OF STANDARDS AND RESULTS",
+      "category": "relation"
+    },
+    {
+      "id": "ce:is_a:standard",
+      "source": "ce",
+      "relation": "is_a",
+      "target": "standard",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 11]",
+      "context": "1.1. Description of Standards and Results....",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1417,
+    "output_tokens": 374,
+    "total_tokens": 1791,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3360,
+    "finish_reason": "stop"
+  }
+}

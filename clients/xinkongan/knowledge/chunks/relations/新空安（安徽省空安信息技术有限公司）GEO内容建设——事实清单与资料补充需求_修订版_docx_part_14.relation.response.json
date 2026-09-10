@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "红外车辆检测:is_a:车辆检测",
+      "source": "红外车辆检测",
+      "relation": "is_a",
+      "target": "车辆检测",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "表格中列出'红外车辆检测'作为算法名称，类别为'交通道路类'，与'车辆检测'同属交通道路类算法，且名称上为车辆检测的红外变体。",
+      "category": "relation"
+    },
+    {
+      "id": "红外事故监测:is_a:事故监测",
+      "source": "红外事故监测",
+      "relation": "is_a",
+      "target": "事故监测",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "表格中列出'红外事故监测'作为算法名称，与'事故监测'同属公共安全类算法，且名称上为事故监测的红外变体。",
+      "category": "relation"
+    },
+    {
+      "id": "高速应急车道占用检测:depends_on:高速应急车道",
+      "source": "高速应急车道占用检测",
+      "relation": "depends_on",
+      "target": "高速应急车道",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "算法名称'高速应急车道占用检测'明确指向检测高速应急车道被占用的行为，其对象为高速应急车道。",
+      "category": "relation"
+    },
+    {
+      "id": "高速抛洒物检测:depends_on:抛洒物",
+      "source": "高速抛洒物检测",
+      "relation": "depends_on",
+      "target": "抛洒物",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "算法名称'高速抛洒物检测'明确指向检测高速路面上的抛洒物，其对象为抛洒物。",
+      "category": "relation"
+    },
+    {
+      "id": "烟火:is_a:ai算法",
+      "source": "烟火",
+      "relation": "is_a",
+      "target": "ai算法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "表格中'烟火检测'被列为自研AI算法之一，属于综合治理类算法，因此是AI算法的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "车辆检测:is_a:ai算法",
+      "source": "车辆检测",
+      "relation": "is_a",
+      "target": "ai算法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "表格中'车辆检测'被列为自研AI算法之一，属于交通道路类算法，因此是AI算法的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "事故监测:is_a:ai算法",
+      "source": "事故监测",
+      "relation": "is_a",
+      "target": "ai算法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "表格中'事故监测'被列为自研AI算法之一，属于公共安全类算法，因此是AI算法的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "东南飞视:competes_with:新空安",
+      "source": "东南飞视",
+      "relation": "competes_with",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "文档中'8.1 东南飞视'部分列出其竞争领域为'城市管理、基层治理无人机巡检'，且新空安也涉及这些领域，作为竞品信息整理，表明两者存在竞争关系。",
+      "category": "relation"
+    },
+    {
+      "id": "风筝线:competes_with:新空安",
+      "source": "风筝线",
+      "relation": "competes_with",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "文档中'8.2 风筝线'部分列出其竞争领域为'低空安防、无人机管控、侦测反制'，且新空安提供无人机管理平台，作为竞品信息整理，表明两者存在竞争关系。",
+      "category": "relation"
+    },
+    {
+      "id": "靖安科技:competes_with:新空安",
+      "source": "靖安科技",
+      "relation": "competes_with",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]",
+      "context": "文档中'8.3 靖安科技'部分作为竞品信息整理，其侧重国防/态势感知与大模型智能体指控，与新空安在低空领域存在竞争关系。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1996,
+    "output_tokens": 694,
+    "total_tokens": 2690,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4328,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_055",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_055_____0",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "漏洞库支持哪些漏洞数据格式（如CVE、CNVD、CNNVD）以及如何保持漏洞信息的实时更新？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞库' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_______1",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "暴露面收敛通常应用于哪些具体场景（如重保期间、新系统上线前）以及如何衡量收敛效果？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '暴露面收敛' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_________2",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "个人信息保护法对企业的数据合规要求有哪些具体条款，以及违反后的处罚措施是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '个人信息保护法' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_______3",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "数据安全法对数据分类分级、数据跨境流动等有哪些具体要求，企业如何落实合规？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据安全法' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055________4",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "信息泄露告警系统如何检测和响应泄露事件，支持哪些告警渠道（如邮件、短信、SIEM集成）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '信息泄露告警' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055__________5",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "疑似泄露代码校验支持哪些代码托管平台（如GitHub、GitLab）以及如何验证代码是否真实泄露？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '疑似泄露代码校验' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055________6",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "疑似文档校验支持哪些文档格式（如PDF、Word）以及如何判断文档是否属于敏感信息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '疑似文档校验' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055__________7",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "疑似信息系统校验如何识别和验证暴露的系统，是否支持自动化扫描和人工复核流程？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '疑似信息系统校验' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_________8",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "互联网协议地址（IPv4/IPv6）在暴露面收敛中如何被利用，以及如何管理IP资产清单？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '互联网协议地址' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055________9",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "代码托管平台（如GitHub、GitLab）在暴露面收敛中扮演什么角色，如何防止代码泄露？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '代码托管平台' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_______10",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "网络拓扑图在暴露面收敛中如何帮助识别潜在风险，以及如何保持拓扑图的实时更新？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络拓扑图' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055________11",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "技术重保团队在重大活动期间提供哪些具体保障服务（如7x24监控、应急响应）以及如何组建和运作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '技术重保团队' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_______12",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "互联网百强评选的标准是什么，以及入选对企业安全能力建设有何影响？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '互联网百强' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055__________13",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "国家高新技术企业认定需要满足哪些条件（如研发投入、知识产权）以及对企业有哪些政策优惠？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国家高新技术企业' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055__________14",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "网络安全保卫工作通常包括哪些具体任务（如等级保护、风险评估）以及如何与重保团队协作？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络安全保卫工作' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055________15",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "技术支持单位在安全项目中通常承担哪些职责，以及如何与销售团队配合？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '技术支持单位' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055______16",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "销售总监在安全产品销售过程中如何制定策略，以及需要哪些技术支撑？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '销售总监' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055______17",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "销售经理如何识别客户需求并推动安全解决方案的销售，需要哪些产品知识？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '销售经理' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_______18",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "售前工程师在安全项目投标中提供哪些技术支持（如方案设计、POC测试）以及如何与销售协作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '售前工程师' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_______19",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "项目工程师在安全项目实施中负责哪些具体工作（如部署、配置、验收）以及如何管理项目进度？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '项目工程师' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055______20",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "安全专家通常具备哪些专业认证（如CISSP、CISP）以及如何参与安全评估和应急响应？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全专家' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055______21",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "网络攻击的常见类型（如DDoS、勒索软件）有哪些，以及如何防御和应对？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络攻击' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_____22",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "互联网在安全防护中扮演什么角色，以及如何利用互联网情报进行威胁检测？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '互联网' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055____23",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "电商平台面临哪些特有安全风险（如支付安全、用户数据泄露）以及如何保障交易安全？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电商' in cluster 'cluster_055'"
+    },
+    {
+      "id": "semantic_cluster_055_____24",
+      "gap_id": "semantic_cluster_055_cluster_055",
+      "question": "音视频服务（如直播、会议）在安全方面有哪些特殊要求（如内容安全、加密传输）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '音视频' in cluster 'cluster_055'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 966,
+    "output_tokens": 1221,
+    "total_tokens": 2187,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9672
+  }
+}

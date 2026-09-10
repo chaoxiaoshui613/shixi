@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "智能作业工牌:depends_on:gps",
+      "source": "智能作业工牌",
+      "relation": "depends_on",
+      "target": "gps",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 5]",
+      "context": "智能作业工牌：支持GPS/北斗定位，具备一键求救、跌倒报警、语音对讲功能",
+      "category": "relation"
+    },
+    {
+      "id": "智能作业工牌:depends_on:北斗定位",
+      "source": "智能作业工牌",
+      "relation": "depends_on",
+      "target": "北斗定位",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 5]",
+      "context": "智能作业工牌：支持GPS/北斗定位，具备一键求救、跌倒报警、语音对讲功能",
+      "category": "relation"
+    },
+    {
+      "id": "智能作业工牌:part_of:环卫全作业精细化管理",
+      "source": "智能作业工牌",
+      "relation": "part_of",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "智能硬件中心（3 项）： - 智能作业工牌 — 智能作业工牌：支持GPS/北斗定位，具备一键求救、跌倒报警、语音对讲功能，轻便防水，专为一线环卫工人设计。",
+      "category": "relation"
+    },
+    {
+      "id": "高精度液位油感:part_of:环卫全作业精细化管理",
+      "source": "高精度液位油感",
+      "relation": "part_of",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "智能硬件中心（3 项）： - 高精度液位油感 — 高精度液位油感：毫秒级捕捉油箱动态，加油自动记录，漏油/偷漏油瞬间报警，误差率极低。",
+      "category": "relation"
+    },
+    {
+      "id": "车载ai车载摄像头:part_of:环卫全作业精细化管理",
+      "source": "车载ai车载摄像头",
+      "relation": "part_of",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "智能硬件中心（3 项）： - 车载AI车载摄像头 — 车载AI车载摄像头：自动抓拍道路漏扫、垃圾满溢、违规驾驶行为，通过边缘计算直接将异常上传至系统后台。",
+      "category": "relation"
+    },
+    {
+      "id": "车载ai车载摄像头:depends_on:边缘计算",
+      "source": "车载ai车载摄像头",
+      "relation": "depends_on",
+      "target": "边缘计算",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 5]",
+      "context": "车载AI车载摄像头：自动抓拍道路漏扫、垃圾满溢、违规驾驶行为，通过边缘计算直接将异常上传至系统后台。",
+      "category": "relation"
+    },
+    {
+      "id": "视觉识别算法:part_of:环卫全作业精细化管理",
+      "source": "视觉识别算法",
+      "relation": "part_of",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "AI算法服务（3 项）： - 视觉识别算法 (AI巡查员) — 让环卫拥有“思考”的能力，从人工堆砌走向智能驱动",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度与路径优化算法:part_of:环卫全作业精细化管理",
+      "source": "智能调度与路径优化算法",
+      "relation": "part_of",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "AI算法服务（3 项）： - 智能调度与路径优化算法 (AI调度员) — 让环卫拥有“思考”的能力，从人工堆砌走向智能驱动",
+      "category": "relation"
+    },
+    {
+      "id": "运营数据预测算法:part_of:环卫全作业精细化管理",
+      "source": "运营数据预测算法",
+      "relation": "part_of",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "AI算法服务（3 项）： - 运营数据预测算法 (AI精算师) — 让环卫拥有“思考”的能力，从人工堆砌走向智能驱动",
+      "category": "relation"
+    },
+    {
+      "id": "城市管家综合解决方案:part_of:环卫全作业精细化管理",
+      "source": "城市管家综合解决方案",
+      "relation": "part_of",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "综合解决方案（6 项）： - 城市管家综合解决方案: 一网统管大物业 — 城市管家综合解决方案 一网统管大物业 将道路保洁、垃圾收转运、绿化养护、公厕管护——四个原本分散割裂的业务，统一接",
+      "category": "relation"
+    },
+    {
+      "id": "城市管家综合解决方案:part_of:城市管家",
+      "source": "城市管家综合解决方案",
+      "relation": "part_of",
+      "target": "城市管家",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "城市管家综合解决方案 一网统管大物业 将道路保洁、垃圾收转运、绿化养护、公厕管护——四个原本分散割裂的业务，统一接",
+      "category": "relation"
+    },
+    {
+      "id": "道路保洁:part_of:城市管家综合解决方案",
+      "source": "道路保洁",
+      "relation": "part_of",
+      "target": "城市管家综合解决方案",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 5]",
+      "context": "城市管家综合解决方案 一网统管大物业 将道路保洁、垃圾收转运、绿化养护、公厕管护——四个原本分散割裂的业务，统一接",
+      "category": "relation"
+    },
+    {
+      "id": "垃圾收转运:part_of:城市管家综合解决方案",
+      "source": "垃圾收转运",
+      "relation": "part_of",
+      "target": "城市管家综合解决方案",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 5]",
+      "context": "城市管家综合解决方案 一网统管大物业 将道路保洁、垃圾收转运、绿化养护、公厕管护——四个原本分散割裂的业务，统一接",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:大模型",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "大模型",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 5]",
+      "context": "环卫超脑的爆发————从监控到“协同” 大模型正让环卫数字化从“看板”进化为“大脑”。AI Agent可以根据实时路",
+      "category": "relation"
+    },
+    {
+      "id": "环卫超脑:depends_on:aiagent",
+      "source": "环卫超脑",
+      "relation": "depends_on",
+      "target": "aiagent",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 5]",
+      "context": "环卫超脑的爆发————从监控到“协同” 大模型正让环卫数字化从“看板”进化为“大脑”。AI Agent可以根据实时路",
+      "category": "relation"
+    },
+    {
+      "id": "环卫数字化:enhances:智慧环卫",
+      "source": "环卫数字化",
+      "relation": "enhances",
+      "target": "智慧环卫",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "大模型正让环卫数字化从“看板”进化为“大脑”。AI Agent可以根据实时路",
+      "category": "relation"
+    },
+    {
+      "id": "智能调度与路径优化算法:enhances:环卫全作业精细化管理",
+      "source": "智能调度与路径优化算法",
+      "relation": "enhances",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "通过路径优化与异常油耗监",
+      "category": "relation"
+    },
+    {
+      "id": "高精度液位油感:enhances:环卫全作业精细化管理",
+      "source": "高精度液位油感",
+      "relation": "enhances",
+      "target": "环卫全作业精细化管理",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "精细化运营的核心在于对成本因子的毫秒级捕捉。通过路径优化与异常油耗监",
+      "category": "relation"
+    },
+    {
+      "id": "智能作业工牌:enhances:环卫工人",
+      "source": "智能作业工牌",
+      "relation": "enhances",
+      "target": "环卫工人",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 5]",
+      "context": "智能作业工牌：支持GPS/北斗定位，具备一键求救、跌倒报警、语音对讲功能，轻便防水，专为一线环卫工人设计。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1704,
+    "output_tokens": 1338,
+    "total_tokens": 3042,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5546,
+    "finish_reason": "stop"
+  }
+}

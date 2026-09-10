@@ -1,0 +1,40 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.fact_extraction.orchestrator --client-dir E:\work\doc2geo\clients\songliangtest_8_13_6 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Fact Extraction — songliangtest_8_13_6
+============================================================
+
+[0] Importing from term_glossary.json...
+  → 73 entities, 73 edges
+
+[1/4] Building prompts...
+  2 prompt(s)
+     4,385 chars |  61 terms | 颂量 ITNIO TECH 一站式 CPaaS 平台.md
+     3,967 chars |  52 terms | 颂量ITNIO TECH-2026.05.15.pptx
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/2] 颂量 ITNIO TECH 一站式 CPaaS 平台.md ... 74 facts (10380 tok, 26156ms)
+  [2/2] 颂量ITNIO TECH-2026.05.15.pptx ... 112 facts (10621 tok, 32483ms)
+
+  Raw edges: 186
+
+[3/4] Deduplicating...
+  186 -> 181
+  [INFO] expanded list-like fact objects: 181 -> 201
+
+[4/4] Merging into graph...
+  + auto-create entity: 网址:www.itniotech.cn
+  [INFO] added 1 deterministic contact edge(s)
+  [INFO] 126 literal fact object(s) stored as observations
+  [INFO] 1 new entity(ies) materialized from fact objects
+
+  Graph: 74 entities, 143 edges (+198 new)
+
+── Token / Cost ──
+  Input:     8,767
+  Output:   12,234
+  Total:    21,001
+  Cost:   ¥0.06  (DeepSeek Flash ¥1/¥4 per M)
+  Time:   60s
+
+Done. → knowledge_graph.json

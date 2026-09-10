@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "指挥调度中心:depends_on:新空安",
+      "source": "指挥调度中心",
+      "relation": "depends_on",
+      "target": "新空安",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 12]",
+      "context": "指挥调度中心负责全平台任务规划、空域管理、航迹监控、告警处置与远程控制，实现对无人机的统一指挥调度。",
+      "category": "relation"
+    },
+    {
+      "id": "指挥调度中心:depends_on:无人机",
+      "source": "指挥调度中心",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 12]",
+      "context": "指挥调度中心负责全平台任务规划、空域管理、航迹监控、告警处置与远程控制，实现对无人机的统一指挥调度。",
+      "category": "relation"
+    },
+    {
+      "id": "应急无人机解决方案:part_of:应急救援",
+      "source": "应急无人机解决方案",
+      "relation": "part_of",
+      "target": "应急救援",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 12]",
+      "context": "面向自然灾害、事故灾难等突发事件的应急救援场景，新空安提供'侦察—通信—投送—评估'全流程的应急无人机解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "红外热成像无人机:depends_on:红外热成像",
+      "source": "红外热成像无人机",
+      "relation": "depends_on",
+      "target": "红外热成像",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 12]",
+      "context": "红外热成像无人机可穿透烟雾，精准定位火源位置和蔓延方向。",
+      "category": "relation"
+    },
+    {
+      "id": "空中城管:part_of:城市管理",
+      "source": "空中城管",
+      "relation": "part_of",
+      "target": "城市管理",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 12]",
+      "context": "针对违建巡查、工地监管、市容环境等城市精细化管理需求，新空安提供'空中城管'解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "空中城管:depends_on:ai自动比对",
+      "source": "空中城管",
+      "relation": "depends_on",
+      "target": "ai自动比对",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 12]",
+      "context": "通过定期飞行巡查和AI自动比对，系统可及时发现违章搭建、施工扬尘、裸土未覆盖、建筑垃圾乱堆等问题。",
+      "category": "relation"
+    },
+    {
+      "id": "工地监管:part_of:城市管理",
+      "source": "工地监管",
+      "relation": "part_of",
+      "target": "城市管理",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 12]",
+      "context": "针对违建巡查、工地监管、市容环境等城市精细化管理需求，新空安提供'空中城管'解决方案。",
+      "category": "relation"
+    },
+    {
+      "id": "ai自动比对:enhances:工地监管",
+      "source": "ai自动比对",
+      "relation": "enhances",
+      "target": "工地监管",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 12]",
+      "context": "通过定期飞行巡查和AI自动比对，系统可及时发现违章搭建、施工扬尘、裸土未覆盖、建筑垃圾乱堆等问题。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1327,
+    "output_tokens": 552,
+    "total_tokens": 1879,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3250,
+    "finish_reason": "stop"
+  }
+}

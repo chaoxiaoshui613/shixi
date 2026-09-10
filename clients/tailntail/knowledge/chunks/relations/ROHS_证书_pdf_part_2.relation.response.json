@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "rohs:depends_on:iec62321-8:2017",
+      "source": "rohs",
+      "relation": "depends_on",
+      "target": "iec62321-8:2017",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf [part 2]",
+      "context": "The ROHS Directive 2011/65/EU and its amendment directives 2015/863/EU IEC 62321-3-1:2013 IEC 62321-5:2013 IEC 623214:2013+AMD1:2017 CSV IEC 62321-6:2015 IEC 62321-71:2015 IEC 623217-2:2017 IEC62321-8:2017",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf [part 2]",
+      "context": "The test results apply only to the particular sample tested and to the specific tests carried out.",
+      "category": "relation"
+    },
+    {
+      "id": "trademark:is_a:petool",
+      "source": "trademark",
+      "relation": "is_a",
+      "target": "petool",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf [part 2]",
+      "context": "Trademark: petool",
+      "category": "relation"
+    },
+    {
+      "id": "ce:depends_on:rohs",
+      "source": "ce",
+      "relation": "depends_on",
+      "target": "rohs",
+      "confidence": "medium",
+      "source_file": "ROHS 证书.pdf [part 2]",
+      "context": "The submitted products have been tested by us with the listed standards and found in compliance with the following European Directives: The ROHS Directive 2011/65/EU and its amendment directives 2015/863/EU",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1790,
+    "output_tokens": 303,
+    "total_tokens": 2093,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2593,
+    "finish_reason": "stop"
+  }
+}

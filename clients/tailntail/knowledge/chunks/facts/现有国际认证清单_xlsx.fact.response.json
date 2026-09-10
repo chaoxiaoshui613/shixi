@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "FCC--6effe744",
+      "source": "fcc",
+      "relation": "supports",
+      "target": "已支持",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为FCC；是否支持为已支持。",
+      "category": "capability"
+    },
+    {
+      "id": "CE--e055f82e",
+      "source": "ce",
+      "relation": "supports",
+      "target": "已支持",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为CE；是否支持为已支持。",
+      "category": "capability"
+    },
+    {
+      "id": "UKCA--fa1be125",
+      "source": "ukca",
+      "relation": "supports",
+      "target": "已支持",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为UKCA；是否支持为已支持。",
+      "category": "capability"
+    },
+    {
+      "id": "RoHS--9dd260df",
+      "source": "rohs",
+      "relation": "supports",
+      "target": "已支持",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为RoHS；是否支持为已支持。",
+      "category": "capability"
+    },
+    {
+      "id": "PSE--dd428d0b",
+      "source": "pse",
+      "relation": "supports",
+      "target": "已支持",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为PSE；是否支持为已支持。",
+      "category": "capability"
+    },
+    {
+      "id": "Reach--677ab926",
+      "source": "reach",
+      "relation": "supports",
+      "target": "可支持",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为Reach；是否支持为可支持。",
+      "category": "capability"
+    },
+    {
+      "id": "WEEE--25bc70c7",
+      "source": "weee",
+      "relation": "supports",
+      "target": "可支持",
+      "confidence": "high",
+      "source_file": "现有国际认证清单.xlsx",
+      "context": "证书类型为WEEE；是否支持为可支持。",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1051,
+    "output_tokens": 368,
+    "total_tokens": 1419,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2734,
+    "finish_reason": "stop"
+  }
+}

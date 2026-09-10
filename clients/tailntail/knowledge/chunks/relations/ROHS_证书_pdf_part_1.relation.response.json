@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "pt03:is_a:pt03v",
+      "source": "pt03",
+      "relation": "is_a",
+      "target": "pt03v",
+      "confidence": "low",
+      "source_file": "ROHS 证书.pdf [part 1]",
+      "context": "Model No. P9-1, 9-2, 9-3- ,-P03, P9--1, PT03V",
+      "category": "relation"
+    },
+    {
+      "id": "guangdong:part_of:address",
+      "source": "guangdong",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "low",
+      "source_file": "ROHS 证书.pdf [part 1]",
+      "context": "Applicant Address : Wanjiang streen, Dongguan City, Guangdong Province",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1309,
+    "output_tokens": 117,
+    "total_tokens": 1426,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2000,
+    "finish_reason": "stop"
+  }
+}

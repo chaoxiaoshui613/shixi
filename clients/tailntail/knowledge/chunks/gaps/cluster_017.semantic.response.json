@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_017",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_017_phaseangle_0",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the unit of measurement for PhaseAngle and what is its typical range in the context of electrical testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PhaseAngle' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_numberofpulse_1",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What does the pulse count represent in the test, and what is the standard number of pulses applied per test level?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'NumberofPulse' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_pulsevoltage_2",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the typical voltage range for PulseVoltage and how is it determined for different test levels?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PulseVoltage' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_criterionc_3",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What specific performance degradation is allowed under Criterion C, and what is the recovery time expected for the device?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CriterionC' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_shortinterruptions_4",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the typical duration range for short interruptions, and what test standard defines them?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ShortInterruptions' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_temperature_5",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the standard temperature ranges used in environmental testing, and how are they specified (e.g., operating vs. storage)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Temperature' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_humidity_6",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the standard humidity levels (relative humidity percentages) used in environmental testing, and how are they combined with temperature?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Humidity' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_criterion_7",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the different criteria (A, B, C, D) in EMC testing, and how do they differ in terms of allowed performance degradation?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Criterion' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_note_8",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What types of information are typically recorded in the Note field, and how are they used in test reporting?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Note' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_measurementmethod_9",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the standard measurement methods used in ESD testing, and how do they affect the test results?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Measurementmethod' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_electrostaticdischargetestresu_10",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the key fields and structure of an ESD test results table, and how are pass/fail criteria applied?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ElectrostaticDischargeTestResults' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_pressure_11",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the standard atmospheric pressure range for environmental testing, and how is it controlled?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Pressure' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_reading1_12",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What does Reading1 represent in the test, and how many readings are typically taken per test point?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Reading1' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_test_13",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the typical test steps or procedures in an ESD test, and how are they sequenced?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Test' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_levels_14",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the standard test voltage levels for ESD (e.g., 2kV, 4kV, 8kV) and how are they selected based on the product environment?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Levels' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_passed_15",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the specific criteria for a test to be marked as 'Passed' in ESD testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Passed' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_fail_16",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the specific criteria for a test to be marked as 'Fail' in ESD testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Fail' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_sideofeut_17",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What are the different sides of the EUT that are tested (e.g., front, back, left, right), and how are they identified?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SideofEUT' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_dischargetoverticalcouplingpla_18",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the purpose of discharging to a vertical coupling plane, and how does it differ from direct discharge?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DischargeToVerticalCouplingPlane' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_result__19",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What does a positive polarity result indicate, and how is it recorded in the test report?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Result+' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_result-_20",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What does a negative polarity result indicate, and how is it recorded in the test report?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Result-' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_l_21",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the role of the live wire (L) in surge testing, and how is it connected to the test equipment?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'L' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_n_22",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the role of the neutral wire (N) in surge testing, and how is it connected to the test equipment?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'N' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_pe_23",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the role of the protective earth (PE) in surge testing, and how is it connected?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PE' in cluster 'cluster_017'"
+    },
+    {
+      "id": "semantic_cluster_017_l-n_24",
+      "gap_id": "semantic_cluster_017_cluster_017",
+      "question": "What is the purpose of testing between line and neutral (L-N), and what are the typical test voltages and waveforms?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'L-N' in cluster 'cluster_017'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1265,
+    "output_tokens": 1189,
+    "total_tokens": 2454,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9906
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_009",
+  "entity_count": 10,
+  "questions": [
+    {
+      "id": "semantic_cluster_009______0",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "出勤天数的统计周期是什么（如自然月、工作日）？出勤天数是否包含部分出勤（如半天出勤）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出勤天数' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______1",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "闲置天数是否包括因维修、保养、节假日等非作业原因导致的未出勤？如何区分主动闲置和被动闲置？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '闲置天数' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______2",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "作业总里程是否包含空驶里程（如从停车场到作业地点的行驶）？还是仅指实际作业时的里程？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业总里程' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_____3",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "加水量是单次加水量还是累计加水量？计量单位是升还是吨？是否区分不同水源（如自来水、再生水）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加水量' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_______4",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "精细化管理具体应用于哪些管理场景（如车辆调度、成本控制、绩效考核）？有哪些典型的数据分析指标或模型？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精细化管理' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009_________5",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "加水记录折线图的数据来源是什么？数据更新频率如何？是否支持按时间范围（如日、周、月）筛选？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加水记录折线图' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009________6",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "洒水作业里程是否包括洒水过程中的行驶里程？是否与作业总里程有重叠？如何区分洒水作业里程和普通行驶里程？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '洒水作业里程' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______7",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "加水曲线是否支持与历史数据对比？能否识别异常加水模式（如加水频率过高）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加水曲线' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009______8",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "里程曲线是否支持与出勤天数、作业总里程等指标联动分析？能否预测未来里程趋势？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '里程曲线' in cluster 'cluster_009'"
+    },
+    {
+      "id": "semantic_cluster_009___sos_____9",
+      "gap_id": "semantic_cluster_009_cluster_009",
+      "question": "一键SOS求救功能的具体触发方式是什么（如物理按钮、APP）？求救信号发送给谁（如监控中心、紧急联系人）？是否包含GPS定位信息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一键SOS求救功能' in cluster 'cluster_009'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 611,
+    "output_tokens": 555,
+    "total_tokens": 1166,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4625
+  }
+}

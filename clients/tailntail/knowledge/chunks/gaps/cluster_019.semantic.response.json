@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_019",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_019_limitdb_v_0",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What is the exact formula or conversion method used to calculate the limit value in dBμV from the field strength limit in dB(μV)/m, and how does the measurement distance (e.g., 3m, 10m) affect this conversion?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LimitdBμV' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_testprocedure_1",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the specific steps and sequence of operations in the test procedure for radiated emission measurements, including any pre-scan, final verification, and data recording stages?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TestProcedure' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_acline_2",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the typical voltage, frequency, and current ratings for the AC power line used in conducted emission tests, and how is the line impedance stabilization network (LISN) connected to it?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ACline' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_interfacecables_3",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the standard lengths, types (e.g., shielded, twisted pair), and termination requirements for interface cables during EMC testing, and how should they be positioned to maximize emission detection?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'interfacecables' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_bandwidth_4",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the standard bandwidth settings (e.g., 120 kHz for CISPR 16-1-1) for the test receiver in radiated emission measurements, and how does the choice of bandwidth affect the measured emission levels and limit compliance?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'bandwidth' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_measuringmode1_5",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the specific operating modes of the EUT that are tested (e.g., standby, normal operation, maximum load), and how are these modes selected to represent worst-case emission scenarios?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measuringMode1' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_transitionfrequencies_6",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the standard transition frequencies (e.g., 230 MHz, 960 MHz) in the radiated emission limits, and how are the limit values interpolated or adjusted at these frequencies?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'transitionfrequencies' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_sitelab_7",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the specific characteristics of the test site (e.g., anechoic chamber, open area test site) that qualify it as a 'SiteLAB', and what are the site validation requirements (e.g., NSA, VSWR) that must be met?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SiteLAB' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_readingcorrect_8",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What is the exact formula for calculating the corrected reading (ReadingCorrect) from the raw measurement reading, including the addition of antenna factor, cable loss, and amplifier gain?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ReadingCorrect' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_no_mk_freq_9",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What is the meaning of each column in the measurement data table header 'No.Mk.Freq' (e.g., No. = sequence number, Mk = marker, Freq = frequency), and how are markers used to identify peak emissions?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'No.Mk.Freq' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_measurefactor_10",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the components of the measurement factor (MeasureFactor) in radiated emission testing, such as antenna factor, cable loss, and preamplifier gain, and how are they combined to correct the raw reading?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MeasureFactor' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_limitover_11",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "How is the 'LimitOver' value calculated (e.g., measured level minus limit), and what is the typical margin required for compliance (e.g., 6 dB or 10 dB below the limit)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LimitOver' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_detector_12",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the different detector types (e.g., peak, quasi-peak, average) used in EMC testing, and under what conditions is each detector required by standards like CISPR 16-1-1?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Detector' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_comment_13",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What types of information are typically recorded in the 'Comment' field of a test report (e.g., EUT configuration changes, cable positions, ambient noise levels), and how do these comments aid in test reproducibility?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Comment' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_phase_14",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What is the difference between phase and neutral line testing in conducted emissions, and why is it necessary to measure emissions on both lines?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Phase' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_level_15",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What is the unit of measurement for the 'Level' field (e.g., dBμV, dBm), and how is the level value related to the raw reading and the measurement factor?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Level' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_radiatedemissionlimit_16",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the specific radiated emission limit values (in dBμV/m) for different frequency ranges (e.g., 30-230 MHz, 230-1000 MHz) and for different product classifications (e.g., Class A, Class B) according to standards like CISPR 32 or FCC Part 15?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RadiatedEmissionLimit' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_fieldstrengthslimit_17",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "How is the field strength limit in dB(μV)/m converted to the corresponding electric field strength in μV/m, and what is the relationship between field strength and the measured voltage at the antenna terminals?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FIELDSTRENGTHSLIMIT' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_eutconfigurationonmeasurement_18",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the standard configurations for the EUT during radiated emission measurements (e.g., placement on a table, cable routing, grounding), and how do these configurations affect the measured emissions?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EUTConfigurationonMeasurement' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_turntable_19",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What is the typical rotation speed and angular resolution of the turntable during radiated emission testing, and how is the turntable synchronized with the antenna height scan to find the maximum emission?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'turntable' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_receivingantenna_20",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the typical frequency ranges and gain characteristics of receiving antennas used in radiated emission testing (e.g., biconical, log-periodic, horn), and how is the antenna factor calibrated?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'receivingantenna' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_antennatower_21",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What is the typical height range and scanning speed of the antenna tower during radiated emission measurements, and how does the antenna height variation affect the measured field strength?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'antennatower' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_broadbandantenna_22",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What are the specific frequency ranges and calibration requirements for broadband antennas (e.g., biconical, log-periodic) used in EMC testing, and how do they compare to narrowband antennas in terms of sensitivity and measurement accuracy?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Broadbandantenna' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_horizontalandverticalpolarizat_23",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "Why is it necessary to measure emissions in both horizontal and vertical polarizations, and how does the polarization of the antenna affect the measured emission levels?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'horizontalandverticalpolarization' in cluster 'cluster_019'"
+    },
+    {
+      "id": "semantic_cluster_019_emissionlevel_24",
+      "gap_id": "semantic_cluster_019_cluster_019",
+      "question": "What is the exact definition of emission level in dBμV/m, and how is it calculated from the corrected reading and the antenna factor?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Emissionlevel' in cluster 'cluster_019'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 988,
+    "output_tokens": 1669,
+    "total_tokens": 2657,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 13577
+  }
+}

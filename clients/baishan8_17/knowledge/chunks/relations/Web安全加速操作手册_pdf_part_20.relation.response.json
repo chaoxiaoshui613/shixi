@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "批量添加网站:part_of:业务列表",
+      "source": "批量添加网站",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "在【Web 安全加速-业务列表】处点击“批量添加网站”按钮，进入“批量添加网站”页面",
+      "category": "relation"
+    },
+    {
+      "id": "批量配置:part_of:业务列表",
+      "source": "批量配置",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "用户勾选需要批量配置的网站，勾选完成后，点击“批量配置”按钮，跳转至批量配置页面",
+      "category": "relation"
+    },
+    {
+      "id": "域名选择:part_of:批量配置",
+      "source": "域名选择",
+      "relation": "part_of",
+      "target": "批量配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "在批量配置页面，用户可根据自己的需求通过【手动选择】和【按组选择】的方式重新筛选域名",
+      "category": "relation"
+    },
+    {
+      "id": "手动选择:is_a:域名选择",
+      "source": "手动选择",
+      "relation": "is_a",
+      "target": "域名选择",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "用户可根据自己的需求通过【手动选择】和【按组选择】的方式重新筛选域名",
+      "category": "relation"
+    },
+    {
+      "id": "按组选择:is_a:域名选择",
+      "source": "按组选择",
+      "relation": "is_a",
+      "target": "域名选择",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "用户可根据自己的需求通过【手动选择】和【按组选择】的方式重新筛选域名",
+      "category": "relation"
+    },
+    {
+      "id": "域名节点调度:part_of:批量配置",
+      "source": "域名节点调度",
+      "relation": "part_of",
+      "target": "批量配置",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "域名节点调度可批量修改域名节点状态",
+      "category": "relation"
+    },
+    {
+      "id": "保留原配置:is_a:域名节点调度",
+      "source": "保留原配置",
+      "relation": "is_a",
+      "target": "域名节点调度",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "保留原配置:针对所选网站，不做节点状态的修改",
+      "category": "relation"
+    },
+    {
+      "id": "回源:is_a:域名节点调度",
+      "source": "回源",
+      "relation": "is_a",
+      "target": "域名节点调度",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "回源：针对所选网站，网站批量回源",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速网络:is_a:域名节点调度",
+      "source": "web安全加速网络",
+      "relation": "is_a",
+      "target": "域名节点调度",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "Web安全加速网络：针对所选网站，批量修改为 Web安全加速网络",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速网络:is_a:域名节点调度",
+      "source": "tcp安全加速网络",
+      "relation": "is_a",
+      "target": "域名节点调度",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "TCP安全加速网络：针对所选网站，批量修改为 TCP安全加速网络",
+      "category": "relation"
+    },
+    {
+      "id": "tcp安全加速网络:depends_on:tcp安全加速套餐",
+      "source": "tcp安全加速网络",
+      "relation": "depends_on",
+      "target": "tcp安全加速套餐",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "当网站已开通 TCP安全加速套餐时，只能选择回源、TCP 安全加速网络，当切换为Web安全加速网络时会切换失败",
+      "category": "relation"
+    },
+    {
+      "id": "web安全加速网络:competes_with:tcp安全加速网络",
+      "source": "web安全加速网络",
+      "relation": "competes_with",
+      "target": "tcp安全加速网络",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "当网站已开通 TCP安全加速套餐时，只能选择回源、TCP 安全加速网络，当切换为Web安全加速网络时会切换失败",
+      "category": "relation"
+    },
+    {
+      "id": "源站:depends_on:源ip",
+      "source": "源站",
+      "relation": "depends_on",
+      "target": "源ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "是否为网站添加源 IP：选中后，会弹出添加源站操作，点击添加，弹出新增源站设置窗口",
+      "category": "relation"
+    },
+    {
+      "id": "源站:depends_on:监听端口",
+      "source": "源站",
+      "relation": "depends_on",
+      "target": "监听端口",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "本次添加源站仅允许添加 80、443 端口的源站；即在批量添加网站时，网站所能添加源 IP最多有两个监听端口的源站数据",
+      "category": "relation"
+    },
+    {
+      "id": "批量添加网站:depends_on:源站",
+      "source": "批量添加网站",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "是否为网站添加源 IP：选中后，会弹出添加源站操作，点击添加，弹出新增源站设置窗口",
+      "category": "relation"
+    },
+    {
+      "id": "批量添加网站:depends_on:分组",
+      "source": "批量添加网站",
+      "relation": "depends_on",
+      "target": "分组",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 20]",
+      "context": "是否添加到分组：选中后，会弹出添加到分组操作，点击添加，弹出新增源站设置窗口",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1370,
+    "output_tokens": 893,
+    "total_tokens": 2263,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4156,
+    "finish_reason": "stop"
+  }
+}

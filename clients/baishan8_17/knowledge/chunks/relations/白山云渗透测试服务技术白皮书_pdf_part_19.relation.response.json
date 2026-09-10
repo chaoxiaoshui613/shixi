@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:is_a:远程代码执行漏洞",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "Oracle WebLogic Server远程代码执行漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:depends_on:oracle",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "depends_on",
+      "target": "oracle",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "Oracle WebLogic Server远程代码执行漏洞（Oracle WebLogic Server是Oracle公司的产品）",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:depends_on:weblogic",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "depends_on",
+      "target": "weblogic",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "Oracle WebLogic Server远程代码执行漏洞（WebLogic是Oracle的应用服务器）",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的http协议:is_a:http2",
+      "source": "不安全的http协议",
+      "relation": "is_a",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "不安全的HTTP协议（指使用未加密的HTTP协议进行通信）",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的http协议:depends_on:http2",
+      "source": "不安全的http协议",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "不安全的HTTP协议（指使用未加密的HTTP协议进行通信）",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息泄露:is_a:信息泄露",
+      "source": "敏感信息泄露",
+      "relation": "is_a",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "敏感信息泄露（指系统或应用中敏感数据被未授权访问或暴露的安全漏洞类型）",
+      "category": "relation"
+    },
+    {
+      "id": "内部ip地址泄露:is_a:信息泄露",
+      "source": "内部ip地址泄露",
+      "relation": "is_a",
+      "target": "信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "内部IP地址泄露（内部网络IP地址被泄露，可能暴露网络结构）",
+      "category": "relation"
+    },
+    {
+      "id": "内部ip地址泄露:depends_on:ip",
+      "source": "内部ip地址泄露",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "内部IP地址泄露（内部网络IP地址被泄露）",
+      "category": "relation"
+    },
+    {
+      "id": "js文件敏感信息泄露:is_a:敏感信息泄露",
+      "source": "js文件敏感信息泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "js文件敏感信息泄露（指JavaScript文件中包含敏感信息的安全问题）",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息未模糊化:is_a:敏感信息泄露",
+      "source": "敏感信息未模糊化",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "敏感信息未模糊化（指敏感信息在输出时未进行脱敏处理的安全问题）",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码重复利用:depends_on:短信验证码未绑定",
+      "source": "短信验证码重复利用",
+      "relation": "depends_on",
+      "target": "短信验证码未绑定",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "短信验证码重复利用（指同一短信验证码可被多次使用的安全漏洞，与未绑定相关）",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码可爆破:depends_on:弱口令",
+      "source": "短信验证码可爆破",
+      "relation": "depends_on",
+      "target": "弱口令",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "短信验证码可爆破（指短信验证码可被暴力破解的安全漏洞，与弱口令类似）",
+      "category": "relation"
+    },
+    {
+      "id": "activity劫持:is_a:activity组件绕过",
+      "source": "activity劫持",
+      "relation": "is_a",
+      "target": "activity组件绕过",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "Activity劫持（指Activity组件被恶意劫持的安全漏洞）",
+      "category": "relation"
+    },
+    {
+      "id": "activity组件本地拒绝服务:is_a:activity组件绕过",
+      "source": "activity组件本地拒绝服务",
+      "relation": "is_a",
+      "target": "activity组件绕过",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "Activity组件本地拒绝服务（指Activity组件存在本地拒绝服务漏洞）",
+      "category": "relation"
+    },
+    {
+      "id": "会话令牌不应写入url:depends_on:url",
+      "source": "会话令牌不应写入url",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "会话令牌不应写入URL（会话令牌不应写入URL的漏洞）",
+      "category": "relation"
+    },
+    {
+      "id": "登录认证可被绕过:depends_on:弱口令",
+      "source": "登录认证可被绕过",
+      "relation": "depends_on",
+      "target": "弱口令",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "登录认证可被绕过（登录认证机制存在缺陷，可被攻击者绕过，弱口令是常见原因）",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的错误提示:depends_on:登录认证可被绕过",
+      "source": "不安全的错误提示",
+      "relation": "depends_on",
+      "target": "登录认证可被绕过",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "不安全的错误提示（在登录等场景中单独提示账户或密码错误，泄露信息给攻击者）",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行:synonym_of:远程代码执行漏洞",
+      "source": "远程代码执行",
+      "relation": "synonym_of",
+      "target": "远程代码执行漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "远程代码执行漏洞（允许攻击者在目标系统上执行任意代码的漏洞类型）",
+      "category": "relation"
+    },
+    {
+      "id": "ip:synonym_of:互联网协议地址",
+      "source": "ip",
+      "relation": "synonym_of",
+      "target": "互联网协议地址",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 19]",
+      "context": "IP（互联网协议地址，用于标识网络中的设备）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1421,
+    "output_tokens": 1177,
+    "total_tokens": 2598,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5702,
+    "finish_reason": "stop"
+  }
+}

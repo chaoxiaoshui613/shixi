@@ -1,0 +1,2092 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:is_a:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "is_a",
+      "target": "antiddos-sdk",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速SDK是白山云盾集十年DDOS防护经验...针对APP应用推出的基于SDK流量接管和智能风控调度的下一代移动抗DDoS革命性产品",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速SDK是白山云盾集十年DDOS防护经验，以全新算法、大数据分析技术、海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云bgp分布式防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp分布式防护节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "全球1000+多云BGP分布式防护节点和自研调度系统，确保调度秒级生效",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研调度系统",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "全球1000+多云BGP分布式防护节点和自研调度系统，确保调度秒级生效",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:纵深安全加速",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "纵深安全加速",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "基于身份访问，构建端、边、云一体化纵深安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "更加注重终端风险检测、风险隔离安全可信访问",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:风险隔离",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "风险隔离",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "更加注重终端风险检测、风险隔离安全可信访问",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "更加注重终端风险检测、风险隔离安全可信访问",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件关联",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件关联",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件关联将大大提升溯源的成功率",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:competes_with:高防服务",
+      "source": "安全加速sdk",
+      "relation": "competes_with",
+      "target": "高防服务",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速SDK打破了传统资源对抗式DDOS防御，将传统单一的硬件+硬件资源对抗转移到了多维度软件+弹性资源对抗",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos防护",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "专业对抗大规模定向持续性DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "调度系统",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "以智能防护和去中心化调度为特点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "以全新算法、大数据分析技术、海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云端管理平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云端管理平台",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "2.3云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "2.2 智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件关联将大大提升溯源的成功率",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "专业对抗大规模定向持续性DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "专业对抗大规模定向持续性DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:抗ddos",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "下一代移动抗DDoS革命性产品",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "全球1000+多云BGP分布式防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "全球1000+多云BGP分布式防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "海量分布式节点为基础",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "支持Android、iOS、Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "支持Android、iOS、Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "支持Android、iOS、Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "支持Android、iOS、Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "某大型电商平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "西南某大型棋牌游戏",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "与传统高防服务相比",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:白山云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "白山云盾",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云盾信息",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云盾信息",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾信息技术有限公司",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:.a",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": ".a",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:智能调度模块",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "智能调度模块",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "智能调度",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云端管理平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云端管理平台",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "大数据分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件关联",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件关联",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件关联",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "拒绝服务攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:抗ddos",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "抗DDoS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "电商",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "游戏",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:白山云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "白山云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云盾信息",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云盾信息",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云盾信息",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾信息技术有限公司",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:风险隔离",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "风险隔离",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "风险隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "antiddos-sdk",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "AntiDDoS-SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云端管理平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云端管理平台",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云bgp分布式防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp分布式防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云BGP分布式防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研调度系统",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "自研调度系统",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "终端风险检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "可信访问",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防服务",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防服务",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "大数据分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件关联",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件关联",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件关联",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "拒绝服务攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:抗ddos",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "抗DDoS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "电商",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "游戏",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:白山云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "白山云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云盾信息",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云盾信息",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云盾信息",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾信息技术有限公司",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:风险隔离",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "风险隔离",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "风险隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "antiddos-sdk",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "AntiDDoS-SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云端管理平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云端管理平台",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云bgp分布式防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp分布式防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云BGP分布式防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研调度系统",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "自研调度系统",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "终端风险检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "可信访问",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防服务",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防服务",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "大数据分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件关联",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件关联",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件关联",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "拒绝服务攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:抗ddos",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "抗DDoS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "电商",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "游戏",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:白山云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "白山云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云盾信息",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云盾信息",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云盾信息",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾信息技术有限公司",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:风险隔离",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "风险隔离",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "风险隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "antiddos-sdk",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "AntiDDoS-SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云端管理平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云端管理平台",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云bgp分布式防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp分布式防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云BGP分布式防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研调度系统",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "自研调度系统",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "终端风险检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "可信访问",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防服务",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防服务",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "大数据分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件关联",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件关联",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件关联",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "拒绝服务攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:抗ddos",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "抗DDoS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "电商",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "游戏",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:白山云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "白山云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云盾信息",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云盾信息",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云盾信息",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾信息技术有限公司",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:风险隔离",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "风险隔离",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "风险隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "antiddos-sdk",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "AntiDDoS-SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云端管理平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云端管理平台",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云bgp分布式防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp分布式防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云BGP分布式防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研调度系统",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "自研调度系统",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "终端风险检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "可信访问",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防服务",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防服务",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "大数据分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件关联",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件关联",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件关联",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "拒绝服务攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:抗ddos",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "抗DDoS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "电商",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "游戏",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:白山云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "白山云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云盾信息",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云盾信息",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云盾信息",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾信息技术有限公司",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Android",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ios",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ios",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "IOS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:windows",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "windows",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Windows",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:andorid",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "andorid",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Andorid",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:风险隔离",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "风险隔离",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "风险隔离",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "antiddos-sdk",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "AntiDDoS-SDK",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云端管理平台",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云端管理平台",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云端管理平台",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云bgp分布式防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云bgp分布式防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云BGP分布式防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:自研调度系统",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "自研调度系统",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "自研调度系统",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:终端风险检测",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "终端风险检测",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "终端风险检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:可信访问",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "可信访问",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "可信访问",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防服务",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防服务",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防服务",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:大数据分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "大数据分析",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件关联",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件关联",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件关联",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:攻击事件",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "攻击事件",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "攻击事件",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:防护节点",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "防护节点",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "防护节点",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:高防",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "高防",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:拒绝服务攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "拒绝服务攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "拒绝服务攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:多云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "多云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:抗ddos",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "抗DDoS",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:电商",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "电商",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "电商",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:游戏",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "游戏",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "游戏",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:ddos攻击",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "DDoS攻击",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:bgp",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "bgp",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "BGP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:http2",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "HTTP2",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:白山云",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "白山云",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:云盾信息",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "云盾信息",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "云盾信息",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全加速",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:上海云盾信息技术有限公司",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "上海云盾信息技术有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:android",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "android",
+      "confidence": "low",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 1]",
+      "context": "Android",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1694,
+    "output_tokens": 8192,
+    "total_tokens": 9886,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33047,
+    "finish_reason": "length"
+  }
+}

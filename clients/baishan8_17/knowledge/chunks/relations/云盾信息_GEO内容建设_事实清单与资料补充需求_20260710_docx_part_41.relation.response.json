@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "核心产品参数:depends_on:sla",
+      "source": "核心产品参数",
+      "relation": "depends_on",
+      "target": "sla",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "核心产品参数 Web安全加速、SDK安全加速、TCP安全加速、DNS安全加速、Scan+、SASE、VTN、海外云主机的服务边界、SLA、节点、带宽、清洗能力、QPS、支持协议、接入方式。",
+      "category": "relation"
+    },
+    {
+      "id": "核心产品参数:depends_on:节点",
+      "source": "核心产品参数",
+      "relation": "depends_on",
+      "target": "节点",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "核心产品参数 Web安全加速、SDK安全加速、TCP安全加速、DNS安全加速、Scan+、SASE、VTN、海外云主机的服务边界、SLA、节点、带宽、清洗能力、QPS、支持协议、接入方式。",
+      "category": "relation"
+    },
+    {
+      "id": "核心产品参数:depends_on:清洗能力",
+      "source": "核心产品参数",
+      "relation": "depends_on",
+      "target": "清洗能力",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "核心产品参数 Web安全加速、SDK安全加速、TCP安全加速、DNS安全加速、Scan+、SASE、VTN、海外云主机的服务边界、SLA、节点、带宽、清洗能力、QPS、支持协议、接入方式。",
+      "category": "relation"
+    },
+    {
+      "id": "核心产品参数:depends_on:qps",
+      "source": "核心产品参数",
+      "relation": "depends_on",
+      "target": "qps",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "核心产品参数 Web安全加速、SDK安全加速、TCP安全加速、DNS安全加速、Scan+、SASE、VTN、海外云主机的服务边界、SLA、节点、带宽、清洗能力、QPS、支持协议、接入方式。",
+      "category": "relation"
+    },
+    {
+      "id": "核心产品参数:depends_on:接入方式",
+      "source": "核心产品参数",
+      "relation": "depends_on",
+      "target": "接入方式",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "核心产品参数 Web安全加速、SDK安全加速、TCP安全加速、DNS安全加速、Scan+、SASE、VTN、海外云主机的服务边界、SLA、节点、带宽、清洗能力、QPS、支持协议、接入方式。",
+      "category": "relation"
+    },
+    {
+      "id": "团队背景文字:enhances:e-e-a-t",
+      "source": "团队背景文字",
+      "relation": "enhances",
+      "target": "e-e-a-t",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "团队背景文字 创始人、技术负责人、安全专家、售前/交付团队背景；可公开范围。 增强E-E-A-T与安全服务可信度",
+      "category": "relation"
+    },
+    {
+      "id": "团队背景文字:enhances:安全服务",
+      "source": "团队背景文字",
+      "relation": "enhances",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "团队背景文字 创始人、技术负责人、安全专家、售前/交付团队背景；可公开范围。 增强E-E-A-T与安全服务可信度",
+      "category": "relation"
+    },
+    {
+      "id": "外部平台资产:enhances:sameas",
+      "source": "外部平台资产",
+      "relation": "enhances",
+      "target": "sameas",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "外部平台资产 官网、公众号、知乎、百家号、媒体报道、协会、展会、白山云相关渠道链接。 补齐外部权威信号和sameAs实体信号",
+      "category": "relation"
+    },
+    {
+      "id": "销售竞品对比素材:depends_on:白山云",
+      "source": "销售竞品对比素材",
+      "relation": "depends_on",
+      "target": "白山云",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 41]",
+      "context": "销售竞品对比素材 和其他品牌相比，实际销售中您公司的优势、客户选择原因、竞品短板、价格/交付差异。 支撑竞品对比和采购决策内容",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1887,
+    "output_tokens": 729,
+    "total_tokens": 2616,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4545,
+    "finish_reason": "stop"
+  }
+}

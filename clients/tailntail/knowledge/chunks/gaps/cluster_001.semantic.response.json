@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_001",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_001_emitestreceiver_0",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What frequency range and measurement standards (e.g., CISPR 16-1-1) does the EMITestReceiver support, and what are its key performance metrics such as sensitivity and dynamic range?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EMITestReceiver' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_espi_1",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the frequency range and measurement bandwidth of the R&S ESPI, and which EMI standards (e.g., CISPR, FCC) does it comply with?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ESPI' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_artificialmains_2",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the typical impedance characteristics (e.g., 50 µH/50 Ω) and frequency range of an artificial mains network, and which standards (e.g., CISPR 16-1-2) define its requirements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ArtificialMains' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_env216_3",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the frequency range and impedance specification of the R&S ENV216, and which EMC standards (e.g., CISPR 16-1-2) does it meet?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ENV216' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_10dbattenuator_4",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the power handling capability and frequency range of the 10 dB attenuator, and what is its typical insertion loss accuracy?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '10dBAttenuator' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_mts-imp-136_5",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the maximum input power and frequency range of the SCHWARZBECK MTS-IMP-136 10 dB attenuator, and what is its VSWR specification?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MTS-IMP-136' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_isnt800_6",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the impedance network configuration and frequency range of the TESEQ ISNT800, and which EMC standards (e.g., IEC 61000-4-6) does it support?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISNT800' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_absorbingclamp_7",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the typical frequency range and measurement uncertainty of an absorbing clamp, and which standard (e.g., CISPR 16-1-3) defines its calibration method?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Absorbingclamp' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_mds21_8",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the frequency range and insertion loss of the R&S MDS21 absorbing clamp, and which EMC standards (e.g., CISPR 14-1) is it designed for?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MDS21' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_6dbattenuator_9",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the power rating and frequency range of the 6 dB attenuator, and what is its typical attenuation accuracy?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '6dBAttenuator' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_50fp-006-h3b_10",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the maximum power handling and frequency range of the 50FP-006-H3B 6 dB attenuator, and what is its connector type?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '50FP-006-H3B' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_poweranalyzertestsystem_11",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the typical measurement parameters (e.g., power, harmonics, efficiency) and accuracy of a power analyzer test system, and which standards (e.g., IEC 62301) does it support?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PowerAnalyzerTestSystem' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_pm6000_12",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the measurement bandwidth and accuracy of the Voltech PM6000 power analyzer, and which power quality standards (e.g., IEC 61000-4-7) does it comply with?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PM6000' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_esdsimulator_13",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the typical output voltage ranges and discharge waveforms (e.g., 330pF/330Ω) of an ESD simulator, and which standard (e.g., IEC 61000-4-2) defines its requirements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ESDSimulator' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_sesd230_14",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the maximum ESD voltage and discharge network of the SCHLODER SESD230, and which ESD standards (e.g., IEC 61000-4-2) does it meet?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SESD230' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_immunitysimulativegenerator_15",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What types of immunity tests (e.g., surge, EFT, voltage dips) can an immunity simulative generator perform, and what are its typical output parameters (e.g., voltage, current, frequency)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ImmunitySimulativeGenerator' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_ucs500m4_16",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the output voltage range and waveform characteristics of the UCS500 M4, and which immunity standards (e.g., IEC 61000-4-4, IEC 61000-4-5) does it support?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'UCS500M4' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_simulator_17",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the common types of simulators used in EMC testing (e.g., ESD, surge, voltage dips), and what are their typical output specifications?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Simulator' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_cdn-m2_m3_18",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the frequency range and coupling/decoupling specifications of the FRANKONIA CDN-M2+M3, and which immunity standards (e.g., IEC 61000-4-6) does it support?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CDN-M2+M3' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_dam25w_19",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the power handling capability and frequency range of the FRANKONIA DAM25W 6 dB attenuator, and what is its attenuation accuracy?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DAM25W' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_voltagedipsandupgenerator_20",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What are the typical voltage dip and interruption durations and magnitudes that a voltage dips and up generator can simulate, and which standard (e.g., IEC 61000-4-11) defines its requirements?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Voltagedipsandupgenerator' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_vdg-1105g_21",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What is the output voltage range and dip duration capability of the VDG-1105G, and which voltage dip standards (e.g., IEC 61000-4-11) does it comply with?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'VDG-1105G' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_schwarzbeck_22",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What other EMC test equipment does SCHWARZBECK manufacture (e.g., antennas, LISNs, probes), and how do they integrate with the MTS-IMP-136 attenuator?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SCHWARZBECK' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_teseq_23",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What other EMC test equipment does TESEQ produce (e.g., amplifiers, CDNs, field probes), and how do they complement the ISNT800 impedance stabilization network?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'TESEQ' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_voltech_24",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "What other power analysis products does Voltech offer (e.g., power supplies, harmonic analyzers), and how do they integrate with the PM6000 test system?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Voltech' in cluster 'cluster_001'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1181,
+    "output_tokens": 1638,
+    "total_tokens": 2819,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12812
+  }
+}

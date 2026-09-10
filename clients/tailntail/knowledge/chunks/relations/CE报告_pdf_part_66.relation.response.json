@@ -1,0 +1,302 @@
+{
+  "edges": [
+    {
+      "id": "cit-10:part_of:simulator",
+      "source": "cit-10",
+      "relation": "part_of",
+      "target": "simulator",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Measurement Equipment :Simulator: CIT-10 (FRANKONIA)",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m2:part_of:cdn",
+      "source": "cdn-m2",
+      "relation": "part_of",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "CDN : CDN-M2 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m3:part_of:cdn",
+      "source": "cdn-m3",
+      "relation": "part_of",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "CDN-M3 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "cit-10:depends_on:frankonia",
+      "source": "cit-10",
+      "relation": "depends_on",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Simulator: CIT-10 (FRANKONIA)",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m2:depends_on:emtest",
+      "source": "cdn-m2",
+      "relation": "depends_on",
+      "target": "emtest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "CDN : CDN-M2 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m3:depends_on:emtest",
+      "source": "cdn-m3",
+      "relation": "depends_on",
+      "target": "emtest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "CDN-M3 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "p9-k-1:part_of:eut",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "EUT smart pet feeder Temperature 23.9℃ m M/N P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Injected Currents Susceptibility Test Results Standard IEC 61000-4-6 EN 61000-4-6",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:applicant",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Applicant Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "EUT smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:temperature",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "temperature",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Temperature 23.9℃",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:humidity",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "humidity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Humidity 52.3%",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:criterion",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "criterion",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Criterion A",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:dc",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Test Voltage DC",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:frequencyrange",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "frequencyrange",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "FrequencyRange (MHz) 0.15~230",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:injectedposition",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "injectedposition",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "InjectedPosition AC Mains",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:testresult",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Result PASS",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:simulator",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "simulator",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Measurement Equipment :Simulator: CIT-10 (FRANKONIA)",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:cdn",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "CDN : CDN-M2 (SWITZERLAND EMTEST)CDN-M3 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:note",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "note",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Note:HUT HUT HUT HUT HUT HUTHUT HUTHUTHUTHUT HUT HUTHUT HUT HUT HUTHUTHUTHUT HUT HHUT HUT HUT HUTHUTHUT HUT HUT 1HUTHUT HUT HUT HHUT HUTHUT HUT HUT HUT HUT HHUT HUT HUT FHUT HUT HHUT",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:remark",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "remark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Remark: HUT HUHUT H HUT HU1. Modulation Signal:1kHz 80% AM2.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:kellyhut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "kellyhut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Test Engineer kelly chen",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:p9-k-1",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "M/N P9-K-1",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:mhz",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "FrequencyRange (MHz) 0.15~230",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:line",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Signal Line INote HUT HUT HUT HU",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:l-pe",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "l-pe",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "HUTL-PEHUT Y 三HUT V T 会 Signal Line INote HUT HUT HUT HU",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:pass",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Result PASS",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:na",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "na",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "NA not explicitly mentioned in this part",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:measure-ment",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 66]",
+      "context": "Measurement Equipment mentioned",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2009,
+    "output_tokens": 1366,
+    "total_tokens": 3375,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7016,
+    "finish_reason": "stop"
+  }
+}

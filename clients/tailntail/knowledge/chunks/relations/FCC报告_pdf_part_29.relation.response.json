@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "emission:depends_on:freq",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "Emission level (dB)μV = 20 log Emission level μV/m，其中频率是测量发射的基础参数。",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:distance",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "distance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "Distance is the distance in meters between the measuring instrument, antenna and the closest point of any part of the device or system，发射测量依赖于测试距离。",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:freq",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "表格中不同频率范围对应不同的限值，如30~88 MHz限值为100，88~216 MHz限值为150等。",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:distance",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "distance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "表格中DISTANCEMeters为3，限值是在3米距离下规定的。",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:limit",
+      "source": "average",
+      "relation": "is_a",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "表格中Average Limit(dBμV/m)是限值的一种类型，用于辐射发射限值。",
+      "category": "relation"
+    },
+    {
+      "id": "peak:is_a:limit",
+      "source": "peak",
+      "relation": "is_a",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "表格中Peak Limit(dBμV/m)是限值的一种类型，用于辐射发射限值。",
+      "category": "relation"
+    },
+    {
+      "id": "hfrequencymhz:synonym_of:freq",
+      "source": "hfrequencymhz",
+      "relation": "synonym_of",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "FREQUENCYMHz为频率列标签，与Freq同义，表示测试中测量的电磁信号频率。",
+      "category": "relation"
+    },
+    {
+      "id": "distancemeters:synonym_of:distance",
+      "source": "distancemeters",
+      "relation": "synonym_of",
+      "target": "distance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "DISTANCEMeters为距离（米），与Distance同义，表示测量中仪器与设备之间的距离。",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:peak",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "peak",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "辐射发射测量中，峰值检测器用于测量发射电平，发射依赖于峰值测量。",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:average",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "average",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 29]",
+      "context": "辐射发射测量中，平均值检测器用于测量发射电平，发射依赖于平均值测量。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1715,
+    "output_tokens": 560,
+    "total_tokens": 2275,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4264,
+    "finish_reason": "stop"
+  }
+}

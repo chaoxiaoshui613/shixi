@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 53]",
+      "context": "Set up the EUT and test generator as shown on Section 4.9.1.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:duration",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "duration",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 53]",
+      "context": "The interruptions is introduced at selected phase angles with specified duration.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:phase",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "phase",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 53]",
+      "context": "The interruptions is introduced at selected phase angles with specified duration.",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:pass",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 53]",
+      "context": "Test Results PASS.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:part_of:testresult",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 53]",
+      "context": "ANNEX A (Emission and Immunity test results)",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:part_of:testresult",
+      "source": "immunity",
+      "relation": "part_of",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 53]",
+      "context": "ANNEX A (Emission and Immunity test results)",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1112,
+    "output_tokens": 264,
+    "total_tokens": 1376,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2562,
+    "finish_reason": "stop"
+  }
+}

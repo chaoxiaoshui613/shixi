@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:enhances:抗攻击能力",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "抗攻击能力",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "精细化的用户信誉模型，将风险用户隔离，高风险用户分配到的节点抗攻击能力强",
+      "category": "relation"
+    },
+    {
+      "id": "用户信誉模型:depends_on:节点池",
+      "source": "用户信誉模型",
+      "relation": "depends_on",
+      "target": "节点池",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "精细化的用户信誉模型，将风险用户隔离，高风险用户分配到的节点抗攻击能力强",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:终端风控",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "终端风控",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "自动检测模拟机、代理、VPN、抓包等风险，将风险设备自动隔离，保证正常用户不受影响",
+      "category": "relation"
+    },
+    {
+      "id": "终端风控:depends_on:vpn",
+      "source": "终端风控",
+      "relation": "depends_on",
+      "target": "vpn",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "自动检测模拟机、代理、VPN、抓包等风险",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:终端混淆",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "终端混淆",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "发送虚假报文，混淆黑客，使之抓不到防护节点IP",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:防重打包",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "防重打包",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "仅允许合法APP接入",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度能力",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度能力",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "完全的去中心化，防护能力最強更稳定",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度回源",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度回源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "支持调度回源，对用户更友好",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度策略",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度策略",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "灵活的调度策略，可根据用户需求做精细定制",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:接入成本",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "接入成本",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "接口更少，接入改造较小，成本较低",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "免费提供一次攻击溯源",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:售后服务",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "售后服务",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "提供7*24小时售后技术支持，专属安全专家第一时间响应",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:动态令牌",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "动态令牌",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "基于动态令牌和延迟加载技术，无单点风险，初始化时间很短",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:延迟加载",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "延迟加载",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "基于动态令牌和延迟加载技术，无单点风险，初始化时间很短",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:sdk初始化",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "sdk初始化",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "基于动态令牌和延迟加载技术，无单点风险，初始化时间很短",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:waf",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "waf",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "除抗D场景，在WAF、可信网络等方面有多次成功实施经验",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:游戏",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "游戏",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "正式上线一年多，已为多个棋牌游戏客户提供稳定防护",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:安全专家",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "安全专家",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 12]",
+      "context": "提供7*24小时售后技术支持，专属安全专家第一时间响应",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1262,
+    "output_tokens": 867,
+    "total_tokens": 2129,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4157,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "新空安云警系统:depends_on:交通违法稽查",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "交通违法稽查",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "新空安云警系统助力交通治理，覆盖交通违法稽查、事故处置、隐患排查、拥堵监测",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:depends_on:事故处置",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "事故处置",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "新空安云警系统助力交通治理，覆盖交通违法稽查、事故处置、隐患排查、拥堵监测",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:depends_on:隐患排查",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "隐患排查",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "新空安云警系统助力交通治理，覆盖交通违法稽查、事故处置、隐患排查、拥堵监测",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:depends_on:拥堵监测",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "拥堵监测",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "新空安云警系统助力交通治理，覆盖交通违法稽查、事故处置、隐患排查、拥堵监测",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:enhances:交通执法",
+      "source": "新空安云警系统",
+      "relation": "enhances",
+      "target": "交通执法",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "新空安云警系统助力交通治理，覆盖交通违法稽查、事故处置、隐患排查、拥堵监测",
+      "category": "relation"
+    },
+    {
+      "id": "无人机:enhances:渔政执法",
+      "source": "无人机",
+      "relation": "enhances",
+      "target": "渔政执法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "无人机+AI赋能渔政执法，提升水域巡查、非法捕捞监测效率",
+      "category": "relation"
+    },
+    {
+      "id": "无人机:enhances:工业园区巡检",
+      "source": "无人机",
+      "relation": "enhances",
+      "target": "工业园区巡检",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "工业园区无人机巡检解决方案，提升园区安全管理与数字化治理水平",
+      "category": "relation"
+    },
+    {
+      "id": "无人机:enhances:基层治理",
+      "source": "无人机",
+      "relation": "enhances",
+      "target": "基层治理",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "无人机项目与镇域基层治理创新结合，用于巡查水域安全、山区状况及主干道通行",
+      "category": "relation"
+    },
+    {
+      "id": "森林火灾智能巡检:part_of:贵州黔东南林草局低空巡护",
+      "source": "森林火灾智能巡检",
+      "relation": "part_of",
+      "target": "贵州黔东南林草局低空巡护",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "山林草原生态火情巡护，实现森林火灾智能巡检、林地变化监测、违法行为监查",
+      "category": "relation"
+    },
+    {
+      "id": "林地变化监测:part_of:贵州黔东南林草局低空巡护",
+      "source": "林地变化监测",
+      "relation": "part_of",
+      "target": "贵州黔东南林草局低空巡护",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "山林草原生态火情巡护，实现森林火灾智能巡检、林地变化监测、违法行为监查",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:enhances:长沙交管智慧执法",
+      "source": "新空安云警系统",
+      "relation": "enhances",
+      "target": "长沙交管智慧执法",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "新空安云警系统助力交通智慧执法，实现空地一体可视化指挥与交通违法精准取证",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:enhances:邯郸交警智能交通执法体系",
+      "source": "新空安云警系统",
+      "relation": "enhances",
+      "target": "邯郸交警智能交通执法体系",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "新空安云警系统助力交通治理，覆盖交通违法稽查、事故处置、隐患排查、拥堵监测",
+      "category": "relation"
+    },
+    {
+      "id": "接警侦查系统:depends_on:无人机",
+      "source": "接警侦查系统",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "接警侦查系统联动无人机快速抵达高速事故现场，空中勘察取证、动态目标追踪，辅助事故快处快撤",
+      "category": "relation"
+    },
+    {
+      "id": "接警侦查系统:enhances:高速交警低空治理",
+      "source": "接警侦查系统",
+      "relation": "enhances",
+      "target": "高速交警低空治理",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "高速交警低空治理实战落地，缩短事故处置时间、降低二次事故风险",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:is_a:low-altitudegovernance",
+      "source": "一网统飞",
+      "relation": "is_a",
+      "target": "low-altitudegovernance",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]",
+      "context": "全国低空政务飞行改革样板累计飞行30493架次、飞行时长2544小时、飞行里程53849公里、业务数据量11TB、产出飞行成果2.2万个，为全国首个城市级平台",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1602,
+    "output_tokens": 892,
+    "total_tokens": 2494,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5280,
+    "finish_reason": "stop"
+  }
+}

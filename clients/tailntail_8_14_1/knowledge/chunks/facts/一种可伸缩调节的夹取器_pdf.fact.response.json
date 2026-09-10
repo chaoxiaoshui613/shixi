@@ -1,0 +1,67 @@
+{
+  "edges": [
+    {
+      "id": "2de2dc7f",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "has_attribute",
+      "target": "专利号zl_2021_2_2674553.3",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "专利名称为“一种可伸缩调节的夹取器”，专利号ZL 2021 2 2674553.3",
+      "category": "attribute",
+      "raw_target": "专利号ZL 2021 2 2674553.3"
+    },
+    {
+      "id": "eac7ca01",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "has_attribute",
+      "target": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "attribute",
+      "raw_target": "专利权人为东莞市优普宠爱电子科技有限公司"
+    },
+    {
+      "id": "eb67a282",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "has_event",
+      "target": "专利授权公告",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "授权公告日为2022年03月25日",
+      "category": "event",
+      "raw_target": "专利授权公告"
+    },
+    {
+      "id": "7c4672ee",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "certifies",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "该文件为实用新型专利证书",
+      "category": "compliance",
+      "raw_target": "实用新型专利"
+    },
+    {
+      "id": "d8f45fe2",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "attribute",
+      "raw_target": "专利权人"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1282,
+    "output_tokens": 308,
+    "total_tokens": 1590,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2844,
+    "finish_reason": "stop"
+  }
+}

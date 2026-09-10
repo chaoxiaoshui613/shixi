@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "pe501:depends_on:光栅传感器",
+      "source": "pe501",
+      "relation": "depends_on",
+      "target": "光栅传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18]",
+      "context": "关键特性为高精度光栅传感器可以实现高精度反馈控制",
+      "category": "relation"
+    },
+    {
+      "id": "pe501:depends_on:专用指令集",
+      "source": "pe501",
+      "relation": "depends_on",
+      "target": "专用指令集",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18]",
+      "context": "支持使用专用指令集对电机进行更灵活的控制",
+      "category": "relation"
+    },
+    {
+      "id": "pe501:depends_on:外部触发信号",
+      "source": "pe501",
+      "relation": "depends_on",
+      "target": "外部触发信号",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18]",
+      "context": "支持使用外部触发信号对电机进行运动控制",
+      "category": "relation"
+    },
+    {
+      "id": "pe301:depends_on:专用指令集",
+      "source": "pe301",
+      "relation": "depends_on",
+      "target": "专用指令集",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18]",
+      "context": "支持专用指令集",
+      "category": "relation"
+    },
+    {
+      "id": "pe201:depends_on:专用指令集",
+      "source": "pe201",
+      "relation": "depends_on",
+      "target": "专用指令集",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18]",
+      "context": "支持专用指令集对压电惯性电机进行更加灵活的操作",
+      "category": "relation"
+    },
+    {
+      "id": "压电超声旋转台:part_of:pr210",
+      "source": "压电超声旋转台",
+      "relation": "part_of",
+      "target": "pr210",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18]",
+      "context": "适配产品为压电超声旋转台（PR210系列）",
+      "category": "relation"
+    },
+    {
+      "id": "压电促动器:part_of:压电促动器pz系列",
+      "source": "压电促动器",
+      "relation": "part_of",
+      "target": "压电促动器pz系列",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 18]",
+      "context": "适配产品为压电促动器（PZ系列）",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1221,
+    "output_tokens": 373,
+    "total_tokens": 1594,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2405,
+    "finish_reason": "stop"
+  }
+}

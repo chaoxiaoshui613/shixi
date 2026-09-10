@@ -1,0 +1,452 @@
+{
+  "edges": [
+    {
+      "id": "存储型xss:is_a:跨站类",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "跨站类 存储型XSS 高 反射型XSS 中 DOM型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:is_a:跨站类",
+      "source": "反射型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "跨站类 存储型XSS 高 反射型XSS 中 DOM型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "dom型xss:is_a:跨站类",
+      "source": "dom型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "跨站类 存储型XSS 高 反射型XSS 中 DOM型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码可爆破:is_a:暴力破解",
+      "source": "短信验证码可爆破",
+      "relation": "is_a",
+      "target": "暴力破解",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "短信验证码可爆破 高 登录认证可被绕过 高",
+      "category": "relation"
+    },
+    {
+      "id": "用户凭证暴力破解:is_a:暴力破解",
+      "source": "用户凭证暴力破解",
+      "relation": "is_a",
+      "target": "暴力破解",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "用户凭证暴力破解 中 单因素认证 中",
+      "category": "relation"
+    },
+    {
+      "id": "弱口令:depends_on:暴力破解",
+      "source": "弱口令",
+      "relation": "depends_on",
+      "target": "暴力破解",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "弱口令 高 不安全的错误提示（单独提示账户、密码错误等） 中",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-032任意代码执行:is_a:远程代码执行",
+      "source": "struts2s2-032任意代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "Struts2 S2-032任意代码执行 高",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-019远程代码执行:is_a:远程代码执行",
+      "source": "struts2s2-019远程代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "Struts2 S2-019 远程代码执行 高",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:is_a:远程代码执行",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "Oracle WebLogic Server远程代码执行漏洞 高",
+      "category": "relation"
+    },
+    {
+      "id": "会话固定:depends_on:会话管理",
+      "source": "会话固定",
+      "relation": "depends_on",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "会话管理 会话标识未更新 中 登录信息直接写入cookie 中 会话固定 中",
+      "category": "relation"
+    },
+    {
+      "id": "会话标识未更新:is_a:会话管理",
+      "source": "会话标识未更新",
+      "relation": "is_a",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "会话管理 会话标识未更新 中 登录信息直接写入cookie 中 会话固定 中",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息直接写入cookie:is_a:会话管理",
+      "source": "登录信息直接写入cookie",
+      "relation": "is_a",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "会话管理 会话标识未更新 中 登录信息直接写入cookie 中 会话固定 中",
+      "category": "relation"
+    },
+    {
+      "id": "账号可同时登陆:is_a:会话管理",
+      "source": "账号可同时登陆",
+      "relation": "is_a",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "会话管理 会话标识未更新 中 登录信息直接写入cookie 中 会话固定 中 账号可同时登陆 中",
+      "category": "relation"
+    },
+    {
+      "id": "未启用会话超时功能:is_a:会话管理",
+      "source": "未启用会话超时功能",
+      "relation": "is_a",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "会话管理 会话标识未更新 中 登录信息直接写入cookie 中 会话固定 中 账号可同时登陆 中 未启用会话超时功能 中",
+      "category": "relation"
+    },
+    {
+      "id": "cookie属性安全:is_a:会话管理",
+      "source": "cookie属性安全",
+      "relation": "is_a",
+      "target": "会话管理",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "会话管理 会话标识未更新 中 登录信息直接写入cookie 中 会话固定 中 账号可同时登陆 中 未启用会话超时功能 中 cookie属性安全 中",
+      "category": "relation"
+    },
+    {
+      "id": "短信轰炸:depends_on:短信内容可控",
+      "source": "短信轰炸",
+      "relation": "depends_on",
+      "target": "短信内容可控",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码重复利用:is_a:安全功能设计不健全",
+      "source": "短信验证码重复利用",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码未绑定:is_a:安全功能设计不健全",
+      "source": "短信验证码未绑定",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中",
+      "category": "relation"
+    },
+    {
+      "id": "验证码返回到前端:is_a:安全功能设计不健全",
+      "source": "验证码返回到前端",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中",
+      "category": "relation"
+    },
+    {
+      "id": "短信验证码可爆破:is_a:安全功能设计不健全",
+      "source": "短信验证码可爆破",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中",
+      "category": "relation"
+    },
+    {
+      "id": "登录认证可被绕过:is_a:安全功能设计不健全",
+      "source": "登录认证可被绕过",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中",
+      "category": "relation"
+    },
+    {
+      "id": "短信内容可控:is_a:安全功能设计不健全",
+      "source": "短信内容可控",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中",
+      "category": "relation"
+    },
+    {
+      "id": "邮件验证码安全:is_a:安全功能设计不健全",
+      "source": "邮件验证码安全",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中",
+      "category": "relation"
+    },
+    {
+      "id": "前端可读的验证码机制:is_a:安全功能设计不健全",
+      "source": "前端可读的验证码机制",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中",
+      "category": "relation"
+    },
+    {
+      "id": "验证码长度可控:is_a:安全功能设计不健全",
+      "source": "验证码长度可控",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中",
+      "category": "relation"
+    },
+    {
+      "id": "无图形验证码功能:is_a:安全功能设计不健全",
+      "source": "无图形验证码功能",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中",
+      "category": "relation"
+    },
+    {
+      "id": "验证码机制过于简单:is_a:安全功能设计不健全",
+      "source": "验证码机制过于简单",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中",
+      "category": "relation"
+    },
+    {
+      "id": "前端可控的验证码生成机制:is_a:安全功能设计不健全",
+      "source": "前端可控的验证码生成机制",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中",
+      "category": "relation"
+    },
+    {
+      "id": "验证码机制可以被绕过:is_a:安全功能设计不健全",
+      "source": "验证码机制可以被绕过",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中 验证码机制可以被绕过 中",
+      "category": "relation"
+    },
+    {
+      "id": "验证码可重复利用:is_a:安全功能设计不健全",
+      "source": "验证码可重复利用",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中 验证码机制可以被绕过 中 验证码可重复利用 中",
+      "category": "relation"
+    },
+    {
+      "id": "更改密码时不需要输入原密码:is_a:安全功能设计不健全",
+      "source": "更改密码时不需要输入原密码",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中 验证码机制可以被绕过 中 验证码可重复利用 中 更改密码时不需要输入原密码 中",
+      "category": "relation"
+    },
+    {
+      "id": "用户凭证暴力破解:is_a:安全功能设计不健全",
+      "source": "用户凭证暴力破解",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中 验证码机制可以被绕过 中 验证码可重复利用 中 更改密码时不需要输入原密码 中 用户凭证暴力破解 中",
+      "category": "relation"
+    },
+    {
+      "id": "单因素认证:is_a:安全功能设计不健全",
+      "source": "单因素认证",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中 验证码机制可以被绕过 中 验证码可重复利用 中 更改密码时不需要输入原密码 中 用户凭证暴力破解 中 单因素认证 中",
+      "category": "relation"
+    },
+    {
+      "id": "用户账户可重复:is_a:安全功能设计不健全",
+      "source": "用户账户可重复",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中 验证码机制可以被绕过 中 验证码可重复利用 中 更改密码时不需要输入原密码 中 用户凭证暴力破解 中 单因素认证 中 用户账户可重复 中",
+      "category": "relation"
+    },
+    {
+      "id": "弱口令:is_a:安全功能设计不健全",
+      "source": "弱口令",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中 验证码机制可以被绕过 中 验证码可重复利用 中 更改密码时不需要输入原密码 中 用户凭证暴力破解 中 单因素认证 中 用户账户可重复 中 弱口令 高",
+      "category": "relation"
+    },
+    {
+      "id": "不安全的错误提示:is_a:安全功能设计不健全",
+      "source": "不安全的错误提示",
+      "relation": "is_a",
+      "target": "安全功能设计不健全",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "安全功能设计不健全 短信轰炸 高 短信验证码重复利用 高 短信验证码未绑定 高 验证码返回到前端（短信、图形验证码值） 高 短信验证码可爆破 高 登录认证可被绕过 高 短信内容可控 中 邮件验证码安全 中 前端可读的验证码机制 中 验证码可识别 中 验证码长度可控 中 无图形验证码功能（登录注册页面、短信及邮箱认证页面、限时抢购类等） 中 验证码机制过于简单 中 前端可控的验证码生成机制 中 验证码机制可以被绕过 中 验证码可重复利用 中 更改密码时不需要输入原密码 中 用户凭证暴力破解 中 单因素认证 中 用户账户可重复 中 弱口令 高 不安全的错误提示（单独提示账户、密码错误等） 中",
+      "category": "relation"
+    },
+    {
+      "id": "反序列化漏洞:is_a:不安全的配置",
+      "source": "反序列化漏洞",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "不安全的配置 反序列化漏洞 中 CORS跨域共享设置不严 中 应用程序未容错 中 jQuery 版本漏洞 中 Robots文件配置（互联网应用） 中",
+      "category": "relation"
+    },
+    {
+      "id": "cors跨域共享设置不严:is_a:不安全的配置",
+      "source": "cors跨域共享设置不严",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "不安全的配置 反序列化漏洞 中 CORS跨域共享设置不严 中 应用程序未容错 中 jQuery 版本漏洞 中 Robots文件配置（互联网应用） 中",
+      "category": "relation"
+    },
+    {
+      "id": "jquery版本漏洞:is_a:不安全的配置",
+      "source": "jquery版本漏洞",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "不安全的配置 反序列化漏洞 中 CORS跨域共享设置不严 中 应用程序未容错 中 jQuery 版本漏洞 中 Robots文件配置（互联网应用） 中",
+      "category": "relation"
+    },
+    {
+      "id": "robots文件配置:is_a:不安全的配置",
+      "source": "robots文件配置",
+      "relation": "is_a",
+      "target": "不安全的配置",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "不安全的配置 反序列化漏洞 中 CORS跨域共享设置不严 中 应用程序未容错 中 jQuery 版本漏洞 中 Robots文件配置（互联网应用） 中",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行漏洞:is_a:远程代码执行",
+      "source": "远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "远程代码执行 高 跨站类 存储型XSS 高 反射型XSS 中 DOM型XSS 中 CSRF跨站 中 SSRF服务器端请求伪造 中",
+      "category": "relation"
+    },
+    {
+      "id": "跨站脚本:is_a:跨站类",
+      "source": "跨站脚本",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "跨站类 存储型XSS 高 反射型XSS 中 DOM型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "csrf跨站:is_a:跨站类",
+      "source": "csrf跨站",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "跨站类 存储型XSS 高 反射型XSS 中 DOM型XSS 中 CSRF跨站 中",
+      "category": "relation"
+    },
+    {
+      "id": "ssrf服务器端请求伪造:is_a:跨站类",
+      "source": "ssrf服务器端请求伪造",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 8]",
+      "context": "跨站类 存储型XSS 高 反射型XSS 中 DOM型XSS 中 CSRF跨站 中 SSRF服务器端请求伪造 中",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2236,
+    "output_tokens": 4721,
+    "total_tokens": 6957,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 20016,
+    "finish_reason": "stop"
+  }
+}

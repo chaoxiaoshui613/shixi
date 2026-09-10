@@ -1,0 +1,189 @@
+{
+  "cluster": "cluster_001",
+  "entity_count": 22,
+  "questions": [
+    {
+      "id": "semantic_cluster_001________0",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "智慧环卫产品具体包含哪些子产品线，各自的版本和功能定位是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智慧环卫产品' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_________1",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "智慧化环卫平台的核心功能模块有哪些，例如人员管理、车辆调度、事件处理等，以及如何支持环卫作业的实时监控和决策？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智慧化环卫平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001____2",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "酷蛙在环卫作业中的具体角色是什么，是服务提供商、设备供应商还是合作伙伴，与合肥小环物联科技有限公司有何业务关系？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '酷蛙' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____3",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "艾瑞特在环卫作业中的具体角色是什么，是服务提供商、设备供应商还是合作伙伴，与合肥小环物联科技有限公司有何业务关系？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '艾瑞特' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____4",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "云平台采用何种部署架构（公有云、私有云或混合云），以及如何保障数据安全、实时性和可扩展性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______5",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "智慧化大屏支持哪些数据可视化类型（如地图、图表、报表），以及如何实现与云平台的数据同步和实时刷新？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智慧化大屏' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______________6",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "合肥小环物联科技有限公司在物联网技术研发方面有哪些核心专利或专有技术，以及其产品在环卫行业外的应用场景有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '合肥小环物联科技有限公司' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_aiott___7",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "aiott平台支持哪些设备接入协议（如MQTT、CoAP），以及其数据采集和分析能力如何满足大规模环卫设备的实时监控需求？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'aiott平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001____8",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "合肥小环物联科技有限公司与华为在哪些具体技术或产品上合作，例如云计算、AI芯片或通信设备，以及合作对产品性能有何提升？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '华为' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______9",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "合肥小环物联科技有限公司与中国移动在哪些方面合作，例如5G网络、物联网卡或边缘计算，以及合作如何影响产品的连接性和数据传输？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中国移动' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______10",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "电子工牌具备哪些具体功能（如定位、考勤、紧急求助），以及其数据如何集成到智慧环卫平台中用于人员管理？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电子工牌' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001____11",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "库蛙公司的业务范围是什么，与合肥小环物联科技有限公司有何合作关系，例如供应商、客户或合作伙伴？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '库蛙' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001______12",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "智能手表除了采集心率和体表温度外，是否支持其他健康监测功能（如血氧、步数），以及数据如何用于环卫工人的健康预警？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能手表' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____v1_4_13",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "环卫超脑v1.4相比之前版本有哪些新增功能或改进，以及其核心算法如何优化环卫作业的调度和决策？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫超脑v1.4' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001___________14",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "环卫精细化管理平台在实际环卫作业中有哪些典型应用场景，例如道路清扫、垃圾清运、公厕管理，以及如何量化其管理效果？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫精细化管理平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____ar_____15",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "环卫车辆AR安全系统具体能识别哪些危险场景（如行人、障碍物、盲区），以及其响应时间和误报率是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫车辆AR安全系统' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_ar_____16",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "AR算法芯片的型号和算力是多少，如何与行车安全AI算法协同工作，以及是否支持后续算法升级？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AR算法芯片' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_____ai___17",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "行车安全AI算法基于哪些模型（如深度学习、计算机视觉），以及其训练数据来源和在不同天气条件下的性能表现如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '行车安全AI算法' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001________18",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "安全监控平台如何与环卫车辆AR安全系统集成，支持哪些告警类型（如实时告警、历史回放），以及如何实现远程监控和管理？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全监控平台' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001__________19",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "车辆安全管理系统除了环卫车辆AR安全系统外，还包含哪些子系统或功能，以及如何与其他车辆管理系统（如GPS定位、油耗监控）集成？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '车辆安全管理系统' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_bsd____20",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "BSD摄像头的具体技术参数（如分辨率、视角、夜视能力）是什么，以及如何与环卫车辆AR安全系统配合实现盲区监测？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'BSD摄像头' in cluster 'cluster_001'"
+    },
+    {
+      "id": "semantic_cluster_001_______21",
+      "gap_id": "semantic_cluster_001_cluster_001",
+      "question": "车载对讲机的通信距离、频段和续航能力如何，以及是否支持与智慧环卫平台的语音调度集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '车载对讲机' in cluster 'cluster_001'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1305,
+    "output_tokens": 1250,
+    "total_tokens": 2555,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9625
+  }
+}

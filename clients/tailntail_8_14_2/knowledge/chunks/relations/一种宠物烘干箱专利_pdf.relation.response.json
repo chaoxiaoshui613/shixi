@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "宠物烘干箱:is_a:实用新型专利",
+      "source": "宠物烘干箱",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种宠物烘干箱专利.pdf",
+      "context": "该文件为一份实用新型专利证书，专利名称为“一种宠物烘干箱”",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:宠物烘干箱",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "宠物烘干箱",
+      "confidence": "high",
+      "source_file": "一种宠物烘干箱专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司，授权公告日为2021年09月10日",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 538,
+    "output_tokens": 114,
+    "total_tokens": 652,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1796,
+    "finish_reason": "stop"
+  }
+}

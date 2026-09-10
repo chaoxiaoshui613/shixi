@@ -1,0 +1,298 @@
+{
+  "edges": [
+    {
+      "id": "c828dd2f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "出货前三大国家:美国、欧洲、日本",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "目前出货前三大国家美国、欧洲、日本",
+      "category": "attribute",
+      "raw_target": "出货前三大国家：美国、欧洲、日本"
+    },
+    {
+      "id": "e892640d",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "合作客户类型包括亚马逊、国内、乐天、独立站、线上/线下等",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（TJYY)；客户类型为亚马逊（JLT)；客户类型为国内（MA)；客户类型为国内；客户类型为乐天；客户类型为独立站；客户类型为线上/线下；客户类型为线上/亚马逊",
+      "category": "attribute",
+      "raw_target": "合作客户类型包括亚马逊、国内、乐天、独立站、线上/线下等"
+    },
+    {
+      "id": "9f014178",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "合作品类包括饮水机、储粮桶",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "合作品类为饮水机；合作品类为储粮桶",
+      "category": "attribute",
+      "raw_target": "合作品类包括饮水机、储粮桶"
+    },
+    {
+      "id": "4d8335d4",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "亚马逊_tjyy_客户年订单量8000,月订单量666,合作5年以上",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（TJYY)；销往国家为澳大利亚；合作品类为饮水机；年订单量级/月订单量级（年/月）为8000/666；合作年限（年）为5+",
+      "category": "attribute",
+      "raw_target": "亚马逊（TJYY）客户年订单量8000，月订单量666，合作5年以上"
+    },
+    {
+      "id": "6d016739",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "亚马逊_jlt_客户年订单量70000,月订单量6000,合作3年以上",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（JLT)；销往国家为美国/欧洲/日本；合作品类为饮水机；年订单量级/月订单量级（年/月）为70000/6000；合作年限（年）为3+",
+      "category": "attribute",
+      "raw_target": "亚马逊（JLT）客户年订单量70000，月订单量6000，合作3年以上"
+    },
+    {
+      "id": "ad09ab9c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "国内_ma_客户年订单量60000,月订单量5000,合作5年以上",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为国内（MA)；销往国家为天猫/京东；合作品类为储粮桶；年订单量级/月订单量级（年/月）为60000/5000；合作年限（年）为5+",
+      "category": "attribute",
+      "raw_target": "国内（MA）客户年订单量60000，月订单量5000，合作5年以上"
+    },
+    {
+      "id": "0bb915ed",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "国内京东客户年订单量1000,月订单量0,合作0.2年",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为国内；销往国家为京东；合作品类为饮水机；年订单量级/月订单量级（年/月）为1000/0；合作年限（年）为0.2",
+      "category": "attribute",
+      "raw_target": "国内京东客户年订单量1000，月订单量0，合作0.2年"
+    },
+    {
+      "id": "dd27cf96",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "乐天客户年订单量6000,月订单量500,合作4年以上",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为乐天；销往国家为日本；合作品类为饮水机；年订单量级/月订单量级（年/月）为6000/500；合作年限（年）为4+",
+      "category": "attribute",
+      "raw_target": "乐天客户年订单量6000，月订单量500，合作4年以上"
+    },
+    {
+      "id": "7bae3ad3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "独立站客户年订单量60000,月订单量5000,合作2年以上",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为独立站；销往国家为美国/墨西哥；合作品类为饮水机；年订单量级/月订单量级（年/月）为60000/5000；合作年限（年）为2+",
+      "category": "attribute",
+      "raw_target": "独立站客户年订单量60000，月订单量5000，合作2年以上"
+    },
+    {
+      "id": "17117ffe",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "亚马逊_pdl&ny_客户年订单量35000,月订单量3000,合作4年以上",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为亚马逊（PDL&NY)；销往国家为美国/欧洲；合作品类为饮水机；年订单量级/月订单量级（年/月）为35000/3000；合作年限（年）为4+",
+      "category": "attribute",
+      "raw_target": "亚马逊（PDL&NY）客户年订单量35000，月订单量3000，合作4年以上"
+    },
+    {
+      "id": "e296c6a6",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "线上/线下荷兰波兰客户年订单量13000,月订单量1000,合作2年以上",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为线上/线下；销往国家为荷兰/波兰；合作品类为饮水机；年订单量级/月订单量级（年/月）为13000/1000；合作年限（年）为2+",
+      "category": "attribute",
+      "raw_target": "线上/线下荷兰波兰客户年订单量13000，月订单量1000，合作2年以上"
+    },
+    {
+      "id": "75f7477f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "线上/亚马逊阿根廷美国客户年订单量8000,月订单量666,合作4年以上",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为线上/亚马逊；销往国家为阿根廷/美国；合作品类为饮水机；年订单量级/月订单量级（年/月）为8000/666；合作年限（年）为4+",
+      "category": "attribute",
+      "raw_target": "线上/亚马逊阿根廷美国客户年订单量8000，月订单量666，合作4年以上"
+    },
+    {
+      "id": "1e5a08ec",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "线上/线下韩国客户年订单量1000,月订单量0,合作0.2年",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "客户类型为线上/线下；销往国家为韩国；合作品类为饮水机；年订单量级/月订单量级（年/月）为1000/0；合作年限（年）为0.2",
+      "category": "attribute",
+      "raw_target": "线上/线下韩国客户年订单量1000，月订单量0，合作0.2年"
+    },
+    {
+      "id": "4f78cea0",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "饮水机",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "合作品类为饮水机（多次出现）",
+      "category": "capability",
+      "raw_target": "饮水机"
+    },
+    {
+      "id": "9679076f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "provides",
+      "target": "储粮桶",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "合作品类为储粮桶（国内MA客户）",
+      "category": "capability",
+      "raw_target": "储粮桶"
+    },
+    {
+      "id": "0680613a",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "美国",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为美国/欧洲/日本；销往国家为美国/墨西哥；销往国家为美国/欧洲；销往国家为阿根廷/美国",
+      "category": "use_case",
+      "raw_target": "美国"
+    },
+    {
+      "id": "6edd3c8b",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "欧洲",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为美国/欧洲/日本；销往国家为美国/欧洲",
+      "category": "use_case",
+      "raw_target": "欧洲"
+    },
+    {
+      "id": "33617eff",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "日本",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为美国/欧洲/日本；销往国家为日本",
+      "category": "use_case",
+      "raw_target": "日本"
+    },
+    {
+      "id": "52acb987",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "澳大利亚",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为澳大利亚",
+      "category": "use_case",
+      "raw_target": "澳大利亚"
+    },
+    {
+      "id": "00d10aaf",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "墨西哥",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为美国/墨西哥",
+      "category": "use_case",
+      "raw_target": "墨西哥"
+    },
+    {
+      "id": "6a7a5b2f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "荷兰",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为荷兰/波兰",
+      "category": "use_case",
+      "raw_target": "荷兰"
+    },
+    {
+      "id": "e690bfff",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "波兰",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为荷兰/波兰",
+      "category": "use_case",
+      "raw_target": "波兰"
+    },
+    {
+      "id": "a8c42d20",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "阿根廷",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为阿根廷/美国",
+      "category": "use_case",
+      "raw_target": "阿根廷"
+    },
+    {
+      "id": "49b09ddc",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "韩国",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为韩国",
+      "category": "use_case",
+      "raw_target": "韩国"
+    },
+    {
+      "id": "99eae8e3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "天猫",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为天猫/京东（国内MA客户）",
+      "category": "use_case",
+      "raw_target": "天猫"
+    },
+    {
+      "id": "8bd33977",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "used_in",
+      "target": "京东",
+      "confidence": "high",
+      "source_file": "典型合作客户画像&地域分布.xlsx",
+      "context": "销往国家为天猫/京东；销往国家为京东",
+      "category": "use_case",
+      "raw_target": "京东"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2203,
+    "output_tokens": 2317,
+    "total_tokens": 4520,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11343,
+    "finish_reason": "stop"
+  }
+}

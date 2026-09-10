@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "bdcba628",
+      "source": "宠物智能用品品牌",
+      "relation": "provides",
+      "target": "以科技赋能养宠生活",
+      "confidence": "high",
+      "source_file": "品牌愿景.docx",
+      "context": "使命：以科技赋能养宠生活，让养宠更省心。",
+      "category": "capability"
+    },
+    {
+      "id": "0ac0a0c3",
+      "source": "宠物智能用品品牌",
+      "relation": "provides",
+      "target": "让养宠更省心",
+      "confidence": "high",
+      "source_file": "品牌愿景.docx",
+      "context": "使命：以科技赋能养宠生活，让养宠更省心。",
+      "category": "capability"
+    },
+    {
+      "id": "b28761df",
+      "source": "宠物智能用品品牌",
+      "relation": "has_capability",
+      "target": "成为国内领先、用户喜爱的宠物智能用品品牌",
+      "confidence": "high",
+      "source_file": "品牌愿景.docx",
+      "context": "愿景：成为国内领先、用户喜爱的宠物智能用品品牌。",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 741,
+    "output_tokens": 195,
+    "total_tokens": 936,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2391,
+    "finish_reason": "stop"
+  }
+}

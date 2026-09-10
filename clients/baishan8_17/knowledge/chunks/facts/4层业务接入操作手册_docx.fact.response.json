@@ -1,0 +1,155 @@
+{
+  "edges": [
+    {
+      "id": "4eac2ffe",
+      "source": "四层业务",
+      "relation": "has_attribute",
+      "target": "通过ip加端口形式访问",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "而用户的实际业务是通过：ip+端口 这种形式访问的，属于四层业务",
+      "category": "attribute",
+      "raw_target": "通过IP加端口形式访问"
+    },
+    {
+      "id": "8da07744",
+      "source": "七层业务",
+      "relation": "has_attribute",
+      "target": "通过域名或浏览器输入ip加端口访问",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "一般的域名业务为七层转发，在web安全加速那边添加配置接入",
+      "category": "attribute",
+      "raw_target": "通过域名或浏览器输入IP加端口访问"
+    },
+    {
+      "id": "7b6efc27",
+      "source": "四层业务",
+      "relation": "has_attribute",
+      "target": "在app内、api接口调用或软件内部发起请求",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "只有在app内，api接口调用，或者软件内部，直接针对 ip+端口发起网络请求的业务，属于四层业务",
+      "category": "attribute",
+      "raw_target": "在app内、API接口调用或软件内部发起请求"
+    },
+    {
+      "id": "bb3448c2",
+      "source": "四层业务",
+      "relation": "requires",
+      "target": "客户具备代码修改能力",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "业务可以修改代码，本身具有一定的代码修改能力的客户才行，因为四层转发要修改软件内部代码",
+      "category": "requirement",
+      "raw_target": "客户具备代码修改能力"
+    },
+    {
+      "id": "1fbf74d9",
+      "source": "tcp安全加速",
+      "relation": "provides",
+      "target": "四层业务接入服务",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "这种业务可以接入，通过tcp安全加速来接入",
+      "category": "capability",
+      "raw_target": "四层业务接入服务"
+    },
+    {
+      "id": "tcp__--b571298c",
+      "source": "tcp套餐",
+      "relation": "has_attribute",
+      "target": "默认转发规则50条",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "套餐默认转发规则为50条，扩容50条一组起步",
+      "category": "attribute",
+      "raw_target": "默认转发规则50条"
+    },
+    {
+      "id": "tcp__--b2b5ebc8",
+      "source": "tcp套餐",
+      "relation": "has_attribute",
+      "target": "每个套餐有cname值",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "每个tcp套餐都有一个cname值，将此cname值提供给客户",
+      "category": "attribute",
+      "raw_target": "每个套餐有cname值"
+    },
+    {
+      "id": "tcp__--d1f0e22c",
+      "source": "tcp套餐",
+      "relation": "requires",
+      "target": "开通套餐并分配节点",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "第一步，开通tcp套餐，分配节点，根据用户业务形态，分配海外或者国内节点",
+      "category": "requirement",
+      "raw_target": "开通套餐并分配节点"
+    },
+    {
+      "id": "34def574",
+      "source": "节点",
+      "relation": "has_attribute",
+      "target": "根据业务形态分配海外或国内",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "根据用户业务形态，分配海外或者国内节点",
+      "category": "attribute",
+      "raw_target": "根据业务形态分配海外或国内"
+    },
+    {
+      "id": "cname_--7cf3c7e5",
+      "source": "cname值",
+      "relation": "used_in",
+      "target": "代码修改以接入四层业务",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "在代码中原本直接发起网络请求的地方，将原本对源ip+端口发起网络请求的代码，改成对 cname值 +端口发起网络请求",
+      "category": "use_case",
+      "raw_target": "代码修改以接入四层业务"
+    },
+    {
+      "id": "__ip--c489d0da",
+      "source": "高防ip",
+      "relation": "used_in",
+      "target": "通过解析cname值获取高防ip",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "先在代码中，通过代码将cname值解析出来高防ip，接着在原本发起网络请求的地方，对解析出来的高防ip+端口发起网络请求",
+      "category": "use_case",
+      "raw_target": "通过解析cname值获取高防ip"
+    },
+    {
+      "id": "3784fc70",
+      "source": "四层业务",
+      "relation": "has_event",
+      "target": "接入流程包含测试步骤",
+      "confidence": "medium",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "第四步，测试，我们能做的是测试节点到源端口是否通，通的即可",
+      "category": "event",
+      "raw_target": "接入流程包含测试步骤"
+    },
+    {
+      "id": "f3d9a058",
+      "source": "四层业务",
+      "relation": "has_attribute",
+      "target": "日志格式tcp-access-xxxx-xx-xx",
+      "confidence": "high",
+      "source_file": "4层业务接入操作手册.docx",
+      "context": "日志：tcp-access-xxxx-xx-xx",
+      "category": "attribute",
+      "raw_target": "日志格式tcp-access-xxxx-xx-xx"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2187,
+    "output_tokens": 977,
+    "total_tokens": 3164,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6047,
+    "finish_reason": "stop"
+  }
+}

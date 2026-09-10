@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "denanstatementofconformityassessment:is_a:pse",
+      "source": "denanstatementofconformityassessment",
+      "relation": "is_a",
+      "target": "pse",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "This document is a DENAN Statement of Conformity Assessment (PSE certificate)",
+      "category": "relation"
+    },
+    {
+      "id": "denanstatementofconformityassessment:depends_on:japaneseelectricalappliancesafetystandards",
+      "source": "denanstatementofconformityassessment",
+      "relation": "depends_on",
+      "target": "japaneseelectricalappliancesafetystandards",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "confirming compliance with Japanese electrical appliance safety standards",
+      "category": "relation"
+    },
+    {
+      "id": "pse:depends_on:japaneseelectricalappliancesafetystandards",
+      "source": "pse",
+      "relation": "depends_on",
+      "target": "japaneseelectricalappliancesafetystandards",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "confirming compliance with Japanese electrical appliance safety standards",
+      "category": "relation"
+    },
+    {
+      "id": "uljapan:depends_on:japaneseelectricalappliancesafetystandards",
+      "source": "uljapan",
+      "relation": "depends_on",
+      "target": "japaneseelectricalappliancesafetystandards",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "issued by UL Japan for a DC Power Supply Unit ... confirming compliance with Japanese electrical appliance safety standards",
+      "category": "relation"
+    },
+    {
+      "id": "dcpowersupplyunit:depends_on:japaneseelectricalappliancesafetystandards",
+      "source": "dcpowersupplyunit",
+      "relation": "depends_on",
+      "target": "japaneseelectricalappliancesafetystandards",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf",
+      "context": "for a DC Power Supply Unit ... confirming compliance with Japanese electrical appliance safety standards",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 644,
+    "output_tokens": 298,
+    "total_tokens": 942,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2015,
+    "finish_reason": "stop"
+  }
+}

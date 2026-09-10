@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "web蜜罐系统:depends_on:诱导模块",
+      "source": "web蜜罐系统",
+      "relation": "depends_on",
+      "target": "诱导模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 9]",
+      "context": "通过诱导模块诱导后黑客将访问到带非强口令账号的“企业核心系统”的蜜罐系统",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜罐系统:depends_on:威胁设备诱导",
+      "source": "web蜜罐系统",
+      "relation": "depends_on",
+      "target": "威胁设备诱导",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 9]",
+      "context": "检查是否开启了WEB蜜罐，并且模式是否为“威胁设备诱导”",
+      "category": "relation"
+    },
+    {
+      "id": "云waf:depends_on:大数据分析模块",
+      "source": "云waf",
+      "relation": "depends_on",
+      "target": "大数据分析模块",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 9]",
+      "context": "大数据分析模块将黑客攻击手法模型化，直接下发至云WAF检测模块。主动提升云WAF的防御能力。",
+      "category": "relation"
+    },
+    {
+      "id": "大数据分析模块:enhances:云waf",
+      "source": "大数据分析模块",
+      "relation": "enhances",
+      "target": "云waf",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 9]",
+      "context": "大数据分析模块将黑客攻击手法模型化，直接下发至云WAF检测模块。主动提升云WAF的防御能力。",
+      "category": "relation"
+    },
+    {
+      "id": "诱导模块:depends_on:威胁设备诱导",
+      "source": "诱导模块",
+      "relation": "depends_on",
+      "target": "威胁设备诱导",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 9]",
+      "context": "在将黑客引导至WEB蜜罐时，“威胁设备诱导”方式采用的的是云WAF已知的攻击方式，及防御模型分析结果。",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜罐系统:enhances:云waf",
+      "source": "web蜜罐系统",
+      "relation": "enhances",
+      "target": "云waf",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 9]",
+      "context": "对黑客攻击样本手法进行统计分析；通过统计黑客采用的各种攻击方式，发现云WAF还未知的攻击方式方法。",
+      "category": "relation"
+    },
+    {
+      "id": "0day:enhances:云waf",
+      "source": "0day",
+      "relation": "enhances",
+      "target": "云waf",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 9]",
+      "context": "攻击者被引导至蜜罐后采用的攻击手法中如果有当前云WAF未知的攻击手法、样本信息的话，如0day。结合人工分析、实时分析、离线分析等方式，可以生成云WAF新的防御规则，比如针对获取的0day，云WAF生成相关防御规则及模型，并将其使用与云WAF的防护中，由此来提升云WAF防御未知威胁的能力。",
+      "category": "relation"
+    },
+    {
+      "id": "恶意扫描:depends_on:web蜜罐系统",
+      "source": "恶意扫描",
+      "relation": "depends_on",
+      "target": "web蜜罐系统",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 9]",
+      "context": "如果有恶意扫描或者高危攻击将通过将黑客诱导至WEB蜜罐",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1239,
+    "output_tokens": 535,
+    "total_tokens": 1774,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3235,
+    "finish_reason": "stop"
+  }
+}

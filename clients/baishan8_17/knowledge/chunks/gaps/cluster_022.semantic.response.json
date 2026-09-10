@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_022",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_022______0",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "页面压缩支持哪些压缩算法（如gzip、brotli）？压缩级别是否可配置？对哪些文件类型（如HTML、CSS、JS）默认启用压缩？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '页面压缩' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_gzip_1",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "Gzip压缩的默认压缩级别是多少？是否支持配置压缩级别或排除特定文件类型？压缩对CPU和响应时间的影响如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Gzip' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______2",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "异步加载支持哪些资源类型（如脚本、样式表、图片）？是否支持延迟加载或按需加载？如何配置异步加载的触发条件？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '异步加载' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_______3",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "全链路优化具体包括哪些优化环节（如DNS解析、TCP连接、TLS握手、内容传输）？是否支持自定义优化策略或优先级？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路优化' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_______4",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "移动端跳转支持哪些设备类型（如手机、平板）？是否支持基于用户代理或屏幕尺寸的跳转规则？跳转后是否保留原始URL参数？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '移动端跳转' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______5",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "永远在线功能如何决定何时启用快照？快照的更新频率是多少？源站恢复后如何自动切换回实时内容？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '永远在线' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_________6",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "浏览器缓存优化除了移除ETag外，是否还调整其他缓存头（如Cache-Control、Expires）？是否支持自定义缓存规则或缓存时长？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '浏览器缓存优化' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_entitytags_7",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "EntityTags在浏览器缓存优化中具体如何被移除？移除后对缓存验证和内容更新有什么影响？是否支持配置ETag的生成策略？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EntityTags' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022________8",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "搜索引擎优化支持哪些搜索引擎的蜘蛛（如百度、谷歌、必应）？是否支持自定义蜘蛛IP列表或回源IP？如何验证搜索引擎回源IP的有效性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '搜索引擎优化' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_______ip_9",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "搜索引擎回源IP是固定的还是可配置的？是否支持多个IP地址？如何确保这些IP地址的更新和同步？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '搜索引擎回源IP' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_http__https_10",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "HTTP跳转HTTPS是否支持自定义跳转状态码（如301、302）？是否支持基于路径或参数的跳转规则？跳转后是否保留查询字符串？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HTTP跳转HTTPS' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______11",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "全量跳转是否支持排除特定路径或子域？是否支持自定义跳转状态码？对SEO有什么影响？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全量跳转' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_________12",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "指定浏览器跳转如何检测浏览器是否支持SNI？不支持SNI的浏览器会收到什么响应？是否支持自定义跳转规则或白名单？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '指定浏览器跳转' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_ocspstapling_13",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "OCSPStapling如何获取和缓存证书状态？缓存有效期是多久？是否支持配置OCSP响应器的地址？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'OCSPStapling' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____http____14",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "自定义HTTP响应头支持哪些类型的header（如安全头、缓存头）？是否支持条件性添加（如基于路径或用户代理）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自定义HTTP响应头' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______15",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "观察模式是否记录攻击日志？日志的保留周期是多久？是否支持导出或实时查看攻击详情？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '观察模式' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______16",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "拦截模式是否支持自定义拦截规则或例外？拦截后返回什么响应码？是否支持记录被拦截的请求详情？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '拦截模式' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______17",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "封禁模式中IP黑名单的有效期是多久？是否支持手动解封或自动解封？封禁是否影响所有请求类型？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '封禁模式' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____18",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "普通防护等级具体包含哪些检测规则？误防率大概是多少？是否支持自定义调整规则？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '普通' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022____19",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "严格防护等级具体包含哪些检测规则？误防率大概是多少？是否支持自定义调整规则？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '严格' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_ai___20",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "AI引擎的检测模型如何训练和更新？是否支持自定义训练数据或模型参数？检测的准确率和误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI引擎' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022_waf_______21",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "WAF拦截页面定制支持哪些自定义元素（如标题、文案、图片）？是否支持自定义HTTP状态码？是否支持多语言或模板？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WAF拦截页面定制' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______22",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "内容安全模块具体检测哪些内容类型（如文本、图片、视频）？是否支持自定义敏感词库或过滤规则？检测的实时性如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '内容安全' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______23",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "创建快照支持哪些内容范围（如首页、全站）？快照的存储位置和保留时长是多少？是否支持定时自动创建快照？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '创建快照' in cluster 'cluster_022'"
+    },
+    {
+      "id": "semantic_cluster_022______24",
+      "gap_id": "semantic_cluster_022_cluster_022",
+      "question": "快照操作中立即刷新、预览、配置、删除的具体功能是什么？是否支持批量操作或权限控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '快照操作' in cluster 'cluster_022'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1180,
+    "output_tokens": 1426,
+    "total_tokens": 2606,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11047
+  }
+}

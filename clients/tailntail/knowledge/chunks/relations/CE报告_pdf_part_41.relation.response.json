@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "level:depends_on:test",
+      "source": "level",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 41]",
+      "context": "表格：Level Test VoltageContact Discharge (KV) Test VoltageAir Discharge (KV) 1. ±2 ±2 2. ±4 ±4 3. ±6 ±8 4. ±8 ±15 X Special Special",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 41]",
+      "context": "4.5.4. EUT Configuration on Test The configuration of EUT are listed in Section 4.5.1.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1201,
+    "output_tokens": 145,
+    "total_tokens": 1346,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1907,
+    "finish_reason": "stop"
+  }
+}

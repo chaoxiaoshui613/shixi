@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "漏洞攻击防护:depends_on:ai引擎",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "ai引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 22]",
+      "context": "ON：对域名的漏洞攻击防护模式保留原配置或选择新的模式，且支持对等级选择、AI 引擎进行配置；",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:is_a:红网通用后台诱导",
+      "source": "web蜜网",
+      "relation": "is_a",
+      "target": "红网通用后台诱导",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 22]",
+      "context": "Web蜜网批量配置支持保留原配置、OFF、红网通用后台诱导、自有定制 Web蜜网；",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:is_a:自有定制web蜜网",
+      "source": "web蜜网",
+      "relation": "is_a",
+      "target": "自有定制web蜜网",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 22]",
+      "context": "Web蜜网批量配置支持保留原配置、OFF、红网通用后台诱导、自有定制 Web蜜网；",
+      "category": "relation"
+    },
+    {
+      "id": "waf拦截页面定制:depends_on:yundun页面",
+      "source": "waf拦截页面定制",
+      "relation": "depends_on",
+      "target": "yundun页面",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 22]",
+      "context": "WAF 拦截页面定制批量配置支持保留原配置、默认 YUNDUN 页面、自定义HTML；",
+      "category": "relation"
+    },
+    {
+      "id": "waf拦截页面定制:depends_on:自定义html",
+      "source": "waf拦截页面定制",
+      "relation": "depends_on",
+      "target": "自定义html",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 22]",
+      "context": "WAF 拦截页面定制批量配置支持保留原配置、默认 YUNDUN 页面、自定义HTML；",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:depends_on:浏览器渲染抓取",
+      "source": "网站快照",
+      "relation": "depends_on",
+      "target": "浏览器渲染抓取",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 22]",
+      "context": "ON 支持为所选域名修改备份内容、浏览器渲染抓取、每日定时更新、快照时间时间、区域模式进行修改；",
+      "category": "relation"
+    },
+    {
+      "id": "网站快照:depends_on:区域",
+      "source": "网站快照",
+      "relation": "depends_on",
+      "target": "区域",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 22]",
+      "context": "ON 支持为所选域名修改备份内容、浏览器渲染抓取、每日定时更新、快照时间时间、区域模式进行修改；",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1266,
+    "output_tokens": 436,
+    "total_tokens": 1702,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2390,
+    "finish_reason": "stop"
+  }
+}

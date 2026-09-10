@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "压电螺钉:depends_on:惯性驱动",
+      "source": "压电螺钉",
+      "relation": "depends_on",
+      "target": "惯性驱动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40]",
+      "context": "核心技术；内容为惯性驱动（锯齿波→压电堆微变形→静摩擦推进）。",
+      "category": "relation"
+    },
+    {
+      "id": "液氧泵专用电涡流传感器:depends_on:新型复合材料线圈支撑结构",
+      "source": "液氧泵专用电涡流传感器",
+      "relation": "depends_on",
+      "target": "新型复合材料线圈支撑结构",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40]",
+      "context": "解决方案；内容为• 新型复合材料线圈支撑结构（阻燃）",
+      "category": "relation"
+    },
+    {
+      "id": "液氧泵专用电涡流传感器:depends_on:螺旋状布线",
+      "source": "液氧泵专用电涡流传感器",
+      "relation": "depends_on",
+      "target": "螺旋状布线",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40]",
+      "context": "解决方案；内容为• 螺旋状布线释放热应力",
+      "category": "relation"
+    },
+    {
+      "id": "液氧泵专用电涡流传感器:depends_on:金属垫圈+刀口密封结构",
+      "source": "液氧泵专用电涡流传感器",
+      "relation": "depends_on",
+      "target": "金属垫圈+刀口密封结构",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40]",
+      "context": "解决方案；内容为• 金属垫圈+刀口密封结构",
+      "category": "relation"
+    },
+    {
+      "id": "液氧泵专用电涡流传感器:depends_on:二维温漂建模与补偿算法",
+      "source": "液氧泵专用电涡流传感器",
+      "relation": "depends_on",
+      "target": "二维温漂建模与补偿算法",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40]",
+      "context": "解决方案；内容为• 二维温漂建模与补偿算法。",
+      "category": "relation"
+    },
+    {
+      "id": "液氧泵专用电涡流传感器:is_a:电涡流位移传感器",
+      "source": "液氧泵专用电涡流传感器",
+      "relation": "is_a",
+      "target": "电涡流位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40]",
+      "context": "液氧泵专用电涡流传感器，用于液氧泵环境的专用电涡流传感器",
+      "category": "relation"
+    },
+    {
+      "id": "高精度移相器:is_a:移相器",
+      "source": "高精度移相器",
+      "relation": "is_a",
+      "target": "移相器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 40]",
+      "context": "高精度移相器：菲索干涉仪的核心引擎，用于菲索干涉仪的高精度移相器",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1135,
+    "output_tokens": 405,
+    "total_tokens": 1540,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2625,
+    "finish_reason": "stop"
+  }
+}

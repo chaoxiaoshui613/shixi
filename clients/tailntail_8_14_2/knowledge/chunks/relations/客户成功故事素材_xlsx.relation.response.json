@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "包销:competes_with:分销",
+      "source": "包销",
+      "relation": "competes_with",
+      "target": "分销",
+      "confidence": "medium",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "支持包销，一个品最多提供给三家进行分销",
+      "category": "relation"
+    },
+    {
+      "id": "净污分离:depends_on:水路结构",
+      "source": "净污分离",
+      "relation": "depends_on",
+      "target": "水路结构",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "重新设计水路结构，实现净污物理隔离",
+      "category": "relation"
+    },
+    {
+      "id": "一键泄压:depends_on:真空负压",
+      "source": "一键泄压",
+      "relation": "depends_on",
+      "target": "真空负压",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "一键泄压开盖设计，按按钮自动破真空",
+      "category": "relation"
+    },
+    {
+      "id": "抽真空:depends_on:真空负压",
+      "source": "抽真空",
+      "relation": "depends_on",
+      "target": "真空负压",
+      "confidence": "high",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "合盖即自动触发抽真空，零额外操作",
+      "category": "relation"
+    },
+    {
+      "id": "一键泄压:enhances:宠物喂水器",
+      "source": "一键泄压",
+      "relation": "enhances",
+      "target": "宠物喂水器",
+      "confidence": "low",
+      "source_file": "客户成功故事素材.xlsx",
+      "context": "一键泄压开盖设计，按按钮自动破真空",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1139,
+    "output_tokens": 232,
+    "total_tokens": 1371,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2500,
+    "finish_reason": "stop"
+  }
+}

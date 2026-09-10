@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_010",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_010_bot_____0",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "Bot风险管理具体支持哪些Bot类型（如爬虫、撞库、刷票）的识别和防护，以及如何配置不同Bot的处置策略（如拦截、验证码、限速）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'bot风险管理' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________1",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "智能人机识别采用哪些具体技术（如行为分析、指纹识别、验证码）来区分人类和机器人，其识别准确率和误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能人机识别' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_________2",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "精细化访问控制支持哪些匹配条件（如URL、IP、Referer、参数等）的组合逻辑（如AND/OR），以及是否支持基于时间、频次或地理位置的动态控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '精细化访问控制' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_ai_____3",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "AI智能选路具体基于哪些实时指标（如延迟、丢包率、带宽成本）进行决策，以及如何与全球负载均衡协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI智能选路' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________4",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "全球负载均衡支持哪些调度算法（如轮询、最少连接、地理位置优先），以及如何实现跨区域故障转移和会话保持？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球负载均衡' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______5",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "共享缓存如何保证多个节点间的数据一致性，缓存失效策略是什么，以及支持哪些缓存协议（如Redis、Memcached）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '共享缓存' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______6",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "分层预热具体分为哪些层级（如边缘节点、区域节点、源站），预热策略如何配置，以及如何与共享缓存配合？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分层预热' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________7",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "自建清洗中心的总清洗能力（如带宽、QPS）是多少，支持哪些防护类型（如DDoS、CC），以及如何与云清洗服务协同？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自建清洗中心' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_ai_______8",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "AI实时决策引擎的决策延迟是多少，支持哪些输入特征（如流量特征、用户行为），以及如何与规则检测引擎协同？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AI实时决策引擎' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010__________9",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "语义语法分析引擎支持哪些语言和编码格式，如何识别混淆或变形的攻击载荷，以及误报率如何控制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '语义语法分析引擎' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________10",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "智能解码引擎支持哪些编码类型（如URL编码、Base64、多重嵌套），如何防止解码绕过攻击，以及性能开销如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能解码引擎' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________11",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "规则检测引擎支持哪些规则类型（如正则、签名、行为），规则更新频率如何，以及是否支持自定义规则？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '规则检测引擎' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______12",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "威胁情报的数据来源有哪些（如商业情报源、自研情报），更新频率如何，以及如何与漏洞攻击防护联动？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '威胁情报' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010________13",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "漏洞攻击防护支持哪些OWASP Top 10攻击类型，防护策略如何配置（如拦截、告警），以及误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞攻击防护' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_______________14",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "大数据人工智能攻击识别引擎的训练数据来源是什么，模型更新频率如何，以及如何与规则检测引擎协同？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大数据人工智能攻击识别引擎' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_sql___15",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "SQL注入防护支持哪些数据库类型（如MySQL、Oracle），如何识别绕过技术（如编码、注释），以及是否提供虚拟补丁？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SQL注入' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_xss___16",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "XSS攻击防护覆盖哪些类型（如反射型、存储型、DOM型），如何检测和防御，以及是否支持内容安全策略（CSP）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'XSS攻击' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______17",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "恶意扫描防护如何识别扫描行为（如频率、特征），支持哪些扫描工具（如Nmap、SQLMap），以及如何与IP信誉联动？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '恶意扫描' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_url_18",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "URL匹配支持哪些匹配方式（如精确、前缀、正则），是否支持通配符，以及URL长度限制是多少？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'URL' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_ip_19",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "IP匹配支持IPv4和IPv6吗？是否支持IP段（CIDR）和地理位置匹配，以及IP信誉库如何集成？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IP' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010______20",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "来路域名匹配支持哪些匹配方式（如精确、子域名、通配符），是否支持反向DNS查询，以及如何处理空Referer？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '来路域名' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010____21",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "区域匹配支持哪些粒度（如国家、省份、城市），如何定义区域，以及是否支持自定义区域？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '区域' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_referer_22",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "Referer匹配支持哪些匹配方式（如精确、前缀、正则），是否支持空Referer策略，以及如何防止伪造？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Referer' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_url_____23",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "URL请求参数匹配支持哪些参数类型（如字符串、数字、布尔），是否支持参数值范围或正则，以及如何处理参数编码？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'URL请求参数' in cluster 'cluster_010'"
+    },
+    {
+      "id": "semantic_cluster_010_post_____24",
+      "gap_id": "semantic_cluster_010_cluster_010",
+      "question": "POST请求参数匹配支持哪些内容类型（如表单、JSON、XML），是否支持参数值范围或正则，以及如何处理文件上传？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'POST请求参数' in cluster 'cluster_010'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1511,
+    "output_tokens": 1419,
+    "total_tokens": 2930,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10875
+  }
+}

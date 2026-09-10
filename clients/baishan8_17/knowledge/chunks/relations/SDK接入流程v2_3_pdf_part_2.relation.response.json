@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "init接口:depends_on:accesskey",
+      "source": "init接口",
+      "relation": "depends_on",
+      "target": "accesskey",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "调用 init 接口初始化，传入参数 accesskey、UUID（两个参数必填，必须调用）",
+      "category": "relation"
+    },
+    {
+      "id": "init接口:depends_on:uuid",
+      "source": "init接口",
+      "relation": "depends_on",
+      "target": "uuid",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "调用 init 接口初始化，传入参数 accesskey、UUID（两个参数必填，必须调用）",
+      "category": "relation"
+    },
+    {
+      "id": "getserveripandport接口:depends_on:域名",
+      "source": "getserveripandport接口",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "配置域名+端口转发：getServerIPAndPort（\"Domain\",\"Dest_Port\"）",
+      "category": "relation"
+    },
+    {
+      "id": "getserveripandport接口:depends_on:端口",
+      "source": "getserveripandport接口",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "调用 getServerIPAndPort 接口获取本地代理 IP 以及端口（必须调用）",
+      "category": "relation"
+    },
+    {
+      "id": "getserveripandport接口:depends_on:本地代理",
+      "source": "getserveripandport接口",
+      "relation": "depends_on",
+      "target": "本地代理",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "调用 getServerIPAndPort 接口获取本地代理 IP 以及端口（必须调用）",
+      "category": "relation"
+    },
+    {
+      "id": "getclientip接口:depends_on:x-forwarded-for",
+      "source": "getclientip接口",
+      "relation": "depends_on",
+      "target": "x-forwarded-for",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "通过 HTTP 协议中请求头 X-Forwarded-For 或者 TCP 中封装到业务数据回源",
+      "category": "relation"
+    },
+    {
+      "id": "x-forwarded-for:part_of:请求头",
+      "source": "x-forwarded-for",
+      "relation": "part_of",
+      "target": "请求头",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "通过 HTTP 协议中请求头 X-Forwarded-For 或者 TCP 中封装到业务数据回源",
+      "category": "relation"
+    },
+    {
+      "id": "业务数据:depends_on:tcp",
+      "source": "业务数据",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "通过 HTTP 协议中请求头 X-Forwarded-For 或者 TCP 中封装到业务数据回源",
+      "category": "relation"
+    },
+    {
+      "id": "域名+端口转发:depends_on:域名",
+      "source": "域名+端口转发",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "配置域名+端口转发：getServerIPAndPort（\"Domain\",\"Dest_Port\"）",
+      "category": "relation"
+    },
+    {
+      "id": "域名+端口转发:depends_on:端口",
+      "source": "域名+端口转发",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "配置域名+端口转发：getServerIPAndPort（\"Domain\",\"Dest_Port\"）",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:init接口",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "init接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "调用 init 接口初始化，传入参数 accesskey、UUID（两个参数必填，必须调用）",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:getserveripandport接口",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "getserveripandport接口",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "调用 getServerIPAndPort 接口获取本地代理 IP 以及端口（必须调用）",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:本地代理",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "本地代理",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 2]",
+      "context": "和本地代理建立链接，发送请求",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1081,
+    "output_tokens": 727,
+    "total_tokens": 1808,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3844,
+    "finish_reason": "stop"
+  }
+}

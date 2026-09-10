@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "新空安云警系统:is_a:交通警务无人机",
+      "source": "新空安云警系统",
+      "relation": "is_a",
+      "target": "交通警务无人机",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36]",
+      "context": "推出交通警务无人机应用“新空安云警系统”。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:part_of:空地一体化交管执法方案",
+      "source": "新空安云警系统",
+      "relation": "part_of",
+      "target": "空地一体化交管执法方案",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36]",
+      "context": "携“云警系统+大疆机场”空地一体化交管执法方案亮相南京第十六届交博会。",
+      "category": "relation"
+    },
+    {
+      "id": "大疆机场:part_of:空地一体化交管执法方案",
+      "source": "大疆机场",
+      "relation": "part_of",
+      "target": "空地一体化交管执法方案",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36]",
+      "context": "携“云警系统+大疆机场”空地一体化交管执法方案亮相南京第十六届交博会。",
+      "category": "relation"
+    },
+    {
+      "id": "无人机+高速管理:depends_on:空中之翼",
+      "source": "无人机+高速管理",
+      "relation": "depends_on",
+      "target": "空中之翼",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36]",
+      "context": "继4月“空中之翼”探索后，与合肥交警在全国率先打造“无人机+高速管理”示范场景。",
+      "category": "relation"
+    },
+    {
+      "id": "无人机+高速管理:depends_on:合肥交警",
+      "source": "无人机+高速管理",
+      "relation": "depends_on",
+      "target": "合肥交警",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36]",
+      "context": "与合肥交警在全国率先打造“无人机+高速管理”示范场景。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:is_a:安徽低空经济领域重点创新成果",
+      "source": "新空安云警系统",
+      "relation": "is_a",
+      "target": "安徽低空经济领域重点创新成果",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36]",
+      "context": "产品入选安徽低空经济领域重点创新成果（交警行业应用唯一入选）。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安云警系统:depends_on:软件著作权",
+      "source": "新空安云警系统",
+      "relation": "depends_on",
+      "target": "软件著作权",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 36]",
+      "context": "“新空安云警系统”软件著作权。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1050,
+    "output_tokens": 600,
+    "total_tokens": 1650,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3921,
+    "finish_reason": "stop"
+  }
+}

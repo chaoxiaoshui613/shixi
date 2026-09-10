@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "大疆机场:part_of:无人机",
+      "source": "大疆机场",
+      "relation": "part_of",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 19]",
+      "context": "平台兼容大疆机场1/2/3全系列，已经接入管理机场数量1200+。大疆机场是用于无人机自动起降和充电的设备，属于无人机系统的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "质量管理体系认证iso9001:is_a:iso体系认证",
+      "source": "质量管理体系认证iso9001",
+      "relation": "is_a",
+      "target": "iso体系认证",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 19]",
+      "context": "ISO体系认证（如有） 质量管理体系认证（ISO9001）：标准GB/T 19001-2016/ISO9001:2015；证书编号NOA2508922；2025-11-24颁证，有效期至2028-11-23；认证范围：无人机应用软件开发、无人机搭载第三方负载电子设备的销售。",
+      "category": "relation"
+    },
+    {
+      "id": "软件著作权:depends_on:软件产品证书",
+      "source": "软件著作权",
+      "relation": "depends_on",
+      "target": "软件产品证书",
+      "confidence": "low",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 19]",
+      "context": "29项软件著作权的完整清单（不需要证书扫描件，提供以下文字信息即可）。软件产品证书：皖RC-2021-0630、皖RC-2021-0631（2021-10-26颁发，有效期至2026-10-26）。两者均为软件相关知识产权证明，但文档未明确说明依赖关系。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1184,
+    "output_tokens": 398,
+    "total_tokens": 1582,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2797,
+    "finish_reason": "stop"
+  }
+}

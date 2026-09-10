@@ -1,0 +1,89 @@
+{
+  "edges": [
+    {
+      "id": "af05f565",
+      "source": "一种打翻后不溢水的宠物喂水装置",
+      "relation": "has_attribute",
+      "target": "专利号zl_2020_2_1596135.6",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "专利号ZL 2020 2 1596135.6",
+      "category": "attribute",
+      "raw_target": "专利号ZL 2020 2 1596135.6"
+    },
+    {
+      "id": "d94e7707",
+      "source": "一种打翻后不溢水的宠物喂水装置",
+      "relation": "has_attribute",
+      "target": "申请日2020年08月05日",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "申请日2020年08月05日",
+      "category": "attribute",
+      "raw_target": "申请日2020年08月05日"
+    },
+    {
+      "id": "ef26503f",
+      "source": "一种打翻后不溢水的宠物喂水装置",
+      "relation": "has_event",
+      "target": "专利授权",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "授权公告日2021年05月25日，授权公告号CN213246308U",
+      "category": "event",
+      "raw_target": "专利授权"
+    },
+    {
+      "id": "9b63b73b",
+      "source": "一种打翻后不溢水的宠物喂水装置",
+      "relation": "has_attribute",
+      "target": "授权公告号cn213246308u",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "授权公告号CN213246308U",
+      "category": "attribute",
+      "raw_target": "授权公告号CN213246308U"
+    },
+    {
+      "id": "d8f45fe2",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_attribute",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "attribute",
+      "raw_target": "专利权人"
+    },
+    {
+      "id": "e9f15e65",
+      "source": "一种打翻后不溢水的宠物喂水装置",
+      "relation": "has_attribute",
+      "target": "发明人杨友明",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "发明人杨友明",
+      "category": "attribute",
+      "raw_target": "发明人杨友明"
+    },
+    {
+      "id": "cf856deb",
+      "source": "一种打翻后不溢水的宠物喂水装置",
+      "relation": "complies_with",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种打翻后不溢水的宠物喂水装置.pdf",
+      "context": "该文件为实用新型专利证书",
+      "category": "compliance",
+      "raw_target": "实用新型专利"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1354,
+    "output_tokens": 436,
+    "total_tokens": 1790,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3375,
+    "finish_reason": "stop"
+  }
+}

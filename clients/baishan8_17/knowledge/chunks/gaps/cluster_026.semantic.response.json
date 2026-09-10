@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_026",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_026______0",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "热点分析具体包含哪些指标项，例如热门URL、热门IP或热门攻击类型，以及这些指标的计算方式和时间窗口是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '热点分析' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026________1",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "漏洞入侵分析支持哪些具体的攻击类型分类（如SQL注入、XSS、命令注入等），以及如何区分不同类型的攻击？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '漏洞入侵分析' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_______2",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "攻击总次数的统计口径是什么，例如是否包含所有被WAF拦截的请求，还是仅包含成功攻击的请求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击总次数' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026________3",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "攻击类型总数是基于什么分类体系（如OWASP Top 10）进行统计的，以及该指标如何随时间更新？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击类型总数' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026___ip___4",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "攻击IP总数是统计去重后的IP数量还是包含重复IP的请求次数，以及是否区分源IP和攻击IP？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击IP总数' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_waf_____5",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "WAF攻击趋势支持哪些时间粒度的趋势展示（如分钟、小时、天），以及是否支持自定义时间范围对比？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'WAF攻击趋势' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_cc_____6",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "CC攻击分析具体包含哪些指标（如请求速率、连接数、带宽消耗），以及如何区分正常流量和CC攻击流量？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CC攻击分析' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026______7",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "攻击峰值的定义是什么，例如是每秒请求数（QPS）还是带宽使用率，以及峰值统计的时间窗口是多久？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '攻击峰值' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026______8",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "肉鸡总数是如何检测和统计的，例如通过行为分析还是威胁情报，以及该指标多久更新一次？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '肉鸡总数' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_bot___9",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "Bot面板提供哪些具体的Bot管理功能，例如Bot识别、分类、拦截策略配置，以及是否支持自定义Bot规则？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Bot面板' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_______10",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "可视化推演支持哪些交互功能，例如时间轴回放、攻击路径模拟、数据筛选，以及是否支持导出推演结果？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可视化推演' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026______11",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "操作记录支持哪些查询条件（如操作类型、时间范围、操作者），以及日志保留周期是多久？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '操作记录' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026__________12",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "边缘云服务提供商通常提供哪些核心服务（如CDN、边缘计算、安全防护），以及白山边缘云平台在其中的定位是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘云服务提供商' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026__________13",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "全球异构资源调度具体如何实现，例如支持哪些资源类型（计算、存储、网络）和调度策略（如延迟优先、成本优化）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球异构资源调度' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_________14",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "全球高性能网络的关键性能指标是什么（如延迟、丢包率、可用性），以及如何保证跨地域的网络质量？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球高性能网络' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_________15",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "边缘云原生技术支持哪些具体技术（如容器编排、微服务、Serverless），以及如何与边缘计算场景结合？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘云原生技术' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026________16",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "边缘安全技术涵盖哪些安全能力（如DDoS防护、WAF、Bot管理），以及如何与边缘节点集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘安全技术' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026____serverless___________17",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "信通院制定的边缘云Serverless容器平台技术能力要求标准具体包含哪些技术指标和测试方法？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘云Serverless容器平台技术能力要求' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026____________18",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "可信开源合规能力要求标准主要评估哪些方面（如许可证合规、安全漏洞管理），以及如何获得该认证？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '可信开源合规能力要求' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_____________19",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "专有云综合能力技术要求标准涵盖哪些能力域（如计算、存储、网络、安全），以及认证的等级划分是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专有云综合能力技术要求' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_sd-wan2_0________20",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "SD-WAN 2.0技术与产业发展报告的核心内容是什么，以及SD-WAN 2.0相比1.0有哪些关键技术创新？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SD-WAN2.0技术与产业发展' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026___________21",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "零信任系统技术规范标准定义了哪些核心组件（如身份认证、设备管理、策略引擎），以及如何评估合规性？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零信任系统技术规范' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026_____________22",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "零信任系统接口技术要求标准规定了哪些接口协议和数据格式，以及如何实现与其他系统的集成？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零信任系统接口技术要求' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026___________________23",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "零信任系统服务接口规范用户认证接口定义了哪些认证方式（如多因素认证、单点登录），以及接口的调用流程是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零信任系统服务接口规范用户认证接口' in cluster 'cluster_026'"
+    },
+    {
+      "id": "semantic_cluster_026________________24",
+      "gap_id": "semantic_cluster_026_cluster_026",
+      "question": "国家信息安全等级保护三级认证的评估流程和关键要求是什么，以及获得该认证需要满足哪些安全控制措施？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国家信息安全等级保护三级认证' in cluster 'cluster_026'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1231,
+    "output_tokens": 1366,
+    "total_tokens": 2597,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10843
+  }
+}

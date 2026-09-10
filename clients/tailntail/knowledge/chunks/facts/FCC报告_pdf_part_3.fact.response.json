@@ -1,0 +1,222 @@
+{
+  "edges": [
+    {
+      "id": "EUT--3c6e5eee",
+      "source": "eut",
+      "relation": "complies_with",
+      "target": "fcc_47_cfr_part_15_subpart_b_class_b",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Conducted disturbanceat mains terminals FCC 47 CFR PART 15 Subpart B Class B PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "EUT--3c6e5eee",
+      "source": "eut",
+      "relation": "complies_with",
+      "target": "fcc_47_cfr_part_15_subpart_b_class_b",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Radiated disturbance FCC 47 CFR PART 15 Subpart B Class B PASS",
+      "category": "compliance"
+    },
+    {
+      "id": "EUT--7ab8e363",
+      "source": "eut",
+      "relation": "provides",
+      "target": "smart_pet_feeder",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "EUT : smart pet feeder",
+      "category": "use_case"
+    },
+    {
+      "id": "EUT--c27bdddb",
+      "source": "eut",
+      "relation": "uses",
+      "target": "dc_5v,_1a",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Power Supply : DC 5V, 1A",
+      "category": "requirement"
+    },
+    {
+      "id": "EUT--bd43d630",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "clock_frequency_≤15mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "EUT Clock Frequency:≤15MHz",
+      "category": "capability"
+    },
+    {
+      "id": "HUT--7084ba38",
+      "source": "hut",
+      "relation": "complies_with",
+      "target": "din_en_iso/iec_17025",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "documented in the HUT quality system acc. To DIN EN ISO/IEC 17025",
+      "category": "compliance"
+    },
+    {
+      "id": "ConductedEmission--869655c0",
+      "source": "conductedemission",
+      "relation": "has_capability",
+      "target": "level_accuracy_±2.63db_9khz-150khz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "ConductedEmission Level accuracy(9kHz to 150kHz) ± 2.63 dB",
+      "category": "capability"
+    },
+    {
+      "id": "ConductedEmission--8e731ad2",
+      "source": "conductedemission",
+      "relation": "has_capability",
+      "target": "level_accuracy_±2.35db_150khz-30mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "ConductedEmission Level accuracy(150kHz to 30MHz) ± 2.35 dB",
+      "category": "capability"
+    },
+    {
+      "id": "Radiated_Emission--59c820af",
+      "source": "radiated_emission",
+      "relation": "has_capability",
+      "target": "level_accuracy_±3.68db_9khz-30mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Radiated Emission Level accuracy(9kHz to 30MHz) ± 3.68 dB",
+      "category": "capability"
+    },
+    {
+      "id": "Radiated_Emission--e4967b06",
+      "source": "radiated_emission",
+      "relation": "has_capability",
+      "target": "level_accuracy_±3.48db_30mhz-1000mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Radiated Emission Level accuracy(30MHz to 1000MHz) ± 3.48 dB",
+      "category": "capability"
+    },
+    {
+      "id": "Radiated_Emission--d8f2f68e",
+      "source": "radiated_emission",
+      "relation": "has_capability",
+      "target": "level_accuracy_±3.90db_above_1000mhz",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Radiated Emission Level accuracy(above 1000MHz) ± 3.90 dB",
+      "category": "capability"
+    },
+    {
+      "id": "ESPI--e64f5cee",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "espi=101840",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "EMI Test Receiver R&S ESPI 101840",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--e9339515",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "env216=101288",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Artificial Mains R&S ENV216 101288",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--8993f89c",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "136=261115-001-0032",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--3b23ddae",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "11=2021-06-10",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "EMI Test Receiver R&S ESPI 101840 Cal Date 2020-06-11 Due Date 2021-06-10",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--a9922dc3",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "12=2021-06-11",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Artificial Mains R&S ENV216 101288 Cal Date 2020-06-12 Due Date 2021-06-11",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--cd1f1b80",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "11=2021-06-10",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "10dB Attenuator SCHWARZBECK MTS-IMP-136 261115-001-0032 Cal Date 2020-06-11 Due Date 2021-06-10",
+      "category": "contact"
+    },
+    {
+      "id": "E3--7e109a8f",
+      "source": "e3",
+      "relation": "provides",
+      "target": "emi_test_software",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "EMI Test Software AUDIX E3",
+      "category": "capability"
+    },
+    {
+      "id": "ESPI--507d7431",
+      "source": "espi",
+      "relation": "provides",
+      "target": "emi_test_receiver",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "EMI Test Receiver R&S ESPI",
+      "category": "capability"
+    },
+    {
+      "id": "ENV216--241e4d47",
+      "source": "env216",
+      "relation": "provides",
+      "target": "artificial_mains",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "Artificial Mains R&S ENV216",
+      "category": "capability"
+    },
+    {
+      "id": "MTS-IMP-136--69207da6",
+      "source": "mts-imp-136",
+      "relation": "provides",
+      "target": "10db_attenuator",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf",
+      "context": "10dB Attenuator SCHWARZBECK MTS-IMP-136",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 4223,
+    "output_tokens": 1599,
+    "total_tokens": 5822,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8000,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "cdn-m2+m3:is_a:cdn",
+      "source": "cdn-m2+m3",
+      "relation": "is_a",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "第2列为CDN；第3列为FRANKONIA；第4列为CDN-M2+M3",
+      "category": "relation"
+    },
+    {
+      "id": "cit-10:is_a:simulator",
+      "source": "cit-10",
+      "relation": "is_a",
+      "target": "simulator",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "第2列为Simulator；第3列为FRANKONIA；第4列为CIT-10/75",
+      "category": "relation"
+    },
+    {
+      "id": "dam25w:is_a:db",
+      "source": "dam25w",
+      "relation": "is_a",
+      "target": "db",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W",
+      "category": "relation"
+    },
+    {
+      "id": "vdg-1105g:is_a:simulator",
+      "source": "vdg-1105g",
+      "relation": "is_a",
+      "target": "simulator",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "第2列为Voltage dips and upgenerator；第3列为3CTEST；第4列为VDG-1105G",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m2+m3:depends_on:frankonia",
+      "source": "cdn-m2+m3",
+      "relation": "depends_on",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "第2列为CDN；第3列为FRANKONIA；第4列为CDN-M2+M3",
+      "category": "relation"
+    },
+    {
+      "id": "cit-10:depends_on:frankonia",
+      "source": "cit-10",
+      "relation": "depends_on",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "第2列为Simulator；第3列为FRANKONIA；第4列为CIT-10/75",
+      "category": "relation"
+    },
+    {
+      "id": "dam25w:depends_on:frankonia",
+      "source": "dam25w",
+      "relation": "depends_on",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W",
+      "category": "relation"
+    },
+    {
+      "id": "vdg-1105g:depends_on:3ctest",
+      "source": "vdg-1105g",
+      "relation": "depends_on",
+      "target": "3ctest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "第2列为Voltage dips and upgenerator；第3列为3CTEST；第4列为VDG-1105G",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m2+m3:part_of:immunity",
+      "source": "cdn-m2+m3",
+      "relation": "part_of",
+      "target": "immunity",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "3.1.Conducted Disturbance为1；第2列为Immunity SimulativeGenerator；第3列为EM test；第4列为UCS500 M4",
+      "category": "relation"
+    },
+    {
+      "id": "cit-10:part_of:immunity",
+      "source": "cit-10",
+      "relation": "part_of",
+      "target": "immunity",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 32]",
+      "context": "3.1.Conducted Disturbance为1；第2列为Immunity SimulativeGenerator；第3列为EM test；第4列为UCS500 M4",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2311,
+    "output_tokens": 719,
+    "total_tokens": 3030,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4687,
+    "finish_reason": "stop"
+  }
+}

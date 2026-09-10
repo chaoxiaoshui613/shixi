@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "一种新型宠物喂食器:is_a:实用新型专利",
+      "source": "一种新型宠物喂食器",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "该文件为一份实用新型专利证书，授予名称为“一种新型宠物喂食器”的专利",
+      "category": "relation"
+    },
+    {
+      "id": "一种新型宠物喂食器:is_a:宠物喂食器",
+      "source": "一种新型宠物喂食器",
+      "relation": "is_a",
+      "target": "宠物喂食器",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "授予名称为“一种新型宠物喂食器”的专利，该专利为宠物喂食器的一种新型设计",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "medium",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司，公司总部位于东莞",
+      "category": "relation"
+    },
+    {
+      "id": "班尉翔:is_a:发明人",
+      "source": "班尉翔",
+      "relation": "is_a",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "发明人为班尉翔",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:is_a:专利权人",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "is_a",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 649,
+    "output_tokens": 256,
+    "total_tokens": 905,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2717,
+    "finish_reason": "stop"
+  }
+}

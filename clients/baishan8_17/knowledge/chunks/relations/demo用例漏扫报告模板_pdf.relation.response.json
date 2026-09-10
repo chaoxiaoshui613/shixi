@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "yundunweb漏洞扫描报告:is_a:上海云盾信息技术有限公司",
+      "source": "yundunweb漏洞扫描报告",
+      "relation": "is_a",
+      "target": "上海云盾信息技术有限公司",
+      "confidence": "high",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "该报告为上海云盾信息技术有限公司生成的YUNDUN Web漏洞扫描报告",
+      "category": "relation"
+    },
+    {
+      "id": "web全面扫描:depends_on:漏洞扫描",
+      "source": "web全面扫描",
+      "relation": "depends_on",
+      "target": "漏洞扫描",
+      "confidence": "medium",
+      "source_file": "demo用例漏扫报告模板.pdf",
+      "context": "扫描模式为web全面扫描，执行方式为立即扫描",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 688,
+    "output_tokens": 108,
+    "total_tokens": 796,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1250,
+    "finish_reason": "stop"
+  }
+}

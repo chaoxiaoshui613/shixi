@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "回源请求时长:depends_on:tcp建连超时",
+      "source": "回源请求时长",
+      "relation": "depends_on",
+      "target": "tcp建连超时",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "安全节点的回源请求 TCP 建连超时等待时间。默认值为 30 秒，最高不超过300 秒",
+      "category": "relation"
+    },
+    {
+      "id": "回源健康检查:depends_on:源ip",
+      "source": "回源健康检查",
+      "relation": "depends_on",
+      "target": "源ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "对于存在多个源 IP时，当安全节点在指定时间间隔内回源到某个源的失败次数连续超过指定次数时，将在指定时间内禁用此源 IP",
+      "category": "relation"
+    },
+    {
+      "id": "回源健康检查:depends_on:回源失败次数",
+      "source": "回源健康检查",
+      "relation": "depends_on",
+      "target": "回源失败次数",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "对于存在多个源 IP时，当安全节点在指定时间间隔内回源到某个源的失败次数连续超过指定次数时，将在指定时间内禁用此源 IP",
+      "category": "relation"
+    },
+    {
+      "id": "回源健康检查:depends_on:回源失败统计时间间隔",
+      "source": "回源健康检查",
+      "relation": "depends_on",
+      "target": "回源失败统计时间间隔",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "对于存在多个源 IP时，当安全节点在指定时间间隔内回源到某个源的失败次数连续超过指定次数时，将在指定时间内禁用此源 IP",
+      "category": "relation"
+    },
+    {
+      "id": "回源健康检查:depends_on:回源失败禁用不可用ip时间",
+      "source": "回源健康检查",
+      "relation": "depends_on",
+      "target": "回源失败禁用不可用ip时间",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "对于存在多个源 IP时，当安全节点在指定时间间隔内回源到某个源的失败次数连续超过指定次数时，将在指定时间内禁用此源 IP",
+      "category": "relation"
+    },
+    {
+      "id": "回源保持长连接:depends_on:keepalive",
+      "source": "回源保持长连接",
+      "relation": "depends_on",
+      "target": "keepalive",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "回源使用连接保活可以复用现有的连接（需源服务器支持 keepalive）",
+      "category": "relation"
+    },
+    {
+      "id": "回源保持长连接:enhances:回源",
+      "source": "回源保持长连接",
+      "relation": "enhances",
+      "target": "回源",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "回源使用连接保活可以复用现有的连接（需源服务器支持 keepalive），避免每次请求都重新建立 TCP请求，可大幅提升回源性能，减小延迟",
+      "category": "relation"
+    },
+    {
+      "id": "高级缓存:depends_on:后缀",
+      "source": "高级缓存",
+      "relation": "depends_on",
+      "target": "后缀",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "该功能可以针对不同“后缀名”和“目录路径”及“精确匹配”的资源进行服务器缓存的设置",
+      "category": "relation"
+    },
+    {
+      "id": "高级缓存:depends_on:精确匹配",
+      "source": "高级缓存",
+      "relation": "depends_on",
+      "target": "精确匹配",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "该功能可以针对不同“后缀名”和“目录路径”及“精确匹配”的资源进行服务器缓存的设置",
+      "category": "relation"
+    },
+    {
+      "id": "高级缓存:depends_on:缓存策略优先级",
+      "source": "高级缓存",
+      "relation": "depends_on",
+      "target": "缓存策略优先级",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "您可自定义资源的缓存过期时间，且支持设置缓存策略优先级",
+      "category": "relation"
+    },
+    {
+      "id": "静态资源缓存规则:is_a:高级缓存",
+      "source": "静态资源缓存规则",
+      "relation": "is_a",
+      "target": "高级缓存",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "控制台里默认添加了一条静态资源缓存规则，点击编辑可进行修改",
+      "category": "relation"
+    },
+    {
+      "id": "缓存策略优先级:depends_on:缓存优先级",
+      "source": "缓存策略优先级",
+      "relation": "depends_on",
+      "target": "缓存优先级",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "通过上下按钮调整顺序设置缓存优先级，从上往下优先级由高到低。不缓存优先级>缓存优先级(由上往下)",
+      "category": "relation"
+    },
+    {
+      "id": "忽略url:depends_on:cache-control",
+      "source": "忽略url",
+      "relation": "depends_on",
+      "target": "cache-control",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "忽略请求头中 Cache-Control 和 Pragma：默认开启，忽略本请求头在有缓存的情况下使用缓存响应，而不向源服务器请求",
+      "category": "relation"
+    },
+    {
+      "id": "忽略url:depends_on:pragma",
+      "source": "忽略url",
+      "relation": "depends_on",
+      "target": "pragma",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "忽略请求头中 Cache-Control 和 Pragma：默认开启，忽略本请求头在有缓存的情况下使用缓存响应，而不向源服务器请求",
+      "category": "relation"
+    },
+    {
+      "id": "http/https:enhances:缓存命中率",
+      "source": "http/https",
+      "relation": "enhances",
+      "target": "缓存命中率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "HTTP / HTTPS 缓存共用：同一份资源文件，HTTP 和 HTTPS 下共用缓存，可提升缓存命中率",
+      "category": "relation"
+    },
+    {
+      "id": "缓存时忽略url中的参数:depends_on:url",
+      "source": "缓存时忽略url中的参数",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "缓存时忽略 URL 中的参数：控制缓存时是否忽略用户请求 URL 中问号之后的参数",
+      "category": "relation"
+    },
+    {
+      "id": "参数顺序识别:enhances:缓存命中率",
+      "source": "参数顺序识别",
+      "relation": "enhances",
+      "target": "缓存命中率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "参数顺序识别：可将URL中参数相同，但是顺序不同的资源内容，忽略参数的排序，只缓存一份，可有效提高缓存命中率",
+      "category": "relation"
+    },
+    {
+      "id": "遵循源站响应头部缓存规则:depends_on:源站",
+      "source": "遵循源站响应头部缓存规则",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 8]",
+      "context": "遵循源站响应头部缓存规则：客户端缓存时间遵循源站设置的生效时长",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2006,
+    "output_tokens": 1288,
+    "total_tokens": 3294,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6516,
+    "finish_reason": "stop"
+  }
+}

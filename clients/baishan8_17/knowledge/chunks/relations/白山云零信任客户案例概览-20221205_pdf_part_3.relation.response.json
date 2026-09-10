@@ -1,0 +1,232 @@
+{
+  "edges": [
+    {
+      "id": "白山云:is_a:边缘云服务提供商",
+      "source": "白山云",
+      "relation": "is_a",
+      "target": "边缘云服务提供商",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "白山成立于2015年，作为国内领先的边缘云服务提供商",
+      "category": "relation"
+    },
+    {
+      "id": "可编程边缘网络:part_of:白山云",
+      "source": "可编程边缘网络",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "白山云科技通过打造面向开发者的可编程边缘网络",
+      "category": "relation"
+    },
+    {
+      "id": "混合边缘云:depends_on:serverless",
+      "source": "混合边缘云",
+      "relation": "depends_on",
+      "target": "serverless",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "提供基于Serverless的中立、安全、快速、强大的混合边缘云服务",
+      "category": "relation"
+    },
+    {
+      "id": "边缘云平台:part_of:白山云",
+      "source": "边缘云平台",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线",
+      "category": "relation"
+    },
+    {
+      "id": "cdn:part_of:边缘云平台",
+      "source": "cdn",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "智能dns:part_of:边缘云平台",
+      "source": "智能dns",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan:part_of:边缘云平台",
+      "source": "sd-wan",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "内容优化:part_of:边缘云平台",
+      "source": "内容优化",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "waf:part_of:边缘云平台",
+      "source": "waf",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "ddos防护:part_of:边缘云平台",
+      "source": "ddos防护",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全接入:part_of:边缘云平台",
+      "source": "零信任安全接入",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "ng-siem:part_of:边缘云平台",
+      "source": "ng-siem",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "api全生命周期管理:part_of:边缘云平台",
+      "source": "api全生命周期管理",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "边缘云平台围绕基础设施、安全、开发者引擎三大产品线，构建CDN、智能DNS、SD-WAN、内容优化、WAF、DDoS防护、零信任安全接入、NG-SIEM、API全生命周期管理、应用集成编排等核心功能",
+      "category": "relation"
+    },
+    {
+      "id": "边缘节点:part_of:边缘云",
+      "source": "边缘节点",
+      "relation": "part_of",
+      "target": "边缘云",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "基于全球1000+边缘节点，支持海外访问者跨境访问国内业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "全球加速:depends_on:边缘节点",
+      "source": "全球加速",
+      "relation": "depends_on",
+      "target": "边缘节点",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "基于全球1000+边缘节点和加速能力保障：总部/分支应用定向访问加速；全球互联网应用及SaaS服务访问加速",
+      "category": "relation"
+    },
+    {
+      "id": "sase:is_a:零信任安全",
+      "source": "sase",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "白山云网络安全同态云化（SASE）解决方案荣获2021数字化赋能千行百业优秀解决方案",
+      "category": "relation"
+    },
+    {
+      "id": "多云:part_of:白山云",
+      "source": "多云",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "多云：支持对接多家公有云",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan:depends_on:多云",
+      "source": "sd-wan",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "多网：支持与多厂家SD-WAN集成；多云：支持对接多家公有云",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家团队:part_of:白山云",
+      "source": "安全专家团队",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "7*24安全专家团队全方位立体护航",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家团队:enhances:安全服务",
+      "source": "安全专家团队",
+      "relation": "enhances",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "7*24安全专家团队全方位立体护航，提供配置代维服务",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:enhances:安全服务",
+      "source": "零信任安全",
+      "relation": "enhances",
+      "target": "安全服务",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "一体化安全：开放生态合作，多个领域合作联动，打造全链路一体化零信任安全体系",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:is_a:边缘云服务提供商",
+      "source": "白山云",
+      "relation": "is_a",
+      "target": "边缘云服务提供商",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 3]",
+      "context": "白山成立于2015年，作为国内领先的边缘云服务提供商",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1923,
+    "output_tokens": 1451,
+    "total_tokens": 3374,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6452,
+    "finish_reason": "stop"
+  }
+}

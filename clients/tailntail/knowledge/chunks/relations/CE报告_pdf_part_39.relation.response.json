@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "eut:part_of:test",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 39]",
+      "context": "The configuration of the EUT is the same as used in conducted emission measurement.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:eut",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 39]",
+      "context": "The EN 55014-1 Regulations test method must be used to find the maximum emission during radiated emission measurement. The configuration of the EUT is the same as used in conducted emission measurement.",
+      "category": "relation"
+    },
+    {
+      "id": "clamp:depends_on:eut",
+      "source": "clamp",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 39]",
+      "context": "The absorber clamp clamps the cord and moves from the far end to the EUT to measure the disturbing energy emitted from the cord.",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:pass",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 39]",
+      "context": "All the test results are listed in Section 4.2.7. Test Results: PASS.",
+      "category": "relation"
+    },
+    {
+      "id": "bandwidth:part_of:measure-ment",
+      "source": "bandwidth",
+      "relation": "part_of",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 39]",
+      "context": "The bandwidth of the field strength meter is set at 120kHz.",
+      "category": "relation"
+    },
+    {
+      "id": "procedure:depends_on:eut",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 39]",
+      "context": "Test Procedure: The EUT is placed on the plane 0.8m high above the ground by insulating support and away from other metallic surface at least 0.4m.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:procedure",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "procedure",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 39]",
+      "context": "Test Procedure: The EUT is placed on the plane 0.8m high above the ground by insulating support and away from other metallic surface at least 0.4m.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1334,
+    "output_tokens": 420,
+    "total_tokens": 1754,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3187,
+    "finish_reason": "stop"
+  }
+}

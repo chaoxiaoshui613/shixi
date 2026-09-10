@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "白山云access:competes_with:vpn",
+      "source": "白山云access",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "企业逐步摒弃传统VPN方式远程办公，使用Access进行无感远程办公",
+      "category": "relation"
+    },
+    {
+      "id": "轻量级客户端:depends_on:边缘云",
+      "source": "轻量级客户端",
+      "relation": "depends_on",
+      "target": "边缘云",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "轻量级客户端将流量牵引至全球边缘云网络，实现企业海内外应用的高效安全访问",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:sase",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "将企业各类边缘敏捷安全地连接到白山云SASE网络，统一进行智能连接、智能优化、网络控制管理",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:sd-wan",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "sd-wan",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "多网：支持与多厂家SD-WAN集成",
+      "category": "relation"
+    },
+    {
+      "id": "白山云:depends_on:多云",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "多云",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "多云：支持对接多家公有云",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家团队:part_of:安全服务",
+      "source": "安全专家团队",
+      "relation": "part_of",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "7*24安全专家团队全方位立体护航，提供配置代维服务",
+      "category": "relation"
+    },
+    {
+      "id": "访问加速:enhances:saas",
+      "source": "访问加速",
+      "relation": "enhances",
+      "target": "saas",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "全球互联网应用及SaaS服务访问加速，效果提升50%以上",
+      "category": "relation"
+    },
+    {
+      "id": "访问加速:enhances:互联网",
+      "source": "访问加速",
+      "relation": "enhances",
+      "target": "互联网",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "全球互联网应用及SaaS服务访问加速，效果提升50%以上",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:is_a:零信任安全",
+      "source": "白山云access",
+      "relation": "is_a",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 19]",
+      "context": "白山云提供的零信任安全访问产品",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1414,
+    "output_tokens": 437,
+    "total_tokens": 1851,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2438,
+    "finish_reason": "stop"
+  }
+}

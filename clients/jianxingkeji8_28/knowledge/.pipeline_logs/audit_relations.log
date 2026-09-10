@@ -1,0 +1,20 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.audit_relations --client-dir E:\work\doc2geo\clients\jianxingkeji8_28 --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash
+
+📖 读取: E:\work\doc2geo\clients\jianxingkeji8_28\knowledge\knowledge_graph_enhanced.json
+🔍 发现 AI 生成边: 5 条
+
+Batch 1/1 (5 relations)
+   PASS [1] 三轴并联中空结构 --[is_a]--> 中空设计
+   PASS [2] 三轴并联中空结构 --[is_a]--> 并联运动学设计
+   PASS [3] 惯性驱动周期 --[part_of]--> 惯性驱动
+   PASS [4] pa101-26 --[part_of]--> 压电螺钉pa101系列
+   PASS [5] pa101-26 --[part_of]--> pa101-x压电螺钉
+
+==================================================
+📊 审计完成! 标签已写入 enhanced.json
+   总审计: 5 条
+   ✅ 通过: 5
+   ❌ 拒绝: 0
+   通过率: 100.0%
+   文件: E:\work\doc2geo\clients\jianxingkeji8_28\knowledge\knowledge_graph_enhanced.json
+==================================================

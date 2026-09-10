@@ -1,0 +1,322 @@
+{
+  "edges": [
+    {
+      "id": "白山云:depends_on:渗透测试",
+      "source": "白山云",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "白山云渗透测试服务的范围主要包括了操作系统、应用系统、WEB 程序和网络设备。",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:part_of:服务范围",
+      "source": "渗透测试",
+      "relation": "part_of",
+      "target": "服务范围",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "白山云渗透测试服务的范围主要包括了操作系统、应用系统、WEB 程序和网络设备。",
+      "category": "relation"
+    },
+    {
+      "id": "操作系统:part_of:服务范围",
+      "source": "操作系统",
+      "relation": "part_of",
+      "target": "服务范围",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "白山云渗透测试服务的范围主要包括了操作系统、应用系统、WEB 程序和网络设备。",
+      "category": "relation"
+    },
+    {
+      "id": "web程序:part_of:服务范围",
+      "source": "web程序",
+      "relation": "part_of",
+      "target": "服务范围",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "白山云渗透测试服务的范围主要包括了操作系统、应用系统、WEB 程序和网络设备。",
+      "category": "relation"
+    },
+    {
+      "id": "网络设备:part_of:服务范围",
+      "source": "网络设备",
+      "relation": "part_of",
+      "target": "服务范围",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "白山云渗透测试服务的范围主要包括了操作系统、应用系统、WEB 程序和网络设备。",
+      "category": "relation"
+    },
+    {
+      "id": "windows:part_of:操作系统",
+      "source": "windows",
+      "relation": "part_of",
+      "target": "操作系统",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "操作系统包括：Windows、发行版 Linux、AIX、Solaris、FreeBSD 等主流系统。",
+      "category": "relation"
+    },
+    {
+      "id": "linux:part_of:操作系统",
+      "source": "linux",
+      "relation": "part_of",
+      "target": "操作系统",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "操作系统包括：Windows、发行版 Linux、AIX、Solaris、FreeBSD 等主流系统。",
+      "category": "relation"
+    },
+    {
+      "id": "aix:part_of:操作系统",
+      "source": "aix",
+      "relation": "part_of",
+      "target": "操作系统",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "操作系统包括：Windows、发行版 Linux、AIX、Solaris、FreeBSD 等主流系统。",
+      "category": "relation"
+    },
+    {
+      "id": "solaris:part_of:操作系统",
+      "source": "solaris",
+      "relation": "part_of",
+      "target": "操作系统",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "操作系统包括：Windows、发行版 Linux、AIX、Solaris、FreeBSD 等主流系统。",
+      "category": "relation"
+    },
+    {
+      "id": "freebsd:part_of:操作系统",
+      "source": "freebsd",
+      "relation": "part_of",
+      "target": "操作系统",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "操作系统包括：Windows、发行版 Linux、AIX、Solaris、FreeBSD 等主流系统。",
+      "category": "relation"
+    },
+    {
+      "id": "asp:part_of:web程序",
+      "source": "asp",
+      "relation": "part_of",
+      "target": "web程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "WEB 程序包括：ASP、PHP、JSP、.NET、Perl、Python、Shell 等语言编写的WEB 程序。",
+      "category": "relation"
+    },
+    {
+      "id": "php:part_of:web程序",
+      "source": "php",
+      "relation": "part_of",
+      "target": "web程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "WEB 程序包括：ASP、PHP、JSP、.NET、Perl、Python、Shell 等语言编写的WEB 程序。",
+      "category": "relation"
+    },
+    {
+      "id": "jsp:part_of:web程序",
+      "source": "jsp",
+      "relation": "part_of",
+      "target": "web程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "WEB 程序包括：ASP、PHP、JSP、.NET、Perl、Python、Shell 等语言编写的WEB 程序。",
+      "category": "relation"
+    },
+    {
+      "id": ".net:part_of:web程序",
+      "source": ".net",
+      "relation": "part_of",
+      "target": "web程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "WEB 程序包括：ASP、PHP、JSP、.NET、Perl、Python、Shell 等语言编写的WEB 程序。",
+      "category": "relation"
+    },
+    {
+      "id": "perl:part_of:web程序",
+      "source": "perl",
+      "relation": "part_of",
+      "target": "web程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "WEB 程序包括：ASP、PHP、JSP、.NET、Perl、Python、Shell 等语言编写的WEB 程序。",
+      "category": "relation"
+    },
+    {
+      "id": "python:part_of:web程序",
+      "source": "python",
+      "relation": "part_of",
+      "target": "web程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "WEB 程序包括：ASP、PHP、JSP、.NET、Perl、Python、Shell 等语言编写的WEB 程序。",
+      "category": "relation"
+    },
+    {
+      "id": "shell:part_of:web程序",
+      "source": "shell",
+      "relation": "part_of",
+      "target": "web程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "WEB 程序包括：ASP、PHP、JSP、.NET、Perl、Python、Shell 等语言编写的WEB 程序。",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:is_a:渗透测试",
+      "source": "内部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "根据测试的位置不同可以分为内部测试和外部测试",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:is_a:渗透测试",
+      "source": "外部测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "根据测试的位置不同可以分为内部测试和外部测试",
+      "category": "relation"
+    },
+    {
+      "id": "黑盒测试:is_a:渗透测试",
+      "source": "黑盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "根据测试的方法不同分为黑盒测试、白盒测试、灰盒测试三类",
+      "category": "relation"
+    },
+    {
+      "id": "白盒测试:is_a:渗透测试",
+      "source": "白盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "根据测试的方法不同分为黑盒测试、白盒测试、灰盒测试三类",
+      "category": "relation"
+    },
+    {
+      "id": "灰盒测试:is_a:渗透测试",
+      "source": "灰盒测试",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "根据测试的方法不同分为黑盒测试、白盒测试、灰盒测试三类",
+      "category": "relation"
+    },
+    {
+      "id": "单次服务:is_a:渗透测试",
+      "source": "单次服务",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "根据服务的周期不同分为单次服务和年度服务两种类型",
+      "category": "relation"
+    },
+    {
+      "id": "年度服务:is_a:渗透测试",
+      "source": "年度服务",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "根据服务的周期不同分为单次服务和年度服务两种类型",
+      "category": "relation"
+    },
+    {
+      "id": "单次服务和年度服务:is_a:渗透测试",
+      "source": "单次服务和年度服务",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "根据服务的周期不同分为单次服务和年度服务两种类型",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:depends_on:网络设备",
+      "source": "内部测试",
+      "relation": "depends_on",
+      "target": "网络设备",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "这种测试的好处就在于免去了测试人员从外部绕过防火墙、入侵保护等安全设备的工作。",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:depends_on:互联网",
+      "source": "外部测试",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "外部测试与内部测试相反，测试人员无需到达客户现场，直接从互联网访问用户的某个接入到互联网的系统并进行测试即可。",
+      "category": "relation"
+    },
+    {
+      "id": "黑盒测试:depends_on:dns",
+      "source": "黑盒测试",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "通常这类型测试，最初的信息获取来自于 DNS、Web、Email 及各种公开对外的服务。",
+      "category": "relation"
+    },
+    {
+      "id": "黑盒测试:depends_on:互联网",
+      "source": "黑盒测试",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "通常这类型测试，最初的信息获取来自于 DNS、Web、Email 及各种公开对外的服务。",
+      "category": "relation"
+    },
+    {
+      "id": "白盒测试:competes_with:黑盒测试",
+      "source": "白盒测试",
+      "relation": "competes_with",
+      "target": "黑盒测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "白盒测试与黑箱测试恰恰相反，测试者可以通过正常渠道向被测单位取得各种资料",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:competes_with:内部测试",
+      "source": "外部测试",
+      "relation": "competes_with",
+      "target": "内部测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 11]",
+      "context": "外部测试与内部测试相反，测试人员无需到达客户现场",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1664,
+    "output_tokens": 2645,
+    "total_tokens": 4309,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11233,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "edges": [
+    {
+      "id": "白山云零信任:competes_with:vpn",
+      "source": "白山云零信任",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 15]",
+      "context": "白山云零信任PK传统VPN",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 706,
+    "output_tokens": 47,
+    "total_tokens": 753,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 750,
+    "finish_reason": "stop"
+  }
+}

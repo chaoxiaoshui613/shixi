@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "电涡流位移传感器:is_a:位移传感器",
+      "source": "电涡流位移传感器",
+      "relation": "is_a",
+      "target": "位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 28]",
+      "context": "标准名称为电涡流位移传感器；标准类别为企业标准；标准号为Q/JX12311-2022",
+      "category": "relation"
+    },
+    {
+      "id": "电容位移传感器:is_a:位移传感器",
+      "source": "电容位移传感器",
+      "relation": "is_a",
+      "target": "位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 28]",
+      "context": "标准名称为电容位移传感器；标准类别为企业标准；标准号为Q/JX12312-2022",
+      "category": "relation"
+    },
+    {
+      "id": "纳米级电涡流位移传感器:is_a:电涡流位移传感器",
+      "source": "纳米级电涡流位移传感器",
+      "relation": "is_a",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 28]",
+      "context": "标准名称为纳米级电涡流位移传感器；标准类别为团体标准；标准号为T/AHMT 1-2025",
+      "category": "relation"
+    },
+    {
+      "id": "电涡流传感器状态校验仪校准规范:depends_on:电涡流位移传感器",
+      "source": "电涡流传感器状态校验仪校准规范",
+      "relation": "depends_on",
+      "target": "电涡流位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 28]",
+      "context": "标准名称为电涡流传感器状态校验仪校准规范；标准类别为国家标准；标准号为/；发布日期为2021-12-10",
+      "category": "relation"
+    },
+    {
+      "id": "电涡流转速、位移复合式传感器校准规范:depends_on:电涡流位移传感器",
+      "source": "电涡流转速、位移复合式传感器校准规范",
+      "relation": "depends_on",
+      "target": "电涡流位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 28]",
+      "context": "标准名称为电涡流转速、位移复合式传感器校准规范；标准类别为国家标准；标准号为MTC6-2023-03",
+      "category": "relation"
+    },
+    {
+      "id": "纳米技术-微纳米位移测量电涡流法:depends_on:电涡流位移传感器",
+      "source": "纳米技术-微纳米位移测量电涡流法",
+      "relation": "depends_on",
+      "target": "电涡流位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 28]",
+      "context": "标准名称为纳米技术-微纳米位移测量电涡流法；标准类别为国家标准；标准号为/；发布日期为初评审通过",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1025,
+    "output_tokens": 463,
+    "total_tokens": 1488,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3093,
+    "finish_reason": "stop"
+  }
+}

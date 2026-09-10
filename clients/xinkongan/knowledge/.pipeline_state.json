@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "client_dir": "E:\\work\\doc2geo\\clients\\xinkongan",
+  "steps": {
+    "ingest": {
+      "status": "succeeded",
+      "description": "解析 raw_docs 中的 PDF/DOCX/PPTX/XLSX，生成结构化 JSON",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.cli",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan"
+      ],
+      "updated_at": "2026-08-18T02:06:07Z",
+      "started_at": "2026-08-18T02:03:05Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:06:07Z",
+      "elapsed_s": 182.56,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\document_outline.json",
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\ingest_summary.json",
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\chunks\\text_sections.json",
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\chunks\\parameters.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\ingest.log"
+    },
+    "validate": {
+      "status": "succeeded",
+      "description": "校验解析结果质量",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.cli",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--validate"
+      ],
+      "updated_at": "2026-08-18T02:06:07Z",
+      "started_at": "2026-08-18T02:06:07Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:06:07Z",
+      "elapsed_s": 0.18,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\validate.log"
+    },
+    "document_routing": {
+      "status": "succeeded",
+      "description": "将低叙述材料压缩为可追溯摘要，其余材料保留全文",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.document_routing.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-18T02:06:12Z",
+      "started_at": "2026-08-18T02:06:07Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:06:12Z",
+      "elapsed_s": 4.47,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\document_routing.json",
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\chunks\\routed_text_sections.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\document_routing.log"
+    },
+    "terms": {
+      "status": "succeeded",
+      "description": "抽取术语表 term_glossary.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.term_extraction.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash",
+        "--force"
+      ],
+      "updated_at": "2026-08-18T02:11:19Z",
+      "started_at": "2026-08-18T02:06:12Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:11:19Z",
+      "elapsed_s": 307.16,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\term_glossary.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\terms.log"
+    },
+    "facts": {
+      "status": "succeeded",
+      "description": "抽取事实三元组并生成 knowledge_graph.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.fact_extraction.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash",
+        "--force"
+      ],
+      "updated_at": "2026-08-18T02:17:22Z",
+      "started_at": "2026-08-18T02:11:19Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:17:22Z",
+      "elapsed_s": 362.81,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\knowledge_graph.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\facts.log"
+    },
+    "relations": {
+      "status": "succeeded",
+      "description": "抽取概念关系并合并进 knowledge_graph.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.relation_extraction.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash",
+        "--force"
+      ],
+      "updated_at": "2026-08-18T02:25:04Z",
+      "started_at": "2026-08-18T02:17:22Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:25:04Z",
+      "elapsed_s": 461.94,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\knowledge_graph.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\relations.log"
+    },
+    "gaps": {
+      "status": "succeeded",
+      "description": "检测知识缺口并生成 knowledge_gaps.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.gap_detection.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-18T02:29:05Z",
+      "started_at": "2026-08-18T02:25:04Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:29:05Z",
+      "elapsed_s": 241.27,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\knowledge_gaps.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\gaps.log"
+    },
+    "fill_gaps": {
+      "status": "succeeded",
+      "description": "使用补齐模型填补缺口，生成 knowledge_graph_enhanced.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.fill_gaps",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--api-key",
+        "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "--base-url",
+        "http://192.168.77.99:3000",
+        "--model",
+        "deepseek-v4-flash",
+        "--gap-scope",
+        "core",
+        "--force"
+      ],
+      "updated_at": "2026-08-18T02:30:13Z",
+      "started_at": "2026-08-18T02:29:05Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:30:13Z",
+      "elapsed_s": 68.06,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\fill_gaps.log"
+    },
+    "audit_relations": {
+      "status": "succeeded",
+      "description": "审核 AI 补齐的关系边，并写回 knowledge_graph_enhanced.json",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.audit_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--api-key",
+        "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "--base-url",
+        "http://192.168.77.99:3000",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-18T02:30:22Z",
+      "started_at": "2026-08-18T02:30:13Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:30:22Z",
+      "elapsed_s": 8.86,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\audit_relations.log"
+    },
+    "repair_relations": {
+      "status": "succeeded",
+      "description": "为审核拒绝的补齐关系生成受约束的修复候选",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.repair_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--api-key",
+        "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "--base-url",
+        "http://192.168.77.99:3000",
+        "--model",
+        "deepseek-v4-flash"
+      ],
+      "updated_at": "2026-08-18T02:30:22Z",
+      "started_at": "2026-08-18T02:30:22Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:30:22Z",
+      "elapsed_s": 0.26,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\knowledge_graph_repair_report.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\repair_relations.log"
+    },
+    "audit_repairs": {
+      "status": "succeeded",
+      "description": "二次审核修复候选边，只保留通过的关系",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.audit_relations",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--api-key",
+        "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "--base-url",
+        "http://192.168.77.99:3000",
+        "--model",
+        "deepseek-v4-flash",
+        "--only-pending"
+      ],
+      "updated_at": "2026-08-18T02:30:22Z",
+      "started_at": "2026-08-18T02:30:22Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:30:22Z",
+      "elapsed_s": 0.22,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\knowledge_graph_enhanced.json"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\audit_repairs.log"
+    },
+    "merge_export": {
+      "status": "succeeded",
+      "description": "导出 Neo4j/Milvus 外部使用的实体和关系 CSV",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.merge_and_export",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan"
+      ],
+      "updated_at": "2026-08-18T02:31:16Z",
+      "started_at": "2026-08-18T02:30:22Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:31:16Z",
+      "elapsed_s": 53.31,
+      "exit_code": 0,
+      "outputs": [
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\import\\entities.csv",
+        "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\import\\edges.csv"
+      ],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\merge_export.log"
+    },
+    "neo4j_import": {
+      "status": "succeeded",
+      "description": "将知识图谱 CSV 全量导入 Neo4j",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.kg_construction.import_to_neo4j",
+        "--uri",
+        "bolt://192.168.77.187:7687",
+        "--user",
+        "neo4j",
+        "--password",
+        "zhangxun123",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan"
+      ],
+      "updated_at": "2026-08-18T02:33:33Z",
+      "started_at": "2026-08-18T02:31:16Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:33:33Z",
+      "elapsed_s": 136.99,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\neo4j_import.log"
+    },
+    "rag": {
+      "status": "succeeded",
+      "description": "基于 text_sections.json 构建 Milvus RAG collection",
+      "command": [
+        "E:\\anaconda\\envs\\mineru_py310\\python.exe",
+        "-m",
+        "ingest.rag_build.build_rag",
+        "--client-dir",
+        "E:\\work\\doc2geo\\clients\\xinkongan",
+        "--milvus-host",
+        "192.168.77.187",
+        "--milvus-port",
+        "19530",
+        "--skip-test",
+        "--embedding-model",
+        "C:\\Users\\galaxyleap\\.cache\\huggingface\\hub\\models--BAAI--bge-base-zh\\snapshots\\0e5f83d4895db7955e4cb9ed37ab73f7ded339b6"
+      ],
+      "updated_at": "2026-08-18T02:35:28Z",
+      "started_at": "2026-08-18T02:33:33Z",
+      "error": "",
+      "ended_at": "2026-08-18T02:35:28Z",
+      "elapsed_s": 114.84,
+      "exit_code": 0,
+      "outputs": [],
+      "log": "E:\\work\\doc2geo\\clients\\xinkongan\\knowledge\\.pipeline_logs\\rag.log"
+    }
+  },
+  "last_started_at": "2026-08-18T02:03:05Z",
+  "last_finished_at": "2026-08-18T02:35:28Z"
+}

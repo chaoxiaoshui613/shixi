@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_003______0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "电商云盾具体提供哪些针对电商场景的安全防护能力（如防薅羊毛、防刷单、防恶意爬虫等），以及如何与电商平台（如淘宝、天猫）集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电商云盾' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "金融云盾提供哪些金融行业特有的安全功能（如反欺诈、交易风控、合规审计等），以及它如何满足金融监管要求（如等保、银保监规定）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '金融云盾' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "游戏云盾如何防护DDoS攻击、游戏外挂和恶意刷量，以及它针对游戏行业的具体性能指标（如防护峰值、延迟影响）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '游戏云盾' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003____waf_3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "下一代WAF相比传统WAF有哪些技术升级（如AI检测、语义分析、自动化响应），以及它支持哪些部署模式（云原生、混合云、本地化）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '下一代WAF' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_botguard_4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "BotGuard如何区分合法机器人（如搜索引擎爬虫）和恶意机器人，以及它提供哪些防护策略（如验证码、行为分析、IP信誉库）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'BotGuard' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_apiguard_5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "APIGuard提供哪些API安全防护能力（如身份认证、参数校验、速率限制、敏感数据泄露防护），以及它如何与现有API网关集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'APIGuard' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003___________6",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "天机塔风险感知平台如何实现实时风险监测和预警，它支持哪些数据源接入（如日志、流量、威胁情报），以及它的告警准确率和响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '天机塔风险感知平台' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003____7",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "盾眼具体提供哪些安全功能（如DDoS防护、WAF、威胁情报），它与其他云盾产品（如下一代WAF）有何区别和互补关系？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '盾眼' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003____8",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "盾网具体提供哪些安全功能（如DDoS防护、WAF、威胁情报），它与其他云盾产品（如下一代WAF）有何区别和互补关系？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '盾网' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________9",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "移动安全加速如何提升移动应用的访问速度和安全性（如HTTP/2、TLS优化、防劫持），它支持哪些移动平台（iOS、Android）和开发框架？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '移动安全加速' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_________10",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "零信任业务安全解决方案的架构组成是什么（如身份认证、设备管理、动态访问控制），它如何与现有企业IT系统（如SSO、VPN）集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零信任业务安全' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_geo_______11",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "GEO安全加速网络如何实现全球加速和安全防护（如智能DNS、边缘节点、DDoS清洗），它覆盖哪些地理区域，以及性能提升效果如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'GEO安全加速网络' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_sase____12",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "SASE国际版与国内版在功能、合规性和部署上有哪些差异，它面向哪些国际市场，以及如何满足当地数据隐私法规（如GDPR）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SASE国际版' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____13",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "阿里云的安全产品线（如云盾、WAF、DDoS防护）如何整合，以及它们与阿里云其他服务（如ECS、OSS）的集成方式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '阿里云' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____14",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "腾讯云提供哪些与阿里云云盾类似的安全产品（如大禹DDoS防护、Web应用防火墙），以及它们在游戏和社交场景中的优势是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '腾讯云' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____15",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "华为云提供哪些安全产品（如DDoS高防、WAF、主机安全），以及它们如何与华为云的基础设施（如鲲鹏计算）协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '华为云' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______16",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "网宿安全在CDN和边缘安全方面有哪些具体产品（如DDoS防护、WAF、Bot防护），以及它们与网宿CDN服务的集成方式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网宿安全' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______17",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "知道创宇提供哪些核心安全产品（如Web扫描、抗DDoS、威胁情报），以及它们在政府、金融等行业的典型应用案例是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '知道创宇' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____18",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "奇安信在攻防演练和安全管理方面提供哪些具体服务（如红蓝对抗、安全运营中心），以及它们如何帮助企业提升安全防护能力？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '奇安信' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______19",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "绿盟科技提供哪些安全产品和服务（如入侵检测、漏洞管理、安全咨询），以及它们在等保合规中的角色是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '绿盟科技' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______20",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "启明星辰提供哪些安全产品（如防火墙、IDS/IPS、安全管理平台），以及它们在政府和大型企业中的部署案例有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '启明星辰' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______21",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "安恒信息的WAF产品有哪些技术特点（如AI检测、语义分析），以及它与其他厂商WAF相比的差异化优势是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安恒信息' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____22",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "深信服在安全领域提供哪些产品（如下一代防火墙、零信任、云安全），以及它们如何与深信服的超融合架构集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '深信服' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_cloudflare_23",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "Cloudflare提供哪些核心安全功能（如DDoS防护、WAF、Bot管理），以及它的全球网络规模和性能优势（如边缘节点数量、缓存命中率）是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Cloudflare' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_awscloudfront_24",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "AWS CloudFront提供哪些安全功能（如AWS WAF集成、DDoS防护、SSL/TLS），以及它如何与AWS其他服务（如S3、Lambda）协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AWSCloudFront' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1144,
+    "output_tokens": 1564,
+    "total_tokens": 2708,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12079
+  }
+}

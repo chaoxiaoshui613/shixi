@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:part_of:test",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 35]",
+      "context": "Test Model为P9-K-1，表示测试型号为P9-K-1，属于测试的一部分。",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:is_a:detector",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "detector",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 35]",
+      "context": "Test Mode为Detector Function；Mode 1为Quasi-peak，说明Quasi-peak是检波器功能的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "horizontal:is_a:pol",
+      "source": "horizontal",
+      "relation": "is_a",
+      "target": "pol",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 35]",
+      "context": "Test Model为Pol；P9-K-1为Horizontal，表示水平是极性的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "3m:is_a:distance",
+      "source": "3m",
+      "relation": "is_a",
+      "target": "distance",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 35]",
+      "context": "Test Mode为Distance；Mode 1为3m，表示3m是测试距离的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "rh:part_of:p9-k-1",
+      "source": "rh",
+      "relation": "part_of",
+      "target": "p9-k-1",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 35]",
+      "context": "P9-K-1为21.5℃, 67.5% RH，表示相对湿度是测试条件的一部分。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1382,
+    "output_tokens": 284,
+    "total_tokens": 1666,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2781,
+    "finish_reason": "stop"
+  }
+}

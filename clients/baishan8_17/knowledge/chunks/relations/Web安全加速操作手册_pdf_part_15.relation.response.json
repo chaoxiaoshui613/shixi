@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "精细化访问控制:part_of:web安全加速",
+      "source": "精细化访问控制",
+      "relation": "part_of",
+      "target": "web安全加速",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 15]",
+      "context": "【Web 安全加速-业务列表】点击【控制台】按钮，进入【精准访问控制】；",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:depends_on:控制台",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "控制台",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 15]",
+      "context": "点击【控制台】按钮，进入【精准访问控制】；",
+      "category": "relation"
+    },
+    {
+      "id": "精细化访问控制:depends_on:业务列表",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "业务列表",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 15]",
+      "context": "【Web 安全加速-业务列表】点击【控制台】按钮，进入【精准访问控制】；",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 579,
+    "output_tokens": 168,
+    "total_tokens": 747,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1452,
+    "finish_reason": "stop"
+  }
+}

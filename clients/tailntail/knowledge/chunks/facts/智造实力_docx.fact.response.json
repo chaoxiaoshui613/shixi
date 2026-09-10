@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "64f066d2",
+      "source": "东莞",
+      "relation": "part_of",
+      "target": "数字化智造基地",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "扎根东莞10000㎡数字化智造基地",
+      "category": "architecture"
+    },
+    {
+      "id": "92402605",
+      "source": "数字化智造基地",
+      "relation": "has_capability",
+      "target": "月产量120,000台以上",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "扎根东莞10000㎡数字化智造基地，我们构建了涵盖现代化生产线、数字化管理及科学品控的全链路体系，并通过ISO/TUV权威双认证，实现月产量120,000台以上的高效产出。",
+      "category": "capability"
+    },
+    {
+      "id": "c66bb09c",
+      "source": "数字化智造基地",
+      "relation": "complies_with",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "并通过ISO/TUV权威双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "0db2bc51",
+      "source": "数字化智造基地",
+      "relation": "complies_with",
+      "target": "tuv",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "并通过ISO/TUV权威双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "a5b5bf05",
+      "source": "数字化智造基地",
+      "relation": "uses",
+      "target": "智能云仓系统",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "依托智能云仓系统，动态调节全球库存，实现全链路精准协同",
+      "category": "architecture"
+    },
+    {
+      "id": "3e4033bd",
+      "source": "数字化工厂",
+      "relation": "part_of",
+      "target": "数字化智造基地",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "自建10000㎡数字化工厂",
+      "category": "architecture"
+    },
+    {
+      "id": "4b9ed1b3",
+      "source": "数字化工厂",
+      "relation": "has_capability",
+      "target": "月均产能达15万台",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "自建10000㎡数字化工厂，配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统，支持宠物饮水机/喂食器/储粮桶等全品类柔性生产，月均产能达15万台",
+      "category": "capability"
+    },
+    {
+      "id": "e1f730cc",
+      "source": "数字化工厂",
+      "relation": "uses",
+      "target": "smt生产线",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "配备8条半自动SMT生产线",
+      "category": "architecture"
+    },
+    {
+      "id": "44ce9d4b",
+      "source": "数字化工厂",
+      "relation": "uses",
+      "target": "wms系统",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "工业级WMS系统设备",
+      "category": "architecture"
+    },
+    {
+      "id": "b313b892",
+      "source": "数字化工厂",
+      "relation": "uses",
+      "target": "ai视觉质检系统",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "AI视觉质检系统",
+      "category": "architecture"
+    },
+    {
+      "id": "ab4af75a",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "宠物饮水机",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "use_case"
+    },
+    {
+      "id": "dba8ccde",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "喂食器",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "use_case"
+    },
+    {
+      "id": "819cc77c",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "储粮桶",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "use_case"
+    },
+    {
+      "id": "1303f6d8",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "柔性生产",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "capability"
+    },
+    {
+      "id": "65e75407",
+      "source": "品控体系",
+      "relation": "complies_with",
+      "target": "iso9001",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "通过ISO9001/TUV双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "85544f3e",
+      "source": "品控体系",
+      "relation": "complies_with",
+      "target": "tuv",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "通过ISO9001/TUV双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "a3a67785",
+      "source": "品控体系",
+      "relation": "has_capability",
+      "target": "产品不良率低于0.3‰",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "建立从原料入厂到成品出库的多道质检节点，产品不良率低于0.3‰。",
+      "category": "capability"
+    },
+    {
+      "id": "59a94258",
+      "source": "品控体系",
+      "relation": "uses",
+      "target": "质检节点",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "建立从原料入厂到成品出库的多道质检节点",
+      "category": "architecture"
+    },
+    {
+      "id": "93edec85",
+      "source": "供应链协同平台",
+      "relation": "provides",
+      "target": "经销商实时查看生产排期与库存物料",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "开放供应链协同平台，支持经销商实时查看生产排期与库存物料",
+      "category": "capability"
+    },
+    {
+      "id": "2940b482",
+      "source": "供应链协同平台",
+      "relation": "uses",
+      "target": "安全库存",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "按系统配备安全库存",
+      "category": "architecture"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1880,
+    "output_tokens": 1352,
+    "total_tokens": 3232,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6718,
+    "finish_reason": "stop"
+  }
+}

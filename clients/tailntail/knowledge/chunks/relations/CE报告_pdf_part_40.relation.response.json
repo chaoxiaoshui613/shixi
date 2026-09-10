@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.3.3. Operation Condition of EUT Same as Section 4.1.4 except the test setup replaced as Section 4.3.1.",
+      "category": "relation"
+    },
+    {
+      "id": "eut:depends_on:test",
+      "source": "eut",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.4.3.3.Let EUT work in test mode (On/Off) and measure it.",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:pass",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.3.4. Test Results Pass.",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:pass",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "pass",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.4.4. Test Results PASS.",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:test",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.3. Harmonic Current Emission Measurement 4.3.1. Block Diagram of Test Setup 4.3.2. Test Standard EN IEC 61000-3-2: 2019, Class A",
+      "category": "relation"
+    },
+    {
+      "id": "emission:depends_on:test",
+      "source": "emission",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.4. Voltage Fluctuation And Flicker Measurement 4.4.1. Block Diagram of Test Setup 4.4.2. Test Standard EN 61000-3-3: 2013+A1: 2019",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.3.2. Test Standard EN IEC 61000-3-2: 2019, Class A",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.4.2. Test Standard EN 61000-3-3: 2013+A1: 2019",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "4.5.2. Test Standard EN 55014-2: 2015(EN 61000-4-2: 2009, Severity Level: 3 / Air Discharge: ±8KV; Level: 2 / Contact Discharge: ±4KV)",
+      "category": "relation"
+    },
+    {
+      "id": "level:part_of:test",
+      "source": "level",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 40]",
+      "context": "Severity Level: 3 / Air Discharge: ±8KV; Level: 2 / Contact Discharge: ±4KV",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1459,
+    "output_tokens": 633,
+    "total_tokens": 2092,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4202,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:depends_on:freq",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 36]",
+      "context": "表格：FrequencyMHz Limits dB(pW) Quasi-peak Value Average Value 30~300 45 Increasing Linearlywith Frequency to 55 35 Increasing Linearlywith Frequency to 45",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:freq",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 36]",
+      "context": "表格：FrequencyMHz Limits dB(pW) Quasi-peak Value Average Value 30~300 45 Increasing Linearlywith Frequency to 55 35 Increasing Linearlywith Frequency to 45",
+      "category": "relation"
+    },
+    {
+      "id": "limit:depends_on:freq",
+      "source": "limit",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 36]",
+      "context": "表格：FrequencyMHz Limits dB(pW) Quasi-peak Value Average Value 30~300 45 Increasing Linearlywith Frequency to 55 35 Increasing Linearlywith Frequency to 45",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:limit",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 36]",
+      "context": "NOTE 2 The measured result at a particular frequency shall be less than the relevant limit minus the corresponding margin (at that frequency).",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:testresult",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 36]",
+      "context": "NOTE 2 The measured result at a particular frequency shall be less than the relevant limit minus the corresponding margin (at that frequency).",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:freq",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 36]",
+      "context": "NOTE 2 The measured result at a particular frequency shall be less than the relevant limit minus the corresponding margin (at that frequency).",
+      "category": "relation"
+    },
+    {
+      "id": "tools:is_a:ce",
+      "source": "tools",
+      "relation": "is_a",
+      "target": "ce",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 36]",
+      "context": "表格：Household andsimilar appliances Tools 1 2 3 4 5 6 7 8 9 Frequency range Rated motor powernot exceeding 700W Rated motor powerabove 700 W andnot exceeding 1000W Rated motor powerabove 1000 W (MHz) dB (pW)Quasi-peak dB (pW)Average dB (pW)Quasi-peak dB(pW)Average dB (pW)Quasi-peak dB(pW)Average dB (pW)Quasi-peak dB(pW)Average Increasing linearly with the frequency from: 200 to300 0 to 10dB 0 to 10 dB 0 to 10 dB 0 to 10 dB",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1628,
+    "output_tokens": 582,
+    "total_tokens": 2210,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3797,
+    "finish_reason": "stop"
+  }
+}

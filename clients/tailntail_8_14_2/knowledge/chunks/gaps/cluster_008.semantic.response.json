@@ -1,0 +1,93 @@
+{
+  "cluster": "cluster_008",
+  "entity_count": 4,
+  "questions": [
+    {
+      "id": "semantic_cluster_008_fccpart15_0",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "What are the specific technical limits and frequency ranges covered under FCC Part 15 for unintentional radiators?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPart15' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_fccpart15_1",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "Which types of electronic products are required to comply with FCC Part 15, and are there exemptions for low-power devices?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPart15' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_subpartb_2",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "What are the key differences between Subpart B and other subparts of FCC Part 15, such as Subpart C for intentional radiators?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SubpartB' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_subpartb_3",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "What testing procedures and measurement standards are mandated under Subpart B for verifying compliance of digital devices?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SubpartB' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_classb_4",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "What are the specific emission limits that distinguish Class B devices from Class A devices under FCC Part 15?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ClassB' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_classb_5",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "Which residential and commercial products typically fall under Class B classification, and what are the compliance requirements for each setting?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ClassB' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_iecstandards_6",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "How do IEC standards such as IEC 61000-4-2 relate to FCC Part 15 requirements, and are they mutually recognized in international markets?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IECstandards' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_iecstandards_7",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "What are the key performance criteria and test methods defined by IEC standards for electromagnetic compatibility that complement FCC Part 15 testing?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IECstandards' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_fccpart15_8",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "What is the typical compliance workflow for a product to achieve FCC Part 15 certification, including required documentation and testing labs?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPart15' in cluster 'cluster_008'"
+    },
+    {
+      "id": "semantic_cluster_008_subpartb_9",
+      "gap_id": "semantic_cluster_008_cluster_008",
+      "question": "What are the internal design considerations, such as shielding and filtering, that help digital devices meet Subpart B emission limits?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SubpartB' in cluster 'cluster_008'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 327,
+    "output_tokens": 501,
+    "total_tokens": 828,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4719
+  }
+}

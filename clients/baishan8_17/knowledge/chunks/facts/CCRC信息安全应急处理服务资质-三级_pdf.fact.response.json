@@ -1,0 +1,56 @@
+{
+  "edges": [
+    {
+      "id": "b264d0b2",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "certifies",
+      "target": "ccrc信息安全应急处理服务资质",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的CCRC信息安全应急处理服务资质三级认证",
+      "category": "compliance",
+      "raw_target": "CCRC信息安全应急处理服务资质"
+    },
+    {
+      "id": "ededd0a1",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "资质等级:三级",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的CCRC信息安全应急处理服务资质三级认证",
+      "category": "attribute",
+      "raw_target": "资质等级：三级"
+    },
+    {
+      "id": "0bcce30f",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_attribute",
+      "target": "证书编号:ccrc-2025-isv-er-1307",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "证书编号为CCRC-2025-ISV-ER-1307",
+      "category": "attribute",
+      "raw_target": "证书编号：CCRC-2025-ISV-ER-1307"
+    },
+    {
+      "id": "e2820d67",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "has_event",
+      "target": "获得ccrc信息安全应急处理服务资质三级认证",
+      "confidence": "high",
+      "source_file": "CCRC信息安全应急处理服务资质-三级.pdf",
+      "context": "上海云盾信息技术有限公司获得中国网络安全审查认证和市场监管大数据中心颁发的CCRC信息安全应急处理服务资质三级认证，证书编号为CCRC-2025-ISV-ER-1307，有效期至2028年12月4日。",
+      "category": "event",
+      "raw_target": "获得CCRC信息安全应急处理服务资质三级认证"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1403,
+    "output_tokens": 320,
+    "total_tokens": 1723,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2657,
+    "finish_reason": "stop"
+  }
+}

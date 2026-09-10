@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "procedure:depends_on:eut",
+      "source": "procedure",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 42]",
+      "context": "This test is done on a non-conductive surface. The round discharge tip of the discharge electrode shall be approached as fast as possible to touch the EUT.",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 42]",
+      "context": "This test is done on a non-conductive surface. The round discharge tip of the discharge electrode shall be approached as fast as possible to touch the EUT.",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 975,
+    "output_tokens": 133,
+    "total_tokens": 1108,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2047,
+    "finish_reason": "stop"
+  }
+}

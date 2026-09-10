@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:sdk初始化",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "sdk初始化",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为SDK 初始化；某云厂商为需要去配置中心获取配置数据，存在单点风险；初始化时间长；安全加速 SDK为基于动态令牌和延迟加载技术，无单点风险，初始化时间很短。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:动态令牌",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "动态令牌",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "安全加速 SDK为基于动态令牌和延迟加载技术，无单点风险，初始化时间很短。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:延迟加载",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "延迟加载",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "安全加速 SDK为基于动态令牌和延迟加载技术，无单点风险，初始化时间很短。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:终端风控",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "终端风控",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为终端风控；某云厂商为未知；安全加速 SDK为自动检测模拟机、代理、VPN、抓包等风险，将风险设备自动隔离，保证正常用户不受影响。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:终端混淆",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "终端混淆",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为终端混淆；某云厂商为未知；安全加速 SDK为发送虚假报文，混淆黑客，使之抓不到防护节点IP。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:防重打包",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "防重打包",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为防重打包；某云厂商为未知；安全加速 SDK为仅允许合法APP接入。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度能力",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度能力",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为调度能力；某云厂商为中心化，调度被攻击风险大，存在调度单点故障；安全加速 SDK为完全的去中心化，防护能力最強更稳定。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度回源",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度回源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为调度回源；某云厂商为不支持回源；安全加速 SDK为支持调度回源，对用户更友好。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:调度策略",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "调度策略",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为调度策略；某云厂商为通用的调度策略，不支持定制；安全加速 SDK为灵活的调度策略，可根据用户需求做精细定制。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:攻击溯源",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "攻击溯源",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为攻击溯源；某云厂商为不提供；安全加速 SDK为免费提供一次攻击溯源。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:enhances:售后服务",
+      "source": "安全加速sdk",
+      "relation": "enhances",
+      "target": "售后服务",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "参数为售后服务；某云厂商为基本走工单，响应慢；安全加速 SDK为提供7*24小时售后技术支持，专属安全专家第一时间响应。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:tcp协议",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "tcp协议",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "一切 TCP 协议的原生应用，如原生游戏、电商、金融、物联网等原生APP。",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:is_a:antiddos-sdk",
+      "source": "安全加速sdk",
+      "relation": "is_a",
+      "target": "antiddos-sdk",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "安全加速SDK产品在攻防对抗中不断打磨，产品越来越成熟，成功地为越来越多的应用保驾护航。",
+      "category": "relation"
+    },
+    {
+      "id": "高防ip:part_of:太极抗d",
+      "source": "高防ip",
+      "relation": "part_of",
+      "target": "太极抗d",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "建议使用AntiDDoS(太极抗D)产品链中“高防IP”及安全加速（红网卫士）产品链中“AppWall”产品",
+      "category": "relation"
+    },
+    {
+      "id": "appwall:part_of:红网卫士",
+      "source": "appwall",
+      "relation": "part_of",
+      "target": "红网卫士",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 14]",
+      "context": "建议使用AntiDDoS(太极抗D)产品链中“高防IP”及安全加速（红网卫士）产品链中“AppWall”产品",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1028,
+    "total_tokens": 2910,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4860,
+    "finish_reason": "stop"
+  }
+}

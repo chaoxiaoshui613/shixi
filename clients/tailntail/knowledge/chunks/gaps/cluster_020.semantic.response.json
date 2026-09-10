@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_020",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_020_limitsforradiatedemissionabove_0",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the specific radiated emission limit values (peak and average) for frequencies above 1 GHz, and do they vary by product class or standard (e.g., CISPR, FCC)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LimitsforRadiatedEmissionAbove1GHz' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_peaklimit_1",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the typical peak limit values (in dBμV/m) for radiated emissions above 1 GHz, and at what measurement distance are they specified?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PeakLimit' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_averagelimit_2",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the typical average limit values (in dBμV/m) for radiated emissions above 1 GHz, and how do they compare to peak limits?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AverageLimit' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_distancemeters_3",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the standard measurement distances (e.g., 3m, 10m) used for radiated emission testing above 1 GHz, and how does distance affect the limit values?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DISTANCEMeters' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_vertical_4",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What is the significance of vertical polarization in radiated emission testing, and how does it affect measurement results compared to horizontal polarization?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Vertical' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_horizontal_5",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What is the significance of horizontal polarization in radiated emission testing, and how does it affect measurement results compared to vertical polarization?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Horizontal' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_distance_6",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the standard test distances for radiated emission measurements, and how are limit values adjusted when measurements are taken at distances other than the specified one?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Distance' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_readinglevel_7",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What is the reading level in radiated emission testing, and how is it used to determine compliance with emission limits?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ReadingLevel' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_correctfactor_8",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the typical correction factors applied in radiated emission measurements (e.g., antenna factor, cable loss), and how are they calculated?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CorrectFactor' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_over_9",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "How is the 'over' value (margin) calculated in radiated emission testing, and what is considered an acceptable margin for compliance?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Over' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_detectorcomment_10",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What types of detector comments are typically recorded in radiated emission test reports, and what information do they convey?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DetectorComment' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_3m_11",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the advantages and limitations of using a 3m test distance for radiated emission measurements compared to other distances like 10m?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '3m' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_no_mk_12",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What is the purpose of the 'No.Mk' field in test records, and how is it used to identify specific measurement points?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'No.Mk' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_measure-ment_13",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "How is the final measurement value calculated from the reading level and correction factors, and what units are used?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Measure-ment' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_detectorfunction_14",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the different detector functions (e.g., peak, quasi-peak, average) used in radiated emission testing, and when is each appropriate?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DetectorFunction' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_certificateofcompliance_15",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the key elements that must be included in a Certificate of Compliance for EMC testing, and which standards or regulations require it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CertificateofCompliance' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_rohsmarking_16",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the requirements for RoHS marking on products, and how does it relate to the Certificate of Compliance?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'RoHSmarking' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_polybrominatedbiphenyispbbs_17",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the maximum allowable concentration limits for PBBs under the RoHS directive, and what testing methods are used to detect them?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PolybrominatedbiphenyIsPBBS' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_polybrominateddiphenyletherspb_18",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the maximum allowable concentration limits for PBDEs under the RoHS directive, and what testing methods are used to detect them?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PolybrominateddiphenylethersPBDEs' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_bis2-ethylhexylphthalatedehp_19",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the maximum allowable concentration limits for DEHP under the RoHS directive, and what testing methods are used to detect it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'bis2-ethylhexylphthalateDEHP' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_butylbenzylphthalatebbp_20",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the maximum allowable concentration limits for BBP under the RoHS directive, and what testing methods are used to detect it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ButylbenzylphthalateBBP' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_dibutylphthalatedbp_21",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the maximum allowable concentration limits for DBP under the RoHS directive, and what testing methods are used to detect it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DibutylphthalateDBP' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_diisobutylphthalatedibp_22",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the maximum allowable concentration limits for DIBP under the RoHS directive, and what testing methods are used to detect it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'diisobutylphthalateDIBP' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_sgs_23",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What types of EMC and RoHS testing services does SGS provide, and what are their typical turnaround times and costs?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SGS' in cluster 'cluster_020'"
+    },
+    {
+      "id": "semantic_cluster_020_leadpb_24",
+      "gap_id": "semantic_cluster_020_cluster_020",
+      "question": "What are the maximum allowable concentration limits for lead under the RoHS directive, and what testing methods are used to detect it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'LeadPb' in cluster 'cluster_020'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1199,
+    "output_tokens": 1357,
+    "total_tokens": 2556,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 9500
+  }
+}

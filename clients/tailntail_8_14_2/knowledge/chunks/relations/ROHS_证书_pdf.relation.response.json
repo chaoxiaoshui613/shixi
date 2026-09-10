@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "pt03v:is_a:smartpetfeeder",
+      "source": "pt03v",
+      "relation": "is_a",
+      "target": "smartpetfeeder",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance ... for smart pet feeder models ... PT03V",
+      "category": "relation"
+    },
+    {
+      "id": "certificateofcompliance:depends_on:rohs",
+      "source": "certificateofcompliance",
+      "relation": "depends_on",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "This is a Certificate of Compliance ... confirming compliance with the RoHS Directive 2011/65/EU",
+      "category": "relation"
+    },
+    {
+      "id": "certificateofcompliance:depends_on:iecstandards",
+      "source": "certificateofcompliance",
+      "relation": "depends_on",
+      "target": "iecstandards",
+      "confidence": "high",
+      "source_file": "ROHS 证书.pdf",
+      "context": "tested according to specified IEC standards",
+      "category": "relation"
+    },
+    {
+      "id": "petool:is_a:smartpetfeeder",
+      "source": "petool",
+      "relation": "is_a",
+      "target": "smartpetfeeder",
+      "confidence": "medium",
+      "source_file": "ROHS 证书.pdf",
+      "context": "for smart pet feeder models ... under trademark petool",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 611,
+    "output_tokens": 201,
+    "total_tokens": 812,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1890,
+    "finish_reason": "stop"
+  }
+}

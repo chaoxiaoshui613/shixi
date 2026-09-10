@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "观察模式:is_a:漏洞攻击防护",
+      "source": "观察模式",
+      "relation": "is_a",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "模式分为观察模式、拦截模式和封禁模式；观察模式：实时检测分析攻击，但不对攻击进行拦截",
+      "category": "relation"
+    },
+    {
+      "id": "拦截模式:is_a:漏洞攻击防护",
+      "source": "拦截模式",
+      "relation": "is_a",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "模式分为观察模式、拦截模式和封禁模式；拦截模式：发现有攻击时，YUNDUN进行实时拦截",
+      "category": "relation"
+    },
+    {
+      "id": "封禁模式:is_a:漏洞攻击防护",
+      "source": "封禁模式",
+      "relation": "is_a",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "模式分为观察模式、拦截模式和封禁模式；封禁模式：发现有攻击时，YUNDUN进行实时拦截，同时会将触发一定规则的攻击IP加入黑名单中",
+      "category": "relation"
+    },
+    {
+      "id": "普通:is_a:漏洞攻击防护",
+      "source": "普通",
+      "relation": "is_a",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "等级分为普通和严格；普通：较为宽松，基本无误防",
+      "category": "relation"
+    },
+    {
+      "id": "严格:is_a:漏洞攻击防护",
+      "source": "严格",
+      "relation": "is_a",
+      "target": "漏洞攻击防护",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "等级分为普通和严格；严格：严格检查，综合多方面因子，可能导致误防",
+      "category": "relation"
+    },
+    {
+      "id": "封禁模式:depends_on:黑名单",
+      "source": "封禁模式",
+      "relation": "depends_on",
+      "target": "黑名单",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "封禁模式：发现有攻击时，YUNDUN进行实时拦截，同时会将触发一定规则的攻击IP加入黑名单中",
+      "category": "relation"
+    },
+    {
+      "id": "封禁模式:depends_on:ip",
+      "source": "封禁模式",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "封禁模式：发现有攻击时，YUNDUN进行实时拦截，同时会将触发一定规则的攻击IP加入黑名单中",
+      "category": "relation"
+    },
+    {
+      "id": "ai引擎:depends_on:漏洞攻击防护",
+      "source": "ai引擎",
+      "relation": "depends_on",
+      "target": "漏洞攻击防护",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "Web安全加速-体验版仅支持观察模式，且不支持开启AI引擎；AI引擎：智能算法模型，深度检测系统中存在的网站后门",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:大数据",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "大数据",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "漏洞攻击防护基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:ai引擎",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "ai引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "漏洞攻击防护基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:大数据分析",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "大数据分析",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "同时通过访客行为和安全大数据分析，深层次拦截WebShell",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:webshell",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "webshell",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "同时通过访客行为和安全大数据分析，深层次拦截WebShell",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:sql注入",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "sql注入",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "漏洞攻击防护基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:xss攻击",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "xss攻击",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "漏洞攻击防护基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞攻击防护:depends_on:恶意扫描",
+      "source": "漏洞攻击防护",
+      "relation": "depends_on",
+      "target": "恶意扫描",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "漏洞攻击防护基于大数据人工智能攻击识别引擎，可防御SQL注入、XSS攻击、恶意扫描等各种漏洞攻击",
+      "category": "relation"
+    },
+    {
+      "id": "web蜜网:depends_on:漏洞攻击防护",
+      "source": "web蜜网",
+      "relation": "depends_on",
+      "target": "漏洞攻击防护",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 12]",
+      "context": "Web蜜网：依多年攻防实战经验，推出了针对高风险攻击者使用的工具及其攻击手法的诱捕技术，同时支持多种实施部署方案",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1518,
+    "output_tokens": 924,
+    "total_tokens": 2442,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5218,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "quasi-peak:is_a:emission",
+      "source": "quasi-peak",
+      "relation": "is_a",
+      "target": "emission",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 60]",
+      "context": "准峰值检波器，用于电磁兼容测试中的峰值检测模式",
+      "category": "relation"
+    },
+    {
+      "id": "average:is_a:emission",
+      "source": "average",
+      "relation": "is_a",
+      "target": "emission",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 60]",
+      "context": "平均值检测器，用于电磁兼容测量中的平均值检测模式",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:competes_with:average",
+      "source": "quasi-peak",
+      "relation": "competes_with",
+      "target": "average",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 60]",
+      "context": "第9列为QP；第10列为AVG，分别对应准峰值和平均值检测模式",
+      "category": "relation"
+    },
+    {
+      "id": "line:part_of:emission",
+      "source": "line",
+      "relation": "part_of",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 60]",
+      "context": "POWER LINE CONDUCTED EMISSION MEASUREMENT，电源线传导发射测量",
+      "category": "relation"
+    },
+    {
+      "id": "l:part_of:line",
+      "source": "l",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 60]",
+      "context": "火线是电源线的一部分",
+      "category": "relation"
+    },
+    {
+      "id": "n:part_of:line",
+      "source": "n",
+      "relation": "part_of",
+      "target": "line",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 60]",
+      "context": "零线是电源线的一部分",
+      "category": "relation"
+    },
+    {
+      "id": "rh:depends_on:measure-ment",
+      "source": "rh",
+      "relation": "depends_on",
+      "target": "measure-ment",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 60]",
+      "context": "23.3℃, 53.7% RH为3；第3列为0.5776，相对湿度影响测量值",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2221,
+    "output_tokens": 392,
+    "total_tokens": 2613,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3516,
+    "finish_reason": "stop"
+  }
+}

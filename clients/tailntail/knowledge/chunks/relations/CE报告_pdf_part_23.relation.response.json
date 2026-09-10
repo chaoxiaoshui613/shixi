@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "conductedemission:part_of:emission",
+      "source": "conductedemission",
+      "relation": "part_of",
+      "target": "emission",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 23]",
+      "context": "表格中ConductedEmission作为测试项目，属于电磁发射（Emission）的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "expandeduncertaintyulab:is_a:expandeduncertainty",
+      "source": "expandeduncertaintyulab",
+      "relation": "is_a",
+      "target": "expandeduncertainty",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 23]",
+      "context": "表格中Expandeduncertainty (Ulab) 表示实验室扩展不确定度，是扩展不确定度的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "ucispr:is_a:expandeduncertainty",
+      "source": "ucispr",
+      "relation": "is_a",
+      "target": "expandeduncertainty",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 23]",
+      "context": "表格中Expandeduncertainty(Ucispr) 表示CISPR规定的扩展不确定度，是扩展不确定度的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "conductedemission:depends_on:expandeduncertaintyulab",
+      "source": "conductedemission",
+      "relation": "depends_on",
+      "target": "expandeduncertaintyulab",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 23]",
+      "context": "表格中ConductedEmission的Level accuracy对应Ulab值，测量结果依赖实验室扩展不确定度。",
+      "category": "relation"
+    },
+    {
+      "id": "conductedemission:depends_on:ucispr",
+      "source": "conductedemission",
+      "relation": "depends_on",
+      "target": "ucispr",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 23]",
+      "context": "表格中ConductedEmission的Level accuracy对应Ucispr值，符合性判定依赖CISPR不确定度。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:expandeduncertaintyulab",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "expandeduncertaintyulab",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 23]",
+      "context": "表格中Test Parameters列包含各测试项目，其测量结果需考虑Ulab不确定度。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:ucispr",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "ucispr",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 23]",
+      "context": "表格中Test Parameters列包含各测试项目，其符合性需考虑Ucispr不确定度。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1426,
+    "output_tokens": 417,
+    "total_tokens": 1843,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3656,
+    "finish_reason": "stop"
+  }
+}

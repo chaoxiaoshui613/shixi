@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "id": "零信任安全:depends_on:sase",
+      "source": "零信任安全",
+      "relation": "depends_on",
+      "target": "sase",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山通过采用基于SASE的边缘云平台，利用平台“SD-WAN+零信任”的组合能力",
+      "category": "relation"
+    },
+    {
+      "id": "sd-wan:part_of:边缘云平台",
+      "source": "sd-wan",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山通过采用基于SASE的边缘云平台，利用平台“SD-WAN+零信任”的组合能力",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:part_of:边缘云平台",
+      "source": "零信任安全",
+      "relation": "part_of",
+      "target": "边缘云平台",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山通过采用基于SASE的边缘云平台，利用平台“SD-WAN+零信任”的组合能力",
+      "category": "relation"
+    },
+    {
+      "id": "分支组网:depends_on:sd-wan",
+      "source": "分支组网",
+      "relation": "depends_on",
+      "target": "sd-wan",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "使用场景：零信任安全接入、分支组网、应用跨境访问；相关产品：SD-WAN、Access",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全接入:depends_on:白山云access",
+      "source": "零信任安全接入",
+      "relation": "depends_on",
+      "target": "白山云access",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "使用场景：零信任安全接入、分支组网、应用跨境访问；相关产品：SD-WAN、Access",
+      "category": "relation"
+    },
+    {
+      "id": "内网服务代理:part_of:白山云access",
+      "source": "内网服务代理",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山Access：内网服务代理、资源访问加速、访问安全保障、访问服务审计、统一身份认证、策略引擎支撑、管理引擎支撑、链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "资源访问加速:part_of:白山云access",
+      "source": "资源访问加速",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山Access：内网服务代理、资源访问加速、访问安全保障、访问服务审计、统一身份认证、策略引擎支撑、管理引擎支撑、链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "访问安全保障:part_of:白山云access",
+      "source": "访问安全保障",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山Access：内网服务代理、资源访问加速、访问安全保障、访问服务审计、统一身份认证、策略引擎支撑、管理引擎支撑、链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "访问服务审计:part_of:白山云access",
+      "source": "访问服务审计",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山Access：内网服务代理、资源访问加速、访问安全保障、访问服务审计、统一身份认证、策略引擎支撑、管理引擎支撑、链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "统一身份认证:part_of:白山云access",
+      "source": "统一身份认证",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山Access：内网服务代理、资源访问加速、访问安全保障、访问服务审计、统一身份认证、策略引擎支撑、管理引擎支撑、链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "策略引擎:part_of:白山云access",
+      "source": "策略引擎",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山Access：内网服务代理、资源访问加速、访问安全保障、访问服务审计、统一身份认证、策略引擎支撑、管理引擎支撑、链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "管理引擎:part_of:白山云access",
+      "source": "管理引擎",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山Access：内网服务代理、资源访问加速、访问安全保障、访问服务审计、统一身份认证、策略引擎支撑、管理引擎支撑、链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "链路加密传输:part_of:白山云access",
+      "source": "链路加密传输",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "白山Access：内网服务代理、资源访问加速、访问安全保障、访问服务审计、统一身份认证、策略引擎支撑、管理引擎支撑、链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "sso:depends_on:统一身份认证",
+      "source": "sso",
+      "relation": "depends_on",
+      "target": "统一身份认证",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "支持无缝集成企微、钉钉、飞书，支持工作台SSO免登免客户端访问内网应用",
+      "category": "relation"
+    },
+    {
+      "id": "企微:competes_with:钉钉",
+      "source": "企微",
+      "relation": "competes_with",
+      "target": "钉钉",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "支持无缝集成企微、钉钉、飞书，支持工作台SSO免登免客户端访问内网应用",
+      "category": "relation"
+    },
+    {
+      "id": "企微:competes_with:飞书",
+      "source": "企微",
+      "relation": "competes_with",
+      "target": "飞书",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "支持无缝集成企微、钉钉、飞书，支持工作台SSO免登免客户端访问内网应用",
+      "category": "relation"
+    },
+    {
+      "id": "钉钉:competes_with:飞书",
+      "source": "钉钉",
+      "relation": "competes_with",
+      "target": "飞书",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "支持无缝集成企微、钉钉、飞书，支持工作台SSO免登免客户端访问内网应用",
+      "category": "relation"
+    },
+    {
+      "id": "身份认证体系:part_of:白山云access",
+      "source": "身份认证体系",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "身份认证体系灵活构建，支持国内外基于客户业务现状区分认证",
+      "category": "relation"
+    },
+    {
+      "id": "vpn:competes_with:sase",
+      "source": "vpn",
+      "relation": "competes_with",
+      "target": "sase",
+      "confidence": "medium",
+      "source_file": "白山云零信任客户案例概览-20221205.pdf [part 2]",
+      "context": "海外分支通过专线或传统VPN进行互联互通不得不面对价格昂贵或访问效果不佳的问题。白山通过采用基于SASE的边缘云平台",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1729,
+    "output_tokens": 1226,
+    "total_tokens": 2955,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5531,
+    "finish_reason": "stop"
+  }
+}

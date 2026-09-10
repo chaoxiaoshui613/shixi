@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "f1ac89e1",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "无刷直流电机",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "与泵厂联合开发，无刷直流电机+减震结构，低于行业主流10dB",
+      "category": "architecture"
+    },
+    {
+      "id": "670d00db",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "减震结构",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "与泵厂联合开发，无刷直流电机+减震结构，低于行业主流10dB",
+      "category": "architecture"
+    },
+    {
+      "id": "5224a620",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_capability",
+      "target": "水泵噪音≤25db",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为≤25dB；第4列为与泵厂联合开发，无刷直流电机+减震结构，低于行业主流10dB",
+      "category": "capability"
+    },
+    {
+      "id": "70c6731b",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_capability",
+      "target": "水泵寿命≥100000h,良率95%",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为≥100000h，良率95%；第4列为行业标称虚标严重，我司联合泵厂定制开发，实测寿命翻倍",
+      "category": "capability"
+    },
+    {
+      "id": "224c989a",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "内卷边工艺",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为不锈钢桶桶身使用内卷边工艺；第4列为为了外观更美观，行业首创内卷边工艺",
+      "category": "architecture"
+    },
+    {
+      "id": "cea21041",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "活性炭+pp棉复合滤芯",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第2列为活性炭+PP棉复合滤芯，余氯去除率初始约80%，2周后衰减至50%以下",
+      "category": "architecture"
+    },
+    {
+      "id": "7c9fb5ca",
+      "source": "c04不锈钢饮水机",
+      "relation": "has_capability",
+      "target": "余氯去除率≥90%,3-4周衰减≤10%",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为余氯去除率≥90%，3-4周衰减≤10%；第4列为优化滤材配比与流道设计，延长有效过滤周期",
+      "category": "capability"
+    },
+    {
+      "id": "20b11221",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "滤材配比",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第4列为优化滤材配比与流道设计，延长有效过滤周期",
+      "category": "architecture"
+    },
+    {
+      "id": "6f0179f6",
+      "source": "c04不锈钢饮水机",
+      "relation": "uses",
+      "target": "流道设计",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第4列为优化滤材配比与流道设计，延长有效过滤周期",
+      "category": "architecture"
+    },
+    {
+      "id": "e1dd12bd",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "uses",
+      "target": "净污分离",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为污水箱与净水箱物理分离，互不串流；第4列为行业通病是回流水污染净水，我司彻底隔离",
+      "category": "architecture"
+    },
+    {
+      "id": "b6b7dbe7",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "uses",
+      "target": "污水箱",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为污水箱与净水箱物理分离，互不串流",
+      "category": "architecture"
+    },
+    {
+      "id": "3ad8c357",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "uses",
+      "target": "净水箱",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为污水箱与净水箱物理分离，互不串流",
+      "category": "architecture"
+    },
+    {
+      "id": "80670a7e",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "has_capability",
+      "target": "水泵噪音≤26db",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为≤26dB；第4列为联合开发水泵",
+      "category": "capability"
+    },
+    {
+      "id": "4b919081",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "uses",
+      "target": "物理结构过滤",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第3列为0滤芯设计，物理结构过滤；第4列为消除滤芯寿命不可控痛点",
+      "category": "architecture"
+    },
+    {
+      "id": "a4189c2c",
+      "source": "c019素洁净污分离饮水机",
+      "relation": "prevents",
+      "target": "回流水污染净水",
+      "confidence": "high",
+      "source_file": "C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx",
+      "context": "第4列为行业通病是回流水污染净水，我司彻底隔离",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2504,
+    "output_tokens": 1047,
+    "total_tokens": 3551,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6000,
+    "finish_reason": "stop"
+  }
+}

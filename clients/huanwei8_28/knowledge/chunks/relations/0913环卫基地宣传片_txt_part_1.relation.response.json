@@ -1,0 +1,172 @@
+{
+  "edges": [
+    {
+      "id": "合肥:depends_on:生态城市",
+      "source": "合肥",
+      "relation": "depends_on",
+      "target": "生态城市",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "生态城市已经成为合肥市环境建设的新目标。",
+      "category": "relation"
+    },
+    {
+      "id": "庐阳区:part_of:合肥",
+      "source": "庐阳区",
+      "relation": "part_of",
+      "target": "合肥",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "庐阳区是合肥市的核心城区",
+      "category": "relation"
+    },
+    {
+      "id": "庐阳区城市管理局生活废弃物转运管理中心:part_of:庐阳区",
+      "source": "庐阳区城市管理局生活废弃物转运管理中心",
+      "relation": "part_of",
+      "target": "庐阳区",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "庐阳区城市管理局生活废弃物转运管理中心位于庐阳区蒙城北路与刘冲路交界处",
+      "category": "relation"
+    },
+    {
+      "id": "永清固体废弃物转运站:part_of:庐阳区城市管理局生活废弃物转运管理中心",
+      "source": "永清固体废弃物转运站",
+      "relation": "part_of",
+      "target": "庐阳区城市管理局生活废弃物转运管理中心",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "转运中心主要由永兴站、双港站、大洋站、蔡大塘站和长丰路站5个垃圾中转站组成。其中永清站是安徽省第一、华东一流的垃圾转运站",
+      "category": "relation"
+    },
+    {
+      "id": "垃圾中转站:part_of:庐阳区城市管理局生活废弃物转运管理中心",
+      "source": "垃圾中转站",
+      "relation": "part_of",
+      "target": "庐阳区城市管理局生活废弃物转运管理中心",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "转运中心主要由永兴站、双港站、大洋站、蔡大塘站和长丰路站5个垃圾中转站组成。",
+      "category": "relation"
+    },
+    {
+      "id": "永清固体废弃物转运站:is_a:垃圾中转站",
+      "source": "永清固体废弃物转运站",
+      "relation": "is_a",
+      "target": "垃圾中转站",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "其中永清站是安徽省第一、华东一流的垃圾转运站",
+      "category": "relation"
+    },
+    {
+      "id": "永清固体废弃物转运站:depends_on:竖式装箱压缩工艺",
+      "source": "永清固体废弃物转运站",
+      "relation": "depends_on",
+      "target": "竖式装箱压缩工艺",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "永清固体废弃物转运站选用竖式装箱压缩工艺",
+      "category": "relation"
+    },
+    {
+      "id": "竖式装箱压缩工艺:part_of:永清固体废弃物转运站",
+      "source": "竖式装箱压缩工艺",
+      "relation": "part_of",
+      "target": "永清固体废弃物转运站",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "永清固体废弃物转运站选用竖式装箱压缩工艺",
+      "category": "relation"
+    },
+    {
+      "id": "卸料泊位:part_of:永清固体废弃物转运站",
+      "source": "卸料泊位",
+      "relation": "part_of",
+      "target": "永清固体废弃物转运站",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "配置7个卸料泊位、2套压缩系统，13辆转运车，24个转运容器",
+      "category": "relation"
+    },
+    {
+      "id": "压缩系统:part_of:永清固体废弃物转运站",
+      "source": "压缩系统",
+      "relation": "part_of",
+      "target": "永清固体废弃物转运站",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "配置7个卸料泊位、2套压缩系统，13辆转运车，24个转运容器",
+      "category": "relation"
+    },
+    {
+      "id": "转运车:part_of:永清固体废弃物转运站",
+      "source": "转运车",
+      "relation": "part_of",
+      "target": "永清固体废弃物转运站",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "配置7个卸料泊位、2套压缩系统，13辆转运车，24个转运容器",
+      "category": "relation"
+    },
+    {
+      "id": "转运容器:part_of:永清固体废弃物转运站",
+      "source": "转运容器",
+      "relation": "part_of",
+      "target": "永清固体废弃物转运站",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "配置7个卸料泊位、2套压缩系统，13辆转运车，24个转运容器",
+      "category": "relation"
+    },
+    {
+      "id": "ic卡:depends_on:中央控制系统",
+      "source": "ic卡",
+      "relation": "depends_on",
+      "target": "中央控制系统",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "读卡器自动读取车辆左上角的IC卡，读取后将车辆的总控和进度数据传送至中心控制室",
+      "category": "relation"
+    },
+    {
+      "id": "中央控制系统:depends_on:ic卡",
+      "source": "中央控制系统",
+      "relation": "depends_on",
+      "target": "ic卡",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "读卡器自动读取车辆左上角的IC卡，读取后将车辆的总控和进度数据传送至中心控制室",
+      "category": "relation"
+    },
+    {
+      "id": "垃圾转运:enhances:生态城市",
+      "source": "垃圾转运",
+      "relation": "enhances",
+      "target": "生态城市",
+      "confidence": "medium",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "不仅提升垃圾转运水平，更是庐阳区重点打造的现代化环卫实践和教育基地，对庐阳区全面提升城市管理综合水平有着重要的意义。",
+      "category": "relation"
+    },
+    {
+      "id": "竖式装箱压缩工艺:enhances:转运容器",
+      "source": "竖式装箱压缩工艺",
+      "relation": "enhances",
+      "target": "转运容器",
+      "confidence": "high",
+      "source_file": "0913环卫基地宣传片.txt [part 1]",
+      "context": "在垃圾装桶时，容器罐被竖直放置，垃圾靠自重即可自行下落压实，同时再操作压实器进行压实，能进一步将压实比例提高到1:2或者1:2.5，大大增加了容器的垃圾装载能力。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1278,
+    "output_tokens": 955,
+    "total_tokens": 2233,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4516,
+    "finish_reason": "stop"
+  }
+}

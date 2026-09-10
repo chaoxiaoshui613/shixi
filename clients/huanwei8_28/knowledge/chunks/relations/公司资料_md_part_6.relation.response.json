@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "餐厨垃圾称重技术:part_of:智慧环卫",
+      "source": "餐厨垃圾称重技术",
+      "relation": "part_of",
+      "target": "智慧环卫",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 6]",
+      "context": "餐厨垃圾称重技术：从源头到终点的\"数字化精准计量\" 安徽环城科技有限公司 智慧环卫产品 2026年",
+      "category": "relation"
+    },
+    {
+      "id": "自动考核中心:part_of:智慧环卫",
+      "source": "自动考核中心",
+      "relation": "part_of",
+      "target": "智慧环卫",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 6]",
+      "context": "告别人工统计！【自动考核中心】让环卫管理提速10倍 — 自动处理海量环卫工单，比人工统计快10倍，且自动生成考核报表 告别人工统计！【自动考核中心】让环卫管理提速10倍",
+      "category": "relation"
+    },
+    {
+      "id": "全域资产管控:part_of:智慧环卫",
+      "source": "全域资产管控",
+      "relation": "part_of",
+      "target": "智慧环卫",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 6]",
+      "context": "全域资产管控：构筑智慧环卫的\"超级算力底座\" — 全域资产管控：构筑智慧环卫的\"超级算力底座\" 安徽环城科技有限公司 智慧环卫产品 2026年",
+      "category": "relation"
+    },
+    {
+      "id": "电子存证防伪:part_of:智慧环卫",
+      "source": "电子存证防伪",
+      "relation": "part_of",
+      "target": "智慧环卫",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 6]",
+      "context": "电子存证防伪：AI驱动的城市管理\"铁打证据\" — 电子存证防伪：AI驱动的城市管理\"铁打证据\" 安徽环城科技有限公司 智慧环卫产品 2026年",
+      "category": "relation"
+    },
+    {
+      "id": "全域资产管控:depends_on:人工智能",
+      "source": "全域资产管控",
+      "relation": "depends_on",
+      "target": "人工智能",
+      "confidence": "medium",
+      "source_file": "公司资料.md [part 6]",
+      "context": "全域资产管控：构筑智慧环卫的\"超级算力底座\" — 全域资产管控：构筑智慧环卫的\"超级算力底座\" 安徽环城科技有限公司 智慧环卫产品 2026年",
+      "category": "relation"
+    },
+    {
+      "id": "电子存证防伪:depends_on:人工智能",
+      "source": "电子存证防伪",
+      "relation": "depends_on",
+      "target": "人工智能",
+      "confidence": "high",
+      "source_file": "公司资料.md [part 6]",
+      "context": "电子存证防伪：AI驱动的城市管理\"铁打证据\" — 电子存证防伪：AI驱动的城市管理\"铁打证据\" 安徽环城科技有限公司 智慧环卫产品 2026年",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1239,
+    "output_tokens": 472,
+    "total_tokens": 1711,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2453,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,25 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.audit_relations --client-dir E:\work\doc2geo\clients\tailntail --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash --only-pending
+
+📖 读取: E:\work\doc2geo\clients\tailntail\knowledge\knowledge_graph_enhanced.json
+🔍 发现 AI 生成边: 10 条
+
+Batch 1/1 (10 relations)
+   PASS [1] espi --[is_a]--> emitestreceiver
+   PASS [2] env216 --[is_a]--> artificialmains
+   PASS [3] mts-imp-136 --[is_a]--> 10dbattenuator
+   PASS [4] 50fp-006-h3b --[is_a]--> 6dbattenuator
+   PASS [5] dam25w --[is_a]--> 6dbattenuator
+   PASS [6] pm6000 --[is_a]--> poweranalyzertestsystem
+   PASS [7] sesd230 --[is_a]--> esdsimulator
+   REJECT [8] sesd230 --[provides]--> schloder: 修复依据声称SESD230由SCHLODER生产，但目标实体SCHLODER被描述为制造商，不是产品。关系类型provi...
+   REJECT [9] 3msemianechoicchamber --[part_of]--> sidtfrankonia: 目标实体SIDTFRANKONIA被描述为制造商，不是产品。part_of关系通常表示组成部分，但半电波暗室是制造商的产...
+   REJECT [10] rfcable-r03m --[provides]--> jyebao: 目标实体Jye Bao被描述为制造商，不是产品。provides关系通常表示产品提供功能或服务，而非制造商提供产品。修复...
+
+==================================================
+📊 审计完成! 标签已写入 enhanced.json
+   总审计: 10 条
+   ✅ 通过: 7
+   ❌ 拒绝: 3
+   通过率: 70.0%
+   文件: E:\work\doc2geo\clients\tailntail\knowledge\knowledge_graph_enhanced.json
+==================================================

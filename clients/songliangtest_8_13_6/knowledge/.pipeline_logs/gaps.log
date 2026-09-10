@@ -1,0 +1,40 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.gap_detection.orchestrator --client-dir E:\work\doc2geo\clients\songliangtest_8_13_6 --resume --execute --model deepseek-v4-flash
+
+============================================================
+Knowledge Gap Detection — songliangtest_8_13_6
+============================================================
+
+[0] Loaded graph: 74 entities, 294 edges
+
+[1/4] Detecting structural gaps...
+  84 structural gap(s) found
+    low_connectivity              :   33
+    missing_variant               :   50
+    no_semantic_relations         :    1
+    severity=low    :   50
+    severity=medium :   34
+
+[2/4] Generating client questions...
+  84 question(s) from structural gaps
+
+[3/4] Semantic gap analysis via LLM...
+  6 entity cluster(s)
+  [1/6] cluster 1/6 (product, 20 entities) ... 22 questions (3416 tok, 10093ms)
+  [2/6] cluster 2/6 (concept, 25 entities) ... 26 questions (2899 tok, 11562ms)
+  [3/6] cluster 3/6 (concept, 15 entities) ... 15 questions (1464 tok, 8233ms)
+  [4/6] cluster 4/6 (acronym, 2 entities) ... 15 questions (1056 tok, 8186ms)
+  [5/6] cluster 5/6 (jargon, 6 entities) ... 12 questions (1084 tok, 7735ms)
+  [6/6] cluster 6/6 (contact, 6 entities) ... 15 questions (1329 tok, 7514ms)
+
+  Total semantic questions: 105
+  Token cost — Input: 5,606, Output: 5,642
+
+[4/4] Building gap report...
+  Saved: E:\work\doc2geo\clients\songliangtest_8_13_6\knowledge\knowledge_gaps.json
+
+--- Summary ---
+  Structural gaps: 84
+  Client questions: 189
+  High priority: 0
+  Time: 53s
+Done. -> knowledge_gaps.json

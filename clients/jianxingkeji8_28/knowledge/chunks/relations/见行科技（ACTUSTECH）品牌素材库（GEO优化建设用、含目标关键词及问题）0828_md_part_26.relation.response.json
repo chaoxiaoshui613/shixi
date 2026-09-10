@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "电容传感器通道切换电路:part_of:电容位移传感器",
+      "source": "电容传感器通道切换电路",
+      "relation": "part_of",
+      "target": "电容位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 26]",
+      "context": "一种电容传感器通道切换电路，用于电容传感器的通道切换，属于电容位移传感器的组成部分。",
+      "category": "relation"
+    },
+    {
+      "id": "可测量非接地目标板的电容传感器:is_a:电容位移传感器",
+      "source": "可测量非接地目标板的电容传感器",
+      "relation": "is_a",
+      "target": "电容位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 26]",
+      "context": "一种可测量非接地目标板的电容传感器，是电容位移传感器的一种特化类型。",
+      "category": "relation"
+    },
+    {
+      "id": "电涡流位移传感器探头:part_of:电涡流位移传感器",
+      "source": "电涡流位移传感器探头",
+      "relation": "part_of",
+      "target": "电涡流位移传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 26]",
+      "context": "一种电涡流位移传感器探头，是电涡流位移传感器的核心部件。",
+      "category": "relation"
+    },
+    {
+      "id": "间隙检测专用电涡流传感器探头:is_a:电涡流位移传感器探头",
+      "source": "间隙检测专用电涡流传感器探头",
+      "relation": "is_a",
+      "target": "电涡流位移传感器探头",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 26]",
+      "context": "一种间隙检测专用电涡流传感器探头，是电涡流位移传感器探头的特化类型。",
+      "category": "relation"
+    },
+    {
+      "id": "电子塞尺:is_a:位移传感器",
+      "source": "电子塞尺",
+      "relation": "is_a",
+      "target": "位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 26]",
+      "context": "电子塞尺是一种用于测量间隙的位移传感器，属于位移传感器范畴。",
+      "category": "relation"
+    },
+    {
+      "id": "螺纹压电驱动器的行程检测装置:depends_on:位移传感器",
+      "source": "螺纹压电驱动器的行程检测装置",
+      "relation": "depends_on",
+      "target": "位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 26]",
+      "context": "螺纹压电驱动器的行程检测装置依赖位移传感器来检测行程。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1000,
+    "output_tokens": 395,
+    "total_tokens": 1395,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2390,
+    "finish_reason": "stop"
+  }
+}

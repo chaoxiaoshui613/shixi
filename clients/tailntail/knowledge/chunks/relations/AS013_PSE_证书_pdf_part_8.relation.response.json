@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "statementofconformityassessment:depends_on:denan",
+      "source": "statementofconformityassessment",
+      "relation": "depends_on",
+      "target": "denan",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "DENAN STATEMENT OF CONFORMITY ASSESSMENT電気用品安全法適合性同等検查合格書",
+      "category": "relation"
+    },
+    {
+      "id": "直流電圧の調整装置:part_of:变压器",
+      "source": "直流電圧の調整装置",
+      "relation": "part_of",
+      "target": "变压器",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "の巻線の絶縁の種類(Insulation class of Transformerwinding) B種のもの(Class B) 直流電圧の調整装置(D.C. voltage adjusting mechanism) ないもの(Without adjusting mechanism)",
+      "category": "relation"
+    },
+    {
+      "id": "回路の保護機構:part_of:变压器",
+      "source": "回路の保護機構",
+      "relation": "part_of",
+      "target": "变压器",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "回路の保護機構(Circuit protection device) あるもの(With circuit protection device)",
+      "category": "relation"
+    },
+    {
+      "id": "器体スイッチ:part_of:变压器",
+      "source": "器体スイッチ",
+      "relation": "part_of",
+      "target": "变压器",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "器体スイッチ(Body switch) ないもの(Without body switch)",
+      "category": "relation"
+    },
+    {
+      "id": "器体スイッチの操作の方式:depends_on:器体スイッチ",
+      "source": "器体スイッチの操作の方式",
+      "relation": "depends_on",
+      "target": "器体スイッチ",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "器体スイッチの操作の方式(Switching operation of bodyswitch) 非該当(N/A)",
+      "category": "relation"
+    },
+    {
+      "id": "器体スイッチの接点の材料:depends_on:器体スイッチ",
+      "source": "器体スイッチの接点の材料",
+      "relation": "depends_on",
+      "target": "器体スイッチ",
+      "confidence": "high",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "器体スイッチの接点の材料(Body switch contact materials) 非該当(N/A)",
+      "category": "relation"
+    },
+    {
+      "id": "外郭の材料:part_of:变压器",
+      "source": "外郭の材料",
+      "relation": "part_of",
+      "target": "变压器",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "外郭の材料(Outer case materials) 合成樹脂のもの(Plastic)",
+      "category": "relation"
+    },
+    {
+      "id": "電源電線と器体との接続の方式:part_of:变压器",
+      "source": "電源電線と器体との接続の方式",
+      "relation": "part_of",
+      "target": "变压器",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "電源電線と器体との接続の方式 (Method of attaching powersupply cord) 接続器利用のもの(Coupling device)",
+      "category": "relation"
+    },
+    {
+      "id": "二重絶縁:enhances:变压器",
+      "source": "二重絶縁",
+      "relation": "enhances",
+      "target": "变压器",
+      "confidence": "medium",
+      "source_file": "AS013 PSE 证书.pdf [part 8]",
+      "context": "二重絶縁 (Double insulation) 施してあるもの(With double insulation)",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1114,
+    "output_tokens": 563,
+    "total_tokens": 1677,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3578,
+    "finish_reason": "stop"
+  }
+}

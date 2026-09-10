@@ -1,0 +1,32 @@
+{
+  "edges": [
+    {
+      "id": "宠物喂水器:is_a:外观设计专利",
+      "source": "宠物喂水器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "该文件为外观设计专利证书，专利名称为宠物喂水器",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "宠物喂水器专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司，公司总部所在地为东莞",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 541,
+    "output_tokens": 106,
+    "total_tokens": 647,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1671,
+    "finish_reason": "stop"
+  }
+}

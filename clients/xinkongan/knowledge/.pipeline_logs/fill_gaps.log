@@ -1,0 +1,156 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.fill_gaps --client-dir E:\work\doc2geo\clients\xinkongan --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash --gap-scope core --force
+
+📖 读取知识图谱: E:\work\doc2geo\clients\xinkongan\knowledge\knowledge_graph.json
+📖 读取 gaps: E:\work\doc2geo\clients\xinkongan\knowledge\knowledge_gaps.json
+
+📊 统计:
+   实体总数: 542
+   关系总数: 1728
+   Gaps 总数: 602
+   模型: deepseek-v4-flash
+   优先级 0 (定义缺失): 0 个
+   优先级 1 (孤立实体): 0 个
+   优先级 2 (缺少语义关系): 31 个
+   优先级 3 (连接度过低): 214 个
+   优先级 4 (缺少别名): 357 个
+   Gap fill scope: core (31 in scope, 571 skipped by scope)
+
+🔄 --force 模式: 忽略检查点和旧结果，从头开始
+
+🚀 待处理 gaps: 31
+
+[1/602] 国标级事故勘察 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[2/602] 小岗村智慧乡村建设 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[3/602] 多部门协同指挥 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +5 edges
+
+[4/602] 二三维空间数字建模 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[5/602] 安全应急解决方案TOP50 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[6/602] 高速路面缺陷检测 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+
+[7/602] 低空数字化管理平台 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[8/602] 警用无人机管控系统 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[9/602] 公安无人机防御反制集成应用平台 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[10/602] 合肥空中之翼机巢矩阵 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+   💾 检查点已保存 (10/31)
+
+[11/602] 合肥交警无人机+高速管理 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[12/602] ISO体系认证 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[13/602] 新空安基于无人机图像识别技术的车辆识别算法软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[14/602] 新空安基于无人机图像识别技术的目标识别平台 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +5 edges
+
+[15/602] 新空安基于无人机图像识别技术的烟火识别算法软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[16/602] 新空安无人机管理联合行动-风云SE平台 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[17/602] 新空安无人机管理联合行动-风云政企平台 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[18/602] 新空安无人机管理接警侦查-雷电系统 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +3 edges
+
+[19/602] 新空安无人机管理智能巡检-智飞系统 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[20/602] 新空安无人机联合行动人员APP | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +1 edges
+   💾 检查点已保存 (20/31)
+
+[21/602] 新空安无人机联合行动软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[22/602] 新空安无人机特勤协作APP | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[23/602] 新空安无人机接警侦查软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +2 edges
+
+[24/602] 新空安无人机飞行服务管理软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[25/602] 新空安无人机飞行服务采购软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[26/602] 新空安无人机飞行服务审批软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[27/602] GEO | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[28/602] 深圳环境水务集团 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[29/602] 新空安无人机音视频推流安卓系统软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+[30/602] 新空安无人机飞手端安卓系统协同软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+   💾 检查点已保存 (30/31)
+
+[31/602] 新空安无人机PC客户端综合管理系统软件 | no_semantic_relations | severity=medium
+    🔄 使用模型: deepseek-v4-flash
+    ✅ +0 observations, +0 edges
+
+==================================================
+🎉 全部补齐完成!
+   输出文件: E:\work\doc2geo\clients\xinkongan\knowledge\knowledge_graph_enhanced.json
+   新增 observations: 0
+   新增 edges: 27
+   Prompt tokens: 120777
+   Completion tokens: 1709
+==================================================

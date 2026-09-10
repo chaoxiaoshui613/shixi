@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "风险资产:part_of:互联网暴露面",
+      "source": "风险资产",
+      "relation": "part_of",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "概述了检测发现的风险资产、风险分布及收敛处置建议",
+      "category": "relation"
+    },
+    {
+      "id": "风险分布:part_of:互联网暴露面",
+      "source": "风险分布",
+      "relation": "part_of",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "概述了检测发现的风险资产、风险分布及收敛处置建议",
+      "category": "relation"
+    },
+    {
+      "id": "收敛处置建议:part_of:互联网暴露面",
+      "source": "收敛处置建议",
+      "relation": "part_of",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "概述了检测发现的风险资产、风险分布及收敛处置建议",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面检测:depends_on:互联网暴露面",
+      "source": "暴露面检测",
+      "relation": "depends_on",
+      "target": "互联网暴露面",
+      "confidence": "high",
+      "source_file": "XXX公司互联网暴露面检测报告模版.docx",
+      "context": "该文档为XXX公司互联网暴露面检测报告模版，概述了检测发现的风险资产、风险分布及收敛处置建议",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 598,
+    "output_tokens": 206,
+    "total_tokens": 804,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1750,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_024",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_024____0",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the criteria or rules for creating and managing website groups, and are there any limits on the number of groups or domains per group?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分组' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______1",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What specific configuration parameters can be applied in bulk to multiple websites, and are there any restrictions or validation rules for bulk operations?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '批量配置' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______2",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "In the domain selection step of bulk configuration, what are the typical use cases for choosing manual selection versus group-based selection, and how does the system handle overlapping selections?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '域名选择' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______3",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the capabilities and limitations of manual domain selection, such as search, filtering, pagination, and maximum number of domains that can be selected at once?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '手动选择' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______4",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "How does group-based domain selection work, and can users select multiple groups simultaneously or apply additional filters within a group?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '按组选择' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024________5",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What is the underlying architecture for batch domain node scheduling, and how does it handle state transitions (e.g., from '保留原配置' to 'tcp安全加速网络') without disrupting existing traffic?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '域名节点调度' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_______6",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What exactly does '保留原配置' preserve—does it keep all existing settings (e.g., DNS, routing, security) or only specific ones, and are there any exceptions?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '保留原配置' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_tcp_______7",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the technical specifications of the TCP安全加速网络, such as supported protocols, acceleration algorithms, and any prerequisites for enabling it on a domain?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'tcp安全加速网络' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______8",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What specific line settings can be configured (e.g., bandwidth, latency, routing rules), and are there any constraints or dependencies when adding new lines?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '线路设置' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024____9",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "In the context of line settings and caching, what does '追加' mean operationally—does it append to existing configurations or replace them, and how are conflicts resolved?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '追加' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024____10",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What caching strategies are supported (e.g., TTL, cache size, invalidation rules), and how does caching interact with the '不缓存' option for specific domains or paths?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '缓存' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_____11",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the implications of choosing '不缓存' for a domain—does it disable all caching or only certain types, and what performance impact might it have?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '不缓存' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024__________12",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the specific configuration parameters and deployment scenarios for the '红网通用后台诱导' mode, and how does it integrate with existing web honeypot systems?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '红网通用后台诱导' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______13",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the safety measures and validation steps for batch deletion, such as confirmation prompts, rollback options, and restrictions on deleting domains with active traffic?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '批量删除' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_ns___14",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the technical requirements and steps for NS-based domain access, including DNS server setup, propagation time, and any limitations compared to other access modes?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ns接入' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024________15",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What file formats are supported for batch domain export, and can users customize the set of exported fields beyond the listed ones (e.g., add custom tags or notes)?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '批量导出域名' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______16",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the possible values and formats for each export field (e.g., date format, encoding), and are there any optional fields that can be included or excluded?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '导出字段' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_______17",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "How is the '所属主域名' determined for subdomains, and what happens if a domain has multiple levels of subdomains or is a root domain itself?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '所属主域名' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______18",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the different access modes available (e.g., NS, CNAME, API), and what are the trade-offs in terms of setup complexity, flexibility, and performance?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '接入模式' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024_cname____19",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What is the format and structure of the CNAME record value, and are there any restrictions on the target domain or TTL settings?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'cname记录值' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______20",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the supported origin types (e.g., IP, domain, object storage), and how does the system handle failover or load balancing between multiple origins?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '回源类型' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______21",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What specific source station information is required (e.g., IP address, port, protocol), and are there any security considerations for storing or transmitting this data?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '源站信息' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______22",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What management operations are available for domain groups (e.g., create, edit, delete, merge), and are there any permissions or roles that control access to group management?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分组管理' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024______23",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "What are the rules for assigning domains to groups, and can a domain belong to multiple groups simultaneously or only one?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '域名分组' in cluster 'cluster_024'"
+    },
+    {
+      "id": "semantic_cluster_024________24",
+      "gap_id": "semantic_cluster_024_cluster_024",
+      "question": "How does group-based batch configuration differ from individual domain configuration, and what happens if a domain is added to or removed from a group after configuration is applied?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分组批量配置' in cluster 'cluster_024'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1419,
+    "output_tokens": 1422,
+    "total_tokens": 2841,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11108
+  }
+}

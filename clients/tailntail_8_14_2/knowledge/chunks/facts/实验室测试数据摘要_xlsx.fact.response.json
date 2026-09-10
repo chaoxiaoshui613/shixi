@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "591ef30b",
+      "source": "水泵老化测试",
+      "relation": "provides",
+      "target": "噪音≤26_db_距离30cm",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "记录了测试仪器与水泵距离30cm时噪音≤26 dB",
+      "category": "capability"
+    },
+    {
+      "id": "472075b9",
+      "source": "水泵老化测试",
+      "relation": "provides",
+      "target": "连续运行10000h无衰减",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "水泵连续运行10000h无衰减",
+      "category": "capability"
+    },
+    {
+      "id": "64a3a82f",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "fda认证",
+      "confidence": "high",
+      "source_file": "实验室测试数据摘要.xlsx",
+      "context": "并提及已取得FDA认证",
+      "category": "compliance"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 893,
+    "output_tokens": 171,
+    "total_tokens": 1064,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2094,
+    "finish_reason": "stop"
+  }
+}

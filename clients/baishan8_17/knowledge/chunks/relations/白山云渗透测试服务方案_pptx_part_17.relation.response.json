@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "sql注入:depends_on:getshell",
+      "source": "sql注入",
+      "relation": "depends_on",
+      "target": "getshell",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 17]",
+      "context": "测试过程中Get shell 系统5个，最高单系统漏洞产出67高7中（渗透+代码审计）",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:代码审计",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "代码审计",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务方案.pptx [part 17]",
+      "context": "最高单系统漏洞产出67高7中（渗透+代码审计）",
+      "category": "relation"
+    },
+    {
+      "id": "主机漏洞扫描:is_a:漏洞扫描",
+      "source": "主机漏洞扫描",
+      "relation": "is_a",
+      "target": "漏洞扫描",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 17]",
+      "context": "主机漏洞扫描",
+      "category": "relation"
+    },
+    {
+      "id": "web应用:part_of:互联网",
+      "source": "web应用",
+      "relation": "part_of",
+      "target": "互联网",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 17]",
+      "context": "某大型金融企业互联网-持续8周多种检测一同实施",
+      "category": "relation"
+    },
+    {
+      "id": "高危漏洞:part_of:漏洞扫描",
+      "source": "高危漏洞",
+      "relation": "part_of",
+      "target": "漏洞扫描",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 17]",
+      "context": "发现漏洞407个，客户确认接收344个，其中高危漏洞190个，中危漏洞154个",
+      "category": "relation"
+    },
+    {
+      "id": "中危漏洞:part_of:漏洞扫描",
+      "source": "中危漏洞",
+      "relation": "part_of",
+      "target": "漏洞扫描",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务方案.pptx [part 17]",
+      "context": "发现漏洞407个，客户确认接收344个，其中高危漏洞190个，中危漏洞154个",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1357,
+    "output_tokens": 301,
+    "total_tokens": 1658,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1968,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "cluster": "cluster_027",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_027_____uljapan_0",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "UL Japan 提供哪些具体的认证服务（如CE、FCC、CB等），以及这些服务覆盖哪些产品类别和测试标准？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '株式会社ULJapan' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_____uljapan_1",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "制造商如何与UL Japan合作进行产品认证，包括申请流程、所需文件、测试周期和费用结构？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '株式会社ULJapan' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en55014-1_2",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN55014-1标准中规定的传导发射和骚扰功率的具体限值是多少，以及适用于哪些频段和家用电器类型？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN55014-1' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en55014-2_2015_3",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN55014-2:2015与EN55014-1在测试要求和适用范围上有何区别，两者如何配合使用以确保家用电器的电磁兼容性？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN55014-2:2015' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_eniec61000-3-2_2019_4",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "ENIEC61000-3-2:2019标准中谐波电流发射限值如何根据设备类别（如A类、B类、C类、D类）划分，各类别的具体限值是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ENIEC61000-3-2:2019' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-3-3_2013_a1_2019_5",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-3-3:2013+A1:2019标准中电压变化、电压波动和闪烁的具体限值参数（如最大允许电压变化百分比、闪烁严重度）是多少？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-3-3:2013+A1:2019' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-4-2_2009_6",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-4-2:2009标准中静电放电抗扰度测试的测试等级（如接触放电和空气放电的电压值）如何选择，以及不同环境下的适用等级？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-4-2:2009' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-4-3_2006_a2_2010_7",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-4-3:2006+A2:2010标准中射频电磁场辐射抗扰度测试的频率范围、场强等级和调制方式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-4-3:2006+A2:2010' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-4-4_2012_8",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-4-4:2012标准中电快速瞬变脉冲群抗扰度测试的测试电压等级、重复频率和耦合方式如何确定？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-4-4:2012' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-4-5_2014_a1_2017_9",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-4-5:2014+A1:2017标准中浪涌抗扰度测试的浪涌波形参数（如1.2/50μs电压波和8/20μs电流波）以及测试等级如何选择？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-4-5:2014+A1:2017' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-4-6_2014_10",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-4-6:2014标准中射频场感应的传导骚扰抗扰度测试的频率范围、电压等级和调制方式是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-4-6:2014' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-4-8_2010_11",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-4-8:2010标准中工频磁场抗扰度测试的磁场强度等级和测试频率（如50Hz或60Hz）如何确定？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-4-8:2010' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-4-11_2004_a1_2017_12",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-4-11:2004+A1:2017标准中电压暂降、短时中断和电压变化测试的持续时间、电压降低百分比和测试等级如何选择？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-4-11:2004+A1:2017' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_cispr16-4_13",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "CISPR16-4标准中关于EMC测量不确定度的具体要求和评估方法是什么，如何应用于测试结果的判定？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CISPR16-4' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_dineniso_iec17025_14",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "DINENISO/IEC17025认证对UL Japan的测试实验室有何具体要求，以及该认证如何影响其测试结果的国际认可度？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DINENISO/IEC17025' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en55014-2_15",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN55014-2与EN55014-1在测试项目和限值上有何具体差异，以及它们如何共同构成家用电器电磁兼容性的完整评估？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN55014-2' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_iec61000-4-4_16",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "IEC61000-4-4与EN61000-4-4:2012在技术内容和测试要求上是否完全一致，还是存在差异？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC61000-4-4' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_iec61000-4-11_17",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "IEC61000-4-11与EN61000-4-11:2004+A1:2017在测试方法和限值上是否一致，以及如何协调使用？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC61000-4-11' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_en61000-3-2_18",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "EN61000-3-2与ENIEC61000-3-2:2019在版本和限值上有何区别，制造商应如何选择适用的标准版本？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'EN61000-3-2' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_iec61000-4-2_19",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "IEC61000-4-2与EN61000-4-2:2009在测试等级和程序上是否一致，以及如何确保测试结果的互认？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC61000-4-2' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_iec61000-4-5_20",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "IEC61000-4-5与EN61000-4-5:2014+A1:2017在浪涌测试参数和等级上是否一致，以及如何协调使用？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC61000-4-5' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_iec61000-4-6_21",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "IEC61000-4-6与EN61000-4-6:2014在测试频率范围和等级上是否一致，以及如何确保符合欧盟要求？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IEC61000-4-6' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_ansic63_4-2014_22",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "ANSIC63.4-2014与CISPR标准在测试方法上有何主要差异，以及如何影响产品在美国市场的认证？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ANSIC63.4-2014' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_fccpart15_23",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "FCC Part 15标准中针对无意辐射体的发射限值（如传导和辐射）具体是多少，以及适用于哪些设备类别？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPart15' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_fcc47cfrpart15subpartb_24",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "FCC 47 CFR Part 15 Subpart B中规定的无意辐射体发射限值（如Class A和Class B）具体是多少，以及如何判定设备属于哪个类别？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCC47CFRPART15SubpartB' in cluster 'cluster_027'"
+    },
+    {
+      "id": "semantic_cluster_027_fccpart15bqp_25",
+      "gap_id": "semantic_cluster_027_cluster_027",
+      "question": "FCC Part 15B类准峰值限值在30MHz-1GHz频段的具体数值是多少，以及如何与平均值限值配合使用？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'FCCPART15BQP' in cluster 'cluster_027'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1336,
+    "output_tokens": 1756,
+    "total_tokens": 3092,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12406
+  }
+}

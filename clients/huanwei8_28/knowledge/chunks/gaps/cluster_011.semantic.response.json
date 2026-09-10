@@ -1,0 +1,77 @@
+{
+  "cluster": "cluster_011",
+  "entity_count": 2,
+  "questions": [
+    {
+      "id": "semantic_cluster_011_iso27001_____0",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "ISO27001认证的具体要求是什么，包括哪些控制域和控制措施？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO27001信息认证' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_iso27001_____1",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "哪些类型的企业或组织通常需要获得ISO27001认证，以及认证的主要业务驱动因素是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO27001信息认证' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_iso27001_____2",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "ISO27001认证与ISO9001或SOC 2等其他标准有何关联或区别？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO27001信息认证' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_iso27001_____3",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "实施ISO27001认证通常需要哪些关键步骤和资源，包括时间周期和成本？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ISO27001信息认证' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____4",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在物流或运输行业中，'空保'的具体定义是什么，它是否指空驶保护或空车保险？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空保' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____5",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "在什么业务场景下会使用'空保'这一术语，例如在货运调度或车辆管理中？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空保' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____6",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "'空保'与'空驶'、'空载'或'空车'等概念有何区别和联系？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空保' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011____7",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "如果'空保'指空驶保护，它涉及哪些具体功能或措施，例如防止空驶损失或优化路线？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空保' in cluster 'cluster_011'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 286,
+    "output_tokens": 393,
+    "total_tokens": 679,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3265
+  }
+}

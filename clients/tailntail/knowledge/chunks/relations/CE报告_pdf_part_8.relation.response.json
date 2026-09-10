@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "emission:part_of:electromagneticcompatibility",
+      "source": "emission",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 8]",
+      "context": "EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission",
+      "category": "relation"
+    },
+    {
+      "id": "immunity:part_of:electromagneticcompatibility",
+      "source": "immunity",
+      "relation": "part_of",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 8]",
+      "context": "EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity",
+      "category": "relation"
+    },
+    {
+      "id": "hut.temc.00:part_of:hut",
+      "source": "hut.temc.00",
+      "relation": "part_of",
+      "target": "hut",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 8]",
+      "context": "第2列为HUT.TEMC.00 SHENZHEN HUT TESTING TECHNOLOGY CO., LTD.",
+      "category": "relation"
+    },
+    {
+      "id": "petool:is_a:trademark",
+      "source": "petool",
+      "relation": "is_a",
+      "target": "trademark",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 8]",
+      "context": "EMC Test Report ... 为Trademark.；第2列为petool。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1487,
+    "output_tokens": 235,
+    "total_tokens": 1722,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2452,
+    "finish_reason": "stop"
+  }
+}

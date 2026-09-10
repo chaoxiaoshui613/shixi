@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_052",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_052________0",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "私有数据中心在零信任架构中具体承担哪些角色，例如是否托管连接器或核心安全组件，以及它与公有云或边缘节点的部署关系是怎样的？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '私有数据中心' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052__ddos_1",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "抗DDoS防护的具体能力参数是什么，例如最大防护带宽、清洗流量类型（如TCP/UDP/HTTP flood）以及是否支持按需弹性扩容？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '抗DDoS' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_sdk___2",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "SDK服务支持哪些编程语言和平台（如iOS、Android、Windows、Linux），以及集成SDK后能实现哪些具体安全功能（如设备指纹、应用层防护）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SDK服务' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_____3",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "城域网边缘节点的具体部署方式是什么，例如是否采用运营商合作或自建POP点，以及节点间的网络延迟和带宽保障水平如何？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '城域网' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052______4",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "混合办公场景下，零信任方案如何支持员工从不同网络（家庭、咖啡厅、酒店）安全接入，并确保一致的访问体验和性能？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '混合办公' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052________5",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "免客户端模式支持哪些接入方式（如浏览器、WebRTC、虚拟专用网络），以及相比客户端模式在安全性和功能上有哪些限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '免客户端模式' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_______6",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "客户端模式支持哪些操作系统和设备类型，客户端的安装、更新和配置管理流程是怎样的，以及是否支持移动设备管理集成？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户端模式' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_saas_____7",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "SaaS应用模板预置了哪些常见应用（如Office 365、Salesforce、Zoom），以及模板是否支持自定义配置和快速部署？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SaaS应用模板' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052____________8",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "一体化网络+安全能力具体整合了哪些网络服务（如SD-WAN、负载均衡）和安全服务（如防火墙、零信任），以及这些服务如何协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一体化网络+安全能力' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052______9",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "隧道分离模式下，如何决定哪些流量进入企业网络、哪些流量直连互联网，以及是否支持基于应用或用户策略的精细分流？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '隧道分离' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_____10",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "连接器的部署方式有哪些（如虚拟机、容器、物理设备），支持哪些协议（如HTTPS、SSH），以及连接器的高可用和扩展性如何实现？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '连接器' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052________11",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "全球边缘网络覆盖了多少个国家和城市，节点间的网络延迟和可用性SLA是多少，以及如何保证跨区域连接的稳定性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全球边缘网络' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052______12",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "智能路由采用哪些算法或指标（如延迟、丢包率、带宽）来选择最优路径，以及是否支持实时调整和故障切换？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '智能路由' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052________13",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "多协议层加速具体优化了哪些协议层（如TCP、UDP、TLS、HTTP），以及加速效果如何量化（如性能提升百分比）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '多协议层加速' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052______14",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "安全兜底具体提供哪些安全能力（如入侵检测、恶意软件防护、数据防泄漏），以及这些能力是否默认启用或需要额外配置？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全兜底' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052___ddos_15",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "高防DDoS的防护能力上限是多少（如最大清洗带宽、每秒请求数），以及是否提供实时攻击监控和告警？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防DDoS' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_________16",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "连接器出向机制如何确保连接器与云端控制平面之间的通信安全，以及是否支持双向认证和加密？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '连接器出向机制' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052______17",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "安全基座包含哪些核心组件（如身份管理、策略引擎、日志审计），以及这些组件如何与现有企业安全体系集成？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全基座' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052______18",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "出向机制如何防止入向攻击，是否支持动态端口开放或端口敲门，以及如何管理出向连接的会话生命周期？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '出向机制' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052______19",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "端口隐藏技术如何实现（如通过代理、防火墙规则），以及是否支持对特定IP或用户开放端口？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '端口隐藏' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_______20",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "全隧道模式下所有流量都经过企业网络，这对带宽和延迟有何影响，以及是否支持流量优先级和QoS策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全隧道模式' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_________21",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "按需最小化授权如何实现动态权限调整，例如基于用户行为或风险评分，以及是否支持细粒度的资源级授权？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '按需最小化授权' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052______22",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "动态授权支持哪些上下文因素（如设备状态、地理位置、时间），以及授权决策的实时性和准确性如何保证？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '动态授权' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_________23",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "静态一次性授权适用于哪些场景，以及如何管理授权令牌的过期和撤销？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '静态一次性授权' in cluster 'cluster_052'"
+    },
+    {
+      "id": "semantic_cluster_052_______24",
+      "gap_id": "semantic_cluster_052_cluster_052",
+      "question": "免网络改造部署的具体要求是什么，例如是否需要修改DNS、防火墙规则或路由配置，以及是否支持现有网络设备（如交换机、路由器）的兼容？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '免网络改造' in cluster 'cluster_052'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1188,
+    "output_tokens": 1429,
+    "total_tokens": 2617,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12421
+  }
+}

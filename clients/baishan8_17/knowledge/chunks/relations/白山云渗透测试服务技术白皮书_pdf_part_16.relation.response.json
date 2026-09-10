@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "溢出攻击技术:depends_on:渗透测试",
+      "source": "溢出攻击技术",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 16]",
+      "context": "溢出攻击的测试过程中，测试人员将根据收集的信息以确认应用或系统的版本，从而判断在当前应用或系统上是否存在已知溢出漏洞和可利用的攻击程序",
+      "category": "relation"
+    },
+    {
+      "id": "口令猜解技术:depends_on:渗透测试",
+      "source": "口令猜解技术",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 16]",
+      "context": "在渗透测试过程中，对用户口令的猜解测试也是一个重要的工作环节",
+      "category": "relation"
+    },
+    {
+      "id": "web漏洞技术:depends_on:渗透测试",
+      "source": "web漏洞技术",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 16]",
+      "context": "这就决定了渗透测试人员需具备一定的 WEB 漏洞挖掘能力，这样才能保证在面对陌生系统时进行有针对性的测试工作",
+      "category": "relation"
+    },
+    {
+      "id": "跨站脚本:is_a:web漏洞技术",
+      "source": "跨站脚本",
+      "relation": "is_a",
+      "target": "web漏洞技术",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 16]",
+      "context": "## 4.6.1 跨站脚本 跨站脚本（XSS，Cross Site Script），指服务端程序在接收用户提交信息时没有对信息进行必要的检查或编码而导致页面包含了可能对客户端造成伤害的脚本",
+      "category": "relation"
+    },
+    {
+      "id": "xssworm:depends_on:跨站脚本",
+      "source": "xssworm",
+      "relation": "depends_on",
+      "target": "跨站脚本",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 16]",
+      "context": "而由于跨站而形成的 XSSWorm 可能造成更大的威胁",
+      "category": "relation"
+    },
+    {
+      "id": "web应用:is_a:操作系统",
+      "source": "web应用",
+      "relation": "is_a",
+      "target": "操作系统",
+      "confidence": "low",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 16]",
+      "context": "WEB 应用与操作系统不同，WEB 应用可很容易的根据用户需求而进行编写",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1302,
+    "output_tokens": 369,
+    "total_tokens": 1671,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2250,
+    "finish_reason": "stop"
+  }
+}

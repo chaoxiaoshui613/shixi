@@ -1,0 +1,782 @@
+{
+  "edges": [
+    {
+      "id": "Testitems--6d75d906",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目列表",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "capability"
+    },
+    {
+      "id": "LeadPb--874c566a",
+      "source": "leadpb",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "CadmiumCd--fcbde2ff",
+      "source": "cadmiumcd",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "MercuryHg--7fed3d27",
+      "source": "mercuryhg",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "Polybrominatedbiphen--544a8879",
+      "source": "polybrominatedbiphenyispbbs",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "Polybrominateddiphen--17d125c2",
+      "source": "polybrominateddiphenyletherspbdes",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "Butylbenzylphthalate--bb3c1491",
+      "source": "butylbenzylphthalatebbp",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "DibutylphthalateDBP--039488b1",
+      "source": "dibutylphthalatedbp",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "bis2-ethylhexylphtha--f0e6bdde",
+      "source": "bis2-ethylhexylphthalatedehp",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "diisobutylphthalateD--e76f68c5",
+      "source": "diisobutylphthalatedibp",
+      "relation": "used_in",
+      "target": "rohs检测",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "表格：Testitems Lead(Pb) Cadmium(Cd) Mercury(Hg) HexavalentChromiumCr(VI) PBBs PBDEs BBP DBP DEHP DIBP",
+      "category": "use_case"
+    },
+    {
+      "id": "N_D--1e29cb45",
+      "source": "n.d",
+      "relation": "provides",
+      "target": "未检出标记",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "N.D. = Not detected (<MDL)",
+      "category": "capability"
+    },
+    {
+      "id": "N_D--9e7c7c25",
+      "source": "n.d",
+      "relation": "requires",
+      "target": "浓度低于mdl",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "N.D. = Not detected (<MDL)",
+      "category": "requirement"
+    },
+    {
+      "id": "PPM--dbdecd5c",
+      "source": "ppm",
+      "relation": "provides",
+      "target": "浓度单位",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "ppm = mg/kg",
+      "category": "capability"
+    },
+    {
+      "id": "MG_KG--08df8a3e",
+      "source": "mg/kg",
+      "relation": "provides",
+      "target": "浓度单位",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "ppm = mg/kg",
+      "category": "capability"
+    },
+    {
+      "id": "N_A--051dd2ff",
+      "source": "n.a",
+      "relation": "provides",
+      "target": "未分析标记",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "N.A. = Not Analyzed",
+      "category": "capability"
+    },
+    {
+      "id": "Negative--dc97f64d",
+      "source": "negative",
+      "relation": "provides",
+      "target": "六价铬阴性结果",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Negative = the concentration of Hexavalent Chromium extracted from 50cm2 sample is less than the detection limit.",
+      "category": "capability"
+    },
+    {
+      "id": "Remark--8ec58998",
+      "source": "remark",
+      "relation": "provides",
+      "target": "豁免说明",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Remark: Lead in electronic components, which are exempted from (RoHS) the requirements.",
+      "category": "capability"
+    },
+    {
+      "id": "LeadPb--21a8db8d",
+      "source": "leadpb",
+      "relation": "complies_with",
+      "target": "rohs豁免",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Remark: Lead in electronic components, which are exempted from (RoHS) the requirements.",
+      "category": "compliance"
+    },
+    {
+      "id": "Disclaimer--523bece4",
+      "source": "disclaimer",
+      "relation": "provides",
+      "target": "责任归属声明",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Disclaimer: The integration report is not equivalent to the test report.",
+      "category": "capability"
+    },
+    {
+      "id": "HUT--623a7df4",
+      "source": "hut",
+      "relation": "provides",
+      "target": "测试数据真实性免责",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "HUTdoes not shoulder responsibility for the authenticity of all the test data listed in integration report, which are submitted by the applicants.",
+      "category": "capability"
+    },
+    {
+      "id": "Applicant--a915edca",
+      "source": "applicant",
+      "relation": "provides",
+      "target": "提交测试数据",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "HUTdoes not shoulder responsibility for the authenticity of all the test data listed in integration report, which are submitted by the applicants.",
+      "category": "capability"
+    },
+    {
+      "id": "Applicant--f904fad4",
+      "source": "applicant",
+      "relation": "requires",
+      "target": "承担法律责任",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "The applicants are responsible for all legal obligation caused by the inaccuracy and invalidity of the original report.",
+      "category": "requirement"
+    },
+    {
+      "id": "HUT--0334ae4f",
+      "source": "hut",
+      "relation": "provides",
+      "target": "免责声明优先权",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "If this disclaimer contradicts any other terms and conditions of HUT, this disclaimer will prevail.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--6de2cf93",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号1-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为1；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--12020653",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号2-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为2；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--92bc7055",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号3-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为3；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--6a210b99",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号4-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为4；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--30b11064",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号5-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为5；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--351880f1",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号6-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为6；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--0561e6bd",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号7-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为7；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--1f9971fa",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号8-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为8；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--d64e8b76",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为9；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Unit--20935ec0",
+      "source": "unit",
+      "relation": "provides",
+      "target": "测试项目单位",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为Unit；Lead(Pb)为ppm；Cadmium(Cd)为ppm；Mercury(Hg)为ppm；HexavalentChromiumCr(VI)为ppm；PBBs为ppm；PBDEs为ppm；BBP为ppm；DBP为ppm；DEHP为ppm；DIBP为ppm。",
+      "category": "capability"
+    },
+    {
+      "id": "LeadPb--553fa3fd",
+      "source": "leadpb",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Lead(Pb)为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "CadmiumCd--1f9ba92e",
+      "source": "cadmiumcd",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Cadmium(Cd)为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "MercuryHg--64228502",
+      "source": "mercuryhg",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Mercury(Hg)为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "Polybrominatedbiphen--2f003df4",
+      "source": "polybrominatedbiphenyispbbs",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "PBBs为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "Polybrominateddiphen--25bef971",
+      "source": "polybrominateddiphenyletherspbdes",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "PBDEs为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "Butylbenzylphthalate--34d095c9",
+      "source": "butylbenzylphthalatebbp",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "BBP为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "DibutylphthalateDBP--51a28b49",
+      "source": "dibutylphthalatedbp",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "DBP为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "bis2-ethylhexylphtha--25b0e09c",
+      "source": "bis2-ethylhexylphthalatedehp",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "DEHP为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "diisobutylphthalateD--608616fe",
+      "source": "diisobutylphthalatedibp",
+      "relation": "provides",
+      "target": "浓度单位ppm",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "DIBP为ppm",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--a37e989a",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号1",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为1；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--20f960b3",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号2",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为2；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--ea60282f",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号3",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为3；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--7f31e8eb",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号4",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为4；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--185e323e",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号5",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为5；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--17fa32f2",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号6",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为6；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--59fa749f",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号7",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为7；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--1d4025d4",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号8",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为8；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--d64e8b76",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为9；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--6de2cf93",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号1-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为1；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--12020653",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号2-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为2；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--92bc7055",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号3-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为3；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--6a210b99",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号4-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为4；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--30b11064",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号5-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为5；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--351880f1",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号6-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为6；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--0561e6bd",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号7-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为7；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--1f9971fa",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号8-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为8；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--d64e8b76",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为9；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--6de2cf93",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号1-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为1；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--12020653",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号2-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为2；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--92bc7055",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号3-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为3；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--6a210b99",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号4-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为4；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--30b11064",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号5-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为5；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--351880f1",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号6-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为6；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--0561e6bd",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号7-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为7；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--1f9971fa",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号8-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为8；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--d64e8b76",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为9；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--6de2cf93",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号1-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为1；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--12020653",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号2-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为2；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--92bc7055",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号3-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为3；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--6a210b99",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号4-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为4；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--30b11064",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号5-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为5；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--351880f1",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号6-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为6；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--0561e6bd",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号7-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为7；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    },
+    {
+      "id": "Testitems--1f9971fa",
+      "source": "testitems",
+      "relation": "provides",
+      "target": "测试项目编号8-9",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "Testitems为8；Lead(Pb)为N.D.；Cadmium(Cd)为N.D.；Mercury(Hg)为N.D.；HexavalentChromiumCr(VI)为N.D.；PBBs为N.D.；PBDEs为N.D.；BBP为N.D.；DBP为N.D.；DEHP为N.D.；DIBP为N.D.",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 3462,
+    "output_tokens": 8192,
+    "total_tokens": 11654,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 36186,
+    "finish_reason": "length"
+  }
+}

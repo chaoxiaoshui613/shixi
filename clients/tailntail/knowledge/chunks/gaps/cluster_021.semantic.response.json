@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_021",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_021_cadmiumcd_0",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the typical detection limits and analytical methods (e.g., ICP-OES, AAS) used for cadmium testing in RoHS compliance?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CadmiumCd' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_mercuryhg_1",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the typical detection limits and analytical methods (e.g., cold vapor AAS) used for mercury testing in RoHS compliance?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MercuryHg' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_hexavalentchromiumcrvi_2",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the specific test methods (e.g., boiling water extraction, UV-Vis spectrophotometry) and detection limits for hexavalent chromium in RoHS testing?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'HexavalentChromiumCrVI' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_mg_kg_3",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the conversion factor between mg/kg and ppm, and are there any contexts where they are not equivalent?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'MG/KG' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_negative_4",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the exact detection limit threshold below which a hexavalent chromium result is reported as 'Negative'?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Negative' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_testitems_5",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the complete list of RoHS test items beyond cadmium, mercury, and hexavalent chromium (e.g., lead, PBBs, PBDEs)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Testitems' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_partname_6",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the standard part naming conventions or taxonomies used in RoHS test reports to ensure consistency across different manufacturers?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PartName' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_reportno_7",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the format and structure of a report number (e.g., year, lab code, sequence) and how is it assigned?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'ReportNo' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_integrationreport_8",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the typical process for consolidating multiple test reports into an integration report, and how are discrepancies between individual reports handled?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'integrationreport' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_testreport_9",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the key sections and data fields that must be present in a single test report for RoHS compliance?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testreport' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_disclaimer_10",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the standard legal disclaimers included in RoHS test reports, and what liability do they limit?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Disclaimer' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_unit_11",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the different units used for expressing RoHS test results (e.g., mg/kg, ppm, %), and how are they converted?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Unit' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_ppm_12",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the exact definition of ppm in the context of RoHS testing, and how does it relate to mg/kg in practice?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'PPM' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021__________13",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the key legal attributes and validity conditions of a utility model patent certificate in China?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实用新型专利证书' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021________14",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the specific requirements for a utility model patent in China (e.g., novelty, inventive step, practical applicability) and its term of protection?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实用新型专利' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_____15",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the structure of a Chinese patent number (e.g., ZL prefix, year, serial number) and how is it used to identify a patent?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利号' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_______16",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the significance of the patent application date in determining priority and the patent term?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利申请日' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021______17",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the rights and obligations of a patent holder in China, and how can ownership be transferred?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利权人' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_______18",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the legal effect of the grant and publication date of a utility model patent in China?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '授权公告日' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_______19",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the format and significance of the publication number (e.g., CN 306489392 S) for a utility model patent?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '授权公告号' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_______20",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What types of legal events are recorded in the patent register (e.g., assignments, licenses, pledges) and how does one obtain an extract?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专利登记簿' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_____21",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the differences between the applicant and the inventor in a patent application, and how can the applicant be changed?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '申请人' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_____22",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What are the criteria for being named as an inventor, and what rights do inventors have in the patent?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '发明人' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_____23",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the current stamp duty rate for patent certificates in China, and who is responsible for paying it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '印花税' in cluster 'cluster_021'"
+    },
+    {
+      "id": "semantic_cluster_021_______24",
+      "gap_id": "semantic_cluster_021_cluster_021",
+      "question": "What is the purpose of the withholding special seal in the context of stamp duty payment for patents, and how is it used?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '代扣专用章' in cluster 'cluster_021'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1675,
+    "output_tokens": 1248,
+    "total_tokens": 2923,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8952
+  }
+}

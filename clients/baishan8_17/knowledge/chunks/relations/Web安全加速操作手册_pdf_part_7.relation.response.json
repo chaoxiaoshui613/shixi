@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "显隐性转发:depends_on:url",
+      "source": "显隐性转发",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "将请求自动重定向到指定 URL；",
+      "category": "relation"
+    },
+    {
+      "id": "显隐性转发:depends_on:控制台",
+      "source": "显隐性转发",
+      "relation": "depends_on",
+      "target": "控制台",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "开启该功能后，控制台内相关功能配置将不再生效",
+      "category": "relation"
+    },
+    {
+      "id": "回源配置:part_of:业务列表",
+      "source": "回源配置",
+      "relation": "part_of",
+      "target": "业务列表",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "【Web安全加速-业务列表】点击【控制台】按钮，进入【回源配置】；",
+      "category": "relation"
+    },
+    {
+      "id": "源站设置:depends_on:回源",
+      "source": "源站设置",
+      "relation": "depends_on",
+      "target": "回源",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "支持指定回源地址和监听端口，支持回源到 IP 及域名。",
+      "category": "relation"
+    },
+    {
+      "id": "源站设置:depends_on:监听端口",
+      "source": "源站设置",
+      "relation": "depends_on",
+      "target": "监听端口",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "支持指定回源地址和监听端口，支持回源到 IP 及域名。",
+      "category": "relation"
+    },
+    {
+      "id": "源站设置:depends_on:ip",
+      "source": "源站设置",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "支持回源到 IP 及域名。",
+      "category": "relation"
+    },
+    {
+      "id": "源站设置:depends_on:域名",
+      "source": "源站设置",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "支持回源到 IP 及域名。",
+      "category": "relation"
+    },
+    {
+      "id": "回源host:depends_on:web安全加速",
+      "source": "回源host",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "自定义 Web安全加速节点取源站数据时所需访问的 WEB 服务器域名；",
+      "category": "relation"
+    },
+    {
+      "id": "回源host:depends_on:源站",
+      "source": "回源host",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "自定义 Web安全加速节点取源站数据时所需访问的 WEB 服务器域名；",
+      "category": "relation"
+    },
+    {
+      "id": "range回源:depends_on:源站",
+      "source": "range回源",
+      "relation": "depends_on",
+      "target": "源站",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "需要源站支持 Range请求，开启后可以按块缓存，按需回源，提高缓存命中率和相应速度；",
+      "category": "relation"
+    },
+    {
+      "id": "range回源:enhances:缓存命中率",
+      "source": "range回源",
+      "relation": "enhances",
+      "target": "缓存命中率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "开启后可以按块缓存，按需回源，提高缓存命中率和相应速度；",
+      "category": "relation"
+    },
+    {
+      "id": "range回源:enhances:响应速度",
+      "source": "range回源",
+      "relation": "enhances",
+      "target": "响应速度",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "开启后可以按块缓存，按需回源，提高缓存命中率和相应速度；",
+      "category": "relation"
+    },
+    {
+      "id": "range回源:depends_on:后缀",
+      "source": "range回源",
+      "relation": "depends_on",
+      "target": "后缀",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "只对下面这些文件后缀名生效",
+      "category": "relation"
+    },
+    {
+      "id": "range回源:depends_on:缓存",
+      "source": "range回源",
+      "relation": "depends_on",
+      "target": "缓存",
+      "confidence": "medium",
+      "source_file": "Web安全加速操作手册.pdf [part 7]",
+      "context": "开启后可以按块缓存，按需回源",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1649,
+    "output_tokens": 697,
+    "total_tokens": 2346,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3670,
+    "finish_reason": "stop"
+  }
+}

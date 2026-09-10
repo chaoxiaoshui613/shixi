@@ -1,0 +1,192 @@
+{
+  "edges": [
+    {
+      "id": "安全加速sdk:depends_on:ddos/cc",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "安全加速SDK不仅可展示防护数据，还具备运营数据分析能力，可提供全场景运营报告。报告内容涵盖DDoS/CC攻击数据",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:访问分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "访问分析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "报告内容涵盖DDoS/CC攻击数据、访问分析（独立用户信息、玩家活跃度、用户在线时长、操作系统信息、TCP会话趋势、访客分布、运营商信息）",
+      "category": "relation"
+    },
+    {
+      "id": "安全加速sdk:depends_on:业务安全分析",
+      "source": "安全加速sdk",
+      "relation": "depends_on",
+      "target": "业务安全分析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "业务安全分析（攻击事件、设备信誉信息、终端风险信息）等运营数据帮助用户实现精准运营",
+      "category": "relation"
+    },
+    {
+      "id": "访问分析:part_of:独立用户信息",
+      "source": "访问分析",
+      "relation": "part_of",
+      "target": "独立用户信息",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "访问分析（独立用户信息、玩家活跃度、用户在线时长、操作系统信息、TCP会话趋势、访客分布、运营商信息）",
+      "category": "relation"
+    },
+    {
+      "id": "访问分析:part_of:玩家活跃度",
+      "source": "访问分析",
+      "relation": "part_of",
+      "target": "玩家活跃度",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "访问分析（独立用户信息、玩家活跃度、用户在线时长、操作系统信息、TCP会话趋势、访客分布、运营商信息）",
+      "category": "relation"
+    },
+    {
+      "id": "访问分析:part_of:用户在线时长",
+      "source": "访问分析",
+      "relation": "part_of",
+      "target": "用户在线时长",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "访问分析（独立用户信息、玩家活跃度、用户在线时长、操作系统信息、TCP会话趋势、访客分布、运营商信息）",
+      "category": "relation"
+    },
+    {
+      "id": "访问分析:part_of:操作系统信息",
+      "source": "访问分析",
+      "relation": "part_of",
+      "target": "操作系统信息",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "访问分析（独立用户信息、玩家活跃度、用户在线时长、操作系统信息、TCP会话趋势、访客分布、运营商信息）",
+      "category": "relation"
+    },
+    {
+      "id": "访问分析:part_of:tcp会话趋势",
+      "source": "访问分析",
+      "relation": "part_of",
+      "target": "tcp会话趋势",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "访问分析（独立用户信息、玩家活跃度、用户在线时长、操作系统信息、TCP会话趋势、访客分布、运营商信息）",
+      "category": "relation"
+    },
+    {
+      "id": "访问分析:part_of:访客分布",
+      "source": "访问分析",
+      "relation": "part_of",
+      "target": "访客分布",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "访问分析（独立用户信息、玩家活跃度、用户在线时长、操作系统信息、TCP会话趋势、访客分布、运营商信息）",
+      "category": "relation"
+    },
+    {
+      "id": "访问分析:part_of:运营商信息",
+      "source": "访问分析",
+      "relation": "part_of",
+      "target": "运营商信息",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "访问分析（独立用户信息、玩家活跃度、用户在线时长、操作系统信息、TCP会话趋势、访客分布、运营商信息）",
+      "category": "relation"
+    },
+    {
+      "id": "业务安全分析:part_of:攻击事件",
+      "source": "业务安全分析",
+      "relation": "part_of",
+      "target": "攻击事件",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "业务安全分析（攻击事件、设备信誉信息、终端风险信息）",
+      "category": "relation"
+    },
+    {
+      "id": "业务安全分析:part_of:设备信誉信息",
+      "source": "业务安全分析",
+      "relation": "part_of",
+      "target": "设备信誉信息",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "业务安全分析（攻击事件、设备信誉信息、终端风险信息）",
+      "category": "relation"
+    },
+    {
+      "id": "业务安全分析:part_of:终端风险信息",
+      "source": "业务安全分析",
+      "relation": "part_of",
+      "target": "终端风险信息",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "业务安全分析（攻击事件、设备信誉信息、终端风险信息）",
+      "category": "relation"
+    },
+    {
+      "id": "运营数据:part_of:访问分析",
+      "source": "运营数据",
+      "relation": "part_of",
+      "target": "访问分析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "报告内容涵盖DDoS/CC攻击数据、访问分析...业务安全分析...等运营数据",
+      "category": "relation"
+    },
+    {
+      "id": "运营数据:part_of:业务安全分析",
+      "source": "运营数据",
+      "relation": "part_of",
+      "target": "业务安全分析",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "报告内容涵盖DDoS/CC攻击数据、访问分析...业务安全分析...等运营数据",
+      "category": "relation"
+    },
+    {
+      "id": "运营数据:part_of:ddos/cc",
+      "source": "运营数据",
+      "relation": "part_of",
+      "target": "ddos/cc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "报告内容涵盖DDoS/CC攻击数据、访问分析...业务安全分析...等运营数据",
+      "category": "relation"
+    },
+    {
+      "id": "精准运营:depends_on:运营数据",
+      "source": "精准运营",
+      "relation": "depends_on",
+      "target": "运营数据",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "等运营数据帮助用户实现精准运营",
+      "category": "relation"
+    },
+    {
+      "id": "设备信誉:is_a:普通",
+      "source": "设备信誉",
+      "relation": "is_a",
+      "target": "普通",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 6]",
+      "context": "设备信誉 数量占比 普通 5个 4.40% 优质 103个 91.20% 风险 5个 4.40%",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1527,
+    "output_tokens": 1183,
+    "total_tokens": 2710,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5640,
+    "finish_reason": "stop"
+  }
+}

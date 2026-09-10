@@ -1,0 +1,126 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.relation_extraction.orchestrator --client-dir E:\work\doc2geo\clients\tailntail_8_14_1 --resume --execute --force --model deepseek-v4-flash
+
+============================================================
+Relation Extraction — tailntail_8_14_1
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Loaded graph: 185 entities, 313 edges
+
+[1/4] Building prompts...
+  46 prompt(s)
+       304 chars |   7 entities | AS013 PSE 证书.pdf
+       550 chars |  18 entities | C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx [part 1]
+       822 chars |  18 entities | C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx [part 2]
+       453 chars |  13 entities | CE 证书.pdf
+       422 chars |  16 entities | CE报告.pdf
+       174 chars |   9 entities | FCC报告.pdf
+       402 chars |   8 entities | ROHS 证书.pdf
+       117 chars |  10 entities | ROHS报告.pdf
+       133 chars |   7 entities | 一种可伸缩调节的夹取器.pdf
+       159 chars |   9 entities | 一种可旋转排污的宠物饮水器.pdf
+       160 chars |   7 entities | 一种宠物投食器用倾倒警报装置专利.pdf
+       130 chars |   7 entities | 一种宠物烘干箱专利.pdf
+       137 chars |   8 entities | 一种宠物脚踏智能饮水机专利.pdf
+       153 chars |  10 entities | 一种感应式宠物饮水机.pdf
+       180 chars |   8 entities | 一种打翻后不溢水的宠物喂水装置.pdf
+       162 chars |   8 entities | 一种拾取器的夹头装置新型专利.pdf
+       161 chars |   9 entities | 一种新型宠物喂食器专利.pdf
+       137 chars |   7 entities | 一种逗猫棒专利.pdf
+       495 chars |  15 entities | 公司简介.docx
+       598 chars |  11 entities | 典型合作客户画像&地域分布.xlsx [part 1]
+       864 chars |   8 entities | 典型合作客户画像&地域分布.xlsx [part 2]
+        86 chars |   2 entities | 品牌愿景.docx
+       106 chars |   3 entities | 实验室测试数据摘要.xlsx
+       117 chars |   6 entities | 宠物喂养用水粮碗专利.pdf
+       120 chars |   7 entities | 宠物喂水器专利.pdf
+       128 chars |   7 entities | 宠物喂食器专利.pdf
+       140 chars |   8 entities | 宠物喂食器（B）专利.pdf
+       113 chars |   7 entities | 宠物饮水机专利.pdf
+       151 chars |   8 entities | 宠物饮水机新型专利.pdf
+       870 chars |  12 entities | 客户成功故事素材.xlsx
+       328 chars |  22 entities | 智造实力.docx
+       644 chars |  34 entities | 核心优势.docx
+       152 chars |   9 entities | 海外仓布局&交货周期&售后框架.xlsx
+       120 chars |   6 entities | 滤盒专利.pdf
+       251 chars |   7 entities | 现有国际认证清单.xlsx
+       150 chars |   7 entities | 用于拾取器的伸缩管专利.pdf
+       109 chars |   6 entities | 电源盒专利.pdf
+       637 chars |   8 entities | 简述&里程碑&故事.xlsx
+       172 chars |   4 entities | 联系方式.docx
+       997 chars |  37 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 1]
+       510 chars |  13 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 2]
+     1,044 chars |  25 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 3]
+     1,048 chars |  23 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 4]
+       346 chars |   8 entities | 部分专利与产品对应表（可对外展示）.xlsx [part 5]
+       123 chars |   7 entities | 除臭盒可充电专利.pdf
+       157 chars |  10 entities | 饮水机（旋涡式）专利.pdf
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/46] AS013 PSE 证书.pdf ... 5 relations (942 tok, 2015ms)
+  [2/46] C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx [part 1] ... 19 relations (2114 tok, 5719ms)
+  [3/46] C04不锈钢与C019素洁净污分离饮水机对比分析.xlsx [part 2] ... 15 relations (2423 tok, 6078ms)
+  [4/46] CE 证书.pdf ... 11 relations (1794 tok, 5375ms)
+  [5/46] CE报告.pdf ... 15 relations (2440 tok, 7469ms)
+  [6/46] FCC报告.pdf ... 6 relations (1007 tok, 2781ms)
+  [7/46] ROHS 证书.pdf ... 4 relations (866 tok, 2047ms)
+  [8/46] ROHS报告.pdf ... 8 relations (1383 tok, 4125ms)
+  [9/46] 一种可伸缩调节的夹取器.pdf ... 5 relations (878 tok, 2421ms)
+  [10/46] 一种可旋转排污的宠物饮水器.pdf ... 4 relations (902 tok, 2485ms)
+  [11/46] 一种宠物投食器用倾倒警报装置专利.pdf ... 2 relations (738 tok, 2671ms)
+  [12/46] 一种宠物烘干箱专利.pdf ... 2 relations (686 tok, 1562ms)
+  [13/46] 一种宠物脚踏智能饮水机专利.pdf ... 2 relations (737 tok, 1594ms)
+  [14/46] 一种感应式宠物饮水机.pdf ... 3 relations (839 tok, 2047ms)
+  [15/46] 一种打翻后不溢水的宠物喂水装置.pdf ... 2 relations (810 tok, 1828ms)
+  [16/46] 一种拾取器的夹头装置新型专利.pdf ... 2 relations (754 tok, 1797ms)
+  [17/46] 一种新型宠物喂食器专利.pdf ... 4 relations (910 tok, 2437ms)
+  [18/46] 一种逗猫棒专利.pdf ... 2 relations (707 tok, 1625ms)
+  [19/46] 公司简介.docx ... 18 relations (1935 tok, 5125ms)
+  [20/46] 典型合作客户画像&地域分布.xlsx [part 1] ... 3 relations (1135 tok, 1969ms)
+  [21/46] 典型合作客户画像&地域分布.xlsx [part 2] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+4 relations (1440 tok, 2594ms)
+  [22/46] 品牌愿景.docx ... 0 relations (473 tok, 1453ms)
+  [23/46] 实验室测试数据摘要.xlsx ... 2 relations (614 tok, 2015ms)
+  [24/46] 宠物喂养用水粮碗专利.pdf ... 2 relations (691 tok, 1843ms)
+  [25/46] 宠物喂水器专利.pdf ... 2 relations (678 tok, 2108ms)
+  [26/46] 宠物喂食器专利.pdf ... 5 relations (839 tok, 2233ms)
+  [27/46] 宠物喂食器（B）专利.pdf ... 3 relations (820 tok, 2062ms)
+  [28/46] 宠物饮水机专利.pdf ... 3 relations (785 tok, 1983ms)
+  [29/46] 宠物饮水机新型专利.pdf ... 2 relations (731 tok, 1703ms)
+  [30/46] 客户成功故事素材.xlsx ... 9 relations (1691 tok, 3296ms)
+  [31/46] 智造实力.docx ... 18 relations (1991 tok, 5282ms)
+  [32/46] 核心优势.docx ...   [WARN] 3 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+26 relations (3064 tok, 7907ms)
+  [33/46] 海外仓布局&交货周期&售后框架.xlsx ... 5 relations (890 tok, 1858ms)
+  [34/46] 滤盒专利.pdf ... 0 relations (560 tok, 1641ms)
+  [35/46] 现有国际认证清单.xlsx ... 0 relations (709 tok, 1546ms)
+  [36/46] 用于拾取器的伸缩管专利.pdf ... 2 relations (711 tok, 1858ms)
+  [37/46] 电源盒专利.pdf ... 0 relations (550 tok, 1578ms)
+  [38/46] 简述&里程碑&故事.xlsx ... 5 relations (1275 tok, 3000ms)
+  [39/46] 联系方式.docx ... 0 relations (579 tok, 1421ms)
+  [40/46] 部分专利与产品对应表（可对外展示）.xlsx [part 1] ... 0 relations (1923 tok, 1282ms)
+  [41/46] 部分专利与产品对应表（可对外展示）.xlsx [part 2] ... 12 relations (1585 tok, 3983ms)
+  [42/46] 部分专利与产品对应表（可对外展示）.xlsx [part 3] ... 22 relations (3175 tok, 7375ms)
+  [43/46] 部分专利与产品对应表（可对外展示）.xlsx [part 4] ... 0 relations (1483 tok, 969ms)
+  [44/46] 部分专利与产品对应表（可对外展示）.xlsx [part 5] ...   [WARN] 2 relation item(s) skipped (missing fields, unresolved entity, or self-loop)
+3 relations (1085 tok, 3125ms)
+  [45/46] 除臭盒可充电专利.pdf ... 3 relations (763 tok, 1921ms)
+  [46/46] 饮水机（旋涡式）专利.pdf ... 4 relations (902 tok, 1968ms)
+
+  Raw relations: 264
+
+[3/4] Deduplicating...
+  264 -> 205
+  [INFO] dropped 23 dated co-occurrence relation(s)
+
+[4/4] Merging into graph...
+
+  Graph: 185 entities, 495 edges (+182 new)
+
+--- Token / Cost ---
+  Input:    37,157
+  Output:   16,850
+  Total:    54,007
+  Cost:   0.10 (DeepSeek Flash 1/4 per M)
+  Time:   134s
+Done. -> knowledge_graph.json

@@ -1,0 +1,109 @@
+{
+  "cluster": "cluster_016",
+  "entity_count": 8,
+  "questions": [
+    {
+      "id": "semantic_cluster_016_________________________0",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该专利具体能检测哪些异常状态（如交通事故、路面障碍、违规停车等），以及检测的准确率和响应时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '基于无人机的高速公路智能巡检及异常状态处理方法' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_________________________1",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该专利的无人机巡检系统架构是怎样的？包括无人机类型、传感器配置、数据传输方式以及地面控制中心的处理流程。",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '基于无人机的高速公路智能巡检及异常状态处理方法' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______________________2",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该方法在哪些具体交通场景下应用（如高速公路拥堵、事故现场、恶劣天气等），以及如何实现无人机与地面交通设施的协同引导？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种基于无人机协同交通安全智能化引导方法' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______________________3",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该方法支持哪些引导方式（如语音播报、灯光指示、信息推送等），以及引导指令的生成和传达延迟是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一种基于无人机协同交通安全智能化引导方法' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_____________4",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该方案中空中无人机与地面执法系统如何协同工作？包括通信协议、数据共享机制以及执法流程的自动化程度。",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空地一体化交管执法方案' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_____________5",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该方案适用于哪些执法场景（如违章抓拍、事故处理、交通疏导等），以及在实际部署中需要哪些基础设施支持？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '空地一体化交管执法方案' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016________________6",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该荣誉的评选标准是什么？获得该荣誉对企业的技术实力、市场应用或政策支持有哪些具体影响？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安徽低空经济领域重点创新成果' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016_______7",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该认证覆盖哪些具体的国产化软硬件环境（如统信UOS、海光CPU、麒麟操作系统等），以及认证的测试项和通过标准是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '国产化认证' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016________8",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该算法在复杂场景（如夜间、遮挡、密集摊位）下的检测准确率和误报率是多少？支持哪些摄像头类型和部署方式？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '流动摊位检测' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016______9",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该算法能识别哪些类型的事故（如碰撞、翻车、起火等），以及从事故发生到检测到并发出警报的延迟时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '事故监测' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016________10",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "该算法在夜间或恶劣天气下的检测性能如何？与可见光监测相比，红外监测的误报率和漏报率有何差异？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '红外事故监测' in cluster 'cluster_016'"
+    },
+    {
+      "id": "semantic_cluster_016________11",
+      "gap_id": "semantic_cluster_016_cluster_016",
+      "question": "红外事故监测与普通事故监测在技术实现上有哪些关键区别？是否依赖特定的红外传感器硬件？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '红外事故监测' in cluster 'cluster_016'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 531,
+    "output_tokens": 704,
+    "total_tokens": 1235,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7719
+  }
+}

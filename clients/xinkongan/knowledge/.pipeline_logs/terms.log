@@ -1,0 +1,78 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.term_extraction.orchestrator --client-dir E:\work\doc2geo\clients\xinkongan --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Orchestrator: xinkongan
+============================================================
+  Extraction input: routed_text_sections.json
+
+[1/3] Building extraction prompts...
+  28 prompt(s) generated
+  Saved to E:\work\doc2geo\clients\xinkongan\knowledge\chunks\prompts/
+  Total content: 49,583 chars
+     1,979 chars | 新空安画册.pdf [part 1]
+     1,930 chars | 新空安画册.pdf [part 2]
+     1,999 chars | 新空安画册.pdf [part 3]
+     1,989 chars | 新空安画册.pdf [part 4]
+     1,997 chars | 新空安画册.pdf [part 5]
+     1,917 chars | 新空安画册.pdf [part 6]
+       851 chars | 新空安画册.pdf [part 7]
+     1,762 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 1]
+     1,993 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2]
+     1,408 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 3]
+     2,392 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4]
+        48 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]
+     2,525 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 6]
+     1,841 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 7]
+     1,988 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 8]
+     1,728 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9]
+       517 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 10]
+     1,914 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 11]
+     1,973 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 12]
+     1,976 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 13]
+     1,869 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14]
+     1,993 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 15]
+     1,962 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16]
+     1,968 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 17]
+     1,982 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 18]
+     1,991 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 19]
+     1,957 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 20]
+     1,134 chars | 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 21]
+
+[2/3] Executing via OpenAI-compatible API (model: deepseek-v4-flash)...
+  [1/28] 新空安画册.pdf [part 1] ... 30 terms OK
+  [2/28] 新空安画册.pdf [part 2] ... 30 terms OK
+  [3/28] 新空安画册.pdf [part 3] ... 30 terms OK
+  [4/28] 新空安画册.pdf [part 4] ... 27 terms OK
+  [5/28] 新空安画册.pdf [part 5] ... 30 terms OK
+  [6/28] 新空安画册.pdf [part 6] ... 26 terms OK
+  [7/28] 新空安画册.pdf [part 7] ... 30 terms OK
+  [8/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 1] ... 30 terms OK
+  [9/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 2] ... 24 terms OK
+  [10/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 3] ... 13 terms OK
+  [11/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 4] ... 30 terms OK
+  [12/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5] ... [WARN] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 5]: extracted 0 terms (finish_reason=stop)
+0 terms OK
+  [13/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 6] ... 30 terms OK
+  [14/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 7] ... 30 terms OK
+  [15/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 8] ... 30 terms OK
+  [16/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 9] ... 21 terms OK
+  [17/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 10] ... 9 terms OK
+  [18/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 11] ... 30 terms OK
+  [19/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 12] ... 30 terms OK
+  [20/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 13] ... 30 terms OK
+  [21/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 14] ... 20 terms OK
+  [22/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 15] ... 22 terms OK
+  [23/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 16] ... 30 terms OK
+  [24/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 17] ... 48 terms OK
+  [25/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 18] ... 30 terms OK
+  [26/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 19] ... 30 terms OK
+  [27/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 20] ... 30 terms OK
+  [28/28] 新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 21] ... 13 terms OK
+
+  Merging 28 LLM outputs...
+  Recovered 3 explicit contact endpoint(s) from source text
+
+[3/3] Dedup and save...
+  404 terms saved to term_glossary.json
+
+Done. 28 prompt(s) in E:\work\doc2geo\clients\xinkongan\knowledge\chunks\prompts

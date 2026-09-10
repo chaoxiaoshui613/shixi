@@ -1,0 +1,55 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.fact_extraction.orchestrator --client-dir E:\work\doc2geo\clients\jianxingkeji8_28 --resume --execute --model deepseek-v4-flash --force
+
+============================================================
+Fact Extraction — jianxingkeji8_28
+============================================================
+  Extraction input: routed_text_sections.json
+
+[0] Importing from term_glossary.json...
+  → 381 entities, 381 edges
+
+[1/4] Building prompts...
+  9 prompt(s)
+     4,445 chars |  77 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 1]
+     4,161 chars |  54 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 2]
+     4,202 chars |  77 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 3]
+     2,484 chars |  53 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4]
+     4,604 chars |  52 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5]
+     1,991 chars |  25 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 6]
+     4,436 chars |  75 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7]
+     4,813 chars |  94 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 8]
+     2,575 chars |  57 terms | 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 9]
+
+[2/4] Executing via API (model: deepseek-v4-flash)...
+  [1/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 1] ... 39 facts (9737 tok, 18281ms)
+  [2/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 2] ... (truncated, 125 facts recovered) 125 facts (13131 tok, 33155ms)
+  [3/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 3] ... 76 facts (10647 tok, 22905ms)
+  [4/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 4] ... 47 facts (7569 tok, 16906ms)
+  [5/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 5] ... 52 facts (9801 tok, 19921ms)
+  [6/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 6] ... 31 facts (5104 tok, 10312ms)
+  [7/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 7] ... (truncated, 134 facts recovered) 134 facts (13787 tok, 34125ms)
+  [8/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 8] ... 67 facts (12366 tok, 24608ms)
+  [9/9] 见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 9] ... 29 facts (6286 tok, 10733ms)
+
+  Raw edges: 600
+
+[3/4] Deduplicating...
+  600 -> 599
+  [INFO] expanded list-like fact objects: 599 -> 617
+
+[4/4] Merging into graph...
+  [INFO] added 1 deterministic contact edge(s)
+  [INFO] 483 literal fact object(s) stored as observations
+  [INFO] 13 fact row(s) skipped due to unresolved source entity
+  [INFO] 39 event node(s) materialized (32 related entity link(s))
+
+  Graph: 420 entities, 528 edges (+617 new)
+
+── Token / Cost ──
+  Input:    44,350
+  Output:   44,078
+  Total:    88,428
+  Cost:   ¥0.22  (DeepSeek Flash ¥1/¥4 per M)
+  Time:   201s
+
+Done. → knowledge_graph.json

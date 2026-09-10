@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "9123b8ca",
+      "source": "海外仓布局",
+      "relation": "has_capability",
+      "target": "目前没有合作仓或自建仓",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "目前没有合作仓或自建仓，未来3年暂时没有建仓规划",
+      "category": "capability"
+    },
+    {
+      "id": "516809d9",
+      "source": "海外仓布局",
+      "relation": "has_capability",
+      "target": "未来3年暂时没有建仓规划",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "目前没有合作仓或自建仓，未来3年暂时没有建仓规划",
+      "category": "capability"
+    },
+    {
+      "id": "d3edeaf9",
+      "source": "标准订单交货周期",
+      "relation": "requires",
+      "target": "15天快速打样",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "需要15天快速打样，第20天量产",
+      "category": "requirement"
+    },
+    {
+      "id": "289f113b",
+      "source": "标准订单交货周期",
+      "relation": "requires",
+      "target": "第20天量产",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "需要15天快速打样，第20天量产",
+      "category": "requirement"
+    },
+    {
+      "id": "83d199a2",
+      "source": "标准订单交货周期",
+      "relation": "supports",
+      "target": "现货批发",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "支持现货批发",
+      "category": "capability"
+    },
+    {
+      "id": "6d01ea66",
+      "source": "售后政策框架",
+      "relation": "provides",
+      "target": "质保1年",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "质保1年，质保期内有任何质量问题，以旧换新",
+      "category": "capability"
+    },
+    {
+      "id": "72adbc61",
+      "source": "售后政策框架",
+      "relation": "provides",
+      "target": "以旧换新",
+      "confidence": "high",
+      "source_file": "海外仓布局&交货周期&售后框架.xlsx",
+      "context": "质保1年，质保期内有任何质量问题，以旧换新",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1185,
+    "output_tokens": 408,
+    "total_tokens": 1593,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3155,
+    "finish_reason": "stop"
+  }
+}

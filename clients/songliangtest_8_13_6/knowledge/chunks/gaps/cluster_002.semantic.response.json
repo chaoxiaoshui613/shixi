@@ -1,0 +1,133 @@
+{
+  "cluster": "cluster_002",
+  "entity_count": 15,
+  "questions": [
+    {
+      "id": "semantic_cluster_002_vasp___0",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "VASP证书具体包含哪些合规要求（如反洗钱、KYC、数据保护）？其有效期和续期流程是怎样的？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'vasp证书' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______1",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "运营商专线支持哪些通信协议（如SIP、HTTP/2）？其带宽、延迟和可用性SLA（服务水平协议）指标是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '运营商专线' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______2",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "第三方通道支持哪些通信协议（如SIP、HTTP/2）？其带宽、延迟和可用性SLA（服务水平协议）指标是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '第三方通道' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_____3",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "送达率的具体计算方式是什么（如成功送达消息数/总发送数）？平台如何保证高送达率（如重试机制、路由优化）？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '送达率' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________4",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "全链路数据加密具体采用哪些加密算法（如AES-256、TLS 1.3）？覆盖哪些环节（传输、存储、处理）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全链路数据加密' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_________5",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "分布式节点架构的节点部署策略是什么（如全球多区域、负载均衡）？如何保证数据一致性和故障转移？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '分布式节点架构' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______6",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "加密存储采用哪种加密标准（如AES-256）？密钥管理机制是什么（如HSM、定期轮换）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '加密存储' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_sip___7",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "SIP中继支持的最大并发通话数是多少？是否支持语音编码转换（如G.711、Opus）和故障转移？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'sip中继' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002__________8",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "自动生成统计报表支持哪些报表类型（如送达率、费用、趋势）？导出格式（如CSV、PDF）和定时推送机制是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '自动生成统计报表' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______9",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "跨境电商场景下，平台如何满足跨境支付合规（如外汇结算、反洗钱）？有哪些针对性的功能或优化？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨境电商' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______10",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "金融科技场景下，平台如何保障交易安全（如实时风控、欺诈检测）？是否支持高并发交易处理？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '金融科技' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002_______11",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "社交泛娱乐场景下，平台如何应对高并发消息和多媒体内容传输？有哪些性能优化措施？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '社交泛娱乐' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______12",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "采集搬家功能支持哪些电商平台（如Shopee、Lazada）？迁移过程中如何处理商品属性映射和图片迁移？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '采集搬家' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______13",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "电子支付支持哪些支付方式（如信用卡、电子钱包）？交易处理速度（如TPS）和结算周期是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电子支付' in cluster 'cluster_002'"
+    },
+    {
+      "id": "semantic_cluster_002______14",
+      "gap_id": "semantic_cluster_002_cluster_002",
+      "question": "转账汇款支持哪些货币和跨境汇款渠道？单笔限额和到账时间是多少？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '转账汇款' in cluster 'cluster_002'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 632,
+    "output_tokens": 832,
+    "total_tokens": 1464,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8233
+  }
+}

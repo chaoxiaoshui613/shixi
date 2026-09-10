@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_003",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_003______0",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "在环卫数字化系统中，机器学习具体应用于哪些场景（如垃圾量预测、设备故障预警）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '机器学习' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____1",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "环卫数字化系统的云计算架构是怎样的？数据存储和处理主要在云端还是边缘端？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '云计算' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003___ai_2",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "行为AI在环卫管理中具体分析哪些人类行为（如司机驾驶行为、保洁员作业规范）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '行为AI' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______3",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "道路保洁业务中，数字化系统如何实现作业质量考核和人员调度？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '道路保洁' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______4",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "垃圾收转运环节中，系统如何优化收运路线和调度车辆？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '垃圾收转运' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______5",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "垃圾转运环节中，系统如何监控转运效率和车辆满载率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '垃圾转运' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________6",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "农环农厕管理数字化系统包含哪些功能模块（如厕所状态监测、保洁考核）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '农环农厕管理' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______7",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "边缘计算在环卫数字化系统中具体部署在哪些设备上（如车载终端、摄像头）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘计算' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_aiagent_8",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "AIAgent在环卫数字化中具体执行哪些自主任务（如自动生成工单、智能调度）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'AIAgent' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____9",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "大模型在环卫数字化中用于哪些自然语言处理任务（如智能客服、报告生成）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '大模型' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______10",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "北斗定位在环卫车辆监控中的精度和覆盖范围如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '北斗定位' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003____________11",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "环卫全作业精细化管理系统中，人员排班和车辆维保的具体管理流程是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫全作业精细化管理' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________12",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "公厕智慧监管系统如何监测公厕开放状态和保洁质量？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '公厕智慧监管' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______13",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "环卫数字化系统的主要功能模块有哪些（如实时监控、数据分析）？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '环卫数字化' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_________________14",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "零投资效益分享方案中，节省的油费和人工费如何量化计算？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '零投资效益分享降本增效合作方案' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003______15",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "数字孪生技术在城市更新中如何模拟环卫作业场景？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数字孪生' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003__________16",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "餐厨垃圾称重技术的精度和数据处理流程是怎样的？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '餐厨垃圾称重技术' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________17",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "电子存证防伪技术如何确保证据的不可篡改性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '电子存证防伪' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003____18",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "公司的具体地址是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '地址' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003____19",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "网站的备案号是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '备案' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______20",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "作业完成率的计算方法和考核标准是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业完成率' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______21",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "作业效果图如何自动抓拍并展示车辆作业效果？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业效果图' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_____22",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "洒水车的作业参数（如洒水宽度、速度）如何监控？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '洒水车' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003_______23",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "道路清扫车的清扫效率如何评估？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '道路清扫车' in cluster 'cluster_003'"
+    },
+    {
+      "id": "semantic_cluster_003________24",
+      "gap_id": "semantic_cluster_003_cluster_003",
+      "question": "作业统计报表包含哪些关键指标（如出勤率、油耗）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '作业统计报表' in cluster 'cluster_003'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1114,
+    "output_tokens": 1063,
+    "total_tokens": 2177,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7297
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "edges": [
+    {
+      "id": "数据安全检测:depends_on:数据库漏洞扫描",
+      "source": "数据安全检测",
+      "relation": "depends_on",
+      "target": "数据库漏洞扫描",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "数据安全检测主要采用数据库漏洞扫描和人工分析相结合的方式对信息系统的数据安全进行探测和分析",
+      "category": "relation"
+    },
+    {
+      "id": "数据安全检测:depends_on:弱口令",
+      "source": "数据安全检测",
+      "relation": "depends_on",
+      "target": "弱口令",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "发现数据库弱口令、敏感数据明文传输等漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "数据安全检测:depends_on:敏感数据明文传输",
+      "source": "数据安全检测",
+      "relation": "depends_on",
+      "target": "敏感数据明文传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "发现数据库弱口令、敏感数据明文传输等漏洞",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识检测:depends_on:社会工程攻击",
+      "source": "安全意识检测",
+      "relation": "depends_on",
+      "target": "社会工程攻击",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "安全意识检测主要采用社会工程攻击的方式对信息系统的管理者和用户进行探测、分析和欺骗",
+      "category": "relation"
+    },
+    {
+      "id": "信息收集技术:depends_on:渗透测试",
+      "source": "信息收集技术",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "无论是恶意用户的攻击还是安全人员的渗透测试工作，信息采集都是非常必要的一步工作，信息收集是所有入侵攻击的前提",
+      "category": "relation"
+    },
+    {
+      "id": "外部测试:depends_on:信息收集技术",
+      "source": "外部测试",
+      "relation": "depends_on",
+      "target": "信息收集技术",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "如进行外部测试，测试人员会通过对远程服务的所启动的服务进行扫描和手工提交等工作",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:depends_on:信息收集技术",
+      "source": "内部测试",
+      "relation": "depends_on",
+      "target": "信息收集技术",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "如进行内部测试，测试人员会通过对内网主机所启动的服务和端口进行扫描和手动测试等工作",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:depends_on:端口",
+      "source": "内部测试",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "测试人员会通过对内网主机所启动的服务和端口进行扫描和手动测试等工作，根据其返回的信息，可以获取内网主机的 IP 和端口及应用服务信息",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:depends_on:ip",
+      "source": "内部测试",
+      "relation": "depends_on",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "可以获取内网主机的 IP 和端口及应用服务信息，绘制网络拓扑图",
+      "category": "relation"
+    },
+    {
+      "id": "内部测试:depends_on:网络拓扑图",
+      "source": "内部测试",
+      "relation": "depends_on",
+      "target": "网络拓扑图",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "可以获取内网主机的 IP 和端口及应用服务信息，绘制网络拓扑图",
+      "category": "relation"
+    },
+    {
+      "id": "站点信息收集:part_of:web服务信息",
+      "source": "站点信息收集",
+      "relation": "part_of",
+      "target": "web服务信息",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "站点信息主要包括三个部分：WEB 服务信息，数据库信息和站点结构。",
+      "category": "relation"
+    },
+    {
+      "id": "站点信息收集:part_of:数据库信息",
+      "source": "站点信息收集",
+      "relation": "part_of",
+      "target": "数据库信息",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "站点信息主要包括三个部分：WEB 服务信息，数据库信息和站点结构。",
+      "category": "relation"
+    },
+    {
+      "id": "站点信息收集:part_of:站点结构",
+      "source": "站点信息收集",
+      "relation": "part_of",
+      "target": "站点结构",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "站点信息主要包括三个部分：WEB 服务信息，数据库信息和站点结构。",
+      "category": "relation"
+    },
+    {
+      "id": "站点信息收集:depends_on:爬虫程序",
+      "source": "站点信息收集",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "若想进一步获取站点结构，需要使用爬虫程序。",
+      "category": "relation"
+    },
+    {
+      "id": "web扫描器:depends_on:爬虫程序",
+      "source": "web扫描器",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "一般 WEB 扫描器都具备比较强大的爬虫功能，通过爬虫程序可以快速的遍历出站点结构",
+      "category": "relation"
+    },
+    {
+      "id": "站点结构:depends_on:爬虫程序",
+      "source": "站点结构",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "通过爬虫程序可以快速的遍历出站点结构",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞挖掘:depends_on:站点结构",
+      "source": "漏洞挖掘",
+      "relation": "depends_on",
+      "target": "站点结构",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "这对于后期的漏洞挖掘是必不可少的基础信息。",
+      "category": "relation"
+    },
+    {
+      "id": "端口扫描技术:depends_on:tcp",
+      "source": "端口扫描技术",
+      "relation": "depends_on",
+      "target": "tcp",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "通过对目标系统主机的TCP/UDP 端口扫描，确定其所开放的服务数量和类型。",
+      "category": "relation"
+    },
+    {
+      "id": "端口扫描技术:depends_on:端口",
+      "source": "端口扫描技术",
+      "relation": "depends_on",
+      "target": "端口",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "通过对目标系统主机的TCP/UDP 端口扫描，确定其所开放的服务数量和类型。",
+      "category": "relation"
+    },
+    {
+      "id": "端口扫描技术:depends_on:渗透测试",
+      "source": "端口扫描技术",
+      "relation": "depends_on",
+      "target": "渗透测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 15]",
+      "context": "为深层次的渗透提供依据。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1422,
+    "output_tokens": 1032,
+    "total_tokens": 2454,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4640,
+    "finish_reason": "stop"
+  }
+}

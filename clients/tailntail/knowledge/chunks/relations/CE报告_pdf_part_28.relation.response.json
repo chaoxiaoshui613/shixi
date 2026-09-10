@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "expandeduncertaintyulab:is_a:expandeduncertainty",
+      "source": "expandeduncertaintyulab",
+      "relation": "is_a",
+      "target": "expandeduncertainty",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 28]",
+      "context": "Expandeduncertainty (Ulab)为± 3.48 dB；Expandeduncertainty(Ucispr)为± 5.3 dB。Ulab是实验室扩展不确定度，属于扩展不确定度的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "ucispr:is_a:expandeduncertainty",
+      "source": "ucispr",
+      "relation": "is_a",
+      "target": "expandeduncertainty",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 28]",
+      "context": "Expandeduncertainty(Ucispr)为± 5.3 dB。Ucispr是CISPR规定的扩展不确定度，属于扩展不确定度的一种。",
+      "category": "relation"
+    },
+    {
+      "id": "expandeduncertaintyulab:depends_on:test",
+      "source": "expandeduncertaintyulab",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 28]",
+      "context": "Test为Radiated Emission；Parameters为Level accuracy(above 1000MHz)；Expandeduncertainty (Ulab)为± 3.90 dB。不同测试项目对应不同的Ulab值。",
+      "category": "relation"
+    },
+    {
+      "id": "ucispr:depends_on:test",
+      "source": "ucispr",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 28]",
+      "context": "Test为Radiated Emission；Parameters为Level accuracy(above 1000MHz)；Expandeduncertainty(Ucispr)为± 5.2 dB。不同测试项目对应不同的Ucispr值。",
+      "category": "relation"
+    },
+    {
+      "id": "expandeduncertaintyulab:depends_on:mhz",
+      "source": "expandeduncertaintyulab",
+      "relation": "depends_on",
+      "target": "mhz",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 28]",
+      "context": "Test为Radiated Emission；Parameters为Level accuracy(above 1000MHz)；Expandeduncertainty (Ulab)为± 3.90 dB。Ulab值随频率范围变化。",
+      "category": "relation"
+    },
+    {
+      "id": "expandeduncertaintyulab:depends_on:emission",
+      "source": "expandeduncertaintyulab",
+      "relation": "depends_on",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 28]",
+      "context": "Test为Radiated Emission；Parameters为Level accuracy(above 1000MHz)；Expandeduncertainty (Ulab)为± 3.90 dB。辐射发射测试的Ulab值。",
+      "category": "relation"
+    },
+    {
+      "id": "ucispr:depends_on:emission",
+      "source": "ucispr",
+      "relation": "depends_on",
+      "target": "emission",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 28]",
+      "context": "Test为Radiated Emission；Parameters为Level accuracy(above 1000MHz)；Expandeduncertainty(Ucispr)为± 5.2 dB。辐射发射测试的Ucispr值。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1263,
+    "output_tokens": 561,
+    "total_tokens": 1824,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3530,
+    "finish_reason": "stop"
+  }
+}

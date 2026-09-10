@@ -1,0 +1,52 @@
+{
+  "edges": [
+    {
+      "id": "集成验收:depends_on:热点共享",
+      "source": "集成验收",
+      "relation": "depends_on",
+      "target": "热点共享",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 7]",
+      "context": "客户端抓包分析，源 IP 是否暴露。（需要一个可共享热点网络的电脑，安装抓包软件，如 wireshark）。将 PC 的热点共享出来",
+      "category": "relation"
+    },
+    {
+      "id": "集成验收:depends_on:灰度测试",
+      "source": "集成验收",
+      "relation": "depends_on",
+      "target": "灰度测试",
+      "confidence": "high",
+      "source_file": "SDK接入流程v2.3.pdf [part 7]",
+      "context": "业务上线前测试，建议上线前多做测试，可灰度测试2~3 天，再进行全局更新。",
+      "category": "relation"
+    },
+    {
+      "id": "源ip:depends_on:高防",
+      "source": "源ip",
+      "relation": "depends_on",
+      "target": "高防",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 7]",
+      "context": "获取失败可能得到的是高防节点 IP，可提供 IP 同技术确认。",
+      "category": "relation"
+    },
+    {
+      "id": "域名:depends_on:源ip",
+      "source": "域名",
+      "relation": "depends_on",
+      "target": "源ip",
+      "confidence": "medium",
+      "source_file": "SDK接入流程v2.3.pdf [part 7]",
+      "context": "复核有无其他域名解析到源 IP 的情况，如有建议业务隔离。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 732,
+    "output_tokens": 229,
+    "total_tokens": 961,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1750,
+    "finish_reason": "stop"
+  }
+}

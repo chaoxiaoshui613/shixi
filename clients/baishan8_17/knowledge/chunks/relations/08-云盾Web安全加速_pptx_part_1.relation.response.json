@@ -1,0 +1,382 @@
+{
+  "edges": [
+    {
+      "id": "上海云盾信息技术有限公司:is_a:云盾信息",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "is_a",
+      "target": "云盾信息",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "上海云盾信息技术有限公司（YUNDUN），是专注于提供新一代安全产品和服务的创新创业企业。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:is_a:上海云盾",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "is_a",
+      "target": "上海云盾",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "上海云盾信息技术有限公司（YUNDUN）",
+      "category": "relation"
+    },
+    {
+      "id": "纵深安全加速:depends_on:零信任安全",
+      "source": "纵深安全加速",
+      "relation": "depends_on",
+      "target": "零信任安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "以纵深安全加速的产品理念，运用零信任安全思想",
+      "category": "relation"
+    },
+    {
+      "id": "纵深安全加速:depends_on:智能边缘安全平台",
+      "source": "纵深安全加速",
+      "relation": "depends_on",
+      "target": "智能边缘安全平台",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "融合全球智能边缘安全平台，一站式解决数字业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "relation"
+    },
+    {
+      "id": "云安全服务平台:depends_on:抗ddos服务",
+      "source": "云安全服务平台",
+      "relation": "depends_on",
+      "target": "抗ddos服务",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "YUNDUN在国内最早提供了云安全服务平台，第一家提供不计量抗DDoS服务。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:is_a:公安部重大活动网络安保技术支撑单位",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "is_a",
+      "target": "公安部重大活动网络安保技术支撑单位",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "同时作为“公安部重大活动网络安保技术支撑单位”，承担了诸如世界互联网大会、G20峰会、世界健康大会、金砖五国会议、进口博览会等重大活动网络安全保障工作",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:is_a:shcert",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "is_a",
+      "target": "shcert",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "YUNDUN作为国家应急响应中心SHCERT技术支撑单位",
+      "category": "relation"
+    },
+    {
+      "id": "云安全服务平台:depends_on:阻断",
+      "source": "云安全服务平台",
+      "relation": "depends_on",
+      "target": "阻断",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "YUNDUN云安全服务平台日均阻断上亿次的Web漏洞威胁",
+      "category": "relation"
+    },
+    {
+      "id": "云安全服务平台:depends_on:爬虫bot",
+      "source": "云安全服务平台",
+      "relation": "depends_on",
+      "target": "爬虫bot",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "拦截数十亿次的Bot请求",
+      "category": "relation"
+    },
+    {
+      "id": "云安全服务平台:depends_on:ddos攻击",
+      "source": "云安全服务平台",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "日均清洗DDoS峰值600Gbps以上",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:is_a:安保突出贡献单位",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "is_a",
+      "target": "安保突出贡献单位",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "获授进口博览会“安保突出贡献单位”称号",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:公安部",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "公安部",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "产品通过公安部、CNNVD的权威认证",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:cnnvd",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "cnnvd",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "产品通过公安部、CNNVD的权威认证",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:世界互联网大会",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "世界互联网大会",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "承担了诸如世界互联网大会、G20峰会、世界健康大会、金砖五国会议、进口博览会等重大活动网络安全保障工作",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:g20峰会",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "g20峰会",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "承担了诸如世界互联网大会、G20峰会、世界健康大会、金砖五国会议、进口博览会等重大活动网络安全保障工作",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:世界健康大会",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "世界健康大会",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "承担了诸如世界互联网大会、G20峰会、世界健康大会、金砖五国会议、进口博览会等重大活动网络安全保障工作",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:金砖五国会议",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "金砖五国会议",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "承担了诸如世界互联网大会、G20峰会、世界健康大会、金砖五国会议、进口博览会等重大活动网络安全保障工作",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:进口博览会",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "进口博览会",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "承担了诸如世界互联网大会、G20峰会、世界健康大会、金砖五国会议、进口博览会等重大活动网络安全保障工作",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:应急响应",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "应急响应",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "YUNDUN作为国家应急响应中心SHCERT技术支撑单位，持续为国家相关部门的网络安全通报预警工作提供支持。",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:网络安全",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "持续为国家相关部门的网络安全通报预警工作提供支持",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:黑客渗透",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "黑客渗透",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "一站式解决数字业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:爬虫bot",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "爬虫bot",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "一站式解决数字业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:ddos攻击",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "一站式解决数字业务的应用漏洞、黑客渗透、爬虫Bot、DDoS等安全威胁",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:云安全服务",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "云安全服务",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "YUNDUN在国内最早提供了云安全服务平台",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:安全服务",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "安全服务",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "专注于提供新一代安全产品和服务的创新创业企业",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:互联网",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "互联网",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "专注于提供新一代安全产品和服务的创新创业企业",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:使命",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "使命",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "使命：构建数字世界的安全感",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:愿景",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "愿景",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "愿景：为一千家卓越的组织提供连续五年的价值服务",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:web安全加速",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "web安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "互联网安全访问-Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:云盾web安全加速",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "云盾web安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "互联网安全访问-Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:应用与基础设施保护-web安全加速",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "应用与基础设施保护-web安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "互联网安全访问-Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:安全加速",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "安全加速",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "互联网安全访问-Web安全加速",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:边缘安全",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "边缘安全",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "融合全球智能边缘安全平台",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:爬虫程序",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "爬虫程序",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "拦截数十亿次的Bot请求",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:抗ddos",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "抗ddos",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "第一家提供不计量抗DDoS服务",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:bot",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "bot",
+      "confidence": "high",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "拦截数十亿次的Bot请求",
+      "category": "relation"
+    },
+    {
+      "id": "上海云盾信息技术有限公司:depends_on:http2",
+      "source": "上海云盾信息技术有限公司",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "low",
+      "source_file": "08-云盾Web安全加速.pptx [part 1]",
+      "context": "YUNDUN V7",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1690,
+    "output_tokens": 1893,
+    "total_tokens": 3583,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8656,
+    "finish_reason": "stop"
+  }
+}

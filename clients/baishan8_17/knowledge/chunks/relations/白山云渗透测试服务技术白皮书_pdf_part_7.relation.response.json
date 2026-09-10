@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "渗透测试:depends_on:安全研究人员",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "安全研究人员",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 7]",
+      "context": "渗透测试（Penetration Test）是由具备高技能和高素质的安全研究人员发起",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:风险评估",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "风险评估",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 7]",
+      "context": "渗透测试工作往往作为风险评估的一个重要环节",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:competes_with:脆弱性评估",
+      "source": "渗透测试",
+      "relation": "competes_with",
+      "target": "脆弱性评估",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 7]",
+      "context": "渗透测试不同于脆弱性评估，而且在实施方式和方向上也与其有着很大的区别",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:黑盒测试",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "黑盒测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 7]",
+      "context": "渗透测试往往是“黑盒测试”或者“灰盒测试”",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:is_a:灰盒测试",
+      "source": "渗透测试",
+      "relation": "is_a",
+      "target": "灰盒测试",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 7]",
+      "context": "渗透测试往往是“黑盒测试”或者“灰盒测试”",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:enhances:漏洞挖掘",
+      "source": "渗透测试",
+      "relation": "enhances",
+      "target": "漏洞挖掘",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 7]",
+      "context": "渗透测试服务的目的在于充分挖掘和暴露系统的弱点",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1255,
+    "output_tokens": 282,
+    "total_tokens": 1537,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2046,
+    "finish_reason": "stop"
+  }
+}

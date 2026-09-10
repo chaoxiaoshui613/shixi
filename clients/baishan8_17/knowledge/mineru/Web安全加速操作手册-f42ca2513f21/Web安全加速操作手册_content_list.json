@@ -1,0 +1,7153 @@
+[
+  {
+    "type": "text",
+    "text": "Web 安全加速操作手册",
+    "text_level": 1,
+    "bbox": [
+      314,
+      199,
+      680,
+      230
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "image",
+    "img_path": "images/054465c97cd5f332ffd82384984f43e4b76fc730889f4fb5bf200dc87c739076.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      327,
+      470,
+      672,
+      684
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      354,
+      771,
+      642,
+      791
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "2020 年 12 月 16 日",
+    "bbox": [
+      396,
+      807,
+      598,
+      827
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "1 / 60",
+    "bbox": [
+      477,
+      897,
+      531,
+      912
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      48,
+      593,
+      65
+    ],
+    "page_idx": 0
+  },
+  {
+    "type": "text",
+    "text": "目录",
+    "text_level": 2,
+    "bbox": [
+      147,
+      90,
+      208,
+      115
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "产品说明.. . 5  \n二、 产品定位 .. . 5  \n三、 产品特色 . 5  \n四、 快速接入 . 6  \n4.1. 添加网站 . . 6  \n4.1.1. 添加网站 . . 6  \n4.1.2. 加速域名说明  \n4.2. 设置源站配置.  \n4.2.1. 配置源站信息  \n4.2.2. 源站配置说明 . 8  \n4.3. 开启加速开关 .. 9  \n4.3.1. 域名审核 . .. 9  \n4.3.2. 接入方式 . .. 9  \n4.4. 开启加速开关. .. 11  \n五、 功能详解 .. 11  \n5.1. 业务列表 .. 11  \n5.1.1. 显隐性转发. ... 11  \n5.1.2. 回源配置 ... 12  \n5.1.3. 性能优化 . ... 14  \n5.1.4. 高级缓存 . ... 17  \n5.1.5. 应用安全 . ... 20  \n5.1.6. 内容安全 .22  \n5.1.7. 业务安全 . ... 25  \n5.1.8. 精准访问控制 .. 27  \n5.1.9. 网络安全 . ... 32  \n5.1.10. 批量操作 . .. 33  \n5.2. 分组管理 . .. 48  \n5.2.1. 分组管理 . ... 48  \n5.2.2. 分组批量配置 . ... 48  \n5.2.3. 分组清理缓存 . ... 49  \n5.2.4. 分组管理 . ... 49  \n5.2.5. 删除分组 . ... 50  \n5.3. 预热刷新 .. ... 50  \n5.3.1. 清理缓存 . ... 51  \n5.3.2. 缓存预热 . ... 52  \n5.4. 配置模板 .. ...... 52  \n5.4.1. 新增/修改配置模板. ... 52  \n5.4.2. 绑定至业务. ... 53  \n5.5. 证书管理 . ... 54  \n5.5.1. 申购证书 . ... 54  \n5.5.2. 上传证书 . .. 54  \n5.5.3. 下载证书 . ... 55  \n5.5.4. 证书关联 .. .. 55  \n5.5.5. 编辑证书 ... 56  \n5.5.6. 删除证书 . ... 56  \n5.6. 任务列表 . ... 57  \n5.6.1. 批量任务 . ... 57  \n5.6.2. 清理缓存 . ... 58  \n5.6.3. 缓存预热 ... 58  \n5.7. 统计报表 . ... 58  \n5.8. 操作记录 . ... 60",
+    "bbox": [
+      146,
+      124,
+      853,
+      896
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "page_number",
+    "text": "2 / 60",
+    "bbox": [
+      477,
+      898,
+      529,
+      912
+    ],
+    "page_idx": 1
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      184,
+      91,
+      852,
+      895
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "page_number",
+    "text": "3 / 60",
+    "bbox": [
+      477,
+      898,
+      529,
+      912
+    ],
+    "page_idx": 2
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      184,
+      92,
+      850,
+      373
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "page_number",
+    "text": "4 / 60",
+    "bbox": [
+      478,
+      898,
+      529,
+      910
+    ],
+    "page_idx": 3
+  },
+  {
+    "type": "text",
+    "text": "一、 产品说明",
+    "text_level": 2,
+    "bbox": [
+      144,
+      96,
+      332,
+      118
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "table",
+    "img_path": "images/0c4d9d9bed58f275d677784cdd3975a9fb5fc0fa9b9df860c821a8798bd494b1.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=1>文档目的</td><td rowspan=1 colspan=1>说明“Web安全加速”的操作流程。</td></tr><tr><td rowspan=1 colspan=1>文档概要</td><td rowspan=1 colspan=1>本文档主要简述Web安全加速的网站接入流程、功能配置、易用性操作、清理缓存、统计报表等</td></tr><tr><td rowspan=1 colspan=1>文档读者</td><td rowspan=1 colspan=1>销售、售后、客户</td></tr><tr><td rowspan=1 colspan=1>名词解释</td><td rowspan=1 colspan=1>无</td></tr></table>",
+    "bbox": [
+      147,
+      147,
+      865,
+      287
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "二、 产品定位",
+    "text_level": 2,
+    "bbox": [
+      146,
+      356,
+      332,
+      380
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "YUNDUN Web 安全防护解决方案是针对 Web/API 等在线业务提供的一站式安全解决方案。以替身的攻防思想，基于大数据、AI技术和健壮的全球网络资源，一站式解决在线业务的应用漏洞、黑客渗透、爬虫 Bot、DDoS 等安全威胁，满足合规要求，并可保持或提高服务质量，全面提高用户体验。目前方案支持IPv4/IPv6 双栈自适应。",
+    "bbox": [
+      144,
+      419,
+      853,
+      579
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "三、 产品特色",
+    "text_level": 2,
+    "bbox": [
+      146,
+      617,
+      332,
+      640
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "➢ 性能优化：前端优化、链路优化；",
+    "bbox": [
+      179,
+      676,
+      515,
+      694
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "➢ 移动优化：协议优化，内容优化，高效链路；",
+    "bbox": [
+      179,
+      703,
+      615,
+      721
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "➢ 统计报告：精细化的服务统计报表，提供原始日志下载；",
+    "bbox": [
+      179,
+      731,
+      715,
+      750
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "➢ 免费 5Mbps/月的带宽峰值，不限流量，节点根据网站信誉度分配；",
+    "bbox": [
+      181,
+      763,
+      808,
+      782
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "➢ AI+语义+智能规则多引擎驱动，支持定向威胁诱捕；",
+    "bbox": [
+      179,
+      800,
+      680,
+      819
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "➢ 网站快照，内容防篡改，多次大型网络安保无一被黑；",
+    "bbox": [
+      181,
+      833,
+      695,
+      851
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "➢ Bot风险管理、智能人机识别、精细化访问控制；",
+    "bbox": [
+      181,
+      865,
+      650,
+      883
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "page_number",
+    "text": "5 / 60",
+    "bbox": [
+      477,
+      898,
+      529,
+      912
+    ],
+    "page_idx": 4
+  },
+  {
+    "type": "text",
+    "text": "四、 快速接入",
+    "text_level": 2,
+    "bbox": [
+      146,
+      96,
+      332,
+      118
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "将网站快速接入 Web 安全加速，具体步骤如下：",
+    "bbox": [
+      179,
+      158,
+      610,
+      177
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "image",
+    "img_path": "images/56b71cded22da212401fe4461af66849730b907df8353576692609923e515205.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      169,
+      205,
+      821,
+      260
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "4.1. 添加网站",
+    "text_level": 2,
+    "bbox": [
+      144,
+      303,
+      326,
+      324
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "4.1.1. 添加网站",
+    "text_level": 2,
+    "bbox": [
+      144,
+      355,
+      319,
+      375
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "登录上海云盾控制台，选择【云安全加速--Web 安全加速—业务列表】，点击【添加网站】按钮，在弹出的窗口中输入域名，点击添加按钮；",
+    "bbox": [
+      146,
+      409,
+      852,
+      461
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "image",
+    "img_path": "images/c2b2be56d9db3df2e78272c0308431d369811a4a0f4471089105d706ba74f56c.jpg",
+    "image_caption": [
+      "6 / 60"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      469,
+      848,
+      775
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 5
+  },
+  {
+    "type": "text",
+    "text": "4.1.2. 加速域名说明",
+    "text_level": 2,
+    "bbox": [
+      144,
+      92,
+      366,
+      114
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "➢ 支持泛域名添加，添加后将实现对其所有次级域名加速的效果；",
+    "bbox": [
+      179,
+      142,
+      776,
+      160
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "➢ 加速域名不支持重复添加，若遇到“域名已经存在”的问题，请联系技术支持处理；",
+    "bbox": [
+      179,
+      173,
+      850,
+      225
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "➢ Web 安全加速体验版套餐支持添加域名无限制，但功能配置模块有限；",
+    "bbox": [
+      181,
+      239,
+      848,
+      258
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "➢ Web安全加速付费版套餐默认仅能添加 10个域名（1 个主域名、9 个子域名），但支持更多功能配置；",
+    "bbox": [
+      179,
+      275,
+      852,
+      329
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "4.2. 设置源站配置",
+    "text_level": 2,
+    "bbox": [
+      144,
+      355,
+      376,
+      378
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "4.2.1. 配置源站信息",
+    "text_level": 2,
+    "bbox": [
+      144,
+      409,
+      366,
+      429
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "点击【控制台】进入网站源站配置页面，在【回源配置】点击【新增】，填写源站配置。",
+    "bbox": [
+      144,
+      457,
+      850,
+      502
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "image",
+    "img_path": "images/88e9af4f11361cd5414da8c58edba58962989dc6d92329aee0161641ec333da0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      511,
+      847,
+      890
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "page_number",
+    "text": "7 / 60",
+    "bbox": [
+      478,
+      898,
+      529,
+      910
+    ],
+    "page_idx": 6
+  },
+  {
+    "type": "text",
+    "text": "4.2.2. 源站配置说明",
+    "text_level": 2,
+    "bbox": [
+      144,
+      93,
+      366,
+      114
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "➢ 协议类型说明",
+    "text_level": 2,
+    "bbox": [
+      181,
+      141,
+      346,
+      160
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "table",
+    "img_path": "images/bb1aab16cce1365699c2840cab73425788e2454e8cb32e5007a749679f370768.jpg",
+    "table_caption": [
+      "网站加速支持的协议类型"
+    ],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=1>协议类型</td><td rowspan=1 colspan=1>说明</td></tr><tr><td rowspan=1 colspan=1>HTTP</td><td rowspan=1 colspan=1>以HTTP方式进行网站加速</td></tr><tr><td rowspan=1 colspan=1>HTTPS</td><td rowspan=1 colspan=1>以HTTPS方式进行网站加速，选择该类型时，须要在“证书管理”模块上传证书</td></tr></table>",
+    "bbox": [
+      147,
+      191,
+      848,
+      305
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "➢ 监听端口说明：",
+    "bbox": [
+      181,
+      349,
+      352,
+      367
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "监听端口为 Web 安全加速节点上开启的端口，默认支持 80、443，若有其他特殊端口需求，可通过购买 Web 安全加速商业版及以上套餐或 TCP安全加速-高防IP支持；",
+    "bbox": [
+      215,
+      380,
+      852,
+      474
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "➢ 取源协议说明：",
+    "bbox": [
+      181,
+      488,
+      352,
+      506
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "客户端请求网站资源时，当 Web安全加速节点上未缓存该资源，会使用指定的协议与源建立连接获取资源。",
+    "bbox": [
+      215,
+      519,
+      850,
+      571
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "table",
+    "img_path": "images/189f56077b7d31984a5e50f990287616f4ce273385146db117b935c26c74a108.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=1>取源协议</td><td rowspan=1 colspan=1>说明</td></tr><tr><td rowspan=1 colspan=1>HTTP</td><td rowspan=1 colspan=1>Web 安全加速节点取源获取资源时使用HTTP协议</td></tr><tr><td rowspan=1 colspan=1>HTTPS</td><td rowspan=1 colspan=1>Web 安全加速节点取源获取资源时使用 HTTPS 协议</td></tr><tr><td rowspan=1 colspan=1>协议跟随</td><td rowspan=1 colspan=1>Web安全加速节点取源所使用的协议，与客户端访问协议一致。选择该项时需保障源站同时支持80和443端口，否则有可能造成取源失败。</td></tr></table>",
+    "bbox": [
+      149,
+      575,
+      848,
+      745
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "➢ 负载均衡方式说明：",
+    "text_level": 2,
+    "bbox": [
+      181,
+      788,
+      393,
+      806
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "text",
+    "text": "添加多源站地址时，支持以下三种方式取源。",
+    "bbox": [
+      215,
+      815,
+      615,
+      834
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "table",
+    "img_path": "images/568b5279e8a05ed2168a20bfa7cd923f9c5dc18ad3a9af44704fdc7c791c8137.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td>负载均衡方式</td><td>说明</td></tr><tr><td>轮询</td><td>选择该模式时，将根据源站设置的优先级进行取源，设</td></tr><tr><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">置的权重和访问该源站的比例成正比。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">IP哈希</td><td colspan=\"1\" rowspan=\"1\">客户端请求时，Web安全加速节点随机将请求发送到一个源站，之后同一IP的请求将被一直发送到这个源站，直到该源站被认为宕机，请求将被发送到其他源站，并继续粘住。</td></tr><tr><td colspan=\"1\" rowspan=\"1\">COOKIE 粘住</td><td colspan=\"1\" rowspan=\"1\">类似IP哈希，随机将客户端请求发送到一个源站，之后同一COOKIE对应的请求将被一直发送到这个源站，直到源站被认为宕机或COOKIE过期，将被发送到其他源站。</td></tr></table>",
+    "bbox": [
+      147,
+      837,
+      848,
+      895
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "page_number",
+    "text": "8 / 60",
+    "bbox": [
+      477,
+      898,
+      529,
+      912
+    ],
+    "page_idx": 7
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      147,
+      82,
+      848,
+      307
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "➢ 回源设置：",
+    "text_level": 2,
+    "bbox": [
+      181,
+      351,
+      312,
+      369
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "网站回源支持 IP和域名类型。",
+    "bbox": [
+      216,
+      380,
+      484,
+      397
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "table",
+    "img_path": "images/65fcd4d676d6e9e1a46a7efb459a966d1ae41c568f0c0184baa867c4570c8a8c.jpg",
+    "table_caption": [],
+    "table_footnote": [
+      "说明："
+    ],
+    "table_body": "<table><tr><td rowspan=1 colspan=1>源站类型</td><td rowspan=1 colspan=1>说明</td></tr><tr><td rowspan=1 colspan=1>IP</td><td rowspan=1 colspan=1>支持多个外网IP</td></tr><tr><td rowspan=1 colspan=1>域名</td><td rowspan=1 colspan=1>支持单个源站域名</td></tr></table>",
+    "bbox": [
+      149,
+      400,
+      848,
+      487
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "源站线路类型分主备线路，节点取源根据负载均衡方式取主线路源，当取主线路源站均失败时，才会取备用线路源；",
+    "bbox": [
+      176,
+      517,
+      850,
+      552
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "⚫ 节点取源时将智能检测链路速度，配合负载均衡方式保障最优取源链路。",
+    "bbox": [
+      176,
+      554,
+      850,
+      571
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "4.3. 开启加速开关",
+    "text_level": 2,
+    "bbox": [
+      144,
+      623,
+      376,
+      645
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "4.3.1. 域名审核",
+    "text_level": 2,
+    "bbox": [
+      144,
+      676,
+      319,
+      696
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "添加完域名和回源设置后，需待网站人工审核通过，最长时间需要 1 天。",
+    "bbox": [
+      215,
+      730,
+      840,
+      747
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "4.3.2. 接入方式",
+    "text_level": 2,
+    "bbox": [
+      146,
+      782,
+      321,
+      802
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "➢ CNAME 模式",
+    "bbox": [
+      181,
+      834,
+      337,
+      852
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "该模式下，网站审核通过后，您将被分配一个 CNAME 域名，通过在您",
+    "bbox": [
+      216,
+      871,
+      850,
+      889
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "page_number",
+    "text": "9 / 60",
+    "bbox": [
+      477,
+      898,
+      529,
+      912
+    ],
+    "page_idx": 8
+  },
+  {
+    "type": "text",
+    "text": "的DNS服务商添加该CNAME记录，则可实现网站加速。具体步骤如下：",
+    "bbox": [
+      215,
+      93,
+      840,
+      112
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "a) 域名审核通过后，在网站列表开启功能开关（域名节点调度处，回源状态设置为 Web安全加速网络）；",
+    "bbox": [
+      215,
+      126,
+      852,
+      177
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "chart",
+    "img_path": "images/8dcd5120cda3de5edf468326cf79f084b247374915a5c19db5d17ce7469a7115.jpg",
+    "content": "",
+    "chart_caption": [],
+    "chart_footnote": [],
+    "bbox": [
+      149,
+      192,
+      847,
+      256
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "b) 点击复制分配给您的 CNAME 别名，至您的域名 DNS 服务商处，如万网、阿里云解析、DNSPod、新网），添加该 CNAME 记录。",
+    "bbox": [
+      215,
+      269,
+      852,
+      326
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "➢ NS 模式",
+    "text_level": 2,
+    "bbox": [
+      181,
+      381,
+      297,
+      399
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "该模式的使用前提是，须将网站托管到 YUNDUN DNS 安全加速，且已添加 A 记录或 CNAME 记录。开启功能开关（域名节点调度处，回源状态设置为 Web 安全加速网络），则控制域名解析到 Web 安全加速节点；关闭功能开关（域名节点调度处，状态设置回源），域名解析恢复到您在YUNDUN -云安全加速-DNS安全加速处添加的设置。",
+    "bbox": [
+      213,
+      418,
+      852,
+      577
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "a) 将域名托管到 YUNDUN DNS 安全加速，并添加相应主机头的 A 记录或 CNAME 记录，详见 DNS 安全加速操作文档；",
+    "bbox": [
+      215,
+      594,
+      852,
+      652
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "b) 网站审核通过后，选择 NS模式，并开启网站功能开关（域名节点调度处，回源状态设置为 Web安全加速网络）。",
+    "bbox": [
+      215,
+      669,
+      852,
+      725
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "image",
+    "img_path": "images/e6d13bf3e0ffaa0cb8546c1c7abb5f69a832852ac14ed8a64b486da34e278bb0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      738,
+      848,
+      782
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "page_number",
+    "text": "10 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 9
+  },
+  {
+    "type": "text",
+    "text": "4.4. 开启加速开关",
+    "text_level": 2,
+    "bbox": [
+      144,
+      92,
+      378,
+      115
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "验证 Web 安全加速服务是否生效：在添加完 CNAME 记录或开启 NS 模式后，一般会在 3-5 分钟生效。您可以本地 ping 所添加的加速域名，ping 出的结果为对应的CNAME 值或解析到Web安全加速节点，即表示 Web 安全加速功能生效。",
+    "bbox": [
+      144,
+      146,
+      853,
+      273
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "五、 功能详解",
+    "text_level": 2,
+    "bbox": [
+      146,
+      307,
+      332,
+      331
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "5.1. 业务列表",
+    "text_level": 2,
+    "bbox": [
+      146,
+      369,
+      326,
+      391
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "在Web安全加速网站控制台，支持对添加的加速域名，进行【显隐性转发】【回源配置】、【性能优化】、【高级配置】、【应用安全】、【内容安全】、【业务安全】、【精准访问控制】、【网络安全】设置。",
+    "bbox": [
+      152,
+      423,
+      843,
+      502
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "5.1.1. 显隐性转发",
+    "text_level": 2,
+    "bbox": [
+      146,
+      530,
+      342,
+      551
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "【Web 安全加速-业务列表】点击更多按钮，弹出显隐性转发按钮，点击显隐性转发按钮后，弹出显隐性转发配置窗口；",
+    "bbox": [
+      146,
+      583,
+      850,
+      634
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "将请求自动重定向到指定 URL；",
+    "bbox": [
+      181,
+      644,
+      453,
+      662
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "开启该功能后，控制台内相关功能配置将不再生效",
+    "bbox": [
+      181,
+      673,
+      631,
+      690
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "table",
+    "img_path": "images/6600c5d3472a3b3cb5765ecb7c54ed832f2c3fc453c6ec230c924dbb52409268.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td>网站</td><td>接入状态/服务状态</td><td>接入模式</td><td>域名节点调究</td><td>操作</td></tr><tr><td></td><td>① 审核中</td><td>0 CNAME O NS</td><td>回源√</td><td>控制台 更多</td></tr><tr><td></td><td>© 未接入</td><td>O CNAME O NS</td><td>WEB安全加速网络</td><td>控制台更多</td></tr><tr><td></td><td>0 未启用</td><td>CNAME NS 0 O</td><td>回源</td><td>显隐性转发</td></tr></table>",
+    "bbox": [
+      149,
+      699,
+      848,
+      762
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "page_number",
+    "text": "11 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 10
+  },
+  {
+    "type": "text",
+    "text": "",
+    "bbox": [
+      768,
+      96,
+      842,
+      109
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/9352b224f9f2eadad52d5fd6ee977ee2d7297e27a1b595ba885b36ca78c969fe.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      161,
+      128,
+      836,
+      297
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "5.1.2. 回源配置",
+    "text_level": 2,
+    "bbox": [
+      146,
+      331,
+      319,
+      353
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "【Web安全加速-业务列表】点击【控制台】按钮，进入【回源配置】；",
+    "bbox": [
+      152,
+      384,
+      771,
+      403
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "5.1.2.1.源站设置",
+    "text_level": 2,
+    "bbox": [
+      146,
+      438,
+      319,
+      458
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "支持指定回源地址和监听端口，支持回源到 IP 及域名。具体信息请参考快速接入-源站设置；",
+    "bbox": [
+      146,
+      492,
+      852,
+      548
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/73c66b4f09171e2103206770c045ceb780171ec471147f2012fdf4034564c51f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      561,
+      848,
+      775
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "5.1.2.2.回源 HOST",
+    "text_level": 2,
+    "bbox": [
+      146,
+      806,
+      336,
+      825
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "text",
+    "text": "自定义 Web安全加速节点取源站数据时所需访问的 WEB 服务器域名；",
+    "bbox": [
+      183,
+      860,
+      801,
+      878
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "page_number",
+    "text": "12 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 11
+  },
+  {
+    "type": "image",
+    "img_path": "images/287db86c815a7cce47b777d5a32c447fdd7d48d2f32fc16cc071c0ee64dd8e06.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      149,
+      86,
+      845,
+      152
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "5.1.2.3.Range 回源",
+    "text_level": 2,
+    "bbox": [
+      146,
+      184,
+      339,
+      205
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "需要源站支持 Range请求，开启后可以按块缓存，按需回源，提高缓存命中率和相应速度；",
+    "bbox": [
+      146,
+      239,
+      848,
+      290
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "Range 回源 需要源站支持Ranqe请求，开启后可以按块缓存，按需回源，提高缓存命中率和响应速度  \nOFF  \n只对下面这些文件后缀名生效  \n视频：AVI,MP4、RMVBFLV、WMV,MOV,3GP、ASF、MPG,F4V、MKV,VOB、M3U8、TS、DAT、RM  \n音频：MP3、OGG、M4A、WMA、AIF、AU  \n安装包：APK、ZIP、EXE、RAR、IPA、PXL、DEB、SIS、JAR、XAP  \n其他: SO. CUE. CCD. MDS. IMG. 7Z. CAB. DHP. GZ. ISO. MPO. PBCV. PXL. ONP. P00, XY. XY2",
+    "bbox": [
+      151,
+      299,
+      840,
+      362
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "5.1.2.4.回源请求时长",
+    "text_level": 2,
+    "bbox": [
+      146,
+      394,
+      364,
+      414
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "安全节点的回源请求 TCP 建连超时等待时间。默认值为 30 秒，最高不超过300 秒；",
+    "bbox": [
+      146,
+      449,
+      850,
+      505
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "回源请求时长  \n安全节点的回源清求TCP建连超时等待时间默认为30秒，您可以根据实际需求设置国源清求的最长等待时间，最长不超过300s。",
+    "bbox": [
+      151,
+      521,
+      847,
+      580
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "5.1.2.5.回源健康检查",
+    "text_level": 2,
+    "bbox": [
+      146,
+      613,
+      364,
+      634
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "对于存在多个源 IP时，当安全节点在指定时间间隔内回源到某个源的失败次数连续超过指定次数时，将在指定时间内禁用此源 IP。",
+    "bbox": [
+      146,
+      668,
+      850,
+      725
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "回源健康检查 对于存在多个源IP，当安全节点在指定时间间隔内回源到某个源的失败次数超过指定次数时，将在指定时间内禁用此源IP  \n回源失败次数  \n回源失败统计时间间隔  \n回源失败禁用不可用IP时间",
+    "bbox": [
+      151,
+      741,
+      717,
+      838
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "page_number",
+    "text": "13 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 12
+  },
+  {
+    "type": "text",
+    "text": "5.1.2.6.回源保持长连接",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      389,
+      114
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "回源使用连接保活可以复用现有的连接（需源服务器支持 keepalive），避免每次请求都重新建立 TCP请求，可大幅提升回源性能，减小延迟。",
+    "bbox": [
+      146,
+      148,
+      852,
+      204
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "5.1.3. 性能优化",
+    "text_level": 2,
+    "bbox": [
+      146,
+      293,
+      319,
+      313
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "【Web安全加速-业务列表】点击【控制台】按钮，进入【性能优化】；",
+    "bbox": [
+      188,
+      346,
+      806,
+      365
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "5.1.3.1.高级缓存",
+    "text_level": 2,
+    "bbox": [
+      146,
+      399,
+      319,
+      419
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "该功能可以针对不同“后缀名”和“目录路径”及“精确匹配”的资源进行服务器缓存的设置，您可自定义资源的缓存过期时间，且支持设置缓存策略优先级。",
+    "bbox": [
+      146,
+      450,
+      852,
+      524
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "➢ 控制台里默认添加了一条静态资源缓存规则，点击编辑可进行修改。",
+    "bbox": [
+      179,
+      533,
+      818,
+      552
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "image",
+    "img_path": "images/012cb26f6c0b8ac52a209cd93d76ba495dd8c5e4413f6b8dcb7596a3c5a9e45e.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      560,
+      848,
+      774
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "text",
+    "text": "➢ 点击【新增】，增加缓存规则，下拉选择后缀名、精确匹配、模糊匹配、目录、游客缓存类型。",
+    "bbox": [
+      181,
+      784,
+      850,
+      831
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "page_number",
+    "text": "14 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 13
+  },
+  {
+    "type": "image",
+    "img_path": "images/ef3e14973f1aaacdc2dcde45b17cebeb01f30f3675e97ce359dac103b8b949c0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      149,
+      89,
+      847,
+      302
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "➢ 说明",
+    "text_level": 2,
+    "bbox": [
+      181,
+      312,
+      263,
+      329
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "⚫ 通过上下按钮调整顺序设置缓存优先级，从上往下优先级由高到低。不缓存优先级>缓存优先级(由上往下)",
+    "bbox": [
+      216,
+      340,
+      850,
+      391
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "⚫ 忽略请求头中 Cache-Control 和 Pragma：默认开启，忽略本请求头在有缓存的情况下使用缓存响应，而不向源服务器请求",
+    "bbox": [
+      216,
+      401,
+      850,
+      436
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "⚫ HTTP / HTTPS 缓存共用：同一份资源文件，HTTP 和 HTTPS 下共用缓存，可提升缓存命中率",
+    "bbox": [
+      216,
+      438,
+      850,
+      473
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "⚫ 缓存时忽略 URL 中的参数：控制缓存时是否忽略用户请求 URL 中问号之后的参数，默认情况下不会忽略“？”之后的参数",
+    "bbox": [
+      216,
+      474,
+      850,
+      510
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "⚫ 参数顺序识别：可将URL中参数相同，但是顺序不同的资源内容，忽略参数的排序，只缓存一份，可有效提高缓存命中率",
+    "bbox": [
+      216,
+      512,
+      850,
+      548
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "⚫ 遵循源站响应头部缓存规则：客户端缓存时间遵循源站设置的生效时长；",
+    "bbox": [
+      216,
+      549,
+      850,
+      585
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "5.1.3.2.页面压缩",
+    "text_level": 2,
+    "bbox": [
+      146,
+      611,
+      319,
+      631
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "支持对静态文件进行压缩，有效减小用户传输内容大小，优化内容分发效率，目前支持缓存JS、CSS、HTML文件类型。",
+    "bbox": [
+      147,
+      662,
+      848,
+      713
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "页面压缩 Gzip压缩网页资源，节约传输内容，提高访问速度，有效改善动态页面的加速支持",
+    "bbox": [
+      189,
+      739,
+      566,
+      752
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "à JS css HTML",
+    "bbox": [
+      726,
+      737,
+      842,
+      750
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "5.1.3.3.WebP 自适应",
+    "text_level": 2,
+    "bbox": [
+      146,
+      802,
+      359,
+      821
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "默认关闭，Web 安全加速节点智能判断浏览器是否支持 WebP，来决定返回",
+    "bbox": [
+      181,
+      853,
+      850,
+      871
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "page_number",
+    "text": "15 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 14
+  },
+  {
+    "type": "text",
+    "text": "WebP 格式图片还是原图，从而减少网络传输消耗，加速图片渲染速度。",
+    "bbox": [
+      146,
+      90,
+      776,
+      108
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "WebP自适应 CDN节点智能判断浏览器是否支持 WebP，来决定返回 WebP格式图片还是原图，从而减少网络传输消耗，加速图片渲染速度，此功能需要相应的资源启用了缓存",
+    "bbox": [
+      149,
+      118,
+      847,
+      141
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "5.1.3.4.异步加载",
+    "text_level": 2,
+    "bbox": [
+      146,
+      174,
+      319,
+      196
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "默认开启并锁定异步加载功能，该功能使得页面渲染不再因为加载长时间而被阻断。",
+    "bbox": [
+      146,
+      225,
+      850,
+      272
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "异步加载使页面的渲染不再因为加载长时间运行的脚本而被阻断",
+    "bbox": [
+      184,
+      296,
+      455,
+      309
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "5.1.3.5.全链路优化",
+    "text_level": 2,
+    "bbox": [
+      146,
+      357,
+      342,
+      378
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "默认开启并锁定全链路优化功能，该功能优化网站访问链路，提升网站访问 性能。",
+    "bbox": [
+      146,
+      407,
+      850,
+      454
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "全链路优化通过大数据网络感知智能调度、TCP优化、路由优化、保障访客--CDN网络--源站最佳链路",
+    "bbox": [
+      174,
+      468,
+      605,
+      482
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "5.1.3.6.移动端跳转",
+    "text_level": 2,
+    "bbox": [
+      146,
+      521,
+      341,
+      542
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "将来自移动端的请求自动重新定向到指定的 URL，输入带协议头的 URL并开启开关，则可实现移动端跳转功能。",
+    "bbox": [
+      146,
+      576,
+      850,
+      627
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "移动端跳转  \n将来自移动终端的请求自动重定向到指定的URL  \n输入跳转后的URL，以http(https)开头",
+    "bbox": [
+      151,
+      638,
+      847,
+      700
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "5.1.3.7.永远在线",
+    "text_level": 2,
+    "bbox": [
+      146,
+      731,
+      319,
+      751
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "该功能需配合网站快照使用，该功能开启后，当检测到源站宕机，则立即将网站快照里爬取的网站静态内容对外提供展示，保证网站永远在线。",
+    "bbox": [
+      146,
+      782,
+      850,
+      829
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "永远在线 当源站出现宕机，将已存在的网站快照内容提供访客访问。  \n请联系商务创建相应快照后，开启本功能",
+    "bbox": [
+      152,
+      841,
+      458,
+      868
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "page_number",
+    "text": "16 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 15
+  },
+  {
+    "type": "text",
+    "text": "创建网站快照后开启永远在线功能；",
+    "bbox": [
+      146,
+      90,
+      462,
+      108
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "",
+    "bbox": [
+      149,
+      117,
+      848,
+      162
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "5.1.3.8.浏览器缓存优化",
+    "text_level": 2,
+    "bbox": [
+      146,
+      193,
+      389,
+      214
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "当网站部署在多台服务器上，建议开启该功能，提升前端性能。",
+    "bbox": [
+      183,
+      243,
+      741,
+      262
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "浏览器缓存优化 通过移除请求头中 Entity Tags优化前端性能",
+    "bbox": [
+      152,
+      278,
+      418,
+      291
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "5.1.4. 高级缓存",
+    "text_level": 2,
+    "bbox": [
+      146,
+      366,
+      319,
+      386
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "【Web安全加速-业务列表】点击【控制台】按钮，进入【高级配置】；",
+    "bbox": [
+      189,
+      418,
+      805,
+      436
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "5.1.4.1.搜索引擎优化",
+    "text_level": 2,
+    "bbox": [
+      146,
+      472,
+      366,
+      492
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "支持输入指定 IP 让搜索引擎线路访问(如接入方式为 NS，则可直接在云安全加速—DNS 安全加速模块内进行搜索引擎线路的添加)",
+    "bbox": [
+      146,
+      526,
+      850,
+      582
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "搜索引擎优化 指定IP让蜘蛛爬取，提高搜索引擎检索效率  \n搜索引擎回源IP 更新",
+    "bbox": [
+      151,
+      595,
+      847,
+      643
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "5.1.4.2.HTTPS",
+    "text_level": 2,
+    "bbox": [
+      146,
+      709,
+      289,
+      728
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "text",
+    "text": "回源配置里添加 HTTPS协议类型加速的域名及源站设置，然后在证书管理模块中上传证书。上传后须在 Web安全加速-业务列表控制台—高级配置—HTTPS版块里选择证书并进行相应配置，方可开启 HTTPS加速。",
+    "bbox": [
+      144,
+      764,
+      852,
+      858
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "page_number",
+    "text": "17 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 16
+  },
+  {
+    "type": "image",
+    "img_path": "images/9b6d89893985019c81a08fe2228e1743030011c0251e5f2b17ce49a5ec09d2d4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      87,
+      848,
+      302
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "table",
+    "img_path": "images/3ac27eceb3404c3c66d8d33d75f65aff94cc724271a9deafac03ada473e02e69.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td rowspan=1 colspan=1>HTTP 跳转 HTTPS 方式</td><td rowspan=1 colspan=1>说明</td></tr><tr><td rowspan=1 colspan=1>关闭</td><td rowspan=1 colspan=1>不对用户请求进行强制跳转</td></tr><tr><td rowspan=1 colspan=1>全量跳转</td><td rowspan=1 colspan=1>对所有 HTTP 请求强制重定向为 HTTPS</td></tr><tr><td rowspan=1 colspan=1>指定浏览器跳转</td><td rowspan=1 colspan=1>仅对来自支持 SNI 的浏览器的 HTTP 请求重定向为HTTPS</td></tr></table>",
+    "bbox": [
+      124,
+      306,
+      853,
+      486
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "5.1.4.3.OCSP Stapling",
+    "text_level": 2,
+    "bbox": [
+      146,
+      549,
+      366,
+      569
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "浏览器需要使用 OCSP 服务检验网站证书的合法性，这里由优化节点获取网站证书的状态，主动推送给浏览器，避免因此造成的用户访问延迟；",
+    "bbox": [
+      146,
+      604,
+      850,
+      656
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "5.1.4.4.WebSocket",
+    "text_level": 2,
+    "bbox": [
+      146,
+      778,
+      336,
+      797
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "开启开关后，即可支持 WebSocket 协议。",
+    "bbox": [
+      146,
+      832,
+      510,
+      851
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "text",
+    "text": "（仅限开通Web安全加速高级版及以上或高防 IP套餐后支持WebSocket）",
+    "bbox": [
+      154,
+      869,
+      806,
+      888
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "page_number",
+    "text": "18 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 17
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "WebSocket 开启WebSocket服务 开启开关 OFF",
+    "bbox": [
+      147,
+      96,
+      848,
+      127
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "5.1.4.5.自定义 HTTP 响应头",
+    "text_level": 2,
+    "bbox": [
+      146,
+      165,
+      430,
+      185
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "设置 HTTP 响应头中的 header 信息，目前已预设9 个HTTP 请求参数且支持自定义HTTP响应头；",
+    "bbox": [
+      146,
+      219,
+      850,
+      277
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "image",
+    "img_path": "images/66f17514c98c5ecbe944f324290028348491a2f6fac45bfac529cb7ca5b8512f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      286,
+      847,
+      417
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "5.1.4.6.500 页面定制",
+    "text_level": 2,
+    "bbox": [
+      146,
+      439,
+      359,
+      461
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "定制专属 502 / 504 页面，当前支持默认 YUNDUN 错误页面、默认源站错误页面、自定义 HTML；",
+    "bbox": [
+      146,
+      495,
+      850,
+      551
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "500页面定制  \n当启用自定义 HTML 模式，可以通过编辑 HTML 代码自定义500页面，代码中不能包含JS",
+    "bbox": [
+      151,
+      564,
+      848,
+      613
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "5.1.4.7.502/504 页面定制",
+    "text_level": 2,
+    "bbox": [
+      146,
+      642,
+      405,
+      661
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "定制专属 502 / 504 页面，当前支持默认 YUNDUN 错误页面、默认源站错误页面、自定义 HTML；",
+    "bbox": [
+      146,
+      696,
+      850,
+      752
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "502 /504 页面定制",
+    "bbox": [
+      151,
+      765,
+      847,
+      815
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "page_number",
+    "text": "19 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 18
+  },
+  {
+    "type": "text",
+    "text": "5.1.4.8.公益 404",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      314,
+      112
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "定制专属 404 页面，当前支持默认源站错误页面、自定义 HTML、公益404；",
+    "bbox": [
+      181,
+      148,
+      840,
+      166
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/5aa98de7e6099009aca64a7e6a0d4dbc4f1da244888de14fbf8f2983d5f0fefe.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      149,
+      178,
+      843,
+      341
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "5.1.5. 应用安全",
+    "text_level": 2,
+    "bbox": [
+      146,
+      367,
+      319,
+      387
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "【Web安全加速-业务列表】点击【控制台】按钮，进入【应用安全】；",
+    "bbox": [
+      188,
+      419,
+      806,
+      438
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "5.1.5.1.漏洞攻击防护",
+    "text_level": 2,
+    "bbox": [
+      146,
+      473,
+      366,
+      494
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "基于大数据人工智能攻击识别引擎，可防御 SQL 注入、XSS 攻击、恶意扫描等各种漏洞攻击。同时通过访客行为和安全大数据分析，深层次拦截 WebShel。可以在左上角下拉菜单栏里选择更换防护模式。",
+    "bbox": [
+      146,
+      527,
+      852,
+      617
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "➢ 模式分为观察模式、拦截模式和封禁模式",
+    "text_level": 2,
+    "bbox": [
+      146,
+      626,
+      552,
+      644
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "观察模式：实时检测分析攻击，但不对攻击进行拦截",
+    "bbox": [
+      181,
+      653,
+      653,
+      671
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "拦截模式：发现有攻击时，YUNDUN 进行实时拦截",
+    "bbox": [
+      179,
+      686,
+      645,
+      703
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "封禁模式：发现有攻击时，YUNDUN 进行实时拦截，同时会将触发一定规则的攻击IP加入黑名单中",
+    "bbox": [
+      146,
+      722,
+      850,
+      778
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "➢ 等级分为普通和严格",
+    "bbox": [
+      146,
+      794,
+      371,
+      810
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "普通：较为宽松，基本无误防",
+    "bbox": [
+      183,
+      821,
+      452,
+      838
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "严格：严格检查，综合多方面因子，可能导致误防",
+    "bbox": [
+      181,
+      848,
+      633,
+      866
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "text",
+    "text": "当您发现在严格模式下存在较多误拦截，或者业务存在较多不可控的用户输",
+    "bbox": [
+      181,
+      877,
+      852,
+      895
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      64
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "page_number",
+    "text": "20 / 60",
+    "bbox": [
+      472,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 19
+  },
+  {
+    "type": "image",
+    "img_path": "images/2c491901fbd023a05b6dcc7a652cd14f65a941d9c8dcce369e247a3d461db276.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      149,
+      688,
+      191,
+      701
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "智能算法模型，深度检测系统中存在的网站后门",
+    "bbox": [
+      149,
+      482,
+      845,
+      516
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "入（例如富文本编辑器、技术论坛等），建议您选择普通模式",
+    "bbox": [
+      146,
+      90,
+      689,
+      108
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "当您需要更严格地防护 SQL注入、命令执行、路径穿越时，建议您选择严格模式。",
+    "bbox": [
+      146,
+      121,
+      850,
+      173
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "注：Web安全加速-体验版仅支持观察模式，且不支持开启 AI 引擎；",
+    "bbox": [
+      181,
+      186,
+      783,
+      205
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "漏洞攻击防护 基于大数据人工智能攻击识别引警，可防御SOI注入 XSS攻击，恶意扫描等各种漏洞攻击，同时通过访客行为和安全大数据分  \n析，深层次拦截WebShel  \n如需具体配置，请跳转至精准访问控制  \n1. 模式分为观察模式、拦截模式和封禁模式 观察模式  \n观察模式：实时检测分析攻击，但不对攻击进行拦截 拦截模式  \n拦截模式：发现有攻击时，YUNDUN进行实时拦截  \n封禁模式：发现有攻击时，YUNDUN进行实时拦截，同时会将触发一定规则的攻击IP加入黑名单中  \n2. 等级分为普通和严格  \n普通：较为宽松，基本无误防  \n严格：严格检查，综合多方面因子，可能导致误防  \n当您发现在严格模式下存在较多误拦载，或省业备存在较多不可控的用户输入（例如富文本编报器，技术论坛等），建议您选择普通模式  \n等级选择 普通 9 严格  \nAI引擎",
+    "bbox": [
+      151,
+      215,
+      843,
+      379
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "5.1.5.2.WebShell",
+    "text_level": 2,
+    "bbox": [
+      146,
+      407,
+      317,
+      426
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "智能算法模型，深度检测系统中存在的网站后门。",
+    "bbox": [
+      181,
+      457,
+      620,
+      476
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "5.1.5.3.Web 蜜网",
+    "text_level": 2,
+    "bbox": [
+      146,
+      542,
+      322,
+      562
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "依多年攻防实战经验，推出了针对高风险攻击者使用的工具及其攻击手法的诱捕技术，同时支持多种实施部署方案。",
+    "bbox": [
+      146,
+      594,
+      850,
+      640
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "text",
+    "text": "开启 Web密网，选择开启模式，根据提示填写内容。",
+    "bbox": [
+      181,
+      653,
+      650,
+      671
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/d86347b249de33788d5f312151deb967d562d34a8bfc671c4d6d5cc9c12ad160.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      245,
+      686,
+      843,
+      800
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "page_number",
+    "text": "21 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 20
+  },
+  {
+    "type": "image",
+    "img_path": "images/7c38f423ca36a1ca443cfbefc2fb6b656fa03c48ea566ead42d257adeddc1fdc.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      242,
+      86,
+      842,
+      249
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "5.1.5.4.WAF 拦截页面定制",
+    "text_level": 2,
+    "bbox": [
+      146,
+      275,
+      418,
+      297
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "定制专属WAF拦截页面，不开启是默认使用Web安全加速提供的拦截页面。",
+    "bbox": [
+      181,
+      331,
+      850,
+      350
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "WAF拦截页面定制 定制专属WAF拦截页面，不开启是默认使用Web应用防火墙提供的拦截页面 默认YUNDUN错误页面  \n当启用自定义HTML模式，可以通过编辑HTML代码自定义拦截页面，代码中不能包含JS 默认YUNDUN错误页面",
+    "bbox": [
+      151,
+      361,
+      840,
+      413
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "5.1.6. 内容安全",
+    "text_level": 2,
+    "bbox": [
+      146,
+      439,
+      319,
+      460
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "【Web安全加速-业务列表】点击【控制台】按钮，进入【内容安全】；",
+    "bbox": [
+      188,
+      492,
+      805,
+      511
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "5.1.6.1.网站快照",
+    "text_level": 2,
+    "bbox": [
+      146,
+      546,
+      319,
+      567
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "分区域、分时间对外提供快照访问控制，强烈建议在敏感时期启用网站快照访问控制，可100%保障内容安全。",
+    "bbox": [
+      146,
+      596,
+      852,
+      648
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "➢ 创建快照",
+    "text_level": 2,
+    "bbox": [
+      146,
+      661,
+      270,
+      680
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "备份内容支持首页、全站；",
+    "bbox": [
+      181,
+      689,
+      418,
+      707
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "text",
+    "text": "支持每日定时抓取页面内容；",
+    "bbox": [
+      183,
+      718,
+      438,
+      736
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "page_number",
+    "text": "22 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 21
+  },
+  {
+    "type": "image",
+    "img_path": "images/0dcb513066f6d1b4d7b9db131beb5ff57335ff0ef150dcdf8fa50b9838757ed3.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      91,
+      847,
+      263
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "➢ 快照操作",
+    "text_level": 2,
+    "bbox": [
+      147,
+      275,
+      268,
+      292
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "text",
+    "text": "支持立即刷新、预览、配置、删除网站快照；其中配置支持修改备份内容（首页/全站）、浏览器渲染抓取（需要网站支持浏览器渲染，开启后爬虫会以 JS方式抓取，但需明白，开启后会加大整体爬取时长）、每日定时更新（采取独家智能算法，每日定时抓取页面内容，若抓取失败，访客继续访问时，会再次抓取页面内容）、起始抓取页面、黑名单 URL；",
+    "bbox": [
+      179,
+      303,
+      852,
+      448
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "image",
+    "img_path": "images/d357f4a63f974896062d3a4074cb9aa61f3f7544c736256e2b1e9c1844869dd7.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      460,
+      848,
+      674
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "page_number",
+    "text": "23 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 22
+  },
+  {
+    "type": "image",
+    "img_path": "images/65d18b479d7e44c2e3fc0d700f1571529375996522a2fc1984f191bbc7f6b50d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      91,
+      848,
+      335
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "➢ 快照使用",
+    "text_level": 2,
+    "bbox": [
+      146,
+      349,
+      268,
+      367
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "提供分时、分区的快照服务，保障业务系统的安全。网页遭受破坏和篡改后，自动调用备份内容对外提供服务，避免篡改页面流出，以免对业务系统信誉造成不良影响。当业务系统宕机或服务不可用时可以自动调用镜像内容对外提供服务，保证业务系统永远在线。",
+    "bbox": [
+      179,
+      376,
+      852,
+      479
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "image",
+    "img_path": "images/3dd04814e28e8082b00897aece8b8322ec5574bf6e0ab376c29d8b8d4b55e115.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      483,
+      848,
+      705
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "5.1.6.2.内容替换",
+    "text_level": 2,
+    "bbox": [
+      146,
+      731,
+      319,
+      752
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "text",
+    "text": "一键过滤和替换整个应用系统中敏感信息、反动言论和淫秽内容，支持YUNDUN 默认词库、定制专属敏感词库，可避免因敏感信息导致的业务系统被关停的风险。",
+    "bbox": [
+      144,
+      782,
+      852,
+      866
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "page_number",
+    "text": "24 / 60",
+    "bbox": [
+      472,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 23
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "开启自名单后只允许自名单中城名访词，开启黑名单后只禁止墨名单中城名访间",
+    "bbox": [
+      240,
+      445,
+      448,
+      482
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "过滤和替换敏感信息、反动言论和淫秽内容  \n1.默认模式·使用 YUNDUN专人定期画新的教感词岸  \n2. 自定义模式：用户需要设置自定义敏感词，系统仅对自定义敏感词进行检测  \n3. 温合模式：敏感词座取 YUNDUN默认词座与用户自定义敏感词并集  \n4. 敏感词默认替换为\\*  \n5.自定义敏感词的设置上限为100个，单个敏感词长度上限为25个字  \n自定义敏感词 添加  \n数感词替换为",
+    "bbox": [
+      243,
+      93,
+      472,
+      187
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "5.1.7. 业务安全",
+    "text_level": 2,
+    "bbox": [
+      146,
+      258,
+      317,
+      278
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "【Web安全加速-业务列表】点击【控制台】按钮，进入【业务安全】；",
+    "bbox": [
+      189,
+      310,
+      805,
+      329
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "5.1.7.1.防盗链",
+    "text_level": 2,
+    "bbox": [
+      146,
+      363,
+      294,
+      385
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "保护网站资源不被外部盗用；",
+    "bbox": [
+      183,
+      414,
+      436,
+      432
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "5.1.7.2.区域屏蔽",
+    "text_level": 2,
+    "bbox": [
+      146,
+      518,
+      319,
+      538
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "可根据业务需求，允许或禁止特定区域的终端用户对网站资源的访问；",
+    "bbox": [
+      181,
+      568,
+      801,
+      587
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "区域屏蔽 可根据业务需求，允许或禁止特定区域的终端用户对网站资源的访问  \n可根据业务需求，允许或禁止特定区域的终端用户对网站资源的访问  \n开启白名单后只允许白名单中地区访间，开启黑名单后只禁止黑名单中地区访问城名  \n支持按国家、省市维度进行配置  \n电踏准访问控制引整驱动，开启防御后具体防御策略配置请至随准访问控制引警处查看",
+    "bbox": [
+      151,
+      600,
+      845,
+      674
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "5.1.7.3.源站保护",
+    "text_level": 2,
+    "bbox": [
+      146,
+      709,
+      317,
+      730
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "根据源站处理性能，设置一定时间内回源请求次数限制，配置后超出的请求将被丢弃，可有效防止回源请求过大导致服务器过载",
+    "bbox": [
+      146,
+      760,
+      850,
+      807
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "根据源站处理性能，设置一定时间内回源请求次数限制，配置后超出的清求格被丢弃，可有效防止回源清求讨大导致服务器过载  \n2. 设置前请确认正常业务回源请求大小，否则可能影响业务使用体验  \n回源请求数",
+    "bbox": [
+      247,
+      816,
+      840,
+      879
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "page_number",
+    "text": "25 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 24
+  },
+  {
+    "type": "text",
+    "text": "5.1.7.4.防 CC",
+    "text_level": 2,
+    "bbox": [
+      146,
+      92,
+      284,
+      112
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "有效防止 CC 攻击。YUNDUN 全局默认对搜索引擎放行，防护等级分为默认、普通、严格和验证码四种，防护的严格程度层层递进，适合对服务体验和安全性侧重不同的用户。",
+    "bbox": [
+      146,
+      148,
+      852,
+      228
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "置  \n默认：系统只对灾难性攻击行为为用户进行安全拦截  \n普通：系统会智能识别出可疑请求，并且自动选择合适的验证方式（建议正在遗受到CC攻击时开启）  \n严格：建议仅在正在受到CC攻击且防御不佳时开启",
+    "bbox": [
+      149,
+      237,
+      845,
+      317
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "5.1.7.5.访客鉴权",
+    "text_level": 2,
+    "bbox": [
+      146,
+      387,
+      317,
+      407
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "通过算法签名对请求进行校验，可 100%识别针对应用的各种 CC攻击，无漏报误报，适用于 APP和API 场景；",
+    "bbox": [
+      144,
+      442,
+      850,
+      498
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "注：访客鉴权一旦开启，该域名下的所有请求必须鉴权通过才能正常访问，斗则请求将被拒绝，务必对接测试通过后再切业务。",
+    "bbox": [
+      147,
+      512,
+      848,
+      558
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "code",
+    "sub_type": "algorithm",
+    "code_caption": [],
+    "code_footnote": [],
+    "code_body": "访客鉴权  \n开启访问鉴权功能前，请将生成的密钥部署到请求中，并按援入文档步逐完成清求签名。  \n开启此功能后，安全节点将开启访问校验，校验通过的予以放行，未通过校验的请求将被拦截。接入幕助",
+    "bbox": [
+      149,
+      569,
+      847,
+      645
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "5.1.7.6.Bot 行为管理",
+    "text_level": 2,
+    "bbox": [
+      146,
+      680,
+      357,
+      700
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "使用 ATD 智能引擎及威胁情报库，甄别分类友好及恶意机器人程序，可按需使用 精准访问控制引擎 采取针对性的流量管理策略；",
+    "bbox": [
+      146,
+      736,
+      850,
+      788
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "text",
+    "text": "系统预设 12 种 Bots 类型，用户可以选择相应的 Bots 进行处置方式的选择，处置方式有：通用、观察、阻断、封禁、人机验证、密网牵引；",
+    "bbox": [
+      146,
+      800,
+      850,
+      853
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "page_number",
+    "text": "26 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 25
+  },
+  {
+    "type": "image",
+    "img_path": "images/55df50c6af025a80700fa915d0da91b36106987e2aabf9d4bef774bcf9118666.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      89,
+      848,
+      318
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "5.1.8. 精准访问控制",
+    "text_level": 2,
+    "bbox": [
+      146,
+      350,
+      366,
+      370
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "【Web 安全加速-业务列表】点击【控制台】按钮，进入【精准访问控制】；",
+    "bbox": [
+      188,
+      403,
+      848,
+      422
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "text",
+    "text": "5.1.8.1.精准访问控制支持的匹配字段及逻辑",
+    "text_level": 2,
+    "bbox": [
+      146,
+      456,
+      601,
+      478
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "table",
+    "img_path": "images/bc9d21d6093f1228f699d5f4415d32e0bb0e419105d63a2fc5f76f6e6f363d69.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"1\" rowspan=\"1\">匹配字段</td><td colspan=\"1\" rowspan=\"1\">字段描述</td><td colspan=\"1\" rowspan=\"1\">匹配逻辑</td></tr><tr><td colspan=\"1\" rowspan=\"1\">URL</td><td colspan=\"1\" rowspan=\"1\">访问请求的 URL 地址</td><td colspan=\"1\" rowspan=\"1\">包含不包含等于不等于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">IP</td><td colspan=\"1\" rowspan=\"1\">访问请求的来源IP，支持填写IP或IP段</td><td colspan=\"1\" rowspan=\"1\">等于不等于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Referer</td><td colspan=\"1\" rowspan=\"1\">访问请求的来源网址，即该访问请求是从哪个页面跳转产生的</td><td colspan=\"1\" rowspan=\"1\">包含不包含不存在长度大于长度等于长度小于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">来路域名</td><td colspan=\"1\" rowspan=\"1\">访客通过该域名搜索或浏览目标域名</td><td colspan=\"1\" rowspan=\"1\">等于不等于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">访客区域</td><td colspan=\"1\" rowspan=\"1\">访客所在区域</td><td colspan=\"1\" rowspan=\"1\">属于不属于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">User-Agent</td><td colspan=\"1\" rowspan=\"1\">发起访问请求的客户端的浏览器标识、渲染引擎标识和版本信息等浏览器相关信息</td><td colspan=\"1\" rowspan=\"1\">包含不包含等于不等于不存在长度大于长度等于长度小于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">请求类型</td><td colspan=\"1\" rowspan=\"1\">访问请求的类型，常用的包括 POST、GET 等</td><td colspan=\"1\" rowspan=\"1\">属于不属于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">URL 请求参数</td><td colspan=\"1\" rowspan=\"1\">URL地址中的参数部分，包括 Host、Content-Type、Cookie、Content-Length 等</td><td colspan=\"1\" rowspan=\"1\">包含不包含等于不等于不存在长度大于长度等于长度小于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">POST 请求参数</td><td colspan=\"1\" rowspan=\"1\">请求的 content-type 为x-www-form-urlencoded 时，请求Body 里的参数键值对</td><td colspan=\"1\" rowspan=\"1\">包含不包含等于不等于不存在长度大于长度等于长度小于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">URL 查询字符串</td><td colspan=\"1\" rowspan=\"1\">URL 查询字符串：请求URL“？”之后的部分，如a=1&amp;b=2</td><td colspan=\"1\" rowspan=\"1\">包含不包含等于不等于不存在长度大于长度等于长度小于</td></tr><tr><td colspan=\"1\" rowspan=\"1\">请求头</td><td colspan=\"1\" rowspan=\"1\">HTTP 请求头部字段，可指定某一个字段设置策略</td><td colspan=\"1\" rowspan=\"1\">包含不包含等于不等于不存在长度大于</td></tr><tr><td>请求时间</td><td>访问云安全节点的请求</td><td>长度等于 长度小于 属于 不属于</td></tr><tr><td>请求方法</td><td>发起时间 访问云安全节点的请求 方法，如 HEAD、GET、</td><td>等于 不等于</td></tr><tr><td>请求协议</td><td>POST、PUT等 访问云安全节点的请求 协议，如HTTP、HTTPS、 Websocket 等</td><td>属于 不属于</td></tr><tr><td>设备类型</td><td>访问云安全节点的终端 应用类型，如 QQ 浏览 器、微信浏览器、PC浏 览器等</td><td>等于 不等于</td></tr><tr><td>IP类型</td><td>访问云安全节点的客户 端IP的属性，如搜索引 擎、合作伙伴、IDC、僵</td><td>等于 不等于</td></tr><tr><td>后缀</td><td>尸网络等 请求 URL 的文件名后缀， 如jpg、png、css、php等</td><td>等于 不等于</td></tr><tr><td>服务端口</td><td>请求的云安全节点的服 务器端口，如 80，443</td><td>等于 不等于</td></tr><tr><td>IP请求频率 单IP 单 URL 请求频率</td><td>客户端发出请求的频率 客户端发出单个 URL 的</td><td>• 大于 X秒Y次 • 大于 X秒Y次</td></tr><tr><td>源响应状态码</td><td>源服务器响应的请求状 态码，如403，404，405 等</td><td>状态码等于 X秒 Y 次 状态码大于X秒Y 次 状态码 大于等于 X 秒Y次</td></tr></table>",
+    "bbox": [
+      147,
+      501,
+      848,
+      888
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "page_number",
+    "text": "27 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 26
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      149,
+      83,
+      850,
+      895
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "page_number",
+    "text": "28 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 27
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      147,
+      82,
+      850,
+      888
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "page_number",
+    "text": "29 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 28
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      147,
+      82,
+      850,
+      271
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "5.1.8.2.新增精准访问控制策略",
+    "text_level": 2,
+    "bbox": [
+      146,
+      297,
+      460,
+      317
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "针对七层提供精准化访问控制台，可以根据业务情况定制专有防护策略；",
+    "bbox": [
+      181,
+      348,
+      821,
+      366
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "image",
+    "img_path": "images/104e24581df1981b699e579bb36435a2fcf40cd151f505e03f43f6118dd5ebef.jpg",
+    "image_caption": [
+      "➢ 新增规则集"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      406,
+      847,
+      574
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "➢ 新增规则",
+    "text_level": 2,
+    "bbox": [
+      147,
+      589,
+      268,
+      606
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "text",
+    "text": "匹配条件",
+    "text_level": 2,
+    "bbox": [
+      183,
+      617,
+      267,
+      633
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "image",
+    "img_path": "images/5a88b4a2ab0dc0d43b8ae8c2df6b3f76bb035f4d5cef98ab1aba36ed29b680f4.jpg",
+    "image_caption": [
+      "处置方式"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      640,
+      850,
+      841
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "page_number",
+    "text": "30 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 29
+  },
+  {
+    "type": "image",
+    "img_path": "images/e26f45577aad30a21c3d20ed2570ccb9be0183f924b016034dc208017da827bc.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      91,
+      847,
+      281
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "➢ 管理规则",
+    "text_level": 2,
+    "bbox": [
+      147,
+      294,
+      268,
+      311
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "用户可对已添加的规则进行暂停、启用、删除、刷新、优先级排序等操作、以及通过处置方式或者匹配条件进行搜索",
+    "bbox": [
+      146,
+      322,
+      850,
+      368
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "image",
+    "img_path": "images/68f3a5fc6df8af74a578cbc47c9328e2b699e53cc30321bd7ed116345583db70.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      376,
+      847,
+      571
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "➢ 策略管理页面-匹配记录",
+    "text_level": 2,
+    "bbox": [
+      147,
+      585,
+      383,
+      601
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "点击匹配记录按钮，将跳转至统计报表-精准访问控制页面，并默认筛选该规则的命中记录；",
+    "bbox": [
+      179,
+      607,
+      850,
+      652
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "image",
+    "img_path": "images/f1c636c84325894476b0dcb186d26c5381b36b0490ef6833f53c28f293caeafe.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      658,
+      848,
+      859
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "page_number",
+    "text": "31 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 30
+  },
+  {
+    "type": "text",
+    "text": "5.1.9. 网络安全",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      319,
+      114
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "5.1.9.1.防 DDoS",
+    "text_level": 2,
+    "bbox": [
+      146,
+      146,
+      312,
+      167
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "体验版不支持防 DDoS，如遇 DDoS 攻击，YUNDUN 会将域名解析回源停止服务；",
+    "bbox": [
+      147,
+      202,
+      850,
+      253
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "image",
+    "img_path": "images/6dcc60a77a67f2444ddbf2e14ad7e77f1b0b09e91e5bcee695c1fa2353c3f97d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      262,
+      848,
+      380
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "已开启套餐所分配的资源池内全力防御服务；",
+    "bbox": [
+      183,
+      392,
+      579,
+      410
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "image",
+    "img_path": "images/2740816b543b776e1ebad841b76c4df70500ec7f243f0254d6b5a20bea9a43f4.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      418,
+      848,
+      541
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "5.1.9.2.网络安全",
+    "text_level": 2,
+    "bbox": [
+      146,
+      570,
+      319,
+      590
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "基于 DNS 安全流量接管，隐藏源服务器 IP；",
+    "bbox": [
+      181,
+      625,
+      579,
+      643
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "image",
+    "img_path": "images/ce1a876eb667c7726fdb7265344c70ceb01852818d8612228af78f6e8c341b95.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      656,
+      848,
+      780
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "page_number",
+    "text": "32 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 31
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.批量操作",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      317,
+      114
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.1. 批量添加网站",
+    "text_level": 2,
+    "bbox": [
+      146,
+      147,
+      401,
+      167
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "在【Web 安全加速-业务列表】处点击“批量添加网站”按钮，进入“批量添加网站”页面；",
+    "bbox": [
+      146,
+      202,
+      852,
+      258
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "批量添加网站：一次性最多添加 500 个网站，使用回车键分隔多个网站；",
+    "bbox": [
+      181,
+      275,
+      823,
+      294
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "image",
+    "img_path": "images/e4fa7829166e17bd5ff77e850bbd7bb7e6e82a3f92901be87daef4a4579147e0.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      306,
+      847,
+      466
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "➢ 是否为网站添加源 IP：选中后，会弹出添加源站操作，点击添加，弹出新增源站设置窗口；",
+    "bbox": [
+      181,
+      480,
+      850,
+      531
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "➢ 是否添加到分组：选中后，会弹出添加到分组操作，点击添加，弹出新增源站设置窗口；",
+    "bbox": [
+      181,
+      541,
+      850,
+      587
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "注意：本次添加源站仅允许添加 80、443 端口的源站；即在批量添加网站时，",
+    "bbox": [
+      181,
+      600,
+      840,
+      619
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "网站所能添加源 IP最多有两个监听端口的源站数据；",
+    "bbox": [
+      181,
+      638,
+      645,
+      656
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2. 批量配置",
+    "text_level": 2,
+    "bbox": [
+      146,
+      692,
+      354,
+      712
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "用户勾选需要批量配置的网站，勾选完成后，点击“批量配置”按钮，跳转至批量配置页面；（可提前勾选或进入批量配置后再次选择确认）",
+    "bbox": [
+      146,
+      741,
+      850,
+      789
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "text",
+    "text": "注：仅允许审核通过、审核中的域名进行批量配置；",
+    "bbox": [
+      179,
+      797,
+      640,
+      816
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "page_number",
+    "text": "33 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 32
+  },
+  {
+    "type": "image",
+    "img_path": "images/85e6b00b6b6170734fe3fba717d3f927c2d2fe8a6a56036ac183d26426ee71d8.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      146,
+      90,
+      850,
+      262
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..1. 批量配置-域名选择",
+    "text_level": 2,
+    "bbox": [
+      146,
+      296,
+      431,
+      313
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "在批量配置页面，用户可根据自己的需求通过【手动选择】和【按组选择】的方式重新筛选域名；",
+    "bbox": [
+      146,
+      346,
+      853,
+      392
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "image",
+    "img_path": "images/7a0f89c070dfae04e762dccbd17ab9c4b2fc9002ad9230fb7aa82f56e8a710bc.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      400,
+      848,
+      537
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "当用户通过【手动选择】的方式点击清空已选后，用户可选择全选，也可查询后全选；（无法选择非审核通过、审核中的网站）",
+    "bbox": [
+      146,
+      551,
+      850,
+      596
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "image",
+    "img_path": "images/8050502064fbe388018cfeca8781a326b92bf3e627d645cea5f8f1ee4e47294d.jpg",
+    "image_caption": [
+      "5.1.10.2..2. 域名节点调度-域名节点状态"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      600,
+      847,
+      747
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "域名节点调度可批量修改域名节点状态；",
+    "bbox": [
+      181,
+      844,
+      539,
+      862
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "保留原配置:针对所选网站，不做节点状态的修改；",
+    "bbox": [
+      181,
+      876,
+      625,
+      894
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "page_number",
+    "text": "34 / 60",
+    "bbox": [
+      472,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 33
+  },
+  {
+    "type": "text",
+    "text": "回源：针对所选网站，网站批量回源；",
+    "bbox": [
+      181,
+      90,
+      519,
+      108
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "Web安全加速网络：针对所选网站，批量修改为 Web安全加速网络；",
+    "bbox": [
+      178,
+      121,
+      796,
+      140
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "TCP安全加速网络：针对所选网站，批量修改为 TCP安全加速网络；",
+    "bbox": [
+      179,
+      158,
+      783,
+      177
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "注：当网站已开通 TCP安全加速套餐时，只能选择回源、TCP 安全加速网络，当切换为Web安全加速网络时会切换失败；",
+    "bbox": [
+      147,
+      196,
+      840,
+      252
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "所选网站含有审核中网站时，不可点击域名节点调度配置按钮；",
+    "bbox": [
+      181,
+      266,
+      741,
+      284
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "image",
+    "img_path": "images/6921521abe38675a7caafcd79a24edb2b6a3aa60cfb2bf641b301e97ee315931.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      293,
+      850,
+      451
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..3. 回源配置-源站设置",
+    "text_level": 2,
+    "bbox": [
+      146,
+      500,
+      430,
+      518
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "可批量修改所选网站的源站设置；",
+    "bbox": [
+      181,
+      550,
+      478,
+      568
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "源站设置策略分为：保留原配置、新增、修改",
+    "bbox": [
+      181,
+      577,
+      593,
+      596
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "保留原配置：不对当前所选网站的源站做变更；",
+    "bbox": [
+      183,
+      606,
+      600,
+      624
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "image",
+    "img_path": "images/0f65bb490974b7432d10a1b4a3403852dc2ffc98b7ab47c8b55f8c4e37665841.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "新增：在当前已存在的监听端口的基础上新增其他监听端口配置；"
+    ],
+    "bbox": [
+      147,
+      631,
+      848,
+      810
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "若用户仅使用 Web 安全加速体验版、高级版，用户网站所能添加的监听端",
+    "bbox": [
+      181,
+      870,
+      852,
+      888
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "page_number",
+    "text": "35 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 34
+  },
+  {
+    "type": "text",
+    "text": "口为 80、443；",
+    "bbox": [
+      183,
+      95,
+      314,
+      111
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "若用户使用 Web 安全加速商业版及以上或高防 IP 旗舰版及以上套餐，用户网站可添加非标端口；",
+    "bbox": [
+      181,
+      130,
+      848,
+      183
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "image",
+    "img_path": "images/f170daedd5d3091eef689eef731fd353d8a6023bccb6136b09782f27b9c9b19f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      149,
+      193,
+      848,
+      420
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "修改-回源设置变更：基于监听端口修改源站配置，当所选网站未添加该端口时无效；",
+    "bbox": [
+      144,
+      456,
+      850,
+      507
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "修改-监听端口变更：批量修改已有监听端口信息；（请您知悉：当变更后监听端口为多个时，线路设置中端口配置无效）",
+    "bbox": [
+      181,
+      520,
+      850,
+      571
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "当回源设置变更时，线路设置的添加策略分为追加、覆盖添加；",
+    "bbox": [
+      181,
+      581,
+      741,
+      600
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "追加：在当前端口已有源站的基础上新增主线路或备线路；",
+    "bbox": [
+      181,
+      608,
+      700,
+      627
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "text",
+    "text": "覆盖添加：删除当前端口已配置的源站，重新添加源 IP；",
+    "bbox": [
+      181,
+      640,
+      682,
+      659
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "page_number",
+    "text": "36 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 35
+  },
+  {
+    "type": "image",
+    "img_path": "images/c1f4c18400a2ca1c281eecc84b3d8c1840a766194b9027e5653c6636c7d369df.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      90,
+      848,
+      319
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..4. 性能优化-高级缓存",
+    "text_level": 2,
+    "bbox": [
+      146,
+      370,
+      430,
+      388
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "高级缓存开关新增保留原配置选项，即不对所选网站是否开启做调整；",
+    "bbox": [
+      181,
+      420,
+      800,
+      438
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "缓存或不缓存的添加方式分为追加、覆盖添加两种；",
+    "bbox": [
+      181,
+      448,
+      640,
+      467
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "追加：即在当前的基础上新增缓存或不缓存的数据；",
+    "bbox": [
+      181,
+      475,
+      640,
+      494
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "覆盖添加：即删除当前配置，重新添加缓存或不缓存的数据；",
+    "bbox": [
+      181,
+      504,
+      721,
+      521
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "image",
+    "img_path": "images/e80739d4845b20936b6ea7591176c2f43cceffe6129fe8ce4b9b622450ff9cb9.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      532,
+      848,
+      799
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "page_number",
+    "text": "37 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 36
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..5. 性能优化-WebP 自适应",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      468,
+      112
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "WebP自适应仅新增保留原配置选择项；",
+    "bbox": [
+      179,
+      148,
+      534,
+      166
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "image",
+    "img_path": "images/25470eb8794f3ac51fa384fbb578ccb9e871c2feae693d1ab56dee5daecdc9fd.jpg",
+    "image_caption": [
+      "5.1.10.2..6. 性能优化-移动端跳转"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      178,
+      848,
+      434
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "移动端跳转新增保留原配置选择项；",
+    "bbox": [
+      181,
+      530,
+      499,
+      548
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "用户仅能在开启移动端跳转时才能进行配置，每次批量配置会把之前的配置覆盖掉；",
+    "bbox": [
+      181,
+      558,
+      850,
+      604
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "image",
+    "img_path": "images/9ab9755f7039676c64d6c5513b1401f9a8523f38f286256df721cca6a09a07eb.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      607,
+      852,
+      869
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "page_number",
+    "text": "38 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 37
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..7. 性能优化-浏览器缓存优化",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      490,
+      112
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "浏览器缓存优化仅新增保留原配置选择项；",
+    "bbox": [
+      181,
+      145,
+      559,
+      161
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "image",
+    "img_path": "images/83cc5684735f28d613570bd1e5dc21e43c1205a5c3bd8b4b62a568fde1a7735c.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      168,
+      850,
+      423
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..8. 高级配置-HTTPS",
+    "text_level": 2,
+    "bbox": [
+      146,
+      489,
+      408,
+      508
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "HTTPS批量操作支持保留原配置、ON、OFF；",
+    "bbox": [
+      179,
+      544,
+      584,
+      562
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "保留原配置：针对所选域名的 HTTPS配置，不做任何修改；",
+    "bbox": [
+      181,
+      581,
+      705,
+      599
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "OFF：关闭所选域名的HTTPS配置；",
+    "bbox": [
+      181,
+      618,
+      499,
+      636
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "ON：支持证书保留原配置或选择新的证书，且支持对 HTTP 跳转 HTTPS、HTTP2、HSTS、支持的最小 TLS版本进行修改；",
+    "bbox": [
+      146,
+      655,
+      840,
+      712
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "image",
+    "img_path": "images/e55cebae7bdc12469b4a6796a2b2fe013b6f08a7871e41d763d1faa6a8341b8d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      726,
+      848,
+      879
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "page_number",
+    "text": "39 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 38
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..9. 高级配置-设置 HTTP 自定义响应头",
+    "text_level": 2,
+    "bbox": [
+      146,
+      129,
+      568,
+      147
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "设置 HTTP自定义响应头，批量操作时开关项新增保留原配置项；  \n在添加自定义响应头时，存在追加、覆盖添加两种添加方式；",
+    "bbox": [
+      181,
+      183,
+      756,
+      235
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "image",
+    "img_path": "images/8d0997ffdc7d7de33ffa9e130c758f581bd6d3ecb70bcefc957f20cb2e98239a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      243,
+      845,
+      475
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..10. 高级配置-500 页面定制",
+    "text_level": 2,
+    "bbox": [
+      146,
+      525,
+      468,
+      543
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "500 页面定制批量操作时仅新增保留原配置项；选择保留原配置时不做调整；",
+    "bbox": [
+      181,
+      579,
+      848,
+      596
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "image",
+    "img_path": "images/e51fbd192914cf28f8e86a4b9f37b1ef342bdac9e88acc3d7e8c67eb8fa3ddcf.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      606,
+      853,
+      866
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "page_number",
+    "text": "40 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 39
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..11. 高级配置-502/504 页面定制",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      507,
+      112
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "502/504 页面定制批量操作时仅新增保留原配置项；选择保留原配置时不做 调整；",
+    "bbox": [
+      146,
+      148,
+      850,
+      198
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "image",
+    "img_path": "images/cfa5b4405a6ec663a30adffeb210d5b522e7102c2782ee5aeada01ec9bd32fc2.jpg",
+    "image_caption": [
+      "5.1.10.2..12. 高级配置-公益 404"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      204,
+      850,
+      464
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "公益 404 批量操作时仅新增保留原配置项；选择保留原配置时不做调整；",
+    "bbox": [
+      181,
+      562,
+      821,
+      580
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "image",
+    "img_path": "images/129c7a5f602ec105057c4ae3b8ac61027c74565396493b22c038e0a4e4c41155.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      598,
+      852,
+      860
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "page_number",
+    "text": "41 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 40
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..13. 应用安全-漏洞攻击防护",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      470,
+      112
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "漏洞攻击防护批量操作支持保留原配置、ON、OFF；",
+    "bbox": [
+      181,
+      148,
+      645,
+      166
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "保留原配置：针对所选域名的漏洞攻击防护配置，不做任何修改；",
+    "bbox": [
+      181,
+      181,
+      759,
+      199
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "OFF：关闭所选域名的漏洞攻击防护配置；",
+    "bbox": [
+      179,
+      212,
+      552,
+      230
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "ON：对域名的漏洞攻击防护模式保留原配置或选择新的模式，且支持对等级选择、AI 引擎进行配置；",
+    "bbox": [
+      146,
+      249,
+      850,
+      306
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "image",
+    "img_path": "images/4d73d8faa03aadf524746fda2fd2ff2b7ff0204115ad9b62b9e6f958408ebea8.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      318,
+      847,
+      494
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..14. 应用安全-Web 蜜网",
+    "text_level": 2,
+    "bbox": [
+      146,
+      526,
+      435,
+      545
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "Web蜜网批量配置支持保留原配置、OFF、红网通用后台诱导、自有定制 Web蜜网；",
+    "bbox": [
+      146,
+      581,
+      850,
+      632
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "保留原配置：即针对所选域名的 Web蜜网配置不做任何修改；",
+    "bbox": [
+      181,
+      645,
+      731,
+      664
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "OFF：针对所选域名的Web蜜网，统一 OFF；",
+    "bbox": [
+      181,
+      682,
+      583,
+      701
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "红网通用后台诱导、自有定制 Web蜜网可参考 Web蜜网配置；",
+    "bbox": [
+      181,
+      720,
+      741,
+      738
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "image",
+    "img_path": "images/140711eb072f29fd5ce392253b994ed80e8a6080f4b45c20dc01bf529d573c1a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      752,
+      845,
+      891
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "page_number",
+    "text": "42 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      910
+    ],
+    "page_idx": 41
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..15. 应用安全-WAF 拦截页面定制.",
+    "text_level": 2,
+    "bbox": [
+      146,
+      129,
+      521,
+      147
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "WAF 拦截页面定制批量配置支持保留原配置、默认 YUNDUN 页面、自定义HTML；",
+    "bbox": [
+      144,
+      183,
+      850,
+      239
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "image",
+    "img_path": "images/9fd6a4615db0f8e4bcfb6480460d8897290159a7d768d11aa7a8455dfdc2972d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      254,
+      847,
+      369
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..16. 内容安全-网站快照",
+    "text_level": 2,
+    "bbox": [
+      146,
+      404,
+      430,
+      423
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "网站快照批量配置支持保留原配置、ON、OFF 三项配置；",
+    "bbox": [
+      181,
+      458,
+      690,
+      476
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "其中保留原配置为所选域名的网站快照配置不做任何修改；",
+    "bbox": [
+      181,
+      492,
+      699,
+      510
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "OFF 为所选域名的网站快照配置全部 OFF；",
+    "bbox": [
+      181,
+      523,
+      557,
+      542
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "ON 支持为所选域名修改备份内容、浏览器渲染抓取、每日定时更新、快照时间时间、区域模式进行修改；",
+    "bbox": [
+      146,
+      560,
+      850,
+      612
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "image",
+    "img_path": "images/cdf1ac7829081a16ec51a9258fd6cee6546a1795ec1cf89bb0ec6e9508e27000.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      615,
+      845,
+      820
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "page_number",
+    "text": "43 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 42
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..17. 内容安全-内容替换",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      430,
+      112
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "内容替换批量配置支持保留原配置、OFF、默认、自定义、混合模式；",
+    "bbox": [
+      181,
+      148,
+      794,
+      166
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "其中保留原配置：所选域名不做任何配置修改；",
+    "bbox": [
+      181,
+      181,
+      600,
+      199
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "OFF：所选域名均关闭内容替换；",
+    "bbox": [
+      181,
+      214,
+      472,
+      230
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "默认：所选域名的内容替换配置均修改为默认；",
+    "bbox": [
+      181,
+      246,
+      600,
+      263
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "自定义：所选域名的内容替换配置均修改为自定义，支持追加或覆盖添加敏感词；",
+    "bbox": [
+      146,
+      274,
+      852,
+      319
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "混合模式：所选域名的内容替换配置均修改为混合模式，支持追加或覆盖添加敏感词；",
+    "bbox": [
+      146,
+      329,
+      850,
+      375
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "image",
+    "img_path": "images/8bfb81fc1abfbb026e7b4b487d3db9c52e31628a256e8d00f0e7cafbb3ea4e9d.jpg",
+    "image_caption": [
+      "5.1.10.2..18. 业务安全-防盗链"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      384,
+      847,
+      543
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "防盗链批量配置支持保留原配置、ON、OFF；",
+    "bbox": [
+      181,
+      627,
+      584,
+      645
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "其中保留原配置：所选域名不做任何配置修改；",
+    "bbox": [
+      181,
+      661,
+      600,
+      678
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "OFF：所选域名均关闭防盗链；",
+    "bbox": [
+      181,
+      693,
+      452,
+      709
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "text",
+    "text": "ON：所选域名均开启防盗链，且支持对防盗链追加/覆盖添加策略；",
+    "bbox": [
+      181,
+      730,
+      778,
+      747
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "page_number",
+    "text": "44 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 43
+  },
+  {
+    "type": "image",
+    "img_path": "images/31a5a2a2c9187c0455611e8d13b26c3e5fe0284822ea05fc94f208b9756fcb8f.jpg",
+    "image_caption": [
+      "5.1.10.2..19. 业务安全-区域屏蔽"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      90,
+      847,
+      263
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "区域屏蔽批量配置支持保留原配置、ON、OFF；",
+    "bbox": [
+      181,
+      350,
+      603,
+      368
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "其中保留原配置：所选域名不做任何配置修改；",
+    "bbox": [
+      181,
+      382,
+      600,
+      401
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "OFF：所选域名均关闭区域屏蔽；",
+    "bbox": [
+      181,
+      414,
+      472,
+      434
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "ON：所选域名均开启区域屏蔽，且支持修改屏蔽模式、区域、访问控制时间策略；",
+    "bbox": [
+      146,
+      451,
+      850,
+      504
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "image",
+    "img_path": "images/db1da6469be308a90245080b542e5dc6b1ce9190619c8d8632abfcff2aca0a93.jpg",
+    "image_caption": [
+      "5.1.10.2..20. 业务安全-防 CC"
+    ],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      516,
+      847,
+      705
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "text",
+    "text": "防CC批量配置支持保留原配置、OFF、默认、普通、严格、验证码模式；",
+    "bbox": [
+      181,
+      793,
+      830,
+      810
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "page_number",
+    "text": "45 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 44
+  },
+  {
+    "type": "image",
+    "img_path": "images/3cc3a273865206d45701e5d0ec82f2ce6f589da36b498f783e07cdfa0e0d0cf7.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      90,
+      847,
+      281
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..21. 业务安全-源站保护",
+    "text_level": 2,
+    "bbox": [
+      146,
+      315,
+      430,
+      332
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "源站保护批量配置支持保留原配置、ON、OFF；",
+    "bbox": [
+      181,
+      368,
+      603,
+      386
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "其中保留原配置：所选域名不做任何配置修改；",
+    "bbox": [
+      181,
+      401,
+      600,
+      419
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "OFF：所选域名均关闭源站保护；",
+    "bbox": [
+      181,
+      434,
+      472,
+      451
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "ON：所选域名均开启源站保护，且支持修改回源请求数；",
+    "bbox": [
+      181,
+      470,
+      689,
+      488
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "image",
+    "img_path": "images/4c2b8ebcf20aebcb163e8c85c980533eba8c8258f066736dca25e6c00d5b00c1.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      506,
+      843,
+      640
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.2..22. 精准访问控制",
+    "text_level": 2,
+    "bbox": [
+      146,
+      670,
+      379,
+      688
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "精准访问控制批量配置支持保留原配置、ON、OFF；",
+    "bbox": [
+      181,
+      720,
+      643,
+      738
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "其中保留原配置：所选域名不做任何配置修改；",
+    "bbox": [
+      181,
+      752,
+      600,
+      770
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "OFF：所选域名均关闭精准访问控制；",
+    "bbox": [
+      181,
+      784,
+      514,
+      802
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "ON：所选域名均开启精准访问控制，且支持追加、覆盖添加精准访问控制规则；",
+    "bbox": [
+      146,
+      821,
+      852,
+      873
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "page_number",
+    "text": "46 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 45
+  },
+  {
+    "type": "text",
+    "text": "追加：即在已有规则的基础上新增精准访问控制策略；",
+    "bbox": [
+      179,
+      90,
+      660,
+      108
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "覆盖添加：即删除已有规则后再新增精准访问控制策略；",
+    "bbox": [
+      181,
+      117,
+      680,
+      136
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "新增规则操作请参考精准访问控制配置；",
+    "bbox": [
+      181,
+      145,
+      539,
+      164
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "image",
+    "img_path": "images/71542415e6872c7f4abb915d4730444b960e7ad560c7f6854d7b0da1a96ccf77.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      170,
+      845,
+      312
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.3. 批量删除",
+    "text_level": 2,
+    "bbox": [
+      146,
+      342,
+      354,
+      362
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "客户输入需要删除的域名，点击提交按钮，会生成一条批量任务，任务详情请前往任务列表中查看；",
+    "bbox": [
+      146,
+      392,
+      850,
+      439
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "其中使用 NS接入的域名需要先修改为回源、已添加至 TCP 安全加速套餐的需要先解除与TCP 安全加速套餐的绑定关系方可删除成功。",
+    "bbox": [
+      146,
+      451,
+      852,
+      508
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "image",
+    "img_path": "images/c3e5025b87857ae2b47f097d05f7e32788fed1cdf428755cf6743a87e6633241.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      520,
+      847,
+      661
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "5.1.10.4. 批量导出域名",
+    "text_level": 2,
+    "bbox": [
+      146,
+      692,
+      401,
+      712
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "导出字段包括：域名、所属主域名、接入模式、CNAME记录值、协议类型、监听端口、协议类型、监听端口、取源协议、负载均衡方式、回源类型、源站信息；",
+    "bbox": [
+      146,
+      746,
+      850,
+      826
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "text",
+    "text": "批量导出域名默认导出全部域名，并支持选中勾选、证书绑定、分组、域名节点状态、输入域名模糊查询的筛选导出；",
+    "bbox": [
+      146,
+      834,
+      852,
+      882
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      65
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "page_number",
+    "text": "47 / 60",
+    "bbox": [
+      472,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 46
+  },
+  {
+    "type": "image",
+    "img_path": "images/e7bd468cb328d1d2cca4b17a5d67e710a309103aa4143334ae512c6127de4f49.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      146,
+      89,
+      848,
+      262
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "5.2. 分组管理",
+    "text_level": 2,
+    "bbox": [
+      144,
+      331,
+      327,
+      353
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "登录云盾控制台，选择【云安全加速—Web 安全加速—业务列表】，点击进入【分组管理】",
+    "bbox": [
+      144,
+      385,
+      852,
+      437
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "5.2.1. 分组管理",
+    "text_level": 2,
+    "bbox": [
+      144,
+      464,
+      319,
+      485
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "用户根据自己业务需要，新增域名分组；",
+    "bbox": [
+      181,
+      513,
+      539,
+      531
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "image",
+    "img_path": "images/84d8868ef4eb3050be3cfda56798cf02cb21b64667655aa9321a0d36732ec95a.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      537,
+      848,
+      795
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "5.2.2. 分组批量配置",
+    "text_level": 2,
+    "bbox": [
+      144,
+      820,
+      366,
+      840
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "用户可以按照分组对组内域名进行批量配置，点击【批量配置】后会跳转到",
+    "bbox": [
+      179,
+      869,
+      852,
+      887
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "page_number",
+    "text": "48 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 47
+  },
+  {
+    "type": "text",
+    "text": "批量配置按分组配置的页面。",
+    "bbox": [
+      146,
+      90,
+      403,
+      108
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "image",
+    "img_path": "images/84b282261609f9eaa645a877e72de61a745affe374ddcc09a08e300ef838d892.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      116,
+      848,
+      256
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "5.2.3. 分组清理缓存",
+    "text_level": 2,
+    "bbox": [
+      146,
+      322,
+      366,
+      343
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "用户可以按照分组对组内域名进行缓存清理，点击【清理缓存】后针对分组中域名提交清理缓存认证。（因分组只能添加域名，所提交的清理缓存任务均为整站刷新。）",
+    "bbox": [
+      146,
+      370,
+      852,
+      444
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "image",
+    "img_path": "images/4b8f6c588c9617fc53f1aa7b301d6e2d3411fcadd42bef4b7b8ad2c8ae484f88.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      455,
+      848,
+      589
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "5.2.4. 分组管理",
+    "text_level": 2,
+    "bbox": [
+      146,
+      623,
+      319,
+      643
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "text",
+    "text": "用户可对已有分组进行编辑，可以修改组名、备注及增删组内域名；组外域名可通过【手动输入】或【选择框】来进行选中，选中的域名可以通过穿梭按钮添加进组；组内域名选中后可以通过穿梭按钮移出分组。",
+    "bbox": [
+      144,
+      671,
+      852,
+      746
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "page_number",
+    "text": "49 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 48
+  },
+  {
+    "type": "image",
+    "img_path": "images/4c9b7460c8088ba05d03b20c4d220938651255959c41ff7d3936d2138fc4fb7d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      89,
+      848,
+      321
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "5.2.5. 删除分组",
+    "text_level": 2,
+    "bbox": [
+      146,
+      350,
+      319,
+      370
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "删除分组时，会进行二次确认，且分组中已有域名时，不允许用户删除；",
+    "bbox": [
+      181,
+      399,
+      821,
+      417
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "image",
+    "img_path": "images/04bea9d9c32b048c5c3e47dbc7039b683e74df9716ed8320892ad10493f01542.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      423,
+      848,
+      700
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "5.3. 预热刷新",
+    "text_level": 2,
+    "bbox": [
+      146,
+      760,
+      326,
+      783
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "登录云盾控制台，选择【云安全加速—Web 安全加速—预热刷新】",
+    "bbox": [
+      181,
+      814,
+      773,
+      832
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "page_number",
+    "text": "50 / 60",
+    "bbox": [
+      472,
+      898,
+      534,
+      912
+    ],
+    "page_idx": 49
+  },
+  {
+    "type": "text",
+    "text": "5.3.1. 清理缓存",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      319,
+      114
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "强制取源拉取更新的文件，并更新 Web 安全加速节点上的指定文件。支持对指定域名整站、指定 URL 及指定目录刷新。",
+    "bbox": [
+      146,
+      146,
+      852,
+      203
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "5.3.1.1.整站刷新",
+    "text_level": 2,
+    "bbox": [
+      146,
+      236,
+      319,
+      258
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "单账号每分钟仅支持添加 2 次整站刷新任务，单次最多支持提交 200 条，每天最多支持2000 条整站刷新任务。",
+    "bbox": [
+      146,
+      291,
+      852,
+      348
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "image",
+    "img_path": "images/fe5af105097d19de51213e87c9ccd7665b942dbccb5b4b92ee27941d9c85fc32.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      361,
+      848,
+      499
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "5.3.1.2.指定 URL 刷新",
+    "text_level": 2,
+    "bbox": [
+      146,
+      530,
+      369,
+      550
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "单账号每分钟仅支持添加 2 次指定 URL 刷新任务，单次最多支持提交 200条，每天最多支持 2000 条指定 URL 刷新任务。",
+    "bbox": [
+      146,
+      585,
+      852,
+      642
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "image",
+    "img_path": "images/30c10bc83965c246bd42c3b90fa83ab4f70d44c8aba97eb4b32e86dcba031de6.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      655,
+      848,
+      791
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "page_number",
+    "text": "51 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 50
+  },
+  {
+    "type": "text",
+    "text": "5.3.1.3.指定目录刷新",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      366,
+      114
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "单账号每分钟仅支持添加2次指定目录刷新任务，单次最多支持提交200条，每天最多支持2000 条指定目录刷新任务。",
+    "bbox": [
+      146,
+      148,
+      850,
+      204
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "image",
+    "img_path": "images/2127ed9dbe513915d41a6cfbf94a0d79d2dc0974c1f55987ec8ed778ea8ad7a7.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      216,
+      848,
+      356
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "5.3.2. 缓存预热",
+    "text_level": 2,
+    "bbox": [
+      146,
+      386,
+      319,
+      406
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "提前将需要缓存的资源预热到节点上，提升缓存命中率和请求速度；",
+    "bbox": [
+      181,
+      435,
+      781,
+      453
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "image",
+    "img_path": "images/a0fe7945600b30b97039d05ff2f2f9bb1ad02c1c4357fc250f4a9d94868a8298.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      458,
+      848,
+      623
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "5.4. 配置模板",
+    "text_level": 2,
+    "bbox": [
+      146,
+      684,
+      326,
+      707
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "登录云盾控制台，选择【云安全加速—Web 安全加速—配置模板】",
+    "bbox": [
+      181,
+      739,
+      771,
+      757
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "5.4.1. 新增/修改配置模板",
+    "text_level": 2,
+    "bbox": [
+      146,
+      789,
+      423,
+      810
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "点击【新增模板】按钮，进入“新增配置模板”页面；",
+    "bbox": [
+      181,
+      840,
+      660,
+      858
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "text",
+    "text": "新增模板后，点击【修改】按钮，进入“修改配置模板”窗口。",
+    "bbox": [
+      181,
+      868,
+      742,
+      885
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "page_number",
+    "text": "52 / 60",
+    "bbox": [
+      472,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 51
+  },
+  {
+    "type": "image",
+    "img_path": "images/bb1768546e291c1ce667a4976101be7741194c7756cdff6be67f45cfe69b2bee.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      146,
+      79,
+      848,
+      469
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "5.4.2. 绑定至业务",
+    "text_level": 2,
+    "bbox": [
+      146,
+      498,
+      342,
+      519
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "在【Web安全加速-配置模板】处点击“绑定至业务”按钮，进入“业务绑定”页面；",
+    "bbox": [
+      146,
+      551,
+      850,
+      602
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "image",
+    "img_path": "images/a47009178637fa6fdfb0af9d0bb97656f55c1e104a33376900fe79ea32736f43.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      612,
+      848,
+      839
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "page_number",
+    "text": "53 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 52
+  },
+  {
+    "type": "text",
+    "text": "5.5. 证书管理",
+    "text_level": 2,
+    "bbox": [
+      146,
+      92,
+      326,
+      114
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "登录云盾控制台，选择【云安全加速—Web 安全加速—证书管理】",
+    "bbox": [
+      181,
+      146,
+      771,
+      164
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "5.5.1. 申购证书",
+    "text_level": 2,
+    "bbox": [
+      146,
+      198,
+      319,
+      219
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "点击申购按钮，弹出申购证书窗口，输入需要申购证书的域名，点击确认按 钮即可；",
+    "bbox": [
+      146,
+      247,
+      850,
+      293
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "image",
+    "img_path": "images/33dc8d1be2c9366da001abe00669e2aeca9ca71c7c5c6a96ff923fb3cdecc380.jpg",
+    "image_caption": [],
+    "image_footnote": [
+      "注意："
+    ],
+    "bbox": [
+      147,
+      300,
+      847,
+      480
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "➢ 申请证书前请保证域名已接入 WEB 安全加速；",
+    "bbox": [
+      181,
+      520,
+      625,
+      538
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "➢ 如您需要为泛域名申购证书，请确保泛域名的主域名已接入 DNS安全加速；",
+    "bbox": [
+      181,
+      557,
+      852,
+      609
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "➢ 免费证书只支持 Let‘s Encrypt 的域名型证书，有效期为 3 个月，到期自动续签；",
+    "bbox": [
+      181,
+      621,
+      850,
+      675
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "5.5.2. 上传证书",
+    "text_level": 2,
+    "bbox": [
+      146,
+      702,
+      319,
+      724
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "点击【上传自有证书】按钮，进入“创建证书”窗口，在弹窗中填写证书名称并上传证书；",
+    "bbox": [
+      144,
+      751,
+      850,
+      799
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "证书名称支持 4-50 位的汉字、英文字母、数字、特殊字符；",
+    "bbox": [
+      181,
+      810,
+      722,
+      829
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "text",
+    "text": "上传证书支持手动输入证书、上传文件提交证书公钥和私钥；",
+    "bbox": [
+      181,
+      845,
+      721,
+      863
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "page_number",
+    "text": "54 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 53
+  },
+  {
+    "type": "image",
+    "img_path": "images/5075325f544913e0d54c50735175398894d70c077f439985d27de6450f1881b1.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      84,
+      848,
+      285
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "注意：",
+    "bbox": [
+      181,
+      294,
+      236,
+      311
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "➢ 证书可以重复上传，但是证书名称不可重复。",
+    "bbox": [
+      181,
+      322,
+      583,
+      340
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "➢ 证书支持手动输入、文件上传 2 种方式。",
+    "bbox": [
+      181,
+      350,
+      547,
+      367
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "➢ 如您的证书需要被多个 Web 安全加速-业务列表中子域名使用，请您上传多次不同名称的相同证书，以保证您的使用。",
+    "bbox": [
+      181,
+      378,
+      850,
+      424
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "5.5.3. 下载证书",
+    "text_level": 2,
+    "bbox": [
+      146,
+      453,
+      319,
+      473
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "在证书列表中选择想要下载的证书，点击下载按钮即可；",
+    "bbox": [
+      181,
+      501,
+      680,
+      519
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "image",
+    "img_path": "images/e101ef9dd8704101b8cbd67969028c4748ae1738532fe36691b1d17845341eb5.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      525,
+      848,
+      709
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "5.5.4. 证书关联",
+    "text_level": 2,
+    "bbox": [
+      146,
+      733,
+      321,
+      753
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "text",
+    "text": "证书关联业务时，仅针对证书绑定的且已经添加到 Web安全加速-业务列表中的域名；",
+    "bbox": [
+      146,
+      787,
+      852,
+      839
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "page_number",
+    "text": "55 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 54
+  },
+  {
+    "type": "image",
+    "img_path": "images/bfed9333ad0611abd67cda3f3ce65fd5c96da86b9469dfe7df1bfaf2983f624c.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      87,
+      848,
+      225
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "text",
+    "text": "5.5.5. 编辑证书",
+    "text_level": 2,
+    "bbox": [
+      146,
+      258,
+      319,
+      278
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "text",
+    "text": "对证书信息编辑时，新证书绑定域名需包含原证书所绑定的域名；",
+    "bbox": [
+      181,
+      306,
+      759,
+      324
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "text",
+    "text": "注意：",
+    "bbox": [
+      181,
+      335,
+      236,
+      351
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "text",
+    "text": "➢ 仅支持上传托管的证书进行编辑；",
+    "bbox": [
+      181,
+      362,
+      514,
+      380
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "text",
+    "text": "➢ 在修改时， \\*.demo.com 包含 www.demo.com",
+    "bbox": [
+      181,
+      394,
+      630,
+      412
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "image",
+    "img_path": "images/ed9bbd0192b0cf83833078cec402c8aab89ea9191b3b4fb1056cf2f3107cb097.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      425,
+      848,
+      639
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "text",
+    "text": "5.5.6. 删除证书",
+    "text_level": 2,
+    "bbox": [
+      146,
+      669,
+      319,
+      689
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "text",
+    "text": "客户可根据需要选中需要删除的证书，点击删除即可，但已绑定域名的证书不允许删除；",
+    "bbox": [
+      146,
+      718,
+      852,
+      764
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "page_number",
+    "text": "56 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 55
+  },
+  {
+    "type": "image",
+    "img_path": "images/65d0ae05ae9b2d521a3c87feb1a10d669f6a0b8faa1b08fb661798c319d49ea1.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      146,
+      89,
+      848,
+      262
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "text",
+    "text": "5.6. 任务列表",
+    "text_level": 2,
+    "bbox": [
+      146,
+      331,
+      327,
+      353
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "text",
+    "text": "登录云盾控制台，选择【云安全加速—Web 安全加速—任务列表】",
+    "bbox": [
+      181,
+      385,
+      771,
+      403
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "text",
+    "text": "5.6.1. 批量任务",
+    "text_level": 2,
+    "bbox": [
+      146,
+      436,
+      317,
+      457
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "text",
+    "text": "展示批量配置任务与模板配置任务及详情；",
+    "bbox": [
+      181,
+      485,
+      559,
+      504
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "image",
+    "img_path": "images/e61893ef61ea8d7305485bbf7cd5dfa76424324412e2444ef1f02d0b39cfa650.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      510,
+      848,
+      727
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "page_number",
+    "text": "57 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 56
+  },
+  {
+    "type": "text",
+    "text": "5.6.2. 清理缓存",
+    "text_level": 2,
+    "bbox": [
+      146,
+      93,
+      319,
+      114
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "image",
+    "img_path": "images/dc12005727a6578fd48500730889a3e458ab5adbfc4f584894511ed0bc28686d.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      139,
+      848,
+      354
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "5.6.3. 缓存预热",
+    "text_level": 2,
+    "bbox": [
+      146,
+      384,
+      319,
+      405
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "展示预热刷新任务进度及详情",
+    "bbox": [
+      181,
+      434,
+      450,
+      450
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "image",
+    "img_path": "images/2d664eb127212d5c3a60a6e744de13af3a4a00cad8306a53007b9a4512aedf91.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      458,
+      848,
+      674
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "5.7. 统计报表",
+    "text_level": 2,
+    "bbox": [
+      146,
+      702,
+      326,
+      724
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "text",
+    "text": "登录云盾控制台，选择【云安全加速—Web 安全加速—统计报表】",
+    "bbox": [
+      181,
+      756,
+      773,
+      774
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      405,
+      49,
+      593,
+      65
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "page_number",
+    "text": "58 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 57
+  },
+  {
+    "type": "image",
+    "img_path": "images/f7e94110a82e857de46711c30b805f93e09d9ad89fe028754e9cb48e0dcf5d6f.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      89,
+      848,
+      318
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "table",
+    "img_path": "images/33bbfc0416b9744681fccd04b26415e5a0303bf835c7245639ac5fc77cc6473b.jpg",
+    "table_caption": [],
+    "table_footnote": [],
+    "table_body": "<table><tr><td colspan=\"1\" rowspan=\"1\">项目</td><td colspan=\"1\" rowspan=\"1\">监控指标</td><td colspan=\"1\" rowspan=\"1\">可选时间</td></tr><tr><td colspan=\"1\" rowspan=\"1\">流量带宽</td><td colspan=\"1\" rowspan=\"1\">命中缓存流量、回源总流量、CDN流量、带宽峰值（带宽及流量趋势图支持按命中/回源、大陆/海外、节点进行查询）</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">访问分析</td><td colspan=\"1\" rowspan=\"1\">总请求数、加速请求数、独立IP个数、页面浏览量</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">请求分布</td><td colspan=\"1\" rowspan=\"1\">浏览器分布、ISP分布、操作系统分布、请求次数全国分布TOP5、请求次数全球分布 TOP5</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">状态码分析</td><td colspan=\"1\" rowspan=\"1\">状态码总数、错误码总数、错误率</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">热点分析</td><td colspan=\"1\" rowspan=\"1\">热门 URLTOP20、热门 referer TOP20</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">漏洞入侵分析</td><td colspan=\"1\" rowspan=\"1\">攻击总次数、攻击类型总数、攻击IP总数、TOP5攻击IP、TOP10攻击类型、攻击IP地理分布、WAF攻击趋势、入侵事件、定向攻击事件、扫描事件</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">CC 攻击分析</td><td colspan=\"1\" rowspan=\"1\">攻击总次数、攻击峰值、肉鸡总数、TOP10今日被攻击界面、TOP10今日被攻击IP、CC 攻击趋势、CC 攻击统计地图</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Bot 面板</td><td colspan=\"1\" rowspan=\"1\">请求次数及占比（真人、已知合法Bot、已知恶意 Bot、未知 Bot）、Bot 请求次数趋势、Bot 访问流量趋势、动静态资源请求次数趋势、已知Bot活动分析、未知 Bot 活动分析</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">精准访问控制</td><td colspan=\"1\" rowspan=\"1\">命中策略总次数、命中观察次数、命中人机识别次数、命中阻断次数、命中封禁次数、命中放行次数、命中蜜网牵引次数、规则详情列表</td><td colspan=\"1\" rowspan=\"1\">今天、昨天、7天、自定义30天内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">可视化推演</td><td colspan=\"1\" rowspan=\"1\">实时展示 WAF 攻击数据</td><td colspan=\"1\" rowspan=\"1\"></td></tr></table>",
+    "bbox": [
+      147,
+      325,
+      867,
+      856
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "page_number",
+    "text": "59 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 58
+  },
+  {
+    "type": "table",
+    "img_path": "",
+    "table_caption": [],
+    "table_footnote": [],
+    "bbox": [
+      147,
+      83,
+      865,
+      198
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "5.8. 操作记录",
+    "text_level": 2,
+    "bbox": [
+      146,
+      259,
+      326,
+      280
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "text",
+    "text": "操作记录可以查看 Web 安全加速操作记录，可以通过起止日期、日志关键词查询记录，可以导出查询的记录。",
+    "bbox": [
+      146,
+      312,
+      852,
+      365
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "image",
+    "img_path": "images/b832875dab1c477f49fe32661be957194b2696e0c605d7d1dd680a209b4f9973.jpg",
+    "image_caption": [],
+    "image_footnote": [],
+    "bbox": [
+      147,
+      375,
+      847,
+      527
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "header",
+    "text": "上海云盾信息技术有限公司",
+    "bbox": [
+      406,
+      49,
+      591,
+      64
+    ],
+    "page_idx": 59
+  },
+  {
+    "type": "page_number",
+    "text": "60 / 60",
+    "bbox": [
+      473,
+      898,
+      532,
+      912
+    ],
+    "page_idx": 59
+  }
+]

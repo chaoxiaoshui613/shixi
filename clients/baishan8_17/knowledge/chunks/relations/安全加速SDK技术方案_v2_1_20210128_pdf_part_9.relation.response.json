@@ -1,0 +1,182 @@
+{
+  "edges": [
+    {
+      "id": "去中心化防护:enhances:抗攻击能力",
+      "source": "去中心化防护",
+      "relation": "enhances",
+      "target": "抗攻击能力",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为去中心化防护，理论上无上限的抗攻击能力。",
+      "category": "relation"
+    },
+    {
+      "id": "多云bgp节点:part_of:去中心化防护",
+      "source": "多云bgp节点",
+      "relation": "part_of",
+      "target": "去中心化防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为1000+多云BGP节点，秒级调度切换，即使有攻击影响也非常有限。",
+      "category": "relation"
+    },
+    {
+      "id": "链路监控:enhances:网络加速",
+      "source": "链路监控",
+      "relation": "enhances",
+      "target": "网络加速",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为大量节点，完善的链路监控，客户端最快链路调度，网络加速。",
+      "category": "relation"
+    },
+    {
+      "id": "dns解析:depends_on:dns",
+      "source": "dns解析",
+      "relation": "depends_on",
+      "target": "dns",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "传统方案为需要 DNS 解析；APP版为无需 DNS 解析。",
+      "category": "relation"
+    },
+    {
+      "id": "弹性防护:enhances:调度能力",
+      "source": "弹性防护",
+      "relation": "enhances",
+      "target": "调度能力",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为弹性扩展，成本很低。",
+      "category": "relation"
+    },
+    {
+      "id": "调度策略:enhances:风险隔离",
+      "source": "调度策略",
+      "relation": "enhances",
+      "target": "风险隔离",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为多维度，调度策略很灵活，风险隔离，攻击隔离。",
+      "category": "relation"
+    },
+    {
+      "id": "调度策略:enhances:攻击隔离",
+      "source": "调度策略",
+      "relation": "enhances",
+      "target": "攻击隔离",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为多维度，调度策略很灵活，风险隔离，攻击隔离。",
+      "category": "relation"
+    },
+    {
+      "id": "链路加密:enhances:攻击url",
+      "source": "链路加密",
+      "relation": "enhances",
+      "target": "攻击url",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为链路加密，黑客找不到攻击URL。",
+      "category": "relation"
+    },
+    {
+      "id": "防外挂:part_of:业务安全",
+      "source": "防外挂",
+      "relation": "part_of",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为天生具有防外挂、欺诈作弊等业务安全能力。",
+      "category": "relation"
+    },
+    {
+      "id": "欺诈作弊:part_of:业务安全",
+      "source": "欺诈作弊",
+      "relation": "part_of",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为天生具有防外挂、欺诈作弊等业务安全能力。",
+      "category": "relation"
+    },
+    {
+      "id": "高防服务:competes_with:去中心化防护",
+      "source": "高防服务",
+      "relation": "competes_with",
+      "target": "去中心化防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "与传统高防服务相比，APP版为去中心化防护，理论上无上限的抗攻击能力。",
+      "category": "relation"
+    },
+    {
+      "id": "中心化防护:competes_with:去中心化防护",
+      "source": "中心化防护",
+      "relation": "competes_with",
+      "target": "去中心化防护",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "传统方案为中心化防护，抗攻击能力有限；APP版为去中心化防护，理论上无上限的抗攻击能力。",
+      "category": "relation"
+    },
+    {
+      "id": "防护节点:part_of:去中心化防护",
+      "source": "防护节点",
+      "relation": "part_of",
+      "target": "去中心化防护",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "传统方案为用户集中到少数几个防护节点上；APP版为用户分散到不同节点上。",
+      "category": "relation"
+    },
+    {
+      "id": "攻击目标:depends_on:攻击url",
+      "source": "攻击目标",
+      "relation": "depends_on",
+      "target": "攻击url",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "传统方案为容易被黑客找到攻击URL；APP版为链路加密，黑客找不到攻击URL。",
+      "category": "relation"
+    },
+    {
+      "id": "调度切换:depends_on:调度能力",
+      "source": "调度切换",
+      "relation": "depends_on",
+      "target": "调度能力",
+      "confidence": "medium",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为秒级调度，快速切换节点。",
+      "category": "relation"
+    },
+    {
+      "id": "多云:part_of:多云bgp节点",
+      "source": "多云",
+      "relation": "part_of",
+      "target": "多云bgp节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为1000+多云BGP节点，秒级调度切换。",
+      "category": "relation"
+    },
+    {
+      "id": "bgp:part_of:多云bgp节点",
+      "source": "bgp",
+      "relation": "part_of",
+      "target": "多云bgp节点",
+      "confidence": "high",
+      "source_file": "安全加速SDK技术方案 v2.1 20210128.pdf [part 9]",
+      "context": "APP版为1000+多云BGP节点，秒级调度切换。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1825,
+    "output_tokens": 957,
+    "total_tokens": 2782,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4579,
+    "finish_reason": "stop"
+  }
+}

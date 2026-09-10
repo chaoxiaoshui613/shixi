@@ -1,0 +1,1522 @@
+{
+  "edges": [
+    {
+      "id": "一种逗猫棒:is_a:实用新型专利",
+      "source": "一种逗猫棒",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "实用新型名称：一种逗猫棒",
+      "category": "relation"
+    },
+    {
+      "id": "一种逗猫棒:is_a:逗猫棒",
+      "source": "一种逗猫棒",
+      "relation": "is_a",
+      "target": "逗猫棒",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "实用新型名称：一种逗猫棒",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利:is_a:实用新型",
+      "source": "实用新型专利",
+      "relation": "is_a",
+      "target": "实用新型",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:is_a:专利证书",
+      "source": "实用新型专利证书",
+      "relation": "is_a",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:国家知识产权局",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "国家知识产权局",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:专利法",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:初步审查",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:专利登记",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "颁发实用新型专利证书并在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "实用新型专利证书:depends_on:专利登记簿",
+      "source": "实用新型专利证书",
+      "relation": "depends_on",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "颁发实用新型专利证书并在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:授权公告日",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权自授权公告之日起生效",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利年费",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费。未按照规定缴纳年费的，专利权自应当缴纳年费期满之日起终止。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利法",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:实施细则",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利登记簿",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利登记",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利证书",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利权期限",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利申请日",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利权的转移",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:质押",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:无效",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:终止",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:恢复",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:专利权人的姓名或名称",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:国籍",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:地址变更",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利登记簿:depends_on:专利登记",
+      "source": "专利登记簿",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "颁发实用新型专利证书并在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "专利登记簿:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "专利登记簿",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利登记簿",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况。专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:证书号",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "证书号",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "证书号第13841916号",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:印花税",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "印花税",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "印花税",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:代扣专用章",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "代扣专用章",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "代扣专用章",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:国家知识产权局",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "国家知识产权局",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权人",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:发明人",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "发明人：杨友明;赵大江;侯超",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:申请人",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "申请人",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:授权公告日",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "授权公告日：2021年08月03日",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:授权公告号",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "授权公告号",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "授权公告号：CN213848205U",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利申请日",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利申请日：2020年09月25日",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:一种逗猫棒",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "一种逗猫棒",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "实用新型名称：一种逗猫棒",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:东莞市优普宠爱电子科技有限公司",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:杨友明",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "杨友明",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "发明人：杨友明;赵大江;侯超",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:赵大江",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "赵大江",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "发明人：杨友明;赵大江;侯超",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:侯超",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "侯超",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "发明人：杨友明;赵大江;侯超",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:地址:523000",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "地址:523000",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "地 址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:东莞",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "地 址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利年费",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "本专利的年费应当在每年09月25日前缴纳。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利法",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:初步审查",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:实施细则",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权期限",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权的转移",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:质押",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:无效",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:终止",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:恢复",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权人的姓名或名称",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:国籍",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:地址变更",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利登记",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利年费",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "本专利的年费应当在每年09月25日前缴纳。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利法",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:初步审查",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:实施细则",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权期限",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权的转移",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:质押",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:无效",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:终止",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:恢复",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权人的姓名或名称",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:国籍",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:地址变更",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利登记",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利年费",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "本专利的年费应当在每年09月25日前缴纳。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利法",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:初步审查",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:实施细则",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权期限",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权的转移",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:质押",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:无效",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:终止",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:恢复",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权人的姓名或名称",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:国籍",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:地址变更",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利登记",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利年费",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "本专利的年费应当在每年09月25日前缴纳。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利法",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:初步审查",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:实施细则",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权期限",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权的转移",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:质押",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:无效",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:终止",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:恢复",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权人的姓名或名称",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:国籍",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:地址变更",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利登记",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利年费",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "本专利的年费应当在每年09月25日前缴纳。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利法",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:初步审查",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:实施细则",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权期限",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权的转移",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:质押",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:无效",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:终止",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:恢复",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权人的姓名或名称",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:国籍",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:地址变更",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利登记",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利年费",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "本专利的年费应当在每年09月25日前缴纳。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利法",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:初步审查",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:实施细则",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权期限",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权的转移",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:质押",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:无效",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:终止",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:恢复",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权人的姓名或名称",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:国籍",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:地址变更",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利登记",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利年费",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "本专利的年费应当在每年09月25日前缴纳。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利法",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:初步审查",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发实用新型专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:实施细则",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "实施细则",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权期限",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权期限",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权期限为十年，自申请日起算。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权的转移",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权的转移",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:质押",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "质押",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:无效",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "无效",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:终止",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "终止",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:恢复",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "恢复",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利权人的姓名或名称",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利权人的姓名或名称",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:国籍",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "国籍",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:地址变更",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "地址变更",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利证书记载专利权登记时的法律状况",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利证书记载专利权登记时的法律状况",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书:depends_on:专利登记",
+      "source": "专利证书",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "一种逗猫棒专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2068,
+    "output_tokens": 8192,
+    "total_tokens": 10260,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32953,
+    "finish_reason": "length"
+  }
+}

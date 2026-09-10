@@ -1,0 +1,312 @@
+{
+  "edges": [
+    {
+      "id": "一网多用:depends_on:新空安低空数智平台",
+      "source": "一网多用",
+      "relation": "depends_on",
+      "target": "新空安低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "基于新空安低空数智平台，提供符合各政府部门低空飞行业务场景的服务和应用，整合各部门的优势资源，实现多种政务服务的整合与共享",
+      "category": "relation"
+    },
+    {
+      "id": "一网多用:part_of:一网统飞",
+      "source": "一网多用",
+      "relation": "part_of",
+      "target": "一网统飞",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "新空安低空数智平台是警政融合一网统飞底座，构建一网多用、一机多用、一飞多用、多元共享的政务飞行新模式",
+      "category": "relation"
+    },
+    {
+      "id": "一飞多用:part_of:一网统飞",
+      "source": "一飞多用",
+      "relation": "part_of",
+      "target": "一网统飞",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "新空安低空数智平台是警政融合一网统飞底座，构建一网多用、一机多用、一飞多用、多元共享的政务飞行新模式",
+      "category": "relation"
+    },
+    {
+      "id": "一飞多用:depends_on:ai算法",
+      "source": "一飞多用",
+      "relation": "depends_on",
+      "target": "ai算法",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "在单次飞行任务航线中划分不同场景任务航段，根据需求，在不同航段设置相应航点动作，配置不同AI算法，提升设备使用效能",
+      "category": "relation"
+    },
+    {
+      "id": "车流量检测:part_of:一飞多用",
+      "source": "车流量检测",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "高速异常巡查:part_of:一飞多用",
+      "source": "高速异常巡查",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "应急车道占用:part_of:一飞多用",
+      "source": "应急车道占用",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "市容整治:part_of:一飞多用",
+      "source": "市容整治",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "秸秆焚烧:part_of:一飞多用",
+      "source": "秸秆焚烧",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "森林防火:part_of:一飞多用",
+      "source": "森林防火",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "车辆违法监测:part_of:一飞多用",
+      "source": "车辆违法监测",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "道路隐患排查:part_of:一飞多用",
+      "source": "道路隐患排查",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "消防通道占用:part_of:一飞多用",
+      "source": "消防通道占用",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "人员聚集检测:part_of:一飞多用",
+      "source": "人员聚集检测",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "工地监管:part_of:一飞多用",
+      "source": "工地监管",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "河堤养护:part_of:一飞多用",
+      "source": "河堤养护",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "防盗巡查:part_of:一飞多用",
+      "source": "防盗巡查",
+      "relation": "part_of",
+      "target": "一飞多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "一次飞行，多项需求数据全采，各取所需 车流量检测 高速异常巡查 应急车道占用 市容整治 秸秆焚烧 森林防火 车辆违法监测 道路隐患排查 消防通道占用 人员聚集检测 工地监管 河堤养护 防盗巡查 防溺水巡查 河道污染巡查",
+      "category": "relation"
+    },
+    {
+      "id": "公安算法应用:part_of:一网多用",
+      "source": "公安算法应用",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "交管算法应用:part_of:一网多用",
+      "source": "交管算法应用",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "环保算法应用:part_of:一网多用",
+      "source": "环保算法应用",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "水利算法应用:part_of:一网多用",
+      "source": "水利算法应用",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "公安业务系统:part_of:一网多用",
+      "source": "公安业务系统",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "交通业务系统:part_of:一网多用",
+      "source": "交通业务系统",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "环保业务系统:part_of:一网多用",
+      "source": "环保业务系统",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "水利业务系统:part_of:一网多用",
+      "source": "水利业务系统",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "低空数智算法工厂:part_of:一网多用",
+      "source": "低空数智算法工厂",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞服务器:part_of:一网多用",
+      "source": "一网统飞服务器",
+      "relation": "part_of",
+      "target": "一网多用",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "公安部门 交通部门 环保部门 公安算法应用 水利部门 一网统飞服务器 公安业务系统 交管算法应用 低空数智算法工厂 环保算法应用 水利算法应用 交通业务系统 环保业务系统 水利业务系统",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:is_a:低空数智平台",
+      "source": "新空安低空数智平台",
+      "relation": "is_a",
+      "target": "低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "新空安低空数智平台 — 产品类别，新空安低空数智平台的类别",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:is_a:新空安",
+      "source": "新空安低空数智平台",
+      "relation": "is_a",
+      "target": "新空安",
+      "confidence": "medium",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "新空安低空数智平台是警政融合一网统飞底座，第三代低空数智系统",
+      "category": "relation"
+    },
+    {
+      "id": "一网统飞:depends_on:新空安低空数智平台",
+      "source": "一网统飞",
+      "relation": "depends_on",
+      "target": "新空安低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安画册.pdf [part 3]",
+      "context": "新空安低空数智平台是警政融合一网统飞底座，构建一网多用、一机多用、一飞多用、多元共享的政务飞行新模式",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1741,
+    "output_tokens": 2723,
+    "total_tokens": 4464,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 12140,
+    "finish_reason": "stop"
+  }
+}

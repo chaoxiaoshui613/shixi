@@ -1,0 +1,772 @@
+{
+  "edges": [
+    {
+      "id": "ESPI--e64f5cee",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "espi=101840",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--e9339515",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "env216=101288",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--538f8601",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "mts-imp-136=261115-001-0032",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "PM6000--c1d864c9",
+      "source": "pm6000",
+      "relation": "has_contact",
+      "target": "pm6000=20000670053",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "DAM25W--917bcfca",
+      "source": "dam25w",
+      "relation": "has_contact",
+      "target": "dam25w=1172040",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--b8e0e8db",
+      "source": "espi",
+      "relation": "provides",
+      "target": "emi测试接收功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ENV216--59327309",
+      "source": "env216",
+      "relation": "provides",
+      "target": "人工电源网络功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "MTS-IMP-136--5898d529",
+      "source": "mts-imp-136",
+      "relation": "provides",
+      "target": "10db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "PM6000--7570c75f",
+      "source": "pm6000",
+      "relation": "provides",
+      "target": "功率分析测试功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "DAM25W--61b34490",
+      "source": "dam25w",
+      "relation": "provides",
+      "target": "6db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ESPI--74b06470",
+      "source": "espi",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ENV216--d480ff96",
+      "source": "env216",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "MTS-IMP-136--23b5e5fc",
+      "source": "mts-imp-136",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "PM6000--590886a6",
+      "source": "pm6000",
+      "relation": "used_in",
+      "target": "谐波电流测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "PM6000--a4fa25bd",
+      "source": "pm6000",
+      "relation": "used_in",
+      "target": "电压波动和闪烁测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "DAM25W--4053f700",
+      "source": "dam25w",
+      "relation": "used_in",
+      "target": "传导抗扰度测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ESPI--e64f5cee",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "espi=101840",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--e9339515",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "env216=101288",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--538f8601",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "mts-imp-136=261115-001-0032",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "PM6000--c1d864c9",
+      "source": "pm6000",
+      "relation": "has_contact",
+      "target": "pm6000=20000670053",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "DAM25W--917bcfca",
+      "source": "dam25w",
+      "relation": "has_contact",
+      "target": "dam25w=1172040",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--b8e0e8db",
+      "source": "espi",
+      "relation": "provides",
+      "target": "emi测试接收功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ENV216--59327309",
+      "source": "env216",
+      "relation": "provides",
+      "target": "人工电源网络功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "MTS-IMP-136--5898d529",
+      "source": "mts-imp-136",
+      "relation": "provides",
+      "target": "10db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "PM6000--7570c75f",
+      "source": "pm6000",
+      "relation": "provides",
+      "target": "功率分析测试功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "DAM25W--61b34490",
+      "source": "dam25w",
+      "relation": "provides",
+      "target": "6db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ESPI--74b06470",
+      "source": "espi",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ENV216--d480ff96",
+      "source": "env216",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "MTS-IMP-136--23b5e5fc",
+      "source": "mts-imp-136",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "PM6000--590886a6",
+      "source": "pm6000",
+      "relation": "used_in",
+      "target": "谐波电流测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "PM6000--a4fa25bd",
+      "source": "pm6000",
+      "relation": "used_in",
+      "target": "电压波动和闪烁测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "DAM25W--4053f700",
+      "source": "dam25w",
+      "relation": "used_in",
+      "target": "传导抗扰度测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ESPI--e64f5cee",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "espi=101840",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--e9339515",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "env216=101288",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--538f8601",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "mts-imp-136=261115-001-0032",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "PM6000--c1d864c9",
+      "source": "pm6000",
+      "relation": "has_contact",
+      "target": "pm6000=20000670053",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "DAM25W--917bcfca",
+      "source": "dam25w",
+      "relation": "has_contact",
+      "target": "dam25w=1172040",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--b8e0e8db",
+      "source": "espi",
+      "relation": "provides",
+      "target": "emi测试接收功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ENV216--59327309",
+      "source": "env216",
+      "relation": "provides",
+      "target": "人工电源网络功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "MTS-IMP-136--5898d529",
+      "source": "mts-imp-136",
+      "relation": "provides",
+      "target": "10db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "PM6000--7570c75f",
+      "source": "pm6000",
+      "relation": "provides",
+      "target": "功率分析测试功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "DAM25W--61b34490",
+      "source": "dam25w",
+      "relation": "provides",
+      "target": "6db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ESPI--74b06470",
+      "source": "espi",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ENV216--d480ff96",
+      "source": "env216",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "MTS-IMP-136--23b5e5fc",
+      "source": "mts-imp-136",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "PM6000--590886a6",
+      "source": "pm6000",
+      "relation": "used_in",
+      "target": "谐波电流测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "PM6000--a4fa25bd",
+      "source": "pm6000",
+      "relation": "used_in",
+      "target": "电压波动和闪烁测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "DAM25W--4053f700",
+      "source": "dam25w",
+      "relation": "used_in",
+      "target": "传导抗扰度测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ESPI--e64f5cee",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "espi=101840",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--e9339515",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "env216=101288",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--538f8601",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "mts-imp-136=261115-001-0032",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "PM6000--c1d864c9",
+      "source": "pm6000",
+      "relation": "has_contact",
+      "target": "pm6000=20000670053",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "DAM25W--917bcfca",
+      "source": "dam25w",
+      "relation": "has_contact",
+      "target": "dam25w=1172040",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--b8e0e8db",
+      "source": "espi",
+      "relation": "provides",
+      "target": "emi测试接收功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ENV216--59327309",
+      "source": "env216",
+      "relation": "provides",
+      "target": "人工电源网络功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "MTS-IMP-136--5898d529",
+      "source": "mts-imp-136",
+      "relation": "provides",
+      "target": "10db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "PM6000--7570c75f",
+      "source": "pm6000",
+      "relation": "provides",
+      "target": "功率分析测试功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "DAM25W--61b34490",
+      "source": "dam25w",
+      "relation": "provides",
+      "target": "6db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ESPI--74b06470",
+      "source": "espi",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ENV216--d480ff96",
+      "source": "env216",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "MTS-IMP-136--23b5e5fc",
+      "source": "mts-imp-136",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "PM6000--590886a6",
+      "source": "pm6000",
+      "relation": "used_in",
+      "target": "谐波电流测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "PM6000--a4fa25bd",
+      "source": "pm6000",
+      "relation": "used_in",
+      "target": "电压波动和闪烁测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "DAM25W--4053f700",
+      "source": "dam25w",
+      "relation": "used_in",
+      "target": "传导抗扰度测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ESPI--e64f5cee",
+      "source": "espi",
+      "relation": "has_contact",
+      "target": "espi=101840",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ENV216--e9339515",
+      "source": "env216",
+      "relation": "has_contact",
+      "target": "env216=101288",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "MTS-IMP-136--538f8601",
+      "source": "mts-imp-136",
+      "relation": "has_contact",
+      "target": "mts-imp-136=261115-001-0032",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "PM6000--c1d864c9",
+      "source": "pm6000",
+      "relation": "has_contact",
+      "target": "pm6000=20000670053",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "DAM25W--917bcfca",
+      "source": "dam25w",
+      "relation": "has_contact",
+      "target": "dam25w=1172040",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "contact"
+    },
+    {
+      "id": "ESPI--b8e0e8db",
+      "source": "espi",
+      "relation": "provides",
+      "target": "emi测试接收功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ENV216--59327309",
+      "source": "env216",
+      "relation": "provides",
+      "target": "人工电源网络功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "MTS-IMP-136--5898d529",
+      "source": "mts-imp-136",
+      "relation": "provides",
+      "target": "10db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为4；第2列为10dB Attenuator；第3列为SCHWARZBECK；第4列为MTS-IMP-136；第5列为261115-001-0032；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "PM6000--7570c75f",
+      "source": "pm6000",
+      "relation": "provides",
+      "target": "功率分析测试功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为1；第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000；第5列为20000670053；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "DAM25W--61b34490",
+      "source": "dam25w",
+      "relation": "provides",
+      "target": "6db衰减功能",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为6dB Attenuator；第3列为FRANKONIA；第4列为DAM25W；第5列为1172040；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "capability"
+    },
+    {
+      "id": "ESPI--74b06470",
+      "source": "espi",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为2；第2列为EMI Test Receiver；第3列为R&S；第4列为ESPI；第5列为101840；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    },
+    {
+      "id": "ENV216--d480ff96",
+      "source": "env216",
+      "relation": "used_in",
+      "target": "传导骚扰测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3.1.Conducted Disturbance为3；第2列为Artificial Mains；第3列为R&S；第4列为ENV216；第5列为101288；第6列为2020-06-22；第7列为2021-06-21。",
+      "category": "use_case"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 5319,
+    "output_tokens": 8192,
+    "total_tokens": 13511,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32468,
+    "finish_reason": "length"
+  }
+}

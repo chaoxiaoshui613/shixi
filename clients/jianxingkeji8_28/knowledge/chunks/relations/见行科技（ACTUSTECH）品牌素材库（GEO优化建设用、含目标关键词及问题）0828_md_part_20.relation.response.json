@@ -1,0 +1,162 @@
+{
+  "edges": [
+    {
+      "id": "es-50:part_of:电磁类位移台",
+      "source": "es-50",
+      "relation": "part_of",
+      "target": "电磁类位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "型号为ES-50；行程为50150mm；最小位移增量为0.02μm（设计分辨率）；单/双向重复精度为0.51μm（单向）；负载为200N推力，50N推力（电机）；驱动为两相步进电机；特点为高精度的一维X向纳米运动平台",
+      "category": "relation"
+    },
+    {
+      "id": "l-130:part_of:电磁类位移台",
+      "source": "l-130",
+      "relation": "part_of",
+      "target": "电磁类位移台",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "型号为L-130（新增）；行程为130mm；最小位移增量为0.02μm；单/双向重复精度为±0.1μm/±0.25μm；负载为8kg（最大负载）；驱动为无铁芯三相直线电机",
+      "category": "relation"
+    },
+    {
+      "id": "es-50:depends_on:两相步进电机",
+      "source": "es-50",
+      "relation": "depends_on",
+      "target": "两相步进电机",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "驱动为两相步进电机；特点为高精度的一维X向纳米运动平台；采用两相步进电机驱动，输出转矩大、稳定性高",
+      "category": "relation"
+    },
+    {
+      "id": "es-50:depends_on:交叉滚子导轨",
+      "source": "es-50",
+      "relation": "depends_on",
+      "target": "交叉滚子导轨",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "采用精密滚珠丝杆传动、交叉滚子导轨导向",
+      "category": "relation"
+    },
+    {
+      "id": "es-50:depends_on:直线光栅尺",
+      "source": "es-50",
+      "relation": "depends_on",
+      "target": "直线光栅尺",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "内置直线光栅尺，实现高定位精度与重复定位精度",
+      "category": "relation"
+    },
+    {
+      "id": "es-50:depends_on:光电限位开关",
+      "source": "es-50",
+      "relation": "depends_on",
+      "target": "光电限位开关",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "配合光电限位开关工作，闭环最大速度40mm/s",
+      "category": "relation"
+    },
+    {
+      "id": "l-130:depends_on:无铁芯三相直线电机",
+      "source": "l-130",
+      "relation": "depends_on",
+      "target": "无铁芯三相直线电机",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "驱动为无铁芯三相直线电机；特点为运行行程可达130mm；采用无铁芯直线电机驱动，无齿槽效应",
+      "category": "relation"
+    },
+    {
+      "id": "l-130:depends_on:交叉滚子导轨",
+      "source": "l-130",
+      "relation": "depends_on",
+      "target": "交叉滚子导轨",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "采用交叉滚柱导轨，支持定制防蠕动交叉滚柱导轨",
+      "category": "relation"
+    },
+    {
+      "id": "l-130:depends_on:增量式线性编码器",
+      "source": "l-130",
+      "relation": "depends_on",
+      "target": "增量式线性编码器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "集成传感器增量式线性编码器，反馈信号(支持定制)/信号周期A/B正交RS-422/20μm",
+      "category": "relation"
+    },
+    {
+      "id": "l-130:depends_on:d-sub15",
+      "source": "l-130",
+      "relation": "depends_on",
+      "target": "d-sub15",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "接口D-sub 26(母头)电机端 D-sub 15(公头)传感器端",
+      "category": "relation"
+    },
+    {
+      "id": "es-50:depends_on:铝合金",
+      "source": "es-50",
+      "relation": "depends_on",
+      "target": "铝合金",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "一体化主体材质铝合金，表面黑色阳极氧化",
+      "category": "relation"
+    },
+    {
+      "id": "es-50:depends_on:黑色阳极氧化",
+      "source": "es-50",
+      "relation": "depends_on",
+      "target": "黑色阳极氧化",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "一体化主体材质铝合金，表面黑色阳极氧化",
+      "category": "relation"
+    },
+    {
+      "id": "l-130:depends_on:黑色阳极氧化",
+      "source": "l-130",
+      "relation": "depends_on",
+      "target": "黑色阳极氧化",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "平台材料铝，阳极氧化",
+      "category": "relation"
+    },
+    {
+      "id": "l-130:depends_on:直线光栅尺",
+      "source": "l-130",
+      "relation": "depends_on",
+      "target": "直线光栅尺",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "支持定制不同分辨率的光栅尺，达到低速高精定位相关应用；光栅尺分辨率(支持定制)4.8μm",
+      "category": "relation"
+    },
+    {
+      "id": "l-130:depends_on:双向重复精度",
+      "source": "l-130",
+      "relation": "depends_on",
+      "target": "双向重复精度",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 20]",
+      "context": "单/双向重复精度为±0.1μm/±0.25μm",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1329,
+    "output_tokens": 897,
+    "total_tokens": 2226,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4890,
+    "finish_reason": "stop"
+  }
+}

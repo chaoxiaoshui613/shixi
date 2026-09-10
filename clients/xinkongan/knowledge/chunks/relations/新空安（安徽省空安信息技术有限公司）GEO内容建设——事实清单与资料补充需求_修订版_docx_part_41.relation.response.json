@@ -1,0 +1,152 @@
+{
+  "edges": [
+    {
+      "id": "大疆机场接处警自动侦察:depends_on:大疆机场",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为大疆机场接处警自动侦察；建议提供的信息维度为项目背景、上线时间、业务流程、成果数据。",
+      "category": "relation"
+    },
+    {
+      "id": "航道航标自动化巡检:depends_on:航标",
+      "source": "航道航标自动化巡检",
+      "relation": "depends_on",
+      "target": "航标",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为航道航标自动化巡检；建议提供的信息维度为巡检对象、算法类型、效率对比。",
+      "category": "relation"
+    },
+    {
+      "id": "大圩镇低空智治:is_a:低空智治",
+      "source": "大圩镇低空智治",
+      "relation": "is_a",
+      "target": "低空智治",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为大圩镇低空智治；建议提供的信息维度为覆盖场景、治理成效。",
+      "category": "relation"
+    },
+    {
+      "id": "湖南铁塔立体智慧交通:is_a:立体智慧交通",
+      "source": "湖南铁塔立体智慧交通",
+      "relation": "is_a",
+      "target": "立体智慧交通",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为湖南铁塔立体智慧交通；建议提供的信息维度为合作模式、部署规模、覆盖路段。",
+      "category": "relation"
+    },
+    {
+      "id": "高速交警低空治理:is_a:low-altitudegovernance",
+      "source": "高速交警低空治理",
+      "relation": "is_a",
+      "target": "low-altitudegovernance",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为高速交警低空治理；建议提供的信息维度为违法类型、查处数量、事故数据。",
+      "category": "relation"
+    },
+    {
+      "id": "守护巢湖:depends_on:巢湖",
+      "source": "守护巢湖",
+      "relation": "depends_on",
+      "target": "巢湖",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为守护巢湖（防汛/湿地）；建议提供的信息维度为监测面积、监测指标、预警案例。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:is_a:低空数智平台",
+      "source": "新空安低空数智平台",
+      "relation": "is_a",
+      "target": "低空数智平台",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "能力类别为大疆机场适配；数值为机场1/2/3全系列及M4系列等主流机型；对应产品/场景为新空安低空数智平台。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:大疆机场",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "能力类别为大疆机场适配；数值为机场1/2/3全系列及M4系列等主流机型；对应产品/场景为新空安低空数智平台。",
+      "category": "relation"
+    },
+    {
+      "id": "新空安低空数智平台:depends_on:m4系列",
+      "source": "新空安低空数智平台",
+      "relation": "depends_on",
+      "target": "m4系列",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "能力类别为大疆机场适配；数值为机场1/2/3全系列及M4系列等主流机型；对应产品/场景为新空安低空数智平台。",
+      "category": "relation"
+    },
+    {
+      "id": "大疆机场接处警自动侦察:depends_on:接处警平台",
+      "source": "大疆机场接处警自动侦察",
+      "relation": "depends_on",
+      "target": "接处警平台",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为大疆机场接处警自动侦察；建议提供的信息维度为项目背景、上线时间、业务流程、成果数据。",
+      "category": "relation"
+    },
+    {
+      "id": "实战消防接警侦察:depends_on:大疆机场",
+      "source": "实战消防接警侦察",
+      "relation": "depends_on",
+      "target": "大疆机场",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为实战消防接警侦察；建议提供的信息维度为对接系统、响应时间、实战案例。",
+      "category": "relation"
+    },
+    {
+      "id": "水源保护地低空智慧巡处:depends_on:无人机",
+      "source": "水源保护地低空智慧巡处",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为水源保护地低空智慧巡处；建议提供的信息维度为保护地规模、巡查频次、问题闭环率。",
+      "category": "relation"
+    },
+    {
+      "id": "生态环境检察取证:depends_on:无人机",
+      "source": "生态环境检察取证",
+      "relation": "depends_on",
+      "target": "无人机",
+      "confidence": "medium",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为蚌埠生态环境检察取证；建议提供的信息维度为取证类型、是否作为司法证据。",
+      "category": "relation"
+    },
+    {
+      "id": "数字乡村建设:is_a:数字乡村",
+      "source": "数字乡村建设",
+      "relation": "is_a",
+      "target": "数字乡村",
+      "confidence": "high",
+      "source_file": "新空安（安徽省空安信息技术有限公司）GEO内容建设——事实清单与资料补充需求_修订版.docx [part 41]",
+      "context": "案例名称为小岗村“无人机+”数字乡村建设；建议提供的信息维度为具体场景、部署规模、基层反馈。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1599,
+    "output_tokens": 1051,
+    "total_tokens": 2650,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5609,
+    "finish_reason": "stop"
+  }
+}

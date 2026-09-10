@@ -1,0 +1,89 @@
+{
+  "edges": [
+    {
+      "id": "07342879",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "cdn加速",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "我部网站提供了CDN加速、智能备源等服务。",
+      "category": "capability",
+      "raw_target": "CDN加速"
+    },
+    {
+      "id": "f0de57a0",
+      "source": "白山云",
+      "relation": "provides",
+      "target": "智能备源",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "我部网站提供了CDN加速、智能备源等服务。",
+      "category": "capability",
+      "raw_target": "智能备源"
+    },
+    {
+      "id": "ef58ca63",
+      "source": "白山云",
+      "relation": "has_event",
+      "target": "完成多项安全运行保障任务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "协助我中心圆满完成了多项安全运行保障工作任务。",
+      "category": "event",
+      "raw_target": "完成多项安全运行保障任务"
+    },
+    {
+      "id": "a28380ed",
+      "source": "白山云",
+      "relation": "has_event",
+      "target": "完成建党百年庆祝活动技术重保任务",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "任务已圆满完成。建党百年庆祝活动政治性强，保障任务重，安全责任大，贵公司作为央视网的技术服务商，积极派出精兵强将，精心组织筹备，为卖视网提供了强有力的支撑服务，最终按时保质完成了各项技术保障任务。",
+      "category": "event",
+      "raw_target": "完成建党百年庆祝活动技术重保任务"
+    },
+    {
+      "id": "de03b5f3",
+      "source": "技术重保团队",
+      "relation": "part_of",
+      "target": "白山云",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "尤其是由江桂林，胡晓行、李越、陈腾飞组成的技术重保团队能迅速适应工作，认真负责，恪尽职守，连续奋战在一线，不怕苦、不怕累，表现出强烈的查任心和使命感、为庆祝建党百年活动技术重保工作有序推进做出了积极努力和重要贡献。",
+      "category": "architecture",
+      "raw_target": "白山云"
+    },
+    {
+      "id": "ec57fd70",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "你公司销售总监路建伟、销售经理陈慧，售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万提出表扬",
+      "category": "attribute",
+      "raw_target": "销售总监路建伟、销售经理陈慧、售前工程师蒙旭东、项目工程师王露露、兰晓琴、陈万"
+    },
+    {
+      "id": "ef1dfa70",
+      "source": "白山云",
+      "relation": "has_attribute",
+      "target": "copyright_©_2015-2022_baishan",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf",
+      "context": "Copyright © 2015-2022 Baishan. All rights reserved.",
+      "category": "attribute",
+      "raw_target": "Copyright © 2015-2022 Baishan"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1801,
+    "output_tokens": 544,
+    "total_tokens": 2345,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3938,
+    "finish_reason": "stop"
+  }
+}

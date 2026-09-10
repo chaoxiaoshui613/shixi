@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "tools:is_a:ce",
+      "source": "tools",
+      "relation": "is_a",
+      "target": "ce",
+      "confidence": "low",
+      "source_file": "CE报告.pdf [part 38]",
+      "context": "表格2中Tools作为设备类别，与CE认证相关，但未明确说明Tools是CE的子类，仅推断。",
+      "category": "relation"
+    },
+    {
+      "id": "quasi-peak:depends_on:freq",
+      "source": "quasi-peak",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 38]",
+      "context": "表格中Frequency range列与Quasi-peak检波器对应，测量依赖于频率。",
+      "category": "relation"
+    },
+    {
+      "id": "average:depends_on:freq",
+      "source": "average",
+      "relation": "depends_on",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 38]",
+      "context": "表格中Frequency range列与Average检波器对应，测量依赖于频率。",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:limit",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "limit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 38]",
+      "context": "NOTE 2 The measured result at a particular frequency shall be less than the relevant limit minus the corresponding margin (at that frequency).",
+      "category": "relation"
+    },
+    {
+      "id": "margin:depends_on:testresult",
+      "source": "margin",
+      "relation": "depends_on",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 38]",
+      "context": "NOTE 2 The measured result at a particular frequency shall be less than the relevant limit minus the corresponding margin (at that frequency).",
+      "category": "relation"
+    },
+    {
+      "id": "mhz:part_of:freq",
+      "source": "mhz",
+      "relation": "part_of",
+      "target": "freq",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 38]",
+      "context": "表格中Frequency range列单位为(MHz)，MHz是频率的单位。",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:limit",
+      "source": "db",
+      "relation": "part_of",
+      "target": "limit",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 38]",
+      "context": "限值单位为dBuV，dB是分贝单位，用于表示限值。",
+      "category": "relation"
+    },
+    {
+      "id": "db:part_of:margin",
+      "source": "db",
+      "relation": "part_of",
+      "target": "margin",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 38]",
+      "context": "Margin单位为dB，dB是分贝单位，用于表示差值。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1649,
+    "output_tokens": 415,
+    "total_tokens": 2064,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3672,
+    "finish_reason": "stop"
+  }
+}

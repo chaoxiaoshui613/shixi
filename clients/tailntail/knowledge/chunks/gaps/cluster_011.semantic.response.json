@@ -1,0 +1,781 @@
+{
+  "cluster": "cluster_011",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_011_factory_0",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What specific information does the 'Factory' field label refer to in a test report, such as the manufacturing site name, address, or certification number?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'factory' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_fax_1",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "In the context of a test report, what is the purpose of the 'Fax' field and what format or number should be provided?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'fax' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_testresult_2",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the possible values or formats for a 'TestResult' (e.g., pass/fail, numerical measurements, compliance status) and how are they interpreted across different test types?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testresult' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revisionhistory_3",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What specific entries should be included in a 'RevisionHistory' section (e.g., revision number, date, description of changes) and what is the typical format?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revisionhistory' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revision_4",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What constitutes a 'Revision' in a test report and how is it numbered or tracked (e.g., version control conventions)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revision' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revisedby_5",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What information should be captured for 'RevisedBy' (e.g., name, title, organization) and is there a requirement for approval signatures?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revisedby' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_initialissue_6",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What does 'InitialIssue' refer to in a document lifecycle and what details (date, version) are typically associated with it?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'initialissue' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_summaryofstandardsandresults_7",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What content should be included in a 'Summary of Standards and Results' section, such as a table of applicable standards and pass/fail outcomes?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'summaryofstandardsandresults' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofstandardsandresul_8",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What level of detail is expected in the 'Description of Standards and Results' (e.g., test methods, limits, actual results) and how does it differ from the summary?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofstandardsandresults' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofperformancecriter_9",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the typical performance criteria (e.g., criteria A, B, C) used in EMC testing and how are they described in this section?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofperformancecriteria' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_generalinformation_10",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What specific items are included under 'General Information' in a test report (e.g., client details, test date, environment conditions)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'generalinformation' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofdeviceeut_11",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What details should be provided in the 'Description of Device (EUT)' section, such as model number, serial number, and operating conditions?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofdeviceeut' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_statementofthemeasurementuncer_12",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the standard format for a 'Statement of Measurement Uncertainty' and what information must it include (e.g., coverage factor, confidence level)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'statementofthemeasurementuncertainty' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_measurementuncertainty_13",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is 'Measurement Uncertainty' calculated and reported for different EMC test methods, and what are typical values?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measurementuncertainty' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_measuringdevicesandtestequipme_14",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What information should be listed for each measuring device or test equipment item (e.g., manufacturer, model, calibration date, validity)?",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measuringdevicesandtestequipment' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_powerlineconductedemissionmeas_15",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the specific test setups, frequency ranges, and limits for 'Power Line Conducted Emission Measurement' according to relevant standards?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powerlineconductedemissionmeasurement' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_conducteddisturbanceatmainster_16",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the applicable standards (e.g., CISPR 11, CISPR 32) and test methods for 'Conducted Disturbance at Mains Terminals'?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'conducteddisturbanceatmainsterminals' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_disturbancepower_17",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the definition and measurement procedure for 'Disturbance Power' and which standards require it?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'disturbancepower' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_radiateddisturbance_18",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the typical frequency ranges, test distances, and limits for 'Radiated Disturbance' testing in commercial standards?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'radiateddisturbance' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_harmoniccurrentemissions_19",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the harmonic current emission limits and measurement conditions specified by standards like IEC 61000-3-2?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'harmoniccurrentemissions' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_voltagefluctuations_flicker_20",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the measurement parameters (e.g., Pst, Plt) and limits for 'Voltage Fluctuations & Flicker' per IEC 61000-3-3?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'voltagefluctuations&flicker' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_electrostaticdischargeesd_21",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the test voltage levels, discharge methods (contact/air), and performance criteria for ESD testing per IEC 61000-4-2?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'electrostaticdischargeesd' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_electricalfasttransienteft_22",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the test voltage levels, burst duration, and repetition rates for EFT testing per IEC 61000-4-4?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'electricalfasttransienteft' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_surgeinputa_c_powerports_23",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the surge voltage waveforms, peak values, and number of tests for AC power port surge immunity per IEC 61000-4-5?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'surgeinputa.c.powerports' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_powerfrequencymagneticfield_24",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the test field strengths and frequencies for power frequency magnetic field immunity testing per IEC 61000-4-8?",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powerfrequencymagneticfield' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_testresult_25",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How do the results of different immunity tests (ESD, EFT, surge) relate to the overall compliance decision and are they aggregated in a specific way?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testresult' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revisionhistory_26",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the 'RevisionHistory' relate to the 'InitialIssue' and subsequent revisions in terms of document control and traceability?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revisionhistory' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revision_27",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the relationship between a 'Revision' and the 'RevisedBy' entity, and are multiple revisions allowed per document?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revision' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_summaryofstandardsandresults_28",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the 'Summary of Standards and Results' relate to the detailed 'Description of Standards and Results' and the individual test result entities?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'summaryofstandardsandresults' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofstandardsandresul_29",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the 'Description of Standards and Results' connect to the specific test items like 'Radiated Disturbance' and 'Harmonic Current Emissions'?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofstandardsandresults' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofperformancecriter_30",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How do the performance criteria described in this section apply to the results of immunity tests like ESD and EFT?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofperformancecriteria' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_generalinformation_31",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the relationship between 'General Information' and the 'Description of Device (EUT)' in terms of identifying the test sample?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'generalinformation' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofdeviceeut_32",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the 'Description of Device (EUT)' relate to the test results and the standards applied?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofdeviceeut' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_statementofthemeasurementuncer_33",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the 'Statement of Measurement Uncertainty' relate to the 'Measurement Uncertainty' values and the test results?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'statementofthemeasurementuncertainty' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_measurementuncertainty_34",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is 'Measurement Uncertainty' used in determining compliance with emission and immunity limits?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measurementuncertainty' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_measuringdevicesandtestequipme_35",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How do the listed measuring devices and test equipment relate to the specific test items and their calibration requirements?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measuringdevicesandtestequipment' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_powerlineconductedemissionmeas_36",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does 'Power Line Conducted Emission Measurement' relate to 'Conducted Disturbance at Mains Terminals' and are they the same or different tests?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powerlineconductedemissionmeasurement' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_conducteddisturbanceatmainster_37",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the relationship between 'Conducted Disturbance at Mains Terminals' and 'Disturbance Power' in terms of test coverage?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'conducteddisturbanceatmainsterminals' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_disturbancepower_38",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does 'Disturbance Power' relate to 'Radiated Disturbance' and is it an alternative measurement method?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'disturbancepower' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_radiateddisturbance_39",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the relationship between 'Radiated Disturbance' and 'Power Line Conducted Emission Measurement' in a full EMC test suite?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'radiateddisturbance' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_harmoniccurrentemissions_40",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How do 'Harmonic Current Emissions' relate to 'Voltage Fluctuations & Flicker' and are they tested together?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'harmoniccurrentemissions' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_voltagefluctuations_flicker_41",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the relationship between 'Voltage Fluctuations & Flicker' and 'Harmonic Current Emissions' in power quality testing?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'voltagefluctuations&flicker' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_electrostaticdischargeesd_42",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the ESD test result relate to the 'TestResult' entity and what performance criteria are used to determine pass/fail?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'electrostaticdischargeesd' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_electricalfasttransienteft_43",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the EFT test result relate to the 'TestResult' entity and what performance criteria are used to determine pass/fail?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'electricalfasttransienteft' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_surgeinputa_c_powerports_44",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the surge test result relate to the 'TestResult' entity and what performance criteria are used to determine pass/fail?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'surgeinputa.c.powerports' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_powerfrequencymagneticfield_45",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How does the power frequency magnetic field test result relate to the 'TestResult' entity and what performance criteria are used?",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powerfrequencymagneticfield' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_factory_46",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "In what contexts is the 'Factory' field used in test reports, such as identifying the manufacturing location for compliance purposes?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'factory' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_fax_47",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "Why is a 'Fax' number included in test report contact information and is it still relevant in modern reporting?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'fax' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_testresult_48",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How are 'TestResult' values used by certification bodies or regulatory authorities to determine product compliance?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testresult' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revisionhistory_49",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'RevisionHistory' used in document control and audit trails for test reports?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revisionhistory' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revision_50",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the purpose of tracking 'Revision' numbers in test reports and how does it affect the validity of the report?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revision' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revisedby_51",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "Who typically fills the 'RevisedBy' field and what is the significance of this information in quality management?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revisedby' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_initialissue_52",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "When is an 'InitialIssue' marked and what does it signify in the document lifecycle?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'initialissue' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_summaryofstandardsandresults_53",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'Summary of Standards and Results' used by stakeholders to quickly assess compliance?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'summaryofstandardsandresults' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofstandardsandresul_54",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the intended audience for the 'Description of Standards and Results' and how detailed should it be?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofstandardsandresults' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofperformancecriter_55",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How are the 'Performance Criteria' descriptions used in evaluating test outcomes and making pass/fail decisions?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofperformancecriteria' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_generalinformation_56",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the purpose of the 'General Information' section and who uses it?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'generalinformation' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofdeviceeut_57",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "Why is a detailed 'Description of Device (EUT)' necessary in a test report and what are the consequences of incomplete information?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofdeviceeut' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_statementofthemeasurementuncer_58",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'Statement of Measurement Uncertainty' used in compliance decisions and what is its legal significance?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'statementofthemeasurementuncertainty' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_measurementuncertainty_59",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How do test laboratories use 'Measurement Uncertainty' values in their accreditation and reporting processes?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measurementuncertainty' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_measuringdevicesandtestequipme_60",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "Why is it important to list 'Measuring Devices and Test Equipment' in a test report and how is this information used in audits?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measuringdevicesandtestequipment' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_powerlineconductedemissionmeas_61",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "In which product compliance standards is 'Power Line Conducted Emission Measurement' required and for what types of equipment?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powerlineconductedemissionmeasurement' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_conducteddisturbanceatmainster_62",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What types of products typically require 'Conducted Disturbance at Mains Terminals' testing and why?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'conducteddisturbanceatmainsterminals' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_disturbancepower_63",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "When is 'Disturbance Power' measurement used instead of other emission tests and for which product categories?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'disturbancepower' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_radiateddisturbance_64",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What are the common applications of 'Radiated Disturbance' testing in product certification?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'radiateddisturbance' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_harmoniccurrentemissions_65",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "Which types of equipment are subject to 'Harmonic Current Emissions' testing and what standards apply?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'harmoniccurrentemissions' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_voltagefluctuations_flicker_66",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What equipment categories are affected by 'Voltage Fluctuations & Flicker' limits and why is this testing important?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'voltagefluctuations&flicker' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_electrostaticdischargeesd_67",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What types of products require ESD testing and what are the typical test environments?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'electrostaticdischargeesd' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_electricalfasttransienteft_68",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "In which industries is EFT testing mandatory and what are the common test setups?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'electricalfasttransienteft' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_surgeinputa_c_powerports_69",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What types of equipment are most susceptible to surge events and require surge immunity testing?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'surgeinputa.c.powerports' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_powerfrequencymagneticfield_70",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "Which products are typically tested for power frequency magnetic field immunity and in what environments?",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powerfrequencymagneticfield' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_factory_71",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'Factory' field structured in a database or document template and what are its possible values?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'factory' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_fax_72",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the data type and validation rules for the 'Fax' field in a test report system?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'fax' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_testresult_73",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'TestResult' entity modeled in a database (e.g., as a separate table with foreign keys to test types)?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'testresult' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revisionhistory_74",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the typical structure of a 'RevisionHistory' table and how does it link to the main document?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revisionhistory' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revision_75",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'Revision' entity implemented in version control systems for documents?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revision' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_revisedby_76",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What user information is stored in the 'RevisedBy' field and how is it linked to user accounts?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'revisedby' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_initialissue_77",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'InitialIssue' date stored and used in document metadata?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'initialissue' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_summaryofstandardsandresults_78",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'Summary of Standards and Results' structured in a report (e.g., as a table or list) and how is it generated?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'summaryofstandardsandresults' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofstandardsandresul_79",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the typical length and format for the 'Description of Standards and Results' section?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofstandardsandresults' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofperformancecriter_80",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How are performance criteria descriptions stored and referenced in test result records?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofperformancecriteria' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_generalinformation_81",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What fields are included in the 'General Information' section and how are they organized?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'generalinformation' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_descriptionofdeviceeut_82",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What data structure is used for the 'Description of Device (EUT)' (e.g., attributes like model, serial, firmware)?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'descriptionofdeviceeut' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_statementofthemeasurementuncer_83",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How is the 'Statement of Measurement Uncertainty' formatted and what data does it contain?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'statementofthemeasurementuncertainty' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_measurementuncertainty_84",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "How are 'Measurement Uncertainty' values calculated and stored in test data systems?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measurementuncertainty' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_measuringdevicesandtestequipme_85",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What is the typical schema for a 'Measuring Devices and Test Equipment' list (e.g., equipment ID, calibration date)?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'measuringdevicesandtestequipment' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_powerlineconductedemissionmeas_86",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What test parameters (frequency range, detector, limits) are stored for 'Power Line Conducted Emission Measurement'?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powerlineconductedemissionmeasurement' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_conducteddisturbanceatmainster_87",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What data fields are required to record a 'Conducted Disturbance at Mains Terminals' test result?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'conducteddisturbanceatmainsterminals' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_disturbancepower_88",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What measurement parameters are recorded for 'Disturbance Power' tests?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'disturbancepower' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_radiateddisturbance_89",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What test setup parameters (distance, antenna height, frequency range) are stored for 'Radiated Disturbance'?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'radiateddisturbance' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_harmoniccurrentemissions_90",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What data is captured for 'Harmonic Current Emissions' (e.g., harmonic order, current value, limits)?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'harmoniccurrentemissions' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_voltagefluctuations_flicker_91",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What metrics (Pst, Plt, dmax) are recorded for 'Voltage Fluctuations & Flicker' tests?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'voltagefluctuations&flicker' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_electrostaticdischargeesd_92",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What test parameters (voltage, polarity, discharge count) are stored for ESD tests?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'electrostaticdischargeesd' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_electricalfasttransienteft_93",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What test parameters (voltage, frequency, burst duration) are recorded for EFT tests?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'electricalfasttransienteft' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_surgeinputa_c_powerports_94",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What surge test parameters (waveform, peak voltage, phase angle) are stored for AC power port surge tests?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'surgeinputa.c.powerports' in cluster 'cluster_011'"
+    },
+    {
+      "id": "semantic_cluster_011_powerfrequencymagneticfield_95",
+      "gap_id": "semantic_cluster_011_cluster_011",
+      "question": "What field strength and frequency data are recorded for power frequency magnetic field tests?",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'powerfrequencymagneticfield' in cluster 'cluster_011'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1134,
+    "output_tokens": 4949,
+    "total_tokens": 6083,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 33266
+  }
+}

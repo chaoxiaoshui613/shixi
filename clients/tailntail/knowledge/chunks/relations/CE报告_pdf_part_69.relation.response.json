@@ -1,0 +1,142 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为22.5℃。Electrostatic Discharge Test Results为M/N；第2列为P9-K-1；第3列为Humidity；第4列为53.3%。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:standard",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为Standard；第2列为IEC 61000-4-2 EN 61000-4-2。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:eut",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为22.5℃。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:temperature",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "temperature",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为22.5℃。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:humidity",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "humidity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为M/N；第2列为P9-K-1；第3列为Humidity；第4列为53.3%。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:pressure",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "pressure",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为Criterion；第2列为B；第3列为Pressure；第4列为1021mbar。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:criterion",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "criterion",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为Criterion；第2列为B；第3列为Pressure；第4列为1021mbar。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:dc",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "dc",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为Test Voltage；第2列为DC。",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:passed",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "passed",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为±2kV；第2列为±4kV；第3列为±8kV；第4列为Passed；第5列为Fail；第6列为PerformanceCriterion。",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:is_a:fail",
+      "source": "testresult",
+      "relation": "is_a",
+      "target": "fail",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为±2kV；第2列为±4kV；第3列为±8kV；第4列为Passed；第5列为Fail；第6列为PerformanceCriterion。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:levels",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "levels",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为Test Points；第2列为Test Levels；第3列为Results。",
+      "category": "relation"
+    },
+    {
+      "id": "test:depends_on:performancecriteria",
+      "source": "test",
+      "relation": "depends_on",
+      "target": "performancecriteria",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为±2kV；第2列为±4kV；第3列为±8kV；第4列为Passed；第5列为Fail；第6列为PerformanceCriterion。",
+      "category": "relation"
+    },
+    {
+      "id": "pass:synonym_of:passed",
+      "source": "pass",
+      "relation": "synonym_of",
+      "target": "passed",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 69]",
+      "context": "Electrostatic Discharge Test Results为±2kV；第2列为±4kV；第3列为±8kV；第4列为Passed；第5列为Fail；第6列为PerformanceCriterion。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2029,
+    "output_tokens": 882,
+    "total_tokens": 2911,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4750,
+    "finish_reason": "stop"
+  }
+}

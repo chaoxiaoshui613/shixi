@@ -1,0 +1,72 @@
+{
+  "edges": [
+    {
+      "id": "精细化访问控制:depends_on:匹配字段",
+      "source": "精细化访问控制",
+      "relation": "depends_on",
+      "target": "匹配字段",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 17]",
+      "context": "精准访问控制支持的匹配字段及逻辑，匹配字段用于设置访问控制策略，如URL、IP等",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:url",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "url",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 17]",
+      "context": "匹配字段用于设置访问控制策略的字段名称，如URL、IP等",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:ip",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "ip",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 17]",
+      "context": "匹配字段用于设置访问控制策略的字段名称，如URL、IP等",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:ip请求频率",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "ip请求频率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 17]",
+      "context": "匹配字段包括IP请求频率，客户端发出请求的频率",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:单ip单url请求频率",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "单ip单url请求频率",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 17]",
+      "context": "匹配字段包括单IP单URL请求频率，客户端发出单个URL的请求频率",
+      "category": "relation"
+    },
+    {
+      "id": "匹配字段:is_a:源响应状态码",
+      "source": "匹配字段",
+      "relation": "is_a",
+      "target": "源响应状态码",
+      "confidence": "high",
+      "source_file": "Web安全加速操作手册.pdf [part 17]",
+      "context": "匹配字段包括源响应状态码，源服务器响应的请求状态码",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 689,
+    "output_tokens": 302,
+    "total_tokens": 991,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1875,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_033",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_033________0",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "安全运营中心具体提供哪些核心功能（如威胁检测、事件响应、日志管理等），以及它如何与边缘安全加速节点协同工作？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全运营中心' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033__________1",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "边缘安全加速节点的典型部署架构是怎样的？它如何与高防流量清洗和全网加速功能集成，以及节点之间的通信和同步机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '边缘安全加速节点' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033________2",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "高防流量清洗支持的最大清洗能力（如带宽、QPS）是多少？它能够防御哪些类型的攻击（如DDoS、CC攻击），以及清洗的准确率和误报率如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '高防流量清洗' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______3",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "全网加速服务覆盖哪些地理区域？它支持哪些加速协议（如HTTP/2、QUIC），以及典型的加速效果（如延迟降低百分比）如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '全网加速' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033_______4",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "替身+隐身模式中的'替身'和'隐身'分别指什么？它们各自的工作原理是什么，以及这种双路安全模式相比单一防护模式有哪些优势？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '替身+隐身' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______5",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "双路安全模式具体包含哪两条防护路径？它们如何协同工作以提供更全面的安全防护，以及适用于哪些典型场景？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双路安全' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______6",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "离线挖掘通常处理哪些类型的数据（如日志、流量记录）？它使用哪些算法或工具，以及分析结果如何用于改进安全策略？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '离线挖掘' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______7",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "决策优化采用哪些技术（如机器学习、运筹学）？它如何与实时决策和专家研判结合，以提升安全决策的准确性和效率？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '决策优化' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______8",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "专家研判在安全运营中的具体应用场景是什么？专家如何与自动化系统协作，以及研判结果如何反馈到策略下发流程中？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专家研判' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______9",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "策略下发支持哪些下发方式（如实时推送、定时同步）？它如何确保策略在边缘节点上的及时更新和一致性，以及下发失败时的处理机制是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '策略下发' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______10",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "双栈防护具体防护应用层和网络层的哪些攻击？它如何实现两层防护的联动，以及性能开销如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '双栈防护' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______11",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "一体架构中终端和边缘是如何整合的？这种架构对网络延迟、数据处理和安全性有何影响，以及它支持哪些终端类型？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一体架构' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______12",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "一站护航服务具体包含哪些安全与业务功能？它适用于哪些行业或场景，以及与传统安全服务的区别是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '一站护航' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______13",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "实时决策的响应时间要求是多少？它依赖哪些数据源和计算资源，以及如何保证决策的准确性和低延迟？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '实时决策' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______14",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "二次验证通常用于哪些场景（如登录、交易）？它支持哪些验证方式（如短信、生物识别），以及如何与设备指纹结合？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '二次验证' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______15",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "链路防护具体防护哪些链路层威胁（如中间人攻击、数据窃听）？它如何与链接加签加密协同，以及支持的加密算法有哪些？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '链路防护' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033________16",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "链接加签加密使用哪些签名和加密算法（如RSA、AES）？密钥如何管理，以及加签加密对性能的影响如何？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '链接加签加密' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033_____17",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "端防护具体防护哪些终端威胁（如恶意软件、漏洞利用）？它如何与设备指纹和终端风险类型结合，以及支持哪些操作系统？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '端防护' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______18",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "设备指纹的生成原理是什么？它包含哪些特征（如硬件ID、浏览器指纹），以及如何保证其唯一性和稳定性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '设备指纹' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033________19",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "终端风险类型具体包括哪些分类（如恶意软件、root、钓鱼）？这些风险如何被检测和评估，以及对应的处置措施是什么？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '终端风险类型' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033_cpu___20",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "CPU架构在安全防护中扮演什么角色？不同架构（如x86、ARM）对安全策略和终端防护有何影响？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'CPU架构' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033_ios_21",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "IOS平台在安全防护中有哪些特定要求或限制？它如何与设备指纹和端防护集成？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'IOS' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033_andorid_22",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "安卓平台在安全防护中有哪些特定挑战（如碎片化、恶意应用）？它如何与设备指纹和端防护集成？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Andorid' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033_windows_23",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "Windows平台在安全防护中有哪些特定要求（如补丁管理、防病毒）？它如何与设备指纹和端防护集成？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Windows' in cluster 'cluster_033'"
+    },
+    {
+      "id": "semantic_cluster_033______24",
+      "gap_id": "semantic_cluster_033_cluster_033",
+      "question": "终端设备支持哪些类型（如手机、PC、IoT）？它们如何接入安全体系，以及不同设备类型的安全防护有何差异？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '终端设备' in cluster 'cluster_033'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1073,
+    "output_tokens": 1420,
+    "total_tokens": 2493,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10780
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:it资产",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "it资产",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:域名",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "域名",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:移动应用",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "移动应用",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:平台代码",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "平台代码",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:文档",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "文档",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:云盘",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "云盘",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:社区",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "社区",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:信息泄露",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "信息泄露",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测，提供报告和收敛建议",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:enhances:黑客攻击",
+      "source": "暴露面收敛",
+      "relation": "enhances",
+      "target": "黑客攻击",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "定期进行互联网暴露面检测服务，根据建议进行暴露面收敛，可有效提升黑客攻击成本",
+      "category": "relation"
+    },
+    {
+      "id": "漏洞扫描:depends_on:漏洞库",
+      "source": "漏洞扫描",
+      "relation": "depends_on",
+      "target": "漏洞库",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "系基于强大漏洞库，提供全面的主机、数据库、应用系统的漏洞扫描",
+      "category": "relation"
+    },
+    {
+      "id": "渗透测试:depends_on:nc",
+      "source": "渗透测试",
+      "relation": "depends_on",
+      "target": "nc",
+      "confidence": "low",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "渗透测试服务：通过模拟黑客入侵方式，以人工测试为主，以工具为辅",
+      "category": "relation"
+    },
+    {
+      "id": "反网络钓鱼安全服务:part_of:反钓鱼网站",
+      "source": "反网络钓鱼安全服务",
+      "relation": "part_of",
+      "target": "反钓鱼网站",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务",
+      "category": "relation"
+    },
+    {
+      "id": "反网络钓鱼安全服务:part_of:仿冒app",
+      "source": "反网络钓鱼安全服务",
+      "relation": "part_of",
+      "target": "仿冒app",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "一站式反网络钓鱼安全服务，包含反钓鱼网站的发现和关停服务以及仿冒APP发现和下架服务",
+      "category": "relation"
+    },
+    {
+      "id": "国家等级保护测评:depends_on:等保咨询",
+      "source": "国家等级保护测评",
+      "relation": "depends_on",
+      "target": "等保咨询",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "帮助企业客户通过国家等级保护测评，提供等保咨询并协调属地测评机构对系统等级进行测评",
+      "category": "relation"
+    },
+    {
+      "id": "国家等级保护测评:depends_on:整改加固",
+      "source": "国家等级保护测评",
+      "relation": "depends_on",
+      "target": "整改加固",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "辅导进行差距整改加固",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:depends_on:暴露面检测",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "depends_on",
+      "target": "暴露面检测",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "定期进行互联网暴露面检测服务，根据建议进行暴露面收敛",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面检测:depends_on:互联网暴露面",
+      "source": "暴露面检测",
+      "relation": "depends_on",
+      "target": "互联网暴露面",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "对互联网暴露的IT资产、域名、移动应用、邮箱、平台代码、文档、云盘、社区、信息泄露进行检测",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-渗透测试服务:is_a:渗透测试",
+      "source": "安全专家服务-渗透测试服务",
+      "relation": "is_a",
+      "target": "渗透测试",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "渗透测试服务：通过模拟黑客入侵方式，以人工测试为主，以工具为辅，在保证整个渗透测试过程都在可以控制和调整的范围内，发现应用系统的安全弱点，提升服务安全能力",
+      "category": "relation"
+    },
+    {
+      "id": "安全专家服务-互联网暴露面检测服务:is_a:暴露面检测",
+      "source": "安全专家服务-互联网暴露面检测服务",
+      "relation": "is_a",
+      "target": "暴露面检测",
+      "confidence": "high",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "定期进行互联网暴露面检测服务，根据建议进行暴露面收敛",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:is_a:安全专家服务-互联网暴露面检测服务",
+      "source": "安全服务",
+      "relation": "is_a",
+      "target": "安全专家服务-互联网暴露面检测服务",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "02安全服务介绍",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:is_a:安全专家服务-渗透测试服务",
+      "source": "安全服务",
+      "relation": "is_a",
+      "target": "安全专家服务-渗透测试服务",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "02安全服务介绍",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:is_a:反网络钓鱼安全服务",
+      "source": "安全服务",
+      "relation": "is_a",
+      "target": "反网络钓鱼安全服务",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "02安全服务介绍",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:is_a:漏洞扫描",
+      "source": "安全服务",
+      "relation": "is_a",
+      "target": "漏洞扫描",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "02安全服务介绍",
+      "category": "relation"
+    },
+    {
+      "id": "安全服务:is_a:国家等级保护测评",
+      "source": "安全服务",
+      "relation": "is_a",
+      "target": "国家等级保护测评",
+      "confidence": "medium",
+      "source_file": "白山YUNDUN安全服务整体介绍.pdf [part 3]",
+      "context": "02安全服务介绍",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1724,
+    "output_tokens": 1414,
+    "total_tokens": 3138,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6406,
+    "finish_reason": "stop"
+  }
+}

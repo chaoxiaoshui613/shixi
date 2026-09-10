@@ -1,0 +1,292 @@
+{
+  "edges": [
+    {
+      "id": "智慧化环卫平台:depends_on:三位一体工作模式",
+      "source": "智慧化环卫平台",
+      "relation": "depends_on",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "平台采用软硬件结合的三位一体工作模式",
+      "category": "relation"
+    },
+    {
+      "id": "三位一体工作模式:part_of:智慧化环卫平台",
+      "source": "三位一体工作模式",
+      "relation": "part_of",
+      "target": "智慧化环卫平台",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "平台采用软硬件结合的三位一体工作模式",
+      "category": "relation"
+    },
+    {
+      "id": "探测器:part_of:三位一体工作模式",
+      "source": "探测器",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "车辆加装探测器，传感器，摄像头实时收集一线数据",
+      "category": "relation"
+    },
+    {
+      "id": "传感器:part_of:三位一体工作模式",
+      "source": "传感器",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "车辆加装探测器，传感器，摄像头实时收集一线数据",
+      "category": "relation"
+    },
+    {
+      "id": "摄像头:part_of:三位一体工作模式",
+      "source": "摄像头",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "车辆加装探测器，传感器，摄像头实时收集一线数据",
+      "category": "relation"
+    },
+    {
+      "id": "云平台:part_of:三位一体工作模式",
+      "source": "云平台",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "云平台后台实时计算产出有效内容",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化大屏:part_of:三位一体工作模式",
+      "source": "智慧化大屏",
+      "relation": "part_of",
+      "target": "三位一体工作模式",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "智慧化大屏实时呈现各项指标",
+      "category": "relation"
+    },
+    {
+      "id": "作业云图:part_of:智慧化环卫平台",
+      "source": "作业云图",
+      "relation": "part_of",
+      "target": "智慧化环卫平台",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "作业云图模块就是这种工作模式的集中体现",
+      "category": "relation"
+    },
+    {
+      "id": "车辆围栏:part_of:作业云图",
+      "source": "车辆围栏",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "点击车辆围栏，能够自动框定作业范围",
+      "category": "relation"
+    },
+    {
+      "id": "标段:part_of:作业云图",
+      "source": "标段",
+      "relation": "part_of",
+      "target": "作业云图",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "显示不同标段，划分并及时显示车辆点位",
+      "category": "relation"
+    },
+    {
+      "id": "保洁道路:part_of:标段",
+      "source": "保洁道路",
+      "relation": "part_of",
+      "target": "标段",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "我们能够整体了解各标段保洁路段保洁趟数和完成情况",
+      "category": "relation"
+    },
+    {
+      "id": "保洁趟次:depends_on:保洁道路",
+      "source": "保洁趟次",
+      "relation": "depends_on",
+      "target": "保洁道路",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "了解各标段保洁路段保洁趟数和完成情况",
+      "category": "relation"
+    },
+    {
+      "id": "完成率:depends_on:保洁趟次",
+      "source": "完成率",
+      "relation": "depends_on",
+      "target": "保洁趟次",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "具体显示不同时段的作业趟数、完成率显示",
+      "category": "relation"
+    },
+    {
+      "id": "实时分析:part_of:智慧化环卫平台",
+      "source": "实时分析",
+      "relation": "part_of",
+      "target": "智慧化环卫平台",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "通过各项细分模块进行分析。我们可以通过实时分析了解人、车等环卫资源的投入情况",
+      "category": "relation"
+    },
+    {
+      "id": "环卫资源:depends_on:实时分析",
+      "source": "环卫资源",
+      "relation": "depends_on",
+      "target": "实时分析",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "通过实时分析了解人、车等环卫资源的投入情况",
+      "category": "relation"
+    },
+    {
+      "id": "出勤数量:depends_on:出车分析",
+      "source": "出勤数量",
+      "relation": "depends_on",
+      "target": "出车分析",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "可以看到各家公司的车型及他们的出勤数量、出勤率",
+      "category": "relation"
+    },
+    {
+      "id": "出勤率:depends_on:出勤数量",
+      "source": "出勤率",
+      "relation": "depends_on",
+      "target": "出勤数量",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "可以看到各家公司的车型及他们的出勤数量、出勤率",
+      "category": "relation"
+    },
+    {
+      "id": "出车分析:part_of:智慧化环卫平台",
+      "source": "出车分析",
+      "relation": "part_of",
+      "target": "智慧化环卫平台",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "可以选择同一企业各类型车辆进行出车分析",
+      "category": "relation"
+    },
+    {
+      "id": "出车对比:part_of:智慧化环卫平台",
+      "source": "出车对比",
+      "relation": "part_of",
+      "target": "智慧化环卫平台",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "也可以选择同一车型对南北片进行出车对比",
+      "category": "relation"
+    },
+    {
+      "id": "上班时间:depends_on:出车分析",
+      "source": "上班时间",
+      "relation": "depends_on",
+      "target": "出车分析",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "在详情里可以筛选某一公司，可以看到上班时间和工作里程",
+      "category": "relation"
+    },
+    {
+      "id": "工作里程:depends_on:出车分析",
+      "source": "工作里程",
+      "relation": "depends_on",
+      "target": "出车分析",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "在详情里可以筛选某一公司，可以看到上班时间和工作里程",
+      "category": "relation"
+    },
+    {
+      "id": "出勤天数:depends_on:作业车辆",
+      "source": "出勤天数",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "点击车辆卡片，可以看到单个车辆出勤天数、闲置天数及作业总里程",
+      "category": "relation"
+    },
+    {
+      "id": "闲置天数:depends_on:作业车辆",
+      "source": "闲置天数",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "点击车辆卡片，可以看到单个车辆出勤天数、闲置天数及作业总里程",
+      "category": "relation"
+    },
+    {
+      "id": "行驶里程:depends_on:作业车辆",
+      "source": "行驶里程",
+      "relation": "depends_on",
+      "target": "作业车辆",
+      "confidence": "medium",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "下面两个报表可以看到车辆在不同时间段的行驶里程",
+      "category": "relation"
+    },
+    {
+      "id": "加水量:depends_on:洒水车",
+      "source": "加水量",
+      "relation": "depends_on",
+      "target": "洒水车",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "以及洒水车加水量与作业里程的对比",
+      "category": "relation"
+    },
+    {
+      "id": "数据分析:enhances:环卫监管",
+      "source": "数据分析",
+      "relation": "enhances",
+      "target": "环卫监管",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "通过数据分析，平台可以精准掌握各区域的垃圾产生量、清扫频次等，为管理部门提供科学依据，实现环卫工作的精细化管理",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:enhances:最干净城市",
+      "source": "智慧化环卫平台",
+      "relation": "enhances",
+      "target": "最干净城市",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "数字化平台助力最干净城市建设",
+      "category": "relation"
+    },
+    {
+      "id": "智慧化环卫平台:enhances:环卫监管",
+      "source": "智慧化环卫平台",
+      "relation": "enhances",
+      "target": "环卫监管",
+      "confidence": "high",
+      "source_file": "许倩讲解视频3.txt",
+      "context": "打造智慧平台，助力环卫监管",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1471,
+    "output_tokens": 1300,
+    "total_tokens": 2771,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 5844,
+    "finish_reason": "stop"
+  }
+}

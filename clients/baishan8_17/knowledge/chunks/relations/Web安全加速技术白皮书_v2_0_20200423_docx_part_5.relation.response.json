@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "智能解码引擎:depends_on:自动机算法核心驱动引擎",
+      "source": "智能解码引擎",
+      "relation": "depends_on",
+      "target": "自动机算法核心驱动引擎",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "智能解码引擎的驱动仍然是依靠自动机算法核心驱动引擎，发现感兴趣的项，进而驱动相应的解码器工作。",
+      "category": "relation"
+    },
+    {
+      "id": "智能解码引擎:depends_on:自动机算法",
+      "source": "智能解码引擎",
+      "relation": "depends_on",
+      "target": "自动机算法",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "智能解码引擎的驱动仍然是依靠自动机算法核心驱动引擎，发现感兴趣的项，进而驱动相应的解码器工作。",
+      "category": "relation"
+    },
+    {
+      "id": "智能解码引擎:enhances:漏洞防护",
+      "source": "智能解码引擎",
+      "relation": "enhances",
+      "target": "漏洞防护",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "智能解码引擎，亦是一个重要的组件。主要负责将请求报文内容中存在编码的内容还原为最原始最真实的内容，化繁为简，统一化，大大降低了检测的复杂度、极大减轻了检测的负担。",
+      "category": "relation"
+    },
+    {
+      "id": "智能解码引擎:depends_on:嵌套编码",
+      "source": "智能解码引擎",
+      "relation": "depends_on",
+      "target": "嵌套编码",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "每次解码后的内容输出，将作为下次解码扫描的输入，这样的实现主要是为了解决嵌套编码的问题。",
+      "category": "relation"
+    },
+    {
+      "id": "智能webshell识别:depends_on:机器学习模型",
+      "source": "智能webshell识别",
+      "relation": "depends_on",
+      "target": "机器学习模型",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "该Webshell识别功能，完全基于机器学习模型进行预测检测，在识别真正的Webshell上精确度可到达99%以上。",
+      "category": "relation"
+    },
+    {
+      "id": "智能webshell识别:enhances:漏洞防护",
+      "source": "智能webshell识别",
+      "relation": "enhances",
+      "target": "漏洞防护",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "除了在漏洞防护的请求流程检测中，我们对Webshell的请求通信数据做识别外，我们还在响应的流量中加入了Webshell识别能力。",
+      "category": "relation"
+    },
+    {
+      "id": "智能webshell识别:depends_on:webshell",
+      "source": "智能webshell识别",
+      "relation": "depends_on",
+      "target": "webshell",
+      "confidence": "medium",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "只要黑客攻击者尝试访问Webshell时，都可以被识别出来。",
+      "category": "relation"
+    },
+    {
+      "id": "风险处理模块:depends_on:阻断",
+      "source": "风险处理模块",
+      "relation": "depends_on",
+      "target": "阻断",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "风险处理模块，主要是根据业务系统配置的处置动作做相应的处理，如阻断请求并返回阻断响应页面或者观察模式下的日志采集等。",
+      "category": "relation"
+    },
+    {
+      "id": "风险处理模块:depends_on:观察模式",
+      "source": "风险处理模块",
+      "relation": "depends_on",
+      "target": "观察模式",
+      "confidence": "high",
+      "source_file": "Web安全加速技术白皮书 v2.0 20200423.docx [part 5]",
+      "context": "风险处理模块，主要是根据业务系统配置的处置动作做相应的处理，如阻断请求并返回阻断响应页面或者观察模式下的日志采集等。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1229,
+    "output_tokens": 574,
+    "total_tokens": 1803,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3093,
+    "finish_reason": "stop"
+  }
+}

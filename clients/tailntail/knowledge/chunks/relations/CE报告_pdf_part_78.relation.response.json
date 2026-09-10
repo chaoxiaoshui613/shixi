@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "cit-10:is_a:simulator",
+      "source": "cit-10",
+      "relation": "is_a",
+      "target": "simulator",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 78]",
+      "context": "Measurement Equipment :Simulator: CIT-10 (FRANKONIA)",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m2:is_a:cdn",
+      "source": "cdn-m2",
+      "relation": "is_a",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 78]",
+      "context": "CDN : CDN-M2 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m3:is_a:cdn",
+      "source": "cdn-m3",
+      "relation": "is_a",
+      "target": "cdn",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 78]",
+      "context": "CDN-M3 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "cit-10:depends_on:frankonia",
+      "source": "cit-10",
+      "relation": "depends_on",
+      "target": "frankonia",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 78]",
+      "context": "Simulator: CIT-10 (FRANKONIA)",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m2:depends_on:emtest",
+      "source": "cdn-m2",
+      "relation": "depends_on",
+      "target": "emtest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 78]",
+      "context": "CDN : CDN-M2 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "cdn-m3:depends_on:emtest",
+      "source": "cdn-m3",
+      "relation": "depends_on",
+      "target": "emtest",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 78]",
+      "context": "CDN-M3 (SWITZERLAND EMTEST)",
+      "category": "relation"
+    },
+    {
+      "id": "pass:is_a:testresult",
+      "source": "pass",
+      "relation": "is_a",
+      "target": "testresult",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 78]",
+      "context": "第5列为PASS，表示测试结果判定为通过",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1431,
+    "output_tokens": 344,
+    "total_tokens": 1775,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2062,
+    "finish_reason": "stop"
+  }
+}

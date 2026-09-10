@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "cc攻击:is_a:cc",
+      "source": "cc攻击",
+      "relation": "is_a",
+      "target": "cc",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 1]",
+      "context": "CC攻击越来越精细化；CC攻击，一种应用层DDoS攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "cc攻击:is_a:ddos攻击",
+      "source": "cc攻击",
+      "relation": "is_a",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 1]",
+      "context": "CC攻击，一种应用层DDoS攻击。",
+      "category": "relation"
+    },
+    {
+      "id": "memcachedddos攻击:is_a:ddos攻击",
+      "source": "memcachedddos攻击",
+      "relation": "is_a",
+      "target": "ddos攻击",
+      "confidence": "high",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 1]",
+      "context": "2018年3月一起Memcached DDoS攻击，峰值达1.7 Tbps标志着DDoS攻击T级时代已经来临。",
+      "category": "relation"
+    },
+    {
+      "id": "游戏:depends_on:攻击目标",
+      "source": "游戏",
+      "relation": "depends_on",
+      "target": "攻击目标",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 1]",
+      "context": "游戏行业依然是DDoS攻击的首选对象，其中手机游戏是主要攻击目标。",
+      "category": "relation"
+    },
+    {
+      "id": "高防idc:part_of:idc",
+      "source": "高防idc",
+      "relation": "part_of",
+      "target": "idc",
+      "confidence": "medium",
+      "source_file": "安全加速SDK产品介绍v20210326.pptx [part 1]",
+      "context": "基于高防IDC防护方案，以IDC为中心，单点服务能力有上限。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1081,
+    "output_tokens": 265,
+    "total_tokens": 1346,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 1766,
+    "finish_reason": "stop"
+  }
+}

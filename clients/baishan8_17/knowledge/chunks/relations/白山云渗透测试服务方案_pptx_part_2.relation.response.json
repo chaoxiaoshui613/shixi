@@ -1,0 +1,632 @@
+{
+  "edges": [
+    {
+      "id": "sql注入:is_a:注入类",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 SQL注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "xml注入:is_a:注入类",
+      "source": "xml注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 xml注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "命令注入:is_a:注入类",
+      "source": "命令注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 命令注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "xpath注入:is_a:注入类",
+      "source": "xpath注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 Xpath注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "链接注入:is_a:注入类",
+      "source": "链接注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 链接注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行:is_a:注入类",
+      "source": "远程代码执行",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 远程代码执行 高",
+      "category": "relation"
+    },
+    {
+      "id": "存储型xss:is_a:跨站类",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 存储型XSS 高",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:is_a:跨站类",
+      "source": "反射型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 反射型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "dom型xss:is_a:跨站类",
+      "source": "dom型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 DOM型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "csrf跨站:is_a:跨站类",
+      "source": "csrf跨站",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 CSRF跨站 中",
+      "category": "relation"
+    },
+    {
+      "id": "ssrf服务器端请求伪造:is_a:跨站类",
+      "source": "ssrf服务器端请求伪造",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 SSRF服务器端请求伪造 中",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息未模糊化:is_a:敏感信息泄露",
+      "source": "敏感信息未模糊化",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 敏感信息未模糊化 高",
+      "category": "relation"
+    },
+    {
+      "id": "后台管理界面外网暴露:is_a:敏感信息泄露",
+      "source": "后台管理界面外网暴露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 后台管理界面外网暴露 中",
+      "category": "relation"
+    },
+    {
+      "id": "js文件敏感信息泄露:is_a:敏感信息泄露",
+      "source": "js文件敏感信息泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 js文件敏感信息泄露 中",
+      "category": "relation"
+    },
+    {
+      "id": "密码不应返回前端:is_a:敏感信息泄露",
+      "source": "密码不应返回前端",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 密码不应返回前端 中",
+      "category": "relation"
+    },
+    {
+      "id": "内部ip地址泄露:is_a:敏感信息泄露",
+      "source": "内部ip地址泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 内部IP地址泄露 中",
+      "category": "relation"
+    },
+    {
+      "id": "web.xml配置文件泄露:is_a:敏感信息泄露",
+      "source": "web.xml配置文件泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 WEB.XML配置文件泄露 高",
+      "category": "relation"
+    },
+    {
+      "id": "中间件信息泄露:is_a:敏感信息泄露",
+      "source": "中间件信息泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 中间件信息泄露 中",
+      "category": "relation"
+    },
+    {
+      "id": "tomcat示例文件未删除:is_a:敏感信息泄露",
+      "source": "tomcat示例文件未删除",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 TOMCAT示例文件未删除 中",
+      "category": "relation"
+    },
+    {
+      "id": "安装文件未删除:is_a:敏感信息泄露",
+      "source": "安装文件未删除",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 安装文件未删除 高",
+      "category": "relation"
+    },
+    {
+      "id": "备份文件泄露:is_a:敏感信息泄露",
+      "source": "备份文件泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 备份文件泄露 高",
+      "category": "relation"
+    },
+    {
+      "id": ".svn信息泄露:is_a:敏感信息泄露",
+      "source": ".svn信息泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 .svn信息泄露 中",
+      "category": "relation"
+    },
+    {
+      "id": "文件遍历:is_a:敏感信息泄露",
+      "source": "文件遍历",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 文件遍历 中",
+      "category": "relation"
+    },
+    {
+      "id": "目录遍历:is_a:敏感信息泄露",
+      "source": "目录遍历",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 目录遍历 中",
+      "category": "relation"
+    },
+    {
+      "id": "任意文件删除:is_a:任意文件上传",
+      "source": "任意文件删除",
+      "relation": "is_a",
+      "target": "任意文件上传",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：任意文件上传/下载漏洞 任意文件删除 高",
+      "category": "relation"
+    },
+    {
+      "id": "启用不安全的http方法:is_a:不安全的数据传输",
+      "source": "启用不安全的http方法",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 启用不安全的HTTP方法 中",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息明文传输:is_a:不安全的数据传输",
+      "source": "敏感信息明文传输",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 敏感信息明文传输 高",
+      "category": "relation"
+    },
+    {
+      "id": "敏感数据get传输:is_a:不安全的数据传输",
+      "source": "敏感数据get传输",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 敏感数据GET传输 中",
+      "category": "relation"
+    },
+    {
+      "id": "会话令牌不应写入url:is_a:不安全的数据传输",
+      "source": "会话令牌不应写入url",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 会话令牌不应写入URL 中",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息不应写入url:is_a:不安全的数据传输",
+      "source": "登录信息不应写入url",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 登录信息不应写入URL 中",
+      "category": "relation"
+    },
+    {
+      "id": "脆弱的加密方式:is_a:不安全的数据传输",
+      "source": "脆弱的加密方式",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 脆弱的加密方式 中",
+      "category": "relation"
+    },
+    {
+      "id": "sql注入:is_a:注入类",
+      "source": "sql注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 SQL注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "xml注入:is_a:注入类",
+      "source": "xml注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 xml注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "命令注入:is_a:注入类",
+      "source": "命令注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 命令注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "xpath注入:is_a:注入类",
+      "source": "xpath注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 Xpath注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "链接注入:is_a:注入类",
+      "source": "链接注入",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 链接注入 高",
+      "category": "relation"
+    },
+    {
+      "id": "远程代码执行:is_a:注入类",
+      "source": "远程代码执行",
+      "relation": "is_a",
+      "target": "注入类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：注入类 远程代码执行 高",
+      "category": "relation"
+    },
+    {
+      "id": "存储型xss:is_a:跨站类",
+      "source": "存储型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 存储型XSS 高",
+      "category": "relation"
+    },
+    {
+      "id": "反射型xss:is_a:跨站类",
+      "source": "反射型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 反射型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "dom型xss:is_a:跨站类",
+      "source": "dom型xss",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 DOM型XSS 中",
+      "category": "relation"
+    },
+    {
+      "id": "csrf跨站:is_a:跨站类",
+      "source": "csrf跨站",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 CSRF跨站 中",
+      "category": "relation"
+    },
+    {
+      "id": "ssrf服务器端请求伪造:is_a:跨站类",
+      "source": "ssrf服务器端请求伪造",
+      "relation": "is_a",
+      "target": "跨站类",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：跨站类 SSRF服务器端请求伪造 中",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息未模糊化:is_a:敏感信息泄露",
+      "source": "敏感信息未模糊化",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 敏感信息未模糊化 高",
+      "category": "relation"
+    },
+    {
+      "id": "后台管理界面外网暴露:is_a:敏感信息泄露",
+      "source": "后台管理界面外网暴露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 后台管理界面外网暴露 中",
+      "category": "relation"
+    },
+    {
+      "id": "js文件敏感信息泄露:is_a:敏感信息泄露",
+      "source": "js文件敏感信息泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 js文件敏感信息泄露 中",
+      "category": "relation"
+    },
+    {
+      "id": "密码不应返回前端:is_a:敏感信息泄露",
+      "source": "密码不应返回前端",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 密码不应返回前端 中",
+      "category": "relation"
+    },
+    {
+      "id": "内部ip地址泄露:is_a:敏感信息泄露",
+      "source": "内部ip地址泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 内部IP地址泄露 中",
+      "category": "relation"
+    },
+    {
+      "id": "web.xml配置文件泄露:is_a:敏感信息泄露",
+      "source": "web.xml配置文件泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 WEB.XML配置文件泄露 高",
+      "category": "relation"
+    },
+    {
+      "id": "中间件信息泄露:is_a:敏感信息泄露",
+      "source": "中间件信息泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 中间件信息泄露 中",
+      "category": "relation"
+    },
+    {
+      "id": "tomcat示例文件未删除:is_a:敏感信息泄露",
+      "source": "tomcat示例文件未删除",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 TOMCAT示例文件未删除 中",
+      "category": "relation"
+    },
+    {
+      "id": "安装文件未删除:is_a:敏感信息泄露",
+      "source": "安装文件未删除",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 安装文件未删除 高",
+      "category": "relation"
+    },
+    {
+      "id": "备份文件泄露:is_a:敏感信息泄露",
+      "source": "备份文件泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 备份文件泄露 高",
+      "category": "relation"
+    },
+    {
+      "id": ".svn信息泄露:is_a:敏感信息泄露",
+      "source": ".svn信息泄露",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 .svn信息泄露 中",
+      "category": "relation"
+    },
+    {
+      "id": "文件遍历:is_a:敏感信息泄露",
+      "source": "文件遍历",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 文件遍历 中",
+      "category": "relation"
+    },
+    {
+      "id": "目录遍历:is_a:敏感信息泄露",
+      "source": "目录遍历",
+      "relation": "is_a",
+      "target": "敏感信息泄露",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：敏感信息泄露 目录遍历 中",
+      "category": "relation"
+    },
+    {
+      "id": "任意文件删除:is_a:任意文件上传",
+      "source": "任意文件删除",
+      "relation": "is_a",
+      "target": "任意文件上传",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：任意文件上传/下载漏洞 任意文件删除 高",
+      "category": "relation"
+    },
+    {
+      "id": "启用不安全的http方法:is_a:不安全的数据传输",
+      "source": "启用不安全的http方法",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 启用不安全的HTTP方法 中",
+      "category": "relation"
+    },
+    {
+      "id": "敏感信息明文传输:is_a:不安全的数据传输",
+      "source": "敏感信息明文传输",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 敏感信息明文传输 高",
+      "category": "relation"
+    },
+    {
+      "id": "敏感数据get传输:is_a:不安全的数据传输",
+      "source": "敏感数据get传输",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 敏感数据GET传输 中",
+      "category": "relation"
+    },
+    {
+      "id": "会话令牌不应写入url:is_a:不安全的数据传输",
+      "source": "会话令牌不应写入url",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 会话令牌不应写入URL 中",
+      "category": "relation"
+    },
+    {
+      "id": "登录信息不应写入url:is_a:不安全的数据传输",
+      "source": "登录信息不应写入url",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 登录信息不应写入URL 中",
+      "category": "relation"
+    },
+    {
+      "id": "脆弱的加密方式:is_a:不安全的数据传输",
+      "source": "脆弱的加密方式",
+      "relation": "is_a",
+      "target": "不安全的数据传输",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务方案.pptx [part 2]",
+      "context": "表格：不安全的数据传输 脆弱的加密方式 中",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2421,
+    "output_tokens": 2980,
+    "total_tokens": 5401,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 11968,
+    "finish_reason": "stop"
+  }
+}

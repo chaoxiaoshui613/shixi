@@ -1,0 +1,62 @@
+{
+  "edges": [
+    {
+      "id": "一种可伸缩调节的夹取器:is_a:实用新型专利",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种可伸缩调节的夹取器”",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司，公司总部所在地为东莞",
+      "category": "relation"
+    },
+    {
+      "id": "一种可伸缩调节的夹取器:depends_on:专利号",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "专利号ZL 2021 2 2674553.3",
+      "category": "relation"
+    },
+    {
+      "id": "一种可伸缩调节的夹取器:depends_on:专利权人",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "一种可伸缩调节的夹取器:depends_on:授权公告日",
+      "source": "一种可伸缩调节的夹取器",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "一种可伸缩调节的夹取器.pdf",
+      "context": "授权公告日为2022年03月25日",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 614,
+    "output_tokens": 264,
+    "total_tokens": 878,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2421,
+    "finish_reason": "stop"
+  }
+}

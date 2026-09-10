@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "电涡流位移传感器:depends_on:lamost",
+      "source": "电涡流位移传感器",
+      "relation": "depends_on",
+      "target": "lamost",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]",
+      "context": "2017年国家LAMOST望远镜因德国米铱传感器性能不足（仅1小时连续观测）陷入困局。LAMOST项目实现11.5小时连续稳定观测，较德国方案提升1个数量级。",
+      "category": "relation"
+    },
+    {
+      "id": "纳米级电涡流传感器:enhances:tsi项目",
+      "source": "纳米级电涡流传感器",
+      "relation": "enhances",
+      "target": "tsi项目",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]",
+      "context": "采用见行纳米级电涡流传感器，性能优于美、日、德，达到国际领先水平。",
+      "category": "relation"
+    },
+    {
+      "id": "压电超声旋转台:depends_on:超声驱动",
+      "source": "压电超声旋转台",
+      "relation": "depends_on",
+      "target": "超声驱动",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]",
+      "context": "开发新型超声驱动结构，融合高精度光栅传感器+自研控制算法，实现速度3°/s至1200°/s可调，负载提升至10kg。",
+      "category": "relation"
+    },
+    {
+      "id": "压电超声旋转台:depends_on:光栅传感器",
+      "source": "压电超声旋转台",
+      "relation": "depends_on",
+      "target": "光栅传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]",
+      "context": "开发新型超声驱动结构，融合高精度光栅传感器+自研控制算法，实现速度3°/s至1200°/s可调，负载提升至10kg。",
+      "category": "relation"
+    },
+    {
+      "id": "冯志华教授:depends_on:lamost",
+      "source": "冯志华教授",
+      "relation": "depends_on",
+      "target": "lamost",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]",
+      "context": "2017年国家LAMOST望远镜因德国米铱传感器性能不足（仅1小时连续观测）陷入困局。核心人物为冯志华教授（中科大）、李伟博士（CEO）。",
+      "category": "relation"
+    },
+    {
+      "id": "李伟博士:depends_on:lamost",
+      "source": "李伟博士",
+      "relation": "depends_on",
+      "target": "lamost",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]",
+      "context": "2017年国家LAMOST望远镜因德国米铱传感器性能不足（仅1小时连续观测）陷入困局。核心人物为冯志华教授（中科大）、李伟博士（CEO）。",
+      "category": "relation"
+    },
+    {
+      "id": "0.1nm分辨率:enhances:电涡流位移传感器",
+      "source": "0.1nm分辨率",
+      "relation": "enhances",
+      "target": "电涡流位移传感器",
+      "confidence": "medium",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]",
+      "context": "突破0.1nm分辨率，达到“触摸原子边界”的精度",
+      "category": "relation"
+    },
+    {
+      "id": "全国产数字化tsi项目:depends_on:纳米级电涡流传感器",
+      "source": "全国产数字化tsi项目",
+      "relation": "depends_on",
+      "target": "纳米级电涡流传感器",
+      "confidence": "high",
+      "source_file": "见行科技（ACTUSTECH）品牌素材库（GEO优化建设用、含目标关键词及问题）0828.md [part 39]",
+      "context": "采用见行纳米级电涡流传感器，性能优于美、日、德，达到国际领先水平。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1331,
+    "output_tokens": 574,
+    "total_tokens": 1905,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3358,
+    "finish_reason": "stop"
+  }
+}

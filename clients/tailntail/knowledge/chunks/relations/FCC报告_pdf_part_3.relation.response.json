@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "p9-k-1:is_a:eut",
+      "source": "p9-k-1",
+      "relation": "is_a",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "Test Model : P9-K-1 EUT. : smart pet feeder",
+      "category": "relation"
+    },
+    {
+      "id": "eut:part_of:test",
+      "source": "eut",
+      "relation": "part_of",
+      "target": "test",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "EUT. : smart pet feeder ... Test Result Positive",
+      "category": "relation"
+    },
+    {
+      "id": "testresult:depends_on:test",
+      "source": "testresult",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "Test Result Positive",
+      "category": "relation"
+    },
+    {
+      "id": "applicant:part_of:address",
+      "source": "applicant",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "Applicant... Address... Telephone. Fax. : Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "relation"
+    },
+    {
+      "id": "manufacturer:part_of:address",
+      "source": "manufacturer",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "Manufacturer.. Address. Telephone.. Fax.. : Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "relation"
+    },
+    {
+      "id": "factory:part_of:address",
+      "source": "factory",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "HUT Factory.. Address. Telephone.. : Dongguan Eursin Pet Electionic Technology Co.,Ltd.",
+      "category": "relation"
+    },
+    {
+      "id": "guangdong:part_of:address",
+      "source": "guangdong",
+      "relation": "part_of",
+      "target": "address",
+      "confidence": "medium",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "Room 301 building 3,No.2 qingshuiao Road, Wanjiang streen,Dongguan City,Guangdong Province",
+      "category": "relation"
+    },
+    {
+      "id": "hut2012523-2f:is_a:test",
+      "source": "hut2012523-2f",
+      "relation": "is_a",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "Test Report No. : HUT2012523-2F",
+      "category": "relation"
+    },
+    {
+      "id": "fcc:depends_on:test",
+      "source": "fcc",
+      "relation": "depends_on",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "FCC -- TEST REPORT",
+      "category": "relation"
+    },
+    {
+      "id": "ce:competes_with:fcc",
+      "source": "ce",
+      "relation": "competes_with",
+      "target": "fcc",
+      "confidence": "low",
+      "source_file": "FCC报告.pdf [part 3]",
+      "context": "FCC Part 15, Subpart B, Class B(sDoC)",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1710,
+    "output_tokens": 491,
+    "total_tokens": 2201,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3078,
+    "finish_reason": "stop"
+  }
+}

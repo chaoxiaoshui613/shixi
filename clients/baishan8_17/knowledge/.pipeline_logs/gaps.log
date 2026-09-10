@@ -1,0 +1,98 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.gap_detection.orchestrator --client-dir E:\work\doc2geo\clients\baishan8_17 --execute --model deepseek-v4-flash
+
+============================================================
+Knowledge Gap Detection — baishan8_17
+============================================================
+
+[0] Loaded graph: 1610 entities, 6485 edges
+
+[1/4] Detecting structural gaps...
+  2187 structural gap(s) found
+    low_connectivity              :  684
+    missing_variant               : 1429
+    no_semantic_relations         :   74
+    severity=low    : 1429
+    severity=medium :  758
+
+[2/4] Generating client questions...
+  2187 question(s) from structural gaps
+
+[3/4] Semantic gap analysis via LLM...
+  64 entity cluster(s)
+  [1/64] cluster 1/64 (product, 25 entities) ... 25 questions (2713 tok, 10969ms)
+  [2/64] cluster 2/64 (product, 25 entities) ... 25 questions (2521 tok, 10483ms)
+  [3/64] cluster 3/64 (product, 25 entities) ... 22 questions (2819 tok, 8875ms)
+  [4/64] cluster 4/64 (product, 25 entities) ... 25 questions (2708 tok, 12079ms)
+  [5/64] cluster 5/64 (product, 25 entities) ... 25 questions (2958 tok, 9063ms)
+  [6/64] cluster 6/64 (product, 25 entities) ... 25 questions (3004 tok, 11984ms)
+  [7/64] cluster 7/64 (product, 25 entities) ... 25 questions (2444 tok, 10969ms)
+  [8/64] cluster 8/64 (product, 25 entities) ... 25 questions (2333 tok, 11155ms)
+  [9/64] cluster 9/64 (product, 20 entities) ... 20 questions (1977 tok, 8422ms)
+  [10/64] cluster 10/64 (concept, 25 entities) ... 25 questions (2629 tok, 11891ms)
+  [11/64] cluster 11/64 (concept, 25 entities) ... 25 questions (2930 tok, 10875ms)
+  [12/64] cluster 12/64 (concept, 25 entities) ... 25 questions (2463 tok, 10155ms)
+  [13/64] cluster 13/64 (concept, 25 entities) ... 25 questions (2618 tok, 8328ms)
+  [14/64] cluster 14/64 (concept, 25 entities) ... 25 questions (2717 tok, 9750ms)
+  [15/64] cluster 15/64 (concept, 25 entities) ... 25 questions (2903 tok, 10157ms)
+  [16/64] cluster 16/64 (concept, 25 entities) ... 25 questions (3012 tok, 10139ms)
+  [17/64] cluster 17/64 (concept, 25 entities) ... 25 questions (3086 tok, 12063ms)
+  [18/64] cluster 18/64 (concept, 25 entities) ... 25 questions (2916 tok, 12094ms)
+  [19/64] cluster 19/64 (concept, 25 entities) ... 25 questions (2912 tok, 9531ms)
+  [20/64] cluster 20/64 (concept, 25 entities) ... 25 questions (2719 tok, 10014ms)
+  [21/64] cluster 21/64 (concept, 25 entities) ... 25 questions (2620 tok, 9484ms)
+  [22/64] cluster 22/64 (concept, 25 entities) ... 25 questions (2798 tok, 11202ms)
+  [23/64] cluster 23/64 (concept, 25 entities) ... 25 questions (2606 tok, 11047ms)
+  [24/64] cluster 24/64 (concept, 25 entities) ... 25 questions (2260 tok, 8936ms)
+  [25/64] cluster 25/64 (concept, 25 entities) ... 25 questions (2841 tok, 11108ms)
+  [26/64] cluster 26/64 (concept, 25 entities) ... 25 questions (2760 tok, 11187ms)
+  [27/64] cluster 27/64 (concept, 25 entities) ... 25 questions (2597 tok, 10843ms)
+  [28/64] cluster 28/64 (concept, 25 entities) ... 25 questions (2726 tok, 12250ms)
+  [29/64] cluster 29/64 (concept, 25 entities) ... 25 questions (2212 tok, 9329ms)
+  [30/64] cluster 30/64 (concept, 25 entities) ... 25 questions (2155 tok, 10436ms)
+  [31/64] cluster 31/64 (concept, 25 entities) ... 25 questions (2560 tok, 10265ms)
+  [32/64] cluster 32/64 (concept, 25 entities) ... 26 questions (2513 tok, 9204ms)
+  [33/64] cluster 33/64 (concept, 25 entities) ... 26 questions (3081 tok, 11468ms)
+  [34/64] cluster 34/64 (concept, 25 entities) ... 25 questions (2493 tok, 10780ms)
+  [35/64] cluster 35/64 (concept, 25 entities) ... 25 questions (2414 tok, 10593ms)
+  [36/64] cluster 36/64 (concept, 25 entities) ... 25 questions (2548 tok, 10641ms)
+  [37/64] cluster 37/64 (concept, 25 entities) ... 25 questions (2340 tok, 8875ms)
+  [38/64] cluster 38/64 (concept, 25 entities) ... 25 questions (2208 tok, 9922ms)
+  [39/64] cluster 39/64 (concept, 25 entities) ... 25 questions (2621 tok, 10750ms)
+  [40/64] cluster 40/64 (concept, 25 entities) ... 25 questions (1892 tok, 6452ms)
+  [41/64] cluster 41/64 (concept, 25 entities) ... 25 questions (2627 tok, 11125ms)
+  [42/64] cluster 42/64 (concept, 25 entities) ... 25 questions (2368 tok, 8141ms)
+  [43/64] cluster 43/64 (concept, 25 entities) ... 25 questions (2311 tok, 10016ms)
+  [44/64] cluster 44/64 (concept, 25 entities) ... 25 questions (2699 tok, 10407ms)
+  [45/64] cluster 45/64 (concept, 25 entities) ... 25 questions (2956 tok, 11391ms)
+  [46/64] cluster 46/64 (concept, 25 entities) ... 52 questions (4593 tok, 18125ms)
+  [47/64] cluster 47/64 (concept, 25 entities) ... 25 questions (3246 tok, 11250ms)
+  [48/64] cluster 48/64 (concept, 25 entities) ... 25 questions (2706 tok, 10547ms)
+  [49/64] cluster 49/64 (concept, 25 entities) ... 25 questions (2555 tok, 10188ms)
+  [50/64] cluster 50/64 (concept, 25 entities) ... 25 questions (2551 tok, 10093ms)
+  [51/64] cluster 51/64 (concept, 25 entities) ... 25 questions (2150 tok, 7796ms)
+  [52/64] cluster 52/64 (concept, 25 entities) ... 25 questions (2659 tok, 10047ms)
+  [53/64] cluster 53/64 (concept, 25 entities) ... 25 questions (2617 tok, 12421ms)
+  [54/64] cluster 54/64 (concept, 25 entities) ... 25 questions (2686 tok, 13936ms)
+  [55/64] cluster 55/64 (concept, 25 entities) ... 25 questions (2500 tok, 11328ms)
+  [56/64] cluster 56/64 (concept, 25 entities) ... 25 questions (2187 tok, 9672ms)
+  [57/64] cluster 57/64 (concept, 3 entities) ... 15 questions (1063 tok, 8577ms)
+  [58/64] cluster 58/64 (acronym, 25 entities) ... 25 questions (2551 tok, 11641ms)
+  [59/64] cluster 59/64 (acronym, 25 entities) ... 25 questions (2164 tok, 10234ms)
+  [60/64] cluster 60/64 (acronym, 15 entities) ... 15 questions (1338 tok, 6296ms)
+  [61/64] cluster 61/64 (jargon, 17 entities) ... 17 questions (1804 tok, 7061ms)
+  [62/64] cluster 62/64 (contact, 25 entities) ... 192 questions (9667 tok, 39983ms)
+  [63/64] cluster 63/64 (contact, 25 entities) ... 24 questions (2534 tok, 11061ms)
+  [64/64] cluster 64/64 (contact, 5 entities) ... 10 questions (866 tok, 4358ms)
+
+  Total semantic questions: 1744
+  Token cost — Input: 77,581, Output: 92,444
+
+[4/4] Building gap report...
+  Saved: E:\work\doc2geo\clients\baishan8_17\knowledge\knowledge_gaps.json
+
+--- Summary ---
+  Structural gaps: 2187
+  Client questions: 3931
+  High priority: 0
+  Time: 695s
+Done. -> knowledge_gaps.json

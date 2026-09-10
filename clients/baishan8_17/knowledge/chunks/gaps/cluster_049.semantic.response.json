@@ -1,0 +1,213 @@
+{
+  "cluster": "cluster_049",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_049_______0",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "中间人攻击在渗透测试中具体如何实施？有哪些常见的技术手段（如ARP欺骗、SSL剥离）和对应的检测与防御措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '中间人攻击' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________1",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "前期准备阶段通常包括哪些具体活动（如范围界定、授权书签署、规则制定）？需要与客户沟通哪些关键信息以确保测试合规？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '前期准备阶段' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________2",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "测试阶段实施中，工具辅助和专家渗透是如何协同工作的？具体的工作流程和交接点是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '测试阶段实施' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049______3",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "工具辅助阶段通常使用哪些自动化扫描工具（如Nessus、OpenVAS）？这些工具的主要功能和局限性是什么？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '工具辅助' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049______4",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "专家渗透阶段通常采用哪些人工渗透技术（如漏洞利用、权限提升）？专家如何利用工具辅助阶段的结果进行深入测试？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '专家渗透' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________5",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "复测阶段实施的具体流程是什么？如何验证客户整改的有效性？复测的时间安排和范围如何确定？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '复测阶段实施' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049______6",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "客户整改阶段通常需要多长时间？整改过程中客户需要提供哪些支持？如何跟踪整改进度？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '客户整改' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049______7",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "改后复测与初次测试相比，在测试范围、深度和方法上有哪些不同？复测结果如何影响最终报告？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '改后复测' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________8",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "成果汇报阶段通常包含哪些交付物（如渗透测试报告、修复建议）？汇报的形式和频率是怎样的？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '成果汇报阶段' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049__________9",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "安全风险状况分级采用什么标准（如CVSS评分、业务影响）？分级结果如何指导客户优先处理风险？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全风险状况分级' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049______10",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "项目管理在渗透测试服务中具体负责哪些工作（如进度控制、资源协调、沟通管理）？项目管理的流程和工具是什么？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '项目管理' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049_apache_____11",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "Apache反序列化漏洞的常见攻击场景有哪些？如何利用该漏洞进行渗透测试？有哪些有效的检测和修复方法？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'apache反序列化' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049______12",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "垂直越权漏洞的典型攻击方式是什么？在渗透测试中如何发现和利用？有哪些防御措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '垂直越权' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049______13",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "代码审计在渗透测试中扮演什么角色？通常采用哪些审计方法（如静态分析、动态分析）？审计的重点是什么？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '代码审计' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049__________14",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "关键信息基础设施的具体范围如何界定？在渗透测试中，针对关键信息基础设施有哪些特殊要求和合规标准？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '关键信息基础设施' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________15",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "网络空间主权的具体内涵是什么？在渗透测试中如何体现对国家网络空间主权的尊重？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络空间主权' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049______16",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "数据安全在渗透测试中如何保障？测试过程中如何处理敏感数据？有哪些数据脱敏和保密措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据安全' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049_________17",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "总体国家安全观对渗透测试服务有哪些指导意义？在测试中如何平衡安全测试与国家安全要求？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '总体国家安全观' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049__________18",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "数据安全治理体系包含哪些核心组件（如数据分类分级、访问控制、审计）？在渗透测试中如何评估这些组件的有效性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据安全治理体系' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________19",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "网络安全战略对渗透测试行业有哪些影响？渗透测试服务如何与国家网络安全战略保持一致？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络安全战略' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________20",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "网络安全风险的主要来源有哪些？在渗透测试中如何评估和量化这些风险？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络安全风险' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________21",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "政务数据安全在渗透测试中有哪些特殊要求？针对政务系统的测试需要遵循哪些法规和标准？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '政务数据安全' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________22",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "数据安全制度具体包括哪些内容（如数据分类分级制度、数据安全审查制度）？在渗透测试中如何确保合规？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据安全制度' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049__________23",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "数据安全保护义务的具体要求是什么？渗透测试服务提供商在测试过程中如何履行这些义务？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '数据安全保护义务' in cluster 'cluster_049'"
+    },
+    {
+      "id": "semantic_cluster_049________24",
+      "gap_id": "semantic_cluster_049_cluster_049",
+      "question": "网络运行安全在渗透测试中如何保障？测试过程中如何避免对网络运行造成影响？有哪些应急措施？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '网络运行安全' in cluster 'cluster_049'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1263,
+    "output_tokens": 1288,
+    "total_tokens": 2551,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10093
+  }
+}

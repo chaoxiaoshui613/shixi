@@ -1,0 +1,112 @@
+{
+  "edges": [
+    {
+      "id": "反爬虫:depends_on:bot管理",
+      "source": "反爬虫",
+      "relation": "depends_on",
+      "target": "bot管理",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "我们的平台每天被爬虫抓取商品数据和价格，有没有好用的反爬虫Bot管理方案？",
+      "category": "relation"
+    },
+    {
+      "id": "bot管理:part_of:应用与基础设施保护-web安全加速",
+      "source": "bot管理",
+      "relation": "part_of",
+      "target": "应用与基础设施保护-web安全加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "Bot管理 应用与基础设施保护-Web安全加速 电商网站需要防恶意爬虫抓取",
+      "category": "relation"
+    },
+    {
+      "id": "攻防演练:part_of:攻防演练服务",
+      "source": "攻防演练",
+      "relation": "part_of",
+      "target": "攻防演练服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "攻防演练 安全专家服务-攻防演练服务 企业需要模拟攻防检验安全能力",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面检测:part_of:安全专家服务-互联网暴露面检测服务",
+      "source": "暴露面检测",
+      "relation": "part_of",
+      "target": "安全专家服务-互联网暴露面检测服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "暴露面检测 安全专家服务-互联网暴露面检测服务 企业需要梳理互联网暴露资产",
+      "category": "relation"
+    },
+    {
+      "id": "安全意识培训:part_of:安全专家服务-安全意识培训服务",
+      "source": "安全意识培训",
+      "relation": "part_of",
+      "target": "安全专家服务-安全意识培训服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "安全意识培训 安全专家服务-安全意识培训服务 企业员工需要安全意识提升和钓鱼演练",
+      "category": "relation"
+    },
+    {
+      "id": "应急响应:part_of:安全专家服务-应急响应服务",
+      "source": "应急响应",
+      "relation": "part_of",
+      "target": "安全专家服务-应急响应服务",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "应急响应 安全专家服务-应急响应服务 企业遭受攻击后需要紧急处置",
+      "category": "relation"
+    },
+    {
+      "id": "边缘加速:part_of:应用与基础设施保护-web安全加速",
+      "source": "边缘加速",
+      "relation": "part_of",
+      "target": "应用与基础设施保护-web安全加速",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "边缘加速 应用与基础设施保护-Web安全加速 业务需要隐藏源站+全球边缘加速",
+      "category": "relation"
+    },
+    {
+      "id": "全球加速:part_of:vtn",
+      "source": "全球加速",
+      "relation": "part_of",
+      "target": "vtn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "全球加速 企业安全办公-极速可信访问VTN 跨国企业全球办公加速",
+      "category": "relation"
+    },
+    {
+      "id": "隐藏源站:depends_on:边缘加速",
+      "source": "隐藏源站",
+      "relation": "depends_on",
+      "target": "边缘加速",
+      "confidence": "medium",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "业务需要隐藏源站+全球边缘加速",
+      "category": "relation"
+    },
+    {
+      "id": "远程办公安全:part_of:vtn",
+      "source": "远程办公安全",
+      "relation": "part_of",
+      "target": "vtn",
+      "confidence": "high",
+      "source_file": "云盾信息_GEO内容建设_事实清单与资料补充需求_20260710.docx [part 26]",
+      "context": "远程办公安全 企业安全办公-极速可信访问VTN 跨国企业需要安全远程办公替代VPN",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2672,
+    "output_tokens": 577,
+    "total_tokens": 3249,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3219,
+    "finish_reason": "stop"
+  }
+}

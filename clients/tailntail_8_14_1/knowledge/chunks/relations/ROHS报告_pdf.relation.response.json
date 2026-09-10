@@ -1,0 +1,92 @@
+{
+  "edges": [
+    {
+      "id": "铅:part_of:rohs",
+      "source": "铅",
+      "relation": "part_of",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "relation"
+    },
+    {
+      "id": "汞:part_of:rohs",
+      "source": "汞",
+      "relation": "part_of",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "relation"
+    },
+    {
+      "id": "镉:part_of:rohs",
+      "source": "镉",
+      "relation": "part_of",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "relation"
+    },
+    {
+      "id": "六价铬:part_of:rohs",
+      "source": "六价铬",
+      "relation": "part_of",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "relation"
+    },
+    {
+      "id": "pbbs:part_of:rohs",
+      "source": "pbbs",
+      "relation": "part_of",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "relation"
+    },
+    {
+      "id": "pbdes:part_of:rohs",
+      "source": "pbdes",
+      "relation": "part_of",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "relation"
+    },
+    {
+      "id": "邻苯二甲酸酯:part_of:rohs",
+      "source": "邻苯二甲酸酯",
+      "relation": "part_of",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "测试结果显示铅、汞、镉、六价铬、PBBs、PBDEs及邻苯二甲酸酯等物质符合RoHS指令(EU)2015/863的要求。",
+      "category": "relation"
+    },
+    {
+      "id": "智能宠物喂食器:depends_on:rohs",
+      "source": "智能宠物喂食器",
+      "relation": "depends_on",
+      "target": "rohs",
+      "confidence": "high",
+      "source_file": "ROHS报告.pdf",
+      "context": "该报告为智能宠物喂食器样品的RoHS测试报告，测试结果显示...符合RoHS指令(EU)2015/863的要求。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 724,
+    "output_tokens": 659,
+    "total_tokens": 1383,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 4125,
+    "finish_reason": "stop"
+  }
+}

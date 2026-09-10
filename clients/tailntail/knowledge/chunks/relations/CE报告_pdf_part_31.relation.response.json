@@ -1,0 +1,42 @@
+{
+  "edges": [
+    {
+      "id": "pm6000:part_of:voltech",
+      "source": "pm6000",
+      "relation": "part_of",
+      "target": "voltech",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 31]",
+      "context": "第2列为Power Analyzer TestSystem；第3列为Voltech；第4列为PM6000",
+      "category": "relation"
+    },
+    {
+      "id": "electrostaticdischargeesd:depends_on:schloder",
+      "source": "electrostaticdischargeesd",
+      "relation": "depends_on",
+      "target": "schloder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf [part 31]",
+      "context": "第2列为ESD Simulator；第3列为SCHLODER；第4列为SESD 230",
+      "category": "relation"
+    },
+    {
+      "id": "surgeinputa.c.powerports:depends_on:simulator",
+      "source": "surgeinputa.c.powerports",
+      "relation": "depends_on",
+      "target": "simulator",
+      "confidence": "medium",
+      "source_file": "CE报告.pdf [part 31]",
+      "context": "第2列为Immunity SimulativeGenerator；第3列为EM TEST；第4列为UCS500 M4",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1712,
+    "output_tokens": 186,
+    "total_tokens": 1898,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2406,
+    "finish_reason": "stop"
+  }
+}

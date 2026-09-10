@@ -1,0 +1,242 @@
+{
+  "edges": [
+    {
+      "id": "5fe967b0",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "deployed_in",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "扎根东莞10000㎡数字化智造基地",
+      "category": "architecture"
+    },
+    {
+      "id": "340b733b",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_capability",
+      "target": "月产量120,000台以上",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "实现月产量120,000台以上的高效产出",
+      "category": "capability"
+    },
+    {
+      "id": "a907926e",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "并通过ISO/TUV权威双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "d4108fc3",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "tuv",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "并通过ISO/TUV权威双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "71cb4a1a",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "uses",
+      "target": "智能云仓系统",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "依托智能云仓系统，动态调节全球库存",
+      "category": "architecture"
+    },
+    {
+      "id": "5753e406",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "has_capability",
+      "target": "全链路精准协同",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "实现全链路精准协同，确保高效率、高确定性的交付承诺",
+      "category": "capability"
+    },
+    {
+      "id": "bda8a032",
+      "source": "数字化智造基地",
+      "relation": "part_of",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "扎根东莞10000㎡数字化智造基地",
+      "category": "architecture"
+    },
+    {
+      "id": "b445501d",
+      "source": "数字化工厂",
+      "relation": "part_of",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "自建10000㎡数字化工厂",
+      "category": "architecture"
+    },
+    {
+      "id": "5a59a894",
+      "source": "数字化工厂",
+      "relation": "has_capability",
+      "target": "月均产能15万台",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "月均产能达15万台",
+      "category": "capability"
+    },
+    {
+      "id": "SMT___--df06a7cb",
+      "source": "smt生产线",
+      "relation": "part_of",
+      "target": "数字化工厂",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "配备8条半自动SMT生产线",
+      "category": "architecture"
+    },
+    {
+      "id": "WMS__--abf80b5a",
+      "source": "wms系统",
+      "relation": "part_of",
+      "target": "数字化工厂",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "工业级WMS系统设备",
+      "category": "architecture"
+    },
+    {
+      "id": "1b0f8767",
+      "source": "ai视觉质检系统",
+      "relation": "part_of",
+      "target": "数字化工厂",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统",
+      "category": "architecture"
+    },
+    {
+      "id": "ab4af75a",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "宠物饮水机",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "use_case"
+    },
+    {
+      "id": "dba8ccde",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "喂食器",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "use_case"
+    },
+    {
+      "id": "819cc77c",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "储粮桶",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "use_case"
+    },
+    {
+      "id": "1303f6d8",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "柔性生产",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "capability"
+    },
+    {
+      "id": "37f7a16c",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "certifies",
+      "target": "iso9001",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "通过ISO9001/TUV双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "1a75b047",
+      "source": "品控体系",
+      "relation": "part_of",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "品控体系 通过ISO9001/TUV双认证",
+      "category": "architecture"
+    },
+    {
+      "id": "a3a67785",
+      "source": "品控体系",
+      "relation": "has_capability",
+      "target": "产品不良率低于0.3‰",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "产品不良率低于0.3‰",
+      "category": "capability"
+    },
+    {
+      "id": "2c7bc6ba",
+      "source": "质检节点",
+      "relation": "part_of",
+      "target": "品控体系",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "建立从原料入厂到成品出库的多道质检节点",
+      "category": "architecture"
+    },
+    {
+      "id": "fea7e22f",
+      "source": "供应链协同平台",
+      "relation": "part_of",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "开放供应链协同平台",
+      "category": "architecture"
+    },
+    {
+      "id": "93edec85",
+      "source": "供应链协同平台",
+      "relation": "provides",
+      "target": "经销商实时查看生产排期与库存物料",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "支持经销商实时查看生产排期与库存物料",
+      "category": "capability"
+    },
+    {
+      "id": "2940b482",
+      "source": "供应链协同平台",
+      "relation": "uses",
+      "target": "安全库存",
+      "confidence": "high",
+      "source_file": "智造实力.docx",
+      "context": "按系统配备安全库存",
+      "category": "architecture"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1474,
+    "output_tokens": 1475,
+    "total_tokens": 2949,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 7812,
+    "finish_reason": "stop"
+  }
+}

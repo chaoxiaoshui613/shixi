@@ -1,0 +1,102 @@
+{
+  "edges": [
+    {
+      "id": "一种感应式宠物饮水机:is_a:实用新型专利",
+      "source": "一种感应式宠物饮水机",
+      "relation": "is_a",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "该文件为实用新型专利证书，专利名称为“一种感应式宠物饮水机”",
+      "category": "relation"
+    },
+    {
+      "id": "一种感应式宠物饮水机:is_a:宠物喂水器",
+      "source": "一种感应式宠物饮水机",
+      "relation": "is_a",
+      "target": "宠物喂水器",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "一种感应式宠物饮水机，一种通过感应方式为宠物提供饮水的设备，属于宠物喂水器类别",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "东莞市优普宠爱电子科技有限公司，公司总部所在地为东莞",
+      "category": "relation"
+    },
+    {
+      "id": "一种感应式宠物饮水机:depends_on:专利号",
+      "source": "一种感应式宠物饮水机",
+      "relation": "depends_on",
+      "target": "专利号",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "专利号ZL 2020 2 2609197.2，用于唯一识别该专利",
+      "category": "relation"
+    },
+    {
+      "id": "一种感应式宠物饮水机:depends_on:申请日",
+      "source": "一种感应式宠物饮水机",
+      "relation": "depends_on",
+      "target": "申请日",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "申请日2020年11月12日，专利申请提交的日期",
+      "category": "relation"
+    },
+    {
+      "id": "一种感应式宠物饮水机:depends_on:授权公告日",
+      "source": "一种感应式宠物饮水机",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "授权公告日2021年08月03日，专利被授权并公告的日期",
+      "category": "relation"
+    },
+    {
+      "id": "一种感应式宠物饮水机:depends_on:专利权人",
+      "source": "一种感应式宠物饮水机",
+      "relation": "depends_on",
+      "target": "专利权人",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司，拥有专利权利的组织",
+      "category": "relation"
+    },
+    {
+      "id": "一种感应式宠物饮水机:depends_on:发明人",
+      "source": "一种感应式宠物饮水机",
+      "relation": "depends_on",
+      "target": "发明人",
+      "confidence": "high",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "发明人为杨友明，专利发明者的称谓",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:杨友明",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "杨友明",
+      "confidence": "medium",
+      "source_file": "一种感应式宠物饮水机.pdf",
+      "context": "发明人为杨友明，公司创始人，技术型连续创业者，公司以宠物用品设计研发为核心",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 666,
+    "output_tokens": 490,
+    "total_tokens": 1156,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3641,
+    "finish_reason": "stop"
+  }
+}

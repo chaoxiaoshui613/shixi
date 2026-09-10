@@ -1,0 +1,82 @@
+{
+  "edges": [
+    {
+      "id": "struts2s2-032任意代码执行:is_a:远程代码执行漏洞",
+      "source": "struts2s2-032任意代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 23]",
+      "context": "第2列为Struts2 S2-032任意代码执行；第3列为高。",
+      "category": "relation"
+    },
+    {
+      "id": "struts2s2-019远程代码执行:is_a:远程代码执行漏洞",
+      "source": "struts2s2-019远程代码执行",
+      "relation": "is_a",
+      "target": "远程代码执行漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 23]",
+      "context": "第8列为Struts2 S2-019 远程代码执行；不安全的配置为高。",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:is_a:远程代码执行漏洞",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "is_a",
+      "target": "远程代码执行漏洞",
+      "confidence": "high",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 23]",
+      "context": "第5列为Oracle WebLogic Server远程代码执行漏洞；第6列为高。",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:depends_on:oracle",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "depends_on",
+      "target": "oracle",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 23]",
+      "context": "第5列为Oracle WebLogic Server远程代码执行漏洞；第6列为高。",
+      "category": "relation"
+    },
+    {
+      "id": "oracleweblogicserver远程代码执行漏洞:depends_on:weblogic",
+      "source": "oracleweblogicserver远程代码执行漏洞",
+      "relation": "depends_on",
+      "target": "weblogic",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 23]",
+      "context": "第5列为Oracle WebLogic Server远程代码执行漏洞；第6列为高。",
+      "category": "relation"
+    },
+    {
+      "id": "敏感数据get传输:depends_on:http2",
+      "source": "敏感数据get传输",
+      "relation": "depends_on",
+      "target": "http2",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 23]",
+      "context": "第2列为敏感数据GET传输；第3列为中。",
+      "category": "relation"
+    },
+    {
+      "id": "会话令牌不应写入url:depends_on:url",
+      "source": "会话令牌不应写入url",
+      "relation": "depends_on",
+      "target": "url",
+      "confidence": "medium",
+      "source_file": "白山云渗透测试服务技术白皮书.pdf [part 23]",
+      "context": "第2列为会话令牌不应写入URL；第3列为中；第5列为弱口令。",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1371,
+    "output_tokens": 406,
+    "total_tokens": 1777,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 3233,
+    "finish_reason": "stop"
+  }
+}

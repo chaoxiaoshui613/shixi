@@ -1,0 +1,429 @@
+{
+  "cluster": "cluster_045",
+  "entity_count": 25,
+  "questions": [
+    {
+      "id": "semantic_cluster_045____xss_0",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "反射型XSS攻击通常利用哪些常见的输入点（如搜索框、URL参数）？攻击者如何构造恶意URL来触发攻击？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反射型XSS' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045____xss_1",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在哪些典型的Web应用场景中（如搜索功能、错误页面）反射型XSS最容易出现？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反射型XSS' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045____xss_2",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "反射型XSS攻击的完整攻击流程是怎样的？从攻击者构造恶意链接到受害者浏览器执行恶意脚本，涉及哪些关键步骤？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '反射型XSS' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_dom_xss_3",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "DOM型XSS与反射型XSS在攻击原理和利用方式上有哪些关键区别？DOM型XSS通常利用哪些DOM操作（如innerHTML、document.write）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DOM型XSS' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_dom_xss_4",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在哪些前端框架（如React、Vue）或单页应用中，DOM型XSS的风险更高？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'DOM型XSS' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_____5",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "跨站脚本攻击（XSS）除了反射型和DOM型，还有哪些主要类型（如存储型）？它们之间有何异同？",
+      "category": "definition",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨站类' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_____6",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "跨站脚本攻击（XSS）与跨站请求伪造（CSRF）之间有什么关系？它们如何相互配合或独立存在？",
+      "category": "relation",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '跨站类' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_ssrf_________7",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "SSRF攻击通常利用哪些协议（如HTTP、file、gopher）和哪些服务器端功能（如URL抓取、图片加载）来访问内部资源？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SSRF服务器端请求伪造' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_ssrf_________8",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在哪些应用场景中（如Webhook回调、远程图片加载、PDF生成）SSRF漏洞最容易出现？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SSRF服务器端请求伪造' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_ssrf_________9",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "SSRF攻击如何绕过常见的防护措施（如IP黑名单、DNS重绑定）？有哪些有效的防御策略？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'SSRF服务器端请求伪造' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_robots_____10",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "robots.txt文件通常包含哪些敏感路径（如/admin、/backup）？攻击者如何利用这些信息进行进一步攻击？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Robots文件配置' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_robots_____11",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在网站开发中，如何正确配置robots.txt以避免泄露敏感路径？有哪些最佳实践？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Robots文件配置' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045____________12",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "互联网接口无校验访问通常指哪些类型的接口（如API、管理接口）？攻击者如何利用这些接口获取敏感数据？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '互联网接口无校验访问' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045____________13",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何设计有效的访问控制机制来防止互联网接口被未授权访问？常见的认证和授权方案有哪些？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '互联网接口无校验访问' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_____url___14",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "未验证的URL跳转漏洞通常出现在哪些功能中（如登录跳转、参数重定向）？攻击者如何利用它进行钓鱼攻击？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '未验证的URL跳转' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_____url___15",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在哪些业务场景中（如第三方登录、支付回调）未验证的URL跳转风险较高？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '未验证的URL跳转' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045______16",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "会话管理机制通常包括哪些关键组件（如会话ID生成、会话超时、会话固定防护）？如何确保会话安全？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '会话管理' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045______17",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在分布式系统中，如何实现安全的会话管理？常见的会话存储方案（如Redis、数据库）有哪些优缺点？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '会话管理' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_________18",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "会话固定攻击的具体攻击步骤是什么？攻击者如何利用会话标识未更新漏洞劫持用户会话？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '会话标识未更新' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_________19",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在哪些应用场景中（如登录、权限提升）会话标识未更新漏洞最容易出现？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '会话标识未更新' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045__________20",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "敏感信息未模糊化通常涉及哪些数据类型（如身份证号、手机号、银行卡号）？在哪些输出场景（如日志、API响应）中需要脱敏？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感信息未模糊化' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045__________21",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在Web应用开发中，如何实现敏感信息的自动脱敏？有哪些常用的脱敏工具或框架？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感信息未模糊化' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045____________22",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "后台管理界面外网暴露通常带来哪些安全风险（如暴力破解、未授权访问）？攻击者如何利用这些风险？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '后台管理界面外网暴露' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045____________23",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何通过网络架构（如VPN、IP白名单）和访问控制策略来防止后台管理界面外网暴露？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '后台管理界面外网暴露' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_________cookie_24",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "登录信息直接写入cookie存在哪些具体风险（如XSS窃取、中间人攻击）？攻击者如何利用这些风险？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '登录信息直接写入cookie' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_________cookie_25",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "安全的会话管理应如何存储登录凭证？使用HttpOnly、Secure标志和SameSite属性有何作用？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '登录信息直接写入cookie' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_js_________26",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "JavaScript文件中通常包含哪些敏感信息（如API密钥、内部URL、加密算法）？攻击者如何利用这些信息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'js文件敏感信息泄露' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_js_________27",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在前后端分离的开发模式中，如何避免在JS文件中泄露敏感信息？有哪些代码审查和构建工具可以帮助检测？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'js文件敏感信息泄露' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045__________28",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "验证码返回到前端通常发生在哪些场景（如调试接口、错误响应）？攻击者如何利用这个漏洞绕过验证码？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '验证码返回到前端' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045__________29",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何设计安全的验证码机制，确保验证码不会返回到前端？有哪些最佳实践（如服务端存储、一次性使用）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '验证码返回到前端' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045________30",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "安全通信测评通常包括哪些测试项（如TLS配置、证书有效性、协议版本）？如何评估通信安全性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全通信测评' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045________31",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在哪些应用场景中（如金融、电商）安全通信测评尤为重要？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '安全通信测评' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_____http___32",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "使用不安全的HTTP协议会带来哪些具体风险（如中间人攻击、数据窃听）？攻击者如何利用这些风险？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '不安全的HTTP协议' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_____http___33",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何将应用从HTTP迁移到HTTPS？迁移过程中需要注意哪些问题（如混合内容、证书配置）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '不安全的HTTP协议' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045________34",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "敏感信息泄露通常包括哪些类型（如个人隐私、商业机密、系统凭证）？攻击者如何利用这些泄露的信息？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感信息泄露' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045________35",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在哪些业务场景中（如用户注册、支付处理）敏感信息泄露风险最高？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '敏感信息泄露' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045______36",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "短信轰炸攻击通常利用哪些漏洞（如验证码未绑定、接口无频率限制）？攻击者如何批量发送短信？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信轰炸' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045______37",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何设计短信验证码接口以防止短信轰炸？常见的防护措施（如频率限制、IP限制、图形验证码）有哪些？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信轰炸' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045___________38",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "短信验证码重复利用漏洞通常如何被利用？攻击者如何绕过一次性使用限制？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信验证码重复利用' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045___________39",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何确保短信验证码只能使用一次？在服务端应如何存储和验证验证码？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信验证码重复利用' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045___________40",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "键盘键入安全性测评通常包括哪些测试项（如键盘记录器检测、输入加密）？如何评估键盘输入的安全性？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '键盘键入安全性测评' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045___________41",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在哪些应用场景中（如网银、密码输入）键盘键入安全性测评尤为重要？",
+      "category": "use_case",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '键盘键入安全性测评' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_______42",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "软键盘安全存在哪些风险（如屏幕截图、键盘记录）？攻击者如何利用这些风险？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '软键盘安全' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_______43",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何设计安全的软键盘输入机制？有哪些技术（如随机布局、加密输入）可以增强安全性？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '软键盘安全' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045__________44",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "短信验证码未绑定具体指什么？攻击者如何利用这个漏洞进行攻击（如撞库、恶意注册）？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信验证码未绑定' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045__________45",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何将短信验证码与用户会话或手机号绑定？在服务端应如何实现绑定逻辑？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '短信验证码未绑定' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_activity_________46",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "Activity组件本地拒绝服务漏洞通常如何被利用？攻击者如何通过恶意Intent导致应用崩溃？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Activity组件本地拒绝服务' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_activity_________47",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何防止Activity组件被恶意Intent攻击？在Android开发中应如何安全处理Intent？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Activity组件本地拒绝服务' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_activity___48",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "Activity劫持攻击的具体原理是什么？攻击者如何通过恶意应用覆盖合法Activity？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Activity劫持' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045_activity___49",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "如何检测和防止Activity劫持？在Android开发中应采取哪些安全措施（如检查任务栈、使用FLAG_SECURE）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity 'Activity劫持' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045__________50",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "密码不应返回前端具体指什么？如果密码被返回前端，攻击者如何利用？",
+      "category": "capability",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '密码不应返回前端' in cluster 'cluster_045'"
+    },
+    {
+      "id": "semantic_cluster_045__________51",
+      "gap_id": "semantic_cluster_045_cluster_045",
+      "question": "在Web应用中，密码应如何存储和传输？有哪些安全实践（如哈希加盐、HTTPS）？",
+      "category": "architecture",
+      "priority": "medium",
+      "context": "LLM-identified gap for entity '密码不应返回前端' in cluster 'cluster_045'"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1836,
+    "output_tokens": 2757,
+    "total_tokens": 4593,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 18125
+  }
+}

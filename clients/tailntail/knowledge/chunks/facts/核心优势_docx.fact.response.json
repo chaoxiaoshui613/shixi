@@ -1,0 +1,292 @@
+{
+  "edges": [
+    {
+      "id": "bffbc5c3",
+      "source": "可靠性实验室",
+      "relation": "provides",
+      "target": "科学测试与数据验证",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "我们设立了行业先进的可靠性实验室。配备电磁干扰测试暗室、可程式恒温恒湿试验箱、精密盐雾试验机、线材弯折试验机及噪音测试箱等多部精密设备，对材料特性、产品耐用性、性能可靠性与电子元件寿命进行科学测试与数据验证",
+      "category": "capability"
+    },
+    {
+      "id": "475e00c7",
+      "source": "电磁干扰测试暗室",
+      "relation": "part_of",
+      "target": "可靠性实验室",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "配备电磁干扰测试暗室、可程式恒温恒湿试验箱、精密盐雾试验机、线材弯折试验机及噪音测试箱等多部精密设备",
+      "category": "architecture"
+    },
+    {
+      "id": "9c746a4a",
+      "source": "可程式恒温恒湿试验箱",
+      "relation": "part_of",
+      "target": "可靠性实验室",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "配备电磁干扰测试暗室、可程式恒温恒湿试验箱、精密盐雾试验机、线材弯折试验机及噪音测试箱等多部精密设备",
+      "category": "architecture"
+    },
+    {
+      "id": "46f70fbd",
+      "source": "精密盐雾试验机",
+      "relation": "part_of",
+      "target": "可靠性实验室",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "配备电磁干扰测试暗室、可程式恒温恒湿试验箱、精密盐雾试验机、线材弯折试验机及噪音测试箱等多部精密设备",
+      "category": "architecture"
+    },
+    {
+      "id": "da6eb414",
+      "source": "线材弯折试验机",
+      "relation": "part_of",
+      "target": "可靠性实验室",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "配备电磁干扰测试暗室、可程式恒温恒湿试验箱、精密盐雾试验机、线材弯折试验机及噪音测试箱等多部精密设备",
+      "category": "architecture"
+    },
+    {
+      "id": "629f4c6c",
+      "source": "噪音测试箱",
+      "relation": "part_of",
+      "target": "可靠性实验室",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "配备电磁干扰测试暗室、可程式恒温恒湿试验箱、精密盐雾试验机、线材弯折试验机及噪音测试箱等多部精密设备",
+      "category": "architecture"
+    },
+    {
+      "id": "db5578df",
+      "source": "宠物智能用品",
+      "relation": "uses",
+      "target": "核心专利",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "专注宠物智能用品研发，在饮水机、喂食器等品类积累多项核心专利，覆盖智能控制、结构创新与用户体验",
+      "category": "use_case"
+    },
+    {
+      "id": "cc7556e0",
+      "source": "核心专利",
+      "relation": "covers",
+      "target": "智能控制",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "覆盖智能控制、结构创新与用户体验",
+      "category": "capability"
+    },
+    {
+      "id": "c30620d0",
+      "source": "核心专利",
+      "relation": "covers",
+      "target": "结构创新",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "覆盖智能控制、结构创新与用户体验",
+      "category": "capability"
+    },
+    {
+      "id": "d237b6a3",
+      "source": "核心专利",
+      "relation": "covers",
+      "target": "用户体验",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "覆盖智能控制、结构创新与用户体验",
+      "category": "capability"
+    },
+    {
+      "id": "64f066d2",
+      "source": "东莞",
+      "relation": "part_of",
+      "target": "数字化智造基地",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "扎根东莞10000㎡数字化智造基地",
+      "category": "architecture"
+    },
+    {
+      "id": "92402605",
+      "source": "数字化智造基地",
+      "relation": "has_capability",
+      "target": "月产量120,000台以上",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "扎根东莞10000㎡数字化智造基地，我们构建了涵盖现代化生产线、数字化管理及科学品控的全链路体系，并通过ISO/TUV权威双认证，实现月产量120,000台以上的高效产出",
+      "category": "capability"
+    },
+    {
+      "id": "c66bb09c",
+      "source": "数字化智造基地",
+      "relation": "complies_with",
+      "target": "iso",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "并通过ISO/TUV权威双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "0db2bc51",
+      "source": "数字化智造基地",
+      "relation": "complies_with",
+      "target": "tuv",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "并通过ISO/TUV权威双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "2fce888a",
+      "source": "智能云仓系统",
+      "relation": "provides",
+      "target": "动态调节全球库存",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "依托智能云仓系统，动态调节全球库存，实现全链路精准协同",
+      "category": "capability"
+    },
+    {
+      "id": "4b9ed1b3",
+      "source": "数字化工厂",
+      "relation": "has_capability",
+      "target": "月均产能达15万台",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "自建10000㎡数字化工厂，配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统，支持宠物饮水机/喂食器/储粮桶等全品类柔性生产，月均产能达15万台",
+      "category": "capability"
+    },
+    {
+      "id": "SMT___--df06a7cb",
+      "source": "smt生产线",
+      "relation": "part_of",
+      "target": "数字化工厂",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统",
+      "category": "architecture"
+    },
+    {
+      "id": "WMS__--abf80b5a",
+      "source": "wms系统",
+      "relation": "part_of",
+      "target": "数字化工厂",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统",
+      "category": "architecture"
+    },
+    {
+      "id": "1b0f8767",
+      "source": "ai视觉质检系统",
+      "relation": "part_of",
+      "target": "数字化工厂",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "配备8条半自动SMT生产线、工业级WMS系统设备及AI视觉质检系统",
+      "category": "architecture"
+    },
+    {
+      "id": "1303f6d8",
+      "source": "数字化工厂",
+      "relation": "supports",
+      "target": "柔性生产",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "支持宠物饮水机/喂食器/储粮桶等全品类柔性生产",
+      "category": "capability"
+    },
+    {
+      "id": "65e75407",
+      "source": "品控体系",
+      "relation": "complies_with",
+      "target": "iso9001",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "通过ISO9001/TUV双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "85544f3e",
+      "source": "品控体系",
+      "relation": "complies_with",
+      "target": "tuv",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "通过ISO9001/TUV双认证",
+      "category": "compliance"
+    },
+    {
+      "id": "a3a67785",
+      "source": "品控体系",
+      "relation": "has_capability",
+      "target": "产品不良率低于0.3‰",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "建立从原料入厂到成品出库的多道质检节点，产品不良率低于0.3‰",
+      "category": "capability"
+    },
+    {
+      "id": "80e97297",
+      "source": "供应链协同平台",
+      "relation": "provides",
+      "target": "经销商实时查看生产排期与库存",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "开放供应链协同平台，支持经销商实时查看生产排期与库存物料",
+      "category": "capability"
+    },
+    {
+      "id": "2940b482",
+      "source": "供应链协同平台",
+      "relation": "uses",
+      "target": "安全库存",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "按系统配备安全库存",
+      "category": "use_case"
+    },
+    {
+      "id": "b1bce55e",
+      "source": "数字化智造基地",
+      "relation": "provides",
+      "target": "7×24小时快速响应",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "7×24：小时快速响应、支持 OEM/ODM 定制、15 天快速打样周期、稳定交付能力",
+      "category": "capability"
+    },
+    {
+      "id": "968f1152",
+      "source": "数字化智造基地",
+      "relation": "supports",
+      "target": "oem/odm_定制",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "支持 OEM/ODM 定制",
+      "category": "capability"
+    },
+    {
+      "id": "dc78f90a",
+      "source": "快速打样",
+      "relation": "has_capability",
+      "target": "15天周期",
+      "confidence": "high",
+      "source_file": "核心优势.docx",
+      "context": "15 天快速打样周期",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2427,
+    "output_tokens": 1811,
+    "total_tokens": 4238,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 8406,
+    "finish_reason": "stop"
+  }
+}

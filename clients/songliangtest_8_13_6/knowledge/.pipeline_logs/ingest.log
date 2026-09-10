@@ -1,0 +1,14 @@
+$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.cli --client-dir E:\work\doc2geo\clients\songliangtest_8_13_6
+
+Found 2 file(s) to process
+
+  [MD] 颂量 ITNIO TECH 一站式 CPaaS 平台.md ... OK [builtin] 22 sections, 58 paragraphs, 2 tables
+  [PPTX] 颂量ITNIO TECH-2026.05.15.pptx ...     [MinerU API] POST http://192.168.77.99:8000/file_parse (颂量ITNIO TECH-2026.05.15.pptx)
+OK [mineru] 25 sections, 229 paragraphs, 0 tables
+
+  OK document_outline.json
+  OK parameters.json (2 tables)
+  OK text_sections.json (47 sections)
+  OK ingest_summary.json
+
+Done. 2 file(s) processed.

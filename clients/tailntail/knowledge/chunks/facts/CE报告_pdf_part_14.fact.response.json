@@ -1,0 +1,962 @@
+{
+  "edges": [
+    {
+      "id": "EUT--566f732c",
+      "source": "eut",
+      "relation": "complies_with",
+      "target": "iec_61000-4-2_en_61000-4-2",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Standard；第2列为IEC 61000-4-2 EN 61000-4-2。",
+      "category": "compliance"
+    },
+    {
+      "id": "EUT--a3aee752",
+      "source": "eut",
+      "relation": "complies_with",
+      "target": "iec_61000-4-4_en_61000-4-4",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为Standard；第2列为IEC 61000-4-4 EN 61000-4-4。",
+      "category": "compliance"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为±2kV；第2列为±4kV；第3列为±8kV；第4列为Passed；第5列为Fail；第6列为PerformanceCriterion。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--7cf9abb4",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变脉冲群测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--4cbdd2d5",
+      "source": "eut",
+      "relation": "used_in",
+      "target": "智能宠物喂食器",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为EUT；第2列为smart pet feeder；第3列为Temperature；第4列为22.5℃。",
+      "category": "use_case"
+    },
+    {
+      "id": "P9-K-1--157a3594",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为M/N；第2列为P9-K-1；第3列为Humidity；第4列为53.3%。",
+      "category": "architecture"
+    },
+    {
+      "id": "EUT--a344b400",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电空气放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Air Discharge。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--8de87efe",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电接触放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Contact Discharge。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--ffb490a0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过水平耦合板放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "第2列为Discharge To Horizontal Coupling Plane。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--f6e5fc40",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过垂直耦合板放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Discharge To Vertical Coupling Plane。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--0567fab5",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电源线电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--23332913",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过l-n电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--561d1b41",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过i/o线电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为I/O Cable；第2列为H。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--fbf212c8",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电压波动和闪烁测量",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "A.4 Voltage Fluctuation And Flicker Measurement",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Front；第3列为č；第6列为ė；第9列为ć；第12列为ė；第18列为A；第19列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Back；第3列为ć；第6列为č；第9列为ć；第12列为X；第15列为□；第18列为A；第19列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Left；第3列为ć；第6列为ė；第9列为ė；第12列为ė；第18列为A；第19列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Right；第3列为X；第6列为ć；第8列为ć；第10列为ć；第13列为□；第16列为A；第17列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Top；第3列为ė；第6列为ć；第8列为ć；第9列为ė；第12列为□；第14列为A；第15列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Bottom；第2列为č；第4列为ė；第5列为ė；第6列为ć；第8列为□；第9列为A；第10列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Front；第4列为ć；第7列为ė；第10列为ė；第16列为A；第17列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Back；第4列为ć；第7列为ė；第10列为č；第16列为A；第17列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Left；第4列为ć；第7列为č；第10列为č；第13列为□；第15列为A；第16列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Right；第4列为ć；第10列为ć；第14列为A；第15列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Top；第4列为ć；第9列为ė；第12列为A；第13列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Bottom；第4列为ė；第7列为ć；第10列为A；第11列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Front；第3列为ė；第9列为ć；第12列为□；第14列为A；第15列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Back；第3列为X；第9列为č；第14列为A；第15列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Left；第3列为ė；第8列为X；第11列为□；第13列为A；第14列为B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Right；第3列为ė；第6列为ć；第10列为A B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Front；第3列为ė；第6列为X；第9列为ė；第13列为A B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Back；第3列为ć；第6列为X；第9列为X；第14列为A B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Left；第3列为ė；第6列为X；第9列为X；第14列为□；第15列为A B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--94dbd1c0",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过静电放电测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrostatic Discharge Test Results为Right；第3列为ć；第9列为č；第14列为A B。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L-N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为L；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    },
+    {
+      "id": "EUT--dca55780",
+      "source": "eut",
+      "relation": "has_capability",
+      "target": "通过电快速瞬变测试",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Electrical Fast Transient/Burst Test Results为N；第2列为1KV；第3列为PASS；第4列为PASS。",
+      "category": "capability"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 4032,
+    "output_tokens": 8192,
+    "total_tokens": 12224,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32593,
+    "finish_reason": "length"
+  }
+}

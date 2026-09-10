@@ -1,0 +1,272 @@
+{
+  "edges": [
+    {
+      "id": "白山云access:part_of:白山云零信任",
+      "source": "白山云access",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山云零信任Access2.0.pdf 文档标题，Access是白山云零信任产品",
+      "category": "relation"
+    },
+    {
+      "id": "内网服务代理:part_of:白山云access",
+      "source": "内网服务代理",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山Access 内网服务代理 资源访问加速 访问安全保障 访问服务审计 统一身份认证 策略引擎支撑 管理引擎支撑 链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "资源访问加速:part_of:白山云access",
+      "source": "资源访问加速",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山Access 内网服务代理 资源访问加速 访问安全保障 访问服务审计 统一身份认证 策略引擎支撑 管理引擎支撑 链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "访问安全保障:part_of:白山云access",
+      "source": "访问安全保障",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山Access 内网服务代理 资源访问加速 访问安全保障 访问服务审计 统一身份认证 策略引擎支撑 管理引擎支撑 链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "访问服务审计:part_of:白山云access",
+      "source": "访问服务审计",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山Access 内网服务代理 资源访问加速 访问安全保障 访问服务审计 统一身份认证 策略引擎支撑 管理引擎支撑 链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "统一身份认证:part_of:白山云access",
+      "source": "统一身份认证",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山Access 内网服务代理 资源访问加速 访问安全保障 访问服务审计 统一身份认证 策略引擎支撑 管理引擎支撑 链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "策略引擎:depends_on:白山云access",
+      "source": "策略引擎",
+      "relation": "depends_on",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山Access 内网服务代理 资源访问加速 访问安全保障 访问服务审计 统一身份认证 策略引擎支撑 管理引擎支撑 链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "管理引擎:depends_on:白山云access",
+      "source": "管理引擎",
+      "relation": "depends_on",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山Access 内网服务代理 资源访问加速 访问安全保障 访问服务审计 统一身份认证 策略引擎支撑 管理引擎支撑 链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "链路加密传输:part_of:白山云access",
+      "source": "链路加密传输",
+      "relation": "part_of",
+      "target": "白山云access",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山Access 内网服务代理 资源访问加速 访问安全保障 访问服务审计 统一身份认证 策略引擎支撑 管理引擎支撑 链路加密传输",
+      "category": "relation"
+    },
+    {
+      "id": "互联网业务统一访问入口管控:depends_on:暴露面收敛",
+      "source": "互联网业务统一访问入口管控",
+      "relation": "depends_on",
+      "target": "暴露面收敛",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "场景4 互联网业务统一访问入口管控 收敛暴露面，先认证，再连接，拒绝非法访问",
+      "category": "relation"
+    },
+    {
+      "id": "零信任sim卡:part_of:端到端物联网安全",
+      "source": "零信任sim卡",
+      "relation": "part_of",
+      "target": "端到端物联网安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "场景5 端到端物联网安全 通过零信任SIM卡，全方位接管IOT设备流量，实现智能终端设备安全加速访问内部应用",
+      "category": "relation"
+    },
+    {
+      "id": "零信任网关:part_of:端到端物联网安全",
+      "source": "零信任网关",
+      "relation": "part_of",
+      "target": "端到端物联网安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "场景5 端到端物联网安全 通过零信任SIM卡，全方位接管IOT设备流量，实现智能终端设备安全加速访问内部应用 白山云零信任网关",
+      "category": "relation"
+    },
+    {
+      "id": "持续风险评估引擎:part_of:端到端物联网安全",
+      "source": "持续风险评估引擎",
+      "relation": "part_of",
+      "target": "端到端物联网安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "持续风险评估引擎 动态自适应风险评估",
+      "category": "relation"
+    },
+    {
+      "id": "连接器:part_of:端到端物联网安全",
+      "source": "连接器",
+      "relation": "part_of",
+      "target": "端到端物联网安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "连接器 服务器",
+      "category": "relation"
+    },
+    {
+      "id": "白山云access:competes_with:vpn",
+      "source": "白山云access",
+      "relation": "competes_with",
+      "target": "vpn",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "内部应用资源隐藏，内外网中安全无感访问，替代VPN",
+      "category": "relation"
+    },
+    {
+      "id": "零信任安全:is_a:白山云零信任",
+      "source": "零信任安全",
+      "relation": "is_a",
+      "target": "白山云零信任",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "借助Access构建以身份为中心的零信任体系，消除网络安全边界",
+      "category": "relation"
+    },
+    {
+      "id": "多因子身份验证:enhances:安全加固",
+      "source": "多因子身份验证",
+      "relation": "enhances",
+      "target": "安全加固",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "安全加固，多因子身份验证",
+      "category": "relation"
+    },
+    {
+      "id": "用户行为分析:enhances:业务安全",
+      "source": "用户行为分析",
+      "relation": "enhances",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "用户行为分析，全环节联动，随时响应；红蓝对抗中，全方位保障业务安全稳定",
+      "category": "relation"
+    },
+    {
+      "id": "红蓝对抗:enhances:业务安全",
+      "source": "红蓝对抗",
+      "relation": "enhances",
+      "target": "业务安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "红蓝对抗中，全方位保障业务安全稳定，取得重大胜利",
+      "category": "relation"
+    },
+    {
+      "id": "暴露面收敛:enhances:网络安全",
+      "source": "暴露面收敛",
+      "relation": "enhances",
+      "target": "网络安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "互联网业务统一访问入口管控 收敛暴露面，先认证，再连接，拒绝非法访问",
+      "category": "relation"
+    },
+    {
+      "id": "零信任网关:part_of:白山云零信任",
+      "source": "零信任网关",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "白山云零信任网关 连接接收主机 IOT设备 设备授信",
+      "category": "relation"
+    },
+    {
+      "id": "连接器:part_of:白山云零信任",
+      "source": "连接器",
+      "relation": "part_of",
+      "target": "白山云零信任",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "连接器 服务器",
+      "category": "relation"
+    },
+    {
+      "id": "持续风险评估引擎:depends_on:设备指纹",
+      "source": "持续风险评估引擎",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "设备授信 • 设备指纹 • 身份认证 终端检测 SIM卡 • 环境基线 • 安全分值 持续风险评估引擎",
+      "category": "relation"
+    },
+    {
+      "id": "零信任sim卡:depends_on:设备指纹",
+      "source": "零信任sim卡",
+      "relation": "depends_on",
+      "target": "设备指纹",
+      "confidence": "medium",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "通过零信任SIM卡，全方位接管IOT设备流量，实现智能终端设备安全加速访问内部应用 设备授信 • 设备指纹",
+      "category": "relation"
+    },
+    {
+      "id": "全网加速:part_of:端到端物联网安全",
+      "source": "全网加速",
+      "relation": "part_of",
+      "target": "端到端物联网安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "全网加速能力",
+      "category": "relation"
+    },
+    {
+      "id": "访问审计:part_of:端到端物联网安全",
+      "source": "访问审计",
+      "relation": "part_of",
+      "target": "端到端物联网安全",
+      "confidence": "high",
+      "source_file": "白山云零信任Access2.0.pdf [part 18]",
+      "context": "资源访问审计，安全事件可追溯",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1893,
+    "output_tokens": 1520,
+    "total_tokens": 3413,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 6717,
+    "finish_reason": "stop"
+  }
+}

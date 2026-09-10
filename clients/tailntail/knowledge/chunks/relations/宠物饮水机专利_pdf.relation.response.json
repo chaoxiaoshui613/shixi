@@ -1,0 +1,352 @@
+{
+  "edges": [
+    {
+      "id": "宠物饮水器:is_a:外观设计专利",
+      "source": "宠物饮水器",
+      "relation": "is_a",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "外观设计名称：宠物饮水器",
+      "category": "relation"
+    },
+    {
+      "id": "杨友明:depends_on:宠物饮水器",
+      "source": "杨友明",
+      "relation": "depends_on",
+      "target": "宠物饮水器",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "设计人：杨友明",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:宠物饮水器",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "宠物饮水器",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "专利号:depends_on:宠物饮水器",
+      "source": "专利号",
+      "relation": "depends_on",
+      "target": "宠物饮水器",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利号：ZL 2021 3 0802008.0",
+      "category": "relation"
+    },
+    {
+      "id": "专利申请日:depends_on:宠物饮水器",
+      "source": "专利申请日",
+      "relation": "depends_on",
+      "target": "宠物饮水器",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利申请日：2021年12月06日",
+      "category": "relation"
+    },
+    {
+      "id": "授权公告日:depends_on:宠物饮水器",
+      "source": "授权公告日",
+      "relation": "depends_on",
+      "target": "宠物饮水器",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "授权公告日：2022年03月25日",
+      "category": "relation"
+    },
+    {
+      "id": "授权公告号:depends_on:宠物饮水器",
+      "source": "授权公告号",
+      "relation": "depends_on",
+      "target": "宠物饮水器",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "授权公告号：CN307207342S",
+      "category": "relation"
+    },
+    {
+      "id": "国家知识产权局:depends_on:外观设计专利证书",
+      "source": "国家知识产权局",
+      "relation": "depends_on",
+      "target": "外观设计专利证书",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "专利法:depends_on:初步审查",
+      "source": "专利法",
+      "relation": "depends_on",
+      "target": "初步审查",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "国家知识产权局依照中华人民共和国专利法经过初步审查",
+      "category": "relation"
+    },
+    {
+      "id": "初步审查:depends_on:外观设计专利",
+      "source": "初步审查",
+      "relation": "depends_on",
+      "target": "外观设计专利",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "经过初步审查，决定授予专利权",
+      "category": "relation"
+    },
+    {
+      "id": "专利登记:depends_on:专利登记簿",
+      "source": "专利登记",
+      "relation": "depends_on",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "在专利登记簿上予以登记",
+      "category": "relation"
+    },
+    {
+      "id": "专利权:depends_on:授权公告日",
+      "source": "专利权",
+      "relation": "depends_on",
+      "target": "授权公告日",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权自授权公告之日起生效",
+      "category": "relation"
+    },
+    {
+      "id": "专利权期限:depends_on:专利申请日",
+      "source": "专利权期限",
+      "relation": "depends_on",
+      "target": "专利申请日",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权期限为十五年，自申请日起算",
+      "category": "relation"
+    },
+    {
+      "id": "专利证书记载专利权登记时的法律状况:depends_on:专利证书",
+      "source": "专利证书记载专利权登记时的法律状况",
+      "relation": "depends_on",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利证书记载专利权登记时的法律状况",
+      "category": "relation"
+    },
+    {
+      "id": "专利权的转移:part_of:专利登记簿",
+      "source": "专利权的转移",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "relation"
+    },
+    {
+      "id": "质押:part_of:专利登记簿",
+      "source": "质押",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "relation"
+    },
+    {
+      "id": "无效:part_of:专利登记簿",
+      "source": "无效",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "relation"
+    },
+    {
+      "id": "终止:part_of:专利登记簿",
+      "source": "终止",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "relation"
+    },
+    {
+      "id": "恢复:part_of:专利登记簿",
+      "source": "恢复",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "relation"
+    },
+    {
+      "id": "专利权人的姓名或名称:part_of:专利登记簿",
+      "source": "专利权人的姓名或名称",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "relation"
+    },
+    {
+      "id": "国籍:part_of:专利登记簿",
+      "source": "国籍",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "relation"
+    },
+    {
+      "id": "地址变更:part_of:专利登记簿",
+      "source": "地址变更",
+      "relation": "part_of",
+      "target": "专利登记簿",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上",
+      "category": "relation"
+    },
+    {
+      "id": "印花税:depends_on:专利证书",
+      "source": "印花税",
+      "relation": "depends_on",
+      "target": "专利证书",
+      "confidence": "medium",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "国国家税务总局北京市海淀区税务局 印花税 权局 代扣专用章",
+      "category": "relation"
+    },
+    {
+      "id": "代扣专用章:depends_on:印花税",
+      "source": "代扣专用章",
+      "relation": "depends_on",
+      "target": "印花税",
+      "confidence": "medium",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "国国家税务总局北京市海淀区税务局 印花税 权局 代扣专用章",
+      "category": "relation"
+    },
+    {
+      "id": "专利年费:depends_on:专利法",
+      "source": "专利年费",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "实施细则:depends_on:专利法",
+      "source": "实施细则",
+      "relation": "depends_on",
+      "target": "专利法",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "专利权人应当依照专利法及其实施细则规定缴纳年费",
+      "category": "relation"
+    },
+    {
+      "id": "专利年费:depends_on:专利权",
+      "source": "专利年费",
+      "relation": "depends_on",
+      "target": "专利权",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "未按照规定缴纳年费的，专利权自应当缴纳年费期满之日起终止",
+      "category": "relation"
+    },
+    {
+      "id": "终止:depends_on:专利年费",
+      "source": "终止",
+      "relation": "depends_on",
+      "target": "专利年费",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "未按照规定缴纳年费的，专利权自应当缴纳年费期满之日起终止",
+      "category": "relation"
+    },
+    {
+      "id": "申请人:depends_on:东莞市优普宠爱电子科技有限公司",
+      "source": "申请人",
+      "relation": "depends_on",
+      "target": "东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "申请日时本专利记载的申请人、设计人信息如下：申请人：东莞市优普宠爱电子科技有限公司",
+      "category": "relation"
+    },
+    {
+      "id": "设计人:depends_on:杨友明",
+      "source": "设计人",
+      "relation": "depends_on",
+      "target": "杨友明",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "设计人：杨友明",
+      "category": "relation"
+    },
+    {
+      "id": "外观设计专利证书:is_a:专利证书",
+      "source": "外观设计专利证书",
+      "relation": "is_a",
+      "target": "专利证书",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "颁发外观设计专利证书",
+      "category": "relation"
+    },
+    {
+      "id": "cn307207342s:synonym_of:授权公告号",
+      "source": "cn307207342s",
+      "relation": "synonym_of",
+      "target": "授权公告号",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "授权公告号：CN307207342S",
+      "category": "relation"
+    },
+    {
+      "id": "东莞市优普宠爱电子科技有限公司:depends_on:东莞",
+      "source": "东莞市优普宠爱电子科技有限公司",
+      "relation": "depends_on",
+      "target": "东莞",
+      "confidence": "medium",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "地址：523000广东省东莞市万江街道清水凹路2号3栋301室",
+      "category": "relation"
+    },
+    {
+      "id": "专利登记簿:depends_on:专利登记",
+      "source": "专利登记簿",
+      "relation": "depends_on",
+      "target": "专利登记",
+      "confidence": "high",
+      "source_file": "宠物饮水机专利.pdf",
+      "context": "在专利登记簿上予以登记",
+      "category": "relation"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2135,
+    "output_tokens": 1702,
+    "total_tokens": 3837,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 10468,
+    "finish_reason": "stop"
+  }
+}

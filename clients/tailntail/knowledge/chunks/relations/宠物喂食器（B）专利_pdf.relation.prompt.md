@@ -1,0 +1,125 @@
+You are a knowledge graph relation extraction expert. Extract semantic relationships between known glossary terms from the document.
+
+Use these relation types:
+- is_a            — 子类/特化关系
+- part_of         — 组成部分关系
+- depends_on      — 依赖关系
+- enhances        — 增强/提升关系
+- competes_with   — 竞品关系
+- synonym_of      — 同义关系
+
+Rules:
+1. BOTH subject AND object MUST exactly match a term from the provided list
+2. If a term name appears in the text but is NOT in the glossary list, skip it
+3. confidence: high = explicitly stated, medium = clearly implied, low = inferred
+4. context: quote the exact sentence(s) supporting this relation (Chinese, 10-100 chars)
+5. Only extract relations with clear supporting text — don't invent
+6. Prioritize non-obvious relations that add knowledge beyond term definitions
+
+Return ONLY valid JSON. No explanations, no markdown fences, no preamble — start directly with {"relations":
+{"relations": [
+  {"subject": "term_A", "relation": "depends_on", "object": "term_B",
+   "confidence": "high", "context": "原文证据..."}
+]}
+
+---
+
+Document: 宠物喂食器（B）专利.pdf
+
+Known glossary terms (extract relations ONLY between these):
+  - L — [concept] 火线
+  - N — [concept] 零线
+  - 专利申请日 — [concept] 提交专利申请的日期，本专利为2020年12月03日。
+  - 专利权人 — [concept] 享有专利权的主体，通常是专利的持有者。
+  - 东莞市优普宠爱电子科技有限公司 — [product] 公司全称，一家以宠物用品设计研发为核心的科技型高新技术企业
+  - 授权公告日 — [concept] 专利授权并公告的日期，本专利为2021年04月23日。
+  - 授权公告号 — [concept] 专利授权公告的编号，本专利为CN 306489392 S。
+  - 国家知识产权局 — [product] 中国负责专利等知识产权事务的政府机构
+  - 专利登记簿 — [concept] 记录专利权法律状态（如转移、质押、无效等）的官方登记簿
+  - 申请人 — [concept] 提交专利申请的个人或单位。
+  - 印花税 — [concept] 对经济活动和经济交往中书立、领受具有法律效力的凭证的行为所征收的一种税
+  - 代扣专用章 — [concept] 用于代扣税款时加盖的专用印章。
+  - 专利证书记载专利权登记时的法律状况 — [concept] 专利证书的法律状况说明
+  - 专利权的转移 — [concept] 专利权从一方转移给另一方的法律行为。
+  - 质押 — [concept] 将专利权作为担保物进行质押的行为。
+  - 无效 — [concept] 专利权被宣告无效的法律状态。
+  - 终止 — [concept] 专利权因法定原因而终止。
+  - 恢复 — [concept] 专利权因特定原因被恢复。
+  - 专利权人的姓名或名称 — [concept] 专利权人信息变更的法律概念
+  - 国籍 — [concept] 专利权人国籍变更的法律概念
+  - 地址变更 — [concept] 专利权人地址变更的法律概念
+  - 证书号 — [concept] 专利证书的编号标识。
+  - 专利年费 — [concept] aliases=年费 专利权人为维持专利权有效而需定期缴纳的费用。
+  - 专利法 — [concept] 中国规范专利权的法律，此处指《中华人民共和国专利法》
+  - 专利权 — [concept] 专利权人对其发明创造享有的专有权利。
+  - 专利权期限 — [concept] 专利权的有效期限
+  - 杨友明 — [product] aliases=YoumiYang,杨友明先生 公司创始人，技术型连续创业者
+  - 侯超 — [product] 该专利的发明人之一
+  - 初步审查 — [concept] 专利审查程序中的初步审查阶段
+  - 实施细则 — [concept] aliases=实施细 为实施专利法而制定的具体规定。
+  - 东莞 — [concept] 公司总部所在地，制造业名城
+  - 喂食器 — [product] 公司专利产品之一，宠物智能用品
+  - 外观设计专利证书 — [concept] 国家知识产权局颁发的证明外观设计专利权授予的官方证书
+  - 外观设计专利 — [concept] 一种专利类型，保护产品的外观设计，本证书所授予的专利类型。
+  - 专利证书 — [concept] 证明专利权授予的官方文件。
+  - 专利登记 — [concept] 在专利登记簿上记录专利相关事项的行为。
+  - 宠物喂食器 — [product] 一种用于自动或半自动喂养宠物的设备，本专利的外观设计名称。
+  - CN306566003S — [concept] 该外观设计专利的授权公告号
+  - 设计人 — [concept] 完成外观设计的人
+  - 21:2021-07-20 — [contact] aliases=21 公开联系方式：21=2021-07-20
+  - 9:19.6396 — [contact] aliases=9 公开联系方式：9=19.6396
+  - 12:24.2431 — [contact] aliases=12 公开联系方式：12=24.2431
+  - 9:20.4181 — [contact] aliases=9 公开联系方式：9=20.4181
+  - 12:25.1926 — [contact] aliases=12 公开联系方式：12=25.1926
+  - 1:46.9200 — [contact] aliases=1 公开联系方式：1=46.9200
+  - 2:49.2000 — [contact] aliases=2 公开联系方式：2=49.2000
+  - 3:94.6800 — [contact] aliases=3 公开联系方式：3=94.6800
+  - 4:95.8800 — [contact] aliases=4 公开联系方式：4=95.8800
+  - 5:135.7200 — [contact] aliases=5 公开联系方式：5=135.7200
+  - 6:139.0800 — [contact] aliases=6 公开联系方式：6=139.0800
+  - 7:168.1200 — [contact] aliases=7 公开联系方式：7=168.1200
+  - 8:169.9800 — [contact] aliases=8 公开联系方式：8=169.9800
+  - 9:194.3400 — [contact] aliases=9 公开联系方式：9=194.3400
+  - 12:224.4600 — [contact] aliases=12 公开联系方式：12=224.4600
+  - 12:2021-06-11 — [contact] aliases=12 公开联系方式：12=2021-06-11
+  - 30:100.0908070 — [contact] aliases=30 公开联系方式：30=100.0 90 80 70
+  - 12:0.743926.58 — [contact] aliases=12 公开联系方式：12=0.7439 26.58
+  - CB021:2020-06-12 — [contact] aliases=1,1:2020-06-12,CB021,HY,HY:2020-06-12 公开联系方式：CB021=2020-06-12
+  - 1:32.2940 — [contact] aliases=1 公开联系方式：1=32.2940
+  - 3:63.4047 — [contact] aliases=3 公开联系方式：3=63.4047
+  - 4:139.9978 — [contact] aliases=4 公开联系方式：4=139.9978
+  - 5:150.0104 — [contact] aliases=5 公开联系方式：5=150.0104
+  - 6:203.7611 — [contact] aliases=6 公开联系方式：6=203.7611
+  - 地址:523000 — [contact] aliases=地址 公开联系方式：地 址=523000
+  - 局长 — [contact] 国家知识产权局局长的职务标签
+
+---BEGIN DOCUMENT---
+# 外观设计专利证书
+外观设计名称：宠物喂食器（B)
+设计人：杨友明;侯超
+专利 号：ZL 2020 3 0756806.X
+专利申请日：2020年12月09日
+专利权人：东莞市优普宠爱电子科技有限公司
+地 址：523000广东省东莞市万江街道清水凹路2号3栋301室
+授权公告日：2021年05月25日
+授权公告号：CN306566003S
+国家知识产权局依照中华人民共和国专利法经过初步审查，决定授予专利权，颁发外观设计专利证书并在专利登记簿上予以登记。专利权自授权公告之日起生效。专利权期限为十年，自申请日起算。
+专利证书记载专利权登记时的法律状况。专利权的转移、质押、无效、终止、恢复和专利权人的姓名或名称、国籍、地址变更等事项记载在专利登记簿上。
+局长 申占雨 申长雨
+国家知识产权局
+证书号第6586438号
+国国家税务总局北京市海淀区税务局
+印花税
+代扣专用章
+权局
+家
+知识产
+专利权人应当依照专利法及其实施细则规定缴纳年费。本专利的年费应当在每年12月09日前缴纳。未按照规定缴纳年费的，专利权自应当缴纳年费期满之日起终止。
+申请日时本专利记载的申请人、设计人信息如下：
+## 申请人：
+东莞市优普宠爱电子科技有限公司
+## 设计人：
+杨友明；侯超
+---END DOCUMENT---
+
+Extract concept relations. Return ONLY valid JSON per the schema.

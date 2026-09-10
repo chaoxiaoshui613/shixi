@@ -1,0 +1,1532 @@
+{
+  "edges": [
+    {
+      "id": "CE--fbba7688",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-1:2017",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "EMC Test Report EN 55014-1:2017 Requirements for household appliances,electric tools and similar apparatus-Part 1:Emission",
+      "category": "compliance"
+    },
+    {
+      "id": "CE--8ac12939",
+      "source": "ce",
+      "relation": "complies_with",
+      "target": "en_55014-2:2015",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "EN 55014-2:2015 Requirements for household appliances,electric tools and similar apparatus-Part 2:Immunity",
+      "category": "compliance"
+    },
+    {
+      "id": "P9-K-1--8b9abb64",
+      "source": "p9-k-1",
+      "relation": "part_of",
+      "target": "hut2012522-1ec",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Test Report No. : HUT2012522-1EC为Test Model. : P9-K-1",
+      "category": "architecture"
+    },
+    {
+      "id": "P9-K-1--ca70c529",
+      "source": "p9-k-1",
+      "relation": "used_in",
+      "target": "smart_pet_feeder",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Test Report No. : HUT2012522-1EC为EUT. : smart pet feeder",
+      "category": "use_case"
+    },
+    {
+      "id": "HUT2012522-1EC--0d1effa6",
+      "source": "hut2012522-1ec",
+      "relation": "certifies",
+      "target": "positive",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Test Result according to the standards on page 8:、Positive",
+      "category": "compliance"
+    },
+    {
+      "id": "HUT2012522-1EC--d5314d19",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "tel:0755-27999599",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "TEL:0755-27999599",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--8c045c84",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "fax:0755-27999122",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "FAX:0755-27999122",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--cfc4e544",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "kellyhut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "kellyHUT",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7b9524bc",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "arya",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Approved by (name+ Signature) .....:arya",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--f4510e37",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "irence",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Revised By为Irence",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c7241f10",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "22:2021-06-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "22:2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--82fae64a",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "21:2021-07-20",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "21:2021-07-20",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--03d45550",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:19.6396",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:19.6396",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2293165f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:24.2431",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:24.2431",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e18725ac",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:20.4181",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:20.4181",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--423680f8",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:25.1926",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:25.1926",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--fa1d4645",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "1:46.9200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "1:46.9200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--6f347db6",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "2:49.2000",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "2:49.2000",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7ab08498",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "3:94.6800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3:94.6800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d55ee601",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "4:95.8800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4:95.8800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--a00f31f9",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "5:135.7200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "5:135.7200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--5645ccbc",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "6:139.0800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "6:139.0800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--dade26c7",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "7:168.1200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "7:168.1200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--17fde909",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "8:169.9800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "8:169.9800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--54539264",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:194.3400",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:194.3400",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--5f39ecdd",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:224.4600",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:224.4600",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--0973ee4b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:2021-06-11",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:2021-06-11",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7d3479d0",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "30:100.0908070",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "30:100.0 90 80 70",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--74facff3",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:0.743926.58",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12=0.7439 26.58",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e9d06d99",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "cb021:2020-06-12",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "CB021=2020-06-12",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--0f6eaf8a",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "26:2021-07-25",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "26:2021-07-25",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--433ec60b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "22:2021-11-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "22:2021-11-21",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--0794828c",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "1:32.2940",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "1:32.2940",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--9ca516f0",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "3:63.4047",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3:63.4047",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c98139e0",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "4:139.9978",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4:139.9978",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c5ec9693",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "5:150.0104",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "5:150.0104",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--8ebded48",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "6:203.7611",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "6:203.7611",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2b1b155b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "telephone",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Telephone",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--8d18a890",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "fax",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Fax",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--43738ee3",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "address",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Address",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--19a796b4",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "manufacturer",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Manufacturer",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e40380b5",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "factory",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Factory",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--4500b0c8",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Applicant",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e2ba5439",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "revision",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Revision",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--6f503f97",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "issue_date",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Issue Date",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d0a14c87",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "revisions",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Revisions",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--32ab419a",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "revised_by",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Revised By",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--90389364",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Test",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--a96a2f05",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "TestResult",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--48bed1fe",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Standard",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2538d41f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "emission",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Emission",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d9a536d5",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Immunity",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--dbcd324c",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "SurgeInputa.c.powerports",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--57170da5",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Line",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--cd267dab",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "na",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "NA",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--fd114ee7",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "l",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "L",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--9cef7e52",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "n",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "N",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--84751d30",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "pe",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "PE",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2fd2ac2b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "measure-ment",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Measure-ment",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7fcf769d",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Unit",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--a1583af5",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "ic",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "IC",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--96b1b04f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "EUT",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--95d4a4f8",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "HUT",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d760600b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "positive",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Positive",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--75b76179",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "guangdong",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Guangdong",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--3145eae3",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "ce",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "CE",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--8964b0c6",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "ElectromagneticCompatibility",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c3e3e152",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "P9-K-1",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--532bce04",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "hut2012522-1ec",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "HUT2012522-1EC",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--79970a0f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "tools",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Tools",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c7241f10",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "22:2021-06-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "22:2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--82fae64a",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "21:2021-07-20",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "21:2021-07-20",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--03d45550",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:19.6396",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:19.6396",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2293165f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:24.2431",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:24.2431",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e18725ac",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:20.4181",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:20.4181",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--423680f8",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:25.1926",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:25.1926",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--fa1d4645",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "1:46.9200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "1:46.9200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--6f347db6",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "2:49.2000",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "2:49.2000",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7ab08498",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "3:94.6800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3:94.6800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d55ee601",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "4:95.8800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4:95.8800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--a00f31f9",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "5:135.7200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "5:135.7200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--5645ccbc",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "6:139.0800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "6:139.0800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--dade26c7",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "7:168.1200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "7:168.1200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--17fde909",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "8:169.9800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "8:169.9800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--54539264",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:194.3400",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:194.3400",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--5f39ecdd",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:224.4600",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:224.4600",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--0973ee4b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:2021-06-11",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:2021-06-11",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7d3479d0",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "30:100.0908070",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "30:100.0 90 80 70",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--74facff3",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:0.743926.58",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12=0.7439 26.58",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e9d06d99",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "cb021:2020-06-12",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "CB021=2020-06-12",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--0f6eaf8a",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "26:2021-07-25",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "26:2021-07-25",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--433ec60b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "22:2021-11-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "22:2021-11-21",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--0794828c",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "1:32.2940",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "1:32.2940",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--9ca516f0",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "3:63.4047",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3:63.4047",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c98139e0",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "4:139.9978",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4:139.9978",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c5ec9693",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "5:150.0104",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "5:150.0104",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--8ebded48",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "6:203.7611",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "6:203.7611",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d5314d19",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "tel:0755-27999599",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "TEL:0755-27999599",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--8c045c84",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "fax:0755-27999122",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "FAX:0755-27999122",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--cfc4e544",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "kellyhut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "kellyHUT",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7b9524bc",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "arya",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "ARYA",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--f4510e37",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "irence",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Irence",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2b1b155b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "telephone",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Telephone",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--8d18a890",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "fax",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Fax",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--43738ee3",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "address",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Address",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--19a796b4",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "manufacturer",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Manufacturer",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e40380b5",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "factory",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Factory",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--4500b0c8",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "applicant",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Applicant",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e2ba5439",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "revision",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Revision",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--6f503f97",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "issue_date",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Issue Date",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d0a14c87",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "revisions",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Revisions",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--32ab419a",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "revised_by",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Revised By",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--90389364",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "test",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Test",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--a96a2f05",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "testresult",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "TestResult",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--48bed1fe",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "standard",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Standard",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2538d41f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "emission",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Emission",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d9a536d5",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "immunity",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Immunity",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--dbcd324c",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "surgeinputa.c.powerports",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "SurgeInputa.c.powerports",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--57170da5",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "line",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Line",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--cd267dab",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "na",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "NA",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--fd114ee7",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "l",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "L",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--9cef7e52",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "n",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "N",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--84751d30",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "pe",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "PE",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2fd2ac2b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "measure-ment",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Measure-ment",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7fcf769d",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "unit",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Unit",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--a1583af5",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "ic",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "IC",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--96b1b04f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "eut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "EUT",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--95d4a4f8",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "hut",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "HUT",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d760600b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "positive",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Positive",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--75b76179",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "guangdong",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Guangdong",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--3145eae3",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "ce",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "CE",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--8964b0c6",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "electromagneticcompatibility",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "ElectromagneticCompatibility",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c3e3e152",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "p9-k-1",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "P9-K-1",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--532bce04",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "hut2012522-1ec",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "HUT2012522-1EC",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--79970a0f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "tools",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "Tools",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--c7241f10",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "22:2021-06-21",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "22:2021-06-21",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--82fae64a",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "21:2021-07-20",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "21:2021-07-20",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--03d45550",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:19.6396",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:19.6396",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--2293165f",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:24.2431",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:24.2431",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--e18725ac",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:20.4181",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:20.4181",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--423680f8",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:25.1926",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:25.1926",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--fa1d4645",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "1:46.9200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "1:46.9200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--6f347db6",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "2:49.2000",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "2:49.2000",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--7ab08498",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "3:94.6800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "3:94.6800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--d55ee601",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "4:95.8800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "4:95.8800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--a00f31f9",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "5:135.7200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "5:135.7200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--5645ccbc",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "6:139.0800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "6:139.0800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--dade26c7",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "7:168.1200",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "7:168.1200",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--17fde909",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "8:169.9800",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "8:169.9800",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--54539264",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "9:194.3400",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "9:194.3400",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--5f39ecdd",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:224.4600",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:224.4600",
+      "category": "contact"
+    },
+    {
+      "id": "HUT2012522-1EC--0973ee4b",
+      "source": "hut2012522-1ec",
+      "relation": "has_contact",
+      "target": "12:2021-06-11",
+      "confidence": "high",
+      "source_file": "CE报告.pdf",
+      "context": "12:2021-06-11",
+      "category": "contact"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 2957,
+    "output_tokens": 8192,
+    "total_tokens": 11149,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 32686,
+    "finish_reason": "length"
+  }
+}

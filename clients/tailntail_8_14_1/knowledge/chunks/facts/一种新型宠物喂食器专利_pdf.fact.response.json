@@ -1,0 +1,78 @@
+{
+  "edges": [
+    {
+      "id": "8bd6360c",
+      "source": "一种新型宠物喂食器",
+      "relation": "has_attribute",
+      "target": "专利号zl_2022_2_0141188.1",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "授予名称为“一种新型宠物喂食器”的专利，专利号为ZL 2022 2 0141188.1",
+      "category": "attribute",
+      "raw_target": "专利号ZL 2022 2 0141188.1"
+    },
+    {
+      "id": "6513e884",
+      "source": "一种新型宠物喂食器",
+      "relation": "has_event",
+      "target": "专利申请",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "申请日为2022年01月19日",
+      "category": "event",
+      "raw_target": "专利申请"
+    },
+    {
+      "id": "fe7a0751",
+      "source": "一种新型宠物喂食器",
+      "relation": "has_event",
+      "target": "专利授权公告",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "授权公告日为2022年05月24日",
+      "category": "event",
+      "raw_target": "专利授权公告"
+    },
+    {
+      "id": "fe67b111",
+      "source": "一种新型宠物喂食器",
+      "relation": "has_attribute",
+      "target": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "专利权人为东莞市优普宠爱电子科技有限公司",
+      "category": "attribute",
+      "raw_target": "专利权人为东莞市优普宠爱电子科技有限公司"
+    },
+    {
+      "id": "b7bfabb0",
+      "source": "一种新型宠物喂食器",
+      "relation": "has_attribute",
+      "target": "发明人为班尉翔",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "发明人为班尉翔",
+      "category": "attribute",
+      "raw_target": "发明人为班尉翔"
+    },
+    {
+      "id": "82f5a4c0",
+      "source": "一种新型宠物喂食器",
+      "relation": "complies_with",
+      "target": "实用新型专利",
+      "confidence": "high",
+      "source_file": "一种新型宠物喂食器专利.pdf",
+      "context": "该文件为一份实用新型专利证书",
+      "category": "compliance",
+      "raw_target": "实用新型专利"
+    }
+  ],
+  "_usage": {
+    "input_tokens": 1351,
+    "output_tokens": 354,
+    "total_tokens": 1705,
+    "model": "deepseek-v4-flash",
+    "latency_ms": 2937,
+    "finish_reason": "stop"
+  }
+}
