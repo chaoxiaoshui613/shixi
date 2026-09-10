@@ -582,8 +582,6 @@ Agent 参数：
 | 模式 | 启动命令 | 端口 | 传输协议 | 工具数 |
 |------|---------|------|---------|-------|
 | Docker 部署（推荐） | `docker compose up -d` | 8500 | Streamable HTTP | 11 |
-| 合并 MCP | `python combined_mcp/server.py` | 8210 | SSE | 13 |
-| 独立 MCP | `python mcp_server/server.py` | 8244 | SSE / stdio | 4 |
 
 ### Docker MCP 工具列表（11 个）
 
@@ -617,29 +615,13 @@ Agent 参数：
 }
 ```
 
-### 客户端配置 — SSE
 
-```json
-{
-  "mcpServers": {
-    "doc2geo": {
-      "transport": "sse",
-      "url": "http://192.168.77.187:8210/sse"
-    }
-  }
-}
-```
 
 ### 所有 MCP 服务端点
 
 | 服务 | 端口 | 传输协议 | 端点 URL |
 |------|------|---------|---------|
 | Docker 合并 MCP | 8500 | Streamable HTTP | http://192.168.77.187:8500/mcp |
-| 合并 MCP | 8210 | SSE | http://192.168.77.187:8210/sse |
-| 独立 doc2geo MCP | 8244 | SSE | http://192.168.77.187:8244/sse |
-| 爬虫数据 MCP | 8266 | SSE | http://192.168.77.187:8266/sse |
-| Neo4j 官方 MCP | 8234 | HTTP | http://192.168.77.187:8234/mcp |
-
 ---
 
 ## 8. 端口总览
@@ -671,23 +653,17 @@ Agent 参数：
 **Web 浏览器可访问：**
 - http://192.168.77.187:7474 — Neo4j Browser
 - http://192.168.77.187:8001/docs — MinerU Swagger 文档
-- http://192.168.77.187:8222 — 独立可视化
-- http://192.168.77.187:8250 — Milvus Attu
 - http://192.168.77.187:8501 — Docker 可视化
 
 **MCP 客户端连接：**
 - http://192.168.77.187:8500/mcp — Docker MCP (Streamable HTTP)
-- http://192.168.77.187:8210/sse — 合并 MCP (SSE)
-- http://192.168.77.187:8233/mcp — 文章生成 MCP
-- http://192.168.77.187:8234/mcp — Neo4j 官方 MCP
-- http://192.168.77.187:8244/sse — 独立 MCP (SSE)
-- http://192.168.77.187:8266/sse — 爬虫 MCP (SSE)
+-
 
 **程序连接（非浏览器）：**
 - bolt://192.168.77.187:7687 — Neo4j Bolt
 - 192.168.77.187:19530 — Milvus gRPC
 - http://192.168.77.99:3000 — LLM API
-- http://192.168.77.99:8000 — MinerU API
+- http://192.168.77.99:8001 — MinerU API
 
 ---
 
