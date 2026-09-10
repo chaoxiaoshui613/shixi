@@ -1,0 +1,17 @@
+services:
+  combined-mcp:
+    build: .
+    image: neo4j-rag-mcp:latest
+    container_name: geo-neo4j-rag-mcp
+    network_mode: host
+    volumes:
+      - /home/wuchao/models--BAAI--bge-base-zh:/home/wuchao/models--BAAI--bge-base-zh:ro
+    environment:
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      DOC2GEO_NEO4J_URI: bolt://192.168.77.187:7687
+      DOC2GEO_NEO4J_USER: neo4j
+      DOC2GEO_NEO4J_PASSWORD: zhangxun123
+      DOC2GEO_MILVUS_HOST: 192.168.77.187
+      DOC2GEO_MILVUS_PORT: "19530"
+    restart: unless-stopped

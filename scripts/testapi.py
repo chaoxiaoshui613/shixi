@@ -5,10 +5,7 @@ import urllib.error
 import sys
 
 
-def test_llm_api(base_url, api_key, model, messages=None):
-    if messages is None:
-        messages = [{"role": "user", "content": "Say hello in one word."}]
-
+def test_llm_api(base_url, api_key, model, messages=None, max_tokens=1000):
     url = f"{base_url.rstrip('/')}/v1/chat/completions"
     headers = {
         "Content-Type": "application/json",
@@ -16,15 +13,15 @@ def test_llm_api(base_url, api_key, model, messages=None):
     }
     body = json.dumps({
         "model": model,
-        "messages": messages,
-        "max_tokens": 50,
+        "messages": messages or [{"role": "user", "content": "Say hello in one word."}],
+        "max_tokens": max_tokens,
         "temperature": 0,
     }).encode()
 
     req = urllib.request.Request(url, data=body, headers=headers, method="POST")
 
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
+        with urllib.request.urlopen(req, timeout=120) as resp:
             result = json.loads(resp.read())
             content = result["choices"][0]["message"]["content"]
             usage = result.get("usage", {})
@@ -46,8 +43,12 @@ def test_llm_api(base_url, api_key, model, messages=None):
 if __name__ == "__main__":
     cfg = {
         "url": "http://192.168.77.99:3000",
-        "key": "sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP",
+        "key": "sk-ITCeufOZgTvzifZXb2AnFGk8PZfG66RREPkammk1UGckj0c0",
         "model": "deepseek-v4-flash",
     }
+
+    print(f"模型: {cfg['model']}")
+    print("-" * 60)
+
     ok = test_llm_api(cfg["url"], cfg["key"], cfg["model"])
     sys.exit(0 if ok else 1)

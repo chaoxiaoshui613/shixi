@@ -162,6 +162,141 @@ def resolve_entity_reference(
     )
 
 
+_OBS_SOURCE_RE = re.compile(r"；来源:\s*(.+)")
+_OBS_RELATION_RE = re.compile(r"事实证据\((\w+)\):\s*(.+?)(?:；证据:|；来源:|$)")
+_BASE_SOURCE_RE = re.compile(r"\s+\[(?:part|subpart)\s+\d+\]$")
+
+
+def _normalize_source_file(source_file: str) -> str:
+    return _BASE_SOURCE_RE.sub("", str(source_file or "")).strip()
+
+
+def _source_files_from_observations(observations: list[str] | None) -> set[str]:
+    """从 observations 中提取 ；来源: {文件名} 标注。"""
+    files: set[str] = set()
+    for obs in observations or []:
+        m = _OBS_SOURCE_RE.search(str(obs))
+        if m:
+            files.add(_normalize_source_file(m.group(1)))
+    return files
+
+
+def _parse_obs_relation(obs: str) -> str | None:
+    """从 observation 中提取 predicate 类型（如 has_attribute）。"""
+    m = _OBS_RELATION_RE.search(str(obs))
+    return m.group(1) if m else None
+
+
+_OBS_CONFLICT_SYSTEM = """You are a knowledge graph observation conflict resolver.
+You receive observations from old and new source files for a single merged entity.
+Identify which old observations directly contradict a new observation (same attribute, different value).
+Only mark an old observation as "conflict" if a new observation clearly overrides it with a different value
+for the same attribute. Non-overlapping facts must be kept.
+Return JSON only."""
+
+_OBS_CONFLICT_USER = """Entity name: {name}
+New files: {new_files}
+
+Observations:
+{obs_list}
+
+Mark each old observation that conflicts with a new one.
+output_schema:
+{{
+  "conflicts": [
+    {{"index": 0, "reason": "brief reason"}}
+  ]
+}}"""
+
+
+def _llm_resolve_observation_conflicts(
+    entity_name: str,
+    observations: list[str],
+    new_files: set[str],
+    client: LLMClient,
+) -> set[int]:
+    """用 LLM 判断旧 observations 中哪些与新 observations 矛盾。返回冲突的 index 集合。"""
+    if not new_files or len(observations) < 2:
+        return set()
+
+    indexed: list[dict[str, Any]] = []
+    for i, obs in enumerate(observations):
+        src_match = _OBS_SOURCE_RE.search(obs)
+        sf = _normalize_source_file(src_match.group(1)) if src_match else ""
+        indexed.append({"index": i, "text": obs, "is_new": sf in new_files})
+
+    has_new = any(item["is_new"] for item in indexed)
+    has_old = any(not item["is_new"] for item in indexed)
+    if not has_new or not has_old:
+        return set()
+
+    obs_list_text = "\n".join(
+        f"[{i}] {'NEW' if item['is_new'] else 'OLD'}: {item['text']}"
+        for i, item in enumerate(indexed)
+    )
+    prompt = _OBS_CONFLICT_USER.format(
+        name=entity_name,
+        new_files=", ".join(sorted(new_files)),
+        obs_list=obs_list_text,
+    )
+    try:
+        response = client.chat(
+            system=_OBS_CONFLICT_SYSTEM,
+            user=prompt,
+            temperature=0.0,
+            max_tokens=4096,
+            reasoning_effort=get_reasoning_effort("ENTITY_RESOLUTION", "none"),
+        )
+        content = response.content.strip()
+        start, end = content.find("{"), content.rfind("}")
+        parsed = json.loads(content[start:end + 1] if start >= 0 and end > start else content)
+        conflicts = parsed.get("conflicts", [])
+        conflict_indices = {int(c["index"]) for c in conflicts if isinstance(c, dict) and "index" in c}
+        if conflict_indices:
+            print(f"  [冲突检测] 实体 '{entity_name}': 检测到 {len(conflict_indices)} 条旧 observation 与新数据矛盾，已移除:")
+            for idx in sorted(conflict_indices):
+                reason = ""
+                for c in conflicts:
+                    if isinstance(c, dict) and c.get("index") == idx:
+                        reason = c.get("reason", "")
+                        break
+                print(f"    - 删除 [{idx}] {observations[idx][:80]}... 原因: {reason}")
+        else:
+            print(f"  [冲突检测] 实体 '{entity_name}': 新旧 observation 无矛盾")
+        return conflict_indices
+    except Exception as exc:
+        print(f"  [冲突检测] 实体 '{entity_name}': LLM 判断失败({exc})，保留全部 observation")
+        return set()
+
+
+def _resolve_merged_observation_conflicts(
+    members: list[dict[str, Any]],
+    new_files: set[str] | None,
+    entity_name: str = "",
+    client: LLMClient | None = None,
+) -> list[str]:
+    """合并实体时检测跨成员的 observation 冲突。
+
+    当两个来自不同文件的实体被判定为同一实体并合并时，
+    旧实体的 observation 可能与新实体的矛盾（如旧说量程±0.2mm，新说±0.5mm）。
+
+    优先使用 LLM 语义判断；LLM 不可用时退回到全部保留。
+    """
+    all_obs: list[str] = []
+    for member in members:
+        all_obs.extend(str(v) for v in member.get("observations", []) or [] if str(v).strip())
+    all_obs = list(dict.fromkeys(all_obs))
+
+    if not new_files or not client:
+        return all_obs
+
+    conflict_indices = _llm_resolve_observation_conflicts(entity_name, all_obs, new_files, client)
+    if not conflict_indices:
+        return all_obs
+
+    return [obs for i, obs in enumerate(all_obs) if i not in conflict_indices]
+
+
 @dataclass
 class _Record:
     id: str
@@ -170,6 +305,11 @@ class _Record:
     description: str
     aliases: set[str]
     evidence: list[str]
+    source_files: set[str] = None  # type: ignore[assignment]
+
+    def __post_init__(self):
+        if self.source_files is None:
+            self.source_files = set()
 
 
 def _record_names(record: _Record) -> set[str]:
@@ -196,6 +336,32 @@ def _char_jaccard(left: str, right: str) -> float:
     if not chars_left or not chars_right:
         return 0.0
     return len(chars_left & chars_right) / len(chars_left | chars_right)
+
+
+_MODEL_NUMBER_RE = re.compile(r"^[A-Za-z]{1,4}\d{2,}[A-Za-z]?$")
+
+
+def _is_model_number(name: str) -> bool:
+    """Check if a name looks like a product model number (e.g. E281, E302, PJ101)."""
+    return bool(_MODEL_NUMBER_RE.match(name.strip()))
+
+
+def _reason_contradicts_decision(reason: str, decision: str) -> bool:
+    """Check if LLM's reason says entities are the same but decision says distinct/broader."""
+    if decision == "same_entity":
+        return False
+    reason_lower = reason.lower()
+    strong_signals = [
+        "same product", "same entity", "same model", "same device",
+        "refer to the same", "are the same", "both are the same",
+        "both refer to the same",
+    ]
+    for signal in strong_signals:
+        if signal in reason_lower:
+            return True
+    if "full name" in reason_lower and ("shorthand" in reason_lower or "abbreviation" in reason_lower):
+        return True
+    return False
 
 
 def _candidate_pairs(records: list[_Record]) -> list[dict[str, Any]]:
@@ -248,11 +414,20 @@ def _candidate_pairs(records: list[_Record]) -> list[dict[str, Any]]:
 
             name_left = normalize_entity_key(left.name)
             name_right = normalize_entity_key(right.name)
-            if len(name_left) < 3 or len(name_right) < 3:
+            if len(name_left) < 2 or len(name_right) < 2:
                 continue
             ratio = SequenceMatcher(None, name_left, name_right).ratio()
             overlap = _char_jaccard(name_left, name_right)
             contains = name_left in name_right or name_right in name_left
+
+            # 前缀匹配（如 "E281" 是 "E281多通道电涡流传感器" 的前缀）
+            prefix_match = False
+            if contains and min(len(name_left), len(name_right)) >= 2:
+                shorter = name_left if len(name_left) <= len(name_right) else name_right
+                longer = name_right if shorter == name_left else name_left
+                if longer.startswith(shorter):
+                    prefix_match = True
+
             shared_bigrams = {
                 name_left[pos:pos + 2]
                 for pos in range(len(name_left) - 1)
@@ -260,20 +435,31 @@ def _candidate_pairs(records: list[_Record]) -> list[dict[str, Any]]:
                 name_right[pos:pos + 2]
                 for pos in range(len(name_right) - 1)
             }
+
+            # 关键词重叠：提取有意义的词段（>=2字符）
+            left_words = {name_left[i:i+3] for i in range(len(name_left) - 2)}
+            right_words = {name_right[i:i+3] for i in range(len(name_right) - 2)}
+            keyword_overlap = len(left_words & right_words) / max(len(left_words | right_words), 1)
+
             if (
-                (contains and min(len(name_left), len(name_right)) >= 4)
-                or ratio >= 0.80
-                or (overlap >= 0.52 and len(shared_bigrams) >= 1)
-                or (ratio >= 0.55 and len(shared_bigrams) >= 1)
+                (contains and min(len(name_left), len(name_right)) >= 2)
+                or prefix_match
+                or ratio >= 0.60
+                or (overlap >= 0.45 and len(shared_bigrams) >= 1)
+                or (ratio >= 0.40 and len(shared_bigrams) >= 2)
+                or keyword_overlap >= 0.40
             ):
+                reason = "model-prefix" if (prefix_match and _is_model_number(
+                    (left.name if len(name_left) <= len(name_right) else right.name).strip()
+                )) else ("prefix-match" if prefix_match else "name-or-definition-similarity")
                 pairs.append({
                     "a_id": left.id,
                     "b_id": right.id,
-                    "reason": "name-or-definition-similarity",
+                    "reason": reason,
                     "auto": False,
-                    "score": round(max(ratio, overlap), 4),
+                    "score": round(max(ratio, overlap, keyword_overlap), 4),
                 })
-    max_pairs = int(os.environ.get("DOC2GEO_ENTITY_RESOLUTION_MAX_CANDIDATES", "80"))
+    max_pairs = int(os.environ.get("DOC2GEO_ENTITY_RESOLUTION_MAX_CANDIDATES", "2000"))
     pairs.sort(key=lambda pair: (not pair["auto"], -pair["score"], pair["a_id"], pair["b_id"]))
     return pairs[:max(1, max_pairs)]
 
@@ -283,7 +469,13 @@ For every pair choose exactly one decision:
 - same_entity: both names refer to the same reusable entity; select one provided ID as canonical.
 - broader_narrower: one is a parent/subtype, capability/resource distinction, standard/certification distinction, or otherwise related but not identical.
 - distinct: different entities.
-Use the descriptions and source evidence, not only string similarity. Never merge a metric/value phrase with a reusable concept. Never merge a standard with a certification just because their names overlap.
+
+Guidelines:
+- A product model shorthand (e.g. "E281") and its full name (e.g. "E281多通道电涡流传感器") are same_entity — they refer to the same product.
+- A company short name and full name (e.g. "见行科技" and "安徽见行科技有限公司") are same_entity.
+- A category and a specific product (e.g. "电涡流传感器" and "E281") are broader_narrower, NOT same_entity.
+- A capability description and a product are distinct.
+Use the descriptions and source evidence, not only string similarity. Never merge a metric/value phrase with a reusable concept.
 Return JSON only."""
 
 
@@ -374,14 +566,26 @@ def _review_pairs(records: dict[str, _Record], pairs: list[dict[str, Any]], mode
                 decision = "distinct"
             if canonical_id not in {pair["a_id"], pair["b_id"]}:
                 canonical_id = ""
-            approved = decision == "same_entity" and confidence in {"high", "medium"} and canonical_id
+            reason_text = str(item.get("reason", "")).strip()
+
+            corrected = False
+            if decision != "same_entity" and _reason_contradicts_decision(reason_text, decision):
+                print(f"  [决策纠正] LLM reason 与 decision 矛盾: '{pair['a_id']}' vs '{pair['b_id']}' reason={reason_text[:80]} → same_entity")
+                decision = "same_entity"
+                corrected = True
+                if not canonical_id:
+                    canonical_id = _prefer_record(records[pair["a_id"]], records[pair["b_id"]]).id
+
+            # Corrected decisions bypass confidence gate — the LLM's own reason
+            # already confirms same-entity, so low confidence is a contradiction itself.
+            approved = corrected or (decision == "same_entity" and confidence in {"high", "medium"} and canonical_id)
             decisions.append({
                 **pair,
                 "decision": decision if approved or decision != "same_entity" else "distinct",
                 "canonical_id": canonical_id if approved else "",
-                "confidence": confidence if confidence in {"high", "medium", "low"} else "low",
-                "reason": str(item.get("reason", "")).strip() or (f"llm_error: {error}" if not reviewed else "insufficient evidence"),
-                "source": "llm",
+                "confidence": "corrected" if corrected else (confidence if confidence in {"high", "medium", "low"} else "low"),
+                "reason": reason_text or (f"llm_error: {error}" if not reviewed else "insufficient evidence"),
+                "source": "llm" if reviewed else "llm_error",
             })
     return decisions
 
@@ -397,15 +601,20 @@ def _record_payload(record: _Record) -> dict[str, Any]:
     }
 
 
-def _prefer_record(left: _Record, right: _Record) -> _Record:
+def _prefer_record(left: _Record, right: _Record, new_files: set[str] | None = None) -> _Record:
     rank = {"product": 0, "jargon": 1, "acronym": 2, "concept": 3, "contact": 4, "term": 5}
-    def score(record: _Record) -> tuple[int, int, int]:
+    def score(record: _Record) -> tuple[int, int, int, int]:
         generic = 1 if _GENERIC_SUFFIX_RE.fullmatch(record.name) else 0
-        return (rank.get(record.entity_type, 6), generic, -len(normalize_entity_key(record.name)))
+        from_new = 0 if (new_files and record.source_files & new_files) else 1
+        return (from_new, rank.get(record.entity_type, 6), generic, -len(normalize_entity_key(record.name)))
     return min((left, right), key=score)
 
 
-def _mapping_from_decisions(records: dict[str, _Record], decisions: list[dict[str, Any]]) -> dict[str, str]:
+def _mapping_from_decisions(
+    records: dict[str, _Record],
+    decisions: list[dict[str, Any]],
+    new_files: set[str] | None = None,
+) -> dict[str, str]:
     mapping = {record_id: record_id for record_id in records}
 
     def root(record_id: str) -> str:
@@ -424,7 +633,7 @@ def _mapping_from_decisions(records: dict[str, _Record], decisions: list[dict[st
         if canonical:
             canonical = root(canonical)
         if canonical not in {left, right}:
-            canonical = _prefer_record(records[left], records[right]).id
+            canonical = _prefer_record(records[left], records[right], new_files).id
         mapping[right if canonical == left else left] = canonical
     return {record_id: root(record_id) for record_id in records}
 
@@ -518,6 +727,7 @@ def resolve_terms(
 def resolve_graph(
     kg: dict[str, Any],
     model: str | None = None,
+    new_files: set[str] | None = None,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
     """Rewrite a graph so aliases and confirmed duplicates share one node."""
     entities = kg.get("entities", []) or []
@@ -533,6 +743,7 @@ def resolve_graph(
             ),
             aliases=aliases_from_observations(entity.get("observations", [])),
             evidence=[],
+            source_files=_source_files_from_observations(entity.get("observations", [])),
         )
         for entity in entities
         if entity.get("id")
@@ -580,40 +791,75 @@ def resolve_graph(
         key = tuple(sorted((pair["a_id"], pair["b_id"])))
         unique_candidates.setdefault(key, pair)
     decisions = _review_pairs(records, list(unique_candidates.values()), model)
-    mapping = _mapping_from_decisions(records, decisions)
+    mapping = _mapping_from_decisions(records, decisions, new_files)
+
+    conflict_client: LLMClient | None = None
+    if new_files:
+        api_key = (
+            os.environ.get("LLM_API_KEY")
+            or os.environ.get("DEEPSEEK_API_KEY")
+            or os.environ.get("ANTHROPIC_API_KEY")
+            or ""
+        ).strip()
+        if api_key:
+            conflict_client = LLMClient(model=model, api_key=api_key)
 
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for entity in entities:
         entity_id = str(entity.get("id", ""))
         grouped[mapping.get(entity_id, entity_id)].append(entity)
+
+    merge_log: list[str] = []
+    for canonical_id, members in grouped.items():
+        if len(members) > 1:
+            member_names = [str(m.get("name", "")) for m in members]
+            canonical_name = str(next((m for m in members if m.get("id") == canonical_id), members[0]).get("name", ""))
+            member_sources = []
+            for m in members:
+                sfs = _source_files_from_observations(m.get("observations", []))
+                member_sources.append(f"{m.get('name','')}({','.join(sorted(sfs)) if sfs else '?'})")
+            merge_log.append(
+                f"  [实体合并] '{canonical_name}' (canonical={canonical_id}) "
+                f"<- 合并 {len(members)} 个实体: {', '.join(member_sources)}"
+            )
+
     merged_entities: list[dict[str, Any]] = []
     for canonical_id, members in grouped.items():
         canonical = next((item for item in members if item.get("id") == canonical_id), members[0])
         merged = dict(canonical)
-        observations: list[str] = []
         aliases: set[str] = set()
         for member in members:
-            observations.extend(str(value) for value in member.get("observations", []) or [] if str(value).strip())
             aliases.update(aliases_from_observations(member.get("observations", [])))
             if member.get("id") != canonical_id:
                 aliases.add(str(member.get("name", "")))
         aliases.discard(str(canonical.get("name", "")))
+        entity_name = str(canonical.get("name", ""))
+        observations = _resolve_merged_observation_conflicts(
+            members, new_files, entity_name, conflict_client,
+        )
         if aliases:
             observations.append(f"变体: {', '.join(sorted(aliases))}")
-        merged["observations"] = list(dict.fromkeys(observations))
+        merged["observations"] = observations
         merged_entities.append(merged)
 
+    if merge_log:
+        print(f"[实体合并] 共合并 {len(merge_log)} 组歧义实体:")
+        for line in merge_log:
+            print(line)
+
     merged_edges: dict[tuple[str, str, str], dict[str, Any]] = {}
+    edge_redirect_log: list[str] = []
+    edge_merge_log: list[str] = []
     for edge in edges:
         if edge.get("relation") == "has_variant":
             continue
         source = str(edge.get("source", ""))
         target = str(edge.get("target", ""))
-        source = mapping.get(
+        new_source = mapping.get(
             source,
             alias_index.get(normalize_entity_key(source), source),
         )
-        target = (
+        new_target = (
             target
             if target == "__text__"
             else mapping.get(
@@ -621,19 +867,46 @@ def resolve_graph(
                 alias_index.get(normalize_entity_key(target), target),
             )
         )
-        if not source or not target or source == target:
+        if not new_source or not new_target or new_source == new_target:
             continue
-        key = (source, str(edge.get("relation", "")).lower(), target)
+        if new_source != source:
+            edge_redirect_log.append(
+                f"  [边重定向] {source} -> {new_source} ({edge.get('relation', '')} -> {new_target})"
+            )
+        if new_target != target and target != "__text__":
+            edge_redirect_log.append(
+                f"  [边重定向] {target} -> {new_target} ({new_source} {edge.get('relation', '')} -> ?)"
+            )
+        key = (new_source, str(edge.get("relation", "")).lower(), new_target)
         rewritten = dict(edge)
-        rewritten["source"], rewritten["target"] = source, target
-        rewritten["id"] = f"{source}:{rewritten['relation']}:{target}"
+        rewritten["source"], rewritten["target"] = new_source, new_target
+        rewritten["id"] = f"{new_source}:{rewritten['relation']}:{new_target}"
         existing = merged_edges.get(key)
         if not existing:
             merged_edges[key] = rewritten
         else:
+            old_sf = existing.get("source_file", "")
+            new_sf = rewritten.get("source_file", "")
             if len(str(rewritten.get("context", ""))) > len(str(existing.get("context", ""))):
                 existing["context"] = rewritten.get("context", "")
-            existing["source_file"] = _merge_csv_text(existing.get("source_file", ""), rewritten.get("source_file", ""))
+            existing["source_file"] = _merge_csv_text(old_sf, new_sf)
+            edge_merge_log.append(
+                f"  [边合并] {new_source} -{edge.get('relation', '')}-> {new_target} "
+                f"(合并来源: {old_sf} + {new_sf})"
+            )
+
+    if edge_redirect_log:
+        print(f"[边重定向] 共 {len(edge_redirect_log)} 条边因实体合并重定向:")
+        for line in edge_redirect_log[:20]:
+            print(line)
+        if len(edge_redirect_log) > 20:
+            print(f"  ... 还有 {len(edge_redirect_log) - 20} 条")
+    if edge_merge_log:
+        print(f"[边合并] 共 {len(edge_merge_log)} 条重复边合并:")
+        for line in edge_merge_log[:20]:
+            print(line)
+        if len(edge_merge_log) > 20:
+            print(f"  ... 还有 {len(edge_merge_log) - 20} 条")
 
     resolved = dict(kg)
     resolved["entities"] = merged_entities

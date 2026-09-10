@@ -107,6 +107,7 @@ def build_relation_prompts(
     max_chars: int = 1000,
     overlap_chars: int = 80,
     exclude: set[str] | None = None,
+    llm: "LLMClient | None" = None,
 ) -> list[dict]:
     """Build relation extraction prompts from parsed sections + entities."""
     with open(text_sections_path, encoding="utf-8") as f:
@@ -121,7 +122,7 @@ def build_relation_prompts(
 
     jobs = []
     for source_file, secs in doc_map.items():
-        doc_chunks = _build_doc_chunks(secs, max_chars, overlap_chars)
+        doc_chunks = _build_doc_chunks(secs, max_chars, overlap_chars, llm, source_file)
         total_parts = len(doc_chunks)
         for i, chunk in enumerate(doc_chunks, start=1):
             matched = _matching_entities_for_chunk(entities, chunk)
@@ -141,25 +142,278 @@ def build_relation_prompts(
     return [j for j in jobs if j["char_count"] > 0]
 
 
-def _build_doc_chunks(secs: list[dict], max_chars: int, overlap_chars: int = 80) -> list[str]:
+def _detect_recurring_headings(secs: list[dict]) -> set[str]:
+    """找出重复出现的 heading（如"产品参数"、"产品简介"）。
+
+    这些标题在不同产品/章节下反复出现，本身不携带主题信息。
+    出现 >= 2 次的 heading 视为子标题，不作为主题边界。
+    """
+    counts: dict[str, int] = {}
+    for sec in secs:
+        h = (sec.get("heading", "") or "").strip()
+        if h:
+            counts[h] = counts.get(h, 0) + 1
+    return {h for h, c in counts.items() if c >= 2}
+
+
+_NON_HEADING_RE = re.compile(r'^[*\\]|^单位[:：]|^mm$', re.IGNORECASE)
+
+
+def _is_real_heading(heading: str) -> bool:
+    """过滤被解析器误判为标题的非标题文本（如 \\*单位:mm）。"""
+    if not heading or len(heading.strip()) <= 1:
+        return False
+    return not _NON_HEADING_RE.match(heading.strip())
+
+
+def _has_content(sec: dict) -> bool:
+    """section 是否有实际内容（段落或表格）。"""
+    if sec.get("paragraphs"):
+        return True
+    tables = sec.get("tables") or []
+    return any(t.get("rows") for t in tables)
+
+
+_heading_analysis_cache: dict[str, list[dict]] = {}
+
+
+def _llm_classify_topic_headings(
+    secs: list[dict],
+    source_file: str,
+    llm: "LLMClient | None" = None,
+) -> list[dict] | None:
+    """用 LLM 分析文档标题的层级归属关系。
+
+    返回主题→子标题映射列表，每项形如：
+        {"topic": "产品A", "subheadings": ["产品参数", "技术特点"]}
+
+    返回 None 表示 LLM 不可用或调用失败，应回退到规则模式。
+    """
+    if llm is None:
+        return None
+
+    cache_key = source_file
+    if cache_key in _heading_analysis_cache:
+        return _heading_analysis_cache[cache_key]
+
+    heading_lines: list[str] = []
+    for i, sec in enumerate(secs, 1):
+        heading = (sec.get("heading", "") or "").strip()
+        if not heading or not _is_real_heading(heading):
+            continue
+        n_para = len(sec.get("paragraphs", []))
+        tables = sec.get("tables") or []
+        n_table_rows = sum(len(t.get("rows", [])) for t in tables)
+        heading_lines.append(f"{i}. {heading} ({n_para}段落, {n_table_rows}表格行)")
+
+    if not heading_lines:
+        return None
+
+    heading_list = "\n".join(heading_lines)
+
+    system = (
+        "你是文档结构分析专家。给定文档的所有标题列表（按出现顺序），"
+        "分析标题之间的层级归属关系。\n\n"
+        "主题标题：产品名称、公司名称、章节主标题——标题本身携带主题信息，"
+        "其下方的子标题都属于该主题，直到出现下一个主题标题。\n"
+        "子标题：产品参数、技术特点、产品简介等——对主题某方面的描述，"
+        "可能在不同主题下重复出现。\n\n"
+        "关键规则：\n"
+        "- 大多数文档的标题只有少数几个是真正的主题标题，其余都是子标题。\n"
+        "- 带层级编号的标题（如 3.1、3.2、5.1）通常是子标题，其上级（如 三、）才是主题标题。\n"
+        "- 产品名称（如 E101一体式电涡流传感器）是主题标题，其下的\"产品参数\"\"技术特点\"是子标题。\n"
+        "- 如果一个标题下方紧跟的内容是对该标题某方面的描述，那它是子标题。\n"
+        "- 不要把所有标题都判定为主题标题。如果所有标题都是主题标题，说明分析失败。\n\n"
+        "请将每个主题标题及其下属的子标题组织成映射关系。"
+        "如果一个标题是主题标题但下方没有子标题，subheadings 为空数组。\n\n"
+        "返回JSON：\n"
+        '{"heading_groups": [\n'
+        '  {"topic": "主题标题1", "subheadings": ["子标题1", "子标题2"]},\n'
+        '  {"topic": "主题标题2", "subheadings": ["子标题1"]}\n'
+        "]}\n"
+        "只返回JSON，不要其他文字。"
+    )
+
+    user = f"文档标题列表：\n{heading_list}"
+
+    try:
+        resp = llm.chat(
+            system, user,
+            temperature=0.0,
+            max_tokens=4096,
+            reasoning_effort="none",
+        )
+        text = resp.content.strip()
+        start = text.find("{")
+        end = text.rfind("}") + 1
+        if start >= 0 and end > start:
+            data = json.loads(text[start:end])
+            raw_groups = data.get("heading_groups", [])
+            if not isinstance(raw_groups, list):
+                return None
+            result: list[dict] = []
+            for grp in raw_groups:
+                topic = str(grp.get("topic", "")).strip()
+                if not topic:
+                    continue
+                subs = [
+                    str(s).strip()
+                    for s in grp.get("subheadings", [])
+                    if str(s).strip()
+                ]
+                result.append({"topic": topic, "subheadings": subs})
+            if result:
+                _heading_analysis_cache[cache_key] = result
+                topics_str = ", ".join(g["topic"] for g in result)
+                print(f"  [标题分析] LLM识别 {len(result)} 个主题标题: {topics_str}")
+                return result
+    except Exception as e:
+        print(f"  [标题分析] LLM分析失败({e})，回退到规则模式")
+
+    return None
+
+
+def _analyze_heading_structure(
+    secs: list[dict],
+    llm: "LLMClient | None" = None,
+    source_file: str = "",
+) -> list[tuple[str | None, list[dict]]]:
+    """先整体扫描全文标题，按逻辑分组。
+
+    返回 [(topic, [sections]), ...]，每个 group 共享同一个主题。
+
+    优先使用 LLM 返回的归属映射进行分组；LLM 不可用时回退到规则：
+    1. 出现>=2次的 heading 是子标题（如"产品参数"），不作为主题边界
+    2. 没有内容的非子标题 heading 是主题边界（如"E202通用型电涡流传感器"）
+    3. 有内容的 heading 即使只出现一次也不作为主题边界——它是子章节
+    4. 过滤非标题文本（如 \\*单位:mm）
+    """
+    recurring = _detect_recurring_headings(secs)
+    llm_groups = _llm_classify_topic_headings(secs, source_file, llm)
+
+    if llm_groups is not None:
+        return _group_by_llm_mapping(secs, llm_groups)
+
+    # 规则回退
+    groups: list[tuple[str | None, list[dict]]] = []
+    current_topic: str | None = None
+    current_group: list[dict] = []
+
+    for sec in secs:
+        heading = (sec.get("heading", "") or "").strip()
+        has_content = _has_content(sec)
+        is_topic = (
+            heading
+            and _is_real_heading(heading)
+            and heading not in recurring
+            and not has_content
+        )
+
+        if is_topic:
+            if current_group:
+                groups.append((current_topic, current_group))
+            current_topic = heading
+            current_group = [sec]
+        else:
+            current_group.append(sec)
+
+    if current_group:
+        groups.append((current_topic, current_group))
+
+    return groups
+
+
+def _group_by_llm_mapping(
+    secs: list[dict],
+    llm_groups: list[dict],
+) -> list[tuple[str | None, list[dict]]]:
+    """根据 LLM 返回的主题→子标题归属映射对 sections 分组。
+
+    核心策略：以主题标题为锚点顺序分组。遇到主题标题时切换当前主题，
+    其后的所有子标题（包括重复的"产品参数"等）都归入当前主题。
+    这天然解决了不同产品下同名子标题的归属问题。
+
+    sub_to_topic 映射仅用于一种边缘场景：子标题出现在任何主题标题之前
+    （孤儿子标题），此时通过映射尝试归属到正确的主题。
+    """
+    topic_set: set[str] = set()
+    sub_to_topic: dict[str, str] = {}
+    for grp in llm_groups:
+        topic = grp["topic"]
+        topic_set.add(topic)
+        for sub in grp.get("subheadings", []):
+            if sub not in sub_to_topic:
+                sub_to_topic[sub] = topic
+
+    groups: list[tuple[str | None, list[dict]]] = []
+    current_topic: str | None = None
+    current_group: list[dict] = []
+
+    for sec in secs:
+        heading = (sec.get("heading", "") or "").strip()
+
+        if heading in topic_set:
+            if current_group:
+                groups.append((current_topic, current_group))
+            current_topic = heading
+            current_group = [sec]
+        elif current_topic is None and heading in sub_to_topic:
+            current_topic = sub_to_topic[heading]
+            current_group.append(sec)
+        else:
+            current_group.append(sec)
+
+    if current_group:
+        groups.append((current_topic, current_group))
+
+    return groups
+
+
+def _build_doc_chunks(
+    secs: list[dict],
+    max_chars: int,
+    overlap_chars: int = 80,
+    llm: "LLMClient | None" = None,
+    source_file: str = "",
+) -> list[str]:
+    """先解析全文标题结构，再按分组构建 chunk。
+
+    两阶段：
+    1. _analyze_heading_structure: 整体扫描标题，按主题分组（LLM 或规则）
+    2. 按 group 渲染：子标题带上 [上下文: {主题}]，按段落累积
+    """
+    groups = _analyze_heading_structure(secs, llm, source_file)
     chunks: list[str] = []
     current = ""
-    for sec in secs:
-        rendered = _render_section(sec).strip()
-        if not rendered:
-            continue
 
-        pieces = _section_chunks(sec, max_chars, overlap_chars) if len(rendered) > max_chars else [rendered]
-        for piece in pieces:
-            piece = piece.strip()
-            if not piece:
+    for topic, group_secs in groups:
+        for sec in group_secs:
+            if not _has_content(sec):
                 continue
-            candidate = f"{current}\n{piece}".strip() if current else piece
-            if current and len(candidate) > max_chars:
-                chunks.append(current.strip())
-                current = piece
+
+            rendered = _render_section(sec).strip()
+            if not rendered:
+                continue
+
+            heading = (sec.get("heading", "") or "").strip()
+            if topic and heading != topic:
+                rendered = f"[上下文: {topic}]\n{rendered}"
+
+            if len(rendered) <= max_chars:
+                pieces = [rendered]
             else:
-                current = candidate
+                pieces = _section_chunks(sec, max_chars, overlap_chars)
+
+            for piece in pieces:
+                piece = piece.strip()
+                if not piece:
+                    continue
+                candidate = f"{current}\n{piece}".strip() if current else piece
+                if current and len(candidate) > max_chars:
+                    chunks.append(current.strip())
+                    current = piece
+                else:
+                    current = candidate
 
     if current.strip():
         chunks.append(current.strip())
@@ -484,8 +738,10 @@ def process_relations(
     if max_chars is None:
         max_chars = int(os.environ.get("DOC2GEO_RELATION_MAX_CHARS", "4000"))
     overlap_chars = int(os.environ.get("DOC2GEO_RELATION_OVERLAP_CHARS", "80"))
+    llm = LLMClient(model=model)
     jobs = build_relation_prompts(
-        str(text_sections_path), graph.entities, max_chars=max_chars, overlap_chars=overlap_chars
+        str(text_sections_path), graph.entities,
+        max_chars=max_chars, overlap_chars=overlap_chars, llm=llm,
     )
     if max_docs:
         jobs = jobs[:max_docs]
@@ -504,7 +760,6 @@ def process_relations(
         return {"client": client_path.name, "prompts": len(jobs), "executed": False}
 
     print(f"\n[2/4] Executing via API (model: {model or 'default'})...")
-    llm = LLMClient(model=model)
     all_edges: list[GraphEdge] = []
     failed_jobs: list[str] = []
     tok_in, tok_out = 0, 0

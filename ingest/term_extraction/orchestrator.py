@@ -27,6 +27,11 @@ from ingest.llm.client import LLMClient, get_reasoning_effort
 from ingest.entity_resolution import append_resolution_report, resolve_terms
 from ingest.extraction_input import extraction_sections_path
 from ingest.section_text import section_to_text as render_section_to_text
+from ingest.fact_extraction.orchestrator import (
+    _analyze_heading_structure,
+    _render_section as _render_fact_section,
+    _has_content,
+)
 from ingest.term_extraction.service import (
     build_and_save_glossary,
     extract_contact_terms_from_sections,
@@ -38,8 +43,10 @@ SYSTEM_PROMPT = """You are a domain-adaptive, deterministic terminology extracto
 
 Goal:
 Build a stable, reusable vocabulary for later fact and relation extraction.
-Prefer precision and repeatability over coverage. When uncertain, skip the candidate
-from the term list, but do not erase the underlying fact from the source document.
+Prefer completeness over precision. When a candidate has a clear source span and
+names a reusable concept, extract it. Skip only when the candidate is a full sentence,
+a joined list, or a pure factual value without a stable label.
+Do not erase the underlying fact from the source document.
 
 Domain adaptation:
 Infer the document's domain from the document itself.
@@ -62,12 +69,35 @@ Do NOT extract a term if you cannot point to an exact source span.
   domain vocabulary when the document clearly treats them as concepts.
 - Metric LABELS and indicator names, without their specific values.
 - Acronyms and aliases that are explicitly used in the document.
+- Marketing positioning labels and competitive claims that the document uses as stable
+  references (e.g., "国产龙头", "领导者", "唯一国产方案") — extract as concept category.
+- Awards, honors, and achievement titles when they are explicitly named and referenced
+  as achievements (e.g., "2024年度国有企业十大数字技术成果") — extract as concept category.
+- Industry/application domain names when the document treats them as application areas
+  or target markets (e.g., "半导体", "航空航天", "量子计算") — extract as concept category.
+- Organizational roles, team names, and job titles when the document uses them as stable
+  references to people or functions (e.g., "技术销售", "战略支撑中心主任") — extract as
+  concept category.
+- Competitor product models and brand names when the document mentions them for
+  comparison or benchmarking — extract as product category.
+  This includes competitor model numbers (e.g., "NS系列", "PC06", "SH-660", "PE112")
+  that appear in comparison tables or benchmarking lists.
+- Software/product full names that include version numbers when the document uses them
+  as named deliverables (e.g., "基于人工智能的无损检测系统V1.0",
+  "智能机械主轴跳动检测系统V1.0") — extract as product category.
+- Patent full names when they appear as "一种××方法/装置/系统" in patent lists
+  (e.g., "一种直线压电马达", "一种冲击式压电旋转马达") — extract as concept category.
+- Metric labels and management concepts from the document's "信息化建设", "质量管理",
+  or similar sections — extract as concept or acronym category.
+  Examples: "OEE", "PLM", "ERP", "MES", "WMS", "审批耗时", "安全生产".
 
 ## Hard rejects for the term list
-- Full sentences, clauses, slogans, claims, or outcome descriptions.
+- Full sentences, clauses, or outcome descriptions that are not a named concept.
 - A generic verb or adjective by itself.
-- A phrase whose main meaning is an action, result, coverage, scale, duration, price,
-  percentage, count, date, or other factual value.
+- A phrase whose main meaning is a pure factual value (standalone number, date, or
+  measurement without a stable label). When a number is part of a named spec or
+  capability (e.g., "0.1纳米分辨率", "24位数字控制"), treat it as a stable name, not
+  a measurement, and extract it.
 - A joined example list containing /, 、, commas, semicolons, |, or ending with 等.
   Never return the joined list as one term.
 - An item taken only from a scenario/example list, unless the document independently
@@ -77,9 +107,6 @@ Do NOT extract a term if you cannot point to an exact source span.
 - A parent concept inferred by the model when the parent phrase is not literal.
 - Contact labels and explicit contact endpoints may become terms with category
   "contact". Keep the original label/value wording when it appears in the source.
-- Awards, honors, event/news labels, article titles, guide/whitepaper/report titles,
-  slogans, and marketing copy should not become terms unless the document is actually
-  defining that item as a reusable domain object.
 - Compound marketing labels joined by "and/with/plus" wording should be skipped when
   they are only grouping examples rather than naming one stable concept.
 
@@ -90,17 +117,20 @@ belongs to evidence or an observation, not to the entity name.
 If a stable metric label appears literally, extract the label as term and keep the
 value, qualifier, and wording in plain/evidence.
 If no stable label appears, do not invent one merely to represent the value claim.
-Coverage claims, KPI targets, awards/honors, article/report titles, and promotional
-phrases belong in facts or observations, not entity names. Contact labels and
-contact endpoints are allowed entity exceptions.
+Coverage claims and KPI targets belong in facts or observations, not entity names.
+Awards, honors, marketing positioning labels, and competitive claims ARE valid entity
+names when the document uses them as stable references — extract them as terms.
+Contact labels and contact endpoints are allowed entity exceptions.
 
 ## Numeric-name rule
 Do not reject a term only because it contains digits.
 Keep digits when they are part of an explicitly named product, model, version,
 standard, protocol, classification, or other stable name.
-Reject digits when they express a measurement, amount, range, date, duration, coverage,
-scale, or performance claim. Use the surrounding words and source span to distinguish
-the two cases.
+Spec names that include numbers as part of the name (e.g., "0.1纳米分辨率",
+"24位数字控制", "4-20mA输出") are stable names, not measurements. Extract them.
+Reject digits only when they express a standalone measurement, amount, range, date,
+duration, or coverage without a stable label. Use the surrounding words and source
+span to distinguish the two cases.
 
 ## Granularity and naming rules
 - Prefer the shortest unambiguous literal noun phrase from the source span.
@@ -149,11 +179,12 @@ def build_prompts(
     text_sections_path: str,
     max_chars: int = 2000,
     exclude: set[str] | None = None,
+    llm: "LLMClient | None" = None,
 ) -> list[PromptJob]:
     """Group sections by source_file, build one self-contained prompt per doc.
-    
-    Large docs are split into sequential chunks. Each prompt is a standalone
-    extraction request with full document text inline.
+
+    Uses heading structure analysis to add [上下文: {topic}] prefixes to
+    subheadings, so the LLM knows which product/section a term belongs to.
     """
     with open(text_sections_path, encoding="utf-8") as f:
         sections = json.load(f)
@@ -171,23 +202,38 @@ def build_prompts(
 
     jobs: list[PromptJob] = []
     for source_file, secs in seen.items():
-        # Render all sections text
-        all_text = []
-        for sec in secs:
-            rendered = section_to_text(sec)
-            if rendered:
-                all_text.append(rendered)
+        # Use heading structure analysis for context-aware chunking
+        groups = _analyze_heading_structure(secs, llm, source_file)
+        chunks: list[str] = []
+        current = ""
 
-        full_text = "\n".join(all_text)
+        for topic, group_secs in groups:
+            for sec in group_secs:
+                if not _has_content(sec):
+                    continue
 
-        # Split into chunks if too large
-        if len(full_text) <= max_chars:
-            prompt = (
-                f"Document: {source_file}\n\n"
-                f"---BEGIN DOCUMENT---\n{full_text}\n---END DOCUMENT---\n\n"
-                f"Extract only entity-pool terms that pass the system rules. "
-                f"Return ONLY valid JSON per the schema."
-            )
+                rendered = _render_fact_section(sec).strip()
+                if not rendered:
+                    continue
+
+                heading = (sec.get("heading", "") or "").strip()
+                if topic and heading != topic:
+                    rendered = f"[上下文: {topic}]\n{rendered}"
+
+                candidate = f"{current}\n{rendered}".strip() if current else rendered
+                if current and len(candidate) > max_chars:
+                    chunks.append(current.strip())
+                    current = rendered
+                else:
+                    current = candidate
+
+        if current.strip():
+            chunks.append(current.strip())
+
+        # Build jobs from chunks
+        if len(chunks) <= 1:
+            full_text = chunks[0] if chunks else ""
+            prompt = _make_prompt(source_file, full_text, is_chunk=False)
             jobs.append(PromptJob(
                 source_file=source_file,
                 prompt_text=prompt,
@@ -196,30 +242,11 @@ def build_prompts(
                 base_source=source_file,
             ))
         else:
-            # Split into chunks by section boundary
-            chunks = []
-            current = []
-            current_len = 0
-            for line in full_text.split("\n"):
-                line_len = len(line) + 1
-                if current_len + line_len > max_chars and current:
-                    chunks.append("\n".join(current))
-                    current = []
-                    current_len = 0
-                current.append(line)
-                current_len += line_len
-            if current:
-                chunks.append("\n".join(current))
-
             for i, chunk in enumerate(chunks):
-                prompt = (
-                    f"Document: {source_file} (part {i + 1}/{len(chunks)})\n\n"
-                    f"---BEGIN DOCUMENT CHUNK---\n{chunk}\n---END DOCUMENT CHUNK---\n\n"
-                    f"Extract only entity-pool terms that pass the system rules. "
-                    f"Return ONLY valid JSON per the schema."
-                )
+                sf = f"{source_file} [part {i + 1}]"
+                prompt = _make_prompt(sf, chunk, is_chunk=True)
                 jobs.append(PromptJob(
-                    source_file=f"{source_file} [part {i + 1}]",
+                    source_file=sf,
                     prompt_text=prompt,
                     char_count=len(chunk),
                     doc_text=chunk,
@@ -360,10 +387,11 @@ def _execute_term_job(
     model: str | None,
     claude_cmd: str,
     resume: bool,
+    force: bool = False,
     depth: int = 0,
 ) -> dict:
     cached = prompts_dir / f"{_safe_name(job.source_file)}.response.json"
-    if resume and cached.exists():
+    if resume and not force and cached.exists():
         return json.loads(cached.read_text(encoding="utf-8"))
 
     try:
@@ -519,10 +547,12 @@ def process_all(
 
     # Step 1: Build prompts
     print("\n[1/3] Building extraction prompts...")
+    llm_for_analysis = LLMClient(model=model) if execute and provider == "api" else None
     jobs = build_prompts(
         str(text_sections_path),
         max_chars=max_chars,
         exclude=set(skip_docs) if skip_docs else None,
+        llm=llm_for_analysis,
     )
     prompt_paths = save_prompts(jobs, str(prompts_dir))
     print(f"  {len(jobs)} prompt(s) generated")
@@ -560,7 +590,7 @@ def process_all(
 
             print(f"  [{i + 1}/{len(jobs)}] {job.source_file} ...", end=" ", flush=True)
             try:
-                wrapper = _execute_term_job(job, prompts_dir, provider, model, claude_cmd, use_cache)
+                wrapper = _execute_term_job(job, prompts_dir, provider, model, claude_cmd, use_cache, force=force)
                 terms = wrapper.get("terms", [])
                 all_llm_outputs.append(wrapper)
                 print(f"{len(terms)} terms OK")

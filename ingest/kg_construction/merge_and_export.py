@@ -81,10 +81,23 @@ def merge_and_export(client_dir: str, kg_file: str = "", filter_reject: bool = T
     # Resolve duplicate nodes and aliases before writing external artifacts.
     # Keep the audited/enhanced source graph untouched and persist a resolved
     # snapshot for traceability.
+    # Read incremental manifest to know which files are newer — entities from
+    # newer files are preferred when merging duplicates.
+    manifest_path = Path(client_dir) / "knowledge" / ".incremental_manifest.json"
+    new_files: set[str] | None = None
+    if manifest_path.exists():
+        try:
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            new_files = set(manifest.get("new_files", []))
+        except Exception:
+            pass
     kg, resolution_report = resolve_graph(
         kg,
         model=None,
+        new_files=new_files,
     )
+    # Clean up manifest after merge_export has consumed it
+    manifest_path.unlink(missing_ok=True)
     resolved_path = Path(client_dir) / "knowledge" / "knowledge_graph_resolved.json"
     resolved_path.write_text(
         json.dumps(kg, ensure_ascii=False, indent=2),

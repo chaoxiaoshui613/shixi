@@ -1,6 +1,0 @@
-$ E:\anaconda\envs\mineru_py310\python.exe -m ingest.kg_construction.repair_relations --client-dir E:\work\doc2geo\clients\songliangtest_8_6 --api-key sk-llE8aJO9HFVogbBgab8cyWVFDuDIrw8PUxxXyI5w9n7IHbIP --base-url http://192.168.77.99:3000 --model deepseek-v4-flash
-
-Repair candidates: 2 rejected edge(s)
-  [1/2] 外显号码 --[supports]--> 智能路由 ... candidate: 智能路由 --[uses]--> 外显号码
-  [2/2] 外显号码 --[supports]--> 身份认证 ... drop
-Repair complete: 1 candidate(s), 1 dropped

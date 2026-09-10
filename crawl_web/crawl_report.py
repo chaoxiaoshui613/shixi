@@ -9,7 +9,7 @@ from urllib.parse import urljoin, urlparse
 # ==================== 获取脚本所在目录 ====================
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 
-BASE_URL = "https://hui365.org/workspace/reports/"
+BASE_URL = "http://www.cnhctek.com/"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }

@@ -18,6 +18,7 @@ import subprocess
 import threading
 import time
 import uuid
+from collections import defaultdict
 from pathlib import Path
 from typing import Any, Iterable, Optional
 from urllib import error as urllib_error
@@ -166,6 +167,11 @@ def _output_dir_for(path: Path) -> Path:
 
 
 def _patch_empty_sections_from_markdown(parsed: ParsedDoc, content_file: Path) -> None:
+    """用 MinerU 生成的 Markdown 补全空 section。
+
+    不能仅靠 heading 文本匹配（因为"产品参数"等子标题在文档中反复出现），
+    需要按出现顺序匹配：第 N 个同名 heading 对应第 N 个空 section。
+    """
     md_files = sorted(content_file.parent.glob("*.md"))
     if not md_files:
         return
@@ -173,32 +179,110 @@ def _patch_empty_sections_from_markdown(parsed: ParsedDoc, content_file: Path) -
     if not md_sections:
         return
 
+    empty_by_heading: dict[str, list] = defaultdict(list)
     for sec in parsed.sections:
-        if sec.paragraphs or sec.tables:
+        if not sec.paragraphs and not sec.tables:
+            empty_by_heading[sec.heading.strip()].append(sec)
+
+    for heading, empty_secs in empty_by_heading.items():
+        md_list = md_sections.get(heading, [])
+        if not md_list:
             continue
-        md_paragraphs = md_sections.get(sec.heading.strip())
-        if md_paragraphs:
-            sec.paragraphs.extend(md_paragraphs)
+        if len(empty_secs) != len(md_list):
+            continue
+        for idx, sec in enumerate(empty_secs):
+            paragraphs = md_list[idx]
+            _apply_md_paragraphs_to_section(sec, paragraphs, parsed.source_file)
             sec.needs_llm_segmentation = False
 
 
-def _parse_markdown_sections(path: Path) -> dict[str, list[str]]:
-    sections: dict[str, list[str]] = {}
+def _apply_md_paragraphs_to_section(sec, paragraphs: list[str], source: str) -> None:
+    """将 markdown 段落应用到 section，提取 HTML 表格转为 Table 对象。"""
+    from ingest.models import Table
+    in_table = False
+    table_html_parts: list[str] = []
+    for para in paragraphs:
+        if "<table" in para:
+            in_table = True
+            table_html_parts = [para]
+            continue
+        if "</table>" in para:
+            table_html_parts.append(para)
+            full_html = "\n".join(table_html_parts)
+            tbl = _parse_html_table(full_html, source, sec.heading)
+            if tbl:
+                sec.tables.append(tbl)
+                summary_parts = []
+                for row in tbl.rows[:3]:
+                    if len(row) >= 2:
+                        summary_parts.append(f"{row[0]} {row[1]}")
+                sec.paragraphs.append("表格：" + "，".join(summary_parts))
+            in_table = False
+            table_html_parts = []
+            continue
+        if in_table:
+            table_html_parts.append(para)
+            continue
+        sec.paragraphs.append(para)
+
+
+def _parse_html_table(html: str, source: str, near_heading: str):
+    """从 HTML <table> 字符串解析出 Table 对象。"""
+    from ingest.models import Table
+    try:
+        import html as html_mod
+        rows = []
+        tr_pattern = re.compile(r"<tr[^>]*>(.*?)</tr>", re.DOTALL)
+        td_pattern = re.compile(r"<t[hd][^>]*>(.*?)</t[hd]>", re.DOTALL)
+        for tr_match in tr_pattern.finditer(html):
+            cells = []
+            for td_match in td_pattern.finditer(tr_match.group(1)):
+                cell_text = re.sub(r"<[^>]+>", "", td_match.group(1)).strip()
+                cell_text = html_mod.unescape(cell_text)
+                cells.append(cell_text)
+            if cells:
+                rows.append(cells)
+        if not rows:
+            return None
+        headers = rows[0]
+        data_rows = rows[1:]
+        return Table(
+            headers=headers,
+            rows=data_rows,
+            source_file=source,
+            nearest_heading=near_heading,
+        )
+    except Exception:
+        return None
+
+
+def _parse_markdown_sections(path: Path) -> dict[str, list[list[str]]]:
+    """解析 markdown 文件，返回 {heading: [[para1, para2], [para1, para2], ...]}。
+
+    同名 heading 会按出现顺序保存为多个列表（因为"产品参数"等子标题会反复出现）。
+    """
+    sections: dict[str, list[list[str]]] = defaultdict(list)
     current_heading = ""
+    current_paragraphs: list[str] = []
+
     for raw_line in path.read_text(encoding="utf-8").splitlines():
         line = raw_line.strip()
-        if not line:
-            continue
         m = re.match(r"^#{1,6}\s+(.+)$", line)
         if m:
+            if current_heading and current_paragraphs:
+                sections[current_heading].append(current_paragraphs)
             current_heading = m.group(1).strip()
-            sections.setdefault(current_heading, [])
+            current_paragraphs = []
             continue
         if not current_heading:
             continue
         text = _markdown_line_to_text(line)
         if text:
-            sections[current_heading].append(text)
+            current_paragraphs.append(text)
+
+    if current_heading and current_paragraphs:
+        sections[current_heading].append(current_paragraphs)
+
     return sections
 
 
@@ -361,6 +445,8 @@ def _ensure_mineru_api_output(path: Path, output_dir: Path, api_url: str) -> Opt
     table_enabled = os.environ.get("DOC2GEO_MINERU_TABLE", "true").strip().lower()
     formula_enabled = os.environ.get("DOC2GEO_MINERU_FORMULA", "false").strip().lower()
     timeout_s = int(os.environ.get("DOC2GEO_MINERU_TIMEOUT", "1800"))
+    max_retries = int(os.environ.get("DOC2GEO_MINERU_RETRIES", "3"))
+    retry_delay = int(os.environ.get("DOC2GEO_MINERU_RETRY_DELAY", "45"))
 
     fields = {
         "backend": os.environ.get("DOC2GEO_MINERU_BACKEND", "pipeline").strip(),
@@ -371,41 +457,59 @@ def _ensure_mineru_api_output(path: Path, output_dir: Path, api_url: str) -> Opt
         "return_md": "true",
         "return_content_list": "true",
     }
-    data, content_type = _multipart_form_data(fields, "files", path)
-    print(f"    [MinerU API] POST {endpoint} ({path.name})", flush=True)
-    req = request.Request(
-        endpoint,
-        data=data,
-        headers={"Content-Type": content_type},
-        method="POST",
-    )
-    try:
-        with request.urlopen(req, timeout=timeout_s) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
-    except urllib_error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"MinerU API failed HTTP {exc.code}: {body[:2000]}") from exc
-    except urllib_error.URLError as exc:
-        raise RuntimeError(f"MinerU API connection failed: {exc.reason}") from exc
 
-    status = str(payload.get("status", "")).lower()
-    if status and status not in {"completed", "success", "succeeded"}:
-        raise RuntimeError(f"MinerU API task status={status}: {payload.get('error') or payload}")
+    last_err = None
+    for attempt in range(max_retries):
+        data, content_type = _multipart_form_data(fields, "files", path)
+        attempt_label = f" (attempt {attempt + 1}/{max_retries})" if attempt > 0 else ""
+        print(f"    [MinerU API] POST {endpoint} ({path.name}){attempt_label}", flush=True)
+        req = request.Request(
+            endpoint,
+            data=data,
+            headers={"Content-Type": content_type},
+            method="POST",
+        )
+        try:
+            with request.urlopen(req, timeout=timeout_s) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+        except urllib_error.HTTPError as exc:
+            body = exc.read().decode("utf-8", errors="replace")
+            if exc.code in (400, 422):
+                raise RuntimeError(f"MinerU API bad request HTTP {exc.code}: {body[:2000]}") from exc
+            if exc.code == 409 or exc.code >= 500:
+                last_err = f"HTTP {exc.code}: {body[:200]}"
+                print(f"    [MinerU API] {last_err} — retrying in {retry_delay}s", flush=True)
+                if attempt < max_retries - 1:
+                    time.sleep(retry_delay)
+                continue
+            raise RuntimeError(f"MinerU API failed HTTP {exc.code}: {body[:2000]}") from exc
+        except urllib_error.URLError as exc:
+            last_err = str(exc.reason)
+            print(f"    [MinerU API] connection error: {last_err} — retrying in {retry_delay}s", flush=True)
+            if attempt < max_retries - 1:
+                time.sleep(retry_delay)
+            continue
 
-    result = _mineru_api_result(payload, path)
-    content_list = result.get("content_list")
-    if isinstance(content_list, str):
-        content_list = json.loads(content_list)
-    if not content_list:
-        raise RuntimeError("MinerU API response has no content_list; make sure return_content_list=true is supported")
+        status = str(payload.get("status", "")).lower()
+        if status and status not in {"completed", "success", "succeeded"}:
+            raise RuntimeError(f"MinerU API task status={status}: {payload.get('error') or payload}")
 
-    content_file = output_dir / f"{path.stem}_content_list.json"
-    content_file.write_text(json.dumps(content_list, ensure_ascii=False, indent=2), encoding="utf-8")
+        result = _mineru_api_result(payload, path)
+        content_list = result.get("content_list")
+        if isinstance(content_list, str):
+            content_list = json.loads(content_list)
+        if not content_list:
+            raise RuntimeError("MinerU API response has no content_list; make sure return_content_list=true is supported")
 
-    md_content = result.get("md_content")
-    if md_content:
-        (output_dir / f"{path.stem}.md").write_text(str(md_content), encoding="utf-8")
-    return content_file
+        content_file = output_dir / f"{path.stem}_content_list.json"
+        content_file.write_text(json.dumps(content_list, ensure_ascii=False, indent=2), encoding="utf-8")
+
+        md_content = result.get("md_content")
+        if md_content:
+            (output_dir / f"{path.stem}.md").write_text(str(md_content), encoding="utf-8")
+        return content_file
+
+    raise RuntimeError(f"MinerU API failed after {max_retries} retries: {last_err}")
 
 
 def _mineru_api_result(payload: dict[str, Any], path: Path) -> dict[str, Any]:

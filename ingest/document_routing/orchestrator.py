@@ -27,24 +27,28 @@ Make one decision for the whole document. Do not select individual paragraphs or
 table rows.
 
 Choose exactly one mode:
-- "brief": A single-record evidence document. Its graph value is only the broad
-  fact that something was granted, registered, issued, tested, assessed, passed,
-  or otherwise recorded. This normally includes patent certificates, compliance
-  certificates, licences, awards, registration extracts, and test or assessment
-  reports. Many pages, models, standards, or raw numeric tables do not change
-  this: summarize the record rather than extracting its procedural detail.
-- "full": Preserve the original document when it explains reusable knowledge or
-  contains many independently useful entries. This includes company structure or
-  introduction, product and technical explanations, capabilities, business
-  processes, customer cases, comparisons, strategy, contact directories, lists,
-  mapping tables, and specification matrices.
+- "brief": ONLY for single-record evidence documents whose sole graph value is
+  that something was granted, registered, issued, tested, assessed, or passed.
+  This is restricted to: patent certificates, compliance certificates, licences,
+  awards, registration extracts, and test or assessment reports. If the document
+  is NOT one of these types, choose "full".
+- "full": Preserve the original document in all other cases. This includes but
+  is not limited to: company introductions, product and technical explanations,
+  capability descriptions, business processes, customer cases, comparisons,
+  strategy documents, contact directories, specification matrices, promotional
+  materials, video transcripts, presentation scripts, and any narrative or
+  explanatory text that contains reusable knowledge, product names, numerical
+  data, or technical details.
 
-Use filename, title, and headings as strong hints, but confirm against the
-content sample. The deciding question is simple:
-- If one or two sentences can faithfully state the document's overall record,
-  choose "brief".
-- If the document's value lies in its explanation or in its individual entries,
-  choose "full".
+Default to "full" when uncertain. A document is "brief" only if it is a formal
+certificate, licence, or test report — not merely because it is short, simple,
+or conversational.
+
+Use filename, title, and headings as hints, but confirm against the
+content sample. The deciding question is:
+- Is this a certificate, licence, or test report whose value is a single record?
+  Choose "brief".
+- Everything else? Choose "full".
 
 For "brief":
 - Write 1 or 2 concise factual sentences in the document language.

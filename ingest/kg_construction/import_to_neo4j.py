@@ -184,7 +184,8 @@ def import_to_neo4j(
                     "MATCH (s:Entity {client_id: $client_id, id: $source}), "
                     "(t:Entity {client_id: $client_id, id: $target}) "
                     "CREATE (s)-[r:RELATION {id: $id, relation_type: $relation, confidence: $confidence, "
-                    "source_file: $source_file, context: $context, client_id: $client_id}]->(t) "
+                    "source_file: $source_file, context: $context, audit_verdict: $audit_verdict, "
+                    "client_id: $client_id}]->(t) "
                     "RETURN count(r) AS created",
                     {**row, "source": source, "target": target, "client_id": client_id},
                 )

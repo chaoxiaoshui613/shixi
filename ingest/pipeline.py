@@ -184,6 +184,7 @@ def build_steps(args: argparse.Namespace, client_dir: Path) -> list[Step]:
     term_cmd = [py, "-m", "ingest.term_extraction.orchestrator", "--client-dir", str(client_dir), "--resume"]
     fact_cmd = [py, "-m", "ingest.fact_extraction.orchestrator", "--client-dir", str(client_dir), "--resume"]
     rel_cmd = [py, "-m", "ingest.relation_extraction.orchestrator", "--client-dir", str(client_dir), "--resume"]
+    resolve_conflicts_cmd = [py, "-m", "ingest.conflict_resolution", "--client-dir", str(client_dir)]
     gap_cmd = [py, "-m", "ingest.gap_detection.orchestrator", "--client-dir", str(client_dir), "--resume"]
 
     if ai_execute:
@@ -206,6 +207,7 @@ def build_steps(args: argparse.Namespace, client_dir: Path) -> list[Step]:
         routing_cmd.extend(["--model", args.llm_model])
         fact_cmd.extend(["--model", args.llm_model])
         rel_cmd.extend(["--model", args.llm_model])
+        resolve_conflicts_cmd.extend(["--model", args.llm_model])
         gap_cmd.extend(["--model", args.llm_model])
 
     merge_cmd = [py, "-m", "ingest.kg_construction.merge_and_export", "--client-dir", str(client_dir)]
@@ -279,11 +281,15 @@ def build_steps(args: argparse.Namespace, client_dir: Path) -> list[Step]:
     if args.rag_rebuild:
         rag_cmd.append("--rebuild")
 
+    ingest_cmd = [py, "-m", "ingest.cli", "--client-dir", str(client_dir)]
+    if args.force:
+        ingest_cmd.append("--force")
+
     steps = [
         Step(
             "ingest",
             "解析 raw_docs 中的 PDF/DOCX/PPTX/XLSX，生成结构化 JSON",
-            [py, "-m", "ingest.cli", "--client-dir", str(client_dir)],
+            ingest_cmd,
             [
                 knowledge / "document_outline.json",
                 knowledge / "ingest_summary.json",
@@ -307,6 +313,7 @@ def build_steps(args: argparse.Namespace, client_dir: Path) -> list[Step]:
         Step("terms", "抽取术语表 term_glossary.json", term_cmd, [knowledge / "term_glossary.json"]),
         Step("facts", "抽取事实三元组并生成 knowledge_graph.json", fact_cmd, [knowledge / "knowledge_graph.json"]),
         Step("relations", "抽取概念关系并合并进 knowledge_graph.json", rel_cmd, [knowledge / "knowledge_graph.json"]),
+        Step("resolve_conflicts", "解决新旧材料之间的实体和属性冲突", resolve_conflicts_cmd, [knowledge / "knowledge_graph.json"]),
         Step("gaps", "检测知识缺口并生成 knowledge_gaps.json", gap_cmd, [knowledge / "knowledge_gaps.json"]),
         Step(
             "fill_gaps",
@@ -380,6 +387,7 @@ _ROUTING_DOWNSTREAM_STEPS = {
     "terms",
     "facts",
     "relations",
+    "resolve_conflicts",
     "gaps",
     "fill_gaps",
     "audit_relations",
@@ -403,7 +411,7 @@ def invalidate_downstream_after_routing(
         state.setdefault("steps", {}).pop(step.name, None)
         invalidated.append(step.name)
 
-        if step.name in {"terms", "facts", "relations", "fill_gaps"} and "--force" not in step.command:
+        if step.name in {"ingest", "terms", "facts", "relations", "fill_gaps"} and "--force" not in step.command:
             step.command.append("--force")
         if step.name == "gaps":
             # Semantic gap cache keys depend on entity clusters, which may have
@@ -513,7 +521,7 @@ def main() -> None:
     parser.add_argument("--input-dir", default=None, help="原始材料目录；会复制支持的文档到 client-dir/raw_docs")
     parser.add_argument("--resume", action="store_true", default=True, help="跳过已成功且输出存在的步骤")
     parser.add_argument("--force", action="store_true", help="不跳过已成功步骤，强制重跑所选范围")
-    pipeline_steps = ["ingest", "validate", "document_routing", "terms", "facts", "relations", "gaps", "fill_gaps", "audit_relations", "repair_relations", "audit_repairs", "merge_export", "neo4j_import", "rag"]
+    pipeline_steps = ["ingest", "validate", "document_routing", "terms", "facts", "relations", "resolve_conflicts", "gaps", "fill_gaps", "audit_relations", "repair_relations", "audit_repairs", "merge_export", "neo4j_import", "rag"]
     parser.add_argument("--from-step", choices=pipeline_steps, help="从指定步骤开始执行")
     parser.add_argument("--only", nargs="+", choices=pipeline_steps, help="只执行指定步骤")
     parser.add_argument("--no-execute-ai", action="store_true", help="只执行确定性解析和校验，不调用 LLM")

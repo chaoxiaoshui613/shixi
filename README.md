@@ -8,8 +8,8 @@
 
 纯 Python 解析管道，无 LLM 参与。将原始文档转化为结构化 JSON。
 
-- 支持格式：.docx, .pdf, .pptx, .xlsx, .md, .png, .jpg, .jpeg
-- MinerU 可作为 PDF/DOCX/PPTX/XLSX/图片 的后端解析器；图片（PNG/JPG/JPEG）自动使用 OCR 模式
+- 支持格式：.docx, .pdf, .pptx, .xlsx, .md, .txt, .png, .jpg, .jpeg
+- MinerU 3.4.5 可作为 PDF/DOCX/PPTX/XLSX/图片 的后端解析器；图片（PNG/JPG/JPEG）自动使用 OCR 模式
 - 输出：text_sections.json, parameters.json, document_outline.json, ingest_summary.json
 
 ### Layer 2: LLM 编排层
@@ -48,30 +48,50 @@ pipeline.py 中的 build_steps 函数定义了以下步骤（按顺序）：
    - 输出: term_glossary.json
    - 关键设计：
      - 自包含 prompt（文档文本内联在 prompt 中）
+     - **标题结构分析 + 主题分组切片**（与 facts/relations 共用逻辑）：
+       - `_analyze_heading_structure()` 先对全文标题做 LLM 分析，判断哪些是主题标题（产品名、公司名、章节主标题），哪些是子标题（产品参数、技术特点等）
+       - LLM 返回 `heading_groups` 映射（主题→子标题列表），而非扁平集合
+       - `_group_by_llm_mapping()` 按映射分组：遇到主题标题切换当前主题，子标题直接归入当前主题（不依赖子标题→主题字典查找，避免重复子标题覆盖）
+       - 子标题渲染时加 `[上下文: {topic}]` 前缀，让 LLM 知道参数属于哪个产品
+       - LLM 不可用时回退到规则：重复出现的标题为子标题、无内容的非重复标题为主题边界
+       - `_is_real_heading()` 过滤被解析器误判的假标题（如 `*单位:mm`）
      - 按 source_file 聚合，再按 --max-chars（默认 2000）自动拆分
      - 超过限制的 part 会递归拆成 subpart
      - 单文档失败不影响 Pipeline 继续执行
      - JSON 恢复处理 reasoning 模型截断输出
-     - `--resume` 跳过已处理文档
+     - `--resume` 跳过已处理文档；`--force` 强制忽略缓存重新调用 LLM
 
 4. **facts**: 抽取事实三元组并生成 knowledge_graph.json
    - 命令: `python -m ingest.fact_extraction.orchestrator --client-dir <dir> --execute --resume`
    - 关键设计：
      - 直接 LLM API 调用（ingest/llm/client.py，零依赖 stdlib only，OpenAI 兼容）
+     - **标题结构分析 + 主题分组切片**（与 terms/relations 共用逻辑）：
+       - 与 terms 阶段相同的 `_analyze_heading_structure()` + `_group_by_llm_mapping()` 逻辑
+       - 子标题加 `[上下文: {topic}]` 前缀，保证 LLM 知道参数属于哪个产品
+       - max_chars 默认 1000，比 terms 更细的粒度
      - 先按 source_file 聚合，渲染 section/paragraph/table 为连续文本
-     - 按 max_chars 粗切为大块
+     - **section 超长拆分**：单个 section 超过 max_chars 时层层递进：
+       1. 整段 ≤ max_chars → 直接返回
+       2. 按 paragraph 累积 → 超限时关闭当前 body_chunk
+       3. 单个 paragraph 仍超限 → `_split_text()` 按行→句子→硬切
+       4. `_merge_overlap()` → 前一个 chunk 尾部 80 字作为"上文：…"前缀加入下一个 chunk
      - 每个 chunk 只匹配当前片段中出现的术语作为 subject 候选
      - **主体实体自动注入**：`_detect_primary_entity()` 通过文档频率×5 + 中文名含"公司"+10 等评分自动识别客户公司实体，即使文档未显式提及公司名也强制注入到实体列表中，使使命/愿景/价值观等隐含属性能关联到公司
      - **实体池锁定**：术语阶段为唯一实体入口；事实阶段不可创建新实体，仅允许为显式联系方式（如"咨询热线:400-999-8488"）创建 contact 实体
      - `term_glossary.json` 作为纯术语快照保留，事实/关系阶段不覆写
      - 失败的 chunk 递归拆小重试（深度限制 3 层）
-     - 断点续跑：.fact.response.json 缓存，--resume 跳过已处理
+     - 断点续跑：.fact.response.json 缓存，--resume 跳过已处理；--force 忽略缓存重新调用 LLM
 
 5. **relations**: 抽取概念关系并合并进 knowledge_graph.json
    - 命令: `python -m ingest.relation_extraction.orchestrator --client-dir <dir> --execute --resume`
    - 6 种关系类型：is_a, depends_on, enhances, competes_with, synonym_of, part_of
-   - 和 facts 一样按文档聚合 + 粗切 + 递归拆小
+   - **标题结构分析 + 主题分组切片**（与 terms/facts 共用逻辑）：
+     - 与 terms/facts 阶段相同的 `_analyze_heading_structure()` + `_group_by_llm_mapping()` 逻辑
+     - 子标题加 `[上下文: {topic}]` 前缀
+     - max_chars 默认 1000（CLI 可覆盖到 4000）
+   - section 超长拆分 + 80 字 overlap + 递归拆小（与 facts 相同）
    - 少于两个实体的 chunk 直接跳过
+   - 断点续跑：.relation.response.json 缓存，--resume 跳过已处理；--force 忽略缓存重新调用 LLM
 
 6. **gaps**: 检测知识缺口并生成 knowledge_gaps.json
    - 命令: `python -m ingest.gap_detection.orchestrator --client-dir <dir>`
@@ -125,6 +145,70 @@ pipeline.py 中的 build_steps 函数定义了以下步骤（按顺序）：
     - 按客户隔离（collection 名随客户目录名生成）
     - 支持整库重建和增量复用
 
+## 标题结构分析与切片逻辑
+
+terms/facts/relations 三个抽取阶段共用同一套标题分析和切片逻辑，确保 LLM 在处理每个 chunk 时能正确理解内容归属关系。
+
+### 为什么需要标题分析
+
+MinerU 和其他解析器提取文本时，所有标题通常被压平成同一 `level`（如 `level=2`），丢失了层级关系。例如产品手册中"E101一体式电涡流传感器"（主题标题）和"产品参数"（子标题）都是 level=2，但它们的语义层级不同。标题分析通过 LLM 或规则恢复这种层级关系。
+
+### 流程
+
+```
+按 source_file 分组
+    ↓
+_analyze_heading_structure()  ← 对全文标题做整体分析
+    ├─ LLM 路径（优先）：_llm_classify_topic_headings()
+    │   - 把标题列表 + 段落数/表格行数 发给 LLM
+    │   - LLM 返回 heading_groups 映射：[{"topic": "产品A", "subheadings": ["产品参数", "技术特点"]}]
+    │   - prompt 要求：大多数标题只有少数是主题标题；带层级编号的标题（如 3.1）通常是子标题
+    │   - 有缓存避免重复调用
+    └─ 规则回退（LLM 不可用时）：
+        - _detect_recurring_headings()：出现 ≥2 次的标题是子标题
+        - _is_real_heading()：过滤假标题（如 `*单位:mm`）
+        - 无内容的非重复标题是主题边界
+    ↓
+_group_by_llm_mapping()  ← 按映射分组
+    - 遇到主题标题 → 切换当前主题，主题标题 section 加入新分组
+    - 遇到子标题 → 归入当前主题（不查字典，避免重复子标题覆盖）
+    - 孤儿子标题（主题标题之前）→ 查 sub_to_topic 映射尝试归属
+    ↓
+_build_doc_chunks()  ← 按分组渲染并累积
+    - 子标题渲染时加 [上下文: {topic}] 前缀
+    - 累积到 max_chars 时关闭 chunk
+    ↓
+_section_chunks()  ← section 超长时拆分
+    1. 整段 ≤ max_chars → 直接返回
+    2. 按 paragraph 累积 → 超限时关闭
+    3. 单个 paragraph 仍超限 → _split_text()：按行→句子→硬切
+    4. _merge_overlap() → 前 chunk 尾部 80 字作为"上文：…"前缀
+```
+
+### 各阶段参数对比
+
+| 参数 | term_extraction | fact_extraction | relation_extraction |
+|------|----------------|----------------|-------------------|
+| 标题结构分析 | ✅ LLM + 规则回退 | ✅ LLM + 规则回退 | ✅ LLM + 规则回退 |
+| max_chars | 2000 | 1000 | 1000（CLI 可覆盖到 4000） |
+| overlap_chars | 无 | 80 | 80 |
+| 递归拆小深度 | ≤2 | ≤3 | ≤3 |
+| 拆小后过滤 | 无 | 无 | 实体<2 的子 chunk 丢弃 |
+
+### 上下文传递机制
+
+| 场景 | 机制 |
+|------|------|
+| 同一 section 超长拆分 | 80 字 overlap："上文：…"前缀 |
+| 同主题组内子标题 | `[上下文: E101一体式电涡流传感器]` 前缀 |
+| 不同主题组之间 | 无 overlap（合理，不同产品间不需要衔接） |
+
+### `--force` 与缓存
+
+- `--resume` 单独使用：复用 `.response.json` 缓存文件，跳过已处理的 chunk
+- `--force`：不仅让 pipeline 不跳过步骤，还让 term/fact/relation 三个模块忽略缓存文件，强制重新调用 LLM
+- 适用于修改了 system prompt 或标题分析逻辑后需要重新生成所有响应的场景
+
 ## Agent Supervisor 模式（ingest.agent）
 
 除了直接运行 pipeline，还提供了一个 Supervisor Agent，可以自动诊断失败、安全重试、甚至调用外部 AI 工具修复代码问题。
@@ -156,8 +240,10 @@ ingest/
 ├── section_text.py             # section/表格渲染为文本的辅助函数
 ├── entity_resolution.py        # 实体解析（别名提取、ID规范化、引用解析）
 ├── extraction_input.py         # 抽取输入准备
+├── conflict_resolution.py      # 增量更新冲突解决（确定性边冲突 + LLM 语义冲突检测）
+├── incremental_update.py       # 增量更新编排器（新文档解析 → resume 抽取 → 冲突解决 → 全图重分析）
 ├── pipeline.py                 # 端到端 pipeline 编排器
-├── document_routing/           # 文档路由分发
+├── document_routing/           # 文档路由分发（full/brief 模式，LLM 判断文档是否需摘要）
 ├── parsers/
 │   ├── __init__.py             # 解析器注册 + MinerU 集成
 │   ├── docx_parser.py          # .docx 解析（python-docx）
@@ -165,6 +251,7 @@ ingest/
 │   ├── pptx_parser.py          # .pptx 解析（python-pptx）
 │   ├── xlsx_parser.py          # .xlsx 解析（openpyxl）
 │   ├── md_parser.py            # .md/.markdown 解析
+│   ├── txt_parser.py           # .txt 解析（纯文本透传为单个 section）
 │   └── mineru_adapter.py       # MinerU 后端适配器
 ├── term_extraction/            # Phase: 术语抽取
 │   ├── models.py               # Term, Glossary 数据类
@@ -219,6 +306,7 @@ ingest/
 
 clients/{name}/
 ├── raw_docs/                  # 源文档
+├── manual_updates/            # 增量更新用（新文档放这里，自动复制到 raw_docs）
 └── knowledge/                 # 结构化输出
     ├── document_outline.json
     ├── ingest_summary.json
@@ -275,14 +363,22 @@ crawl_web/                       # 网页爬取与报告生成
 ├── crawl_report.py              # 爬取报告生成器
 └── reports_md/                  # 爬取报告 Markdown 输出
 
-docker/                          # Docker 容器化部署
-├── neo4j-mcp/                   # 官方 Neo4j MCP 容器
-├── doc2geo-mcp/                 # doc2geo MCP 容器
-├── crawl-mcp/                   # 爬取数据 MCP 容器
-├── visualization/               # 可视化服务容器
-├── attu/                        # Attu 容器（使用官方镜像）
-├── docker-compose.yml           # 统一编排
+combined_mcp/                     # 合并 MCP 服务（单进程 9 工具，共享 Neo4j/Milvus/BGE 连接）
+├── server.py                    # FastMCP 服务端（get_schema, read/write_cypher, list_clients, get_client_summary, query_kg, search_rag, search_crawl, list_crawl）
+└── requirements.txt
+
+docker-build/                     # Docker 单容器部署（MCP :8500 + 可视化 :8501）
+├── server.py                    # 合并 MCP 服务（11 工具，含 insert/delete/export/count_rag）
+├── visualization.py             # 知识图谱可视化 FastAPI 后端
+├── kg_viewer.html               # D3.js 图谱前端页面
+├── start.sh                     # 容器启动脚本（同时启动 MCP + 可视化）
+├── Dockerfile                   # 镜像构建文件（python:3.14-slim，离线 wheel 安装）
+├── docker-compose.yml           # Docker Compose 编排
+├── wheels/                      # 预下载的 wheel 包（内网离线安装）
 └── README.md                    # Docker 部署说明
+
+doc2geo-versioned-update/        # 知识图谱版本化变更日志（delta 操作审计追踪）
+└── logs/                        # 按日期记录的 KG 变更操作（如删除产品线节点）
 
 configs/                         # 配置文件
 docs/                            # 项目文档
@@ -296,7 +392,25 @@ sources/                         # 原始材料源目录
 - 包管理：`uv` 或 `pip`
 - 依赖：见 requirements.txt
 - 外部服务：Neo4j 5.x, Milvus 2.x
+- MinerU 服务：3.4.5，部署于 svr187（双 GTX 1070 Ti GPU 加速）
 - Embedding 模型：BAAI/bge-base-zh
+
+### MinerU 服务详情
+
+- 版本：MinerU 3.4.5
+- 部署：svr187（192.168.77.187），双 GTX 1070 Ti GPU 加速
+- API 端点：`http://192.168.77.187:8001/file_parse`（nginx 负载均衡，双副本 :8003 和 :8004）
+- 健康检查：`GET http://192.168.77.187:8001/health`
+- Swagger 文档：`http://192.168.77.187:8001/docs`
+- 调用模式：
+  - 同步模式：`POST /file_parse` 等待解析完成
+  - 异步模式：`POST /tasks` 适用于大文档
+- 大文档建议：≤50 页直接提交；>50 页客户端分片提交（每片 20-50 页）
+- 重试策略：
+  - HTTP 409（任务失败，如 CUDA OOM）和 5xx 错误：延迟 45s 重试，最多 3 次
+  - HTTP 400/422（请求格式错误）不重试
+- 环境变量：`DOC2GEO_MINERU_RETRIES`（默认 3）、`DOC2GEO_MINERU_RETRY_DELAY`（默认 45）
+- 注：10.0.0.15 为 VPN 内网 IP，192.168.77.187 为同一台机器的局域网地址
 
 ## 一键执行完整流程
 
@@ -335,6 +449,9 @@ DOC2GEO_API_KEY=...
 DOC2GEO_MODEL=...
 DOC2GEO_USE_MINERU=required
 DOC2GEO_MINERU_COMMAND=mineru
+DOC2GEO_MINERU_API_URL=http://192.168.77.187:8001
+DOC2GEO_MINERU_RETRIES=3
+DOC2GEO_MINERU_RETRY_DELAY=45
 DOC2GEO_MILVUS_HOST=192.168.77.187
 DOC2GEO_MILVUS_PORT=19530
 DOC2GEO_RAG_REBUILD=false
@@ -387,12 +504,61 @@ python -m ingest.pipeline --no-execute-ai
 - `--skip-gaps`：不生成知识缺口报告
 - `--structural-gaps-only`：只做零成本的结构性缺口检测
 - `DOC2GEO_USE_MINERU=required`：PDF/DOCX/PPTX/XLSX/图片优先使用 MinerU 后端解析（图片自动 OCR 模式）；MD 继续使用内置 parser
+- `DOC2GEO_MINERU_API_URL`：MinerU API 地址（默认 `http://192.168.77.187:8001`）
+- `DOC2GEO_MINERU_RETRIES`：MinerU HTTP 409/5xx 错误重试次数（默认 3）
+- `DOC2GEO_MINERU_RETRY_DELAY`：MinerU 重试间隔秒数（默认 45）
 - `--collection my_collection`：覆盖默认的 `{client}_rag` Milvus collection 名称
 - `--rag-rebuild`：删除已有 Milvus Collection 后从零构建
 - `DOC2GEO_IMPORT_NEO4J=true`：启用 Neo4j 导入
 - `DOC2GEO_FILL_GAPS=true`：启用缺口补齐
 - `DOC2GEO_AUDIT_RELATIONS=true`：启用关系审计
 - `--filter-reject`：导出 CSV 时过滤被关系审计拒绝的边（审计拒绝边现在默认不导出）
+
+## 增量更新：新增公司材料
+
+当客户已有知识图谱，只需追加新文档时，使用增量更新流程。无需重跑全部文件，只处理新文档，下游步骤基于完整图谱重新分析。
+
+### 操作步骤
+
+1. 将新文档放入 `clients/{name}/manual_updates/` 目录：
+
+```
+clients/{name}/
+├── raw_docs/              # 已有文档（保持不动）
+│   └── 旧文件...
+├── manual_updates/        # 新增文档放这里
+│   ├── 新文件A.pdf
+│   └── 新文件B.docx
+└── knowledge/            # 已有知识图谱
+```
+
+2. 执行增量更新命令（自动读取 `.env` 配置）：
+
+```powershell
+python -m ingest.incremental_update
+# 或指定客户目录
+python -m ingest.incremental_update --client-dir clients/huanwei8_28
+```
+
+### 各步骤处理方式
+
+| 步骤 | 旧文件 | 新文件 |
+|------|--------|--------|
+| ingest | 跳过（已在 json 中） | MinerU 解析，追加到 text_sections.json |
+| validate | 跳过 | ✅ 校验新段落 |
+| terms | 跳过（有 prompt 缓存） | ✅ LLM 提取术语 |
+| facts | 跳过（有 .fact.response.json 缓存） | ✅ LLM 提取三元组 |
+| relations | 跳过（有 .relation.response.json 缓存） | ✅ LLM 提取关系 |
+| gaps | ✅ 基于完整图谱重新分析 | — |
+| fill_gaps | ✅ 重新补齐 | — |
+| audit_relations | ✅ 重新审核 | — |
+| merge_export | ✅ 重新导出 CSV | — |
+| neo4j_import | ✅ 重新导入 Neo4j | — |
+| rag | ✅ 重建 Milvus | — |
+
+> **原理**：`manual_updates/` 中的文件会被复制到 `raw_docs/`，ingest 步骤自动跳过已解析的文件（按文件名检测），只解析新文件并追加到 `text_sections.json`。下游 terms/facts/relations 使用 `--resume` 模式跳过已有缓存的旧文件。gaps 及之后步骤基于完整数据重新运行。
+>
+> **`--force` 与缓存**：`--force` 不仅让 pipeline 不跳过已成功步骤，还会让 term/fact/relation 三个模块**忽略 `.response.json` 缓存文件，强制重新调用 LLM**。适用于修改了 system prompt 或标题分析逻辑后需要重新生成所有响应的场景。`--resume` 单独使用时复用缓存。
 
 ### Agent Supervisor 模式
 
@@ -408,6 +574,159 @@ python -m ingest.agent --client-dir clients/baishan --use-llm-diagnosis
 
 # 传递额外 pipeline 参数
 python -m ingest.agent --client-dir clients/baishan -- --fill-gaps --audit-relations
+```
+
+#### 外部修复工具环境搭建
+
+Agent Supervisor 在 `auto` 模式下可以调用外部 AI 编码工具自动修复代码问题。两种后端都需要 Node.js 环境。
+
+**1. 安装 Node.js（前置依赖）**
+
+Pi Agent（通过 npx 运行）和 Claude CLI（通过 npm 安装）都依赖 Node.js：
+
+```powershell
+# 验证安装
+node --version   # 需要 v18+
+npm --version
+```
+
+如遇 npm 全局安装权限错误（EACCES），配置 npm 全局目录到用户目录：
+
+```powershell
+mkdir "$env:APPDATA\npm"
+npm config set prefix "$env:APPDATA\npm"
+# 将 %APPDATA%\npm 加入系统 PATH
+```
+
+**2. 安装 Claude Code CLI**
+
+```powershell
+npm install -g @anthropic-ai/claude-code
+
+# 验证
+claude -p "hello"
+```
+
+安装后需要认证：通过 API Key 或兼容代理登录。`repair.py` 会自动在 `%APPDATA%\npm`、`C:\Program Files\nodejs` 等目录搜索 `claude.cmd`。
+
+**3. 配置 Pi Agent**
+
+Pi Agent 不需要全局安装，通过 npx 拉起。但需要创建 provider 配置文件：
+
+```powershell
+# 创建配置目录
+mkdir "$env:USERPROFILE\.pi\agent" -Force
+
+# 创建 models.json（配置 doc2geo provider）
+```
+
+`~/.pi/agent/models.json` 内容：
+
+```json
+{
+  "providers": {
+    "doc2geo": {
+      "baseUrl": "http://192.168.77.99:3000/v1",
+      "api": "openai-completions",
+      "apiKey": "sk-xxx",
+      "authHeader": true,
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": false
+      },
+      "models": [
+        {
+          "id": "deepseek-v4-flash",
+          "name": "doc2geo deepseek-v4-flash",
+          "reasoning": false,
+          "input": ["text"],
+          "contextWindow": 128000,
+          "maxTokens": 8192,
+          "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
+        }
+      ]
+    }
+  }
+}
+```
+
+> **关键**：`compat.supportsReasoningEffort: false` 和 `reasoning: false` 确保不触发思考模式，避免 token 浪费和超时。
+
+验证 Pi Agent：
+
+```powershell
+npx -y @earendil-works/pi-coding-agent --provider doc2geo --model deepseek-v4-flash --thinking off -p "hello"
+```
+
+**4. 已知问题与修复**
+
+`repair.py` 中已内置以下修复，无需手动处理：
+
+| 问题 | 原因 | 代码中的修复 |
+|------|------|-------------|
+| `npx` not found | Node.js 不在 PATH 中 | `_resolve_pi_command()` 搜索 3 个目录：`%APPDATA%\npm`、`C:\Program Files\nodejs`、TRAE SOLO CN 的 node 目录 |
+| Pi 调用超时 | 思考模式消耗 token | 自动注入 `--thinking off` 到 pi_args |
+| Dashscope API 不兼容 | env 注入 OPENAI_* 覆盖 Pi 自身配置 | `_pi_env()` 检测到 `--provider` 或 models.json 时不注入 OPENAI_* 变量 |
+
+#### 外部修复工具配置
+
+环境搭建完成后，通过 `.env` 配置参数：
+
+**选择后端：**
+
+| 环境变量 | 值 | 说明 |
+|----------|-----|------|
+| `DOC2GEO_AGENT_REPAIR_BACKEND` | `pi` 或 `claude` | 选择使用哪个外部修复工具 |
+| `DOC2GEO_AGENT_ALLOW_PI` | `true`/`false` | 是否允许调用 Pi Agent |
+| `DOC2GEO_AGENT_ALLOW_CLAUDE` | `true`/`false` | 是否允许调用 Claude CLI |
+
+> 只有选中的 backend 且对应 allow=true 时才会真正调用。例如用 Pi：`REPAIR_BACKEND=pi` + `ALLOW_PI=true` + `ALLOW_CLAUDE=false`。
+
+**Pi Agent 配置：**
+
+```dotenv
+# 启动命令：用 npx 拉起 pi-coding-agent（本机未全局安装 pi 时推荐）
+DOC2GEO_AGENT_PI_COMMAND=npx
+
+# 固定参数：--provider doc2geo 让 Pi 用自己的 models.json 配置，
+# 避免注入 OPENAI_* 环境变量导致 Dashscope 等不兼容 API 超时
+DOC2GEO_AGENT_PI_ARGS=-y @earendil-works/pi-coding-agent --provider doc2geo --model deepseek-v4-flash -p
+
+# 单次修复超时（秒），复杂代码修复可能需要几分钟
+DOC2GEO_AGENT_PI_TIMEOUT_S=3600
+
+# Pi 专用的 API 配置（不配置则复用主 pipeline 的 DOC2GEO_API_* 变量）
+DOC2GEO_AGENT_PI_API_URL=http://192.168.77.99:3000
+DOC2GEO_AGENT_PI_API_KEY=sk-xxx
+DOC2GEO_AGENT_PI_MODEL=deepseek-v4-flash
+```
+
+> **关键设计**：`repair.py` 的 `_pi_env()` 方法会检测 Pi 是否有自己的 provider 配置（`~/.pi/agent/models.json`）或 pi_args 中是否指定了 `--provider`。如果是，则不注入 `OPENAI_*` 环境变量，避免与 Pi 自身配置冲突导致 API 超时。另外，`--thinking off` 会自动注入到 pi_args 中，防止思考模式消耗过多 token 导致超时。
+
+**Claude Code CLI 配置：**
+
+```dotenv
+# 要求本机能运行 `claude -p "hello"`
+DOC2GEO_AGENT_CLAUDE_COMMAND=claude
+
+# 非交互调用参数
+DOC2GEO_AGENT_CLAUDE_ARGS=-p --permission-mode auto --verbose
+
+# 单次修复超时（秒）
+DOC2GEO_AGENT_CLAUDE_TIMEOUT_S=1800
+```
+
+**其他 Agent 配置：**
+
+```dotenv
+# 运行模式：observe（只观察）/ safe（安全重试）/ auto（允许自动修复）
+DOC2GEO_AGENT_MODE=auto
+
+# 最多尝试几轮（每轮 = 运行 pipeline → 诊断 → 调用修复工具 → 从失败步骤继续）
+DOC2GEO_AGENT_MAX_ROUNDS=3
+
+# 临时错误重试间隔（秒）
+DOC2GEO_AGENT_RETRY_DELAY=30
 ```
 
 ### 测试 Milvus RAG 检索效果
@@ -460,17 +779,14 @@ python -m ingest.rag_build.test_rag
 | `knowledge_gaps.json` | 缺口报告 + 客户端问题 | `clients/{name}/knowledge/` |
 | `entities.csv` | 导出实体 CSV（id, name, type, observations） | `clients/{name}/knowledge/import/` |
 | `edges.csv` | 导出关系 CSV（id, source, relation, target, confidence, source_file, context, audit_verdict） | `clients/{name}/knowledge/import/` |
-| `topic.txt` | 用户输入的摘要，用于文章生成 | 项目根目录 |
-| `original_article.txt` | 原文，用于评估比对 | 项目根目录 |
-| `article_output.txt` | 知识图谱生成的文章 | 项目根目录 |
-| `evaluation.txt` | 评估报告 | 项目根目录 |
 
 ### 根目录工具脚本
 
 | 脚本 | 说明 | 运行方式 |
 |------|------|----------|
 | `article_generator/generate.py` | 提示词 + MCP 知识图谱工具，DeepSeek 自主调用生成文章 | `python article_generator/generate.py -p prompt.md --client-id <cid>` |
-| `mcp_server/server.py` | doc2geo MCP 服务端（RAG + KG 查询） | `python mcp_server/server.py --transport sse --port 8244` |
+| `combined_mcp/server.py` | 合并 MCP 服务（9 工具，单端口：Neo4j Cypher + KG 查询 + RAG 检索 + 爬取数据检索） | `python combined_mcp/server.py --transport sse --port 8210` |
+| `mcp_server/server.py` | doc2geo MCP 服务端（RAG + KG 查询，独立部署） | `python mcp_server/server.py --transport sse --port 8244` |
 | `crawl_mcp_server.py` | 爬取数据 MCP 服务（混合检索：向量 + BM25） | `python crawl_mcp_server.py --transport sse --port 8266` |
 | `import_crawl.py` | 爬取数据导入 Milvus 向量数据库 | `python import_crawl.py import --base-dir <dir> --company <name>` |
 | `test_crawl_mcp.py` | 爬取数据 MCP 本地测试脚本 | `python test_crawl_mcp.py` |
@@ -481,21 +797,22 @@ python -m ingest.rag_build.test_rag
 
 ### Docker 部署
 
-所有 MCP 服务和可视化工具已封装为 Docker 容器，配置在 `docker/` 目录下：
+单容器同时提供 MCP 服务（:8500）和知识图谱可视化（:8501），配置在 `docker-build/` 目录下：
 
 ```bash
-# 构建并启动全部服务
-docker compose -f docker/docker-compose.yml build
-docker compose -f docker/docker-compose.yml up -d
+# 构建并启动
+docker compose -f docker-build/docker-compose.yml up -d --build
 
 # 查看日志
-docker compose -f docker/docker-compose.yml logs -f
+docker logs -f geo-neo4j-rag-mcp
 
 # 停止
-docker compose -f docker/docker-compose.yml down
+docker compose -f docker-build/docker-compose.yml down
 ```
 
-详见 [docker/README.md](docker/README.md)。
+> Docker 容器使用离线 wheel 安装 + HuggingFace 离线模式，适合内网部署。容器启动时预加载 BGE 模型，避免 `search_rag` 首次调用超时。
+
+详见 [docker-build/README.md](docker-build/README.md)。
 
 ## 重要约束
 
@@ -522,44 +839,45 @@ docker compose -f docker/docker-compose.yml down
 
 服务器端运行以下 MCP 服务和工具，供 WorkBuddy/Codex 等客户端连接使用。
 
-| 服务 | 端口 | 传输方式 | 端点 URL | 说明 | 启动命令 |
-|------|------|----------|----------|------|----------|
-| 官方 Neo4j MCP | 8234 | HTTP | `http://192.168.77.187:8234/mcp` | 知识图谱 Cypher 查询（`read-cypher` 工具） | `NEO4J_TRANSPORT_MODE=http NEO4J_MCP_HTTP_HOST=0.0.0.0 NEO4J_MCP_HTTP_PORT=8234 python -m neo4j_mcp_server --neo4j-uri bolt://192.168.77.187:7687` |
-| doc2geo MCP | 8244 | SSE | `http://192.168.77.187:8244/sse` | 原始文档 RAG 向量检索 + 知识图谱关键词查询（`search_rag`、`query_kg`、`list_clients` 工具） | `python server.py --transport sse --port 8244` |
-| 爬取数据 MCP | 8266 | SSE | `http://192.168.77.187:8266/sse` | AI 模型爬取数据混合检索（`search_crawl`、`list_crawl` 工具） | `python crawl_mcp_server.py --transport sse --port 8266` |
-| 可视化 | 8222 | HTTP | `http://192.168.77.187:8222` | 知识图谱 D3.js 可视化界面（支持网页选择/删除 client） | `python -m ingest.kg_construction.visualization --password <pwd>` |
-| Attu | 8250 | HTTP | `http://192.168.77.187:8250` | Milvus 可视化管理界面 | `HOST=0.0.0.0 PORT=8250 ATTU_DATA_DIR=$(pwd)/attu_data ./bin/attu-server` |
+有两种部署模式：
+
+- **Docker 部署**：单容器同时提供合并 MCP（:8500）和可视化（:8501），适合内网离线环境
+| Docker 合并 MCP | 8500 | SSE | `http://192.168.77.187:8500/sse` | 11 工具单容器（含 RAG 写入/删除/导出/统计），离线 wheel + 预加载 BGE | `docker compose -f docker-build/docker-compose.yml up -d` |
+| Docker 可视化 | 8501 | HTTP | `http://192.168.77.187:8501` | 知识图谱 D3.js 可视化界面（与 MCP 同容器） | 同上，`start.sh` 同时启动 |
 
 #### MCP 客户端配置示例
 
-在 WorkBuddy/Codex 中配置多 MCP 连接：
+在 WorkBuddy/Codex 中配置 MCP 连接。使用合并 MCP 只需配置一个服务即可访问全部工具：
 
 ```json
 {
   "mcpServers": {
-    "neo4j": {
-      "transport": "http",
-      "url": "http://192.168.77.187:8234/mcp",
-      "headers": {
-        "Authorization": "Basic <base64编码>"
-      }
-    },
     "doc2geo": {
       "transport": "sse",
-      "url": "http://192.168.77.187:8244/sse"
-    },
-    "crawl-search": {
-      "transport": "sse",
-      "url": "http://192.168.77.187:8266/sse"
+      "url": "http://192.168.77.187:8210/sse"
     }
   }
 }
 ```
 
+
 #### 各 MCP 可用工具
 
 | MCP 服务 | 工具 | 说明 |
 |----------|------|------|
+| 合并 MCP / Docker MCP | `get_schema` | 获取数据库 schema（标签/关系类型/属性） |
+| 合并 MCP / Docker MCP | `read_cypher` | 执行只读 Cypher 查询 |
+| 合并 MCP / Docker MCP | `write_cypher` | 执行写入 Cypher 查询（可设 `NEO4J_READ_ONLY=true` 禁用） |
+| 合并 MCP / Docker MCP | `list_clients` | 列出所有客户知识图谱 |
+| 合并 MCP / Docker MCP | `get_client_summary` | 客户知识图谱统计概览 |
+| 合并 MCP / Docker MCP | `query_kg` | 按关键词查询知识图谱实体和关系 |
+| 合并 MCP / Docker MCP | `search_rag` | 语义搜索原始文档向量库（返回 chunk id） |
+| Docker MCP | `insert_rag` | 批量插入 RAG chunk（自动建库 + upsert 去重） |
+| Docker MCP | `delete_rag` | 删除 RAG 数据（按 id/来源/关键词/表达式） |
+| Docker MCP | `export_rag` | 导出 RAG 全部 chunk（含 id、text、entities） |
+| Docker MCP | `count_rag` | RAG 条数统计 + source_file 分布 |
+| 合并 MCP | `search_crawl` | 混合检索（向量+BM25）爬取数据，支持按模型/日期过滤 |
+| 合并 MCP | `list_crawl` | 列出爬取数据的日期、模型、事实类型分布 |
 | 官方 Neo4j MCP | `read-cypher` | 直接执行 Cypher 查询语句 |
 | doc2geo MCP | `search_rag` | 语义搜索原始文档向量库 |
 | doc2geo MCP | `query_kg` | 关键词查询知识图谱实体和关系 |

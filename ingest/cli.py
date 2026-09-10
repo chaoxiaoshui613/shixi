@@ -46,6 +46,7 @@ def process_client(
     client_dir: str,
     only_file: str | None = None,
     output_dir: str | None = None,
+    force: bool = False,
 ) -> dict:
     client_path = Path(client_dir)
     raw_dir = client_path / "raw_docs"
@@ -77,12 +78,54 @@ def process_client(
             f"No supported files found in {raw_dir} (supported: {set(SUPPORTED.keys())})"
         )
 
+    # --- 增量模式：跳过已解析的文件，只解析新文件 ---
+    import json as _json
+
+    text_sections_path = chunks_dir / "text_sections.json"
+    existing_source_files: set[str] = set()
+    existing_sections: list[dict] = []
+    existing_tables: list[dict] = []
+    existing_outline: dict = {}
+
+    if text_sections_path.exists() and not force:
+        try:
+            existing_sections = _json.loads(text_sections_path.read_text(encoding="utf-8"))
+            existing_source_files = {s["source_file"] for s in existing_sections}
+        except (ValueError, KeyError):
+            pass
+
+    # 读取已有的 parameters.json
+    params_path = chunks_dir / "parameters.json"
+    if params_path.exists():
+        try:
+            existing_tables = _json.loads(params_path.read_text(encoding="utf-8"))
+        except ValueError:
+            pass
+
+    # 读取已有的 document_outline.json
+    outline_path = knowledge_dir / "document_outline.json"
+    if outline_path.exists():
+        try:
+            existing_outline = _json.loads(outline_path.read_text(encoding="utf-8"))
+        except ValueError:
+            pass
+
+    new_files = [f for f in input_files if f.name not in existing_source_files]
+    skipped_count = len(input_files) - len(new_files)
+
     parsed_docs: list[ParsedDoc] = []
     errors = []
 
-    print(f"Found {len(input_files)} file(s) to process\n")
+    if skipped_count > 0:
+        print(f"Found {len(input_files)} file(s), {skipped_count} already parsed, {len(new_files)} new file(s) to process\n")
+    else:
+        print(f"Found {len(input_files)} file(s) to process\n")
 
-    for path in input_files:
+    if not new_files and existing_sections:
+        print("  No new files to process. Skipping ingest.")
+        return
+
+    for path in new_files:
         print(f"  [{path.suffix[1:].upper()}] {path.name} ...", end=" ", flush=True)
         try:
             parsed = parse_one(str(path))
@@ -99,28 +142,39 @@ def process_client(
             errors.append({"file": path.name, "error": str(exc)})
             print(f"{FAIL}: {exc}")
 
-    outline = build_outline(parsed_docs)
-    with open(knowledge_dir / "document_outline.json", "w", encoding="utf-8") as fp:
-        fp.write(to_json(outline, indent=2))
-    print(f"\n  {OK} document_outline.json")
+    # 合并新解析结果到已有数据（追加，不覆盖）
+    new_outline = build_outline(parsed_docs)
+    all_outline: dict
+    if existing_outline:
+        all_outline = {
+            "sections": existing_outline.get("sections", []) + new_outline["sections"],
+            "tables": existing_outline.get("tables", []) + new_outline["tables"],
+            "stats": new_outline["stats"],
+        }
+    else:
+        all_outline = new_outline
+    with open(outline_path, "w", encoding="utf-8") as fp:
+        fp.write(to_json(all_outline, indent=2))
+    print(f"\n  {OK} document_outline.json ({all_outline['stats']['total_sections']} sections)")
 
-    all_tables = []
+    new_tables = []
     for doc in parsed_docs:
         for tbl in doc.tables:
-            all_tables.append({
+            new_tables.append({
                 "source_file": doc.source_file,
                 "headers": tbl.headers,
                 "rows": tbl.rows,
                 "nearest_heading": tbl.nearest_heading,
             })
-    with open(chunks_dir / "parameters.json", "w", encoding="utf-8") as fp:
+    all_tables = existing_tables + new_tables
+    with open(params_path, "w", encoding="utf-8") as fp:
         fp.write(to_json(all_tables, indent=2))
     print(f"  {OK} parameters.json ({len(all_tables)} tables)")
 
-    all_sections = []
+    new_sections = []
     for doc in parsed_docs:
         for sec in doc.sections:
-            all_sections.append({
+            new_sections.append({
                 "source_file": doc.source_file,
                 "heading": sec.heading,
                 "level": sec.level,
@@ -129,17 +183,20 @@ def process_client(
                 "needs_llm_segmentation": sec.needs_llm_segmentation,
                 "tables": [{"headers": t.headers, "rows": t.rows} for t in sec.tables],
             })
-    with open(chunks_dir / "text_sections.json", "w", encoding="utf-8") as fp:
+    all_sections = existing_sections + new_sections
+    with open(text_sections_path, "w", encoding="utf-8") as fp:
         fp.write(to_json(all_sections, indent=2))
-    print(f"  {OK} text_sections.json ({len(all_sections)} sections)")
+    print(f"  {OK} text_sections.json ({len(all_sections)} sections, +{len(new_sections)} new)")
 
     summary = {
         "client_dir": str(client_path),
-        "files_processed": len(parsed_docs),
+        "files_processed": len(new_files),
+        "files_skipped": skipped_count,
         "files_failed": len(errors),
         "errors": errors,
         "total_sections": len(all_sections),
         "total_tables": len(all_tables),
+        "new_sections": len(new_sections),
         "output_files": [
             str(knowledge_dir / "document_outline.json"),
             str(chunks_dir / "parameters.json"),
@@ -166,6 +223,7 @@ def main() -> None:
     parser.add_argument("--file", default=None, help="Parse one source document for testing")
     parser.add_argument("--output-dir", default=None, help="Output directory for parsed JSON")
     parser.add_argument("--validate", action="store_true", help="Run validation on existing output and exit")
+    parser.add_argument("--force", action="store_true", help="Re-parse all files, ignoring existing data")
     args = parser.parse_args()
     load_dotenv(Path(args.env_file).resolve())
 
@@ -180,7 +238,10 @@ def main() -> None:
         output_dir = args.output_dir
         if args.file and output_dir is None:
             output_dir = str(Path(args.client_dir) / "knowledge" / "test_parse")
-        summary = process_client(args.client_dir, only_file=args.file, output_dir=output_dir)
+        summary = process_client(args.client_dir, only_file=args.file, output_dir=output_dir, force=args.force)
+        if summary is None:
+            print("\nDone. 0 file(s) processed.")
+            return
         print(f"\nDone. {summary['files_processed']} file(s) processed.")
         if summary["files_failed"]:
             sys.exit(1)

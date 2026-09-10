@@ -1,0 +1,27 @@
+# doc2geo 版本化变更日志 — 2026-09-07
+
+## 操作
+- 动作: update（补属性/描述）
+- 触发: TAILNTAIL 最小起订量补充 —「最小起订量与客户洽谈磋商时根据实际情况确定，一般是500台起」
+- 指令: /kg-doc2geo-update 更新 tailntail 最小起订量
+
+## 版本
+- 源版本（未动）: tailntail_8_14_1（184 实体 / 333 边；无 RAG collection）
+- 新版本（已就绪）: tailntail_8_14_1_skill_20260907（图谱 version_source='skill', parent_client_id='tailntail_8_14_1'）
+
+## 变更清单
+### 图谱（Neo4j, 仅新版本）
+- update 属性: 「东莞市优普宠爱电子科技有限公司」observations 追加 1 条:
+  `事实证据(has_attribute): 最小起订量一般500台起，具体与客户洽谈确定；证据: 最小起订量与客户洽谈磋商时根据实际情况确定，一般是500台起`
+  （101 → 102 条；防重检查通过，无既有"最小起订量"条目）
+
+### RAG
+- 无（源版本无 RAG collection，TAILNTAIL 为纯图谱客户）
+
+## 校验
+- get_client_summary: 184 实体 / 333 边，与源一致；无新增孤立节点
+- query_kg / python 直读确认新条目已写入并可检索
+
+## 备注
+- observations 为 JSON 数组字符串存储，追加用 python 直连 Neo4j(bolt://192.168.77.187:7687) 精确解析-追加-写回
+- 本机 HTTP_PROXY=127.0.0.1:10808 会干扰 pymilvus/neo4j gRPC 直连，需 env -u 清除代理变量

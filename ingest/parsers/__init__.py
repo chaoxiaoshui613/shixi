@@ -7,6 +7,7 @@ SUPPORTED = {
     ".xlsx": "ingest.parsers.xlsx_parser",
     ".md": "ingest.parsers.md_parser",
     ".markdown": "ingest.parsers.md_parser",
+    ".txt": "ingest.parsers.txt_parser",
     ".png": "ingest.parsers.mineru_adapter",
     ".jpg": "ingest.parsers.mineru_adapter",
     ".jpeg": "ingest.parsers.mineru_adapter",

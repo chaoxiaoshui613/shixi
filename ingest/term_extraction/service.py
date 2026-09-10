@@ -157,7 +157,13 @@ _CONTACT_ENDPOINT_RE = re.compile(
 )
 _CONTACT_LABEL_RE = re.compile(
     r"(?:热线|电话|手机|邮箱|邮件|客服|咨询|联络|联系|官网|网址|"
-    r"hotline|phone|mobile|email|e-mail|website|web)",
+    r"地址|住址|办公地址|公司地址|注册地址|备案|"
+    r"hotline|phone|mobile|email|e-mail|website|web|"
+    r"address|registration|filing)",
+    re.IGNORECASE,
+)
+_CONTACT_SECTION_RE = re.compile(
+    r"(?:联系我们|联系方式|联络我们|contact|about\s*us|about\s*company)",
     re.IGNORECASE,
 )
 
@@ -345,7 +351,9 @@ def is_public_contact_endpoint(text: str) -> bool:
     return _is_contact_endpoint(text)
 
 
-def _parse_contact_endpoint(text: str) -> tuple[str, str] | None:
+def _parse_contact_endpoint(
+    text: str, skip_label_check: bool = False
+) -> tuple[str, str] | None:
     """Return a normalized contact label/value pair when ``text`` is explicit."""
     raw = unicodedata.normalize("NFKC", str(text or "")).strip()
     match = re.fullmatch(
@@ -354,13 +362,18 @@ def _parse_contact_endpoint(text: str) -> tuple[str, str] | None:
         flags=re.IGNORECASE,
     )
     if not match:
-        return None
+        match = re.fullmatch(
+            r"(?P<label>[^:\n]{1,48})[\uFF1A:]\s*(?P<value>\S.{1,120})",
+            raw,
+        )
+        if not match:
+            return None
 
     label = re.sub(r"^[\s\-•·]+", "", match.group("label")).strip()
     value = match.group("value").strip().rstrip("，,；;。")
     if not label or not value:
         return None
-    if not _CONTACT_LABEL_RE.search(label):
+    if not skip_label_check and not _CONTACT_LABEL_RE.search(label):
         return None
     return _display_term_text(label), value
 
@@ -410,8 +423,8 @@ def _display_contact_value(value: str) -> str:
     return value.rstrip("，,；;。")
 
 
-def _canonical_contact_name(text: str) -> str:
-    endpoint = _parse_contact_endpoint(text)
+def _canonical_contact_name(text: str, skip_label_check: bool = False) -> str:
+    endpoint = _parse_contact_endpoint(text, skip_label_check=skip_label_check)
     if endpoint:
         label, value = endpoint
         return f"{label}:{_display_contact_value(value)}"
@@ -429,7 +442,8 @@ def _is_contact_label(text: str, category: str = "") -> bool:
 
 def _contact_identity(text: str, category: str = "") -> tuple[str, str, str] | None:
     """Return ``(group_key, label, value)`` for contact-specific deduplication."""
-    endpoint = _parse_contact_endpoint(text)
+    is_contact = _normalize_category(category) == "contact"
+    endpoint = _parse_contact_endpoint(text, skip_label_check=is_contact)
     if endpoint:
         label, value = endpoint
         return f"value:{_normalize_contact_value(value)}", label, value
@@ -542,25 +556,35 @@ def extract_contact_terms_from_sections(
     text_sections_path: str,
     exclude_sources: set[str] | None = None,
 ) -> list[dict]:
-    """Recover explicit ``label: value`` contact endpoints from parsed source text.
+    """Recover contact endpoints from parsed source text using context-based detection.
 
-    Contact endpoints are allowed glossary entities, but they are easy for an LLM
-    to omit when they appear in a footer or at the end of a long document. This
-    deterministic recovery keeps the term stage complete without turning general
-    prose into entities.
+    Two-tier strategy:
+    1. In contact sections (联系我们/联系方式/Contact), extract ALL ``label: value``
+       pairs — no label or value format whitelist. Any new contact type (微信, QQ,
+       邮编, etc.) is automatically caught.
+    2. In non-contact sections, only extract phone/email/URL endpoints via strict
+       value-pattern matching to avoid false positives in general prose.
     """
     data = json.loads(Path(text_sections_path).read_text(encoding="utf-8"))
     recovered: list[dict] = []
     seen: set[tuple[str, str]] = set()
-    endpoint_re = re.compile(
+    strict_labels: set[str] = set()
+    strict_re = re.compile(
         rf"(?P<label>[^:\n\-]{{1,48}})[\uFF1A:]\s*"
         rf"(?P<value>{_CONTACT_VALUE_PATTERN})",
+        re.IGNORECASE,
+    )
+    broad_re = re.compile(
+        r"(?P<label>[^\s:\n\-]{1,12})[\uFF1A:]\s*"
+        r"(?P<value>[^\n\-]{2,120})",
         re.IGNORECASE,
     )
     for section in data:
         source = str(section.get("source_file", "unknown"))
         if exclude_sources and source in exclude_sources:
             continue
+        heading = str(section.get("heading", ""))
+        is_contact_section = bool(_CONTACT_SECTION_RE.search(heading))
         paragraphs = section.get("paragraphs", []) or []
         blocks: list[str] = []
         for paragraph in paragraphs:
@@ -574,7 +598,7 @@ def extract_contact_terms_from_sections(
                 blocks.append("：".join(str(cell) for cell in (row or [])))
         for block in blocks:
             text = unicodedata.normalize("NFKC", str(block or ""))
-            for match in endpoint_re.finditer(text):
+            for match in strict_re.finditer(text):
                 label = re.sub(r"^[\s\-•·]+", "", match.group("label")).strip()
                 value = match.group("value").strip().rstrip("，,；;。")
                 if not label or not value:
@@ -596,6 +620,34 @@ def extract_contact_terms_from_sections(
                     "source": source,
                     "source_span": f"{label}：{value}",
                 })
+                strict_labels.add(_normalize_term_key(label))
+            if is_contact_section:
+                for match in broad_re.finditer(text):
+                    label = re.sub(r"^[\s\-•·]+", "", match.group("label")).strip()
+                    value = match.group("value").strip().rstrip("，,；;。")
+                    if not label or not value:
+                        continue
+                    if _normalize_term_key(label) in strict_labels:
+                        continue
+                    endpoint = _parse_contact_endpoint(
+                        f"{label}:{value}", skip_label_check=True
+                    )
+                    if not endpoint:
+                        continue
+                    label, value = endpoint
+                    term = f"{label}:{value}"
+                    key = (_normalize_term_key(term), source)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    recovered.append({
+                        "term": term,
+                        "plain": f"公开联系方式：{label}={value}",
+                        "category": "contact",
+                        "variants": [],
+                        "source": source,
+                        "source_span": f"{label}：{value}",
+                    })
     return recovered
 
 
@@ -761,8 +813,9 @@ def parse_llm_terms(raw_json: str) -> list[Term]:
             continue
         raw_term = e.get("term", "unknown")
         contact_identity = _contact_identity(raw_term, category)
+        is_contact = contact_identity is not None
         term_text = (
-            _canonical_contact_name(raw_term)
+            _canonical_contact_name(raw_term, skip_label_check=is_contact)
             if contact_identity
             else _display_term_text(raw_term)
         )

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "client_dir": "E:\\work\\doc2geo\\huanwei8_28",
+  "steps": {
+    "terms": {
+      "status": "failed",
+      "description": "抽取术语表 term_glossary.json",
+      "command": [
+        "C:\\Users\\galaxyleap\\AppData\\Roaming\\TRAE SOLO CN\\ModularData\\ai-agent\\vm\\tools\\python\\python.exe",
+        "-m",
+        "ingest.term_extraction.orchestrator",
+        "--client-dir",
+        "E:\\work\\doc2geo\\huanwei8_28",
+        "--resume",
+        "--execute",
+        "--model",
+        "deepseek-v4-flash",
+        "--force"
+      ],
+      "updated_at": "2026-08-28T09:14:07Z",
+      "started_at": "2026-08-28T09:14:06Z",
+      "error": "exit_code=1; missing_outputs=['E:\\\\work\\\\doc2geo\\\\huanwei8_28\\\\knowledge\\\\term_glossary.json']",
+      "ended_at": "2026-08-28T09:14:07Z",
+      "elapsed_s": 0.37,
+      "exit_code": 1,
+      "log": "E:\\work\\doc2geo\\huanwei8_28\\knowledge\\.pipeline_logs\\terms.log"
+    }
+  },
+  "last_started_at": "2026-08-28T09:14:06Z"
+}
